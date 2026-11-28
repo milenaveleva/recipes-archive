@@ -9,7 +9,7 @@ The source pages are "All Rights Reserved", and the archive deploys publicly, so
 1. **Index**: `node scripts/medicalmedium/fetch.mjs --list` walks the paginated index until a page adds no new `/blog/<slug>` link and writes `index.json`.
 2. **Fetch**: `node scripts/medicalmedium/fetch.mjs --all` (or `<slug,slug,...>`, `--force` to refetch) parses each page into `raw/<slug>.json`: title, image URL, posted date, intro paragraphs, and `recipes[]` (one per "Ingredients:" block) with ingredient groups, direction paragraphs and the "Serves" text. Max 3 requests in flight.
 3. **Rewrite** each recipe page into `en/<slug>.json` (format below), applying the ingredient rules. A page with no recipe block (a roundup such as "10 Snacks For Adrenal Health") is skipped; a page holding several recipes becomes one file per recipe, `en/<slug>--<n>.json` for the second and later ones.
-4. **Check / write / rescore**: as for kifli (`build.mjs --check`, `--write`, then `rescore-recipes.mjs`, `validate-recipes.mjs`, `score-diff.mjs`).
+4. **Check / write / rescore**: as for kifli (`build.mjs --check`, `--write`, then `rescore-recipes.mjs`, `validate-recipes.mjs`, `score-diff.mjs`). `--write` skips ids already imported and the recipes the owner removed, listed in `excluded-ids.json` (value: `removed: <reason>`).
 
 ## `en/<slug>.json`
 

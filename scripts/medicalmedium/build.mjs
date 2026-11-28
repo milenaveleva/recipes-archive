@@ -16,7 +16,8 @@
  *   --check (default)  print each ingredient's status (ok / NOMATCH / NOGRAMS / EXCL), the
  *                      auto-fixes and the validation gate's findings. Writes nothing.
  *   --write            write src/content/recipes/<slug>.md. Without --ids only ids not yet
- *                      imported are written. A target file is replaced only when it is the
+ *                      imported and not listed in scripts/medicalmedium/excluded-ids.json are
+ *                      written. A target file is replaced only when it is the
  *                      Medical Medium import of the same recipe; any other existing file is
  *                      never touched (the slug gets a -mm suffix, or the recipe is refused).
  *   --ids a,b          limit to these ids (default: every en/<id>.json).
@@ -92,8 +93,15 @@ async function main() {
     const foodDesc = (fdcId) => foodById.get(fdcId)?.description ?? '?';
     const existing = scanRecipes(sourceIdOf);
     const today = new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD, local
-    const targets = write && !only ? ids.filter((id) => !existing.byId.has(id)) : ids;
-    if (write && !only && targets.length < ids.length) log(`→ ${ids.length - targets.length} id(s) already imported — skipped (pass --ids to rebuild them)`);
+    // Recipes the owner removed are never rebuilt (excluded-ids.json).
+    const excluded = new Set(Object.keys(readJson(path.join(ROOT, 'scripts/medicalmedium/excluded-ids.json')).ids));
+    const targets = write && !only ? ids.filter((id) => !existing.byId.has(id) && !excluded.has(id)) : ids;
+    if (write && !only) {
+      const imported = ids.filter((id) => existing.byId.has(id)).length;
+      const removed = ids.filter((id) => !existing.byId.has(id) && excluded.has(id)).length;
+      if (imported) log(`→ ${imported} id(s) already imported — skipped (pass --ids to rebuild them)`);
+      if (removed) log(`→ ${removed} id(s) listed in excluded-ids.json (removed) — skipped`);
+    }
     log(`→ ${write ? 'writing' : 'checking'} ${targets.length} recipe(s)…`);
 
     const claimed = new Set();
