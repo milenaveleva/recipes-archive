@@ -188,10 +188,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 23
-    version: NRF9.3
+    nrf: 26
+    nr: 44.6
+    lim: 18.6
+    penalties:
+      satFat: 8.6
+      freeSugar: 0.1
+      sodium: 9.9
+    coverage: 0.91
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "brown lentils"
+        pct: 25
+      - name: "feta cheese"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 232
+    copper: 120
+    manganese: 94
+    folate: 86
+    riboflavin: 81
+    thiamin: 77
+    phosphorus: 57
+    zinc: 57
+    vitB12: 53
+    vitB6: 52
+    iron: 50
+    calcium: 47
+    pantothenicAcid: 46
+    vitC: 44
+    vitA: 43
+    vitE: 41
+    magnesium: 34
+    niacin: 27
+    potassium: 27
+    selenium: 23
+    choline: 18
   processing:
     minimallyProcessedPct: 78.5
     ultraProcessedPct: 0

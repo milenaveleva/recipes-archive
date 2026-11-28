@@ -132,10 +132,41 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 5
-    band: moderate
-    nrf: 24.6
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 26.3
+    nr: 49.5
+    lim: 23.3
+    penalties:
+      satFat: 2.5
+      freeSugar: 0.2
+      sodium: 20.5
+    coverage: 0.75
+    energySources:
+      - name: "wonton wrappers"
+        pct: 48
+      - name: "tofu"
+        pct: 30
+      - name: "sesame oil"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 56
+    selenium: 47
+    copper: 42
+    calcium: 39
+    thiamin: 37
+    vitK: 35
+    riboflavin: 28
+    folate: 28
+    niacin: 22
+    iron: 22
+    phosphorus: 16
+    magnesium: 15
+    zinc: 15
+    vitB6: 13
+    vitC: 10
   processing:
     minimallyProcessedPct: 15.3
     ultraProcessedPct: 48.5

@@ -156,8 +156,41 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 63.4
-    version: NRF9.3
+    nrf: 67.6
+    nr: 86.4
+    lim: 18.8
+    penalties:
+      satFat: 13.2
+      freeSugar: 2.4
+      sodium: 3.2
+    coverage: 0.8
+    energySources:
+      - name: "butternut squash"
+        pct: 27
+      - name: "olive oil"
+        pct: 20
+      - name: "reduced-fat coconut milk"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 162
+    manganese: 69
+    vitC: 66
+    copper: 57
+    magnesium: 48
+    vitE: 46
+    vitK: 35
+    vitB6: 30
+    thiamin: 28
+    niacin: 28
+    iron: 28
+    potassium: 27
+    pantothenicAcid: 23
+    phosphorus: 22
+    folate: 20
+    zinc: 17
+    calcium: 13
   processing:
     minimallyProcessedPct: 79.2
     ultraProcessedPct: 0

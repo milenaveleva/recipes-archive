@@ -142,8 +142,45 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.4
-    version: NRF9.3
+    nrf: 52.9
+    nr: 68.8
+    lim: 15.9
+    penalties:
+      satFat: 6.1
+      freeSugar: 0
+      sodium: 9.7
+    coverage: 1
+    energySources:
+      - name: "salmon fillets"
+        pct: 52
+      - name: "avocado"
+        pct: 15
+      - name: "olive oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 172
+    vitA: 117
+    niacin: 96
+    vitK: 83
+    vitB6: 73
+    selenium: 68
+    pantothenicAcid: 67
+    vitD: 66
+    copper: 60
+    vitE: 58
+    vitC: 54
+    thiamin: 44
+    phosphorus: 40
+    riboflavin: 35
+    potassium: 31
+    folate: 29
+    manganese: 28
+    choline: 27
+    magnesium: 25
+    zinc: 16
+    iron: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

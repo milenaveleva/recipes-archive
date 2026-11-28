@@ -86,10 +86,27 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 5
-    band: moderate
+    score: 4
+    band: low
     nrf: 29.6
-    version: NRF9.3
+    nr: 59.4
+    lim: 29.8
+    penalties:
+      satFat: 0.6
+      freeSugar: 28.8
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "fresh ginger"
+        pct: 41
+      - name: "liquid honey"
+        pct: 39
+      - name: "lemons"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

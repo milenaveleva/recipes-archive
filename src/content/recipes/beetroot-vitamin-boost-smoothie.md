@@ -100,8 +100,31 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 85.5
-    version: NRF9.3
+    nrf: 106.6
+    nr: 121.4
+    lim: 14.8
+    penalties:
+      satFat: 0.3
+      freeSugar: 10.9
+      sodium: 3.6
+    coverage: 1
+    energySources:
+      - name: "apple"
+        pct: 38
+      - name: "beetroot"
+        pct: 26
+      - name: "carrots"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 56
+    vitC: 32
+    folate: 26
+    manganese: 17
+    copper: 16
+    potassium: 13
+    vitB6: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -133,10 +133,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 5
-    band: moderate
-    nrf: 24.9
-    version: NRF9.3
+    score: 3
+    band: low
+    nrf: 25.2
+    nr: 32.3
+    lim: 7.1
+    penalties:
+      satFat: 4.8
+      freeSugar: 0
+      sodium: 2.2
+    coverage: 1
+    energySources:
+      - name: "salmon fillet"
+        pct: 51
+      - name: "brown jasmine rice"
+        pct: 36
+      - name: "sesame oil"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 229
+    niacin: 143
+    selenium: 115
+    manganese: 112
+    vitB6: 98
+    vitD: 88
+    thiamin: 65
+    pantothenicAcid: 64
+    phosphorus: 61
+    copper: 49
+    vitE: 43
+    magnesium: 39
+    riboflavin: 33
+    choline: 33
+    zinc: 25
+    potassium: 22
+    vitC: 20
+    folate: 17
+    iron: 13
+    vitA: 11
+    vitK: 11
   processing:
     minimallyProcessedPct: 99.4
     ultraProcessedPct: 0

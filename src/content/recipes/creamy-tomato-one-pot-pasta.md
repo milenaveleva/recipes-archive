@@ -172,8 +172,41 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.8
-    version: NRF9.3
+    nrf: 61.4
+    nr: 65
+    lim: 3.5
+    penalties:
+      satFat: 1.7
+      freeSugar: 0
+      sodium: 1.9
+    coverage: 1
+    energySources:
+      - name: "dry lentil pasta"
+        pct: 61
+      - name: "cashews"
+        pct: 19
+      - name: "diced tomatoes"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    thiamin: 87
+    copper: 84
+    manganese: 61
+    folate: 41
+    vitC: 33
+    vitB6: 33
+    iron: 33
+    vitK: 31
+    zinc: 27
+    pantothenicAcid: 24
+    phosphorus: 23
+    magnesium: 22
+    riboflavin: 21
+    potassium: 20
+    niacin: 17
+    choline: 14
+    vitE: 11
   processing:
     minimallyProcessedPct: 94.8
     ultraProcessedPct: 0

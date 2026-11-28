@@ -152,10 +152,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 3
-    band: low
-    nrf: 16
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 18.5
+    nr: 31.2
+    lim: 12.8
+    penalties:
+      satFat: 10.5
+      freeSugar: 0
+      sodium: 2.2
+    coverage: 0.53
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 44
+      - name: "mascarpone"
+        pct: 27
+      - name: "extra virgin olive oil"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 74
+    vitC: 35
+    vitA: 23
+    phosphorus: 23
+    selenium: 22
+    zinc: 21
+    vitE: 20
+    magnesium: 20
+    vitK: 19
+    pantothenicAcid: 19
+    thiamin: 18
+    riboflavin: 18
+    iron: 18
+    vitB6: 17
+    calcium: 17
+    copper: 16
+    potassium: 11
+    folate: 10
   processing:
     minimallyProcessedPct: 66.9
     ultraProcessedPct: 0

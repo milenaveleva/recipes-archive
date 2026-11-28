@@ -208,8 +208,41 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 157.9
-    version: NRF9.3
+    nrf: 167
+    nr: 173.1
+    lim: 6.1
+    penalties:
+      satFat: 1.9
+      freeSugar: 0.3
+      sodium: 3.8
+    coverage: 1
+    energySources:
+      - name: "black beans"
+        pct: 40
+      - name: "diced ripe avocado"
+        pct: 23
+      - name: "carrots (orange and purple)"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 145
+    vitA: 66
+    copper: 41
+    vitK: 36
+    folate: 33
+    vitB6: 28
+    manganese: 27
+    pantothenicAcid: 24
+    thiamin: 23
+    potassium: 23
+    vitE: 19
+    magnesium: 17
+    riboflavin: 16
+    niacin: 16
+    iron: 16
+    phosphorus: 15
+    zinc: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

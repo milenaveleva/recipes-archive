@@ -147,8 +147,41 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.9
-    version: NRF9.3
+    nrf: 51.7
+    nr: 67.2
+    lim: 15.4
+    penalties:
+      satFat: 3.7
+      freeSugar: 0.2
+      sodium: 11.5
+    coverage: 0.91
+    energySources:
+      - name: "olive oil"
+        pct: 39
+      - name: "pollock fillets"
+        pct: 28
+      - name: "green peas"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 92
+    vitC: 57
+    selenium: 49
+    vitK: 45
+    phosphorus: 45
+    copper: 31
+    thiamin: 28
+    manganese: 27
+    riboflavin: 22
+    vitE: 20
+    niacin: 20
+    vitB6: 20
+    folate: 20
+    zinc: 17
+    magnesium: 16
+    iron: 14
+    potassium: 13
   processing:
     minimallyProcessedPct: 96.8
     ultraProcessedPct: 3.2

@@ -93,8 +93,35 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 43
-    version: NRF9.3
+    nrf: 51.8
+    nr: 59.9
+    lim: 8.1
+    penalties:
+      satFat: 2.4
+      freeSugar: 3.3
+      sodium: 2.4
+    coverage: 0.9
+    energySources:
+      - name: "chia seeds"
+        pct: 61
+      - name: "blueberries"
+        pct: 20
+      - name: "almond milk"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 38
+    copper: 30
+    selenium: 23
+    magnesium: 21
+    phosphorus: 17
+    niacin: 15
+    thiamin: 14
+    iron: 13
+    calcium: 12
+    zinc: 11
+    vitK: 10
   processing:
     minimallyProcessedPct: 89
     ultraProcessedPct: 11

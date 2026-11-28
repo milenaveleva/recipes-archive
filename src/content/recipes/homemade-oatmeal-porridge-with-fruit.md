@@ -75,10 +75,29 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 16.9
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 40
+    nr: 40.9
+    lim: 0.9
+    penalties:
+      satFat: 0.8
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "rolled oats"
+        pct: 46
+      - name: "dried apricots"
+        pct: 29
+      - name: "seasonal fruit"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 32
+    copper: 19
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

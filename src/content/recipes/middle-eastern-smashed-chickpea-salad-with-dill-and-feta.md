@@ -197,10 +197,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 5
-    band: moderate
-    nrf: 26.9
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 30
+    nr: 42.7
+    lim: 12.7
+    penalties:
+      satFat: 6.7
+      freeSugar: 0.6
+      sodium: 5.4
+    coverage: 0.92
+    energySources:
+      - name: "whole-wheat pita breads"
+        pct: 26
+      - name: "feta cheese"
+        pct: 17
+      - name: "chickpeas"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 134
+    copper: 83
+    vitK: 69
+    selenium: 59
+    thiamin: 53
+    folate: 52
+    riboflavin: 44
+    vitC: 38
+    phosphorus: 37
+    zinc: 37
+    vitB6: 34
+    pantothenicAcid: 33
+    magnesium: 29
+    iron: 28
+    niacin: 26
+    vitB12: 26
+    vitE: 24
+    calcium: 23
+    vitA: 16
+    potassium: 16
+    choline: 11
   processing:
     minimallyProcessedPct: 56.8
     ultraProcessedPct: 0

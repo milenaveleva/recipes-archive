@@ -109,10 +109,39 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 13.9
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 17.2
+    nr: 32.4
+    lim: 15.2
+    penalties:
+      satFat: 15.1
+      freeSugar: 0
+      sodium: 0.2
+    coverage: 0.54
+    energySources:
+      - name: "short-grain brown rice"
+        pct: 38
+      - name: "coconut almond butter"
+        pct: 27
+      - name: "reduced-fat coconut milk"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 99
+    copper: 44
+    magnesium: 29
+    vitE: 19
+    phosphorus: 18
+    niacin: 17
+    iron: 16
+    zinc: 15
+    thiamin: 14
+    riboflavin: 14
+    vitB6: 14
+    pantothenicAcid: 12
+    vitC: 10
   processing:
     minimallyProcessedPct: 48.3
     ultraProcessedPct: 2.1

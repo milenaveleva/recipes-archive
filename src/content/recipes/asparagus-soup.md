@@ -90,8 +90,37 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 42.5
-    version: NRF9.3
+    nrf: 46.8
+    nr: 61.4
+    lim: 14.5
+    penalties:
+      satFat: 5.8
+      freeSugar: 0
+      sodium: 8.7
+    coverage: 0.9
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 58
+      - name: "plant-based cooking cream"
+        pct: 19
+      - name: "white asparagus"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 73
+    copper: 40
+    vitE: 37
+    riboflavin: 22
+    folate: 20
+    thiamin: 17
+    iron: 17
+    manganese: 15
+    vitC: 13
+    niacin: 12
+    vitB6: 12
+    zinc: 11
+    potassium: 10
   processing:
     minimallyProcessedPct: 80.6
     ultraProcessedPct: 19.4

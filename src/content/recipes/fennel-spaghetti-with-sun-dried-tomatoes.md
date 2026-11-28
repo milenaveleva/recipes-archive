@@ -136,8 +136,42 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.4
-    version: NRF9.3
+    nrf: 32.8
+    nr: 43.3
+    lim: 10.5
+    penalties:
+      satFat: 3.5
+      freeSugar: 0
+      sodium: 7
+    coverage: 0.3
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 59
+      - name: "extra virgin olive oil"
+        pct: 19
+      - name: "sun-dried tomatoes"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 124
+    selenium: 120
+    vitK: 78
+    copper: 70
+    niacin: 39
+    magnesium: 32
+    phosphorus: 31
+    zinc: 29
+    thiamin: 25
+    iron: 24
+    pantothenicAcid: 22
+    riboflavin: 20
+    potassium: 19
+    vitB6: 18
+    vitC: 17
+    folate: 16
+    vitE: 15
+    calcium: 15
   processing:
     minimallyProcessedPct: 91.7
     ultraProcessedPct: 0

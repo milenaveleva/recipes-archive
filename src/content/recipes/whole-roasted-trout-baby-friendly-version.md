@@ -109,7 +109,28 @@ nutrition:
     score: 6
     band: moderate
     nrf: 39.6
-    version: NRF9.3
+    nr: 51.8
+    lim: 12.2
+    penalties:
+      satFat: 4.1
+      freeSugar: 0.4
+      sodium: 7.7
+    coverage: 0.19
+    energySources:
+      - name: "whole trout"
+        pct: 72
+      - name: "cooking oil"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 125
+    niacin: 24
+    vitB6: 17
+    selenium: 17
+    phosphorus: 16
+    pantothenicAcid: 12
+    copper: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

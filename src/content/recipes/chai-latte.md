@@ -114,8 +114,23 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.2
-    version: NRF9.3
+    nrf: -6.2
+    nr: 14.6
+    lim: 20.7
+    penalties:
+      satFat: 0
+      freeSugar: 18
+      sodium: 2.7
+    coverage: 0.68
+    energySources:
+      - name: "oat milk"
+        pct: 62
+      - name: "honey"
+        pct: 33
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 37
   processing:
     minimallyProcessedPct: 38.1
     ultraProcessedPct: 61.9

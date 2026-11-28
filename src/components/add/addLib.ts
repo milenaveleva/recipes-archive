@@ -436,6 +436,9 @@ export function rowsToScored(rows: IngredientRow[]): ScoredIngredient[] {
         // Same text the draft stores as `raw` (rowToDraftIngredient), so a rescore of
         // the committed markdown reads the identical processing markers.
         raw: rowRaw(r),
+        // Same name the draft stores as `item` (rowToDraftIngredient), so the energy
+        // sources match a rescore.
+        item: r.parsed.item || r.raw,
       };
     });
 }
@@ -809,7 +812,22 @@ export function buildDraft(
                   : {}),
               }
             : undefined,
-          balance: scores.balance,
+          // Same key order as the rescorer's serializer (scripts/rescore-recipes.mjs).
+          balance: scores.balance
+            ? {
+                score: scores.balance.score,
+                band: scores.balance.band,
+                nrf: scores.balance.nrf,
+                nr: scores.balance.nr,
+                lim: scores.balance.lim,
+                penalties: scores.balance.penalties,
+                coverage: scores.balance.coverage,
+                ...(scores.balance.energySources.length ? { energySources: scores.balance.energySources } : {}),
+                version: scores.balance.version,
+                anchors: scores.balance.anchors,
+              }
+            : undefined,
+          micronutrients: scores.micronutrients,
           processing: scores.processing
             ? {
                 minimallyProcessedPct: scores.processing.minimallyProcessedPct,

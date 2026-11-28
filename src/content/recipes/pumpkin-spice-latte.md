@@ -83,10 +83,27 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 58.1
-    version: NRF9.3
+    nrf: 68.5
+    nr: 79.7
+    lim: 11.2
+    penalties:
+      satFat: 1.6
+      freeSugar: 0.9
+      sodium: 8.7
+    coverage: 0.34
+    energySources:
+      - name: "oat milk"
+        pct: 81
+      - name: "pumpkin purée"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 43
+    manganese: 12
+    copper: 11
   processing:
     minimallyProcessedPct: 0.9
     ultraProcessedPct: 80.8

@@ -143,10 +143,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 21.2
-    version: NRF9.3
+    nrf: 22.9
+    nr: 45.2
+    lim: 22.3
+    penalties:
+      satFat: 14.2
+      freeSugar: 0.1
+      sodium: 8
+    coverage: 0.96
+    energySources:
+      - name: "halloumi cheese"
+        pct: 44
+      - name: "olive oil"
+        pct: 41
+      - name: "bulgur"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 436
+    vitC: 71
+    calcium: 50
+    vitA: 44
+    phosphorus: 42
+    vitE: 40
+    manganese: 33
+    zinc: 31
+    riboflavin: 30
+    selenium: 30
+    copper: 25
+    magnesium: 20
+    folate: 19
+    vitB12: 17
+    iron: 17
+    thiamin: 13
+    vitB6: 13
+    potassium: 13
+    niacin: 12
+    pantothenicAcid: 12
   processing:
     minimallyProcessedPct: 55.9
     ultraProcessedPct: 0

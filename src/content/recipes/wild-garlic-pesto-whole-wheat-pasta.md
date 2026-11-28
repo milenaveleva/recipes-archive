@@ -175,10 +175,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 20.8
-    version: NRF9.3
+    nrf: 22.2
+    nr: 34.2
+    lim: 12
+    penalties:
+      satFat: 7.2
+      freeSugar: 0
+      sodium: 4.8
+    coverage: 0.3
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 27
+      - name: "olive oil"
+        pct: 20
+      - name: "pine nuts"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 214
+    selenium: 135
+    vitK: 132
+    copper: 95
+    vitE: 73
+    phosphorus: 64
+    zinc: 54
+    calcium: 51
+    magnesium: 48
+    niacin: 37
+    iron: 31
+    thiamin: 29
+    riboflavin: 28
+    pantothenicAcid: 22
+    vitB6: 22
+    folate: 21
+    vitA: 17
+    vitB12: 15
+    vitC: 13
+    potassium: 11
   processing:
     minimallyProcessedPct: 69.6
     ultraProcessedPct: 11.2

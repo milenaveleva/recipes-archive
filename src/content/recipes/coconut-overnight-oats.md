@@ -124,8 +124,36 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8
-    version: NRF9.3
+    nrf: 12.4
+    nr: 31.4
+    lim: 19
+    penalties:
+      satFat: 16.1
+      freeSugar: 2.8
+      sodium: 0.1
+    coverage: 0.4
+    energySources:
+      - name: "rolled oats"
+        pct: 56
+      - name: "reduced-fat coconut milk"
+        pct: 23
+      - name: "coconut yogurt"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 116
+    copper: 52
+    magnesium: 31
+    selenium: 31
+    iron: 28
+    phosphorus: 27
+    thiamin: 24
+    zinc: 21
+    pantothenicAcid: 20
+    vitB6: 12
+    folate: 12
+    potassium: 10
   processing:
     minimallyProcessedPct: 71
     ultraProcessedPct: 0

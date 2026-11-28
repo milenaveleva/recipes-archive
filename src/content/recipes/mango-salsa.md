@@ -151,8 +151,38 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 64.8
-    version: NRF9.3
+    nrf: 82
+    nr: 89.5
+    lim: 7.5
+    penalties:
+      satFat: 3.9
+      freeSugar: 0.9
+      sodium: 2.7
+    coverage: 1
+    energySources:
+      - name: "diced avocado"
+        pct: 53
+      - name: "diced mango"
+        pct: 28
+      - name: "diced tomatoes"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 64
+    copper: 31
+    folate: 26
+    vitK: 22
+    pantothenicAcid: 22
+    vitB6: 21
+    vitE: 17
+    potassium: 15
+    niacin: 14
+    manganese: 13
+    riboflavin: 11
+    vitA: 10
+    thiamin: 10
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

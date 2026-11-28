@@ -111,7 +111,34 @@ nutrition:
     score: 6
     band: moderate
     nrf: 40.9
-    version: NRF9.3
+    nr: 49.5
+    lim: 8.6
+    penalties:
+      satFat: 7.2
+      freeSugar: 0.1
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "skin-on salmon fillet"
+        pct: 98
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 179
+    vitD: 73
+    niacin: 73
+    selenium: 58
+    vitB6: 51
+    pantothenicAcid: 42
+    vitE: 32
+    phosphorus: 26
+    thiamin: 24
+    choline: 19
+    riboflavin: 18
+    vitC: 14
+    vitA: 11
+    folate: 11
+    potassium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

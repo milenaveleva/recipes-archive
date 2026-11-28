@@ -155,8 +155,40 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 6.8
-    version: NRF9.3
+    nrf: 9.6
+    nr: 29
+    lim: 19.4
+    penalties:
+      satFat: 3.4
+      freeSugar: 0.1
+      sodium: 15.9
+    coverage: 0.92
+    energySources:
+      - name: "whole-wheat baguette"
+        pct: 37
+      - name: "extra virgin olive oil"
+        pct: 17
+      - name: "truffle oil or truffle paste"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitD: 176
+    niacin: 63
+    copper: 56
+    thiamin: 46
+    selenium: 41
+    riboflavin: 38
+    vitE: 28
+    folate: 28
+    phosphorus: 18
+    vitB6: 17
+    zinc: 17
+    magnesium: 14
+    choline: 13
+    vitK: 11
+    manganese: 11
+    potassium: 10
   processing:
     minimallyProcessedPct: 30.6
     ultraProcessedPct: 29.4

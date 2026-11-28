@@ -163,10 +163,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 32
-    version: NRF9.3
+    nrf: 32.5
+    nr: 46.1
+    lim: 13.6
+    penalties:
+      satFat: 1.7
+      freeSugar: 0.8
+      sodium: 11
+    coverage: 1
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 43
+      - name: "cod fillet"
+        pct: 30
+      - name: "sunflower oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 181
+    manganese: 147
+    vitB12: 90
+    niacin: 71
+    vitB6: 68
+    phosphorus: 64
+    copper: 57
+    vitE: 54
+    magnesium: 53
+    thiamin: 46
+    vitK: 44
+    choline: 35
+    potassium: 32
+    zinc: 29
+    riboflavin: 25
+    pantothenicAcid: 23
+    vitC: 20
+    iron: 18
+    folate: 13
+    vitD: 10
   processing:
     minimallyProcessedPct: 97.3
     ultraProcessedPct: 1.3

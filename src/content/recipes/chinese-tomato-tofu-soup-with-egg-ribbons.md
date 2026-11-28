@@ -169,8 +169,43 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    version: NRF9.3
+    nrf: 53.8
+    nr: 81.6
+    lim: 27.8
+    penalties:
+      satFat: 5.2
+      freeSugar: 0.1
+      sodium: 22.4
+    coverage: 0.82
+    energySources:
+      - name: "tofu"
+        pct: 43
+      - name: "eggs"
+        pct: 14
+      - name: "tomatoes"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 52
+    copper: 46
+    calcium: 43
+    selenium: 38
+    vitC: 32
+    vitK: 29
+    riboflavin: 24
+    thiamin: 21
+    vitA: 19
+    phosphorus: 19
+    iron: 18
+    zinc: 17
+    magnesium: 16
+    vitB6: 13
+    choline: 13
+    pantothenicAcid: 12
+    potassium: 12
+    vitE: 11
+    folate: 11
   processing:
     minimallyProcessedPct: 51.8
     ultraProcessedPct: 0

@@ -108,10 +108,35 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 7
-    band: high
-    nrf: 43.5
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 43.7
+    nr: 60.6
+    lim: 16.9
+    penalties:
+      satFat: 5.7
+      freeSugar: 0.1
+      sodium: 11.1
+    coverage: 0.39
+    energySources:
+      - name: "tofu"
+        pct: 58
+      - name: "olive oil"
+        pct: 40
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 55
+    calcium: 53
+    copper: 44
+    vitK: 41
+    selenium: 32
+    iron: 16
+    phosphorus: 15
+    zinc: 15
+    thiamin: 14
+    magnesium: 14
+    vitE: 11
   processing:
     minimallyProcessedPct: 41.4
     ultraProcessedPct: 0

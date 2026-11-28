@@ -142,8 +142,39 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.6
-    version: NRF9.3
+    nrf: 50.1
+    nr: 58.1
+    lim: 8.1
+    penalties:
+      satFat: 1.9
+      freeSugar: 0
+      sodium: 6.2
+    coverage: 0.91
+    energySources:
+      - name: "red lentils"
+        pct: 39
+      - name: "sunflower oil"
+        pct: 29
+      - name: "potatoes"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 43
+    manganese: 36
+    copper: 32
+    vitE: 31
+    vitK: 31
+    vitB6: 30
+    folate: 23
+    thiamin: 22
+    iron: 17
+    vitC: 13
+    pantothenicAcid: 13
+    potassium: 13
+    zinc: 13
+    phosphorus: 12
+    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

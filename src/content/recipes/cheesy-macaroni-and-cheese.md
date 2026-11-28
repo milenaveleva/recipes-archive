@@ -166,10 +166,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 3
-    band: low
-    nrf: 15.4
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 17.1
+    nr: 34.6
+    lim: 17.5
+    penalties:
+      satFat: 12.2
+      freeSugar: 0.1
+      sodium: 5.2
+    coverage: 0.18
+    energySources:
+      - name: "whole-wheat macaroni (or any similar whole-wheat pasta)"
+        pct: 40
+      - name: "gruyère"
+        pct: 22
+      - name: "parmigiano reggiano"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 138
+    manganese: 125
+    phosphorus: 57
+    calcium: 55
+    copper: 53
+    zinc: 45
+    vitB12: 38
+    niacin: 33
+    magnesium: 32
+    thiamin: 28
+    riboflavin: 27
+    pantothenicAcid: 21
+    vitE: 19
+    vitA: 18
+    iron: 18
+    vitB6: 17
+    folate: 13
   processing:
     minimallyProcessedPct: 48.4
     ultraProcessedPct: 15.9

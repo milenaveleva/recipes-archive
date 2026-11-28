@@ -96,10 +96,34 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 2.1
-    version: NRF9.3
+    score: 3
+    band: low
+    nrf: 20.7
+    nr: 37.3
+    lim: 16.6
+    penalties:
+      satFat: 16.2
+      freeSugar: 0
+      sodium: 0.3
+    coverage: 0.62
+    energySources:
+      - name: "plant-based whipping cream"
+        pct: 29
+      - name: "tub coconut yogurt"
+        pct: 28
+      - name: "sour cherries"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 38
+    manganese: 26
+    vitE: 19
+    vitC: 14
+    iron: 12
+    magnesium: 12
+    vitB6: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 43.5
     ultraProcessedPct: 28.8

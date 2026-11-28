@@ -163,8 +163,43 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.2
-    version: NRF9.3
+    nrf: 65.4
+    nr: 75.3
+    lim: 9.9
+    penalties:
+      satFat: 2.2
+      freeSugar: 0
+      sodium: 7.7
+    coverage: 1
+    energySources:
+      - name: "sunflower oil"
+        pct: 23
+      - name: "whole-wheat flour"
+        pct: 23
+      - name: "potatoes"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 76
+    vitK: 70
+    manganese: 69
+    vitE: 46
+    copper: 44
+    vitB6: 43
+    vitC: 36
+    thiamin: 26
+    niacin: 25
+    potassium: 25
+    magnesium: 24
+    phosphorus: 23
+    selenium: 22
+    iron: 21
+    riboflavin: 20
+    pantothenicAcid: 20
+    zinc: 19
+    folate: 18
+    choline: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

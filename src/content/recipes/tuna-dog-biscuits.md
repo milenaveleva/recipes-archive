@@ -90,10 +90,44 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 42.8
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 43.2
+    nr: 50.2
+    lim: 7
+    penalties:
+      satFat: 2.9
+      freeSugar: 0
+      sodium: 4.2
+    coverage: 1
+    energySources:
+      - name: "fine rolled oats"
+        pct: 50
+      - name: "canned tuna in water"
+        pct: 28
+      - name: "egg"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 227
+    vitB12: 174
+    manganese: 143
+    niacin: 101
+    copper: 56
+    phosphorus: 51
+    zinc: 39
+    thiamin: 38
+    vitB6: 38
+    magnesium: 38
+    iron: 35
+    riboflavin: 33
+    pantothenicAcid: 30
+    choline: 30
+    vitD: 14
+    potassium: 13
+    vitA: 12
+    folate: 12
   processing:
     minimallyProcessedPct: 72.2
     ultraProcessedPct: 0

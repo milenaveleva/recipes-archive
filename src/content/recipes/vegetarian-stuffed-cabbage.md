@@ -304,10 +304,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 7
-    band: high
-    nrf: 42.7
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 46.2
+    nr: 73.1
+    lim: 26.9
+    penalties:
+      satFat: 4
+      freeSugar: 0
+      sodium: 22.9
+    coverage: 0.82
+    energySources:
+      - name: "bean-based meat substitute"
+        pct: 25
+      - name: "oil"
+        pct: 21
+      - name: "brown rice"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 115
+    manganese: 115
+    selenium: 81
+    calcium: 66
+    vitK: 61
+    vitC: 59
+    vitB6: 57
+    iron: 56
+    thiamin: 44
+    riboflavin: 43
+    folate: 42
+    magnesium: 40
+    phosphorus: 39
+    zinc: 35
+    niacin: 30
+    pantothenicAcid: 27
+    potassium: 27
+    vitE: 25
+    choline: 21
+    vitA: 19
   processing:
     minimallyProcessedPct: 49.8
     ultraProcessedPct: 1.4

@@ -180,10 +180,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 32.9
-    version: NRF9.3
+    nrf: 34.3
+    nr: 52.1
+    lim: 17.8
+    penalties:
+      satFat: 10.4
+      freeSugar: 0.2
+      sodium: 7.2
+    coverage: 0.58
+    energySources:
+      - name: "whole-wheat thin noodles"
+        pct: 38
+      - name: "tofu"
+        pct: 23
+      - name: "reduced-fat coconut milk"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 271
+    selenium: 195
+    copper: 154
+    calcium: 88
+    magnesium: 65
+    iron: 64
+    phosphorus: 59
+    zinc: 59
+    vitE: 53
+    thiamin: 53
+    niacin: 49
+    vitK: 48
+    riboflavin: 36
+    vitB6: 35
+    folate: 33
+    pantothenicAcid: 30
+    vitC: 28
+    potassium: 22
   processing:
     minimallyProcessedPct: 54.7
     ultraProcessedPct: 2.1

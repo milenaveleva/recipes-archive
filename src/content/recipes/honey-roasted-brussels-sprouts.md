@@ -120,8 +120,38 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 150.9
-    version: NRF9.3
+    nrf: 157.7
+    nr: 186.1
+    lim: 28.5
+    penalties:
+      satFat: 0.5
+      freeSugar: 17.8
+      sodium: 10.2
+    coverage: 1
+    energySources:
+      - name: "Brussels sprouts"
+        pct: 65
+      - name: "raw honey"
+        pct: 32
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 332
+    vitC: 184
+    manganese: 35
+    folate: 30
+    vitB6: 29
+    thiamin: 24
+    potassium: 19
+    copper: 19
+    iron: 18
+    riboflavin: 16
+    vitE: 14
+    pantothenicAcid: 13
+    magnesium: 13
+    phosphorus: 13
+    vitA: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

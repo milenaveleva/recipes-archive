@@ -107,8 +107,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.5
-    version: NRF9.3
+    nrf: 13
+    nr: 59.7
+    lim: 46.6
+    penalties:
+      satFat: 3.3
+      freeSugar: 0
+      sodium: 43.3
+    coverage: 1
+    energySources:
+      - name: "miso"
+        pct: 51
+      - name: "soft/silken tofu"
+        pct: 46
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 20
+    manganese: 16
+    vitK: 11
+    selenium: 10
   processing:
     minimallyProcessedPct: 2.7
     ultraProcessedPct: 0

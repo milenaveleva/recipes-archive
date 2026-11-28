@@ -142,10 +142,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 7
-    band: high
-    nrf: 41.3
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 42.5
+    nr: 51.2
+    lim: 8.7
+    penalties:
+      satFat: 3.4
+      freeSugar: 0.1
+      sodium: 5.2
+    coverage: 1
+    energySources:
+      - name: "new potatoes"
+        pct: 36
+      - name: "extra virgin olive oil"
+        pct: 31
+      - name: "sea bream fillets"
+        pct: 29
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 113
+    selenium: 102
+    vitB12: 79
+    vitB6: 71
+    niacin: 56
+    vitC: 54
+    copper: 45
+    phosphorus: 35
+    potassium: 33
+    manganese: 31
+    pantothenicAcid: 30
+    thiamin: 28
+    vitE: 27
+    magnesium: 26
+    choline: 24
+    iron: 22
+    folate: 21
+    riboflavin: 20
+    zinc: 14
+    vitA: 13
+    calcium: 10
   processing:
     minimallyProcessedPct: 99.8
     ultraProcessedPct: 0

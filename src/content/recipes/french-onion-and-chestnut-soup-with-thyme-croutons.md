@@ -145,8 +145,40 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 15
-    version: NRF9.3
+    nrf: 21.8
+    nr: 31.6
+    lim: 9.7
+    penalties:
+      satFat: 2.9
+      freeSugar: 0.1
+      sodium: 6.7
+    coverage: 0.64
+    energySources:
+      - name: "chestnuts"
+        pct: 35
+      - name: "whole-wheat baguette"
+        pct: 16
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 56
+    manganese: 42
+    thiamin: 32
+    vitC: 27
+    vitE: 27
+    vitB6: 27
+    folate: 25
+    selenium: 20
+    riboflavin: 17
+    niacin: 15
+    phosphorus: 15
+    potassium: 15
+    magnesium: 14
+    vitK: 13
+    pantothenicAcid: 12
+    zinc: 10
   processing:
     minimallyProcessedPct: 68.8
     ultraProcessedPct: 13

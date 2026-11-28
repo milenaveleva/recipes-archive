@@ -124,10 +124,45 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 14
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 17.7
+    nr: 45.5
+    lim: 27.8
+    penalties:
+      satFat: 15.2
+      freeSugar: 0
+      sodium: 12.5
+    coverage: 1
+    energySources:
+      - name: "feta cheese"
+        pct: 46
+      - name: "olive oil"
+        pct: 21
+      - name: "avocado"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 58
+    riboflavin: 51
+    vitB12: 48
+    copper: 37
+    pantothenicAcid: 31
+    calcium: 30
+    vitE: 26
+    vitB6: 26
+    phosphorus: 24
+    zinc: 23
+    manganese: 21
+    selenium: 20
+    vitC: 18
+    folate: 17
+    thiamin: 15
+    niacin: 13
+    magnesium: 13
+    potassium: 13
+    vitA: 12
   processing:
     minimallyProcessedPct: 47.1
     ultraProcessedPct: 0

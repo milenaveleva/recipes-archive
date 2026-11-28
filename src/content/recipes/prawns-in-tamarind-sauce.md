@@ -129,10 +129,40 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
-    band: low
-    nrf: 12.9
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 13.5
+    nr: 36.9
+    lim: 23.4
+    penalties:
+      satFat: 1.5
+      freeSugar: 4.4
+      sodium: 17.5
+    coverage: 0.61
+    energySources:
+      - name: "brown rice"
+        pct: 50
+      - name: "prawns"
+        pct: 29
+      - name: "vegetable oil"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 116
+    manganese: 107
+    phosphorus: 54
+    magnesium: 51
+    zinc: 41
+    niacin: 37
+    thiamin: 30
+    vitB6: 30
+    selenium: 30
+    potassium: 18
+    pantothenicAcid: 14
+    iron: 13
+    calcium: 12
+    vitK: 11
   processing:
     minimallyProcessedPct: 98.4
     ultraProcessedPct: 0

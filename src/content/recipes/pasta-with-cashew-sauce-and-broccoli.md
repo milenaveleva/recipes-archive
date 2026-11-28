@@ -138,8 +138,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 66.5
-    version: NRF9.3
+    nrf: 69.8
+    nr: 75.3
+    lim: 5.5
+    penalties:
+      satFat: 2.5
+      freeSugar: 0
+      sodium: 3.1
+    coverage: 0.58
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 55
+      - name: "cashews"
+        pct: 22
+      - name: "broccoli"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 151
+    vitC: 138
+    selenium: 136
+    vitK: 127
+    copper: 116
+    thiamin: 86
+    magnesium: 50
+    phosphorus: 47
+    zinc: 46
+    folate: 45
+    niacin: 44
+    pantothenicAcid: 38
+    vitB6: 38
+    riboflavin: 32
+    iron: 32
+    potassium: 22
+    calcium: 17
+    vitE: 14
   processing:
     minimallyProcessedPct: 92.4
     ultraProcessedPct: 0

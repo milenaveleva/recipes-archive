@@ -171,10 +171,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 5
-    band: moderate
-    nrf: 27.1
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 29.4
+    nr: 43.1
+    lim: 13.7
+    penalties:
+      satFat: 3.6
+      freeSugar: 0.1
+      sodium: 10
+    coverage: 0.61
+    energySources:
+      - name: "whole-wheat short pasta"
+        pct: 49
+      - name: "white beans"
+        pct: 20
+      - name: "extra virgin olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 137
+    selenium: 128
+    copper: 72
+    magnesium: 37
+    zinc: 37
+    phosphorus: 35
+    niacin: 33
+    iron: 32
+    thiamin: 31
+    folate: 27
+    riboflavin: 22
+    vitB6: 22
+    calcium: 21
+    pantothenicAcid: 20
+    vitA: 19
+    vitE: 16
+    potassium: 16
+    vitK: 14
   processing:
     minimallyProcessedPct: 88.3
     ultraProcessedPct: 0

@@ -125,10 +125,36 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 12.8
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 18.8
+    nr: 42.8
+    lim: 24
+    penalties:
+      satFat: 15.1
+      freeSugar: 8.6
+      sodium: 0.3
+    coverage: 0.67
+    energySources:
+      - name: "dark chocolate"
+        pct: 39
+      - name: "ripe medium avocados"
+        pct: 24
+      - name: "pitted dates"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 98
+    manganese: 46
+    vitC: 34
+    magnesium: 24
+    iron: 22
+    pantothenicAcid: 20
+    vitE: 19
+    potassium: 14
+    zinc: 14
+    phosphorus: 12
   processing:
     minimallyProcessedPct: 50.5
     ultraProcessedPct: 49.5

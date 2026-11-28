@@ -205,10 +205,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 5
-    band: moderate
-    nrf: 28.2
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 31.1
+    nr: 41.4
+    lim: 10.3
+    penalties:
+      satFat: 3.3
+      freeSugar: 0
+      sodium: 7.1
+    coverage: 0.98
+    energySources:
+      - name: "brown rice"
+        pct: 51
+      - name: "salmon"
+        pct: 20
+      - name: "avocado"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 129
+    copper: 72
+    niacin: 71
+    vitB12: 59
+    selenium: 53
+    vitB6: 52
+    thiamin: 48
+    folate: 43
+    pantothenicAcid: 42
+    phosphorus: 41
+    magnesium: 40
+    vitC: 28
+    vitE: 27
+    zinc: 27
+    vitD: 25
+    riboflavin: 25
+    vitK: 21
+    vitA: 20
+    potassium: 19
+    choline: 17
+    iron: 15
   processing:
     minimallyProcessedPct: 98.4
     ultraProcessedPct: 0

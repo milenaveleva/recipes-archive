@@ -159,8 +159,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.6
-    version: NRF9.3
+    nrf: 70.5
+    nr: 91.5
+    lim: 21
+    penalties:
+      satFat: 3.8
+      freeSugar: 0.2
+      sodium: 17
+    coverage: 0.8
+    energySources:
+      - name: "tofu"
+        pct: 53
+      - name: "cornstarch"
+        pct: 11
+      - name: "sesame oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 70
+    copper: 67
+    calcium: 62
+    vitK: 45
+    selenium: 38
+    vitA: 34
+    vitC: 27
+    vitB6: 25
+    riboflavin: 24
+    iron: 24
+    magnesium: 24
+    phosphorus: 24
+    thiamin: 23
+    zinc: 23
+    folate: 19
+    niacin: 17
+    pantothenicAcid: 16
+    potassium: 15
   processing:
     minimallyProcessedPct: 40.8
     ultraProcessedPct: 0

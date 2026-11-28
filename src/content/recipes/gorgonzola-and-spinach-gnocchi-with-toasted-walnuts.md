@@ -135,10 +135,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
-    nrf: 15.9
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 16.9
+    nr: 37.8
+    lim: 20.8
+    penalties:
+      satFat: 8.6
+      freeSugar: 0
+      sodium: 12.3
+    coverage: 0.38
+    energySources:
+      - name: "potato gnocchi"
+        pct: 40
+      - name: "gorgonzola"
+        pct: 24
+      - name: "shelled walnuts"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 414
+    manganese: 238
+    copper: 112
+    folate: 72
+    vitE: 69
+    vitA: 63
+    selenium: 48
+    vitB6: 47
+    magnesium: 47
+    phosphorus: 45
+    zinc: 44
+    calcium: 43
+    pantothenicAcid: 42
+    riboflavin: 39
+    vitB12: 37
+    niacin: 36
+    thiamin: 33
+    iron: 33
+    potassium: 31
+    vitC: 28
   processing:
     minimallyProcessedPct: 26.2
     ultraProcessedPct: 10.3

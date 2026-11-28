@@ -194,8 +194,43 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 88.4
-    version: NRF9.3
+    nrf: 95.4
+    nr: 105.3
+    lim: 9.8
+    penalties:
+      satFat: 0.4
+      freeSugar: 0.6
+      sodium: 8.8
+    coverage: 1
+    energySources:
+      - name: "kidney beans"
+        pct: 68
+      - name: "crushed tomatoes"
+        pct: 8
+      - name: "tomato paste"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 87
+    manganese: 56
+    vitC: 53
+    iron: 48
+    folate: 40
+    vitB6: 38
+    potassium: 32
+    thiamin: 31
+    magnesium: 30
+    vitE: 29
+    vitK: 28
+    phosphorus: 28
+    vitA: 27
+    niacin: 24
+    riboflavin: 23
+    zinc: 23
+    pantothenicAcid: 16
+    calcium: 14
+    selenium: 10
   processing:
     minimallyProcessedPct: 84.9
     ultraProcessedPct: 0

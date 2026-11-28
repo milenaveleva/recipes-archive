@@ -160,10 +160,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 5
-    band: moderate
-    nrf: 27.9
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 30.1
+    nr: 46.2
+    lim: 16.1
+    penalties:
+      satFat: 7.6
+      freeSugar: 0.1
+      sodium: 8.4
+    coverage: 0.47
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 44
+      - name: "cheddar cheese"
+        pct: 24
+      - name: "plant-based cooking cream"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 136
+    manganese: 125
+    vitK: 66
+    vitC: 64
+    copper: 60
+    phosphorus: 42
+    zinc: 41
+    vitE: 38
+    riboflavin: 32
+    niacin: 32
+    magnesium: 32
+    thiamin: 28
+    calcium: 27
+    pantothenicAcid: 26
+    vitB6: 26
+    folate: 24
+    iron: 19
+    vitA: 18
+    potassium: 11
   processing:
     minimallyProcessedPct: 55.5
     ultraProcessedPct: 20

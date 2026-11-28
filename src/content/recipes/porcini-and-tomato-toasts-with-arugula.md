@@ -168,8 +168,42 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 23.6
-    version: NRF9.3
+    nrf: 26.9
+    nr: 35.9
+    lim: 9
+    penalties:
+      satFat: 4.7
+      freeSugar: 0
+      sodium: 4.3
+    coverage: 0.9
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 50
+      - name: "slices whole-wheat sourdough bread"
+        pct: 26
+      - name: "plant-based cooking cream"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 79
+    vitE: 68
+    selenium: 66
+    vitK: 61
+    riboflavin: 61
+    thiamin: 54
+    niacin: 52
+    vitC: 49
+    folate: 41
+    pantothenicAcid: 32
+    vitB6: 27
+    phosphorus: 25
+    magnesium: 22
+    potassium: 22
+    manganese: 21
+    zinc: 20
+    vitA: 18
+    iron: 15
   processing:
     minimallyProcessedPct: 63.2
     ultraProcessedPct: 10.5

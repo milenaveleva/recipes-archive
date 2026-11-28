@@ -74,7 +74,7 @@ export const FDC_FIELD = {
   305: 'phosphorus_mg', 306: 'potassium_mg', 307: 'sodium_mg', 309: 'zinc_mg', 312: 'copper_mg',
   315: 'manganese_mg', 317: 'selenium_ug', 320: 'vitA_ug', 401: 'vitC_mg', 328: 'vitD_ug', 323: 'vitE_mg',
   430: 'vitK_ug', 404: 'thiamin_mg', 405: 'riboflavin_mg', 406: 'niacin_mg', 415: 'vitB6_mg',
-  417: 'folate_ug', 418: 'vitB12_ug', 410: 'pantothenicAcid_mg', 421: 'choline_mg', 262: 'caffeine_mg',
+  417: 'folate_ug', 435: 'folateDfe_ug', 418: 'vitB12_ug', 410: 'pantothenicAcid_mg', 421: 'choline_mg', 262: 'caffeine_mg',
   221: 'alcohol_g', 629: 'epa_g', 621: 'dha_g',
   // Medium-chain saturated fatty acids (4:0–12:0), read by the inflammation score's
   // chain-length-weighted saturated-fat term, and the three carotenoids it credits.

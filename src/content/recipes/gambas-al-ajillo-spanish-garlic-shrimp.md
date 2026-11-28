@@ -105,10 +105,30 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 22.4
-    version: NRF9.3
+    nrf: 22.5
+    nr: 32.1
+    lim: 9.6
+    penalties:
+      satFat: 5.5
+      freeSugar: 0
+      sodium: 4.1
+    coverage: 0.26
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 68
+      - name: "shrimp"
+        pct: 29
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 57
+    vitK: 32
+    vitE: 28
+    phosphorus: 22
+    zinc: 16
+    magnesium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

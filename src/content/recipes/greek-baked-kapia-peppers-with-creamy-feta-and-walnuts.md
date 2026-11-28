@@ -166,8 +166,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.5
-    version: NRF9.3
+    nrf: 64.2
+    nr: 87.2
+    lim: 23
+    penalties:
+      satFat: 12.8
+      freeSugar: 2.5
+      sodium: 7.7
+    coverage: 1
+    energySources:
+      - name: "feta cheese"
+        pct: 38
+      - name: "walnuts"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 338
+    vitK: 158
+    riboflavin: 104
+    vitB6: 71
+    copper: 63
+    vitA: 59
+    manganese: 57
+    vitB12: 51
+    calcium: 47
+    phosphorus: 44
+    vitE: 42
+    zinc: 42
+    folate: 39
+    selenium: 39
+    pantothenicAcid: 35
+    thiamin: 28
+    niacin: 24
+    magnesium: 23
+    iron: 18
+    potassium: 18
   processing:
     minimallyProcessedPct: 62.3
     ultraProcessedPct: 0

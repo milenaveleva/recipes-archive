@@ -127,8 +127,43 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 88.2
-    version: NRF9.3
+    nrf: 95.1
+    nr: 101.8
+    lim: 6.7
+    penalties:
+      satFat: 3.6
+      freeSugar: 0.4
+      sodium: 2.7
+    coverage: 0.95
+    energySources:
+      - name: "white sea fish fillet"
+        pct: 40
+      - name: "avocado"
+        pct: 35
+      - name: "limes"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 76
+    vitC: 75
+    copper: 52
+    vitB12: 47
+    vitB6: 33
+    vitK: 29
+    pantothenicAcid: 29
+    phosphorus: 28
+    potassium: 27
+    vitE: 26
+    niacin: 25
+    magnesium: 21
+    thiamin: 19
+    riboflavin: 18
+    folate: 18
+    choline: 18
+    vitA: 14
+    manganese: 14
+    zinc: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -146,8 +146,40 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.7
-    version: NRF9.3
+    nrf: 42.5
+    nr: 51.2
+    lim: 8.7
+    penalties:
+      satFat: 2.4
+      freeSugar: 0
+      sodium: 6.3
+    coverage: 0.89
+    energySources:
+      - name: "potatoes"
+        pct: 44
+      - name: "olive oil"
+        pct: 27
+      - name: "quince"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 82
+    vitC: 72
+    copper: 57
+    vitB6: 51
+    potassium: 31
+    manganese: 29
+    iron: 21
+    magnesium: 21
+    vitE: 19
+    thiamin: 19
+    niacin: 18
+    pantothenicAcid: 18
+    phosphorus: 17
+    folate: 15
+    zinc: 11
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 94.9
     ultraProcessedPct: 5.1

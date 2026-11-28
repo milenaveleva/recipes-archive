@@ -213,8 +213,43 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.3
-    version: NRF9.3
+    nrf: 41.6
+    nr: 48.2
+    lim: 6.5
+    penalties:
+      satFat: 1.4
+      freeSugar: 0
+      sodium: 5.1
+    coverage: 1
+    energySources:
+      - name: "brown basmati rice"
+        pct: 53
+      - name: "red lentils"
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 155
+    vitK: 84
+    copper: 78
+    thiamin: 50
+    vitB6: 44
+    niacin: 43
+    vitC: 41
+    vitA: 40
+    magnesium: 36
+    phosphorus: 33
+    zinc: 33
+    iron: 29
+    selenium: 28
+    folate: 27
+    pantothenicAcid: 22
+    riboflavin: 18
+    potassium: 18
+    vitE: 15
+    choline: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

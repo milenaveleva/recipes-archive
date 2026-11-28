@@ -149,10 +149,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 19.8
-    version: NRF9.3
+    nrf: 20.6
+    nr: 34.7
+    lim: 14.1
+    penalties:
+      satFat: 6.8
+      freeSugar: 1
+      sodium: 6.3
+    coverage: 0.99
+    energySources:
+      - name: "bulgur"
+        pct: 46
+      - name: "gorgonzola cheese"
+        pct: 18
+      - name: "walnuts"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 138
+    vitK: 125
+    copper: 78
+    magnesium: 42
+    vitB6: 33
+    phosphorus: 33
+    niacin: 30
+    pantothenicAcid: 29
+    zinc: 29
+    riboflavin: 19
+    vitE: 18
+    thiamin: 18
+    folate: 18
+    calcium: 18
+    iron: 17
+    vitB12: 15
+    potassium: 14
+    selenium: 14
   processing:
     minimallyProcessedPct: 82.2
     ultraProcessedPct: 0

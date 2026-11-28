@@ -134,8 +134,42 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.5
-    version: NRF9.3
+    nrf: 40
+    nr: 48.1
+    lim: 8.1
+    penalties:
+      satFat: 4
+      freeSugar: 0
+      sodium: 4.1
+    coverage: 0.38
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 56
+      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "sun-dried tomatoes"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 131
+    selenium: 122
+    copper: 84
+    vitK: 67
+    niacin: 43
+    magnesium: 36
+    phosphorus: 36
+    zinc: 31
+    thiamin: 28
+    iron: 28
+    pantothenicAcid: 26
+    potassium: 26
+    riboflavin: 24
+    vitB6: 20
+    calcium: 20
+    vitC: 19
+    folate: 17
+    vitE: 16
   processing:
     minimallyProcessedPct: 89.4
     ultraProcessedPct: 0

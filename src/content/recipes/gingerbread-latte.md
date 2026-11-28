@@ -114,8 +114,25 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 15.7
-    version: NRF9.3
+    nrf: 22.5
+    nr: 34.4
+    lim: 11.9
+    penalties:
+      satFat: 1.1
+      freeSugar: 8
+      sodium: 2.8
+    coverage: 0.42
+    energySources:
+      - name: "oat milk"
+        pct: 67
+      - name: "honey"
+        pct: 15
+      - name: "ground cinnamon"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 57
   processing:
     minimallyProcessedPct: 32.8
     ultraProcessedPct: 67.2

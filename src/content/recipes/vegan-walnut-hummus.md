@@ -146,10 +146,38 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 18.9
-    version: NRF9.3
+    nrf: 21.1
+    nr: 27.3
+    lim: 6.2
+    penalties:
+      satFat: 4.6
+      freeSugar: 0.2
+      sodium: 1.4
+    coverage: 0.82
+    energySources:
+      - name: "chickpeas"
+        pct: 28
+      - name: "olive oil"
+        pct: 28
+      - name: "walnuts"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 79
+    copper: 66
+    folate: 44
+    thiamin: 29
+    phosphorus: 17
+    zinc: 16
+    vitE: 14
+    vitB6: 14
+    magnesium: 14
+    iron: 13
+    pantothenicAcid: 12
+    riboflavin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

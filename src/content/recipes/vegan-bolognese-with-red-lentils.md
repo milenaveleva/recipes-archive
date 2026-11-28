@@ -182,8 +182,43 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    version: NRF9.3
+    nrf: 52.9
+    nr: 58.5
+    lim: 5.5
+    penalties:
+      satFat: 1.9
+      freeSugar: 0.9
+      sodium: 2.7
+    coverage: 0.58
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 51
+      - name: "vegan plant-based mince"
+        pct: 13
+      - name: "olive oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 154
+    selenium: 132
+    copper: 101
+    niacin: 52
+    magnesium: 40
+    iron: 39
+    phosphorus: 38
+    zinc: 38
+    vitE: 37
+    vitB6: 35
+    pantothenicAcid: 34
+    vitA: 32
+    thiamin: 31
+    riboflavin: 30
+    vitC: 28
+    vitK: 28
+    potassium: 27
+    folate: 24
+    calcium: 21
   processing:
     minimallyProcessedPct: 73.7
     ultraProcessedPct: 0

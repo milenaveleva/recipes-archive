@@ -154,10 +154,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 9
-    band: excellent
-    nrf: 77
-    version: NRF9.3
+    score: 8
+    band: high
+    nrf: 81.7
+    nr: 100.4
+    lim: 18.7
+    penalties:
+      satFat: 7.5
+      freeSugar: 0
+      sodium: 11.2
+    coverage: 0.59
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 47
+      - name: "mascarpone"
+        pct: 17
+      - name: "red bell peppers"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 286
+    manganese: 155
+    selenium: 136
+    vitB6: 68
+    copper: 65
+    vitA: 53
+    niacin: 50
+    riboflavin: 44
+    thiamin: 41
+    folate: 41
+    vitK: 39
+    iron: 39
+    phosphorus: 39
+    zinc: 38
+    magnesium: 37
+    vitE: 35
+    pantothenicAcid: 35
+    calcium: 31
+    potassium: 18
+    vitB12: 11
   processing:
     minimallyProcessedPct: 64.7
     ultraProcessedPct: 0

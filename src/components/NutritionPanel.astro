@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { round } from '../lib/recipe';
+import { micronutrientLabel, HIGH_SOURCE_PCT } from '../core/micronutrients';
 
 interface Props {
   nutrition: CollectionEntry<'recipes'>['data']['nutrition'];
@@ -22,6 +23,23 @@ const rows: Row[] = p
     ]
   : [];
 const visible = rows.filter((r) => r.value != null);
+
+// Vitamins and minerals one serving supplies at 10 %+ of the Daily Value, highest first.
+const micros = Object.entries(nutrition?.micronutrients ?? {}).map(([key, pct]) => ({ label: micronutrientLabel(key), pct }));
+
+// What drives the nutrient-balance score: the points earned and lost per 100 kcal, and
+// where the dish's energy comes from (a per-calorie score dilutes with energy-dense foods).
+const bal = nutrition?.balance;
+const penaltyParts = bal?.penalties
+  ? [
+      { label: 'saturated fat', v: bal.penalties.satFat },
+      { label: 'free sugars', v: bal.penalties.freeSugar },
+      { label: 'sodium', v: bal.penalties.sodium },
+    ].filter((x) => x.v >= 0.5).sort((a, b) => b.v - a.v)
+  : [];
+const shownParts = penaltyParts.map((x) => ({ ...x, r: Math.round(x.v) })).filter((x) => x.r > 0);
+const shownLim = shownParts.reduce((t, x) => t + x.r, 0);
+const showBalance = bal?.nr != null && bal?.lim != null;
 ---
 
 {
@@ -61,6 +79,41 @@ const visible = rows.filter((r) => r.value != null);
           </div>
         ))}
       </dl>
+      {micros.length > 0 && (
+        <div class="mt-4 border-t border-line pt-3">
+          <h4 class="mb-2 font-ui text-[0.66rem] uppercase tracking-[0.14em] text-ink-faint">
+            Vitamins &amp; minerals · % daily value
+          </h4>
+          <ul class="flex flex-wrap gap-1.5">
+            {micros.map((m) => (
+              <li
+                class:list={[
+                  'rounded-full border px-2.5 py-0.5 font-ui text-xs tabular-nums',
+                  m.pct >= HIGH_SOURCE_PCT ? 'border-spice/40 bg-spice/10 text-ink' : 'border-line text-ink-soft',
+                ]}
+              >
+                {m.label} <span class="text-ink-faint">{m.pct}%</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {showBalance && (
+        <div class="mt-4 border-t border-line pt-3 font-ui text-xs leading-relaxed text-ink-soft">
+          <h4 class="mb-1 text-[0.66rem] uppercase tracking-[0.14em] text-ink-faint">Nutrient balance, per 100 kcal</h4>
+          <p>
+            +{round(bal!.nr, 0)} from nutrients to encourage{shownLim > 0
+              ? `, −${shownLim} for ${shownParts.map((x) => `${x.label} ${x.r}`).join(', ')}`
+              : ', nothing lost to nutrients to limit'}.
+          </p>
+          {bal!.energySources && bal!.energySources.length > 0 && (
+            <p>Most energy from {bal!.energySources.map((e) => `${e.name} (${e.pct}%)`).join(', ')}.</p>
+          )}
+          {bal!.coverage != null && bal!.coverage < 0.8 && (
+            <p class="text-ink-faint">Only {Math.round(bal!.coverage * 100)}% of the dish reports every counted nutrient, so the score may read low.</p>
+          )}
+        </div>
+      )}
     </div>
   )
 }

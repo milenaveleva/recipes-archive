@@ -211,8 +211,40 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 42.6
-    version: NRF9.3
+    nrf: 51.2
+    nr: 85.7
+    lim: 34.5
+    penalties:
+      satFat: 20.7
+      freeSugar: 2.6
+      sodium: 11.1
+    coverage: 0.6
+    energySources:
+      - name: "reduced-fat coconut milk"
+        pct: 41
+      - name: "sweet potatoes"
+        pct: 14
+      - name: "chickpeas"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 72
+    vitC: 67
+    manganese: 55
+    vitA: 53
+    copper: 34
+    vitB6: 20
+    folate: 19
+    iron: 18
+    magnesium: 16
+    vitE: 14
+    pantothenicAcid: 13
+    potassium: 13
+    thiamin: 11
+    riboflavin: 11
+    phosphorus: 11
+    zinc: 10
   processing:
     minimallyProcessedPct: 58.4
     ultraProcessedPct: 0.5

@@ -142,10 +142,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 22.5
-    version: NRF9.3
+    nrf: 23.6
+    nr: 36.7
+    lim: 13.1
+    penalties:
+      satFat: 7.7
+      freeSugar: 0.1
+      sodium: 5.3
+    coverage: 0.26
+    energySources:
+      - name: "whole-wheat tagliatelle"
+        pct: 53
+      - name: "Parmesan"
+        pct: 19
+      - name: "olive oil"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 128
+    manganese: 109
+    copper: 45
+    phosphorus: 42
+    calcium: 38
+    zinc: 33
+    niacin: 29
+    magnesium: 27
+    riboflavin: 22
+    vitK: 20
+    thiamin: 20
+    vitB12: 20
+    pantothenicAcid: 18
+    vitB6: 17
+    iron: 16
+    vitE: 13
+    folate: 13
+    vitC: 12
   processing:
     minimallyProcessedPct: 71.6
     ultraProcessedPct: 0

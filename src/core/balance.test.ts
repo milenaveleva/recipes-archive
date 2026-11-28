@@ -14,32 +14,26 @@ const base = (over: Partial<BalanceInput>): BalanceInput => ({
   potassium_mg: 0,
   magnesium_mg: 0,
   satFat_g: 0,
-  sugar_g: 0,
+  freeSugar_g: 0,
   sodium_mg: 0,
   ...over,
 });
 
-describe('balanceScoreOf (NRF → 1–10 breakpoints [-4,9,18,24,31,41,61,77,100])', () => {
-  it('maps a net-negative balance to 1 and climbs by breakpoint', () => {
+describe('balanceScoreOf (NRF → 1–10 breakpoints [8.6,20.4,26.2,32,39.5,46.6,67.3,86.2,141.4])', () => {
+  it('maps a low balance to 1 and climbs by breakpoint', () => {
     expect(balanceScoreOf(-500)).toBe(1);
-    expect(balanceScoreOf(-4.1)).toBe(1);
-    expect(balanceScoreOf(-4)).toBe(2);
-    expect(balanceScoreOf(8.9)).toBe(2);
-    expect(balanceScoreOf(9)).toBe(3);
-    expect(balanceScoreOf(17.9)).toBe(3);
-    expect(balanceScoreOf(18)).toBe(4);
-    expect(balanceScoreOf(23.9)).toBe(4);
-    expect(balanceScoreOf(24)).toBe(5); // ≈ the median dish → mid-scale
-    expect(balanceScoreOf(30.9)).toBe(5);
-    expect(balanceScoreOf(31)).toBe(6);
-    expect(balanceScoreOf(40.9)).toBe(6);
-    expect(balanceScoreOf(41)).toBe(7);
-    expect(balanceScoreOf(60.9)).toBe(7);
-    expect(balanceScoreOf(61)).toBe(8); // ≈ p90 of dishes
-    expect(balanceScoreOf(76.9)).toBe(8);
-    expect(balanceScoreOf(77)).toBe(9); // ≈ p95
-    expect(balanceScoreOf(99.9)).toBe(9);
-    expect(balanceScoreOf(100)).toBe(10); // ≈ p98
+    expect(balanceScoreOf(8.5)).toBe(1);
+    expect(balanceScoreOf(8.6)).toBe(2);
+    expect(balanceScoreOf(20.3)).toBe(2);
+    expect(balanceScoreOf(20.4)).toBe(3);
+    expect(balanceScoreOf(26.2)).toBe(4);
+    expect(balanceScoreOf(32)).toBe(5); // ≈ the median dish → mid-scale
+    expect(balanceScoreOf(39.5)).toBe(6);
+    expect(balanceScoreOf(46.6)).toBe(7);
+    expect(balanceScoreOf(67.3)).toBe(8); // ≈ p90 of dishes
+    expect(balanceScoreOf(86.2)).toBe(9); // ≈ p95
+    expect(balanceScoreOf(141.3)).toBe(9);
+    expect(balanceScoreOf(141.4)).toBe(10); // ≈ p98
     expect(balanceScoreOf(10_000)).toBe(10); // clamped by the breakpoint count
   });
 
@@ -73,7 +67,7 @@ describe('computeBalance — NRF9.3 per 100 kcal', () => {
         potassium_mg: 558,
         magnesium_mg: 79,
         satFat_g: 0.063,
-        sugar_g: 0.42,
+        freeSugar_g: 0.42,
         sodium_mg: 79,
       }),
     );
@@ -81,14 +75,15 @@ describe('computeBalance — NRF9.3 per 100 kcal', () => {
     expect(r!.nrf).toBeCloseTo(529.9, 0); // qualifying ~550 − LIM ~20
     expect(r!.score).toBe(10);
     expect(r!.band).toBe('excellent');
-    expect(r!.version).toBe('NRF9.3');
+    expect(r!.version).toBe('NRF9.3 (vitamin E, free sugars)');
+    expect(r!.nrf).toBeCloseTo(r!.nr - r!.lim, 0);
   });
 
   it('scores olive oil (energy-dense, sat-fat) poorly', () => {
     const r = computeBalance(
       base({ energyKcalPer100g: 884, vitE_mg: 14.35, satFat_g: 13.8 }),
     );
-    expect(r!.score).toBe(2); // little nutrient density per kcal, sat-fat limit bites
+    expect(r!.score).toBe(1); // little nutrient density per kcal, sat-fat limit bites
     expect(r!.band).toBe('poor');
   });
 
@@ -97,7 +92,7 @@ describe('computeBalance — NRF9.3 per 100 kcal', () => {
     const tenDv = computeBalance(base({ protein_g: 500 })); // 1000% DV — must not exceed the cap
     expect(oneDv!.nrf).toBeCloseTo(100, 5);
     expect(tenDv!.nrf).toBeCloseTo(100, 5); // capped, identical to a single DV
-    expect(oneDv!.score).toBe(10);
+    expect(oneDv!.score).toBe(9);
   });
 
   it('normalises by energy density (per 100 kcal, not per 100 g)', () => {
@@ -108,10 +103,11 @@ describe('computeBalance — NRF9.3 per 100 kcal', () => {
     expect(rich!.nrf).toBeCloseTo(50, 5);
   });
 
-  it('penalises the limited nutrients (sat fat, total sugar, sodium)', () => {
+  it('penalises the limited nutrients (sat fat, free sugars, sodium) and reports each part', () => {
     // 5000 mg sodium per 100 kcal = 217% MRV → net negative → floor score.
     const r = computeBalance(base({ sodium_mg: 5000 }));
     expect(r!.nrf).toBeCloseTo(-217.4, 0);
+    expect(r!.penalties).toEqual({ satFat: 0, freeSugar: 0, sodium: 217.4 });
     expect(r!.score).toBe(1);
     expect(r!.band).toBe('poor');
   });

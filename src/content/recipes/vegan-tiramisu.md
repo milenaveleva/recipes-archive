@@ -197,10 +197,39 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 0.3
-    version: NRF9.3
+    nrf: 5.1
+    nr: 26.9
+    lim: 21.8
+    penalties:
+      satFat: 19.9
+      freeSugar: 1.5
+      sodium: 0.4
+    coverage: 0.4
+    energySources:
+      - name: "vegan mascarpone-style cream"
+        pct: 32
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "almond flour"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 74
+    copper: 69
+    calcium: 27
+    magnesium: 22
+    iron: 18
+    phosphorus: 18
+    zinc: 18
+    selenium: 15
+    riboflavin: 11
+    niacin: 11
+    potassium: 11
+    vitE: 10
+    thiamin: 10
   processing:
     minimallyProcessedPct: 41.4
     ultraProcessedPct: 46.2

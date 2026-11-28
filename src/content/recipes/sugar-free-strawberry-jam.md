@@ -81,10 +81,36 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 107.6
-    version: NRF9.3
+    nrf: 129.1
+    nr: 145
+    lim: 15.9
+    penalties:
+      satFat: 0.2
+      freeSugar: 15.5
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "fresh strawberries"
+        pct: 70
+      - name: "honey"
+        pct: 28
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 235
+    manganese: 86
+    copper: 26
+    folate: 16
+    magnesium: 16
+    potassium: 15
+    vitB6: 14
+    iron: 12
+    niacin: 11
+    pantothenicAcid: 11
+    vitE: 10
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

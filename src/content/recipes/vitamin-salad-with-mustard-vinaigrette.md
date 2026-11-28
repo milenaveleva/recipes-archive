@@ -136,8 +136,38 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.9
-    version: NRF9.3
+    nrf: 62.6
+    nr: 73.4
+    lim: 10.7
+    penalties:
+      satFat: 6.1
+      freeSugar: 0
+      sodium: 4.7
+    coverage: 0.98
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 75
+      - name: "blanched green peas"
+        pct: 8
+      - name: "carrots"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 123
+    vitA: 65
+    vitC: 40
+    vitE: 29
+    manganese: 21
+    folate: 20
+    thiamin: 16
+    copper: 16
+    riboflavin: 13
+    vitB6: 12
+    potassium: 11
+    niacin: 10
+    iron: 10
+    magnesium: 10
   processing:
     minimallyProcessedPct: 99.1
     ultraProcessedPct: 0

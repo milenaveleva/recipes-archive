@@ -97,8 +97,34 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.9
-    version: NRF9.3
+    nrf: 55.3
+    nr: 68.8
+    lim: 13.5
+    penalties:
+      satFat: 4.5
+      freeSugar: 0.4
+      sodium: 8.6
+    coverage: 1
+    energySources:
+      - name: "olive oil"
+        pct: 54
+      - name: "cooked chestnuts"
+        pct: 30
+      - name: "savoy cabbage"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 79
+    vitC: 57
+    copper: 35
+    manganese: 30
+    folate: 26
+    vitB6: 20
+    vitE: 18
+    magnesium: 15
+    potassium: 14
+    thiamin: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

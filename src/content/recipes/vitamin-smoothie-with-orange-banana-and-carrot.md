@@ -93,8 +93,37 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 99.7
-    version: NRF9.3
+    nrf: 119.6
+    nr: 127.8
+    lim: 8.1
+    penalties:
+      satFat: 0.7
+      freeSugar: 6.6
+      sodium: 0.9
+    coverage: 0.59
+    energySources:
+      - name: "banana"
+        pct: 47
+      - name: "organic orange"
+        pct: 36
+      - name: "carrot"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 118
+    manganese: 68
+    vitA: 58
+    vitB6: 39
+    copper: 26
+    pantothenicAcid: 20
+    potassium: 20
+    folate: 19
+    thiamin: 18
+    iron: 16
+    magnesium: 16
+    riboflavin: 15
+    niacin: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

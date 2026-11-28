@@ -169,10 +169,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
-    band: high
-    nrf: 41.3
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 45.2
+    nr: 56.1
+    lim: 10.9
+    penalties:
+      satFat: 5.2
+      freeSugar: 0
+      sodium: 5.7
+    coverage: 0.95
+    energySources:
+      - name: "whole-grain sourdough bread"
+        pct: 28
+      - name: "chickpeas"
+        pct: 23
+      - name: "eggs"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    thiamin: 81
+    selenium: 62
+    manganese: 61
+    vitC: 60
+    riboflavin: 47
+    vitK: 46
+    folate: 45
+    copper: 42
+    vitB6: 34
+    choline: 29
+    phosphorus: 26
+    vitB12: 25
+    vitA: 24
+    pantothenicAcid: 24
+    niacin: 23
+    zinc: 23
+    vitE: 22
+    iron: 22
+    magnesium: 18
+    potassium: 14
+    calcium: 13
   processing:
     minimallyProcessedPct: 59.6
     ultraProcessedPct: 0

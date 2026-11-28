@@ -158,10 +158,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 7
-    band: high
-    nrf: 45
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 46.3
+    nr: 53.5
+    lim: 7.2
+    penalties:
+      satFat: 3.9
+      freeSugar: 0
+      sodium: 3.3
+    coverage: 0.69
+    energySources:
+      - name: "brown rice"
+        pct: 32
+      - name: "tofu"
+        pct: 28
+      - name: "sunflower oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 220
+    copper: 142
+    selenium: 116
+    calcium: 105
+    thiamin: 70
+    phosphorus: 64
+    magnesium: 62
+    zinc: 59
+    vitK: 54
+    iron: 49
+    vitE: 48
+    niacin: 48
+    riboflavin: 46
+    vitB6: 46
+    vitA: 37
+    pantothenicAcid: 34
+    choline: 34
+    folate: 32
+    vitC: 26
+    potassium: 23
+    vitB12: 18
   processing:
     minimallyProcessedPct: 70.8
     ultraProcessedPct: 0

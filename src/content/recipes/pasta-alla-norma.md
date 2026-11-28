@@ -135,8 +135,43 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.9
-    version: NRF9.3
+    nrf: 35.7
+    nr: 47.7
+    lim: 12
+    penalties:
+      satFat: 4.2
+      freeSugar: 0
+      sodium: 7.8
+    coverage: 0.64
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 50
+      - name: "extra virgin olive oil"
+        pct: 21
+      - name: "canned chopped tomatoes"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 138
+    selenium: 121
+    copper: 96
+    niacin: 50
+    vitB6: 39
+    magnesium: 38
+    vitE: 36
+    thiamin: 36
+    pantothenicAcid: 35
+    phosphorus: 32
+    riboflavin: 31
+    zinc: 31
+    vitK: 30
+    iron: 30
+    vitC: 25
+    potassium: 24
+    folate: 23
+    calcium: 15
+    vitB12: 13
   processing:
     minimallyProcessedPct: 78.7
     ultraProcessedPct: 0

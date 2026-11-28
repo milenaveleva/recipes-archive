@@ -154,10 +154,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
-    band: moderate
-    nrf: 27.8
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 29.2
+    nr: 48
+    lim: 18.8
+    penalties:
+      satFat: 9.6
+      freeSugar: 0
+      sodium: 9.1
+    coverage: 0.49
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 30
+      - name: "gorgonzola"
+        pct: 22
+      - name: "walnuts"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 158
+    selenium: 144
+    vitK: 127
+    vitC: 120
+    copper: 98
+    phosphorus: 62
+    zinc: 55
+    pantothenicAcid: 50
+    calcium: 49
+    vitE: 48
+    riboflavin: 47
+    magnesium: 45
+    vitB6: 41
+    niacin: 39
+    folate: 38
+    thiamin: 34
+    vitB12: 26
+    iron: 26
+    vitA: 22
+    potassium: 19
   processing:
     minimallyProcessedPct: 58.9
     ultraProcessedPct: 12.2

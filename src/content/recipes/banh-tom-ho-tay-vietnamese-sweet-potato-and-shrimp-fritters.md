@@ -189,10 +189,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 38.4
-    version: NRF9.3
+    nrf: 39.4
+    nr: 63.2
+    lim: 23.8
+    penalties:
+      satFat: 1.8
+      freeSugar: 3.7
+      sodium: 18.3
+    coverage: 0.55
+    energySources:
+      - name: "sunflower oil"
+        pct: 25
+      - name: "brown rice flour"
+        pct: 22
+      - name: "sweet potato"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 110
+    vitK: 99
+    vitA: 82
+    copper: 72
+    vitE: 42
+    vitB6: 34
+    vitC: 33
+    magnesium: 32
+    phosphorus: 28
+    iron: 23
+    zinc: 22
+    pantothenicAcid: 21
+    potassium: 21
+    niacin: 20
+    thiamin: 19
+    folate: 18
+    riboflavin: 14
+    calcium: 12
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0

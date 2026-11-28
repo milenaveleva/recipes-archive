@@ -154,10 +154,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 5
-    band: moderate
-    nrf: 24.2
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 28.1
+    nr: 38.7
+    lim: 10.6
+    penalties:
+      satFat: 4.5
+      freeSugar: 0.2
+      sodium: 5.9
+    coverage: 0.38
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 50
+      - name: "extra virgin olive oil"
+        pct: 23
+      - name: "shallots"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 124
+    manganese: 124
+    vitK: 63
+    copper: 58
+    vitB6: 35
+    niacin: 34
+    phosphorus: 34
+    zinc: 31
+    magnesium: 30
+    thiamin: 24
+    iron: 24
+    vitE: 23
+    pantothenicAcid: 20
+    calcium: 20
+    riboflavin: 19
+    folate: 17
+    vitC: 16
+    potassium: 14
   processing:
     minimallyProcessedPct: 86.2
     ultraProcessedPct: 0

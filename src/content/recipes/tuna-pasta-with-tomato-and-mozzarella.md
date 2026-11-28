@@ -166,10 +166,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 35.5
-    version: NRF9.3
+    nrf: 38.5
+    nr: 47.9
+    lim: 9.4
+    penalties:
+      satFat: 4.5
+      freeSugar: 0
+      sodium: 4.9
+    coverage: 0.49
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 57
+      - name: "light mozzarella"
+        pct: 13
+      - name: "canned tuna in its own juice"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 203
+    manganese: 115
+    vitB12: 77
+    niacin: 74
+    copper: 61
+    phosphorus: 41
+    zinc: 36
+    vitB6: 34
+    magnesium: 31
+    thiamin: 27
+    riboflavin: 26
+    calcium: 25
+    iron: 24
+    pantothenicAcid: 20
+    vitC: 18
+    folate: 15
+    vitE: 14
+    vitK: 12
+    potassium: 11
+    vitA: 10
   processing:
     minimallyProcessedPct: 67.9
     ultraProcessedPct: 0

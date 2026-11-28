@@ -156,16 +156,29 @@ const nutrition = z.object({
       aromaticAdjustment: z.number().optional(),
     })
     .optional(),
-  /** Nutrient-balance score (NRF9.3 nutrient density, 1–10, higher = healthier). */
+  /** Nutrient-balance score (NRF9.3 nutrient density, 1–10, higher = healthier; src/core/balance.ts). */
   balance: z
     .object({
       score: z.number().int().min(1).max(10),
       band: balanceBand,
-      /** Raw NRF9.3 per-100-kcal value retained for provenance. */
+      /** Raw NRF9.3 per-100-kcal value retained for provenance: `nr` − `lim`. */
       nrf: z.number(),
+      /** Σ capped %DV of the nine encouraged nutrients per 100 kcal. */
+      nr: z.number().optional(),
+      /** Σ %MRV of saturated fat, free sugars and sodium per 100 kcal. */
+      lim: z.number().optional(),
+      penalties: z.object({ satFat: z.number(), freeSugar: z.number(), sodium: z.number() }).optional(),
+      /** Least-reported share of the basis across the nine encouraged nutrients. */
+      coverage: z.number().optional(),
+      /** The ingredients supplying the most energy (whole % of the dish's energy). */
+      energySources: z.array(z.object({ name: z.string(), pct: z.number() })).optional(),
       version: z.string().default('NRF9.3'),
+      /** The recipe distribution the 1–10 breakpoints are anchored to. */
+      anchors: z.string().optional(),
     })
     .optional(),
+  /** Per-serving % of the FDA Daily Value for each vitamin and mineral at 10 % or more (src/core/micronutrients.ts). */
+  micronutrients: z.record(z.string(), z.number()).optional(),
   /** Food-processing score (NOVA, energy-weighted): % of dish energy from minimally
    *  processed foods + culinary ingredients (groups 1+2), higher = healthier, with
    *  the ultra-processed (group 4) share shown alongside. */

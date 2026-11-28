@@ -182,8 +182,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 63.9
-    version: NRF9.3
+    nrf: 67.3
+    nr: 74.9
+    lim: 7.6
+    penalties:
+      satFat: 2.9
+      freeSugar: 0.1
+      sodium: 4.5
+    coverage: 0.54
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 53
+      - name: "peanut butter"
+        pct: 32
+      - name: "broccoli"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 151
+    manganese: 144
+    selenium: 128
+    vitK: 100
+    copper: 69
+    niacin: 68
+    magnesium: 43
+    vitB6: 39
+    vitA: 38
+    phosphorus: 36
+    zinc: 36
+    pantothenicAcid: 32
+    folate: 32
+    thiamin: 31
+    riboflavin: 29
+    vitE: 24
+    iron: 22
+    potassium: 18
   processing:
     minimallyProcessedPct: 67.3
     ultraProcessedPct: 0

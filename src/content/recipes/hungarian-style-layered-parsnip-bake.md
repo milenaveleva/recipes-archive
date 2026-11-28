@@ -182,8 +182,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.5
-    version: NRF9.3
+    nrf: 39.5
+    nr: 56.8
+    lim: 17.2
+    penalties:
+      satFat: 9.7
+      freeSugar: 0
+      sodium: 7.5
+    coverage: 0.82
+    energySources:
+      - name: "grated Trappist cheese"
+        pct: 29
+      - name: "parsnips"
+        pct: 24
+      - name: "potatoes"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 100
+    manganese: 72
+    copper: 60
+    vitC: 58
+    phosphorus: 49
+    vitE: 44
+    pantothenicAcid: 42
+    folate: 42
+    selenium: 42
+    vitB6: 41
+    riboflavin: 40
+    calcium: 39
+    zinc: 39
+    potassium: 34
+    magnesium: 30
+    vitB12: 29
+    thiamin: 25
+    vitA: 24
+    iron: 22
+    choline: 20
+    niacin: 18
   processing:
     minimallyProcessedPct: 65.2
     ultraProcessedPct: 6.3

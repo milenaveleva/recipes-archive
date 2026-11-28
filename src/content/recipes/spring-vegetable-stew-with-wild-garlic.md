@@ -157,10 +157,39 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 34
-    version: NRF9.3
+    nrf: 37.6
+    nr: 52.2
+    lim: 14.6
+    penalties:
+      satFat: 6.2
+      freeSugar: 0
+      sodium: 8.4
+    coverage: 0.78
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 76
+      - name: "green peas"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 116
+    vitC: 49
+    vitE: 30
+    copper: 23
+    manganese: 21
+    folate: 17
+    thiamin: 14
+    riboflavin: 13
+    vitB6: 13
+    magnesium: 13
+    potassium: 12
+    zinc: 12
+    vitA: 11
+    niacin: 11
+    iron: 11
   processing:
     minimallyProcessedPct: 99.6
     ultraProcessedPct: 0

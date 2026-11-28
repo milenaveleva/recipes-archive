@@ -175,8 +175,44 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 17.9
-    version: NRF9.3
+    nrf: 21.2
+    nr: 35.4
+    lim: 14.1
+    penalties:
+      satFat: 5.9
+      freeSugar: 0
+      sodium: 8.2
+    coverage: 0.96
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 32
+      - name: "farro (spelt grains)"
+        pct: 31
+      - name: "walnuts"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 184
+    manganese: 156
+    selenium: 114
+    riboflavin: 81
+    niacin: 75
+    pantothenicAcid: 70
+    phosphorus: 64
+    zinc: 57
+    vitB6: 53
+    vitK: 46
+    magnesium: 46
+    thiamin: 40
+    vitE: 37
+    calcium: 35
+    iron: 34
+    potassium: 31
+    folate: 28
+    vitB12: 22
+    vitA: 10
+    choline: 10
   processing:
     minimallyProcessedPct: 88
     ultraProcessedPct: 0

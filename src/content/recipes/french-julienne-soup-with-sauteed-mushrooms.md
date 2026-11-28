@@ -173,8 +173,41 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.8
-    version: NRF9.3
+    nrf: 34.6
+    nr: 75.6
+    lim: 41
+    penalties:
+      satFat: 4.2
+      freeSugar: 0.3
+      sodium: 36.5
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 47
+      - name: "cremini mushrooms"
+        pct: 19
+      - name: "leek"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitD: 141
+    vitK: 131
+    niacin: 43
+    copper: 40
+    vitA: 36
+    riboflavin: 25
+    thiamin: 19
+    vitC: 18
+    manganese: 15
+    vitB6: 14
+    vitE: 13
+    folate: 13
+    pantothenicAcid: 11
+    iron: 11
+    potassium: 11
+    choline: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 92.3
     ultraProcessedPct: 0

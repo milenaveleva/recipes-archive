@@ -177,10 +177,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 31.4
-    version: NRF9.3
+    nrf: 33.9
+    nr: 47.1
+    lim: 13.2
+    penalties:
+      satFat: 2.4
+      freeSugar: 0.2
+      sodium: 10.7
+    coverage: 0.96
+    energySources:
+      - name: "brown arborio rice"
+        pct: 54
+      - name: "sea bream fillet"
+        pct: 20
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 145
+    vitK: 63
+    selenium: 61
+    vitC: 55
+    niacin: 52
+    vitB6: 52
+    vitB12: 50
+    copper: 48
+    thiamin: 39
+    magnesium: 38
+    pantothenicAcid: 37
+    phosphorus: 33
+    vitE: 23
+    zinc: 23
+    riboflavin: 20
+    iron: 19
+    potassium: 17
+    vitA: 16
+    choline: 14
+    folate: 12
   processing:
     minimallyProcessedPct: 94.8
     ultraProcessedPct: 0

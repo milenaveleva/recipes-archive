@@ -118,8 +118,43 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 82.5
-    version: NRF9.3
+    nrf: 90.1
+    nr: 114.3
+    lim: 24.2
+    penalties:
+      satFat: 9.5
+      freeSugar: 0
+      sodium: 14.7
+    coverage: 1
+    energySources:
+      - name: "Parmesan or Grana Padano cheese"
+        pct: 36
+      - name: "carrots"
+        pct: 25
+      - name: "olive oil"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 164
+    vitK: 126
+    calcium: 36
+    riboflavin: 30
+    vitB12: 28
+    phosphorus: 28
+    selenium: 25
+    vitC: 21
+    vitB6: 20
+    pantothenicAcid: 16
+    potassium: 16
+    zinc: 16
+    vitE: 15
+    copper: 15
+    manganese: 15
+    thiamin: 12
+    niacin: 12
+    folate: 11
+    magnesium: 11
   processing:
     minimallyProcessedPct: 63.7
     ultraProcessedPct: 0

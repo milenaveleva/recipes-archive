@@ -136,8 +136,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.1
-    version: NRF9.3
+    nrf: 49.1
+    nr: 74.4
+    lim: 25.3
+    penalties:
+      satFat: 14.9
+      freeSugar: 0
+      sodium: 10.4
+    coverage: 0.75
+    energySources:
+      - name: "goat cheese"
+        pct: 27
+      - name: "eggs"
+        pct: 20
+      - name: "whole-wheat flour"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 121
+    copper: 51
+    manganese: 43
+    riboflavin: 39
+    selenium: 39
+    vitA: 36
+    vitB6: 28
+    phosphorus: 25
+    choline: 24
+    pantothenicAcid: 23
+    vitE: 21
+    zinc: 17
+    thiamin: 16
+    folate: 16
+    vitB12: 16
+    iron: 16
+    niacin: 13
+    magnesium: 13
   processing:
     minimallyProcessedPct: 64.1
     ultraProcessedPct: 8.6

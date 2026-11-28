@@ -28,11 +28,12 @@ import { computeGlycemics, CARB_EPSILON_G, type Glycemics, type GiCarbSource } f
 import { glBasisForCourse } from './course';
 import { computeNutriScore, type NutriResult, type NutriCategory } from './nutriscore';
 import { computeInflammation, type Inflammation } from './inflammation';
-import type { FiiItem, Prep } from './fii';
+import { freeSugarFraction, type FiiItem, type Prep } from './fii';
 import { aromaticAdjustment } from './aromatics';
 import { computeBalance, type BalanceResult } from './balance';
 import { computeProcessing, promoteNova, type ProcessingItem, type ProcessingResult, type NovaGroup } from './processing';
 import type { NutrientVector } from './types';
+import { addMicronutrients, emptyMicronutrientTotals, micronutrientHighlights } from './micronutrients';
 
 /** Sodium (g) → salt (g) conversion used by Nutri-Score. */
 const SALT_PER_SODIUM = 2.5;
@@ -71,15 +72,34 @@ export interface ScoredIngredient {
   nova?: NovaGroup | null;
   /** The ingredient's original line; its processing markers can raise `nova` (processing.ts). */
   raw?: string | null;
+  /** The ingredient's name ("walnuts"), naming it among the dish's energy sources. */
+  item?: string | null;
 }
+
+/** One ingredient's share of the dish's energy (a balance-score explanation). */
+export interface EnergySource {
+  name: string;
+  /** Whole percent of the dish's energy. */
+  pct: number;
+}
+
+/** The nutrient-balance result plus what explains it. */
+export type BalanceDetail = BalanceResult & {
+  /** Least-reported share of the basis across the nine encouraged nutrients (a missing one counts 0). */
+  coverage: number;
+  /** The ingredients supplying the most energy, largest first (at most three, each ≥ 5 %). */
+  energySources: EnergySource[];
+};
 
 export interface ScoreResult {
   glycemic?: Glycemics & { gi_source: string };
   /** Nutri-Score plus `coverage`: the least-reported share of the profiling basis. */
   nutriScore?: NutriResult & { coverage?: number };
   inflammation?: Inflammation;
-  balance?: BalanceResult;
+  balance?: BalanceDetail;
   processing?: ProcessingResult;
+  /** Per-serving %DV of each vitamin and mineral at or above the good-source threshold (micronutrients.ts). */
+  micronutrients?: Record<string, number>;
 }
 
 /**
@@ -110,7 +130,7 @@ export interface ScoreOptions {
  * array is the single source; `Field` is derived from it so the two can't drift.
  */
 const FIELDS = [
-  'energyKcal', 'sugar', 'satFat', 'fat', 'salt', 'protein', 'fiber',
+  'energyKcal', 'sugar', 'freeSugar', 'satFat', 'fat', 'salt', 'protein', 'fiber',
   'sodium', 'vitA', 'vitC', 'vitE', 'calcium', 'iron', 'potassium', 'magnesium',
 ] as const;
 type Field = (typeof FIELDS)[number];
@@ -155,6 +175,8 @@ export function computeScores(
   const mass = Object.fromEntries(FIELDS.map((f) => [f, 0])) as Record<Field, number>;
   let basisGrams = 0; // mass of foods in the Nutri-Score basis (those with energy)
   let fvlGrams = 0;
+  const micros = emptyMicronutrientTotals();
+  const energyByName = new Map<string, number>(); // dish energy (kcal) per ingredient name
   let addedProtein = 0; // protein not already inside the GI composite → the mixed-meal correction (isAddedProtein)
 
   for (const ing of ingredients) {
@@ -180,6 +202,8 @@ export function computeScores(
     const n = ing.nutrients;
     if (!n) continue;
     const factor = grams / 100;
+    // Vitamins and minerals need no energy basis: every food that reports them counts.
+    addMicronutrients(micros, n, grams);
 
     const avail = availableCarbOf(n);
     if (avail != null) {
@@ -194,7 +218,10 @@ export function computeScores(
     const kcal = energyKcalOf(n);
     if (kcal == null) continue;
     addField(sum, mass, 'energyKcal', kcal, grams, factor);
-    addField(sum, mass, 'sugar', n.sugar_g ?? negligibleZero(n, 'sugar'), grams, factor);
+    const sugar = n.sugar_g ?? negligibleZero(n, 'sugar');
+    addField(sum, mass, 'sugar', sugar, grams, factor);
+    // WHO free sugars (fii.ts classification, after blending/juicing) → NRF's sugar to limit.
+    addField(sum, mass, 'freeSugar', sugar != null ? sugar * freeSugarFraction(ing.fdcId, ing.prep) : undefined, grams, factor);
     addField(sum, mass, 'satFat', n.satFat_g ?? negligibleZero(n, 'satFat'), grams, factor);
     addField(sum, mass, 'fat', n.fat_g, grams, factor); // total fat → SFA/total-fat ratio (fats category)
     addField(sum, mass, 'salt', saltGrams(n.sodium_mg), grams, factor);
@@ -209,6 +236,8 @@ export function computeScores(
     addField(sum, mass, 'iron', n.iron_mg, grams, factor);
     addField(sum, mass, 'potassium', n.potassium_mg, grams, factor);
     addField(sum, mass, 'magnesium', n.magnesium_mg, grams, factor);
+    const name = (ing.item ?? ing.raw ?? '').trim();
+    if (name) energyByName.set(name, (energyByName.get(name) ?? 0) + kcal * factor);
     basisGrams += grams;
     if (ing.fvl) fvlGrams += grams;
   }
@@ -277,10 +306,19 @@ export function computeScores(
       potassium_mg: per100Basis('potassium'),
       magnesium_mg: per100Basis('magnesium'),
       satFat_g: per100Seen('satFat'),
-      sugar_g: per100Seen('sugar'),
+      freeSugar_g: per100Seen('freeSugar'),
       sodium_mg: per100Seen('sodium'),
     });
-    if (balance) result.balance = balance;
+    if (balance) {
+      const encouraged = ['protein', 'fiber', 'vitA', 'vitC', 'vitE', 'calcium', 'iron', 'potassium', 'magnesium'] as const;
+      const dishKcal = sum['energyKcal'];
+      const energySources = [...energyByName]
+        .map(([name, kcal]) => ({ name, pct: dishKcal > 0 ? Math.round((kcal / dishKcal) * 100) : 0 }))
+        .filter((e) => e.pct >= 5)
+        .sort((a, b) => b.pct - a.pct)
+        .slice(0, 3);
+      result.balance = { ...balance, coverage: round(Math.min(...encouraged.map(coverageOf)), 2), energySources };
+    }
   }
 
   // Aromatic adjustment: culinary doses per serving of the listed bioactive aromatics,
@@ -296,6 +334,9 @@ export function computeScores(
 
   const processing = computeProcessing(processingItems);
   if (processing) result.processing = processing;
+
+  const micronutrients = micronutrientHighlights(micros, servings);
+  if (Object.keys(micronutrients).length) result.micronutrients = micronutrients;
 
   return result;
 }

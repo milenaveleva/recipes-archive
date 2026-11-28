@@ -170,10 +170,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 103
-    version: NRF9.3
+    nrf: 113
+    nr: 131.6
+    lim: 18.6
+    penalties:
+      satFat: 3.6
+      freeSugar: 0.1
+      sodium: 14.9
+    coverage: 0.88
+    energySources:
+      - name: "hazelnuts"
+        pct: 19
+      - name: "almonds"
+        pct: 18
+      - name: "cottage cheese"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 177
+    manganese: 66
+    vitA: 63
+    copper: 61
+    vitE: 47
+    vitB6: 36
+    riboflavin: 34
+    magnesium: 26
+    phosphorus: 26
+    thiamin: 25
+    potassium: 23
+    folate: 22
+    vitK: 21
+    pantothenicAcid: 21
+    niacin: 19
+    zinc: 19
+    vitB12: 18
+    iron: 15
+    calcium: 14
+    selenium: 14
   processing:
     minimallyProcessedPct: 83
     ultraProcessedPct: 0

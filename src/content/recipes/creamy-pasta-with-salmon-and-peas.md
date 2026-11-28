@@ -137,8 +137,45 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 30.6
-    version: NRF9.3
+    nrf: 33.2
+    nr: 41.4
+    lim: 8.2
+    penalties:
+      satFat: 6.3
+      freeSugar: 0
+      sodium: 1.8
+    coverage: 0.47
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 32
+      - name: "salmon fillet"
+        pct: 29
+      - name: "plant-based cooking cream"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 175
+    manganese: 131
+    vitB12: 127
+    niacin: 108
+    copper: 79
+    vitB6: 68
+    vitK: 62
+    vitE: 60
+    thiamin: 59
+    phosphorus: 57
+    vitD: 55
+    pantothenicAcid: 51
+    vitC: 46
+    magnesium: 42
+    riboflavin: 41
+    zinc: 41
+    folate: 34
+    iron: 26
+    choline: 24
+    potassium: 21
+    vitA: 20
   processing:
     minimallyProcessedPct: 77
     ultraProcessedPct: 13.1

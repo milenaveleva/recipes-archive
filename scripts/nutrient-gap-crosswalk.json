@@ -27,7 +27,9 @@
   "169306": [{"source":null,"note":"Frozen unprepared sweet potato: no same-state record (CoFID/AFCD/Swiss sweet potatoes are fresh)"}],
   "169336": [{"source":"USDA-SR","code":"169975","name":"Cabbage, raw","match":"exact"}],
   "169383": [{"source":"DK-FRIDA","code":"1721","name":"Pepper, sweet, yellow, raw","match":"exact"}],
+  "169384": [{"source":null,"note":"Sun-dried tomatoes packed in oil, drained: Ciqual 'tomato, dried, in oil' differs (water 60.4 g vs 53.8 g, sodium 1020 mg vs 266 mg) and has no vitamin E; other records are plain dried tomatoes"}],
   "169410": [{"source":null,"note":"Stone-ground raw-kernel tahini: other tahini records differ in kernel treatment (AFCD tahini: 60.7 g fat, 0.2 g water vs 48 g, 3 g; CoFID tahini is calculated)"}],
+  "169699": [{"source":null,"note":"Dry couscous: CoFID and AFCD raw couscous disagree with this record and each other on fat (2.1 g and 0.2 g vs 0.64 g); Ciqual and Swiss couscous have no vitamin E"}],
   "169702": [{"source":"FR-CIQUAL","code":"9330","name":"Millet, whole","match":"exact"}],
   "169705": [{"source":"FR-CIQUAL","code":"9311","name":"Oatmeal flakes","match":"exact"}],
   "169706": [{"source":"FR-CIQUAL","code":"9102","name":"Rice, brown, raw","match":"exact"}],
@@ -104,8 +106,10 @@
   "174263": [{"source":null,"note":"Spanish peanuts: variety-specific; no second analysis (CoFID/AFCD peanuts are variety-unspecified)"}],
   "174284": [{"source":"FR-CIQUAL","code":"20535","name":"Lentil, pink or red, dried","match":"exact"},{"source":"DK-FRIDA","code":"1799","name":"Lentils, red, dried, raw","match":"exact"}],
   "174291": [{"source":null,"note":"Hard nigari tofu: MEXT and Ciqual tofus differ in firmness (water content); AFCD firm tofu (mixed coagulants) differs in fat (8.3 g vs 10.0 g) and water (74.5 g vs 71.1 g); Swiss nigari tofu carries no analytical sugars"}],
+  "175154": [{"source":null,"note":"Wild rainbow trout: SR and other trout records are farmed (fat 6.18 g vs 3.46 g)"}],
   "175167": [{"source":"DK-FRIDA","code":"1658","name":"Salmon, atlantic, aquaculture, raw","match":"exact"}],
   "175178": [{"source":"USDA-SR","code":"171990","name":"Fish, cod, Pacific, cooked, dry heat (may contain additives to retain moisture)","match":"exact"}],
+  "175179": [{"source":null,"note":"Raw shrimp (mixed species): Foundation farm-raised shrimp differs (protein 15.6 g vs 20.1 g, sodium 475 mg vs 119 mg) and has no vitamin E"}],
   "175180": [{"source":"USDA-SR","code":"171971","name":"Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)","match":"exact"}],
   "175189": [{"source":null,"note":"Cranberry (roman/borlotti) beans: no analysis in Ciqual/MEXT/CoFID 2021, AFCD R3 and the Swiss FCDB; other bean varieties differ"}],
   "175206": [{"source":"USDA-SR","code":"175250","name":"Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, solids and liquids, low sodium","match":"exact","exclude":["sodium_mg"]}],
@@ -162,5 +166,6 @@
   "81016025": [{"source":null,"note":"Hon-mirin: MEXT reports no fibre; no second analysis (AFCD mirin is borrowed)"}],
   "81017015": [{"source":null,"note":"Grain vinegar (MEXT): no sugars reported; Ciqual/USDA/CoFID vinegars are other raw materials (CoFID's is a malt/cider/wine mix)"}],
   "81017016": [{"source":null,"note":"Japanese rice vinegar (MEXT): no sugars reported; no second analysis (CoFID's vinegar is a malt/cider/wine mix)"}],
+  "82009870": [{"source":null,"note":"Ciqual wholemeal dried pasta: SR whole-wheat pasta, dry differs (fibre 9.2 g vs 6.1 g, fat 2.93 g vs 2.2 g, niacin 8.69 mg vs 0.87 mg)"}],
   "82018905": [{"source":null,"note":"Ciqual oat drink: other oat drinks are different formulations (fortification, oil, enzyme treatment); AFCD unfortified oat beverage is more concentrated (86.6 g vs 90.5 g water)"}]
 }

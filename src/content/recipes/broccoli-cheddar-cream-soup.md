@@ -154,8 +154,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 43.1
-    version: NRF9.3
+    nrf: 46.6
+    nr: 68.2
+    lim: 21.6
+    penalties:
+      satFat: 12.2
+      freeSugar: 0.1
+      sodium: 9.3
+    coverage: 0.67
+    energySources:
+      - name: "cheddar cheese"
+        pct: 32
+      - name: "plant-based cooking cream"
+        pct: 21
+      - name: "oat milk"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 136
+    vitC: 71
+    manganese: 37
+    vitE: 26
+    copper: 23
+    vitA: 22
+    riboflavin: 21
+    phosphorus: 21
+    selenium: 21
+    calcium: 19
+    folate: 18
+    zinc: 17
+    vitB6: 16
+    thiamin: 15
+    magnesium: 15
+    pantothenicAcid: 13
+    iron: 11
+    potassium: 11
   processing:
     minimallyProcessedPct: 31.7
     ultraProcessedPct: 33.8

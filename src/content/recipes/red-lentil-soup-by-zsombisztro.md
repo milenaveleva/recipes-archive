@@ -170,8 +170,40 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 30.3
-    version: NRF9.3
+    nrf: 34.2
+    nr: 49.3
+    lim: 15.1
+    penalties:
+      satFat: 1.6
+      freeSugar: 0.5
+      sodium: 13.1
+    coverage: 1
+    energySources:
+      - name: "red lentils (rinsed)"
+        pct: 53
+      - name: "potatoes"
+        pct: 17
+      - name: "extra virgin olive oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 67
+    manganese: 50
+    vitB6: 29
+    vitK: 25
+    iron: 25
+    thiamin: 24
+    vitC: 23
+    zinc: 19
+    phosphorus: 18
+    potassium: 18
+    folate: 16
+    riboflavin: 14
+    magnesium: 14
+    niacin: 13
+    vitE: 11
+    pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 91.9
     ultraProcessedPct: 0

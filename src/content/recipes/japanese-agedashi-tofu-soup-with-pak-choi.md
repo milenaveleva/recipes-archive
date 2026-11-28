@@ -143,8 +143,43 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 45.6
-    version: NRF9.3
+    nrf: 46.7
+    nr: 64.8
+    lim: 18.1
+    penalties:
+      satFat: 4.3
+      freeSugar: 0.1
+      sodium: 13.7
+    coverage: 0.78
+    energySources:
+      - name: "tofu"
+        pct: 40
+      - name: "sunflower oil"
+        pct: 28
+      - name: "cornstarch"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 128
+    copper: 120
+    calcium: 119
+    selenium: 69
+    vitK: 68
+    vitE: 65
+    iron: 43
+    thiamin: 42
+    magnesium: 42
+    phosphorus: 40
+    zinc: 37
+    vitC: 36
+    riboflavin: 34
+    vitA: 31
+    folate: 31
+    vitB6: 29
+    potassium: 20
+    niacin: 15
+    pantothenicAcid: 14
   processing:
     minimallyProcessedPct: 54.8
     ultraProcessedPct: 0

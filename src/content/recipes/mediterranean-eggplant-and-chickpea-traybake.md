@@ -157,10 +157,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 6
-    band: moderate
-    nrf: 36.9
-    version: NRF9.3
+    score: 7
+    band: high
+    nrf: 47
+    nr: 61.9
+    lim: 14.9
+    penalties:
+      satFat: 3.6
+      freeSugar: 0
+      sodium: 11.3
+    coverage: 0.94
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 39
+      - name: "chickpeas"
+        pct: 29
+      - name: "chopped tomatoes"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 73
+    vitK: 54
+    copper: 51
+    vitC: 34
+    vitE: 29
+    folate: 26
+    vitB6: 24
+    thiamin: 21
+    potassium: 20
+    iron: 19
+    pantothenicAcid: 18
+    niacin: 17
+    magnesium: 16
+    riboflavin: 13
+    phosphorus: 12
+    zinc: 12
   processing:
     minimallyProcessedPct: 89.5
     ultraProcessedPct: 0

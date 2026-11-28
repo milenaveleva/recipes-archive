@@ -180,10 +180,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
-    band: moderate
-    nrf: 26.9
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 29
+    nr: 49.6
+    lim: 20.6
+    penalties:
+      satFat: 10.9
+      freeSugar: 0
+      sodium: 9.7
+    coverage: 0.82
+    energySources:
+      - name: "Trappista cheese"
+        pct: 32
+      - name: "potatoes"
+        pct: 17
+      - name: "celeriac"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 130
+    phosphorus: 55
+    vitB6: 51
+    copper: 44
+    riboflavin: 40
+    calcium: 40
+    selenium: 39
+    manganese: 38
+    zinc: 34
+    pantothenicAcid: 33
+    potassium: 31
+    vitB12: 30
+    vitE: 29
+    vitC: 27
+    choline: 26
+    magnesium: 26
+    vitA: 25
+    iron: 24
+    thiamin: 20
+    folate: 18
+    niacin: 17
   processing:
     minimallyProcessedPct: 61.4
     ultraProcessedPct: 6.9

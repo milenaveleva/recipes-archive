@@ -124,8 +124,40 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 19.6
-    version: NRF9.3
+    nrf: 26.7
+    nr: 38.2
+    lim: 11.4
+    penalties:
+      satFat: 3.6
+      freeSugar: 0.1
+      sodium: 7.7
+    coverage: 0.95
+    energySources:
+      - name: "chickpeas"
+        pct: 39
+      - name: "olive oil"
+        pct: 30
+      - name: "beetroot"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 103
+    folate: 97
+    copper: 62
+    thiamin: 31
+    vitB6: 22
+    pantothenicAcid: 19
+    phosphorus: 19
+    zinc: 19
+    iron: 18
+    magnesium: 18
+    potassium: 17
+    vitE: 16
+    vitC: 15
+    riboflavin: 15
+    niacin: 11
+    vitK: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

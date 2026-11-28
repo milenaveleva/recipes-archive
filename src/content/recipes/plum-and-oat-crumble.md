@@ -151,8 +151,30 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 21.1
-    version: NRF9.3
+    nrf: 31.9
+    nr: 46.5
+    lim: 14.7
+    penalties:
+      satFat: 2.4
+      freeSugar: 1.5
+      sodium: 10.8
+    coverage: 0.98
+    energySources:
+      - name: "rolled oats"
+        pct: 24
+      - name: "plums"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 67
+    copper: 31
+    magnesium: 14
+    thiamin: 12
+    vitE: 11
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

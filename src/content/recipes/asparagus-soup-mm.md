@@ -128,8 +128,44 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 171.5
-    version: NRF9.3
+    nrf: 189.6
+    nr: 191.2
+    lim: 1.6
+    penalties:
+      satFat: 0.9
+      freeSugar: 0.3
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "asparagus"
+        pct: 67
+      - name: "chopped onions"
+        pct: 24
+      - name: "garlic cloves"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 154
+    copper: 100
+    iron: 58
+    thiamin: 51
+    riboflavin: 50
+    folate: 47
+    manganese: 39
+    vitE: 36
+    vitC: 34
+    vitB6: 31
+    niacin: 27
+    zinc: 24
+    potassium: 21
+    pantothenicAcid: 20
+    phosphorus: 20
+    selenium: 20
+    vitA: 18
+    magnesium: 17
+    choline: 15
+    calcium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -127,10 +127,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
-    band: moderate
-    nrf: 26.1
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 29.2
+    nr: 44.3
+    lim: 15
+    penalties:
+      satFat: 4.6
+      freeSugar: 0.1
+      sodium: 10.3
+    coverage: 0.84
+    energySources:
+      - name: "olive oil"
+        pct: 32
+      - name: "chickpeas"
+        pct: 32
+      - name: "tahini"
+        pct: 29
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 98
+    copper: 85
+    folate: 66
+    vitA: 52
+    thiamin: 45
+    phosphorus: 26
+    vitE: 24
+    iron: 24
+    zinc: 23
+    pantothenicAcid: 22
+    vitK: 20
+    riboflavin: 19
+    vitB6: 19
+    magnesium: 18
+    niacin: 15
+    calcium: 13
+    potassium: 12
+    vitC: 10
   processing:
     minimallyProcessedPct: 95.8
     ultraProcessedPct: 0

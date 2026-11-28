@@ -150,8 +150,42 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    version: NRF9.3
+    nrf: 42.6
+    nr: 49.1
+    lim: 6.6
+    penalties:
+      satFat: 1.7
+      freeSugar: 0.1
+      sodium: 4.7
+    coverage: 0.45
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 63
+      - name: "sunflower oil"
+        pct: 18
+      - name: "canned tuna in its own juice"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 187
+    manganese: 120
+    niacin: 71
+    copper: 60
+    vitB12: 55
+    vitK: 39
+    vitE: 35
+    vitB6: 31
+    vitC: 30
+    magnesium: 29
+    phosphorus: 29
+    zinc: 29
+    thiamin: 24
+    iron: 24
+    pantothenicAcid: 19
+    riboflavin: 18
+    folate: 15
+    potassium: 10
   processing:
     minimallyProcessedPct: 87.6
     ultraProcessedPct: 0

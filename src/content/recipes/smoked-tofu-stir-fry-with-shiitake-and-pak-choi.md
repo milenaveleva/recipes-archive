@@ -162,8 +162,43 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.5
-    version: NRF9.3
+    nrf: 77.5
+    nr: 89.4
+    lim: 11.8
+    penalties:
+      satFat: 4.2
+      freeSugar: 1.2
+      sodium: 6.4
+    coverage: 0.67
+    energySources:
+      - name: "smoked tofu"
+        pct: 45
+      - name: "sunflower oil"
+        pct: 13
+      - name: "sesame oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 117
+    copper: 112
+    vitK: 97
+    calcium: 97
+    vitC: 70
+    selenium: 65
+    vitB6: 49
+    phosphorus: 43
+    riboflavin: 41
+    magnesium: 41
+    folate: 40
+    zinc: 40
+    iron: 39
+    pantothenicAcid: 36
+    vitA: 35
+    niacin: 34
+    thiamin: 32
+    potassium: 26
+    vitE: 22
   processing:
     minimallyProcessedPct: 53.2
     ultraProcessedPct: 0

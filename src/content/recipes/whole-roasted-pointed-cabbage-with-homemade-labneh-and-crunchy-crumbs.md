@@ -141,8 +141,43 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 30.1
-    version: NRF9.3
+    nrf: 35.1
+    nr: 50.8
+    lim: 15.8
+    penalties:
+      satFat: 5.4
+      freeSugar: 0.1
+      sodium: 10.4
+    coverage: 0.82
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 59
+      - name: "heads pointed cabbage"
+        pct: 13
+      - name: "Greek yogurt"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 232
+    vitC: 88
+    manganese: 48
+    vitE: 42
+    riboflavin: 36
+    folate: 35
+    copper: 31
+    vitB12: 29
+    vitB6: 27
+    phosphorus: 27
+    selenium: 23
+    pantothenicAcid: 22
+    magnesium: 22
+    calcium: 20
+    potassium: 19
+    thiamin: 18
+    zinc: 17
+    iron: 16
+    choline: 11
   processing:
     minimallyProcessedPct: 84
     ultraProcessedPct: 9.2

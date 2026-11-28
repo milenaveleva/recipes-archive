@@ -163,8 +163,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 66.6
-    version: NRF9.3
+    nrf: 72
+    nr: 75.2
+    lim: 3.2
+    penalties:
+      satFat: 2.4
+      freeSugar: 0
+      sodium: 0.8
+    coverage: 0.56
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 54
+      - name: "olive oil"
+        pct: 17
+      - name: "plant-based cooking cream"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 133
+    vitC: 122
+    selenium: 115
+    copper: 67
+    vitA: 63
+    vitK: 46
+    vitB6: 44
+    niacin: 42
+    vitE: 41
+    magnesium: 34
+    thiamin: 31
+    zinc: 30
+    phosphorus: 29
+    folate: 28
+    pantothenicAcid: 26
+    riboflavin: 24
+    iron: 23
+    potassium: 21
   processing:
     minimallyProcessedPct: 88.9
     ultraProcessedPct: 11.1

@@ -118,8 +118,32 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.7
-    version: NRF9.3
+    nrf: 63.9
+    nr: 74.4
+    lim: 10.6
+    penalties:
+      satFat: 4.9
+      freeSugar: 0.4
+      sodium: 5.3
+    coverage: 0.52
+    energySources:
+      - name: "cocktail shrimp"
+        pct: 56
+      - name: "Greek yogurt"
+        pct: 36
+      - name: "cherry tomatoes"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 43
+    phosphorus: 22
+    vitB12: 16
+    vitC: 15
+    zinc: 14
+    riboflavin: 13
+    vitK: 10
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

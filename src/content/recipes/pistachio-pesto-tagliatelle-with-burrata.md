@@ -135,10 +135,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 3
-    band: low
-    nrf: 14.3
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 15.4
+    nr: 32.2
+    lim: 16.8
+    penalties:
+      satFat: 9.7
+      freeSugar: 0
+      sodium: 7.1
+    coverage: 0.45
+    energySources:
+      - name: "whole-wheat tagliatelle"
+        pct: 28
+      - name: "shelled"
+        pct: 22
+      - name: "burrata cheese"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 151
+    manganese: 138
+    copper: 106
+    vitB12: 83
+    phosphorus: 65
+    vitK: 59
+    zinc: 56
+    calcium: 55
+    vitB6: 54
+    thiamin: 46
+    magnesium: 40
+    riboflavin: 37
+    vitE: 34
+    niacin: 33
+    iron: 27
+    vitA: 24
+    pantothenicAcid: 22
+    folate: 17
+    potassium: 14
   processing:
     minimallyProcessedPct: 69.9
     ultraProcessedPct: 0

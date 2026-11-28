@@ -93,10 +93,33 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.6
-    version: NRF9.3
+    score: 7
+    band: high
+    nrf: 63.7
+    nr: 76.7
+    lim: 13
+    penalties:
+      satFat: 1.2
+      freeSugar: 6.8
+      sodium: 5
+    coverage: 0.99
+    energySources:
+      - name: "ripe banana"
+        pct: 38
+      - name: "mango"
+        pct: 36
+      - name: "almond drink"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 41
+    copper: 22
+    vitB6: 20
+    manganese: 16
+    folate: 14
+    vitE: 13
+    magnesium: 10
   processing:
     minimallyProcessedPct: 76.4
     ultraProcessedPct: 23.6

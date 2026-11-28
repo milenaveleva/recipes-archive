@@ -172,10 +172,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 34.3
-    version: NRF9.3
+    nrf: 36.2
+    nr: 52
+    lim: 15.7
+    penalties:
+      satFat: 1.8
+      freeSugar: 0
+      sodium: 13.9
+    coverage: 0.35
+    energySources:
+      - name: "whole-wheat thin noodles"
+        pct: 45
+      - name: "shrimp"
+        pct: 20
+      - name: "sunflower oil"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 152
+    selenium: 145
+    manganese: 132
+    vitK: 71
+    phosphorus: 55
+    niacin: 52
+    zinc: 47
+    magnesium: 45
+    vitE: 44
+    riboflavin: 44
+    pantothenicAcid: 38
+    vitA: 29
+    thiamin: 26
+    vitB6: 26
+    iron: 24
+    potassium: 24
+    folate: 21
+    calcium: 14
+    vitC: 11
   processing:
     minimallyProcessedPct: 96.6
     ultraProcessedPct: 1.5

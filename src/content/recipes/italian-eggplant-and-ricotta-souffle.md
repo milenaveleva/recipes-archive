@@ -171,8 +171,44 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 17.5
-    version: NRF9.3
+    nrf: 20.4
+    nr: 43.2
+    lim: 22.8
+    penalties:
+      satFat: 12.5
+      freeSugar: 0.2
+      sodium: 10.1
+    coverage: 0.92
+    energySources:
+      - name: "ricotta cheese"
+        pct: 22
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "parmesan cheese"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 45
+    riboflavin: 38
+    calcium: 34
+    vitB12: 31
+    phosphorus: 31
+    vitK: 30
+    manganese: 29
+    copper: 27
+    vitE: 26
+    pantothenicAcid: 25
+    vitA: 23
+    choline: 23
+    zinc: 18
+    vitB6: 15
+    magnesium: 15
+    folate: 14
+    potassium: 13
+    thiamin: 11
+    niacin: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 44.4
     ultraProcessedPct: 14.3

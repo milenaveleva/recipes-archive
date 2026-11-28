@@ -143,8 +143,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    version: NRF9.3
+    nrf: 51.5
+    nr: 67.1
+    lim: 15.6
+    penalties:
+      satFat: 7.6
+      freeSugar: 0
+      sodium: 8.1
+    coverage: 0.57
+    energySources:
+      - name: "whole-wheat fusilli"
+        pct: 37
+      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "ricotta cheese"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 205
+    manganese: 184
+    selenium: 131
+    copper: 79
+    vitK: 58
+    riboflavin: 52
+    phosphorus: 50
+    vitB6: 47
+    vitA: 44
+    zinc: 44
+    vitE: 43
+    niacin: 43
+    magnesium: 42
+    vitB12: 38
+    calcium: 36
+    pantothenicAcid: 32
+    thiamin: 31
+    folate: 28
+    iron: 24
+    potassium: 16
   processing:
     minimallyProcessedPct: 74
     ultraProcessedPct: 0

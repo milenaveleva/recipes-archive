@@ -155,8 +155,42 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 15
-    version: NRF9.3
+    nrf: 22.3
+    nr: 33.5
+    lim: 11.2
+    penalties:
+      satFat: 7.2
+      freeSugar: 2.2
+      sodium: 1.8
+    coverage: 0.98
+    energySources:
+      - name: "millet"
+        pct: 33
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "goat cheese"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 154
+    manganese: 86
+    vitE: 55
+    vitK: 55
+    riboflavin: 51
+    magnesium: 45
+    vitB6: 43
+    phosphorus: 41
+    thiamin: 32
+    niacin: 32
+    iron: 29
+    folate: 28
+    zinc: 26
+    vitA: 25
+    pantothenicAcid: 25
+    calcium: 17
+    vitC: 14
+    potassium: 14
   processing:
     minimallyProcessedPct: 82.5
     ultraProcessedPct: 0

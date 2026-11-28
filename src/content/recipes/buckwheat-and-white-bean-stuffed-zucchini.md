@@ -131,8 +131,43 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.4
-    version: NRF9.3
+    nrf: 57
+    nr: 63.2
+    lim: 6.2
+    penalties:
+      satFat: 1.6
+      freeSugar: 0
+      sodium: 4.6
+    coverage: 0.85
+    energySources:
+      - name: "buckwheat groats"
+        pct: 48
+      - name: "white beans"
+        pct: 23
+      - name: "olive oil"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 134
+    manganese: 128
+    magnesium: 76
+    vitB6: 55
+    vitC: 54
+    vitK: 47
+    riboflavin: 46
+    folate: 45
+    potassium: 44
+    iron: 43
+    phosphorus: 43
+    niacin: 42
+    thiamin: 41
+    pantothenicAcid: 41
+    zinc: 41
+    selenium: 25
+    choline: 20
+    calcium: 16
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

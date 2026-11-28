@@ -154,10 +154,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 5
-    band: moderate
-    nrf: 25.9
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 27.9
+    nr: 34.4
+    lim: 6.5
+    penalties:
+      satFat: 4.2
+      freeSugar: 0
+      sodium: 2.3
+    coverage: 0.37
+    energySources:
+      - name: "whole-wheat orzo pasta"
+        pct: 56
+      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "Parmesan cheese"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 138
+    selenium: 122
+    vitD: 106
+    copper: 83
+    vitK: 62
+    niacin: 59
+    zinc: 36
+    phosphorus: 34
+    magnesium: 30
+    thiamin: 29
+    riboflavin: 29
+    vitE: 20
+    pantothenicAcid: 20
+    vitB6: 20
+    iron: 18
+    folate: 17
+    calcium: 15
   processing:
     minimallyProcessedPct: 89.6
     ultraProcessedPct: 0

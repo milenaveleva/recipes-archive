@@ -164,10 +164,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 33.4
-    version: NRF9.3
+    nrf: 36
+    nr: 47.6
+    lim: 11.6
+    penalties:
+      satFat: 4.2
+      freeSugar: 0.1
+      sodium: 7.3
+    coverage: 0.94
+    energySources:
+      - name: "sea bass fillets"
+        pct: 28
+      - name: "olive oil"
+        pct: 23
+      - name: "new potatoes"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 104
+    selenium: 102
+    vitB6: 55
+    vitC: 38
+    vitD: 38
+    vitE: 36
+    copper: 35
+    phosphorus: 34
+    niacin: 29
+    pantothenicAcid: 28
+    magnesium: 27
+    potassium: 27
+    thiamin: 25
+    choline: 23
+    manganese: 22
+    riboflavin: 21
+    vitB12: 17
+    vitA: 15
+    iron: 14
+    zinc: 13
+    folate: 12
   processing:
     minimallyProcessedPct: 99.5
     ultraProcessedPct: 0

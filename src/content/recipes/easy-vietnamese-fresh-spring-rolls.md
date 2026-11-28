@@ -93,8 +93,27 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.1
-    version: NRF9.3
+    nrf: 56.3
+    nr: 64.8
+    lim: 8.5
+    penalties:
+      satFat: 5.9
+      freeSugar: 0
+      sodium: 2.6
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 37
+      - name: "rice paper sheets"
+        pct: 31
+      - name: "ripe avocado"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 17
+    vitK: 13
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

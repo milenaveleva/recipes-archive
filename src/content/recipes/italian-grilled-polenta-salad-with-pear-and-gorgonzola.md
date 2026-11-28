@@ -154,8 +154,42 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 5.3
-    version: NRF9.3
+    nrf: 9.2
+    nr: 22.9
+    lim: 13.7
+    penalties:
+      satFat: 6.8
+      freeSugar: 0.5
+      sodium: 6.3
+    coverage: 0.98
+    energySources:
+      - name: "cornmeal or polenta"
+        pct: 37
+      - name: "extra virgin olive oil"
+        pct: 19
+      - name: "gorgonzola or other blue cheese"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 45
+    vitK: 35
+    manganese: 34
+    vitB6: 25
+    selenium: 21
+    pantothenicAcid: 20
+    phosphorus: 20
+    riboflavin: 19
+    calcium: 18
+    zinc: 18
+    magnesium: 17
+    vitE: 16
+    folate: 16
+    thiamin: 15
+    vitB12: 15
+    vitA: 12
+    iron: 11
+    potassium: 10
   processing:
     minimallyProcessedPct: 81.8
     ultraProcessedPct: 0

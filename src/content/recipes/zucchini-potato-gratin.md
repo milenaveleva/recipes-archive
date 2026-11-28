@@ -137,8 +137,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    version: NRF9.3
+    nrf: 42.5
+    nr: 56.1
+    lim: 13.6
+    penalties:
+      satFat: 10.3
+      freeSugar: 0
+      sodium: 3.4
+    coverage: 0.64
+    energySources:
+      - name: "mozzarella cheese"
+        pct: 29
+      - name: "potatoes"
+        pct: 21
+      - name: "olive oil"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 41
+    copper: 29
+    phosphorus: 26
+    vitB12: 25
+    selenium: 25
+    vitB6: 23
+    zinc: 22
+    potassium: 21
+    riboflavin: 20
+    pantothenicAcid: 19
+    manganese: 19
+    vitE: 17
+    calcium: 16
+    magnesium: 16
+    choline: 15
+    vitA: 14
+    folate: 12
+    iron: 12
+    thiamin: 11
+    niacin: 11
   processing:
     minimallyProcessedPct: 59
     ultraProcessedPct: 11.9

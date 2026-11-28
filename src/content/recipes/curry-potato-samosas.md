@@ -168,8 +168,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.8
-    version: NRF9.3
+    nrf: 32
+    nr: 41.1
+    lim: 9.1
+    penalties:
+      satFat: 0.4
+      freeSugar: 2.2
+      sodium: 6.5
+    coverage: 0.88
+    energySources:
+      - name: "potato starch"
+        pct: 43
+      - name: "potatoes"
+        pct: 39
+      - name: "finely chopped potato"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 14
+    vitB6: 13
+    copper: 11
   processing:
     minimallyProcessedPct: 55.6
     ultraProcessedPct: 0

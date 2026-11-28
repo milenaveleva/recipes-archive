@@ -159,10 +159,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 3
-    band: low
-    nrf: 11.2
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 15.6
+    nr: 34
+    lim: 18.4
+    penalties:
+      satFat: 9.2
+      freeSugar: 0
+      sodium: 9.2
+    coverage: 0.97
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 36
+      - name: "vegetable oil"
+        pct: 15
+      - name: "fresh goat cheese"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 78
+    copper: 71
+    vitE: 46
+    vitD: 44
+    vitK: 39
+    manganese: 38
+    selenium: 35
+    pantothenicAcid: 33
+    riboflavin: 29
+    vitB6: 29
+    niacin: 28
+    phosphorus: 24
+    potassium: 21
+    folate: 17
+    magnesium: 17
+    thiamin: 14
+    choline: 14
+    iron: 14
+    vitA: 13
+    zinc: 12
+    calcium: 11
   processing:
     minimallyProcessedPct: 73.7
     ultraProcessedPct: 3.7

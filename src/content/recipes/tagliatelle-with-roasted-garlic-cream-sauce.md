@@ -152,10 +152,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 23.1
-    version: NRF9.3
+    nrf: 24.7
+    nr: 31.5
+    lim: 6.7
+    penalties:
+      satFat: 3.9
+      freeSugar: 0
+      sodium: 2.8
+    coverage: 0.2
+    energySources:
+      - name: "whole-wheat tagliatelle"
+        pct: 51
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "plant-based cooking cream"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 129
+    selenium: 124
+    vitK: 62
+    copper: 56
+    vitB6: 31
+    niacin: 30
+    vitE: 29
+    phosphorus: 29
+    zinc: 29
+    magnesium: 26
+    thiamin: 24
+    pantothenicAcid: 18
+    iron: 18
+    riboflavin: 15
+    vitC: 14
+    folate: 14
+    calcium: 12
   processing:
     minimallyProcessedPct: 82
     ultraProcessedPct: 12.3

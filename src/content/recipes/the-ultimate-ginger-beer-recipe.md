@@ -103,7 +103,22 @@ nutrition:
     score: 1
     band: poor
     nrf: -30.5
-    version: NRF9.3
+    nr: 14.1
+    lim: 44.6
+    penalties:
+      satFat: 0.3
+      freeSugar: 43.7
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 79
+      - name: "ginger"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 30
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

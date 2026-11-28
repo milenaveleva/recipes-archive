@@ -170,10 +170,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 64.6
-    version: NRF9.3
+    nrf: 67
+    nr: 86.5
+    lim: 19.6
+    penalties:
+      satFat: 3.2
+      freeSugar: 0.2
+      sodium: 16.2
+    coverage: 0.97
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 37
+      - name: "new potatoes"
+        pct: 29
+      - name: "fresh tuna steak"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 265
+    selenium: 250
+    niacin: 199
+    vitK: 163
+    vitB6: 145
+    vitB12: 117
+    phosphorus: 49
+    copper: 49
+    vitE: 45
+    potassium: 44
+    manganese: 36
+    thiamin: 35
+    riboflavin: 35
+    magnesium: 33
+    vitA: 32
+    iron: 31
+    pantothenicAcid: 28
+    folate: 27
+    choline: 25
+    zinc: 17
+    vitD: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

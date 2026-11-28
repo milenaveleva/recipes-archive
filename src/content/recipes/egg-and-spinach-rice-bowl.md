@@ -132,10 +132,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 5
-    band: moderate
-    nrf: 30.2
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 31.8
+    nr: 41.9
+    lim: 10.1
+    penalties:
+      satFat: 3.1
+      freeSugar: 0
+      sodium: 7
+    coverage: 0.91
+    energySources:
+      - name: "long-grain brown rice"
+        pct: 58
+      - name: "rapeseed oil"
+        pct: 18
+      - name: "egg"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 147
+    manganese: 118
+    selenium: 60
+    copper: 40
+    niacin: 39
+    thiamin: 37
+    vitC: 36
+    magnesium: 36
+    riboflavin: 35
+    pantothenicAcid: 35
+    vitB6: 33
+    phosphorus: 33
+    vitE: 32
+    choline: 32
+    folate: 26
+    zinc: 26
+    vitA: 19
+    vitB12: 18
+    iron: 15
+    potassium: 15
   processing:
     minimallyProcessedPct: 98.3
     ultraProcessedPct: 0

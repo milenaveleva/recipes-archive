@@ -120,8 +120,39 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.7
-    version: NRF9.3
+    nrf: 14
+    nr: 36.4
+    lim: 22.5
+    penalties:
+      satFat: 13
+      freeSugar: 2.2
+      sodium: 7.2
+    coverage: 0.98
+    energySources:
+      - name: "olive oil"
+        pct: 43
+      - name: "feta cheese"
+        pct: 38
+      - name: "watermelon"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    riboflavin: 30
+    vitK: 29
+    vitB12: 28
+    calcium: 18
+    vitC: 16
+    pantothenicAcid: 16
+    vitB6: 16
+    copper: 16
+    vitE: 14
+    zinc: 14
+    phosphorus: 13
+    vitA: 12
+    selenium: 12
+    thiamin: 10
+    manganese: 10
   processing:
     minimallyProcessedPct: 62
     ultraProcessedPct: 0

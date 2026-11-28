@@ -107,8 +107,30 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -11.7
-    version: NRF9.3
+    nrf: 0.5
+    nr: 28.1
+    lim: 27.6
+    penalties:
+      satFat: 7
+      freeSugar: 19.1
+      sodium: 1.5
+    coverage: 0.84
+    energySources:
+      - name: "honey"
+        pct: 35
+      - name: "plain yogurt"
+        pct: 33
+      - name: "frozen mixed berries"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    riboflavin: 14
+    vitB12: 12
+    calcium: 11
+    vitK: 10
+    pantothenicAcid: 10
+    manganese: 10
   processing:
     minimallyProcessedPct: 90.9
     ultraProcessedPct: 9.1

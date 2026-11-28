@@ -158,8 +158,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.8
-    version: NRF9.3
+    nrf: 39.6
+    nr: 59.6
+    lim: 20
+    penalties:
+      satFat: 8.3
+      freeSugar: 0.7
+      sodium: 10.9
+    coverage: 0.98
+    energySources:
+      - name: "vegetable oil"
+        pct: 28
+      - name: "eggs"
+        pct: 18
+      - name: "whole-wheat panko breadcrumbs"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 213
+    selenium: 73
+    copper: 60
+    riboflavin: 55
+    manganese: 48
+    vitC: 39
+    folate: 39
+    phosphorus: 36
+    choline: 34
+    pantothenicAcid: 32
+    vitE: 31
+    zinc: 31
+    vitA: 27
+    vitB12: 27
+    thiamin: 26
+    niacin: 26
+    vitB6: 26
+    calcium: 25
+    potassium: 20
+    iron: 19
+    magnesium: 19
   processing:
     minimallyProcessedPct: 66.3
     ultraProcessedPct: 18.9

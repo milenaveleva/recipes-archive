@@ -139,10 +139,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 7
-    band: high
-    nrf: 41.5
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 46.2
+    nr: 55.4
+    lim: 9.2
+    penalties:
+      satFat: 5.3
+      freeSugar: 0.1
+      sodium: 3.7
+    coverage: 0.54
+    energySources:
+      - name: "whole-wheat orzo pasta"
+        pct: 37
+      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "pine nuts"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 230
+    manganese: 201
+    selenium: 153
+    copper: 124
+    magnesium: 61
+    vitC: 58
+    phosphorus: 56
+    riboflavin: 55
+    niacin: 54
+    zinc: 51
+    folate: 46
+    thiamin: 45
+    pantothenicAcid: 44
+    iron: 43
+    vitE: 41
+    vitA: 40
+    potassium: 39
+    choline: 32
+    vitB6: 31
+    calcium: 29
+    vitB12: 26
   processing:
     minimallyProcessedPct: 89.2
     ultraProcessedPct: 0

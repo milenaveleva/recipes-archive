@@ -168,10 +168,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 3
-    band: low
-    nrf: 15.8
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 19.1
+    nr: 38
+    lim: 18.9
+    penalties:
+      satFat: 3.2
+      freeSugar: 0.1
+      sodium: 15.6
+    coverage: 0.93
+    energySources:
+      - name: "whole-wheat baguette"
+        pct: 34
+      - name: "extra virgin olive oil"
+        pct: 29
+      - name: "plant-based cooking cream"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 113
+    copper: 97
+    selenium: 91
+    riboflavin: 65
+    niacin: 48
+    thiamin: 45
+    pantothenicAcid: 35
+    folate: 32
+    vitE: 31
+    vitB6: 31
+    phosphorus: 31
+    zinc: 25
+    potassium: 23
+    manganese: 22
+    magnesium: 19
+    vitC: 17
+    iron: 15
   processing:
     minimallyProcessedPct: 50
     ultraProcessedPct: 13.2

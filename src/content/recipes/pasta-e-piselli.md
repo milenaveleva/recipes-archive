@@ -134,10 +134,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 35
-    version: NRF9.3
+    nrf: 38.9
+    nr: 47.1
+    lim: 8.2
+    penalties:
+      satFat: 5.2
+      freeSugar: 0
+      sodium: 3
+    coverage: 0.48
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 44
+      - name: "frozen green peas"
+        pct: 19
+      - name: "extra virgin olive oil"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 136
+    selenium: 125
+    copper: 75
+    vitC: 57
+    vitK: 54
+    thiamin: 49
+    niacin: 47
+    phosphorus: 47
+    zinc: 45
+    magnesium: 36
+    vitB6: 33
+    riboflavin: 32
+    folate: 29
+    iron: 28
+    calcium: 27
+    vitE: 18
+    pantothenicAcid: 18
+    vitB12: 12
+    potassium: 12
+    vitA: 10
   processing:
     minimallyProcessedPct: 84.9
     ultraProcessedPct: 0

@@ -166,8 +166,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47
-    version: NRF9.3
+    nrf: 51.9
+    nr: 56.8
+    lim: 5
+    penalties:
+      satFat: 1.6
+      freeSugar: 0.4
+      sodium: 3
+    coverage: 0.49
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 58
+      - name: "extra virgin olive oil"
+        pct: 12
+      - name: "red lentils"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 134
+    selenium: 117
+    thiamin: 103
+    copper: 77
+    niacin: 50
+    vitC: 47
+    zinc: 36
+    magnesium: 34
+    phosphorus: 34
+    folate: 31
+    vitB6: 29
+    riboflavin: 27
+    iron: 27
+    vitE: 25
+    pantothenicAcid: 25
+    vitA: 23
+    potassium: 21
+    vitK: 18
   processing:
     minimallyProcessedPct: 94.3
     ultraProcessedPct: 0

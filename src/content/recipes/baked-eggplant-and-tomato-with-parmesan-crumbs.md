@@ -131,10 +131,43 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 32.7
-    version: NRF9.3
+    nrf: 38.2
+    nr: 58.1
+    lim: 19.9
+    penalties:
+      satFat: 13.7
+      freeSugar: 0.2
+      sodium: 5.9
+    coverage: 1
+    energySources:
+      - name: "mozzarella cheese"
+        pct: 41
+      - name: "olive oil"
+        pct: 26
+      - name: "tomatoes"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 31
+    calcium: 25
+    manganese: 25
+    vitK: 24
+    vitB12: 24
+    vitA: 23
+    selenium: 23
+    copper: 23
+    phosphorus: 22
+    riboflavin: 20
+    vitE: 18
+    zinc: 18
+    thiamin: 12
+    niacin: 12
+    potassium: 12
+    magnesium: 11
+    vitB6: 10
   processing:
     minimallyProcessedPct: 43.4
     ultraProcessedPct: 6.7

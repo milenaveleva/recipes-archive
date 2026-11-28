@@ -153,8 +153,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.5
-    version: NRF9.3
+    nrf: 54.1
+    nr: 60.4
+    lim: 6.3
+    penalties:
+      satFat: 5.7
+      freeSugar: 0
+      sodium: 0.5
+    coverage: 0.99
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 57
+      - name: "potatoes"
+        pct: 17
+      - name: "white asparagus"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 177
+    copper: 108
+    vitE: 79
+    riboflavin: 59
+    iron: 54
+    folate: 53
+    thiamin: 52
+    vitC: 51
+    vitB6: 49
+    manganese: 39
+    niacin: 36
+    choline: 33
+    selenium: 33
+    potassium: 32
+    pantothenicAcid: 31
+    zinc: 30
+    phosphorus: 28
+    vitA: 25
+    magnesium: 23
+    calcium: 11
   processing:
     minimallyProcessedPct: 99.9
     ultraProcessedPct: 0

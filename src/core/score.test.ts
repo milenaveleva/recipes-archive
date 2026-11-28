@@ -41,8 +41,8 @@ describe('computeScores (orchestration)', () => {
     // Balance (NRF9.3): macro-only vectors carry no micronutrients, so only
     // protein + fibre earn points (the seen-mass rule keeps the rest unknown,
     // never fabricated) → a moderate, conservative score.
-    expect(r.balance?.nrf).toBeCloseTo(36.9, 1);
-    expect(r.balance?.score).toBe(6);
+    expect(r.balance?.nrf).toBeCloseTo(38.5, 1); // free sugars only: the vegetables' own sugar is not limited
+    expect(r.balance?.score).toBe(5);
     expect(r.balance?.band).toBe('moderate');
   });
 

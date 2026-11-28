@@ -174,8 +174,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.2
-    version: NRF9.3
+    nrf: 48.2
+    nr: 52.2
+    lim: 4
+    penalties:
+      satFat: 2.4
+      freeSugar: 0.1
+      sodium: 1.5
+    coverage: 0.55
+    energySources:
+      - name: "whole-wheat pasta (e.g. shells or fusilli)"
+        pct: 43
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "pine nuts"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 202
+    thiamin: 158
+    selenium: 123
+    copper: 87
+    vitK: 86
+    vitC: 84
+    folate: 54
+    niacin: 51
+    zinc: 49
+    phosphorus: 46
+    magnesium: 45
+    pantothenicAcid: 37
+    vitB6: 35
+    riboflavin: 34
+    iron: 34
+    vitE: 30
+    potassium: 22
+    calcium: 11
   processing:
     minimallyProcessedPct: 99.6
     ultraProcessedPct: 0

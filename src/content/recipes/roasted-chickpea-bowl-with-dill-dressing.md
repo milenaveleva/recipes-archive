@@ -127,8 +127,41 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.9
-    version: NRF9.3
+    nrf: 39.6
+    nr: 43.3
+    lim: 3.7
+    penalties:
+      satFat: 1.2
+      freeSugar: 0
+      sodium: 2.5
+    coverage: 0.93
+    energySources:
+      - name: "brown rice"
+        pct: 61
+      - name: "chickpeas"
+        pct: 22
+      - name: "cottage cheese"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 191
+    copper: 53
+    magnesium: 38
+    thiamin: 37
+    vitB6: 37
+    vitC: 33
+    pantothenicAcid: 31
+    phosphorus: 31
+    folate: 29
+    niacin: 28
+    zinc: 26
+    riboflavin: 19
+    iron: 19
+    potassium: 17
+    vitB12: 13
+    vitA: 12
+    vitK: 10
   processing:
     minimallyProcessedPct: 92.4
     ultraProcessedPct: 0

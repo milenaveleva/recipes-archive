@@ -90,8 +90,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 135
-    version: NRF9.3
+    nrf: 141.4
+    nr: 151.7
+    lim: 10.3
+    penalties:
+      satFat: 0
+      freeSugar: 0
+      sodium: 10.3
+    coverage: 0.98
+    energySources:
+      - name: "oat milk"
+        pct: 67
+      - name: "cold-brew coffee"
+        pct: 33
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 32.9
     ultraProcessedPct: 67.1

@@ -163,10 +163,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 28.5
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 30.4
+    nr: 46.4
+    lim: 16
+    penalties:
+      satFat: 5.3
+      freeSugar: 0.2
+      sodium: 10.5
+    coverage: 0.69
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 34
+      - name: "catfish fillet"
+        pct: 20
+      - name: "cornmeal"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 97
+    vitC: 80
+    phosphorus: 39
+    copper: 38
+    vitB6: 35
+    vitE: 32
+    vitK: 32
+    potassium: 32
+    pantothenicAcid: 31
+    niacin: 28
+    magnesium: 27
+    zinc: 27
+    manganese: 27
+    riboflavin: 26
+    selenium: 26
+    thiamin: 18
+    iron: 16
+    folate: 14
+    choline: 13
+    vitA: 11
   processing:
     minimallyProcessedPct: 97.1
     ultraProcessedPct: 0

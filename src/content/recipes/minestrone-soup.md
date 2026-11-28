@@ -196,8 +196,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    version: NRF9.3
+    nrf: 45.8
+    nr: 64.3
+    lim: 18.5
+    penalties:
+      satFat: 3.5
+      freeSugar: 0.1
+      sodium: 14.8
+    coverage: 0.92
+    energySources:
+      - name: "olive oil"
+        pct: 19
+      - name: "chickpeas"
+        pct: 17
+      - name: "cannellini beans"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 140
+    manganese: 99
+    copper: 71
+    vitB6: 41
+    vitC: 38
+    vitA: 37
+    folate: 35
+    iron: 33
+    thiamin: 32
+    potassium: 29
+    selenium: 29
+    magnesium: 28
+    riboflavin: 26
+    niacin: 25
+    phosphorus: 25
+    vitE: 24
+    pantothenicAcid: 24
+    zinc: 24
+    calcium: 22
+    choline: 12
   processing:
     minimallyProcessedPct: 83
     ultraProcessedPct: 0

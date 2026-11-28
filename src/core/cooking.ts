@@ -248,6 +248,8 @@ export function applyCooking(
   const m: CookingMethod = method ?? 'raw';
   const group: CookingGroup = cookingApplies(food, m) ? cookingGroupOf(food) : 'none';
   const rf: Partial<Record<RetainedField, number>> = { ...retentionFor(group, m) };
+  // Folate as DFE takes the folate factor (the tables tabulate folate once).
+  if (rf.folate_ug != null && rf.folateDfe_ug == null) rf.folateDfe_ug = rf.folate_ug;
   if (m !== 'raw' && group !== 'none') {
     for (const f of POLYPHENOL_FIELDS) if (per100Raw[f] != null) rf[f] = polyphenolRetention(food?.fdcId, f, m);
   }

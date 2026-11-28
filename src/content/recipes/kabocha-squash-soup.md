@@ -146,10 +146,39 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 6
-    band: moderate
-    nrf: 33.7
-    version: NRF9.3
+    score: 7
+    band: high
+    nrf: 47.7
+    nr: 100.4
+    lim: 52.6
+    penalties:
+      satFat: 0.8
+      freeSugar: 0.6
+      sodium: 51.3
+    coverage: 1
+    energySources:
+      - name: "kabocha squash"
+        pct: 60
+      - name: "diced onion"
+        pct: 20
+      - name: "vegetable broth"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 41
+    vitB6: 36
+    copper: 31
+    manganese: 31
+    vitA: 24
+    potassium: 23
+    riboflavin: 20
+    thiamin: 16
+    folate: 15
+    pantothenicAcid: 13
+    magnesium: 13
+    iron: 12
+    niacin: 11
   processing:
     minimallyProcessedPct: 89.5
     ultraProcessedPct: 0

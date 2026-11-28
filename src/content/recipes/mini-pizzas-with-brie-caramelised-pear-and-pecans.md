@@ -122,10 +122,35 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
-    band: low
-    nrf: 12.5
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 15.6
+    nr: 30.4
+    lim: 14.8
+    penalties:
+      satFat: 7.3
+      freeSugar: 5.3
+      sodium: 2.1
+    coverage: 1
+    energySources:
+      - name: "whole-wheat pizza doughs"
+        pct: 48
+      - name: "Brie cheese"
+        pct: 26
+      - name: "honey"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 50
+    copper: 21
+    selenium: 17
+    zinc: 13
+    thiamin: 11
+    magnesium: 11
+    phosphorus: 11
+    riboflavin: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 74.4
     ultraProcessedPct: 0

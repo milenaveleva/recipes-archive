@@ -135,8 +135,42 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 188.2
-    version: NRF9.3
+    nrf: 210.8
+    nr: 219
+    lim: 8.2
+    penalties:
+      satFat: 0.9
+      freeSugar: 4.6
+      sodium: 2.7
+    coverage: 0.98
+    energySources:
+      - name: "tomatoes"
+        pct: 19
+      - name: "Medjool date, pitted and finely chopped"
+        pct: 19
+      - name: "kale"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 354
+    vitC: 183
+    manganese: 56
+    copper: 49
+    folate: 42
+    riboflavin: 39
+    vitA: 36
+    vitB6: 35
+    potassium: 32
+    thiamin: 30
+    pantothenicAcid: 28
+    magnesium: 24
+    calcium: 23
+    iron: 23
+    niacin: 22
+    vitE: 17
+    phosphorus: 16
+    zinc: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

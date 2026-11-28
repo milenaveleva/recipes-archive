@@ -149,8 +149,45 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.6
-    version: NRF9.3
+    nrf: 52.2
+    nr: 59.5
+    lim: 7.3
+    penalties:
+      satFat: 3.3
+      freeSugar: 0
+      sodium: 4
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 71
+      - name: "Parmesan"
+        pct: 10
+      - name: "extra virgin olive oil"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 321
+    copper: 141
+    vitA: 121
+    selenium: 95
+    vitK: 82
+    thiamin: 77
+    magnesium: 77
+    phosphorus: 77
+    zinc: 72
+    niacin: 71
+    iron: 64
+    vitB6: 52
+    riboflavin: 46
+    calcium: 41
+    vitE: 39
+    pantothenicAcid: 37
+    vitC: 36
+    potassium: 36
+    folate: 27
+    choline: 15
+    vitB12: 13
   processing:
     minimallyProcessedPct: 90
     ultraProcessedPct: 0

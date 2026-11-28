@@ -106,8 +106,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 64.9
-    version: NRF9.3
+    nrf: 68.5
+    nr: 72.1
+    lim: 3.6
+    penalties:
+      satFat: 2.5
+      freeSugar: 0
+      sodium: 1.1
+    coverage: 0.77
+    energySources:
+      - name: "whole-wheat self-raising flour"
+        pct: 45
+      - name: "curry sauce"
+        pct: 20
+      - name: "head cauliflower"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 74
+    vitC: 68
+    copper: 34
+    vitE: 27
+    pantothenicAcid: 25
+    vitK: 24
+    folate: 24
+    vitB6: 23
+    selenium: 23
+    phosphorus: 22
+    magnesium: 21
+    thiamin: 19
+    zinc: 18
+    riboflavin: 17
+    niacin: 16
+    choline: 15
+    potassium: 15
+    iron: 14
   processing:
     minimallyProcessedPct: 66.5
     ultraProcessedPct: 33.5

@@ -142,8 +142,35 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    version: NRF9.3
+    nrf: 46.3
+    nr: 73.8
+    lim: 27.5
+    penalties:
+      satFat: 15.5
+      freeSugar: 0.1
+      sodium: 11.9
+    coverage: 0.76
+    energySources:
+      - name: "sweet potatoes"
+        pct: 49
+      - name: "reduced-fat coconut milk"
+        pct: 30
+      - name: "vegetable oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 103
+    manganese: 40
+    copper: 38
+    vitB6: 23
+    pantothenicAcid: 20
+    iron: 15
+    magnesium: 15
+    potassium: 14
+    thiamin: 12
+    riboflavin: 10
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 67.9
     ultraProcessedPct: 0

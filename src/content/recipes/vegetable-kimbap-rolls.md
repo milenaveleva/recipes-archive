@@ -131,10 +131,39 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 28.9
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 30.6
+    nr: 39.1
+    lim: 8.6
+    penalties:
+      satFat: 1.6
+      freeSugar: 0
+      sodium: 7
+    coverage: 1
+    energySources:
+      - name: "short-grain brown rice"
+        pct: 81
+      - name: "sesame oil"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 183
+    vitK: 72
+    copper: 50
+    magnesium: 45
+    vitB6: 38
+    vitA: 36
+    thiamin: 35
+    niacin: 32
+    pantothenicAcid: 31
+    phosphorus: 26
+    zinc: 24
+    folate: 16
+    iron: 16
+    potassium: 14
+    riboflavin: 13
   processing:
     minimallyProcessedPct: 97.6
     ultraProcessedPct: 0

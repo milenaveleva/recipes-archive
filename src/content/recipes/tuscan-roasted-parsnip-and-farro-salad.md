@@ -147,8 +147,42 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 16.3
-    version: NRF9.3
+    nrf: 22.2
+    nr: 38.9
+    lim: 16.7
+    penalties:
+      satFat: 10.7
+      freeSugar: 0
+      sodium: 6
+    coverage: 0.4
+    energySources:
+      - name: "farro"
+        pct: 42
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "parsnips"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 167
+    copper: 75
+    vitK: 50
+    zinc: 47
+    phosphorus: 46
+    magnesium: 42
+    niacin: 37
+    thiamin: 33
+    vitE: 32
+    vitB6: 29
+    calcium: 24
+    iron: 24
+    folate: 22
+    vitC: 21
+    potassium: 20
+    pantothenicAcid: 18
+    riboflavin: 13
+    selenium: 10
   processing:
     minimallyProcessedPct: 88.1
     ultraProcessedPct: 0

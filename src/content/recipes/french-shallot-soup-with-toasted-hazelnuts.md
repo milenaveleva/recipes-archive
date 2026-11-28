@@ -126,10 +126,39 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
-    band: low
-    nrf: 11.9
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 19.2
+    nr: 38.7
+    lim: 19.5
+    penalties:
+      satFat: 4
+      freeSugar: 0.1
+      sodium: 15.4
+    coverage: 0.89
+    energySources:
+      - name: "shallots"
+        pct: 28
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "hazelnuts"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 55
+    copper: 43
+    vitE: 35
+    vitB6: 31
+    thiamin: 15
+    iron: 14
+    magnesium: 13
+    folate: 12
+    potassium: 12
+    vitK: 11
+    vitC: 10
+    pantothenicAcid: 10
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 79.3
     ultraProcessedPct: 18

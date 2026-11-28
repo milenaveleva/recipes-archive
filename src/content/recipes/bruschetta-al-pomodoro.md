@@ -134,8 +134,43 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.1
-    version: NRF9.3
+    nrf: 40.2
+    nr: 53.2
+    lim: 13
+    penalties:
+      satFat: 7.1
+      freeSugar: 0.8
+      sodium: 5.1
+    coverage: 0.98
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 49
+      - name: "slices whole-wheat bread"
+        pct: 26
+      - name: "parmesan cheese"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 62
+    manganese: 61
+    vitE: 49
+    thiamin: 31
+    vitK: 30
+    selenium: 30
+    vitA: 29
+    copper: 29
+    niacin: 25
+    calcium: 23
+    riboflavin: 22
+    phosphorus: 22
+    magnesium: 17
+    vitB6: 16
+    zinc: 16
+    potassium: 15
+    iron: 13
+    pantothenicAcid: 12
+    folate: 11
   processing:
     minimallyProcessedPct: 61.6
     ultraProcessedPct: 25.7

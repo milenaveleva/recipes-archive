@@ -100,10 +100,25 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -7.5
-    version: NRF9.3
+    nrf: 15.7
+    nr: 34.4
+    lim: 18.7
+    penalties:
+      satFat: 0.2
+      freeSugar: 18.2
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "apples"
+        pct: 77
+      - name: "honey"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

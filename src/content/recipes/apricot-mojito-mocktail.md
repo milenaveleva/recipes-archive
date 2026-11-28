@@ -108,10 +108,29 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 67.3
-    version: NRF9.3
+    score: 9
+    band: excellent
+    nrf: 88.6
+    nr: 106.3
+    lim: 17.6
+    penalties:
+      satFat: 0.3
+      freeSugar: 16.8
+      sodium: 0.6
+    coverage: 0.99
+    energySources:
+      - name: "apricots"
+        pct: 73
+      - name: "honey"
+        pct: 16
+      - name: "lime plus 20 ml lime juice"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 20
+    copper: 15
+    vitA: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

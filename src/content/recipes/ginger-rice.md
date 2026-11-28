@@ -116,10 +116,33 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 3
-    band: low
-    nrf: 17.1
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 17.6
+    nr: 23.9
+    lim: 6.4
+    penalties:
+      satFat: 1.1
+      freeSugar: 0.8
+      sodium: 4.4
+    coverage: 0.98
+    energySources:
+      - name: "Japanese short-grain brown rice"
+        pct: 83
+      - name: "aburaage"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 124
+    magnesium: 29
+    copper: 26
+    vitB6: 22
+    thiamin: 20
+    niacin: 20
+    pantothenicAcid: 17
+    phosphorus: 17
+    zinc: 15
   processing:
     minimallyProcessedPct: 86.5
     ultraProcessedPct: 0

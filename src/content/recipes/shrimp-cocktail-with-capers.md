@@ -110,8 +110,31 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.2
-    version: NRF9.3
+    nrf: 40.2
+    nr: 60.3
+    lim: 20.1
+    penalties:
+      satFat: 4.2
+      freeSugar: 2.2
+      sodium: 13.7
+    coverage: 0.4
+    energySources:
+      - name: "shrimp"
+        pct: 60
+      - name: "Greek yogurt"
+        pct: 31
+      - name: "ketchup"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 43
+    phosphorus: 20
+    vitB12: 13
+    zinc: 13
+    riboflavin: 10
+    magnesium: 10
+    selenium: 10
   processing:
     minimallyProcessedPct: 90.8
     ultraProcessedPct: 6

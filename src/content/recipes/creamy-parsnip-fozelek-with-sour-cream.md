@@ -149,10 +149,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.3
-    version: NRF9.3
+    score: 7
+    band: high
+    nrf: 49
+    nr: 67.7
+    lim: 18.7
+    penalties:
+      satFat: 2
+      freeSugar: 0.2
+      sodium: 16.6
+    coverage: 0.88
+    energySources:
+      - name: "parsnips"
+        pct: 55
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "whole-wheat flour"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 130
+    manganese: 68
+    vitC: 40
+    copper: 40
+    folate: 30
+    vitE: 27
+    magnesium: 20
+    thiamin: 19
+    pantothenicAcid: 19
+    potassium: 19
+    vitB6: 16
+    phosphorus: 16
+    zinc: 15
+    iron: 13
+    riboflavin: 12
+    niacin: 12
+    selenium: 10
   processing:
     minimallyProcessedPct: 89.3
     ultraProcessedPct: 8.1

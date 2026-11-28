@@ -130,10 +130,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 9
-    band: excellent
-    nrf: 77.6
-    version: NRF9.3
+    score: 8
+    band: high
+    nrf: 85.7
+    nr: 98.4
+    lim: 12.7
+    penalties:
+      satFat: 6.7
+      freeSugar: 0
+      sodium: 6
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 36
+      - name: "olive oil"
+        pct: 31
+      - name: "canned tomatoes"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 71
+    selenium: 30
+    vitK: 28
+    copper: 28
+    vitE: 26
+    riboflavin: 26
+    vitB6: 26
+    choline: 25
+    vitA: 21
+    pantothenicAcid: 21
+    iron: 17
+    vitB12: 16
+    manganese: 15
+    folate: 13
+    phosphorus: 13
+    thiamin: 12
+    niacin: 12
+    potassium: 11
+    zinc: 11
   processing:
     minimallyProcessedPct: 83.8
     ultraProcessedPct: 0

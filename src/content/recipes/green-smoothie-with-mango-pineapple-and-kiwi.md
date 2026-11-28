@@ -113,8 +113,37 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 123.7
-    version: NRF9.3
+    nrf: 150.4
+    nr: 160.7
+    lim: 10.3
+    penalties:
+      satFat: 0.5
+      freeSugar: 8.9
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "mango"
+        pct: 31
+      - name: "kiwis"
+        pct: 31
+      - name: "pineapple"
+        pct: 28
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 149
+    vitK: 137
+    manganese: 43
+    copper: 34
+    folate: 26
+    vitB6: 17
+    vitE: 15
+    vitA: 14
+    magnesium: 13
+    potassium: 13
+    riboflavin: 12
+    pantothenicAcid: 11
+    thiamin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

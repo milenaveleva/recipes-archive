@@ -95,7 +95,20 @@ nutrition:
     score: 1
     band: poor
     nrf: -37.2
-    version: NRF9.3
+    nr: 15.7
+    lim: 52.9
+    penalties:
+      satFat: 0
+      freeSugar: 52.5
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 95
+      - name: "lemons"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

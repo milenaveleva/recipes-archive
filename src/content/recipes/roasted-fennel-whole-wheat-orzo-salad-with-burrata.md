@@ -140,10 +140,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 28.3
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 30.7
+    nr: 48
+    lim: 17.3
+    penalties:
+      satFat: 9.9
+      freeSugar: 0
+      sodium: 7.4
+    coverage: 0.69
+    energySources:
+      - name: "burrata cheeses"
+        pct: 33
+      - name: "whole-wheat orzo pasta"
+        pct: 25
+      - name: "extra virgin olive oil"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 189
+    vitK: 174
+    selenium: 156
+    vitB12: 119
+    vitC: 100
+    copper: 91
+    phosphorus: 72
+    zinc: 71
+    calcium: 69
+    magnesium: 53
+    riboflavin: 51
+    vitE: 48
+    niacin: 44
+    vitA: 43
+    folate: 43
+    iron: 37
+    thiamin: 36
+    pantothenicAcid: 36
+    potassium: 32
+    vitB6: 29
+    choline: 11
   processing:
     minimallyProcessedPct: 66.9
     ultraProcessedPct: 0

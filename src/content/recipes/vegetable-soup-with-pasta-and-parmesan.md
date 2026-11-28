@@ -171,10 +171,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 5
-    band: moderate
-    nrf: 25.2
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 29.2
+    nr: 56
+    lim: 26.8
+    penalties:
+      satFat: 7.6
+      freeSugar: 0.3
+      sodium: 18.9
+    coverage: 0.83
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 40
+      - name: "grated Parmesan cheese"
+        pct: 32
+      - name: "rapeseed or cooking oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 57
+    manganese: 53
+    selenium: 52
+    copper: 27
+    calcium: 23
+    phosphorus: 23
+    vitC: 22
+    riboflavin: 18
+    zinc: 17
+    vitA: 16
+    thiamin: 16
+    vitB6: 16
+    magnesium: 16
+    niacin: 15
+    pantothenicAcid: 13
+    folate: 12
+    vitB12: 12
+    iron: 11
   processing:
     minimallyProcessedPct: 64.1
     ultraProcessedPct: 0

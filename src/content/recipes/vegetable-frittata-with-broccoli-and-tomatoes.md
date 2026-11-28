@@ -128,8 +128,43 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    version: NRF9.3
+    nrf: 42.4
+    nr: 64.9
+    lim: 22.4
+    penalties:
+      satFat: 16.5
+      freeSugar: 0
+      sodium: 5.9
+    coverage: 0.8
+    energySources:
+      - name: "eggs"
+        pct: 46
+      - name: "Edam cheese"
+        pct: 27
+      - name: "olive oil"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 77
+    vitC: 58
+    riboflavin: 53
+    vitK: 51
+    vitB12: 42
+    choline: 42
+    vitA: 34
+    pantothenicAcid: 32
+    phosphorus: 31
+    folate: 25
+    zinc: 23
+    calcium: 21
+    vitB6: 19
+    vitE: 14
+    iron: 14
+    thiamin: 13
+    vitD: 11
+    manganese: 11
+    potassium: 10
   processing:
     minimallyProcessedPct: 64.9
     ultraProcessedPct: 7.6

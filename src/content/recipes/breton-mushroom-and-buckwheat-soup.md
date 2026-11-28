@@ -164,10 +164,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 3
-    band: low
-    nrf: 14.4
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 18.2
+    nr: 43.6
+    lim: 25.4
+    penalties:
+      satFat: 3.4
+      freeSugar: 0.2
+      sodium: 21.8
+    coverage: 0.92
+    energySources:
+      - name: "buckwheat groats"
+        pct: 43
+      - name: "extra virgin olive oil"
+        pct: 36
+      - name: "brown button mushrooms"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 77
+    copper: 76
+    riboflavin: 46
+    selenium: 39
+    manganese: 38
+    niacin: 37
+    pantothenicAcid: 35
+    magnesium: 25
+    vitB6: 20
+    thiamin: 19
+    phosphorus: 19
+    vitC: 15
+    zinc: 15
+    iron: 13
+    potassium: 13
+    vitE: 12
+    folate: 10
   processing:
     minimallyProcessedPct: 95
     ultraProcessedPct: 0

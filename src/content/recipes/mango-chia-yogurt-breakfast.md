@@ -96,8 +96,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 42.9
-    version: NRF9.3
+    nrf: 57.2
+    nr: 66.1
+    lim: 8.9
+    penalties:
+      satFat: 1.6
+      freeSugar: 6.4
+      sodium: 0.9
+    coverage: 0.95
+    energySources:
+      - name: "Greek yogurt"
+        pct: 32
+      - name: "chia seeds"
+        pct: 25
+      - name: "ripe mango"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 62
+    vitB12: 58
+    selenium: 58
+    copper: 54
+    riboflavin: 51
+    manganese: 43
+    phosphorus: 38
+    calcium: 29
+    magnesium: 27
+    folate: 24
+    pantothenicAcid: 22
+    vitB6: 22
+    niacin: 21
+    zinc: 21
+    thiamin: 20
+    vitE: 15
+    potassium: 14
+    iron: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

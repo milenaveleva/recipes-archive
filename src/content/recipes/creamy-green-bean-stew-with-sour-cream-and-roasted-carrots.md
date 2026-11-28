@@ -178,8 +178,40 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 62.9
-    version: NRF9.3
+    nrf: 71.6
+    nr: 94.3
+    lim: 22.7
+    penalties:
+      satFat: 3.1
+      freeSugar: 0.1
+      sodium: 19.5
+    coverage: 0.87
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "sunflower oil"
+        pct: 18
+      - name: "green beans"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 69
+    vitK: 55
+    manganese: 40
+    vitE: 27
+    copper: 27
+    vitC: 25
+    vitB6: 22
+    thiamin: 17
+    riboflavin: 17
+    magnesium: 16
+    folate: 15
+    iron: 15
+    potassium: 15
+    niacin: 14
+    pantothenicAcid: 12
+    phosphorus: 11
   processing:
     minimallyProcessedPct: 87.6
     ultraProcessedPct: 9.8

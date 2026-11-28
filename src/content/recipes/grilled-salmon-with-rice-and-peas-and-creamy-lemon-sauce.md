@@ -157,10 +157,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 5
-    band: moderate
-    nrf: 28.1
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 29.4
+    nr: 36.9
+    lim: 7.5
+    penalties:
+      satFat: 4.9
+      freeSugar: 0
+      sodium: 2.6
+    coverage: 0.85
+    energySources:
+      - name: "salmon fillets"
+        pct: 42
+      - name: "brown basmati rice"
+        pct: 27
+      - name: "plant-based cooking cream"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 222
+    niacin: 162
+    manganese: 126
+    selenium: 125
+    vitB6: 108
+    vitD: 97
+    vitE: 93
+    thiamin: 85
+    pantothenicAcid: 73
+    phosphorus: 73
+    copper: 68
+    magnesium: 48
+    riboflavin: 43
+    vitC: 42
+    choline: 39
+    zinc: 35
+    folate: 30
+    vitK: 29
+    potassium: 29
+    iron: 21
+    vitA: 17
   processing:
     minimallyProcessedPct: 85.3
     ultraProcessedPct: 14.1

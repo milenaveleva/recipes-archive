@@ -136,7 +136,21 @@ function serializeNutrition(macro, scores, computedAt, sources, nutriInputs = {}
     kv(4, 'score', scores.balance.score);
     kv(4, 'band', scores.balance.band);
     kv(4, 'nrf', scores.balance.nrf);
-    kv(4, 'version', 'NRF9.3');
+    kv(4, 'nr', scores.balance.nr);
+    kv(4, 'lim', scores.balance.lim);
+    L.push('    penalties:');
+    for (const [k, v] of Object.entries(scores.balance.penalties)) kv(6, k, v);
+    kv(4, 'coverage', scores.balance.coverage);
+    if (scores.balance.energySources.length) {
+      L.push('    energySources:');
+      for (const e of scores.balance.energySources) L.push(`      - name: ${JSON.stringify(e.name)}`, `        pct: ${e.pct}`);
+    }
+    kv(4, 'version', scores.balance.version);
+    kv(4, 'anchors', scores.balance.anchors);
+  }
+  if (scores.micronutrients) {
+    L.push('  micronutrients:');
+    for (const [k, v] of Object.entries(scores.micronutrients)) kv(4, k, v);
   }
   if (scores.processing) {
     L.push('  processing:');

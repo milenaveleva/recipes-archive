@@ -159,10 +159,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 19.8
-    version: NRF9.3
+    nrf: 24.1
+    nr: 43.8
+    lim: 19.8
+    penalties:
+      satFat: 8.6
+      freeSugar: 0
+      sodium: 11.1
+    coverage: 1
+    energySources:
+      - name: "brown arborio rice"
+        pct: 37
+      - name: "mozzarella cheese"
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 169
+    copper: 84
+    vitB6: 53
+    phosphorus: 51
+    magnesium: 48
+    calcium: 47
+    niacin: 45
+    thiamin: 44
+    zinc: 44
+    vitK: 42
+    pantothenicAcid: 42
+    vitB12: 37
+    vitE: 35
+    riboflavin: 35
+    iron: 29
+    selenium: 29
+    vitC: 28
+    potassium: 27
+    vitA: 22
+    folate: 19
   processing:
     minimallyProcessedPct: 59.8
     ultraProcessedPct: 0

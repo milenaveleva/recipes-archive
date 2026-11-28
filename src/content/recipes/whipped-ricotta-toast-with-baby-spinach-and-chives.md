@@ -118,10 +118,39 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 21.1
-    version: NRF9.3
+    nrf: 22.1
+    nr: 38.9
+    lim: 16.8
+    penalties:
+      satFat: 11.1
+      freeSugar: 1
+      sodium: 4.7
+    coverage: 1
+    energySources:
+      - name: "ricotta cheese"
+        pct: 39
+      - name: "slices whole-wheat toast bread"
+        pct: 32
+      - name: "extra virgin olive oil"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 41
+    manganese: 31
+    vitB12: 25
+    riboflavin: 22
+    selenium: 21
+    calcium: 16
+    phosphorus: 14
+    vitE: 13
+    vitA: 11
+    thiamin: 11
+    pantothenicAcid: 11
+    magnesium: 11
+    copper: 10
   processing:
     minimallyProcessedPct: 29
     ultraProcessedPct: 31.7

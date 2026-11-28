@@ -133,10 +133,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 33.8
-    version: NRF9.3
+    nrf: 35.3
+    nr: 43.5
+    lim: 8.2
+    penalties:
+      satFat: 2
+      freeSugar: 0
+      sodium: 6.2
+    coverage: 0.39
+    energySources:
+      - name: "whole-wheat pasta (preferably cavatelli or fusilli)"
+        pct: 57
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "white beans"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 183
+    vitB12: 159
+    selenium: 150
+    vitK: 112
+    copper: 66
+    iron: 36
+    zinc: 36
+    niacin: 34
+    magnesium: 34
+    phosphorus: 31
+    thiamin: 29
+    folate: 26
+    riboflavin: 19
+    pantothenicAcid: 19
+    vitB6: 18
+    vitC: 17
+    vitE: 15
+    potassium: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

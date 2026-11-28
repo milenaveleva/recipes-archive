@@ -137,10 +137,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 31.2
-    version: NRF9.3
+    nrf: 33.8
+    nr: 37
+    lim: 3.1
+    penalties:
+      satFat: 2.4
+      freeSugar: 0
+      sodium: 0.8
+    coverage: 0.18
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 58
+      - name: "cashews"
+        pct: 14
+      - name: "rapeseed oil"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 129
+    selenium: 119
+    copper: 83
+    vitK: 65
+    thiamin: 56
+    niacin: 37
+    magnesium: 36
+    zinc: 35
+    phosphorus: 31
+    iron: 23
+    vitB6: 22
+    folate: 22
+    riboflavin: 18
+    pantothenicAcid: 18
+    vitC: 15
+    vitE: 13
   processing:
     minimallyProcessedPct: 93.6
     ultraProcessedPct: 6.4

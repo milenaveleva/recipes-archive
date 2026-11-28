@@ -144,8 +144,43 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.3
-    version: NRF9.3
+    nrf: 61.1
+    nr: 74.1
+    lim: 13
+    penalties:
+      satFat: 4.9
+      freeSugar: 0
+      sodium: 8.1
+    coverage: 0.65
+    energySources:
+      - name: "gnocchi"
+        pct: 48
+      - name: "butternut squash"
+        pct: 19
+      - name: "mozzarella cheese"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 118
+    manganese: 104
+    vitC: 45
+    copper: 42
+    vitE: 37
+    vitB6: 34
+    niacin: 28
+    thiamin: 27
+    magnesium: 25
+    selenium: 24
+    pantothenicAcid: 23
+    calcium: 23
+    potassium: 22
+    folate: 21
+    phosphorus: 20
+    vitB12: 18
+    zinc: 17
+    iron: 16
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 29.5
     ultraProcessedPct: 5.8

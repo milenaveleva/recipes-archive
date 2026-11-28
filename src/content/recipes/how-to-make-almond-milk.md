@@ -81,8 +81,39 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.6
-    version: NRF9.3
+    nrf: 48.9
+    nr: 59
+    lim: 10.1
+    penalties:
+      satFat: 2.9
+      freeSugar: 6.3
+      sodium: 0.9
+    coverage: 0.98
+    energySources:
+      - name: "raw almonds"
+        pct: 87
+      - name: "Medjool dates"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 256
+    copper: 192
+    manganese: 146
+    riboflavin: 134
+    magnesium: 103
+    phosphorus: 63
+    zinc: 41
+    niacin: 40
+    calcium: 36
+    iron: 34
+    potassium: 31
+    thiamin: 22
+    pantothenicAcid: 22
+    folate: 18
+    vitB6: 16
+    choline: 15
+    selenium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

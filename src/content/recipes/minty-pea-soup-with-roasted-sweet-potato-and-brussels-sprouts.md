@@ -179,8 +179,41 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.6
-    version: NRF9.3
+    nrf: 76.7
+    nr: 89.8
+    lim: 13
+    penalties:
+      satFat: 2.5
+      freeSugar: 0.1
+      sodium: 10.4
+    coverage: 0.88
+    energySources:
+      - name: "frozen green peas"
+        pct: 25
+      - name: "olive oil"
+        pct: 19
+      - name: "sweet potato"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 117
+    vitC: 103
+    copper: 56
+    manganese: 51
+    thiamin: 37
+    vitB6: 36
+    vitA: 34
+    folate: 25
+    niacin: 22
+    riboflavin: 21
+    magnesium: 21
+    potassium: 21
+    iron: 20
+    phosphorus: 20
+    zinc: 19
+    vitE: 16
+    pantothenicAcid: 15
   processing:
     minimallyProcessedPct: 93.6
     ultraProcessedPct: 0

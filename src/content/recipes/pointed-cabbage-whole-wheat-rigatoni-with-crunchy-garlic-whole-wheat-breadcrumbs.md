@@ -154,10 +154,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
-    band: moderate
-    nrf: 28.5
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 30.6
+    nr: 42.8
+    lim: 12.1
+    penalties:
+      satFat: 4.9
+      freeSugar: 0.3
+      sodium: 7
+    coverage: 0.46
+    energySources:
+      - name: "whole-wheat rigatoni"
+        pct: 48
+      - name: "extra virgin olive oil"
+        pct: 28
+      - name: "parmesan cheese"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 134
+    manganese: 132
+    vitK: 92
+    vitC: 56
+    copper: 55
+    niacin: 36
+    phosphorus: 33
+    magnesium: 31
+    zinc: 31
+    thiamin: 28
+    folate: 28
+    vitE: 24
+    vitB6: 23
+    calcium: 23
+    riboflavin: 20
+    pantothenicAcid: 20
+    iron: 20
+    potassium: 11
   processing:
     minimallyProcessedPct: 83
     ultraProcessedPct: 6.5

@@ -141,10 +141,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 22.9
-    version: NRF9.3
+    nrf: 25
+    nr: 39.2
+    lim: 14.2
+    penalties:
+      satFat: 6.9
+      freeSugar: 0.1
+      sodium: 7.2
+    coverage: 0.43
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 48
+      - name: "ricotta cheese"
+        pct: 16
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 128
+    manganese: 118
+    copper: 54
+    phosphorus: 39
+    niacin: 37
+    riboflavin: 34
+    zinc: 34
+    thiamin: 33
+    magnesium: 31
+    pantothenicAcid: 26
+    calcium: 26
+    vitK: 24
+    iron: 23
+    vitA: 20
+    vitB6: 19
+    folate: 19
+    vitB12: 19
+    vitC: 18
+    vitE: 13
   processing:
     minimallyProcessedPct: 74.9
     ultraProcessedPct: 0

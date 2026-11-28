@@ -143,10 +143,41 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 18.4
-    version: NRF9.3
+    nrf: 20.5
+    nr: 36.3
+    lim: 15.8
+    penalties:
+      satFat: 8.2
+      freeSugar: 0
+      sodium: 7.6
+    coverage: 1
+    energySources:
+      - name: "slices whole-wheat sourdough bread"
+        pct: 42
+      - name: "cheddar cheese"
+        pct: 30
+      - name: "small white button mushrooms"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 93
+    copper: 70
+    riboflavin: 61
+    niacin: 43
+    pantothenicAcid: 36
+    thiamin: 34
+    folate: 27
+    phosphorus: 27
+    zinc: 21
+    vitK: 17
+    calcium: 17
+    vitB6: 15
+    potassium: 14
+    magnesium: 13
+    vitA: 10
   processing:
     minimallyProcessedPct: 28.4
     ultraProcessedPct: 0

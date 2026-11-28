@@ -145,8 +145,45 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.3
-    version: NRF9.3
+    nrf: 53.6
+    nr: 70.3
+    lim: 16.7
+    penalties:
+      satFat: 8.4
+      freeSugar: 0.2
+      sodium: 8.1
+    coverage: 0.6
+    energySources:
+      - name: "farro"
+        pct: 30
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "sliced almonds"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 226
+    vitC: 202
+    manganese: 164
+    copper: 142
+    magnesium: 71
+    vitE: 70
+    phosphorus: 68
+    niacin: 65
+    zinc: 58
+    potassium: 55
+    thiamin: 54
+    riboflavin: 53
+    iron: 50
+    vitB6: 46
+    pantothenicAcid: 45
+    folate: 45
+    calcium: 44
+    selenium: 26
+    vitA: 19
+    choline: 18
+    vitB12: 15
   processing:
     minimallyProcessedPct: 88.8
     ultraProcessedPct: 0

@@ -192,8 +192,43 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 22.8
-    version: NRF9.3
+    nrf: 28
+    nr: 40.3
+    lim: 12.3
+    penalties:
+      satFat: 6.9
+      freeSugar: 0.1
+      sodium: 5.4
+    coverage: 0.85
+    energySources:
+      - name: "brown basmati rice"
+        pct: 43
+      - name: "chickpeas"
+        pct: 24
+      - name: "reduced-fat coconut milk"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 216
+    copper: 91
+    vitK: 83
+    niacin: 50
+    thiamin: 49
+    vitB6: 47
+    magnesium: 44
+    folate: 42
+    phosphorus: 38
+    iron: 37
+    zinc: 33
+    pantothenicAcid: 32
+    vitC: 30
+    selenium: 29
+    potassium: 28
+    vitE: 27
+    riboflavin: 18
+    choline: 17
+    calcium: 11
   processing:
     minimallyProcessedPct: 83.9
     ultraProcessedPct: 0

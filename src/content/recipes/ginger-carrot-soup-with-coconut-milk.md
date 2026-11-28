@@ -119,10 +119,32 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 6
-    band: moderate
-    nrf: 39.7
-    version: NRF9.3
+    score: 7
+    band: high
+    nrf: 49.4
+    nr: 76.7
+    lim: 27.3
+    penalties:
+      satFat: 13.1
+      freeSugar: 0.2
+      sodium: 14
+    coverage: 0.87
+    energySources:
+      - name: "olive oil"
+        pct: 38
+      - name: "reduced-fat coconut milk"
+        pct: 21
+      - name: "carrots"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 64
+    copper: 14
+    manganese: 14
+    vitK: 13
+    vitB6: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 75
     ultraProcessedPct: 0

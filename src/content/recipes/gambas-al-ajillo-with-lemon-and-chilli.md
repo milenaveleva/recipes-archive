@@ -120,10 +120,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 26
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 26.2
+    nr: 33.4
+    lim: 7.2
+    penalties:
+      satFat: 4.3
+      freeSugar: 0.2
+      sodium: 2.7
+    coverage: 0.57
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 54
+      - name: "fresh whole-wheat baguette"
+        pct: 24
+      - name: "peeled shrimp tails"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 98
+    copper: 90
+    vitE: 48
+    selenium: 48
+    vitC: 40
+    phosphorus: 38
+    thiamin: 37
+    zinc: 29
+    folate: 28
+    magnesium: 25
+    vitB6: 23
+    niacin: 21
+    riboflavin: 18
+    manganese: 17
+    potassium: 15
+    iron: 14
+    calcium: 13
   processing:
     minimallyProcessedPct: 76.1
     ultraProcessedPct: 0

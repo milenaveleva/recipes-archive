@@ -245,8 +245,43 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.6
-    version: NRF9.3
+    nrf: 32.6
+    nr: 41.6
+    lim: 9
+    penalties:
+      satFat: 3.1
+      freeSugar: 2.5
+      sodium: 3.4
+    coverage: 0.96
+    energySources:
+      - name: "brown rice"
+        pct: 33
+      - name: "shelled frozen edamame"
+        pct: 16
+      - name: "avocado"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 191
+    niacin: 138
+    folate: 135
+    copper: 118
+    pantothenicAcid: 94
+    thiamin: 70
+    vitK: 69
+    riboflavin: 69
+    magnesium: 66
+    vitB6: 62
+    phosphorus: 62
+    zinc: 54
+    potassium: 47
+    selenium: 39
+    iron: 36
+    vitC: 29
+    vitE: 27
+    choline: 21
+    calcium: 11
   processing:
     minimallyProcessedPct: 87.8
     ultraProcessedPct: 1.6

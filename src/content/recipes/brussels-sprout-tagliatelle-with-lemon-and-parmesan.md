@@ -147,8 +147,42 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    version: NRF9.3
+    nrf: 41.7
+    nr: 52.5
+    lim: 10.8
+    penalties:
+      satFat: 4.3
+      freeSugar: 0.1
+      sodium: 6.4
+    coverage: 0.37
+    energySources:
+      - name: "whole-wheat tagliatelle"
+        pct: 54
+      - name: "extra virgin olive oil"
+        pct: 27
+      - name: "Parmesan"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 157
+    selenium: 122
+    manganese: 121
+    vitC: 87
+    copper: 50
+    niacin: 33
+    phosphorus: 32
+    thiamin: 29
+    zinc: 29
+    magnesium: 28
+    vitB6: 25
+    vitE: 24
+    folate: 21
+    iron: 21
+    riboflavin: 20
+    pantothenicAcid: 20
+    calcium: 17
+    potassium: 11
   processing:
     minimallyProcessedPct: 90.6
     ultraProcessedPct: 0

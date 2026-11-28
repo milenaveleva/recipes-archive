@@ -171,6 +171,7 @@ export function toScored(
     fvl: s?.fvl ?? fvlFromCategory(food),
     nova: food?.nova ?? null,
     raw: ing.raw || ing.item || null,
+    item: ing.item || null,
   };
 }
 

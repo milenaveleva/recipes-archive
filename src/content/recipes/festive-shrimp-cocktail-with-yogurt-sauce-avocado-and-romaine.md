@@ -168,8 +168,41 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.9
-    version: NRF9.3
+    nrf: 56.7
+    nr: 67.3
+    lim: 10.5
+    penalties:
+      satFat: 3.2
+      freeSugar: 0.9
+      sodium: 6.4
+    coverage: 0.43
+    energySources:
+      - name: "king prawns (or shrimp)"
+        pct: 54
+      - name: "ripe avocados"
+        pct: 30
+      - name: "olive oil"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 135
+    vitK: 75
+    phosphorus: 52
+    zinc: 39
+    folate: 35
+    magnesium: 30
+    potassium: 27
+    vitA: 26
+    pantothenicAcid: 25
+    vitB6: 17
+    calcium: 17
+    vitC: 16
+    riboflavin: 16
+    vitE: 15
+    iron: 14
+    manganese: 14
+    niacin: 11
   processing:
     minimallyProcessedPct: 97.8
     ultraProcessedPct: 2.1

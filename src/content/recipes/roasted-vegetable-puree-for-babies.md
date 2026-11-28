@@ -115,8 +115,39 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 73.6
-    version: NRF9.3
+    nrf: 80.8
+    nr: 88.9
+    lim: 8
+    penalties:
+      satFat: 3.5
+      freeSugar: 0.1
+      sodium: 4.5
+    coverage: 0.64
+    energySources:
+      - name: "sweet potato"
+        pct: 44
+      - name: "cooking oil"
+        pct: 37
+      - name: "carrot"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 142
+    vitK: 58
+    manganese: 56
+    vitC: 48
+    copper: 43
+    vitB6: 26
+    potassium: 22
+    pantothenicAcid: 20
+    thiamin: 18
+    vitE: 16
+    riboflavin: 15
+    niacin: 14
+    folate: 13
+    magnesium: 13
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 98.6
     ultraProcessedPct: 0

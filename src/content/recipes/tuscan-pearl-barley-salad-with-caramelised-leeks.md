@@ -160,10 +160,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 21.1
-    version: NRF9.3
+    nrf: 23
+    nr: 35.5
+    lim: 12.5
+    penalties:
+      satFat: 4.3
+      freeSugar: 0
+      sodium: 8.2
+    coverage: 0.99
+    energySources:
+      - name: "pearl barley"
+        pct: 45
+      - name: "extra virgin olive oil"
+        pct: 21
+      - name: "walnuts"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 89
+    copper: 76
+    selenium: 63
+    vitK: 58
+    vitB6: 35
+    magnesium: 30
+    phosphorus: 28
+    niacin: 27
+    zinc: 26
+    iron: 25
+    calcium: 22
+    vitE: 21
+    thiamin: 20
+    folate: 20
+    riboflavin: 16
+    vitA: 13
+    vitC: 12
+    pantothenicAcid: 12
+    potassium: 11
   processing:
     minimallyProcessedPct: 90.8
     ultraProcessedPct: 0

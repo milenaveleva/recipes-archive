@@ -108,10 +108,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 34
-    version: NRF9.3
+    nrf: 36
+    nr: 40.8
+    lim: 4.8
+    penalties:
+      satFat: 2.6
+      freeSugar: 0
+      sodium: 2.2
+    coverage: 0.42
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 61
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "black mussels"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 225
+    manganese: 176
+    selenium: 151
+    copper: 53
+    niacin: 36
+    vitC: 31
+    zinc: 30
+    thiamin: 28
+    magnesium: 27
+    phosphorus: 27
+    iron: 26
+    vitE: 21
+    riboflavin: 20
+    pantothenicAcid: 19
+    vitB6: 18
+    folate: 17
+    vitK: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

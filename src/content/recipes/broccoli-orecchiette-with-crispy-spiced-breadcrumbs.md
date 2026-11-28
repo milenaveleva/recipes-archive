@@ -142,10 +142,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
-    band: high
-    nrf: 42.4
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 44.1
+    nr: 56.4
+    lim: 12.4
+    penalties:
+      satFat: 4.6
+      freeSugar: 0.2
+      sodium: 7.5
+    coverage: 0.47
+    energySources:
+      - name: "whole-wheat orecchiette"
+        pct: 51
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "Parmesan"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 133
+    manganese: 132
+    vitK: 105
+    vitC: 103
+    copper: 53
+    niacin: 38
+    phosphorus: 37
+    zinc: 33
+    magnesium: 32
+    thiamin: 30
+    vitB6: 29
+    riboflavin: 28
+    pantothenicAcid: 27
+    vitE: 26
+    folate: 26
+    calcium: 23
+    iron: 21
+    potassium: 12
   processing:
     minimallyProcessedPct: 81.9
     ultraProcessedPct: 6.8

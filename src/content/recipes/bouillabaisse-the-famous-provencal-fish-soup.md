@@ -170,8 +170,46 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54
-    version: NRF9.3
+    nrf: 57.3
+    nr: 79.5
+    lim: 22.2
+    penalties:
+      satFat: 2.3
+      freeSugar: 0
+      sodium: 19.8
+    coverage: 1
+    energySources:
+      - name: "mixed sea fish"
+        pct: 40
+      - name: "mixed seafood"
+        pct: 20
+      - name: "fish stock"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 247
+    selenium: 224
+    copper: 130
+    manganese: 103
+    niacin: 79
+    vitK: 68
+    phosphorus: 66
+    choline: 55
+    vitB6: 53
+    vitC: 51
+    riboflavin: 45
+    vitE: 41
+    potassium: 40
+    iron: 35
+    magnesium: 35
+    zinc: 33
+    thiamin: 31
+    vitA: 28
+    folate: 23
+    calcium: 21
+    pantothenicAcid: 17
+    vitD: 10
   processing:
     minimallyProcessedPct: 87.5
     ultraProcessedPct: 0

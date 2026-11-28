@@ -124,10 +124,44 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 36.5
-    version: NRF9.3
+    score: 7
+    band: high
+    nrf: 49.8
+    nr: 62.4
+    lim: 12.5
+    penalties:
+      satFat: 4.1
+      freeSugar: 7.4
+      sodium: 1
+    coverage: 0.98
+    energySources:
+      - name: "fine rolled oats"
+        pct: 29
+      - name: "freeze-dried mango"
+        pct: 22
+      - name: "Greek yogurt or skyr"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 62
+    manganese: 50
+    copper: 42
+    selenium: 28
+    folate: 21
+    riboflavin: 20
+    phosphorus: 19
+    magnesium: 18
+    pantothenicAcid: 17
+    thiamin: 16
+    vitB6: 16
+    vitB12: 15
+    vitE: 13
+    zinc: 13
+    niacin: 12
+    iron: 11
+    calcium: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 96.9
     ultraProcessedPct: 3.1

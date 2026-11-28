@@ -109,10 +109,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 23.3
-    version: NRF9.3
+    nrf: 24.5
+    nr: 35.3
+    lim: 10.8
+    penalties:
+      satFat: 7.7
+      freeSugar: 0
+      sodium: 3.1
+    coverage: 0.3
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 65
+      - name: "ricotta"
+        pct: 29
+      - name: "grated Parmesan"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 124
+    manganese: 106
+    copper: 43
+    phosphorus: 32
+    riboflavin: 31
+    niacin: 29
+    zinc: 27
+    magnesium: 26
+    pantothenicAcid: 20
+    calcium: 20
+    thiamin: 19
+    vitB12: 19
+    vitB6: 15
+    iron: 14
+    vitA: 13
+    folate: 11
   processing:
     minimallyProcessedPct: 66.2
     ultraProcessedPct: 0

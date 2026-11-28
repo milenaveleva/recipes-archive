@@ -173,10 +173,48 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 5
-    band: moderate
-    nrf: 25.4
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 26.2
+    nr: 35.8
+    lim: 9.6
+    penalties:
+      satFat: 5.7
+      freeSugar: 0.1
+      sodium: 3.8
+    coverage: 0.48
+    energySources:
+      - name: "whole-wheat garganelli or penne pasta"
+        pct: 39
+      - name: "salmon fillets"
+        pct: 29
+      - name: "extra virgin olive oil"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 162
+    manganese: 109
+    vitB12: 108
+    niacin: 85
+    copper: 52
+    vitB6: 50
+    phosphorus: 49
+    vitD: 44
+    pantothenicAcid: 42
+    vitE: 40
+    thiamin: 35
+    magnesium: 33
+    zinc: 32
+    riboflavin: 28
+    vitC: 24
+    folate: 18
+    iron: 18
+    choline: 15
+    calcium: 15
+    potassium: 15
+    vitK: 11
+    vitA: 10
   processing:
     minimallyProcessedPct: 92.7
     ultraProcessedPct: 0

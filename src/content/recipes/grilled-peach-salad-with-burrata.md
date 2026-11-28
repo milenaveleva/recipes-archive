@@ -133,10 +133,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 30.1
-    version: NRF9.3
+    nrf: 45.4
+    nr: 59.3
+    lim: 13.9
+    penalties:
+      satFat: 10.4
+      freeSugar: 0
+      sodium: 3.5
+    coverage: 0.98
+    energySources:
+      - name: "burrata"
+        pct: 36
+      - name: "peaches"
+        pct: 23
+      - name: "olive oil"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 70
+    vitB12: 59
+    vitC: 54
+    vitK: 52
+    manganese: 37
+    potassium: 36
+    riboflavin: 35
+    vitE: 34
+    niacin: 32
+    phosphorus: 32
+    vitA: 30
+    calcium: 30
+    zinc: 28
+    magnesium: 25
+    pantothenicAcid: 24
+    vitB6: 23
+    thiamin: 22
+    iron: 22
+    selenium: 22
+    folate: 12
+    choline: 12
   processing:
     minimallyProcessedPct: 64
     ultraProcessedPct: 0

@@ -822,7 +822,7 @@ function ScorePanel({ nutrition, course }: { nutrition: RecipeDraft['nutrition']
       <p className="mt-3 text-xs text-ink-faint">
         All figures are estimates for comparison, not medical advice. The grade follows the Nutri-Score
         2023 method; the 1–10 nutrient balance is the NRF9.3 nutrient-density index (its sugar penalty
-        uses total sugar). The carb-weighted GI tends to over-predict mixed-meal GI.
+        counts free sugars). The carb-weighted GI tends to over-predict mixed-meal GI.
       </p>
     </Card>
   );

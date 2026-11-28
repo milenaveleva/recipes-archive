@@ -143,8 +143,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.3
-    version: NRF9.3
+    nrf: 42.2
+    nr: 52.1
+    lim: 9.9
+    penalties:
+      satFat: 5.9
+      freeSugar: 0.1
+      sodium: 3.9
+    coverage: 0.32
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 57
+      - name: "Parmesan cheese"
+        pct: 17
+      - name: "ripe avocado"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 144
+    selenium: 123
+    manganese: 123
+    copper: 71
+    vitC: 40
+    niacin: 37
+    phosphorus: 37
+    zinc: 35
+    magnesium: 34
+    thiamin: 31
+    folate: 30
+    pantothenicAcid: 25
+    riboflavin: 24
+    calcium: 24
+    iron: 22
+    vitB6: 21
+    vitA: 19
+    vitE: 16
+    vitB12: 12
+    potassium: 11
   processing:
     minimallyProcessedPct: 76.5
     ultraProcessedPct: 6.7

@@ -145,8 +145,42 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 21.8
-    version: NRF9.3
+    nrf: 30.8
+    nr: 41.2
+    lim: 10.4
+    penalties:
+      satFat: 8.4
+      freeSugar: 0.2
+      sodium: 1.8
+    coverage: 0.44
+    energySources:
+      - name: "farro"
+        pct: 39
+      - name: "chickpeas"
+        pct: 18
+      - name: "extra virgin olive oil"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 205
+    copper: 111
+    zinc: 50
+    phosphorus: 49
+    niacin: 48
+    magnesium: 48
+    vitK: 45
+    thiamin: 43
+    iron: 39
+    folate: 33
+    potassium: 32
+    vitB6: 26
+    vitC: 22
+    vitE: 21
+    riboflavin: 21
+    pantothenicAcid: 21
+    calcium: 21
+    choline: 13
   processing:
     minimallyProcessedPct: 91.8
     ultraProcessedPct: 0

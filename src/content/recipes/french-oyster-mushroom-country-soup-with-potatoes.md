@@ -172,10 +172,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 5
-    band: moderate
-    nrf: 27.1
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 29.6
+    nr: 43.3
+    lim: 13.7
+    penalties:
+      satFat: 2.3
+      freeSugar: 0.1
+      sodium: 11.3
+    coverage: 1
+    energySources:
+      - name: "whole-wheat baguette"
+        pct: 36
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "potatoes"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 95
+    copper: 64
+    niacin: 59
+    riboflavin: 51
+    thiamin: 50
+    selenium: 43
+    vitB6: 38
+    folate: 35
+    pantothenicAcid: 31
+    vitC: 30
+    phosphorus: 25
+    potassium: 24
+    iron: 21
+    magnesium: 21
+    zinc: 20
+    manganese: 18
+    choline: 15
+    vitE: 14
   processing:
     minimallyProcessedPct: 60.7
     ultraProcessedPct: 0

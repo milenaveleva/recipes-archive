@@ -1,26 +1,31 @@
 /**
- * Nutrient-balance score: the Nutrient-Rich Foods Index NRF9.3 (Drewnowski &
- * Fulgoni 2014; Fulgoni et al. 2009) mapped to an integer 1–10 for the score
+ * Nutrient-balance score: the Nutrient-Rich Foods Index NRF9.3 (Fulgoni 2009;
+ * Drewnowski & Fulgoni 2014), vitamin E version, with WHO free sugars as the sugar to limit,
+ * applied to the finished dish as one food and mapped to an integer 1–10 for the score
  * medallion, where higher means more nutrient-dense per calorie.
  *
  * NRF9.3 = Σ %DV of 9 nutrients to encourage (protein, fibre, vitamins A, C, E,
  * calcium, iron, potassium, magnesium), each capped at 100% DV, minus Σ %MRV of
- * 3 nutrients to limit (saturated fat, sugar, sodium), computed PER 100 kcal —
- * the energy basis that best tracks overall diet quality against the Healthy
- * Eating Index (per-100-g performs worse). Reference amounts are the FDA 2016
- * Daily Values (21 CFR 101.9); the USDA data is already in µg RAE / mg, matching
- * those values natively.
+ * 3 nutrients to limit (saturated fat, free sugars, sodium), uncapped, computed PER
+ * 100 kcal. Nine nutrients validate better than longer lists (NRF11.3, NRF15.3) against
+ * diet-quality indices, and the capped, per-100-kcal form better than the uncapped and
+ * per-100-g forms (Fulgoni 2009; Sluik 2015). Reference amounts are the FDA 2016 Daily
+ * Values (21 CFR 101.9); the USDA data is already in µg RAE / mg, matching them natively.
  *
- * The published index limits *added* sugar. The bundled USDA generic dataset
- * carries no added-sugar datum, so the limit term uses TOTAL sugar instead — an
- * empirically near-equivalent substitution when added-sugar data is unavailable
- * (Corriveau et al. 2025), disclosed as an estimate and never presented as
- * added-sugar precision.
+ * The published index limits *added* sugar, which the food tables do not report. The
+ * limit term uses the WHO free sugars instead, classified per food and per preparation
+ * by the inflammation engine (`freeSugarFraction`, fii.ts), so whole fruit, vegetables
+ * and milk are not charged for their own sugar. Swapping free for total sugars changes
+ * the validity of NRF6.3 against diet quality little or not at all (Corriveau 2025).
  *
- * The raw NRF value is kept for provenance; the 1–10 score bins it by
- * breakpoints anchored to the per-100-kcal distribution of the archive's
- * dishes, so 5 ≈ a median dish and 10 ≈ top-tier nutrient density. An estimate
- * for comparison only — never a clinical figure, and not labelled "DII".
+ * Other vitamins and minerals (folate, B12, zinc, vitamin D, …) are reported per serving
+ * as highlights (score.ts `micronutrients`), never added to the index.
+ *
+ * The raw NRF value is kept for provenance with its encouraged (`nr`) and limit (`lim`)
+ * subtotals; the 1–10 score bins it by breakpoints anchored to the per-100-kcal
+ * distribution of the archive's dishes at one date (`BALANCE_ANCHORS`), so 5 ≈ a median
+ * dish and 10 ≈ top-tier nutrient density, relative to this archive. An estimate for
+ * comparison only — never a clinical figure.
  */
 import { round } from './num';
 
@@ -46,8 +51,8 @@ export interface BalanceInput {
   potassium_mg: number;
   magnesium_mg: number;
   satFat_g: number;
-  /** Total sugar (the added-sugar substitute — see module note). */
-  sugar_g: number;
+  /** WHO free sugars (the added-sugar substitute — see module note). */
+  freeSugar_g: number;
   sodium_mg: number;
 }
 
@@ -55,10 +60,21 @@ export interface BalanceResult {
   /** Integer 1–10; higher is more nutrient-dense per calorie. */
   score: number;
   band: BalanceBand;
-  /** NRF9.3 per 100 kcal (rounded for display), retained for provenance. */
+  /** NRF9.3 per 100 kcal (rounded for display), retained for provenance: `nr` − `lim`. */
   nrf: number;
-  version: 'NRF9.3';
+  /** Σ capped %DV of the nine encouraged nutrients per 100 kcal. */
+  nr: number;
+  /** Σ %MRV of the three limited nutrients per 100 kcal. */
+  lim: number;
+  /** Each limited nutrient's %MRV per 100 kcal (the parts of `lim`). */
+  penalties: { satFat: number; freeSugar: number; sodium: number };
+  version: typeof BALANCE_VERSION;
+  /** The recipe distribution the 1–10 breakpoints are anchored to. */
+  anchors: typeof BALANCE_ANCHORS;
 }
+
+/** The index variant: NRF9.3 with vitamin E, free sugars as the sugar to limit. */
+export const BALANCE_VERSION = 'NRF9.3 (vitamin E, free sugars)';
 
 /** FDA 2016 Daily Values (21 CFR 101.9) for the 9 nutrients to encourage. */
 const DV = {
@@ -77,21 +93,23 @@ const QUALIFYING_KEYS = Object.keys(DV) as (keyof typeof DV)[];
 /** Maximum recommended values for the 3 nutrients to limit. */
 const MRV = {
   satFat_g: 20,
-  sugar_g: 50,
+  freeSugar_g: 50,
   sodium_mg: 2300,
 } as const satisfies Partial<Record<keyof BalanceInput, number>>;
-const LIMITING_KEYS = Object.keys(MRV) as (keyof typeof MRV)[];
 
 /**
  * Raw-NRF breakpoints for the integer score, anchored to the per-100-kcal
  * distribution of the archive's own mixed dishes (whole recipes, not single
  * foods: a dish blends nutrient-dense vegetables with energy-dense staples and
  * fats, so single-food anchors would paint most dishes as poor). Breakpoints sit
- * at the recipe p5/p15/p30/p45/p60/p75/p90/p95/p98, so a median dish scores 5,
- * the top decile 8+, and only the top ~2 % reaches 10; regenerate with
- * `node scripts/build-nrf-anchors.mjs --recipes` after a corpus-wide rescore.
+ * at the recipe p5/p15/p30/p45/p60/p75/p90/p95/p98 of the `BALANCE_ANCHORS`
+ * distribution, so a median dish scores 5, the top decile 8+, and only the top ~2 %
+ * reaches 10. They are frozen: a rescore never moves them, so an unchanged recipe keeps
+ * its score. Re-anchor only together with a change to the formula, with
+ * `node scripts/build-nrf-anchors.mjs --recipes`, and bump `BALANCE_ANCHORS`.
  */
-const SCORE_BREAKPOINTS = [-4, 9, 18, 24, 31, 41, 61, 77, 100];
+export const BALANCE_ANCHORS = 'recipes-2026-11-28';
+const SCORE_BREAKPOINTS = [8.6, 20.4, 26.2, 32, 39.5, 46.6, 67.3, 86.2, 141.4];
 
 /** Integer 1–10 from a raw NRF value: 1 + how many breakpoints it reaches. */
 export function balanceScoreOf(nrf: number): number {
@@ -129,16 +147,25 @@ export function computeBalance(input: BalanceInput): BalanceResult | null {
     const pctDV = ((amount * per100kcal) / DV[key]) * 100;
     qualifying += Math.min(pctDV, 100); // each encouraged nutrient capped at 100% DV
   }
-  let limit = 0;
-  for (const key of LIMITING_KEYS) {
+  const pctMrv = (key: keyof typeof MRV) => {
     const amount = input[key];
-    if (!Number.isFinite(amount) || amount <= 0) continue;
-    limit += ((amount * per100kcal) / MRV[key]) * 100;
-  }
+    return Number.isFinite(amount) && amount > 0 ? ((amount * per100kcal) / MRV[key]) * 100 : 0;
+  };
+  const penalties = { satFat: pctMrv('satFat_g'), freeSugar: pctMrv('freeSugar_g'), sodium: pctMrv('sodium_mg') };
+  const limit = penalties.satFat + penalties.freeSugar + penalties.sodium;
 
   // Round the NRF for display, then derive the score from that same value so the
   // stored score and stored NRF always agree for an auditor.
   const nrf = round(qualifying - limit, 1);
   const score = balanceScoreOf(nrf);
-  return { score, band: balanceBandOf(score), nrf, version: 'NRF9.3' };
+  return {
+    score,
+    band: balanceBandOf(score),
+    nrf,
+    nr: round(qualifying, 1),
+    lim: round(limit, 1),
+    penalties: { satFat: round(penalties.satFat, 1), freeSugar: round(penalties.freeSugar, 1), sodium: round(penalties.sodium, 1) },
+    version: BALANCE_VERSION,
+    anchors: BALANCE_ANCHORS,
+  };
 }

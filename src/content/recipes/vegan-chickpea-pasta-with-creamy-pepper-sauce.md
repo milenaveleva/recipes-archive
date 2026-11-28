@@ -136,8 +136,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.3
-    version: NRF9.3
+    nrf: 52.3
+    nr: 61.6
+    lim: 9.4
+    penalties:
+      satFat: 3.4
+      freeSugar: 0.1
+      sodium: 5.9
+    coverage: 0.99
+    energySources:
+      - name: "chickpeas"
+        pct: 27
+      - name: "chickpea pasta"
+        pct: 26
+      - name: "plain cashews"
+        pct: 26
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 136
+    vitC: 99
+    copper: 86
+    thiamin: 62
+    folate: 55
+    vitK: 51
+    vitB6: 33
+    zinc: 30
+    magnesium: 28
+    phosphorus: 26
+    iron: 24
+    pantothenicAcid: 23
+    vitE: 19
+    riboflavin: 16
+    potassium: 15
+    niacin: 14
+    vitA: 12
+    choline: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

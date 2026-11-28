@@ -136,10 +136,37 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 36.1
-    version: NRF9.3
+    nrf: 38.9
+    nr: 47.8
+    lim: 8.9
+    penalties:
+      satFat: 5.6
+      freeSugar: 0
+      sodium: 3.3
+    coverage: 0.89
+    energySources:
+      - name: "olive oil"
+        pct: 69
+      - name: "artichokes"
+        pct: 22
+      - name: "balsamic glaze"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 34
+    vitK: 30
+    vitB6: 27
+    vitE: 22
+    manganese: 20
+    folate: 19
+    magnesium: 19
+    vitC: 16
+    iron: 13
+    potassium: 11
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

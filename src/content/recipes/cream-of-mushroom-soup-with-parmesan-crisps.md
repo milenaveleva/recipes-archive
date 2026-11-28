@@ -131,10 +131,37 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 4.5
-    version: NRF9.3
+    nrf: 7
+    nr: 31.5
+    lim: 24.5
+    penalties:
+      satFat: 8.6
+      freeSugar: 0.1
+      sodium: 15.8
+    coverage: 0.87
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 50
+      - name: "plant-based cooking cream"
+        pct: 23
+      - name: "parmesan cheese"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 41
+    vitE: 36
+    riboflavin: 32
+    selenium: 30
+    pantothenicAcid: 21
+    niacin: 18
+    phosphorus: 16
+    vitK: 14
+    calcium: 14
+    thiamin: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 57.9
     ultraProcessedPct: 23.1

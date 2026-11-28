@@ -122,10 +122,41 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 3
-    band: low
-    nrf: 10.7
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 11.2
+    nr: 21.5
+    lim: 10.3
+    penalties:
+      satFat: 6.5
+      freeSugar: 0
+      sodium: 3.8
+    coverage: 1
+    energySources:
+      - name: "brown arborio rice"
+        pct: 37
+      - name: "olive oil"
+        pct: 30
+      - name: "extra virgin olive oil"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 134
+    vitE: 48
+    vitK: 34
+    magnesium: 31
+    copper: 30
+    phosphorus: 29
+    vitB6: 27
+    thiamin: 24
+    niacin: 24
+    calcium: 22
+    zinc: 22
+    pantothenicAcid: 21
+    riboflavin: 11
+    iron: 11
+    selenium: 10
   processing:
     minimallyProcessedPct: 89.4
     ultraProcessedPct: 0

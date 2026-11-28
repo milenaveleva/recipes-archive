@@ -162,10 +162,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 20.7
-    version: NRF9.3
+    nrf: 22.7
+    nr: 36.2
+    lim: 13.5
+    penalties:
+      satFat: 9.8
+      freeSugar: 0
+      sodium: 3.6
+    coverage: 0.68
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 39
+      - name: "burrata"
+        pct: 26
+      - name: "whole-wheat penne"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 153
+    manganese: 138
+    vitK: 114
+    vitB12: 100
+    copper: 85
+    vitE: 67
+    phosphorus: 61
+    calcium: 59
+    zinc: 58
+    vitC: 46
+    riboflavin: 43
+    niacin: 42
+    magnesium: 39
+    vitB6: 38
+    thiamin: 34
+    vitA: 33
+    iron: 33
+    pantothenicAcid: 28
+    folate: 26
+    potassium: 19
   processing:
     minimallyProcessedPct: 68.2
     ultraProcessedPct: 0

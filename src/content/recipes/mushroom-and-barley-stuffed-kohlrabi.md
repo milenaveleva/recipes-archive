@@ -155,8 +155,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.9
-    version: NRF9.3
+    nrf: 63.9
+    nr: 74.2
+    lim: 10.3
+    penalties:
+      satFat: 1.2
+      freeSugar: 0
+      sodium: 9.1
+    coverage: 0.94
+    energySources:
+      - name: "pearl barley"
+        pct: 63
+      - name: "sunflower oil"
+        pct: 13
+      - name: "kohlrabi"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 112
+    vitK: 107
+    copper: 93
+    selenium: 67
+    manganese: 67
+    niacin: 42
+    vitB6: 36
+    riboflavin: 30
+    magnesium: 28
+    phosphorus: 27
+    vitE: 26
+    potassium: 25
+    thiamin: 24
+    pantothenicAcid: 23
+    iron: 21
+    zinc: 21
+    folate: 16
+    choline: 13
   processing:
     minimallyProcessedPct: 95.2
     ultraProcessedPct: 3.7

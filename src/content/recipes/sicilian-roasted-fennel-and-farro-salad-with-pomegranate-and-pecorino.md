@@ -142,8 +142,42 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.1
-    version: NRF9.3
+    nrf: 33.4
+    nr: 45.8
+    lim: 12.4
+    penalties:
+      satFat: 9.6
+      freeSugar: 0.2
+      sodium: 2.6
+    coverage: 0.46
+    energySources:
+      - name: "farro"
+        pct: 48
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "shelled plain pistachios"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 178
+    manganese: 114
+    copper: 75
+    phosphorus: 42
+    magnesium: 39
+    zinc: 39
+    niacin: 36
+    thiamin: 33
+    vitB6: 31
+    vitC: 28
+    iron: 25
+    potassium: 25
+    vitE: 23
+    folate: 23
+    calcium: 21
+    vitA: 16
+    riboflavin: 13
+    pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 89.8
     ultraProcessedPct: 0

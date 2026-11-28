@@ -204,10 +204,33 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -0.7
-    version: NRF9.3
+    nrf: 0.9
+    nr: 18.3
+    lim: 17.4
+    penalties:
+      satFat: 2.4
+      freeSugar: 14.8
+      sodium: 0.1
+    coverage: 0.86
+    energySources:
+      - name: "raw honey"
+        pct: 27
+      - name: "gluten-free oat flour"
+        pct: 27
+      - name: "extra virgin olive oil"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 67
+    copper: 17
+    selenium: 15
+    thiamin: 14
+    magnesium: 12
+    phosphorus: 12
+    zinc: 10
   processing:
     minimallyProcessedPct: 97.8
     ultraProcessedPct: 0

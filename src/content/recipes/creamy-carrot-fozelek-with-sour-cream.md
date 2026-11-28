@@ -182,8 +182,41 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 96.4
-    version: NRF9.3
+    nrf: 106.2
+    nr: 129.8
+    lim: 23.7
+    penalties:
+      satFat: 3.4
+      freeSugar: 0.2
+      sodium: 20
+    coverage: 0.92
+    energySources:
+      - name: "carrots"
+        pct: 34
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "pumpkin seeds"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 172
+    vitK: 113
+    manganese: 45
+    copper: 34
+    vitC: 23
+    vitB6: 22
+    magnesium: 22
+    thiamin: 18
+    niacin: 18
+    vitE: 17
+    potassium: 17
+    phosphorus: 16
+    riboflavin: 14
+    zinc: 14
+    folate: 13
+    iron: 13
+    pantothenicAcid: 12
   processing:
     minimallyProcessedPct: 89.7
     ultraProcessedPct: 6.9

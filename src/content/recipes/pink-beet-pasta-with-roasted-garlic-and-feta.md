@@ -118,10 +118,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 19.1
-    version: NRF9.3
+    nrf: 22.9
+    nr: 36.6
+    lim: 13.7
+    penalties:
+      satFat: 7.6
+      freeSugar: 0
+      sodium: 6.1
+    coverage: 0.52
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 43
+      - name: "feta cheese"
+        pct: 26
+      - name: "rapeseed oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 138
+    selenium: 137
+    vitK: 113
+    copper: 60
+    riboflavin: 58
+    vitB6: 46
+    vitB12: 46
+    zinc: 45
+    folate: 43
+    phosphorus: 43
+    niacin: 36
+    thiamin: 33
+    magnesium: 33
+    pantothenicAcid: 31
+    calcium: 31
+    iron: 24
+    vitC: 21
+    vitE: 20
+    potassium: 14
+    vitA: 13
   processing:
     minimallyProcessedPct: 73.9
     ultraProcessedPct: 0

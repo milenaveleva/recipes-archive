@@ -118,10 +118,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 7
-    band: high
-    nrf: 43.7
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 45.8
+    nr: 57.3
+    lim: 11.5
+    penalties:
+      satFat: 4.6
+      freeSugar: 0
+      sodium: 6.8
+    coverage: 0.41
+    energySources:
+      - name: "whole-wheat rigatoni"
+        pct: 52
+      - name: "extra virgin olive oil"
+        pct: 23
+      - name: "butternut squash"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 121
+    manganese: 120
+    vitA: 80
+    copper: 54
+    niacin: 39
+    magnesium: 36
+    phosphorus: 32
+    vitC: 31
+    vitE: 31
+    thiamin: 30
+    zinc: 29
+    vitB6: 27
+    pantothenicAcid: 25
+    vitK: 24
+    calcium: 23
+    iron: 21
+    folate: 18
+    riboflavin: 17
+    potassium: 14
   processing:
     minimallyProcessedPct: 88.6
     ultraProcessedPct: 0

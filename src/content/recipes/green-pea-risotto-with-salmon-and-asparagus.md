@@ -183,10 +183,48 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 3
-    band: low
-    nrf: 13
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 14.5
+    nr: 31.7
+    lim: 17.2
+    penalties:
+      satFat: 5.7
+      freeSugar: 0.2
+      sodium: 11.3
+    coverage: 1
+    energySources:
+      - name: "brown arborio rice"
+        pct: 31
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "salmon fillet"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 144
+    vitB12: 105
+    niacin: 87
+    vitB6: 69
+    vitE: 58
+    thiamin: 57
+    pantothenicAcid: 55
+    selenium: 53
+    copper: 51
+    vitK: 50
+    phosphorus: 49
+    vitD: 44
+    magnesium: 41
+    riboflavin: 37
+    zinc: 30
+    vitC: 28
+    vitA: 22
+    potassium: 20
+    folate: 19
+    choline: 18
+    calcium: 18
+    iron: 18
   processing:
     minimallyProcessedPct: 91.1
     ultraProcessedPct: 0

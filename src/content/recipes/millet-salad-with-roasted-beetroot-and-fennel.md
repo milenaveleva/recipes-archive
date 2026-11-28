@@ -122,8 +122,40 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.8
-    version: NRF9.3
+    nrf: 34
+    nr: 44.9
+    lim: 10.9
+    penalties:
+      satFat: 1.7
+      freeSugar: 0
+      sodium: 9.2
+    coverage: 0.92
+    energySources:
+      - name: "millet"
+        pct: 61
+      - name: "chickpeas"
+        pct: 17
+      - name: "avocado"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 107
+    copper: 97
+    folate: 43
+    vitC: 41
+    thiamin: 32
+    magnesium: 32
+    niacin: 30
+    vitK: 29
+    vitB6: 28
+    pantothenicAcid: 27
+    phosphorus: 26
+    riboflavin: 24
+    iron: 23
+    zinc: 21
+    potassium: 17
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -200,10 +200,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 7
-    band: high
-    nrf: 42
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 46.3
+    nr: 61.8
+    lim: 15.6
+    penalties:
+      satFat: 6.6
+      freeSugar: 0.1
+      sodium: 8.8
+    coverage: 0.96
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 46
+      - name: "tahini"
+        pct: 17
+      - name: "cauliflower"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 88
+    vitK: 70
+    copper: 42
+    vitB6: 30
+    folate: 28
+    pantothenicAcid: 27
+    manganese: 27
+    thiamin: 25
+    vitE: 22
+    phosphorus: 19
+    riboflavin: 18
+    potassium: 16
+    choline: 15
+    magnesium: 13
+    zinc: 13
+    iron: 12
+    niacin: 11
+    calcium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

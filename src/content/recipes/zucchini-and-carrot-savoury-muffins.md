@@ -112,10 +112,32 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 41.4
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 42.2
+    nr: 49.9
+    lim: 7.7
+    penalties:
+      satFat: 5.5
+      freeSugar: 0
+      sodium: 2.2
+    coverage: 0.69
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 51
+      - name: "sunflower oil"
+        pct: 25
+      - name: "eggs"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 33
+    selenium: 15
+    copper: 14
+    vitE: 13
+    phosphorus: 11
+    zinc: 10
   processing:
     minimallyProcessedPct: 90.2
     ultraProcessedPct: 0

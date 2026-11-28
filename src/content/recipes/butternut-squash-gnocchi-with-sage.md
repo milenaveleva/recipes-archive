@@ -109,8 +109,43 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.5
-    version: NRF9.3
+    nrf: 48
+    nr: 58.9
+    lim: 10.9
+    penalties:
+      satFat: 2.6
+      freeSugar: 0
+      sodium: 8.3
+    coverage: 0.55
+    energySources:
+      - name: "whole-grain spelt flour"
+        pct: 72
+      - name: "butternut squash"
+        pct: 10
+      - name: "extra virgin olive oil"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 121
+    copper: 60
+    vitA: 53
+    magnesium: 35
+    niacin: 34
+    phosphorus: 33
+    zinc: 33
+    thiamin: 25
+    iron: 25
+    selenium: 25
+    vitB6: 21
+    pantothenicAcid: 19
+    vitC: 18
+    vitE: 17
+    vitK: 16
+    riboflavin: 16
+    potassium: 14
+    folate: 13
+    calcium: 12
   processing:
     minimallyProcessedPct: 95
     ultraProcessedPct: 0

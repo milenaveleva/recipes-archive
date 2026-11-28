@@ -145,10 +145,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 33.1
-    version: NRF9.3
+    nrf: 37.5
+    nr: 49
+    lim: 11.5
+    penalties:
+      satFat: 5.4
+      freeSugar: 0
+      sodium: 6.1
+    coverage: 0.49
+    energySources:
+      - name: "whole-wheat rigatoni"
+        pct: 46
+      - name: "Parmesan"
+        pct: 17
+      - name: "plant-based cooking cream"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 129
+    selenium: 127
+    copper: 91
+    vitK: 50
+    vitE: 47
+    niacin: 44
+    phosphorus: 43
+    magnesium: 37
+    zinc: 37
+    vitB6: 36
+    thiamin: 35
+    calcium: 33
+    iron: 31
+    pantothenicAcid: 29
+    vitC: 27
+    riboflavin: 26
+    folate: 21
+    potassium: 18
+    vitB12: 15
+    vitA: 10
   processing:
     minimallyProcessedPct: 56.6
     ultraProcessedPct: 15.8

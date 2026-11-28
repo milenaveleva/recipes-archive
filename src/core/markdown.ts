@@ -77,8 +77,16 @@ export interface DraftNutrition {
     score: number;
     band: 'poor' | 'low' | 'moderate' | 'high' | 'excellent';
     nrf: number;
+    nr?: number;
+    lim?: number;
+    penalties?: { satFat: number; freeSugar: number; sodium: number };
+    coverage?: number;
+    energySources?: { name: string; pct: number }[];
     version?: string;
+    anchors?: string;
   };
+  /** Per-serving % of the FDA Daily Value for each vitamin and mineral at 10 % or more. */
+  micronutrients?: Record<string, number>;
   /** Food-processing score (NOVA, energy-weighted). */
   processing?: {
     minimallyProcessedPct: number;

@@ -125,10 +125,44 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -3.2
-    version: NRF9.3
+    nrf: -1.8
+    nr: 25.9
+    lim: 27.8
+    penalties:
+      satFat: 18.9
+      freeSugar: 5.6
+      sodium: 3.3
+    coverage: 1
+    energySources:
+      - name: "mascarpone"
+        pct: 58
+      - name: "eggs"
+        pct: 19
+      - name: "whole-wheat flour"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 58
+    vitA: 40
+    riboflavin: 40
+    choline: 38
+    vitB12: 31
+    manganese: 30
+    pantothenicAcid: 29
+    phosphorus: 23
+    copper: 21
+    zinc: 18
+    vitB6: 12
+    iron: 12
+    magnesium: 11
+    vitE: 10
+    thiamin: 10
+    niacin: 10
+    folate: 10
+    calcium: 10
   processing:
     minimallyProcessedPct: 42.2
     ultraProcessedPct: 0

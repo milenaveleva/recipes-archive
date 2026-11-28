@@ -120,10 +120,40 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 3
-    band: low
-    nrf: 11.2
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 11.4
+    nr: 29.2
+    lim: 17.8
+    penalties:
+      satFat: 6.1
+      freeSugar: 0
+      sodium: 11.7
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 42
+      - name: "eggs"
+        pct: 26
+      - name: "slices whole-wheat baguette"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 48
+    choline: 25
+    riboflavin: 23
+    thiamin: 18
+    vitB12: 18
+    vitE: 17
+    folate: 15
+    pantothenicAcid: 13
+    vitB6: 13
+    phosphorus: 13
+    manganese: 13
+    copper: 12
+    vitA: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 75
     ultraProcessedPct: 0

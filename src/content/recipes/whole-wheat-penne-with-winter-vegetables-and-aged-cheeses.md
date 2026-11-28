@@ -173,10 +173,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
-    band: moderate
-    nrf: 29.1
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 31.1
+    nr: 40.8
+    lim: 9.8
+    penalties:
+      satFat: 5
+      freeSugar: 0
+      sodium: 4.7
+    coverage: 0.47
+    energySources:
+      - name: "whole-wheat penne (or rigatoni or garganelli)"
+        pct: 39
+      - name: "extra virgin olive oil"
+        pct: 34
+      - name: "plant-based cooking cream"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 130
+    manganese: 128
+    selenium: 122
+    copper: 61
+    vitC: 60
+    vitE: 55
+    phosphorus: 34
+    niacin: 33
+    magnesium: 33
+    zinc: 30
+    vitB6: 29
+    folate: 28
+    iron: 27
+    thiamin: 26
+    riboflavin: 22
+    pantothenicAcid: 22
+    calcium: 20
+    vitA: 13
+    potassium: 11
   processing:
     minimallyProcessedPct: 82
     ultraProcessedPct: 10.6

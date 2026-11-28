@@ -134,10 +134,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 6.3
-    version: NRF9.3
+    nrf: 7.8
+    nr: 27.2
+    lim: 19.4
+    penalties:
+      satFat: 18.7
+      freeSugar: 0.1
+      sodium: 0.7
+    coverage: 0.63
+    energySources:
+      - name: "coconut cream"
+        pct: 37
+      - name: "brown rice"
+        pct: 33
+      - name: "olive oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 183
+    copper: 127
+    phosphorus: 51
+    magnesium: 43
+    zinc: 41
+    niacin: 40
+    thiamin: 35
+    vitB6: 32
+    selenium: 31
+    iron: 28
+    vitE: 25
+    potassium: 23
+    pantothenicAcid: 22
+    vitK: 18
+    vitC: 15
+    folate: 11
+    calcium: 10
   processing:
     minimallyProcessedPct: 61.4
     ultraProcessedPct: 1.6

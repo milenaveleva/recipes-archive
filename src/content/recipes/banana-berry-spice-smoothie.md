@@ -98,10 +98,38 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 54.5
-    version: NRF9.3
+    nrf: 70.8
+    nr: 86.4
+    lim: 15.6
+    penalties:
+      satFat: 1.3
+      freeSugar: 10.1
+      sodium: 4.2
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 52
+      - name: "frozen raspberries"
+        pct: 17
+      - name: "coconut water"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 63
+    manganese: 54
+    vitB6: 32
+    copper: 29
+    magnesium: 24
+    potassium: 23
+    riboflavin: 22
+    pantothenicAcid: 16
+    folate: 15
+    thiamin: 13
+    niacin: 11
+    iron: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

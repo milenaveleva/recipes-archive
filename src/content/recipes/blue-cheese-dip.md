@@ -102,10 +102,28 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -1.8
-    version: NRF9.3
+    nrf: 0.1
+    nr: 36.3
+    lim: 36.1
+    penalties:
+      satFat: 22
+      freeSugar: 0.2
+      sodium: 14
+    coverage: 0.79
+    energySources:
+      - name: "blue cheese"
+        pct: 73
+      - name: "Greek yogurt"
+        pct: 19
+      - name: "plant-based sour cream"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 15
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 20.9
     ultraProcessedPct: 5.7

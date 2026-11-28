@@ -117,8 +117,38 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.5
-    version: NRF9.3
+    nrf: 34.3
+    nr: 42.8
+    lim: 8.6
+    penalties:
+      satFat: 2.1
+      freeSugar: 0
+      sodium: 6.5
+    coverage: 0.92
+    energySources:
+      - name: "chickpeas"
+        pct: 70
+      - name: "sunflower oil"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 187
+    vitK: 144
+    folate: 66
+    copper: 58
+    vitE: 47
+    iron: 27
+    thiamin: 26
+    vitB6: 26
+    zinc: 25
+    vitC: 22
+    pantothenicAcid: 20
+    phosphorus: 20
+    choline: 19
+    magnesium: 18
+    potassium: 15
+    riboflavin: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -121,8 +121,44 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 21.6
-    version: NRF9.3
+    nrf: 27.8
+    nr: 47.1
+    lim: 19.3
+    penalties:
+      satFat: 13.9
+      freeSugar: 0
+      sodium: 5.4
+    coverage: 0.97
+    energySources:
+      - name: "halloumi cheese"
+        pct: 47
+      - name: "olive oil"
+        pct: 23
+      - name: "mixed seeds"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 57
+    vitE: 52
+    copper: 42
+    calcium: 41
+    phosphorus: 36
+    selenium: 35
+    zinc: 27
+    riboflavin: 26
+    vitA: 25
+    vitB6: 24
+    manganese: 23
+    magnesium: 22
+    folate: 21
+    thiamin: 20
+    vitC: 17
+    niacin: 15
+    pantothenicAcid: 13
+    vitB12: 13
+    potassium: 13
+    iron: 11
   processing:
     minimallyProcessedPct: 53.1
     ultraProcessedPct: 0

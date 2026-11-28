@@ -81,10 +81,31 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 5.8
-    version: NRF9.3
+    score: 3
+    band: low
+    nrf: 20.9
+    nr: 27
+    lim: 6.1
+    penalties:
+      satFat: 0.8
+      freeSugar: 3.5
+      sodium: 1.8
+    coverage: 0.37
+    energySources:
+      - name: "ripe"
+        pct: 51
+      - name: "oat milk"
+        pct: 47
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 28
+    vitB6: 27
+    copper: 18
+    vitC: 12
+    magnesium: 11
+    thiamin: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 52.9
     ultraProcessedPct: 47.1

@@ -114,8 +114,41 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.2
-    version: NRF9.3
+    nrf: 55.2
+    nr: 71.9
+    lim: 16.7
+    penalties:
+      satFat: 10.2
+      freeSugar: 0
+      sodium: 6.5
+    coverage: 0.88
+    energySources:
+      - name: "sweet potatoes"
+        pct: 42
+      - name: "aged cheese"
+        pct: 40
+      - name: "plant-based cooking cream"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 186
+    copper: 50
+    vitB6: 36
+    pantothenicAcid: 34
+    calcium: 34
+    manganese: 33
+    phosphorus: 30
+    selenium: 29
+    riboflavin: 28
+    zinc: 25
+    vitE: 24
+    vitB12: 23
+    magnesium: 21
+    potassium: 19
+    thiamin: 17
+    folate: 12
+    iron: 10
   processing:
     minimallyProcessedPct: 45.3
     ultraProcessedPct: 15.1

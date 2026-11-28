@@ -128,10 +128,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 33.4
-    version: NRF9.3
+    nrf: 35.3
+    nr: 54.6
+    lim: 19.3
+    penalties:
+      satFat: 4.5
+      freeSugar: 0
+      sodium: 14.8
+    coverage: 0.41
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 49
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "butternut squash"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 126
+    selenium: 121
+    vitA: 71
+    vitK: 65
+    copper: 58
+    vitE: 39
+    niacin: 38
+    magnesium: 37
+    phosphorus: 32
+    thiamin: 30
+    vitB6: 30
+    zinc: 30
+    vitC: 25
+    calcium: 25
+    iron: 25
+    pantothenicAcid: 22
+    folate: 19
+    riboflavin: 17
+    potassium: 13
   processing:
     minimallyProcessedPct: 83.2
     ultraProcessedPct: 6.6

@@ -110,10 +110,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 35.9
-    version: NRF9.3
+    nrf: 37.4
+    nr: 42.9
+    lim: 5.6
+    penalties:
+      satFat: 4.3
+      freeSugar: 0.2
+      sodium: 1.1
+    coverage: 0.45
+    energySources:
+      - name: "salmon fillet"
+        pct: 40
+      - name: "whole-wheat spaghetti"
+        pct: 36
+      - name: "plant-based crème fraîche"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 182
+    vitB12: 151
+    manganese: 119
+    niacin: 115
+    copper: 81
+    vitE: 74
+    vitB6: 70
+    vitD: 66
+    pantothenicAcid: 57
+    phosphorus: 56
+    thiamin: 55
+    riboflavin: 39
+    magnesium: 39
+    vitK: 38
+    zinc: 35
+    folate: 33
+    iron: 29
+    choline: 25
+    vitC: 23
+    potassium: 21
+    vitA: 12
   processing:
     minimallyProcessedPct: 80.1
     ultraProcessedPct: 19.9

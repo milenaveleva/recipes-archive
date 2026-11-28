@@ -131,10 +131,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 20
-    version: NRF9.3
+    nrf: 21.1
+    nr: 38
+    lim: 16.9
+    penalties:
+      satFat: 8.5
+      freeSugar: 0.1
+      sodium: 8.2
+    coverage: 0.52
+    energySources:
+      - name: "whole-wheat tagliatelle"
+        pct: 37
+      - name: "ricotta cheese"
+        pct: 20
+      - name: "extra virgin olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 176
+    selenium: 133
+    copper: 72
+    vitK: 63
+    phosphorus: 51
+    vitB12: 47
+    riboflavin: 45
+    calcium: 44
+    zinc: 44
+    magnesium: 43
+    niacin: 35
+    pantothenicAcid: 30
+    vitE: 28
+    thiamin: 26
+    vitA: 25
+    folate: 25
+    iron: 24
+    vitB6: 23
+    vitC: 19
+    potassium: 14
   processing:
     minimallyProcessedPct: 69.3
     ultraProcessedPct: 0

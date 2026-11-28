@@ -201,8 +201,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 43.9
-    version: NRF9.3
+    nrf: 49.6
+    nr: 58.1
+    lim: 8.5
+    penalties:
+      satFat: 3.4
+      freeSugar: 0
+      sodium: 5.1
+    coverage: 0.89
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 30
+      - name: "potatoes"
+        pct: 13
+      - name: "borlotti beans"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 105
+    copper: 103
+    vitK: 101
+    vitB6: 54
+    folate: 53
+    vitC: 51
+    thiamin: 45
+    vitE: 44
+    iron: 41
+    magnesium: 40
+    potassium: 39
+    niacin: 37
+    selenium: 36
+    phosphorus: 35
+    vitA: 32
+    zinc: 31
+    pantothenicAcid: 29
+    riboflavin: 25
+    calcium: 18
+    choline: 15
   processing:
     minimallyProcessedPct: 87.8
     ultraProcessedPct: 0

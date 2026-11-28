@@ -144,10 +144,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 5
-    band: moderate
-    nrf: 24.6
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 27.1
+    nr: 40.6
+    lim: 13.4
+    penalties:
+      satFat: 7.8
+      freeSugar: 0
+      sodium: 5.7
+    coverage: 0.52
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 52
+      - name: "feta cheese"
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 128
+    manganese: 115
+    vitK: 65
+    copper: 58
+    riboflavin: 48
+    zinc: 38
+    niacin: 37
+    phosphorus: 36
+    vitB6: 30
+    vitC: 29
+    thiamin: 29
+    magnesium: 28
+    pantothenicAcid: 26
+    calcium: 25
+    folate: 22
+    iron: 21
+    vitE: 19
+    vitB12: 19
+    vitA: 12
+    potassium: 12
   processing:
     minimallyProcessedPct: 74.2
     ultraProcessedPct: 0

@@ -160,10 +160,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 5
-    band: moderate
-    nrf: 25.1
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 29
+    nr: 56.4
+    lim: 27.5
+    penalties:
+      satFat: 11.6
+      freeSugar: 0.3
+      sodium: 15.6
+    coverage: 0.84
+    energySources:
+      - name: "trappista cheese"
+        pct: 38
+      - name: "leeks"
+        pct: 26
+      - name: "extra virgin olive oil"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 100
+    manganese: 57
+    copper: 38
+    calcium: 30
+    vitA: 27
+    vitB6: 26
+    phosphorus: 26
+    folate: 25
+    iron: 24
+    selenium: 23
+    vitC: 20
+    zinc: 20
+    riboflavin: 19
+    magnesium: 19
+    vitE: 18
+    thiamin: 14
+    vitB12: 13
+    potassium: 11
   processing:
     minimallyProcessedPct: 47.7
     ultraProcessedPct: 13

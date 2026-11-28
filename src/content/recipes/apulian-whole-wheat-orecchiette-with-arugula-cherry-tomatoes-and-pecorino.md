@@ -116,8 +116,42 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.9
-    version: NRF9.3
+    nrf: 32.6
+    nr: 44.2
+    lim: 11.6
+    penalties:
+      satFat: 4.7
+      freeSugar: 0
+      sodium: 6.9
+    coverage: 0.34
+    energySources:
+      - name: "whole-wheat orecchiette pasta"
+        pct: 62
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "aged pecorino"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 118
+    manganese: 114
+    copper: 49
+    vitK: 37
+    niacin: 32
+    phosphorus: 31
+    vitC: 29
+    magnesium: 28
+    zinc: 28
+    thiamin: 24
+    riboflavin: 20
+    folate: 19
+    calcium: 19
+    pantothenicAcid: 18
+    vitB6: 18
+    vitE: 17
+    iron: 17
+    vitA: 13
   processing:
     minimallyProcessedPct: 87.1
     ultraProcessedPct: 0

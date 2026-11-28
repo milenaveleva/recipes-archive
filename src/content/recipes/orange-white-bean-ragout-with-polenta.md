@@ -195,8 +195,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 45.1
-    version: NRF9.3
+    nrf: 47.2
+    nr: 54.4
+    lim: 7.2
+    penalties:
+      satFat: 1.7
+      freeSugar: 1.2
+      sodium: 4.3
+    coverage: 0.85
+    energySources:
+      - name: "cornmeal"
+        pct: 33
+      - name: "white beans"
+        pct: 20
+      - name: "plain tofu"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 125
+    copper: 111
+    thiamin: 78
+    calcium: 61
+    selenium: 53
+    folate: 51
+    iron: 51
+    magnesium: 45
+    vitK: 44
+    vitB6: 38
+    phosphorus: 38
+    zinc: 37
+    vitC: 34
+    potassium: 28
+    riboflavin: 24
+    pantothenicAcid: 19
+    niacin: 17
+    vitE: 13
+    vitA: 11
+    choline: 10
   processing:
     minimallyProcessedPct: 78.1
     ultraProcessedPct: 1.8

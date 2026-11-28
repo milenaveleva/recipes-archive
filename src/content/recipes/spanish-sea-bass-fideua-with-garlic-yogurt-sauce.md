@@ -168,10 +168,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 36.2
-    version: NRF9.3
+    nrf: 39.3
+    nr: 52
+    lim: 12.7
+    penalties:
+      satFat: 2.8
+      freeSugar: 0.2
+      sodium: 9.7
+    coverage: 0.68
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 48
+      - name: "sea bass fillet"
+        pct: 21
+      - name: "extra virgin olive oil"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 202
+    manganese: 116
+    vitK: 80
+    copper: 60
+    vitC: 58
+    vitB6: 53
+    niacin: 49
+    phosphorus: 44
+    magnesium: 39
+    thiamin: 38
+    pantothenicAcid: 37
+    riboflavin: 36
+    vitD: 32
+    zinc: 31
+    vitE: 29
+    vitB12: 22
+    iron: 22
+    folate: 19
+    vitA: 17
+    choline: 17
+    potassium: 17
   processing:
     minimallyProcessedPct: 95.7
     ultraProcessedPct: 0

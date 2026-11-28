@@ -225,10 +225,36 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 0.5
-    version: NRF9.3
+    nrf: 5.8
+    nr: 34.6
+    lim: 28.8
+    penalties:
+      satFat: 2.9
+      freeSugar: 2.2
+      sodium: 23.7
+    coverage: 0.92
+    energySources:
+      - name: "raw cashews"
+        pct: 36
+      - name: "slices whole-grain gluten-free bread"
+        pct: 32
+      - name: "white onions"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 55
+    manganese: 33
+    magnesium: 19
+    thiamin: 18
+    vitB6: 18
+    riboflavin: 16
+    phosphorus: 15
+    zinc: 14
+    iron: 12
+    vitC: 11
   processing:
     minimallyProcessedPct: 62.3
     ultraProcessedPct: 32

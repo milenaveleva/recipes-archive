@@ -165,10 +165,37 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 1.4
-    version: NRF9.3
+    nrf: 6.7
+    nr: 19.9
+    lim: 13.2
+    penalties:
+      satFat: 7.3
+      freeSugar: 5.9
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 30
+      - name: "pecans"
+        pct: 24
+      - name: "gluten-free rolled oats"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 84
+    copper: 45
+    vitE: 22
+    thiamin: 16
+    magnesium: 15
+    zinc: 15
+    selenium: 13
+    vitK: 12
+    iron: 11
+    phosphorus: 11
+    pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

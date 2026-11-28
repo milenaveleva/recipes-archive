@@ -79,10 +79,25 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 10.9
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 40.6
+    nr: 43.9
+    lim: 3.2
+    penalties:
+      satFat: 2.7
+      freeSugar: 0
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "banana"
+        pct: 48
+      - name: "apple"
+        pct: 21
+      - name: "blueberries"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

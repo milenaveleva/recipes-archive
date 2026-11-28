@@ -151,10 +151,31 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 16.1
-    version: NRF9.3
+    score: 5
+    band: moderate
+    nrf: 38.1
+    nr: 47.9
+    lim: 9.8
+    penalties:
+      satFat: 1.6
+      freeSugar: 7.4
+      sodium: 0.8
+    coverage: 0.88
+    energySources:
+      - name: "mixed berries"
+        pct: 33
+      - name: "plant-based whipping cream"
+        pct: 24
+      - name: "apples"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 41
+    vitC: 40
+    vitK: 29
+    copper: 23
+    vitE: 21
   processing:
     minimallyProcessedPct: 76.3
     ultraProcessedPct: 23.7

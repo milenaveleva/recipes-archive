@@ -153,8 +153,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.9
-    version: NRF9.3
+    nrf: 55.2
+    nr: 60.1
+    lim: 4.9
+    penalties:
+      satFat: 4.3
+      freeSugar: 0.1
+      sodium: 0.5
+    coverage: 0.66
+    energySources:
+      - name: "quinoa"
+        pct: 41
+      - name: "olive oil"
+        pct: 26
+      - name: "avocados"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 75
+    vitC: 67
+    vitK: 67
+    manganese: 60
+    vitE: 43
+    magnesium: 35
+    folate: 31
+    pantothenicAcid: 27
+    vitB6: 27
+    thiamin: 25
+    phosphorus: 25
+    riboflavin: 23
+    potassium: 22
+    zinc: 21
+    vitA: 18
+    iron: 18
+    niacin: 15
+    choline: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

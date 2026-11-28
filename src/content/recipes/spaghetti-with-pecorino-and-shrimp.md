@@ -121,10 +121,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 3
-    band: low
-    nrf: 13.2
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 13.7
+    nr: 26.9
+    lim: 13.2
+    penalties:
+      satFat: 7.4
+      freeSugar: 0
+      sodium: 5.8
+    coverage: 0.28
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 52
+      - name: "whole-wheat spaghetti"
+        pct: 26
+      - name: "aged pecorino cheese"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 124
+    manganese: 123
+    copper: 90
+    vitE: 65
+    phosphorus: 61
+    zinc: 44
+    vitK: 43
+    calcium: 41
+    magnesium: 34
+    niacin: 29
+    riboflavin: 22
+    iron: 21
+    thiamin: 19
+    pantothenicAcid: 17
+    vitB6: 13
+    folate: 11
+    vitB12: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 85.9
     ultraProcessedPct: 0

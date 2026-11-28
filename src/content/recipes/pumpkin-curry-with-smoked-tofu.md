@@ -162,8 +162,43 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.2
-    version: NRF9.3
+    nrf: 49.1
+    nr: 58.4
+    lim: 9.2
+    penalties:
+      satFat: 4.6
+      freeSugar: 0.1
+      sodium: 4.5
+    coverage: 0.78
+    energySources:
+      - name: "brown rice"
+        pct: 54
+      - name: "smoked tofu"
+        pct: 20
+      - name: "Hokkaido pumpkin"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 165
+    copper: 90
+    vitA: 58
+    selenium: 53
+    thiamin: 48
+    calcium: 45
+    niacin: 43
+    magnesium: 42
+    vitB6: 41
+    phosphorus: 39
+    zinc: 33
+    iron: 30
+    vitC: 26
+    riboflavin: 25
+    pantothenicAcid: 24
+    potassium: 23
+    vitE: 21
+    folate: 16
+    vitK: 15
   processing:
     minimallyProcessedPct: 71.8
     ultraProcessedPct: 0.7

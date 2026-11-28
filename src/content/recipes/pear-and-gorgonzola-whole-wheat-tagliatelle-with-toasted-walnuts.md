@@ -119,10 +119,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 3
-    band: low
-    nrf: 10
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 13.1
+    nr: 29.7
+    lim: 16.6
+    penalties:
+      satFat: 9.3
+      freeSugar: 0
+      sodium: 7.3
+    coverage: 0.44
+    energySources:
+      - name: "whole-wheat tagliatelle"
+        pct: 38
+      - name: "gorgonzola"
+        pct: 24
+      - name: "walnuts"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 132
+    manganese: 131
+    copper: 77
+    phosphorus: 44
+    zinc: 42
+    calcium: 34
+    niacin: 33
+    magnesium: 32
+    riboflavin: 31
+    pantothenicAcid: 29
+    thiamin: 23
+    vitB6: 21
+    vitB12: 20
+    folate: 17
+    iron: 17
+    vitE: 15
+    vitA: 14
+    vitK: 11
   processing:
     minimallyProcessedPct: 70.4
     ultraProcessedPct: 0

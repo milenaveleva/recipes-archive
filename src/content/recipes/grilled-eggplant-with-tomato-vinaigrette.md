@@ -129,8 +129,32 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 43.1
-    version: NRF9.3
+    nrf: 52.2
+    nr: 61.6
+    lim: 9.4
+    penalties:
+      satFat: 5.6
+      freeSugar: 0
+      sodium: 3.8
+    coverage: 0.97
+    energySources:
+      - name: "olive oil"
+        pct: 68
+      - name: "eggplant"
+        pct: 18
+      - name: "cherry tomatoes"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 31
+    vitC: 27
+    vitE: 21
+    manganese: 21
+    copper: 20
+    vitA: 11
+    potassium: 11
+    vitB6: 10
   processing:
     minimallyProcessedPct: 99.6
     ultraProcessedPct: 0

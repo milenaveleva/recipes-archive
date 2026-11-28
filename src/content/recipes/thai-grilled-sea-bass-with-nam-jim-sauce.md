@@ -152,10 +152,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 25.1
-    version: NRF9.3
+    score: 3
+    band: low
+    nrf: 25.7
+    nr: 45
+    lim: 19.3
+    penalties:
+      satFat: 2.2
+      freeSugar: 2
+      sodium: 15.2
+    coverage: 0.98
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 44
+      - name: "sea bass fillets"
+        pct: 29
+      - name: "sunflower oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 164
+    manganese: 133
+    vitB6: 78
+    niacin: 58
+    magnesium: 56
+    vitE: 54
+    phosphorus: 53
+    vitD: 50
+    thiamin: 49
+    pantothenicAcid: 41
+    copper: 41
+    vitC: 32
+    vitK: 28
+    riboflavin: 28
+    vitB12: 28
+    choline: 27
+    zinc: 27
+    potassium: 21
+    iron: 17
+    vitA: 14
+    folate: 14
   processing:
     minimallyProcessedPct: 98.6
     ultraProcessedPct: 0

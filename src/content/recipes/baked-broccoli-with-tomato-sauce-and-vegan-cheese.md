@@ -136,8 +136,40 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.1
-    version: NRF9.3
+    nrf: 62.3
+    nr: 100.6
+    lim: 38.3
+    penalties:
+      satFat: 14.5
+      freeSugar: 3.2
+      sodium: 20.6
+    coverage: 0.89
+    energySources:
+      - name: "vegan cheese"
+        pct: 31
+      - name: "sunflower oil"
+        pct: 25
+      - name: "jar sun-dried tomato and cranberry vegetable spread"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 124
+    vitC: 109
+    vitE: 35
+    folate: 22
+    copper: 20
+    vitA: 17
+    vitB6: 17
+    manganese: 17
+    riboflavin: 16
+    potassium: 16
+    thiamin: 14
+    niacin: 12
+    pantothenicAcid: 12
+    magnesium: 11
+    iron: 10
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 50
     ultraProcessedPct: 50

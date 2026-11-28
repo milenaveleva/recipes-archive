@@ -109,8 +109,41 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.6
-    version: NRF9.3
+    nrf: 70.5
+    nr: 84.1
+    lim: 13.6
+    penalties:
+      satFat: 0.4
+      freeSugar: 0.1
+      sodium: 13.1
+    coverage: 1
+    energySources:
+      - name: "white beans (cannellini)"
+        pct: 67
+      - name: "potatoes"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 70
+    manganese: 64
+    vitK: 51
+    vitA: 42
+    folate: 39
+    iron: 38
+    vitB6: 32
+    magnesium: 31
+    potassium: 30
+    vitC: 27
+    thiamin: 26
+    zinc: 23
+    phosphorus: 20
+    selenium: 17
+    calcium: 15
+    riboflavin: 14
+    pantothenicAcid: 14
+    niacin: 12
+    choline: 11
   processing:
     minimallyProcessedPct: 96.6
     ultraProcessedPct: 0

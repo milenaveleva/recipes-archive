@@ -168,10 +168,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 7
-    band: high
-    nrf: 41.6
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 44.8
+    nr: 60.8
+    lim: 16
+    penalties:
+      satFat: 4.5
+      freeSugar: 2.9
+      sodium: 8.6
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 41
+      - name: "extra virgin olive oil"
+        pct: 29
+      - name: "cauliflower"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 101
+    manganese: 101
+    vitC: 84
+    copper: 41
+    vitB6: 37
+    pantothenicAcid: 32
+    vitE: 30
+    thiamin: 28
+    selenium: 28
+    folate: 27
+    magnesium: 27
+    phosphorus: 27
+    riboflavin: 25
+    zinc: 25
+    niacin: 24
+    iron: 23
+    potassium: 20
+    choline: 17
+    vitA: 14
+    calcium: 12
   processing:
     minimallyProcessedPct: 95.9
     ultraProcessedPct: 4.1

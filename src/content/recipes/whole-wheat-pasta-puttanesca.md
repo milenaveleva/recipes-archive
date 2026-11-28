@@ -125,8 +125,42 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.3
-    version: NRF9.3
+    nrf: 43
+    nr: 50.7
+    lim: 7.7
+    penalties:
+      satFat: 2.9
+      freeSugar: 0
+      sodium: 4.8
+    coverage: 0.5
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 57
+      - name: "olive oil"
+        pct: 24
+      - name: "canned chopped tomatoes"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 187
+    selenium: 120
+    manganese: 119
+    copper: 83
+    niacin: 47
+    vitC: 46
+    iron: 37
+    vitE: 31
+    magnesium: 31
+    thiamin: 30
+    vitB6: 28
+    zinc: 28
+    phosphorus: 25
+    pantothenicAcid: 23
+    folate: 20
+    riboflavin: 19
+    potassium: 14
+    calcium: 10
   processing:
     minimallyProcessedPct: 83.7
     ultraProcessedPct: 0

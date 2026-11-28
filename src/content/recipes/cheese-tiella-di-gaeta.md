@@ -156,10 +156,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 4
-    band: low
-    nrf: 18.1
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 18.3
+    nr: 36.5
+    lim: 18.2
+    penalties:
+      satFat: 10.1
+      freeSugar: 0.3
+      sodium: 7.8
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 50
+      - name: "mozzarella cheese"
+        pct: 24
+      - name: "ricotta cheese"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 199
+    selenium: 90
+    phosphorus: 73
+    copper: 67
+    zinc: 64
+    calcium: 58
+    vitB12: 56
+    magnesium: 50
+    riboflavin: 46
+    thiamin: 44
+    niacin: 41
+    iron: 32
+    vitA: 27
+    vitB6: 23
+    pantothenicAcid: 19
+    vitE: 17
+    potassium: 15
+    vitK: 13
+    folate: 12
+    choline: 10
   processing:
     minimallyProcessedPct: 59.2
     ultraProcessedPct: 0

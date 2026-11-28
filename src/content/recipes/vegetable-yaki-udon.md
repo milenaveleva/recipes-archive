@@ -137,10 +137,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 3
-    band: low
-    nrf: 11.2
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 12.8
+    nr: 22.9
+    lim: 10.1
+    penalties:
+      satFat: 4.8
+      freeSugar: 1.5
+      sodium: 3.7
+    coverage: 0.53
+    energySources:
+      - name: "vegetable oil"
+        pct: 53
+      - name: "whole-wheat udon noodles"
+        pct: 37
+      - name: "mushrooms"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 169
+    manganese: 118
+    copper: 110
+    vitK: 97
+    riboflavin: 63
+    niacin: 63
+    pantothenicAcid: 56
+    phosphorus: 33
+    zinc: 31
+    vitE: 29
+    magnesium: 28
+    thiamin: 27
+    vitB6: 22
+    folate: 18
+    iron: 17
+    potassium: 17
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0

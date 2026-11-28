@@ -240,8 +240,43 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.4
-    version: NRF9.3
+    nrf: 39.6
+    nr: 50.2
+    lim: 10.6
+    penalties:
+      satFat: 1.6
+      freeSugar: 2.1
+      sodium: 6.9
+    coverage: 0.66
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 56
+      - name: "prawns"
+        pct: 17
+      - name: "sunflower oil"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 137
+    copper: 91
+    phosphorus: 43
+    magnesium: 39
+    zinc: 38
+    selenium: 36
+    vitK: 32
+    thiamin: 29
+    niacin: 27
+    vitE: 26
+    iron: 25
+    vitB6: 20
+    vitA: 17
+    potassium: 17
+    riboflavin: 15
+    pantothenicAcid: 14
+    vitC: 13
+    folate: 12
+    calcium: 10
   processing:
     minimallyProcessedPct: 98.3
     ultraProcessedPct: 0.9

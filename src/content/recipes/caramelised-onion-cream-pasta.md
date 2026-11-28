@@ -145,10 +145,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 22
-    version: NRF9.3
+    nrf: 24.8
+    nr: 34.9
+    lim: 10.1
+    penalties:
+      satFat: 4.9
+      freeSugar: 0
+      sodium: 5.2
+    coverage: 0.35
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 45
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "plant-based cooking cream"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 123
+    manganese: 121
+    vitK: 63
+    copper: 56
+    vitE: 37
+    phosphorus: 36
+    zinc: 31
+    niacin: 30
+    magnesium: 29
+    thiamin: 25
+    vitB6: 24
+    calcium: 24
+    pantothenicAcid: 20
+    riboflavin: 19
+    folate: 18
+    iron: 18
+    vitC: 14
+    vitB12: 10
   processing:
     minimallyProcessedPct: 72
     ultraProcessedPct: 15.4

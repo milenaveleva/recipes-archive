@@ -146,8 +146,44 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 16.6
-    version: NRF9.3
+    nrf: 20.4
+    nr: 35.8
+    lim: 15.4
+    penalties:
+      satFat: 7.4
+      freeSugar: 1.3
+      sodium: 6.6
+    coverage: 0.67
+    energySources:
+      - name: "buckwheat groats"
+        pct: 42
+      - name: "gorgonzola cheese"
+        pct: 20
+      - name: "walnuts"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 99
+    copper: 95
+    magnesium: 58
+    folate: 41
+    phosphorus: 40
+    pantothenicAcid: 39
+    vitB6: 35
+    zinc: 35
+    riboflavin: 34
+    niacin: 31
+    vitK: 25
+    selenium: 25
+    thiamin: 22
+    calcium: 21
+    iron: 21
+    vitB12: 19
+    potassium: 18
+    vitE: 12
+    choline: 12
+    vitA: 11
   processing:
     minimallyProcessedPct: 80
     ultraProcessedPct: 0

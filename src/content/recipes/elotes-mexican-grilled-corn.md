@@ -140,10 +140,41 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 4
-    band: low
-    nrf: 23.2
-    version: NRF9.3
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 41.8
+    lim: 9.8
+    penalties:
+      satFat: 7.1
+      freeSugar: 0.1
+      sodium: 2.6
+    coverage: 0.87
+    energySources:
+      - name: "sweetcorn"
+        pct: 52
+      - name: "cheddar cheese"
+        pct: 16
+      - name: "Greek yogurt"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    pantothenicAcid: 23
+    thiamin: 20
+    phosphorus: 20
+    riboflavin: 17
+    niacin: 17
+    magnesium: 17
+    folate: 16
+    manganese: 16
+    vitB12: 14
+    copper: 14
+    vitC: 13
+    zinc: 13
+    selenium: 13
+    vitB6: 12
+    potassium: 11
   processing:
     minimallyProcessedPct: 74.6
     ultraProcessedPct: 5.4

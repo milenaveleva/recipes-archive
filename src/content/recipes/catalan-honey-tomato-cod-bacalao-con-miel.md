@@ -145,10 +145,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 33.6
-    version: NRF9.3
+    nrf: 36.9
+    nr: 56.6
+    lim: 19.7
+    penalties:
+      satFat: 3.1
+      freeSugar: 5
+      sodium: 11.6
+    coverage: 1
+    energySources:
+      - name: "cod fillet"
+        pct: 35
+      - name: "extra virgin olive oil"
+        pct: 34
+      - name: "canned chopped tomatoes"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 115
+    selenium: 95
+    vitB12: 51
+    vitB6: 34
+    copper: 33
+    niacin: 30
+    phosphorus: 30
+    vitE: 28
+    manganese: 26
+    vitC: 25
+    potassium: 22
+    choline: 21
+    magnesium: 20
+    thiamin: 19
+    iron: 16
+    riboflavin: 14
+    pantothenicAcid: 12
+    zinc: 12
+    folate: 10
   processing:
     minimallyProcessedPct: 90.5
     ultraProcessedPct: 0

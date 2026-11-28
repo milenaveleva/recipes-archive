@@ -99,10 +99,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 19.8
-    version: NRF9.3
+    nrf: 22.4
+    nr: 46.7
+    lim: 24.2
+    penalties:
+      satFat: 16.6
+      freeSugar: 0
+      sodium: 7.7
+    coverage: 1
+    energySources:
+      - name: "buffalo mozzarella balls"
+        pct: 60
+      - name: "extra virgin olive oil"
+        pct: 32
+      - name: "tomatoes"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 119
+    vitC: 54
+    calcium: 51
+    vitA: 48
+    phosphorus: 40
+    selenium: 39
+    riboflavin: 37
+    zinc: 37
+    vitE: 35
+    vitK: 34
+    thiamin: 15
+    copper: 15
+    manganese: 15
+    magnesium: 12
+    potassium: 12
+    niacin: 10
+    vitB6: 10
   processing:
     minimallyProcessedPct: 40.2
     ultraProcessedPct: 0

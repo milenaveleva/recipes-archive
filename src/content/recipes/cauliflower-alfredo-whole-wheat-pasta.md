@@ -140,10 +140,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 7
-    band: high
-    nrf: 41.5
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 44.5
+    nr: 50.2
+    lim: 5.7
+    penalties:
+      satFat: 1.8
+      freeSugar: 0
+      sodium: 3.8
+    coverage: 0.46
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 69
+      - name: "extra virgin olive oil"
+        pct: 15
+      - name: "cauliflower"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 118
+    selenium: 115
+    thiamin: 72
+    vitC: 58
+    copper: 51
+    niacin: 38
+    folate: 34
+    pantothenicAcid: 32
+    vitB6: 29
+    zinc: 29
+    vitK: 28
+    magnesium: 28
+    phosphorus: 28
+    riboflavin: 20
+    iron: 18
+    potassium: 13
+    vitE: 11
+    choline: 10
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 1.3

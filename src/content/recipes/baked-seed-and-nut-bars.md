@@ -117,10 +117,31 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 29.4
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 30.8
+    nr: 44.2
+    lim: 13.4
+    penalties:
+      satFat: 4.2
+      freeSugar: 8.9
+      sodium: 0.2
+    coverage: 0.7
+    energySources:
+      - name: "unsalted almonds"
+        pct: 44
+      - name: "honey"
+        pct: 16
+      - name: "pumpkin seeds"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 29
+    manganese: 24
+    vitE: 21
+    magnesium: 16
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 94.9
     ultraProcessedPct: 5.1

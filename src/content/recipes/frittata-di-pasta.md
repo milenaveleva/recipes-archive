@@ -126,10 +126,39 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
-    band: low
-    nrf: 13.7
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 14.6
+    nr: 33.5
+    lim: 18.9
+    penalties:
+      satFat: 11.9
+      freeSugar: 0
+      sodium: 7.1
+    coverage: 0.63
+    energySources:
+      - name: "grated Parmesan"
+        pct: 25
+      - name: "whole-wheat pasta"
+        pct: 23
+      - name: "mozzarella"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 54
+    vitB12: 37
+    riboflavin: 31
+    phosphorus: 31
+    calcium: 29
+    zinc: 27
+    manganese: 25
+    choline: 24
+    vitA: 21
+    pantothenicAcid: 18
+    vitE: 11
+    iron: 10
+    magnesium: 10
   processing:
     minimallyProcessedPct: 57.1
     ultraProcessedPct: 0

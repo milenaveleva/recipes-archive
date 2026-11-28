@@ -120,8 +120,37 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    version: NRF9.3
+    nrf: 42.8
+    nr: 77.5
+    lim: 34.7
+    penalties:
+      satFat: 3.9
+      freeSugar: 0
+      sodium: 30.8
+    coverage: 0.41
+    energySources:
+      - name: "tofu"
+        pct: 59
+      - name: "miso paste"
+        pct: 24
+      - name: "sesame seeds"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 80
+    manganese: 77
+    calcium: 59
+    selenium: 39
+    vitK: 37
+    zinc: 26
+    iron: 25
+    magnesium: 25
+    phosphorus: 24
+    thiamin: 20
+    riboflavin: 18
+    folate: 14
+    vitB6: 13
   processing:
     minimallyProcessedPct: 13.2
     ultraProcessedPct: 0

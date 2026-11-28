@@ -110,10 +110,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 3
-    band: low
-    nrf: 11.9
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 12.8
+    nr: 25.7
+    lim: 12.9
+    penalties:
+      satFat: 4.5
+      freeSugar: 0
+      sodium: 8.4
+    coverage: 0.14
+    energySources:
+      - name: "gnocchi"
+        pct: 64
+      - name: "extra virgin olive oil"
+        pct: 24
+      - name: "Parmesan cheese"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 161
+    vitK: 81
+    copper: 45
+    vitE: 36
+    selenium: 30
+    vitB6: 28
+    niacin: 27
+    vitB12: 24
+    calcium: 22
+    thiamin: 21
+    folate: 21
+    iron: 19
+    magnesium: 18
+    zinc: 18
+    phosphorus: 17
+    pantothenicAcid: 14
+    potassium: 11
   processing:
     minimallyProcessedPct: 27
     ultraProcessedPct: 0

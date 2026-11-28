@@ -141,8 +141,43 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.6
-    version: NRF9.3
+    nrf: 32.4
+    nr: 54.6
+    lim: 22.2
+    penalties:
+      satFat: 12.1
+      freeSugar: 0
+      sodium: 10.1
+    coverage: 0.86
+    energySources:
+      - name: "Trappist cheese"
+        pct: 33
+      - name: "eggs"
+        pct: 27
+      - name: "mixed vegetables"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 58
+    selenium: 54
+    vitA: 50
+    choline: 45
+    riboflavin: 44
+    vitB12: 40
+    phosphorus: 34
+    vitE: 30
+    zinc: 29
+    calcium: 27
+    manganese: 26
+    pantothenicAcid: 25
+    copper: 18
+    folate: 16
+    iron: 16
+    thiamin: 13
+    vitB6: 13
+    magnesium: 13
+    potassium: 10
   processing:
     minimallyProcessedPct: 63
     ultraProcessedPct: 4.1

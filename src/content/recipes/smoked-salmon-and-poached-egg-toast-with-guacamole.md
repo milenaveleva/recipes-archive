@@ -114,10 +114,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 5
-    band: moderate
-    nrf: 27.8
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 28.2
+    nr: 45.7
+    lim: 17.6
+    penalties:
+      satFat: 5.2
+      freeSugar: 1.1
+      sodium: 11.3
+    coverage: 1
+    energySources:
+      - name: "slices rye bread"
+        pct: 32
+      - name: "guacamole"
+        pct: 25
+      - name: "eggs"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 86
+    selenium: 81
+    vitD: 49
+    pantothenicAcid: 39
+    riboflavin: 35
+    choline: 35
+    copper: 33
+    folate: 31
+    vitK: 30
+    niacin: 30
+    thiamin: 22
+    vitB6: 20
+    phosphorus: 20
+    manganese: 20
+    vitE: 16
+    iron: 16
+    vitC: 15
+    zinc: 14
+    vitA: 13
+    magnesium: 12
+    potassium: 11
   processing:
     minimallyProcessedPct: 50
     ultraProcessedPct: 0

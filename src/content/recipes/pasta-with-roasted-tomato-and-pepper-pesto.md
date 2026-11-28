@@ -147,8 +147,40 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.5
-    version: NRF9.3
+    nrf: 59.3
+    nr: 61.3
+    lim: 2
+    penalties:
+      satFat: 1.5
+      freeSugar: 0
+      sodium: 0.5
+    coverage: 0.46
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 64
+      - name: "rapeseed oil"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 122
+    selenium: 115
+    vitC: 94
+    vitK: 64
+    copper: 53
+    niacin: 36
+    vitB6: 32
+    magnesium: 28
+    vitE: 27
+    zinc: 26
+    thiamin: 25
+    phosphorus: 23
+    iron: 22
+    folate: 21
+    pantothenicAcid: 19
+    riboflavin: 18
+    vitA: 15
+    potassium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

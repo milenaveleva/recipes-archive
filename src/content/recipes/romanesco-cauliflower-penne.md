@@ -141,10 +141,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 28.5
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 30.3
+    nr: 41.5
+    lim: 11.2
+    penalties:
+      satFat: 4.7
+      freeSugar: 0.1
+      sodium: 6.4
+    coverage: 0.45
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 49
+      - name: "extra virgin olive oil"
+        pct: 27
+      - name: "Parmesan cheese"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 143
+    selenium: 120
+    copper: 58
+    vitC: 57
+    niacin: 34
+    phosphorus: 33
+    zinc: 33
+    magnesium: 31
+    vitK: 28
+    pantothenicAcid: 26
+    vitB6: 26
+    vitE: 25
+    thiamin: 25
+    folate: 23
+    riboflavin: 21
+    iron: 19
+    calcium: 16
+    choline: 11
+    potassium: 11
   processing:
     minimallyProcessedPct: 91
     ultraProcessedPct: 0

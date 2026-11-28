@@ -135,10 +135,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 5
-    band: moderate
-    nrf: 24.4
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 27.3
+    nr: 35.3
+    lim: 8
+    penalties:
+      satFat: 3.4
+      freeSugar: 0.2
+      sodium: 4.5
+    coverage: 0.47
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 42
+      - name: "chickpeas"
+        pct: 30
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 210
+    selenium: 122
+    copper: 75
+    folate: 45
+    phosphorus: 38
+    zinc: 38
+    niacin: 36
+    thiamin: 33
+    magnesium: 33
+    vitB6: 28
+    iron: 28
+    pantothenicAcid: 25
+    riboflavin: 23
+    vitE: 21
+    calcium: 19
+    vitK: 13
+    potassium: 13
+    choline: 12
   processing:
     minimallyProcessedPct: 88.9
     ultraProcessedPct: 0

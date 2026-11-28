@@ -200,10 +200,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 5
-    band: moderate
-    nrf: 25.2
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 27.6
+    nr: 44.3
+    lim: 16.7
+    penalties:
+      satFat: 2.7
+      freeSugar: 2.7
+      sodium: 11.4
+    coverage: 0.45
+    energySources:
+      - name: "whole-wheat thin noodles"
+        pct: 43
+      - name: "sesame oil"
+        pct: 19
+      - name: "unsalted peanuts"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 140
+    selenium: 122
+    copper: 105
+    vitK: 56
+    niacin: 48
+    magnesium: 48
+    phosphorus: 43
+    zinc: 41
+    vitA: 38
+    thiamin: 33
+    folate: 32
+    pantothenicAcid: 28
+    vitB6: 28
+    riboflavin: 24
+    iron: 24
+    vitC: 21
+    potassium: 18
+    vitE: 16
+    calcium: 11
   processing:
     minimallyProcessedPct: 97.4
     ultraProcessedPct: 0

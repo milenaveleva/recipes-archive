@@ -163,10 +163,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 5
-    band: moderate
-    nrf: 25
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 26.2
+    nr: 42.6
+    lim: 16.4
+    penalties:
+      satFat: 5.7
+      freeSugar: 0
+      sodium: 10.6
+    coverage: 0.85
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 47
+      - name: "plant-based cooking cream"
+        pct: 13
+      - name: "Grana Padano cheese"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 172
+    copper: 111
+    selenium: 106
+    vitK: 80
+    riboflavin: 72
+    pantothenicAcid: 65
+    phosphorus: 64
+    niacin: 59
+    zinc: 52
+    thiamin: 48
+    magnesium: 44
+    vitE: 42
+    iron: 37
+    vitB12: 35
+    choline: 35
+    vitB6: 32
+    calcium: 32
+    potassium: 22
+    folate: 21
+    vitA: 20
+    vitC: 15
   processing:
     minimallyProcessedPct: 73.5
     ultraProcessedPct: 12.8

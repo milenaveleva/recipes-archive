@@ -134,10 +134,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 22.1
-    version: NRF9.3
+    nrf: 22.7
+    nr: 33.7
+    lim: 11.1
+    penalties:
+      satFat: 5.2
+      freeSugar: 0
+      sodium: 5.9
+    coverage: 0.63
+    energySources:
+      - name: "slices whole-wheat sourdough bread"
+        pct: 36
+      - name: "eggs"
+        pct: 27
+      - name: "extra virgin olive oil"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 102
+    riboflavin: 48
+    choline: 44
+    folate: 43
+    copper: 39
+    thiamin: 38
+    pantothenicAcid: 33
+    phosphorus: 31
+    vitB12: 30
+    vitE: 28
+    zinc: 24
+    vitA: 23
+    niacin: 21
+    iron: 20
+    magnesium: 19
+    manganese: 19
+    vitB6: 18
+    vitK: 14
+    vitD: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 53.5
     ultraProcessedPct: 10.5

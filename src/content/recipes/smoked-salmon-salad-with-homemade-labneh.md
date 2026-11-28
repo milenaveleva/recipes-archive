@@ -116,8 +116,40 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.4
-    version: NRF9.3
+    nrf: 39.6
+    nr: 54.1
+    lim: 14.5
+    penalties:
+      satFat: 5
+      freeSugar: 0.2
+      sodium: 9.4
+    coverage: 0.78
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 45
+      - name: "smoked salmon"
+        pct: 26
+      - name: "Greek yogurt"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 83
+    vitK: 70
+    vitD: 43
+    selenium: 39
+    copper: 24
+    vitA: 23
+    riboflavin: 19
+    vitE: 17
+    niacin: 17
+    phosphorus: 15
+    pantothenicAcid: 14
+    vitB6: 13
+    vitC: 12
+    manganese: 12
+    choline: 11
+    folate: 10
   processing:
     minimallyProcessedPct: 63.4
     ultraProcessedPct: 10.2

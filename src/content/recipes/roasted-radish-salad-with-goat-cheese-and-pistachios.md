@@ -149,10 +149,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 19.1
-    version: NRF9.3
+    nrf: 21.4
+    nr: 40.7
+    lim: 19.3
+    penalties:
+      satFat: 11.2
+      freeSugar: 1.5
+      sodium: 6.5
+    coverage: 0.98
+    energySources:
+      - name: "pistachios"
+        pct: 26
+      - name: "goat cheese"
+        pct: 25
+      - name: "extra virgin olive oil"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 75
+    vitB6: 36
+    vitK: 34
+    vitC: 28
+    manganese: 26
+    vitE: 22
+    riboflavin: 21
+    thiamin: 20
+    phosphorus: 20
+    folate: 18
+    iron: 18
+    vitA: 17
+    pantothenicAcid: 15
+    potassium: 15
+    magnesium: 14
+    calcium: 13
+    zinc: 13
   processing:
     minimallyProcessedPct: 75.1
     ultraProcessedPct: 0

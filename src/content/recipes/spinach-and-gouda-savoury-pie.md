@@ -125,8 +125,39 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 7.5
-    version: NRF9.3
+    nrf: 8.6
+    nr: 26.2
+    lim: 17.6
+    penalties:
+      satFat: 14
+      freeSugar: 0
+      sodium: 3.6
+    coverage: 0.82
+    energySources:
+      - name: "puff pastry"
+        pct: 56
+      - name: "cream cheese"
+        pct: 18
+      - name: "Gouda cheese"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 82
+    selenium: 34
+    riboflavin: 23
+    vitA: 22
+    folate: 22
+    manganese: 19
+    thiamin: 16
+    phosphorus: 14
+    vitB12: 12
+    copper: 12
+    niacin: 11
+    choline: 11
+    calcium: 11
+    iron: 11
+    zinc: 11
   processing:
     minimallyProcessedPct: 10.7
     ultraProcessedPct: 59.3

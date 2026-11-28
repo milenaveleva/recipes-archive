@@ -156,10 +156,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 9
-    band: excellent
-    nrf: 77.1
-    version: NRF9.3
+    score: 8
+    band: high
+    nrf: 82.2
+    nr: 98
+    lim: 15.8
+    penalties:
+      satFat: 3.3
+      freeSugar: 0
+      sodium: 12.5
+    coverage: 0.99
+    energySources:
+      - name: "fresh tuna steak"
+        pct: 43
+      - name: "extra virgin olive oil"
+        pct: 35
+      - name: "canned chopped tomatoes"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 332
+    niacin: 248
+    vitC: 202
+    vitB12: 156
+    vitB6: 141
+    vitK: 94
+    phosphorus: 52
+    vitE: 46
+    copper: 46
+    riboflavin: 36
+    potassium: 35
+    thiamin: 34
+    manganese: 31
+    choline: 29
+    magnesium: 29
+    vitA: 27
+    iron: 25
+    pantothenicAcid: 22
+    folate: 17
+    vitD: 15
+    zinc: 14
   processing:
     minimallyProcessedPct: 93.7
     ultraProcessedPct: 0

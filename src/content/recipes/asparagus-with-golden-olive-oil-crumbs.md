@@ -83,10 +83,46 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 41.8
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 44.9
+    nr: 52.6
+    lim: 7.7
+    penalties:
+      satFat: 5.6
+      freeSugar: 0.6
+      sodium: 1.5
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 66
+      - name: "whole-wheat breadcrumbs"
+        pct: 18
+      - name: "white asparagus"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 183
+    copper: 128
+    vitE: 85
+    manganese: 73
+    iron: 64
+    thiamin: 61
+    riboflavin: 59
+    selenium: 55
+    folate: 50
+    niacin: 41
+    zinc: 31
+    vitB6: 29
+    phosphorus: 28
+    vitC: 25
+    magnesium: 25
+    pantothenicAcid: 24
+    potassium: 22
+    vitA: 19
+    choline: 17
+    calcium: 13
   processing:
     minimallyProcessedPct: 81.9
     ultraProcessedPct: 18.1

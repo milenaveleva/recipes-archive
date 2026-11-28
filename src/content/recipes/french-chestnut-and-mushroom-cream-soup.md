@@ -160,10 +160,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 19.2
-    version: NRF9.3
+    nrf: 22.9
+    nr: 37.8
+    lim: 14.9
+    penalties:
+      satFat: 2.3
+      freeSugar: 0.1
+      sodium: 12.5
+    coverage: 0.93
+    energySources:
+      - name: "cooked chestnuts"
+        pct: 29
+      - name: "crusty whole-wheat baguette"
+        pct: 29
+      - name: "extra virgin olive oil"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 92
+    riboflavin: 57
+    selenium: 57
+    manganese: 57
+    niacin: 48
+    thiamin: 47
+    pantothenicAcid: 38
+    folate: 38
+    vitB6: 37
+    vitC: 33
+    magnesium: 27
+    vitE: 26
+    phosphorus: 24
+    potassium: 20
+    zinc: 20
+    iron: 15
   processing:
     minimallyProcessedPct: 57.3
     ultraProcessedPct: 11.3

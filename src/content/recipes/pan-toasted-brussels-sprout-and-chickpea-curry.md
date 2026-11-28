@@ -193,8 +193,43 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    version: NRF9.3
+    nrf: 41.8
+    nr: 52.6
+    lim: 10.8
+    penalties:
+      satFat: 5.1
+      freeSugar: 0.1
+      sodium: 5.6
+    coverage: 0.9
+    energySources:
+      - name: "brown basmati rice"
+        pct: 46
+      - name: "chickpeas"
+        pct: 20
+      - name: "extra virgin olive oil"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 203
+    vitK: 157
+    vitC: 95
+    copper: 82
+    thiamin: 56
+    vitB6: 54
+    niacin: 49
+    folate: 42
+    magnesium: 42
+    iron: 37
+    phosphorus: 36
+    zinc: 32
+    pantothenicAcid: 31
+    selenium: 30
+    vitE: 28
+    potassium: 25
+    riboflavin: 22
+    choline: 17
+    calcium: 10
   processing:
     minimallyProcessedPct: 87.2
     ultraProcessedPct: 0

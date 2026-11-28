@@ -148,10 +148,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 7
-    band: high
-    nrf: 41.8
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 45.4
+    nr: 56
+    lim: 10.6
+    penalties:
+      satFat: 4.7
+      freeSugar: 0.2
+      sodium: 5.7
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 32
+      - name: "sardines"
+        pct: 31
+      - name: "potatoes"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 303
+    vitC: 51
+    vitK: 45
+    selenium: 43
+    vitB6: 34
+    copper: 27
+    niacin: 23
+    vitE: 20
+    riboflavin: 19
+    phosphorus: 19
+    potassium: 19
+    thiamin: 17
+    manganese: 16
+    pantothenicAcid: 15
+    magnesium: 14
+    vitA: 12
+    iron: 12
+    vitD: 11
+    choline: 11
+    zinc: 11
   processing:
     minimallyProcessedPct: 99.7
     ultraProcessedPct: 0

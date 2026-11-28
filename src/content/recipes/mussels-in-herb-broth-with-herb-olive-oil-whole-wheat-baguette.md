@@ -146,10 +146,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 5
-    band: moderate
-    nrf: 24.4
-    version: NRF9.3
+    score: 3
+    band: low
+    nrf: 24.7
+    nr: 37.1
+    lim: 12.4
+    penalties:
+      satFat: 5
+      freeSugar: 0.1
+      sodium: 7.3
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 43
+      - name: "blue or black mussels"
+        pct: 28
+      - name: "whole-wheat sourdough baguettes"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 1125
+    manganese: 337
+    selenium: 213
+    vitK: 61
+    vitE: 56
+    thiamin: 56
+    iron: 55
+    riboflavin: 50
+    zinc: 43
+    folate: 38
+    phosphorus: 37
+    niacin: 36
+    copper: 35
+    choline: 31
+    vitC: 29
+    magnesium: 28
+    pantothenicAcid: 19
+    potassium: 19
+    vitB6: 16
+    vitA: 14
   processing:
     minimallyProcessedPct: 84.1
     ultraProcessedPct: 0

@@ -128,10 +128,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 5
-    band: moderate
-    nrf: 26.4
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 26.7
+    nr: 33.3
+    lim: 6.6
+    penalties:
+      satFat: 3.9
+      freeSugar: 0.3
+      sodium: 2.4
+    coverage: 0.42
+    energySources:
+      - name: "salmon fillet"
+        pct: 47
+      - name: "couscous"
+        pct: 46
+      - name: "plant-based cooking cream"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 172
+    niacin: 99
+    vitD: 66
+    selenium: 66
+    vitB6: 57
+    vitK: 54
+    pantothenicAcid: 54
+    phosphorus: 41
+    vitE: 37
+    copper: 36
+    manganese: 36
+    thiamin: 34
+    riboflavin: 24
+    choline: 22
+    magnesium: 21
+    vitC: 17
+    potassium: 16
+    folate: 15
+    zinc: 13
+    iron: 12
+    vitA: 11
   processing:
     minimallyProcessedPct: 94.5
     ultraProcessedPct: 5.5

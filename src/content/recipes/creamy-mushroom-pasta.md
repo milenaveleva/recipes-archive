@@ -133,10 +133,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 34.7
-    version: NRF9.3
+    nrf: 37.3
+    nr: 43.3
+    lim: 5.9
+    penalties:
+      satFat: 2.1
+      freeSugar: 0
+      sodium: 3.7
+    coverage: 0.5
+    energySources:
+      - name: "whole-wheat linguine"
+        pct: 52
+      - name: "sunflower oil"
+        pct: 22
+      - name: "nutritional yeast flakes"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    thiamin: 175
+    selenium: 172
+    copper: 123
+    manganese: 123
+    niacin: 74
+    vitK: 72
+    riboflavin: 69
+    pantothenicAcid: 65
+    vitE: 49
+    zinc: 48
+    phosphorus: 47
+    folate: 45
+    magnesium: 32
+    vitB6: 31
+    potassium: 23
+    iron: 22
   processing:
     minimallyProcessedPct: 91.8
     ultraProcessedPct: 7.1

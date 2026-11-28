@@ -172,8 +172,34 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.6
-    version: NRF9.3
+    nrf: 39.2
+    nr: 49.5
+    lim: 10.4
+    penalties:
+      satFat: 7
+      freeSugar: 2.8
+      sodium: 0.6
+    coverage: 0.8
+    energySources:
+      - name: "walnuts"
+        pct: 32
+      - name: "dates"
+        pct: 23
+      - name: "almonds"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 82
+    manganese: 62
+    magnesium: 26
+    phosphorus: 16
+    vitE: 15
+    iron: 14
+    zinc: 14
+    riboflavin: 11
+    potassium: 11
+    vitB6: 10
   processing:
     minimallyProcessedPct: 93.5
     ultraProcessedPct: 3.7

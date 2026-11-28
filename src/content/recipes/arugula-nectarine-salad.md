@@ -120,8 +120,42 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 125.4
-    version: NRF9.3
+    nrf: 144.7
+    nr: 151.8
+    lim: 7.1
+    penalties:
+      satFat: 2.2
+      freeSugar: 0.5
+      sodium: 4.4
+    coverage: 1
+    energySources:
+      - name: "nectarines"
+        pct: 42
+      - name: "shelled pistachios"
+        pct: 32
+      - name: "romaine heads"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 256
+    vitA: 131
+    folate: 100
+    copper: 58
+    vitC: 43
+    manganese: 36
+    thiamin: 31
+    vitB6: 29
+    potassium: 29
+    iron: 24
+    riboflavin: 23
+    niacin: 22
+    magnesium: 22
+    pantothenicAcid: 21
+    vitE: 17
+    phosphorus: 17
+    calcium: 14
+    zinc: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -143,10 +143,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 34
-    version: NRF9.3
+    nrf: 35.1
+    nr: 46.8
+    lim: 11.7
+    penalties:
+      satFat: 4.6
+      freeSugar: 0
+      sodium: 7.1
+    coverage: 0.31
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 53
+      - name: "extra virgin olive oil"
+        pct: 23
+      - name: "pine nuts"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 263
+    manganese: 160
+    selenium: 121
+    copper: 62
+    magnesium: 39
+    folate: 36
+    vitA: 33
+    niacin: 33
+    zinc: 33
+    phosphorus: 32
+    vitE: 29
+    thiamin: 25
+    iron: 25
+    riboflavin: 24
+    vitB6: 22
+    vitC: 20
+    calcium: 19
+    pantothenicAcid: 16
+    potassium: 11
   processing:
     minimallyProcessedPct: 90.1
     ultraProcessedPct: 0

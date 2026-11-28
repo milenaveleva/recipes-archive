@@ -101,8 +101,41 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -242.7
-    version: NRF9.3
+    nrf: -220.7
+    nr: 180.3
+    lim: 401.1
+    penalties:
+      satFat: 3.2
+      freeSugar: 0
+      sodium: 397.9
+    coverage: 1
+    energySources:
+      - name: "pickling cucumbers"
+        pct: 77
+      - name: "garlic"
+        pct: 14
+      - name: "dill"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 105
+    vitC: 76
+    vitK: 72
+    manganese: 65
+    pantothenicAcid: 62
+    folate: 53
+    vitB6: 50
+    potassium: 41
+    magnesium: 39
+    riboflavin: 36
+    thiamin: 34
+    iron: 28
+    phosphorus: 24
+    zinc: 23
+    calcium: 20
+    vitA: 18
+    choline: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

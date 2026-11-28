@@ -139,10 +139,48 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 5
-    band: moderate
-    nrf: 26.4
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 27.8
+    nr: 42.4
+    lim: 14.7
+    penalties:
+      satFat: 12
+      freeSugar: 0
+      sodium: 2.6
+    coverage: 0.64
+    energySources:
+      - name: "salmon fillet"
+        pct: 45
+      - name: "whole wheat pasta"
+        pct: 31
+      - name: "reduced-fat coconut milk"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 229
+    vitK: 205
+    selenium: 203
+    manganese: 161
+    niacin: 143
+    vitB6: 90
+    vitD: 88
+    copper: 83
+    pantothenicAcid: 67
+    phosphorus: 67
+    thiamin: 57
+    magnesium: 53
+    vitE: 51
+    folate: 44
+    riboflavin: 43
+    iron: 40
+    vitA: 37
+    zinc: 36
+    choline: 32
+    potassium: 30
+    vitC: 25
+    calcium: 10
   processing:
     minimallyProcessedPct: 82.9
     ultraProcessedPct: 0

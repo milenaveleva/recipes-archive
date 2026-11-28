@@ -144,8 +144,43 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    version: NRF9.3
+    nrf: 42.2
+    nr: 48.2
+    lim: 6
+    penalties:
+      satFat: 3.8
+      freeSugar: 0.1
+      sodium: 2.1
+    coverage: 0.39
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 56
+      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "walnuts"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 131
+    selenium: 124
+    vitK: 105
+    vitC: 69
+    copper: 66
+    niacin: 32
+    zinc: 32
+    magnesium: 31
+    phosphorus: 31
+    thiamin: 26
+    folate: 25
+    vitB6: 24
+    riboflavin: 22
+    pantothenicAcid: 22
+    iron: 19
+    vitE: 17
+    calcium: 13
+    vitA: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 91.6
     ultraProcessedPct: 0

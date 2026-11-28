@@ -100,10 +100,37 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 28
-    version: NRF9.3
+    nrf: 39.5
+    nr: 46.9
+    lim: 7.5
+    penalties:
+      satFat: 3.2
+      freeSugar: 2.4
+      sodium: 1.8
+    coverage: 0.38
+    energySources:
+      - name: "oat milk"
+        pct: 43
+      - name: "walnuts"
+        pct: 23
+      - name: "ripe bananas"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 69
+    vitC: 58
+    copper: 44
+    manganese: 41
+    vitB6: 22
+    magnesium: 16
+    thiamin: 15
+    folate: 15
+    potassium: 13
+    phosphorus: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 57
     ultraProcessedPct: 43

@@ -113,8 +113,35 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.7
-    version: NRF9.3
+    nrf: 13
+    nr: 22.3
+    lim: 9.4
+    penalties:
+      satFat: 5.4
+      freeSugar: 3.9
+      sodium: 0.1
+    coverage: 0.95
+    energySources:
+      - name: "rolled oats"
+        pct: 38
+      - name: "walnuts"
+        pct: 26
+      - name: "cold-pressed oil"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 100
+    copper: 60
+    selenium: 23
+    magnesium: 22
+    phosphorus: 19
+    thiamin: 18
+    zinc: 18
+    iron: 16
+    vitK: 12
+    pantothenicAcid: 12
+    vitB6: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

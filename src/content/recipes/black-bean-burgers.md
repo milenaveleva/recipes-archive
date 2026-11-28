@@ -225,8 +225,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    version: NRF9.3
+    nrf: 51.5
+    nr: 58.7
+    lim: 7.2
+    penalties:
+      satFat: 2.8
+      freeSugar: 0
+      sodium: 4.4
+    coverage: 0.87
+    energySources:
+      - name: "black beans"
+        pct: 35
+      - name: "walnuts"
+        pct: 24
+      - name: "chia seeds"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 156
+    copper: 141
+    manganese: 128
+    folate: 64
+    magnesium: 63
+    thiamin: 61
+    zinc: 47
+    vitB6: 45
+    phosphorus: 45
+    vitC: 44
+    iron: 44
+    potassium: 37
+    selenium: 35
+    pantothenicAcid: 31
+    niacin: 29
+    riboflavin: 27
+    calcium: 25
+    vitA: 17
+    vitE: 16
+    choline: 16
   processing:
     minimallyProcessedPct: 94.3
     ultraProcessedPct: 0

@@ -66,8 +66,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -33.7
-    version: NRF9.3
+    nrf: -33.5
+    nr: 11.9
+    lim: 45.4
+    penalties:
+      satFat: 0
+      freeSugar: 45.2
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 84
+      - name: "whole garlic cloves"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

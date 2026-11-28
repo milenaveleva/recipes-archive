@@ -21,16 +21,22 @@ ingredients:
     fdcId: 169145
     matchConfidence: high
     cooking: baked
-  - raw: 3/4 cup walnuts and pecans
-    quantity: 0.75
-    unit: cup
-    item: walnuts and pecans
-    grams: 81.8
-    milliliters: 177.441
-    fdcId: 170182
-    matchConfidence: low
+  - raw: 40 g walnuts
+    quantity: 40
+    unit: g
+    item: walnuts
+    grams: 40
+    fdcId: 170187
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
+  - raw: 40 g pecans
+    quantity: 40
+    unit: g
+    item: pecans
+    grams: 40
+    fdcId: 170182
+    matchConfidence: high
+    cooking: raw
   - raw: 100 g feta
     quantity: 100
     unit: g
@@ -108,42 +114,67 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1331
-    protein_g: 3.6
-    fat_g: 26.9
-    satFat_g: 7
-    carbs_g: 19.8
-    fiber_g: 5.6
-    sugar_g: 10.2
+    energyKcal: 311
+    energyKj: 1303
+    protein_g: 4.1
+    fat_g: 25.9
+    satFat_g: 6.9
+    carbs_g: 19.7
+    fiber_g: 5.2
+    sugar_g: 10.1
     sodium_mg: 247
-    availableCarb_g: 13.3
+    availableCarb_g: 13.5
   glycemic:
-    gi: 46
+    gi: 45
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 33
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 5.4
-    version: NRF9.3
+    nrf: 12.2
+    nr: 26.9
+    lim: 14.6
+    penalties:
+      satFat: 11.2
+      freeSugar: 0
+      sodium: 3.5
+    coverage: 0.85
+    energySources:
+      - name: "pecans"
+        pct: 22
+      - name: "walnuts"
+        pct: 21
+      - name: "feta"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 49
+    copper: 42
+    vitK: 40
+    folate: 22
+    vitB6: 13
+    magnesium: 13
+    thiamin: 11
+    vitE: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 81.5
-    ultraProcessedPct: 18.2
+    minimallyProcessedPct: 81.1
+    ultraProcessedPct: 18.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-06-28"

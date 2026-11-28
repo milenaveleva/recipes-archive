@@ -136,10 +136,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 31.6
-    version: NRF9.3
+    nrf: 33.2
+    nr: 41.2
+    lim: 8
+    penalties:
+      satFat: 5.3
+      freeSugar: 0
+      sodium: 2.8
+    coverage: 0.37
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 42
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "Parmesan"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 167
+    selenium: 127
+    copper: 81
+    phosphorus: 43
+    vitK: 42
+    magnesium: 41
+    zinc: 40
+    niacin: 39
+    vitC: 38
+    riboflavin: 30
+    calcium: 30
+    thiamin: 29
+    vitB6: 26
+    iron: 26
+    vitE: 25
+    pantothenicAcid: 22
+    folate: 18
+    potassium: 18
+    vitB12: 13
+    vitA: 12
   processing:
     minimallyProcessedPct: 85.5
     ultraProcessedPct: 0

@@ -118,8 +118,32 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 17.6
-    version: NRF9.3
+    nrf: 23.7
+    nr: 35.5
+    lim: 11.8
+    penalties:
+      satFat: 2.8
+      freeSugar: 8.8
+      sodium: 0.3
+    coverage: 0.78
+    energySources:
+      - name: "quince"
+        pct: 32
+      - name: "plant-based whipping cream"
+        pct: 27
+      - name: "walnuts"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 61
+    manganese: 35
+    vitE: 30
+    vitC: 27
+    iron: 13
+    magnesium: 13
+    vitB6: 11
+    potassium: 11
   processing:
     minimallyProcessedPct: 73.1
     ultraProcessedPct: 26.9

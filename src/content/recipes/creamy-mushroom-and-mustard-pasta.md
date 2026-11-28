@@ -115,10 +115,39 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 20.2
-    version: NRF9.3
+    nrf: 22.5
+    nr: 28.3
+    lim: 5.8
+    penalties:
+      satFat: 2.4
+      freeSugar: 0
+      sodium: 3.4
+    coverage: 0.43
+    energySources:
+      - name: "gluten-free pasta"
+        pct: 62
+      - name: "plant-based cooking cream"
+        pct: 21
+      - name: "olive oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 51
+    selenium: 37
+    vitE: 29
+    pantothenicAcid: 26
+    riboflavin: 25
+    vitK: 24
+    magnesium: 24
+    manganese: 24
+    niacin: 22
+    phosphorus: 22
+    zinc: 18
+    thiamin: 15
+    vitB6: 13
   processing:
     minimallyProcessedPct: 78.6
     ultraProcessedPct: 20.9

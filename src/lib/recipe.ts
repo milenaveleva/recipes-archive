@@ -655,7 +655,7 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
       key: 'balance',
       label: 'Nutrient Balance',
       blurb:
-        'Nutrient density (native NRF9.3, 1–10, where more is denser): nine nutrients to encourage — protein, fibre, vitamins, minerals — minus three to limit (saturated fat, sugar, sodium), per 100 kcal. Inverted here to 1 (best) … 10 so every dial reads the same way — lower is better. An estimate.',
+        'Nutrient density (native NRF9.3, 1–10, where more is denser): nine nutrients to encourage — protein, fibre, vitamins A, C and E, calcium, iron, potassium, magnesium — minus three to limit (saturated fat, free sugars, sodium), per 100 kcal of the finished dish, ranked against this archive’s recipes. Energy-dense foods such as nuts and oils dilute it per calorie. Inverted here to 1 (best) … 10 so every dial reads the same way — lower is better. An estimate.',
       ...dial(ba, bal?.band ? `${bal.band[0].toUpperCase()}${bal.band.slice(1)} nutrient density` : undefined),
     },
     {

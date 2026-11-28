@@ -188,10 +188,32 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 7
-    band: high
-    nrf: 41.5
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 45.9
+    nr: 62.1
+    lim: 16.2
+    penalties:
+      satFat: 2
+      freeSugar: 0
+      sodium: 14.2
+    coverage: 0.5
+    energySources:
+      - name: "quinoa"
+        pct: 25
+      - name: "sunflower seeds"
+        pct: 18
+      - name: "oat flour"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 25
+    copper: 23
+    vitK: 15
+    magnesium: 11
+    selenium: 11
+    thiamin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

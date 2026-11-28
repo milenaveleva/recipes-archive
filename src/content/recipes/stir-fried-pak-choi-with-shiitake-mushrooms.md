@@ -150,10 +150,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 7
-    band: high
-    nrf: 41.9
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 43.5
+    nr: 55.2
+    lim: 11.7
+    penalties:
+      satFat: 1.6
+      freeSugar: 0
+      sodium: 10.1
+    coverage: 1
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 78
+      - name: "sesame oil"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 122
+    vitC: 57
+    vitK: 49
+    copper: 46
+    niacin: 45
+    vitB6: 44
+    thiamin: 35
+    magnesium: 35
+    selenium: 31
+    phosphorus: 29
+    vitA: 28
+    pantothenicAcid: 25
+    folate: 24
+    zinc: 24
+    riboflavin: 21
+    iron: 15
+    potassium: 15
+    calcium: 13
   processing:
     minimallyProcessedPct: 97.4
     ultraProcessedPct: 0

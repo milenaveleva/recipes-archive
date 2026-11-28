@@ -102,10 +102,42 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 13.5
-    version: NRF9.3
+    score: 2
+    band: poor
+    nrf: 20.1
+    nr: 36.5
+    lim: 16.4
+    penalties:
+      satFat: 11.5
+      freeSugar: 0
+      sodium: 4.9
+    coverage: 0.97
+    energySources:
+      - name: "burrata cheese"
+        pct: 44
+      - name: "slices whole-wheat sourdough bread"
+        pct: 25
+      - name: "peaches"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 59
+    selenium: 45
+    vitK: 42
+    calcium: 28
+    phosphorus: 27
+    riboflavin: 26
+    zinc: 25
+    thiamin: 24
+    copper: 24
+    folate: 20
+    niacin: 19
+    vitA: 17
+    vitB6: 17
+    magnesium: 14
+    vitE: 13
+    vitC: 10
   processing:
     minimallyProcessedPct: 30.5
     ultraProcessedPct: 0

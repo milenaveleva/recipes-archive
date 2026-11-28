@@ -168,10 +168,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 30.4
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 31.4
+    nr: 41.4
+    lim: 9.9
+    penalties:
+      satFat: 2.2
+      freeSugar: 1.2
+      sodium: 6.5
+    coverage: 0.74
+    energySources:
+      - name: "brown jasmine rice"
+        pct: 33
+      - name: "shrimp"
+        pct: 19
+      - name: "whole-wheat panko breadcrumbs"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 168
+    copper: 167
+    selenium: 89
+    phosphorus: 74
+    magnesium: 57
+    zinc: 56
+    vitE: 55
+    niacin: 55
+    thiamin: 53
+    vitB6: 40
+    pantothenicAcid: 33
+    vitK: 32
+    riboflavin: 31
+    potassium: 27
+    iron: 26
+    choline: 22
+    vitC: 19
+    folate: 19
+    calcium: 19
   processing:
     minimallyProcessedPct: 78.5
     ultraProcessedPct: 21

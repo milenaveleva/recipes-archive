@@ -112,10 +112,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 5
-    band: moderate
-    nrf: 30.1
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 30.8
+    nr: 37.8
+    lim: 7.1
+    penalties:
+      satFat: 4.5
+      freeSugar: 0
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "salmon fillets"
+        pct: 37
+      - name: "brown rice"
+        pct: 35
+      - name: "shelled edamame"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 151
+    manganese: 141
+    niacin: 124
+    selenium: 92
+    folate: 87
+    vitB6: 85
+    copper: 77
+    pantothenicAcid: 72
+    thiamin: 68
+    vitD: 66
+    phosphorus: 61
+    vitK: 56
+    magnesium: 49
+    vitE: 46
+    riboflavin: 40
+    choline: 34
+    zinc: 34
+    potassium: 30
+    iron: 21
+    vitC: 19
+    vitA: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

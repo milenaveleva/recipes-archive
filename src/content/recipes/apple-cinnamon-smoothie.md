@@ -108,10 +108,37 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 2
-    band: poor
-    nrf: -0.5
-    version: NRF9.3
+    score: 3
+    band: low
+    nrf: 20.9
+    nr: 36.9
+    lim: 16
+    penalties:
+      satFat: 0.4
+      freeSugar: 15.4
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "red apples"
+        pct: 45
+      - name: "frozen bananas"
+        pct: 38
+      - name: "raw honey"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 49
+    vitB6: 48
+    vitC: 36
+    copper: 33
+    potassium: 22
+    riboflavin: 19
+    pantothenicAcid: 17
+    magnesium: 17
+    folate: 12
+    thiamin: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -194,10 +194,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 35.2
-    version: NRF9.3
+    nrf: 39.3
+    nr: 48.9
+    lim: 9.6
+    penalties:
+      satFat: 5.1
+      freeSugar: 0.4
+      sodium: 4.1
+    coverage: 0.95
+    energySources:
+      - name: "mung beans"
+        pct: 33
+      - name: "whole-wheat pita breads"
+        pct: 20
+      - name: "feta cheese"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 126
+    copper: 120
+    manganese: 116
+    folate: 77
+    selenium: 72
+    thiamin: 59
+    magnesium: 51
+    iron: 50
+    riboflavin: 47
+    phosphorus: 46
+    vitC: 45
+    pantothenicAcid: 44
+    zinc: 44
+    vitB6: 43
+    potassium: 28
+    calcium: 27
+    niacin: 26
+    vitB12: 26
+    vitE: 22
+    choline: 21
+    vitA: 17
   processing:
     minimallyProcessedPct: 67.3
     ultraProcessedPct: 0

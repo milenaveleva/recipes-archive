@@ -135,8 +135,43 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 82.3
-    version: NRF9.3
+    nrf: 86.2
+    nr: 108.4
+    lim: 22.1
+    penalties:
+      satFat: 3.7
+      freeSugar: 0.2
+      sodium: 18.3
+    coverage: 0.81
+    energySources:
+      - name: "tofu"
+        pct: 51
+      - name: "sunflower oil"
+        pct: 19
+      - name: "broccoli florets"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 119
+    manganese: 109
+    copper: 93
+    vitC: 89
+    calcium: 87
+    selenium: 60
+    vitA: 51
+    riboflavin: 45
+    vitB6: 41
+    phosphorus: 39
+    thiamin: 37
+    pantothenicAcid: 36
+    magnesium: 36
+    zinc: 36
+    vitE: 34
+    iron: 33
+    niacin: 31
+    folate: 30
+    potassium: 26
   processing:
     minimallyProcessedPct: 42.6
     ultraProcessedPct: 0

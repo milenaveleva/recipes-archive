@@ -155,10 +155,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 31.4
-    version: NRF9.3
+    nrf: 33
+    nr: 44.5
+    lim: 11.6
+    penalties:
+      satFat: 6.3
+      freeSugar: 0.1
+      sodium: 5.1
+    coverage: 0.89
+    energySources:
+      - name: "salmon fillet"
+        pct: 64
+      - name: "plant-based cooking cream"
+        pct: 12
+      - name: "canola oil"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 202
+    niacin: 114
+    selenium: 91
+    vitD: 88
+    vitK: 82
+    vitB6: 82
+    vitE: 75
+    pantothenicAcid: 56
+    phosphorus: 45
+    thiamin: 38
+    copper: 33
+    riboflavin: 32
+    choline: 31
+    vitC: 29
+    potassium: 25
+    vitA: 23
+    manganese: 23
+    folate: 22
+    magnesium: 22
+    iron: 13
+    zinc: 12
   processing:
     minimallyProcessedPct: 85.9
     ultraProcessedPct: 11.9

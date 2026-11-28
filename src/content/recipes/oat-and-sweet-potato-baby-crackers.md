@@ -72,10 +72,28 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 43
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 45.5
+    nr: 49.6
+    lim: 4.1
+    penalties:
+      satFat: 3.4
+      freeSugar: 0
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "about 80-100 g ground rolled oats"
+        pct: 45
+      - name: "baking oil"
+        pct: 31
+      - name: "sweet potato"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 14
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

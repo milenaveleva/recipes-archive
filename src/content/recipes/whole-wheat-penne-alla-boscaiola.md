@@ -149,10 +149,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 5
-    band: moderate
-    nrf: 28.6
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 31.4
+    nr: 41.7
+    lim: 10.3
+    penalties:
+      satFat: 4.5
+      freeSugar: 0
+      sodium: 5.8
+    coverage: 0.34
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 49
+      - name: "extra virgin olive oil"
+        pct: 14
+      - name: "plant-based cooking cream"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 124
+    manganese: 121
+    vitK: 119
+    vitD: 106
+    copper: 79
+    niacin: 62
+    phosphorus: 39
+    zinc: 38
+    thiamin: 36
+    riboflavin: 32
+    magnesium: 31
+    vitE: 30
+    vitC: 27
+    vitB6: 23
+    folate: 23
+    iron: 22
+    pantothenicAcid: 21
+    calcium: 19
+    potassium: 11
   processing:
     minimallyProcessedPct: 75.7
     ultraProcessedPct: 13.4

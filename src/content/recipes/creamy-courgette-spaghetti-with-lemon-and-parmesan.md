@@ -164,10 +164,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 33.9
-    version: NRF9.3
+    nrf: 37
+    nr: 40.7
+    lim: 3.7
+    penalties:
+      satFat: 2.7
+      freeSugar: 0
+      sodium: 1.1
+    coverage: 0.34
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 59
+      - name: "plant-based cooking cream"
+        pct: 16
+      - name: "rapeseed or sunflower oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 121
+    selenium: 116
+    copper: 58
+    vitK: 55
+    niacin: 32
+    magnesium: 30
+    vitE: 29
+    zinc: 29
+    phosphorus: 28
+    vitB6: 27
+    vitC: 26
+    thiamin: 24
+    riboflavin: 21
+    pantothenicAcid: 20
+    folate: 19
+    iron: 17
+    potassium: 11
+    calcium: 10
   processing:
     minimallyProcessedPct: 79.7
     ultraProcessedPct: 16.2

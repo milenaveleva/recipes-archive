@@ -167,8 +167,43 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    version: NRF9.3
+    nrf: 43.8
+    nr: 50.9
+    lim: 7.1
+    penalties:
+      satFat: 5
+      freeSugar: 0
+      sodium: 2
+    coverage: 0.59
+    energySources:
+      - name: "whole-wheat pasta (elbow macaroni)"
+        pct: 49
+      - name: "eggs"
+        pct: 40
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 145
+    manganese: 84
+    riboflavin: 53
+    choline: 51
+    copper: 46
+    vitK: 45
+    pantothenicAcid: 41
+    phosphorus: 35
+    vitB12: 34
+    zinc: 32
+    vitA: 29
+    vitB6: 27
+    vitC: 26
+    niacin: 23
+    iron: 23
+    magnesium: 22
+    folate: 21
+    thiamin: 20
+    vitE: 15
+    potassium: 11
+    vitD: 10
   processing:
     minimallyProcessedPct: 97.5
     ultraProcessedPct: 0

@@ -101,8 +101,23 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -30.9
-    version: NRF9.3
+    nrf: -25.4
+    nr: 43.5
+    lim: 68.9
+    penalties:
+      satFat: 0.3
+      freeSugar: 23.9
+      sodium: 44.8
+    coverage: 0.88
+    energySources:
+      - name: "honey"
+        pct: 39
+      - name: "shiitake mushrooms, sliced"
+        pct: 31
+      - name: "low-sodium soy sauce"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 83.9
     ultraProcessedPct: 0

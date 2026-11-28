@@ -171,8 +171,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.8
-    version: NRF9.3
+    nrf: 53.2
+    nr: 63.7
+    lim: 10.6
+    penalties:
+      satFat: 1.6
+      freeSugar: 0
+      sodium: 9
+    coverage: 0.94
+    energySources:
+      - name: "pearl barley"
+        pct: 59
+      - name: "sunflower oil"
+        pct: 19
+      - name: "pumpkin"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 152
+    copper: 78
+    manganese: 71
+    vitD: 70
+    selenium: 60
+    vitA: 52
+    niacin: 50
+    vitC: 40
+    vitE: 38
+    vitB6: 30
+    riboflavin: 28
+    magnesium: 28
+    thiamin: 27
+    zinc: 27
+    phosphorus: 26
+    folate: 25
+    iron: 23
+    potassium: 21
+    pantothenicAcid: 17
+    choline: 14
   processing:
     minimallyProcessedPct: 95.3
     ultraProcessedPct: 3.5

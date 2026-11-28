@@ -112,10 +112,48 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 34.4
-    version: NRF9.3
+    nrf: 37.4
+    nr: 48.4
+    lim: 11.1
+    penalties:
+      satFat: 6.5
+      freeSugar: 0
+      sodium: 4.6
+    coverage: 0.99
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 44
+      - name: "mixed vegetables"
+        pct: 29
+      - name: "eggs"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 81
+    vitA: 79
+    selenium: 61
+    riboflavin: 59
+    choline: 57
+    manganese: 44
+    vitE: 41
+    pantothenicAcid: 34
+    vitB12: 34
+    copper: 31
+    phosphorus: 27
+    zinc: 24
+    iron: 23
+    folate: 22
+    vitB6: 21
+    thiamin: 18
+    magnesium: 16
+    niacin: 14
+    potassium: 12
+    vitC: 11
+    vitD: 10
+    calcium: 10
   processing:
     minimallyProcessedPct: 99.8
     ultraProcessedPct: 0

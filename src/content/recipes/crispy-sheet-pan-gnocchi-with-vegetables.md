@@ -125,8 +125,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    version: NRF9.3
+    nrf: 44
+    nr: 61.6
+    lim: 17.6
+    penalties:
+      satFat: 10
+      freeSugar: 0
+      sodium: 7.6
+    coverage: 0.62
+    energySources:
+      - name: "potato gnocchi"
+        pct: 36
+      - name: "mozzarella cheese"
+        pct: 30
+      - name: "canola oil"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 139
+    manganese: 94
+    vitB12: 45
+    calcium: 42
+    selenium: 39
+    copper: 39
+    phosphorus: 37
+    vitE: 34
+    vitA: 32
+    vitB6: 32
+    zinc: 32
+    riboflavin: 30
+    niacin: 24
+    thiamin: 23
+    potassium: 19
+    magnesium: 18
+    folate: 17
+    pantothenicAcid: 15
+    vitK: 12
+    iron: 12
   processing:
     minimallyProcessedPct: 23.5
     ultraProcessedPct: 0

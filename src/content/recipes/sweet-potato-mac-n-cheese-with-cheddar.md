@@ -124,8 +124,41 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    version: NRF9.3
+    nrf: 43.2
+    nr: 49.8
+    lim: 6.5
+    penalties:
+      satFat: 4.5
+      freeSugar: 0
+      sodium: 2
+    coverage: 0.38
+    energySources:
+      - name: "whole-wheat elbow macaroni"
+        pct: 52
+      - name: "sweet potato"
+        pct: 20
+      - name: "cheddar"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 124
+    manganese: 121
+    vitA: 91
+    copper: 67
+    phosphorus: 33
+    zinc: 33
+    niacin: 32
+    magnesium: 31
+    pantothenicAcid: 29
+    vitB6: 27
+    thiamin: 26
+    vitE: 23
+    riboflavin: 22
+    iron: 18
+    calcium: 16
+    folate: 15
+    potassium: 12
   processing:
     minimallyProcessedPct: 71.2
     ultraProcessedPct: 14.1

@@ -111,8 +111,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -30
-    version: NRF9.3
+    nrf: -29.6
+    nr: 20.2
+    lim: 49.8
+    penalties:
+      satFat: 0
+      freeSugar: 49.4
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 90
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

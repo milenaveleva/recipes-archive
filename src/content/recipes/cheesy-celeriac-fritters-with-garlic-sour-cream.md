@@ -169,10 +169,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 5
-    band: moderate
-    nrf: 25.5
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 27.2
+    nr: 49
+    lim: 21.9
+    penalties:
+      satFat: 10.3
+      freeSugar: 0.3
+      sodium: 11.3
+    coverage: 0.79
+    energySources:
+      - name: "Trappista cheese"
+        pct: 29
+      - name: "sunflower oil"
+        pct: 26
+      - name: "celeriac"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 152
+    manganese: 50
+    vitE: 45
+    selenium: 43
+    phosphorus: 41
+    copper: 36
+    calcium: 30
+    riboflavin: 29
+    zinc: 28
+    vitB6: 22
+    vitB12: 22
+    vitC: 20
+    pantothenicAcid: 20
+    magnesium: 20
+    vitA: 18
+    choline: 18
+    iron: 18
+    thiamin: 16
+    potassium: 15
+    niacin: 14
+    folate: 13
   processing:
     minimallyProcessedPct: 57.2
     ultraProcessedPct: 14.1

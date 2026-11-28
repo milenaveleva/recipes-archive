@@ -126,8 +126,38 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 200.9
-    version: NRF9.3
+    nrf: 229.9
+    nr: 232.6
+    lim: 2.7
+    penalties:
+      satFat: 1.3
+      freeSugar: 0
+      sodium: 1.4
+    coverage: 1
+    energySources:
+      - name: "red bell peppers"
+        pct: 36
+      - name: "plum tomatoes"
+        pct: 36
+      - name: "onion"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 189
+    vitA: 34
+    vitB6: 28
+    vitE: 20
+    copper: 20
+    riboflavin: 19
+    manganese: 18
+    vitK: 17
+    folate: 16
+    thiamin: 14
+    potassium: 14
+    niacin: 13
+    pantothenicAcid: 10
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

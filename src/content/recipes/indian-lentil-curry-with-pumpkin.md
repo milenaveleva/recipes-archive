@@ -190,10 +190,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.48
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 33.1
-    version: NRF9.3
+    nrf: 36.6
+    nr: 48.8
+    lim: 12.3
+    penalties:
+      satFat: 6.9
+      freeSugar: 0.1
+      sodium: 5.3
+    coverage: 0.86
+    energySources:
+      - name: "brown basmati rice"
+        pct: 44
+      - name: "lentils"
+        pct: 22
+      - name: "reduced-fat coconut milk"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 165
+    vitK: 119
+    copper: 100
+    thiamin: 61
+    vitA: 52
+    niacin: 51
+    vitB6: 50
+    magnesium: 46
+    folate: 43
+    iron: 43
+    phosphorus: 38
+    zinc: 36
+    pantothenicAcid: 35
+    vitE: 33
+    vitC: 31
+    selenium: 29
+    potassium: 28
+    riboflavin: 27
+    choline: 17
+    calcium: 10
   processing:
     minimallyProcessedPct: 83.5
     ultraProcessedPct: 0

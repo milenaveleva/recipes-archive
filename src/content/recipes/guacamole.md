@@ -112,8 +112,34 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49
-    version: NRF9.3
+    nrf: 52.5
+    nr: 59.8
+    lim: 7.3
+    penalties:
+      satFat: 5.7
+      freeSugar: 0.1
+      sodium: 1.5
+    coverage: 1
+    energySources:
+      - name: "avocados"
+        pct: 87
+      - name: "tomato"
+        pct: 6
+      - name: "shallot"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    pantothenicAcid: 23
+    vitC: 20
+    folate: 19
+    copper: 18
+    vitB6: 17
+    vitK: 14
+    vitE: 12
+    niacin: 11
+    potassium: 11
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

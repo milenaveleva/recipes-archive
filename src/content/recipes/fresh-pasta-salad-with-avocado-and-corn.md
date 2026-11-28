@@ -144,8 +144,40 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.4
-    version: NRF9.3
+    nrf: 32.1
+    nr: 35.9
+    lim: 3.8
+    penalties:
+      satFat: 2.8
+      freeSugar: 0.1
+      sodium: 0.8
+    coverage: 0.34
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 62
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "avocado"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 113
+    manganese: 110
+    copper: 59
+    niacin: 32
+    magnesium: 25
+    zinc: 25
+    vitC: 23
+    phosphorus: 22
+    thiamin: 21
+    pantothenicAcid: 21
+    vitE: 20
+    folate: 18
+    vitK: 16
+    vitB6: 16
+    iron: 15
+    riboflavin: 13
   processing:
     minimallyProcessedPct: 96.5
     ultraProcessedPct: 0

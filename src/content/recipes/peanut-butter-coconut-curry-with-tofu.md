@@ -162,10 +162,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
-    band: moderate
-    nrf: 28.4
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 29.6
+    nr: 39.1
+    lim: 9.6
+    penalties:
+      satFat: 6.9
+      freeSugar: 0
+      sodium: 2.7
+    coverage: 0.72
+    energySources:
+      - name: "brown basmati or jasmine rice"
+        pct: 57
+      - name: "tofu"
+        pct: 14
+      - name: "reduced-fat coconut milk"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 151
+    vitK: 107
+    copper: 64
+    niacin: 45
+    selenium: 45
+    magnesium: 41
+    thiamin: 39
+    phosphorus: 33
+    vitB6: 32
+    calcium: 30
+    zinc: 28
+    iron: 23
+    pantothenicAcid: 18
+    folate: 17
+    riboflavin: 14
+    vitA: 13
+    vitC: 13
+    potassium: 13
+    vitE: 12
   processing:
     minimallyProcessedPct: 66.6
     ultraProcessedPct: 0.4

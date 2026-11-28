@@ -187,10 +187,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 37.3
-    version: NRF9.3
+    nrf: 39.2
+    nr: 53.3
+    lim: 14.1
+    penalties:
+      satFat: 5.4
+      freeSugar: 0.6
+      sodium: 8.1
+    coverage: 0.98
+    energySources:
+      - name: "green lentils"
+        pct: 32
+      - name: "whole-wheat pita breads"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 320
+    manganese: 141
+    copper: 92
+    vitC: 68
+    thiamin: 61
+    folate: 60
+    selenium: 59
+    iron: 52
+    zinc: 49
+    riboflavin: 46
+    phosphorus: 43
+    vitB6: 41
+    pantothenicAcid: 40
+    magnesium: 39
+    vitE: 28
+    niacin: 28
+    vitB12: 26
+    vitA: 25
+    calcium: 24
+    potassium: 23
+    choline: 19
   processing:
     minimallyProcessedPct: 63
     ultraProcessedPct: 0

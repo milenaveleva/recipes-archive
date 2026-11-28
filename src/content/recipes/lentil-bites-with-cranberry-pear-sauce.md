@@ -229,10 +229,41 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 5
-    band: moderate
-    nrf: 27.8
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 31.4
+    nr: 41.9
+    lim: 10.4
+    penalties:
+      satFat: 2.6
+      freeSugar: 6
+      sodium: 1.8
+    coverage: 0.94
+    energySources:
+      - name: "walnuts"
+        pct: 44
+      - name: "gluten-free oat flour"
+        pct: 13
+      - name: "lentils"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 62
+    copper: 61
+    manganese: 60
+    riboflavin: 20
+    vitC: 19
+    pantothenicAcid: 18
+    selenium: 18
+    thiamin: 15
+    magnesium: 15
+    vitB6: 14
+    niacin: 13
+    folate: 13
+    phosphorus: 13
+    zinc: 13
+    iron: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

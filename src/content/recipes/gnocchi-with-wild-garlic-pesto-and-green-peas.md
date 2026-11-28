@@ -137,10 +137,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 20.5
-    version: NRF9.3
+    nrf: 23
+    nr: 34.2
+    lim: 11.3
+    penalties:
+      satFat: 3.4
+      freeSugar: 0
+      sodium: 7.8
+    coverage: 0.31
+    energySources:
+      - name: "potato gnocchi"
+        pct: 62
+      - name: "extra virgin olive oil"
+        pct: 14
+      - name: "frozen green peas"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 186
+    copper: 69
+    vitC: 43
+    thiamin: 39
+    vitK: 37
+    niacin: 37
+    vitE: 34
+    folate: 32
+    selenium: 30
+    vitB6: 29
+    zinc: 27
+    phosphorus: 26
+    magnesium: 23
+    vitB12: 22
+    iron: 20
+    pantothenicAcid: 17
+    potassium: 16
+    calcium: 15
+    riboflavin: 14
   processing:
     minimallyProcessedPct: 30.6
     ultraProcessedPct: 0

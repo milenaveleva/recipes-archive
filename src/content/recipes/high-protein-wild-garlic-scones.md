@@ -115,10 +115,37 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 27.7
-    version: NRF9.3
+    score: 4
+    band: low
+    nrf: 29.4
+    nr: 42.3
+    lim: 12.9
+    penalties:
+      satFat: 3.5
+      freeSugar: 0
+      sodium: 9.4
+    coverage: 1
+    energySources:
+      - name: "whole-wheat flour"
+        pct: 69
+      - name: "grated light cheese"
+        pct: 11
+      - name: "plain cottage cheese"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 67
+    selenium: 34
+    copper: 24
+    phosphorus: 21
+    zinc: 18
+    riboflavin: 16
+    magnesium: 16
+    thiamin: 15
+    niacin: 14
+    vitB12: 14
+    iron: 11
   processing:
     minimallyProcessedPct: 82.3
     ultraProcessedPct: 0

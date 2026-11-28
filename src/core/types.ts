@@ -91,6 +91,8 @@ export interface NutrientVector {
   pantothenicAcid_mg?: number;
   vitB6_mg?: number;
   folate_ug?: number;
+  /** Folate as dietary folate equivalents (µg DFE: food folate + 1.7 × folic acid), USDA nutrient 435. */
+  folateDfe_ug?: number;
   vitB12_ug?: number;
   choline_mg?: number;
 }

@@ -142,8 +142,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.9
-    version: NRF9.3
+    nrf: 55.6
+    nr: 68.5
+    lim: 12.9
+    penalties:
+      satFat: 10.2
+      freeSugar: 0.1
+      sodium: 2.7
+    coverage: 1
+    energySources:
+      - name: "salmon fillet"
+        pct: 48
+      - name: "cream cheese"
+        pct: 20
+      - name: "sweet potato"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 117
+    vitK: 92
+    vitA: 80
+    vitC: 64
+    niacin: 60
+    vitB6: 52
+    selenium: 52
+    pantothenicAcid: 47
+    vitD: 44
+    vitE: 31
+    phosphorus: 28
+    riboflavin: 27
+    thiamin: 26
+    copper: 25
+    choline: 20
+    potassium: 20
+    folate: 18
+    manganese: 17
+    magnesium: 16
+    zinc: 10
   processing:
     minimallyProcessedPct: 79.6
     ultraProcessedPct: 0

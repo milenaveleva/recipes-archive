@@ -97,10 +97,42 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 0.5
-    version: NRF9.3
+    nrf: 1.7
+    nr: 32.3
+    lim: 30.5
+    penalties:
+      satFat: 19.9
+      freeSugar: 0
+      sodium: 10.7
+    coverage: 1
+    energySources:
+      - name: "cream cheese"
+        pct: 56
+      - name: "smoked salmon slices"
+        pct: 32
+      - name: "ricotta"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 265
+    vitD: 150
+    selenium: 124
+    niacin: 53
+    copper: 48
+    vitA: 46
+    pantothenicAcid: 46
+    riboflavin: 43
+    phosphorus: 38
+    vitB6: 35
+    choline: 35
+    vitE: 22
+    calcium: 17
+    magnesium: 12
+    potassium: 12
+    zinc: 12
   processing:
     minimallyProcessedPct: 0.1
     ultraProcessedPct: 0

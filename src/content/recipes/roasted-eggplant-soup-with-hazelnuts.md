@@ -146,10 +146,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 20.4
-    version: NRF9.3
+    nrf: 25.3
+    nr: 32.8
+    lim: 7.5
+    penalties:
+      satFat: 6.5
+      freeSugar: 0
+      sodium: 0.9
+    coverage: 0.69
+    energySources:
+      - name: "olive oil"
+        pct: 45
+      - name: "hazelnuts"
+        pct: 25
+      - name: "oat milk"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 87
+    copper: 65
+    vitE: 48
+    vitK: 47
+    vitB6: 24
+    thiamin: 22
+    magnesium: 18
+    pantothenicAcid: 16
+    folate: 16
+    potassium: 16
+    vitC: 13
+    iron: 13
+    phosphorus: 13
+    niacin: 12
+    riboflavin: 11
+    zinc: 10
   processing:
     minimallyProcessedPct: 87.4
     ultraProcessedPct: 12.6

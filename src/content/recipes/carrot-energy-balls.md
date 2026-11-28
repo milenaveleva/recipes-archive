@@ -110,8 +110,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.1
-    version: NRF9.3
+    nrf: 33
+    nr: 44.7
+    lim: 11.6
+    penalties:
+      satFat: 9.1
+      freeSugar: 1.8
+      sodium: 0.8
+    coverage: 0.76
+    energySources:
+      - name: "rolled oats"
+        pct: 46
+      - name: "desiccated coconut"
+        pct: 18
+      - name: "almonds"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

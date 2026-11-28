@@ -176,8 +176,43 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.9
-    version: NRF9.3
+    nrf: 56.6
+    nr: 76.2
+    lim: 19.5
+    penalties:
+      satFat: 11.3
+      freeSugar: 1.2
+      sodium: 7
+    coverage: 0.81
+    energySources:
+      - name: "potatoes"
+        pct: 42
+      - name: "reduced-fat coconut milk"
+        pct: 22
+      - name: "kabocha squash"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 79
+    vitC: 65
+    vitB6: 65
+    copper: 61
+    manganese: 57
+    potassium: 39
+    iron: 28
+    magnesium: 27
+    niacin: 26
+    thiamin: 23
+    vitK: 21
+    phosphorus: 21
+    pantothenicAcid: 20
+    folate: 20
+    riboflavin: 17
+    zinc: 15
+    vitE: 11
+    choline: 11
+    calcium: 10
   processing:
     minimallyProcessedPct: 77.7
     ultraProcessedPct: 0

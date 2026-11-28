@@ -134,10 +134,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 31
-    version: NRF9.3
+    nrf: 33.2
+    nr: 43
+    lim: 9.8
+    penalties:
+      satFat: 4.4
+      freeSugar: 0
+      sodium: 5.4
+    coverage: 0.46
+    energySources:
+      - name: "whole-wheat pasta (busiate or fusilli)"
+        pct: 49
+      - name: "extra virgin olive oil"
+        pct: 21
+      - name: "almonds"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 132
+    selenium: 120
+    copper: 69
+    vitE: 46
+    vitK: 43
+    niacin: 37
+    magnesium: 36
+    phosphorus: 34
+    zinc: 32
+    riboflavin: 29
+    thiamin: 25
+    vitC: 21
+    vitB6: 20
+    iron: 20
+    calcium: 19
+    pantothenicAcid: 18
+    folate: 17
+    potassium: 12
+    vitA: 11
   processing:
     minimallyProcessedPct: 90.9
     ultraProcessedPct: 0

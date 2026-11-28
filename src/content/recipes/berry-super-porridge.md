@@ -108,10 +108,42 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 34.4
-    version: NRF9.3
+    nrf: 38
+    nr: 49.4
+    lim: 11.4
+    penalties:
+      satFat: 10.9
+      freeSugar: 0
+      sodium: 0.5
+    coverage: 0.56
+    energySources:
+      - name: "fine rolled oats"
+        pct: 36
+      - name: "a few nuts, finely chopped"
+        pct: 15
+      - name: "extra nuts and seeds"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 154
+    selenium: 90
+    copper: 88
+    vitC: 50
+    thiamin: 44
+    magnesium: 38
+    phosphorus: 33
+    zinc: 27
+    iron: 22
+    vitE: 19
+    pantothenicAcid: 18
+    folate: 15
+    riboflavin: 12
+    niacin: 12
+    vitB6: 12
+    potassium: 11
   processing:
     minimallyProcessedPct: 74.3
     ultraProcessedPct: 11.5

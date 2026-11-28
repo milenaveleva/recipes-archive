@@ -96,8 +96,35 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.4
-    version: NRF9.3
+    nrf: 72.3
+    nr: 92.1
+    lim: 19.8
+    penalties:
+      satFat: 4
+      freeSugar: 0
+      sodium: 15.8
+    coverage: 0.03
+    energySources:
+      - name: "plain tofu"
+        pct: 82
+      - name: "red onion"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 72
+    calcium: 67
+    copper: 60
+    selenium: 40
+    iron: 22
+    phosphorus: 22
+    magnesium: 20
+    zinc: 20
+    thiamin: 19
+    riboflavin: 12
+    vitB6: 12
+    folate: 11
+    potassium: 10
   processing:
     minimallyProcessedPct: 17.6
     ultraProcessedPct: 0

@@ -163,10 +163,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 21.8
-    version: NRF9.3
+    nrf: 24.8
+    nr: 40.2
+    lim: 15.4
+    penalties:
+      satFat: 3
+      freeSugar: 0.1
+      sodium: 12.2
+    coverage: 0.93
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 30
+      - name: "whole-wheat baguette"
+        pct: 28
+      - name: "leeks"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 73
+    copper: 51
+    folate: 44
+    thiamin: 43
+    vitB6: 43
+    manganese: 43
+    vitE: 41
+    selenium: 40
+    vitC: 30
+    iron: 26
+    niacin: 25
+    magnesium: 24
+    riboflavin: 21
+    phosphorus: 18
+    potassium: 17
+    vitA: 16
+    zinc: 13
+    pantothenicAcid: 12
+    calcium: 11
   processing:
     minimallyProcessedPct: 59
     ultraProcessedPct: 10.9

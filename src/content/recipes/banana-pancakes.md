@@ -121,10 +121,41 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 18
-    version: NRF9.3
+    nrf: 24.1
+    nr: 32.2
+    lim: 8.1
+    penalties:
+      satFat: 1.2
+      freeSugar: 6.5
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "gluten-free rolled oats"
+        pct: 64
+      - name: "ripe banana"
+        pct: 20
+      - name: "raw honey"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 152
+    copper: 53
+    selenium: 44
+    magnesium: 36
+    vitB6: 30
+    phosphorus: 29
+    thiamin: 27
+    pantothenicAcid: 27
+    zinc: 25
+    iron: 24
+    riboflavin: 16
+    potassium: 15
+    folate: 12
+    vitC: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 98.3
     ultraProcessedPct: 1.7

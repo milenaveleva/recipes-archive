@@ -162,8 +162,43 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    version: NRF9.3
+    nrf: 42.3
+    nr: 68.8
+    lim: 26.5
+    penalties:
+      satFat: 4.9
+      freeSugar: 0.2
+      sodium: 21.4
+    coverage: 0.8
+    energySources:
+      - name: "tofu"
+        pct: 45
+      - name: "eggs"
+        pct: 15
+      - name: "sesame oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 51
+    copper: 44
+    calcium: 42
+    selenium: 42
+    riboflavin: 27
+    vitA: 21
+    pantothenicAcid: 21
+    phosphorus: 21
+    zinc: 19
+    thiamin: 17
+    iron: 17
+    magnesium: 17
+    vitK: 16
+    vitB6: 15
+    niacin: 14
+    choline: 13
+    folate: 11
+    vitB12: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 47.3
     ultraProcessedPct: 0

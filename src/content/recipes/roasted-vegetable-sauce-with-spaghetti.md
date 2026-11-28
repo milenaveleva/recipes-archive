@@ -163,8 +163,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.7
-    version: NRF9.3
+    nrf: 58.9
+    nr: 69.3
+    lim: 10.5
+    penalties:
+      satFat: 4.3
+      freeSugar: 0
+      sodium: 6.2
+    coverage: 0.52
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 59
+      - name: "ricotta"
+        pct: 9
+      - name: "extra virgin olive oil"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 132
+    selenium: 125
+    vitC: 119
+    copper: 72
+    niacin: 42
+    vitB6: 39
+    phosphorus: 34
+    magnesium: 33
+    zinc: 32
+    thiamin: 31
+    riboflavin: 31
+    pantothenicAcid: 28
+    iron: 24
+    folate: 23
+    vitA: 22
+    vitK: 21
+    potassium: 20
+    vitE: 18
+    calcium: 16
+    vitB12: 15
   processing:
     minimallyProcessedPct: 84
     ultraProcessedPct: 0

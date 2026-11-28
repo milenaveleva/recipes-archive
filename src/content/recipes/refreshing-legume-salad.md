@@ -168,10 +168,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 7
-    band: high
-    nrf: 43.3
-    version: NRF9.3
+    score: 6
+    band: moderate
+    nrf: 46.4
+    nr: 51.9
+    lim: 5.5
+    penalties:
+      satFat: 2.9
+      freeSugar: 0.1
+      sodium: 2.5
+    coverage: 0.93
+    energySources:
+      - name: "olive oil"
+        pct: 32
+      - name: "chickpeas"
+        pct: 18
+      - name: "white beans"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    folate: 78
+    manganese: 67
+    copper: 61
+    vitK: 43
+    thiamin: 36
+    iron: 29
+    vitC: 24
+    magnesium: 21
+    vitB6: 20
+    potassium: 20
+    zinc: 20
+    vitE: 18
+    pantothenicAcid: 18
+    phosphorus: 18
+    riboflavin: 13
+    choline: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

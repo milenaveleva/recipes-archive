@@ -145,8 +145,40 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 94.9
-    version: NRF9.3
+    nrf: 108.3
+    nr: 123.6
+    lim: 15.3
+    penalties:
+      satFat: 3.5
+      freeSugar: 0.7
+      sodium: 11
+    coverage: 1
+    energySources:
+      - name: "mashed avocado"
+        pct: 34
+      - name: "zucchini"
+        pct: 29
+      - name: "almond milk"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 78
+    copper: 44
+    vitB6: 43
+    manganese: 37
+    riboflavin: 30
+    folate: 29
+    pantothenicAcid: 27
+    potassium: 27
+    vitK: 23
+    magnesium: 22
+    vitE: 21
+    thiamin: 20
+    niacin: 19
+    iron: 16
+    phosphorus: 15
+    zinc: 15
   processing:
     minimallyProcessedPct: 73.9
     ultraProcessedPct: 15.2
