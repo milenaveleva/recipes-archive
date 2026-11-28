@@ -10,7 +10,7 @@ source:
 author: Kifli Kukták
 servings: 4
 cuisine: Middle Eastern
-course: Main Course
+course: Side Dish
 lists:
   - Kifli favourites
 ingredients:
@@ -99,8 +99,8 @@ nutrition:
     gi: 40
     gl: 22
     giBand: low
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
