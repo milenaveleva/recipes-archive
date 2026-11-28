@@ -36,14 +36,14 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
-  - raw: 400 ml coconut milk
+  - raw: 400 ml reduced-fat coconut milk
     group: Soup base and noodles
     quantity: 400
     unit: ml
-    item: coconut milk
-    grams: 382.1
+    item: reduced-fat coconut milk
+    grams: 400
     milliliters: 400
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 600 ml vegetable broth
@@ -150,43 +150,43 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1139
-    energyKj: 4764
-    protein_g: 47.9
-    fat_g: 71.6
-    satFat_g: 40.1
-    carbs_g: 97.4
+    energyKcal: 920
+    energyKj: 3849
+    protein_g: 45.6
+    fat_g: 47.9
+    satFat_g: 19.1
+    carbs_g: 94.2
     fiber_g: 17
     sugar_g: 5.9
-    sodium_mg: 1543
-    availableCarb_g: 80.3
+    sodium_mg: 1529
+    availableCarb_g: 77.2
   glycemic:
-    gi: 44
-    gl: 36
+    gi: 45
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 83
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 0.8
   inflammation:
-    score: -0.3
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 4
-    band: low
-    nrf: 21.2
+    score: 6
+    band: moderate
+    nrf: 32.9
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 44.2
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 54.7
+    ultraProcessedPct: 2.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

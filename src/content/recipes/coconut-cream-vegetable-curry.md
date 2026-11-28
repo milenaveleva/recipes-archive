@@ -71,12 +71,12 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 cans (2 × 400 ml) coconut milk
+  - raw: 2 cans (2 × 400 ml) reduced-fat coconut milk
     quantity: 2
     unit: cans
-    item: (2 × 400 ml) coconut milk
+    item: reduced-fat coconut milk
     grams: 800
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp olive oil
@@ -179,43 +179,43 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1728
-    protein_g: 7.5
-    fat_g: 31.8
-    satFat_g: 25.7
-    carbs_g: 31.2
+    energyKcal: 255
+    energyKj: 1068
+    protein_g: 5.8
+    fat_g: 14.8
+    satFat_g: 10.6
+    carbs_g: 29
     fiber_g: 5.8
     sugar_g: 8.6
-    sodium_mg: 665
-    availableCarb_g: 25.2
+    sodium_mg: 655
+    availableCarb_g: 22.9
   glycemic:
-    gi: 39
-    gl: 10
+    gi: 41
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 66
   nutriScore:
     grade: C
-    points: 9
+    points: 4
     category: general
     version: "2023"
     coverage: 0.6
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
-    nrf: 15.7
+    score: 7
+    band: high
+    nrf: 42.6
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 36.1
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 58.4
+    ultraProcessedPct: 0.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

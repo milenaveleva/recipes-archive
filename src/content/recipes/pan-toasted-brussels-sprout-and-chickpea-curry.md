@@ -71,14 +71,14 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
-  - raw: 250 ml coconut milk
+  - raw: 250 ml reduced-fat coconut milk
     group: Main ingredients
     quantity: 250
     unit: ml
-    item: coconut milk
-    grams: 238.8
+    item: reduced-fat coconut milk
+    grams: 250
     milliliters: 250
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp garam masala
@@ -112,14 +112,13 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tbsp coconut oil
+  - raw: 2 tbsp extra virgin olive oil
     group: Pantry
     quantity: 2
     unit: tbsp
-    item: coconut oil
-    grams: 27.3
-    milliliters: 29.5736
-    fdcId: 171412
+    item: extra virgin olive oil
+    grams: 27
+    fdcId: 171413
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp fine salt
@@ -162,16 +161,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 704
-    energyKj: 2945
-    protein_g: 20.2
-    fat_g: 25
-    satFat_g: 17.7
-    carbs_g: 106.6
+    energyKcal: 634
+    energyKj: 2654
+    protein_g: 19.5
+    fat_g: 17.6
+    satFat_g: 6.5
+    carbs_g: 105.6
     fiber_g: 14
     sugar_g: 12.3
-    sodium_mg: 826
-    availableCarb_g: 92.6
+    sodium_mg: 822
+    availableCarb_g: 91.6
   glycemic:
     gi: 55
     gl: 51
@@ -179,25 +178,25 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 26.8
+    nrf: 37.5
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 78.7
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,8 +217,8 @@ createdAt: "2026-11-14"
 
 1. Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 2. **Preparation and roasting the sprouts:** Trim the Brussels sprouts, remove the outer leaves, then halve them. Cut the onion into fine cubes and finely grate the garlic and ginger.
-3. In a deep frying pan, heat 1 tablespoon of coconut oil over medium-high heat. Place the halved sprouts in cut side down and fry for 4-5 minutes until nicely golden brown. Transfer to a plate.
-4. **Making the spiced curry sauce:** In the same pan, heat the remaining 1 tablespoon of coconut oil. Add the onion, cook for 3-4 minutes until translucent, then stir in the grated garlic and ginger and fry for another minute.
+3. In a deep frying pan, heat 1 tablespoon of olive oil over medium-high heat. Place the halved sprouts in cut side down and fry for 4-5 minutes until nicely golden brown. Transfer to a plate.
+4. **Making the spiced curry sauce:** In the same pan, heat the remaining 1 tablespoon of olive oil. Add the onion, cook for 3-4 minutes until translucent, then stir in the grated garlic and ginger and fry for another minute.
 5. Add the garam masala, ground turmeric and ground cumin. Stir constantly for 30 seconds until the spices start to smell fragrant.
 6. Pour in the chopped tomatoes and coconut milk, season with salt, then add the cooked chickpeas and the browned Brussels sprouts. Simmer over low heat, covered, for 12-15 minutes until the sprouts are tender and the sauce has thickened.
 7. **Side and serving:** Meanwhile, rinse the brown basmati rice and cook it covered in about 2-2.25 times its volume of lightly salted water for 30-40 minutes until tender, then let it rest covered for 10 minutes.

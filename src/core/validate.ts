@@ -70,7 +70,8 @@ export type IssueCode =
   | 'JUICED_WHOLE_FOOD'
   | 'GINGER_UNIT'
   | 'SOY_SAUCE_SALT'
-  | 'FORTIFIED_PLANT_MILK';
+  | 'FORTIFIED_PLANT_MILK'
+  | 'FULL_FAT_COCONUT_MILK';
 
 export interface Issue {
   code: IssueCode;

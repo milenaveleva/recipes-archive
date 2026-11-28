@@ -62,14 +62,14 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
-  - raw: 400 ml coconut milk
+  - raw: 400 ml reduced-fat coconut milk
     group: Main ingredients
     quantity: 400
     unit: ml
-    item: coconut milk
-    grams: 382.1
+    item: reduced-fat coconut milk
+    grams: 400
     milliliters: 400
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 200 g canned chopped tomatoes
@@ -81,14 +81,13 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
-  - raw: 2 tbsp coconut oil
+  - raw: 2 tbsp extra virgin olive oil
     group: Spices and fat
     quantity: 2
     unit: tbsp
-    item: coconut oil
-    grams: 27.3
-    milliliters: 29.5736
-    fdcId: 171412
+    item: extra virgin olive oil
+    grams: 27
+    fdcId: 171413
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp curry powder
@@ -161,16 +160,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 732
-    energyKj: 3063
-    protein_g: 18.5
-    fat_g: 32.5
-    satFat_g: 24.5
-    carbs_g: 97.8
+    energyKcal: 621
+    energyKj: 2600
+    protein_g: 17.4
+    fat_g: 20.6
+    satFat_g: 9.3
+    carbs_g: 96.2
     fiber_g: 10.5
     sugar_g: 9.1
-    sodium_mg: 717
-    availableCarb_g: 87
+    sodium_mg: 710
+    availableCarb_g: 85.4
   glycemic:
     gi: 58
     gl: 50
@@ -178,25 +177,25 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 0.82
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 2
-    band: poor
-    nrf: 5.6
+    score: 3
+    band: low
+    nrf: 16.3
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 72.1
+    minimallyProcessedPct: 84.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,7 +217,7 @@ createdAt: "2026-11-14"
 1. **Preparation:** Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 2. Wash the brown button mushrooms and cut them into quarters or thicker wedges. Peel the onion, garlic and ginger. Chop the onion finely and grate the garlic and ginger.
 3. Bring the brown basmati rice to the boil in about 2-2.25 times its volume of lightly salted water, then cook covered over low heat for 30-40 minutes until it has absorbed all the water. Take off the heat and leave covered to steam for 10 minutes until serving.
-4. **Cooking:** In a large, deep frying pan, heat 2 tbsp coconut oil. Add the cut mushrooms and fry over high heat for 4-5 minutes until nicely golden brown. Transfer to a plate and set aside.
+4. **Cooking:** In a large, deep frying pan, heat 2 tbsp olive oil. Add the cut mushrooms and fry over high heat for 4-5 minutes until nicely golden brown. Transfer to a plate and set aside.
 5. In the fat left in the pan, fry the finely chopped onion for 4-5 minutes until soft and translucent. Add the grated garlic and ginger and fry for another minute to release the aromatic oils.
 6. Sprinkle in the spices: the curry powder, ground turmeric and ground cumin. Fry for 30-40 seconds, stirring constantly, taking care not to burn them.
 7. Pour in the chopped tomatoes and the creamy coconut milk, then stir in the cooked chickpeas and the previously browned mushrooms. Season with 1 tsp fine salt.

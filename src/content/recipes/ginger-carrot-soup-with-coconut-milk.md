@@ -60,13 +60,13 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
-  - raw: 165 ml canned coconut milk
+  - raw: 165 ml reduced-fat coconut milk
     quantity: 165
     unit: ml
-    item: canned coconut milk
-    grams: 157.6
+    item: reduced-fat coconut milk
+    grams: 165
     milliliters: 165
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch black pepper
@@ -89,16 +89,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 850
-    protein_g: 2.6
-    fat_g: 15.5
-    satFat_g: 8.5
-    carbs_g: 16.1
+    energyKcal: 158
+    energyKj: 661
+    protein_g: 2.1
+    fat_g: 10.7
+    satFat_g: 4.2
+    carbs_g: 15.4
     fiber_g: 3.2
     sugar_g: 6.8
-    sodium_mg: 511
-    availableCarb_g: 12.9
+    sodium_mg: 508
+    availableCarb_g: 12.2
   glycemic:
     gi: 30
     gl: 4
@@ -106,27 +106,27 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 42
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 0.87
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 24.8
+    nrf: 39.7
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 58.3
+    minimallyProcessedPct: 75
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:

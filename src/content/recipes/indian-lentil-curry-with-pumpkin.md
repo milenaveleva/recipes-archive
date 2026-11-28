@@ -45,14 +45,14 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
-  - raw: 400 ml coconut milk
+  - raw: 400 ml reduced-fat coconut milk
     group: Main ingredients
     quantity: 400
     unit: ml
-    item: coconut milk
-    grams: 382.1
+    item: reduced-fat coconut milk
+    grams: 400
     milliliters: 400
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 100 g baby spinach
@@ -90,14 +90,13 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
-  - raw: 2 tbsp coconut oil
+  - raw: 2 tbsp extra virgin olive oil
     group: Spices and bases
     quantity: 2
     unit: tbsp
-    item: coconut oil
-    grams: 27.3
-    milliliters: 29.5736
-    fdcId: 171412
+    item: extra virgin olive oil
+    grams: 27
+    fdcId: 171413
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp garam masala
@@ -161,16 +160,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 780
-    energyKj: 3265
-    protein_g: 22.5
-    fat_g: 31.1
-    satFat_g: 24.4
-    carbs_g: 110.6
+    energyKcal: 670
+    energyKj: 2803
+    protein_g: 21.3
+    fat_g: 19.2
+    satFat_g: 9.2
+    carbs_g: 109.1
     fiber_g: 11.7
     sugar_g: 10.2
-    sodium_mg: 829
-    availableCarb_g: 98.9
+    sodium_mg: 822
+    availableCarb_g: 97.4
   glycemic:
     gi: 55
     gl: 54
@@ -178,25 +177,25 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.86
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.48
   balance:
-    score: 4
-    band: low
-    nrf: 20.7
+    score: 6
+    band: moderate
+    nrf: 33.1
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 71.8
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,7 +216,7 @@ createdAt: "2026-11-14"
 
 1. **Preparation:** Peel and deseed the pumpkin and cut it into roughly 2 cm cubes. Finely chop the onion, garlic and fresh ginger. Rinse the lentils and simmer in plenty of water for 20–25 minutes until tender, then drain.
 2. Put the brown basmati rice on to cook in about 2-2.25 times its volume of lightly salted water, then after it boils, cook covered over low heat for 30-40 minutes until tender and fluffy, and let it rest covered for 10 minutes.
-3. **Cooking:** In a large saucepan, heat 2 tablespoons of coconut oil over medium heat. Add the chopped onion and fry for 4-5 minutes until translucent and golden. Add the crushed garlic and grated ginger and fry for another minute until fragrant.
+3. **Cooking:** In a large saucepan, heat 2 tablespoons of olive oil over medium heat. Add the chopped onion and fry for 4-5 minutes until translucent and golden. Add the crushed garlic and grated ginger and fry for another minute until fragrant.
 4. Sprinkle the ground cumin and garam masala into the pan and stir for half a minute so the spices release their aroma. Take care that they do not burn.
 5. Pour in the canned chopped tomatoes and the creamy coconut milk, stir thoroughly, then add the diced pumpkin and 1 teaspoon of salt. Bring to the boil, then reduce the heat to low, cover and simmer for 15-20 minutes until the pumpkin cubes are fork-tender.
 6. Add the cooked lentils and the fresh baby spinach to the curry. Cook for another 3-4 minutes until the spinach leaves have just wilted and the curry has thickened nicely. If needed, taste and season with another pinch of salt.

@@ -79,13 +79,13 @@ ingredients:
     fdcId: 2262072
     matchConfidence: medium
     cooking: boiled
-  - raw: 250 ml coconut milk
+  - raw: 250 ml reduced-fat coconut milk
     quantity: 250
     unit: ml
-    item: coconut milk
-    grams: 238.8
+    item: reduced-fat coconut milk
+    grams: 250
     milliliters: 250
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 100 ml vegetable broth
@@ -132,27 +132,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2432
-    protein_g: 19
-    fat_g: 27.2
-    satFat_g: 13.6
-    carbs_g: 70.2
+    energyKcal: 513
+    energyKj: 2146
+    protein_g: 18.3
+    fat_g: 19.8
+    satFat_g: 7.1
+    carbs_g: 69.2
     fiber_g: 5.6
     sugar_g: 2.6
-    sodium_mg: 319
-    availableCarb_g: 64.5
+    sodium_mg: 315
+    availableCarb_g: 63.6
   glycemic:
-    gi: 66
+    gi: 67
     gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.85
@@ -162,13 +162,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 21.8
+    score: 5
+    band: moderate
+    nrf: 28.4
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 58.8
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 66.6
+    ultraProcessedPct: 0.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

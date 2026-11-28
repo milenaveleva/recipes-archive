@@ -62,13 +62,13 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: baked
-  - raw: 800 g coconut milk (2 cans)
+  - raw: 800 g reduced-fat coconut milk (2 cans)
     quantity: 800
     unit: g
-    item: coconut milk
+    item: reduced-fat coconut milk
     note: 2 cans
     grams: 800
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: baked
   - raw: 10 g fresh dill
@@ -109,44 +109,44 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1158
-    energyKj: 4844
-    protein_g: 58.2
-    fat_g: 75.5
-    satFat_g: 44.8
-    carbs_g: 71.6
+    energyKcal: 921
+    energyKj: 3855
+    protein_g: 55.7
+    fat_g: 49.9
+    satFat_g: 22.1
+    carbs_g: 68.2
     fiber_g: 9.5
     sugar_g: 4.4
-    sodium_mg: 577
-    availableCarb_g: 62.2
+    sodium_mg: 561
+    availableCarb_g: 58.8
   glycemic:
-    gi: 41
-    gl: 26
+    gi: 42
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 6
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.69
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 3
-    band: low
-    nrf: 15.4
+    score: 5
+    band: moderate
+    nrf: 26.4
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 66
+    minimallyProcessedPct: 82.9
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:

@@ -6,7 +6,7 @@
  *
  * Gate codes (severity in brackets):
  *   - FORBIDDEN_INGREDIENT [error]: meat as a dish component (fish and seafood are fine; a
- *     meat broth, stock, fat or gelatin is allowed), cow's milk, butter/ghee, dairy cream /
+ *     meat broth, stock, fat or gelatin is allowed), cow's milk, butter/ghee, coconut oil, dairy cream /
  *     sour cream / crème fraîche, mayonnaise, any alcohol (wine vinegar, mirin, sake and
  *     rice vinegar are not), refined grains (white rice, white pasta and noodles, white
  *     flour, white bread and breadcrumbs; plain couscous and gnocchi are allowed) and every
@@ -20,9 +20,9 @@
  *   - PORTION_80 [error]: a main course's single pasta/grain line is not 80 g dry per serving.
  *   - DRINK_WATER [error; warn for a drink with no liquid]: in a drink the water and ice
  *     that are drunk count, and tea leaves / coffee are the brewed record.
- *   - OLIVE_OIL_UNIT, GINGER_UNIT, SOY_SAUCE_SALT, FORTIFIED_PLANT_MILK, EGG_COUNT [warn]: olive oil stored in another unit than tbsp/tsp,
+ *   - OLIVE_OIL_UNIT, GINGER_UNIT, SOY_SAUCE_SALT, FORTIFIED_PLANT_MILK, FULL_FAT_COCONUT_MILK, EGG_COUNT [warn]: olive oil stored in another unit than tbsp/tsp,
  *     soy sauce or tamari that is not low-sodium soy sauce, FORTIFIED_PLANT_MILK a plant drink on a
- *     fortified record,
+ *     fortified record, FULL_FAT_COCONUT_MILK coconut milk that is not reduced-fat coconut milk,
  *     fresh ginger in another unit than grams, eggs stored
  *     by weight or with a size word ("large").
  *   - DUPLICATE_RECIPE [warn]: `findDuplicateRecipes`, which needs the whole corpus: a near-identical
@@ -136,6 +136,8 @@ export function forbiddenReason(itemText: string, food?: FoodRecord): string | n
   const butterText = strip(t, NUT_BUTTER);
   if (/\b(butter|ghee)\b/.test(butterText)) return 'butter/ghee (use extra virgin olive oil)';
   if (/^butter\b|\bghee\b|^butter oil/.test(d) && butterText === t) return `butter (matched "${food!.description}")`;
+  if (/\bcoconut oil\b/.test(t)) return 'coconut oil (use extra virgin olive oil)';
+  if (/^oil, coconut\b/.test(d)) return `coconut oil (matched "${food!.description}")`;
 
   const creamText = strip(t, CREAM_ALLOWED);
   if (/\b(cream|creme fraiche|creme|sour cream|smetana)\b/.test(creamText)) return 'dairy cream (use the plant-based version)';
@@ -295,6 +297,9 @@ export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number,
     }
     if (ing.fdcId != null && UNFORTIFIED_PLANT_MILK[ing.fdcId] != null) {
       out.push({ severity: 'warn', code: 'FORTIFIED_PLANT_MILK', ingredientIndex: idx, message: `${label(ing)}: plant milks are unfortified (fdcId ${UNFORTIFIED_PLANT_MILK[ing.fdcId]})` });
+    }
+    if (isCoconutMilk(item, ing.fdcId) && !isReducedFatCoconutMilk(item, ing.fdcId)) {
+      out.push({ severity: 'warn', code: 'FULL_FAT_COCONUT_MILK', ingredientIndex: idx, message: `${label(ing)}: coconut milk is reduced-fat coconut milk (fdcId ${HOUSE_FOODS.coconutMilk})` });
     }
     if (isSoySauce(item) && (ing.fdcId !== HOUSE_FOODS.lowSodiumSoySauce || !/^low-sodium soy sauce$/i.test(item.trim()))) {
       out.push({ severity: 'warn', code: 'SOY_SAUCE_SALT', ingredientIndex: idx, message: `${label(ing)}: soy sauce is low-sodium soy sauce (fdcId ${HOUSE_FOODS.lowSodiumSoySauce})` });
@@ -542,7 +547,29 @@ export const HOUSE_FOODS = {
   lowSodiumSoySauce: 172473,
   almondMilk: 9000101,
   soyMilk: 9000102,
+  coconutMilk: 9000104,
 } as const;
+
+/** USDA coconut-milk records the house rules move to reduced-fat coconut milk (canned, frozen, raw). */
+const FULL_FAT_COCONUT_MILK: ReadonlySet<number> = new Set([170173, 169409, 170172]);
+
+/** Coconut products that are not coconut milk, even when matched to a coconut-milk record as a proxy. */
+const NOT_COCONUT_MILK = /\b(yogh?urt|cream|powder|water|beverage|drink)\b/i;
+
+/**
+ * A coconut-milk line: named so, or on a full-fat coconut-milk record (not coconut cream,
+ * coconut water or a coconut yogurt that uses the record as a proxy).
+ */
+export function isCoconutMilk(item?: string | null, fdcId?: number | null): boolean {
+  const t = item ?? '';
+  if (NOT_COCONUT_MILK.test(t)) return false;
+  return /\bcoconut milk\b/i.test(t) || (fdcId != null && FULL_FAT_COCONUT_MILK.has(fdcId));
+}
+
+/** True when a coconut-milk line is already the house reduced-fat coconut milk. */
+function isReducedFatCoconutMilk(item: string, fdcId?: number | null): boolean {
+  return fdcId === HOUSE_FOODS.coconutMilk && /^reduced-fat coconut milk$/i.test(item.trim());
+}
 
 /**
  * Fortified USDA plant drinks → the unfortified record the house milks match: the house plant
@@ -837,6 +864,14 @@ export function normalizeIngredient(
     set({ fdcId: UNFORTIFIED_PLANT_MILK[cur.fdcId] }, 'plant milk → unfortified record');
   }
 
+  // Coconut milk → reduced-fat coconut milk, on its record (the same volume).
+  if (isCoconutMilk(p.item, cur.fdcId) && !isReducedFatCoconutMilk(p.item, cur.fdcId)) {
+    const note = p.note?.replace(/\b(full[- ]fat|canned|tinned|unsweetened)\b,?\s*/gi, '').replace(/^[,\s(]+|[,\s)]+$/g, '').trim() || null;
+    const amount = p.quantity != null ? `${qty(p.quantity)}${p.quantity2 != null ? `–${qty(p.quantity2)}` : ''}${p.unit ? ` ${p.unit}` : ''}` : null;
+    set({ raw: lineText(amount, 'reduced-fat coconut milk', note), fdcId: HOUSE_FOODS.coconutMilk, proxyOk: undefined }, 'coconut milk → reduced-fat');
+    p = parseIngredientLine(cur.raw);
+  }
+
   // Soy sauce and tamari → low-sodium soy sauce (≈ 35 % less sodium), on its record.
   if (isSoySauce(p.item) && (cur.fdcId !== HOUSE_FOODS.lowSodiumSoySauce || !/^low-sodium soy sauce$/i.test(p.item.trim()))) {
     const note = p.note?.replace(/\(?\s*(low[- ]sodium|reduced[- ]salt)( preferred)?\s*\)?,?\s*/gi, '').replace(/^,\s*|,\s*$/g, '').trim() || null;
@@ -929,6 +964,9 @@ function stateToNote(p: ReturnType<typeof parseIngredientLine>): string | null {
   return out === p.raw.trim() ? null : out;
 }
 
+/** A coconut-oil note that only describes its solid state ("melted", "softened", "at room temperature"). */
+const COCONUT_OIL_NOTE = /^(\s*(melted|softened|solid|liquid|room temperature|at room temperature|warmed|virgin|refined|unrefined|cold[- ]pressed)\s*(,|and|$))+$/i;
+
 /** The replacement for a forbidden line, or null when no automatic swap applies. */
 function swapForbidden(
   p: ReturnType<typeof parseIngredientLine>,
@@ -952,6 +990,14 @@ function swapForbidden(
     if (butterG == null) return { raw: lineText(null, 'extra virgin olive oil', note && !BUTTER_NOTE.test(note) ? note : null), fdcId: HOUSE_FOODS.oliveOil, grams: null };
     const o = oliveOilAmount(butterG * 0.75);
     return { raw: lineText(o.amount, 'extra virgin olive oil', note && !BUTTER_NOTE.test(note) ? note : null), fdcId: HOUSE_FOODS.oliveOil, grams: o.grams, proxyOk: undefined };
+  }
+  if (why.startsWith('coconut oil')) {
+    // Both are pure fat: the same weight of olive oil, in spoons, without a melted/solid note.
+    const keep = note && !COCONUT_OIL_NOTE.test(note) ? note : null;
+    const g = lineGrams(p, 0.92);
+    if (g == null) return { raw: lineText(null, 'extra virgin olive oil', keep), fdcId: HOUSE_FOODS.oliveOil, grams: null, proxyOk: undefined };
+    const o = oliveOilAmount(g);
+    return { raw: lineText(o.amount, 'extra virgin olive oil', keep), fdcId: HOUSE_FOODS.oliveOil, grams: o.grams, proxyOk: undefined };
   }
   if (why.startsWith("cow's milk")) return sameAmount('unsweetened oat milk', HOUSE_FOODS.oatMilk, 1.03);
   if (why.startsWith('dairy cream')) {
@@ -1007,18 +1053,21 @@ const STEP_ALCOHOL = new RegExp(
 
 /** The swap kind of a forbiddenReason ("butter/ghee (use …)", "butter (matched …)" → "butter"). */
 function kindOf(why: string): string {
+  if (/^coconut oil/.test(why)) return 'coconut oil';
   return /^butter/.test(why) ? 'butter' : why.split(/[ (/]/)[0];
 }
 
 /** Method-step word swaps that follow an ingredient swap (only for words outside allowed phrases). */
-const STEP_SWAPS: [RegExp, string, RegExp][] = [
-  [/\bmelt the butter\b/gi, 'heat the olive oil', /$^/],
-  [/\b(melted )?butter\b/gi, 'olive oil', NUT_BUTTER],
-  [/\bghee\b/gi, 'olive oil', /$^/],
-  [/\bmayonnaise\b|\bmayo\b/gi, 'Greek yogurt', /$^/],
-  [STEP_ALCOHOL, 'broth', ALCOHOL_ALLOWED],
-  [/\b(caster |brown |granulated |icing |powdered )?sugar\b/gi, 'honey', SWEETENER_ALLOWED],
-  [/\b(maple |golden |agave |rice )?syrup\b/gi, 'honey', SWEETENER_ALLOWED],
+const STEP_SWAPS: [RegExp, string, RegExp, string][] = [
+  [/\bmelt the coconut oil\b/gi, 'heat the olive oil', /$^/, 'coconut oil'],
+  [/\b(melted )?coconut oil\b/gi, 'olive oil', /$^/, 'coconut oil'],
+  [/\bmelt the butter\b/gi, 'heat the olive oil', /$^/, 'butter'],
+  [/\b(melted )?butter\b/gi, 'olive oil', NUT_BUTTER, 'butter'],
+  [/\bghee\b/gi, 'olive oil', /$^/, 'butter'],
+  [/\bmayonnaise\b|\bmayo\b/gi, 'Greek yogurt', /$^/, 'mayonnaise'],
+  [STEP_ALCOHOL, 'broth', ALCOHOL_ALLOWED, 'alcohol'],
+  [/\b(caster |brown |granulated |icing |powdered )?sugar\b/gi, 'honey', SWEETENER_ALLOWED, 'sweetener'],
+  [/\b(maple |golden |agave |rice )?syrup\b/gi, 'honey', SWEETENER_ALLOWED, 'sweetener'],
 ];
 
 /**
@@ -1089,12 +1138,7 @@ export function normalizeRecipe(
 
   // Method steps follow the ingredient swaps.
   const kinds = swappedKinds;
-  const stepSwaps = STEP_SWAPS.filter(([, to]) =>
-    (/olive oil/.test(to) && kinds.has('butter')) ||
-    (to === 'Greek yogurt' && kinds.has('mayonnaise')) ||
-    (to === 'broth' && kinds.has('alcohol')) ||
-    (to === 'honey' && kinds.has('sweetener')),
-  );
+  const stepSwaps = STEP_SWAPS.filter(([, , , kind]) => kinds.has(kind));
   steps = steps.map((s) => {
     let out = s;
     for (const [re, to, allowed] of stepSwaps) {

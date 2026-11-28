@@ -36,13 +36,12 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tbsp coconut oil
+  - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
-    item: coconut oil
-    grams: 13.6
-    milliliters: 14.7868
-    fdcId: 171412
+    item: extra virgin olive oil
+    grams: 13.5
+    fdcId: 171413
     matchConfidence: high
     cooking: fried
   - raw: 3 medium onions, diced
@@ -80,13 +79,13 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: fried
-  - raw: 3 cups coconut milk
+  - raw: 3 cups reduced-fat coconut milk
     quantity: 3
     unit: cups
-    item: coconut milk
-    grams: 678
+    item: reduced-fat coconut milk
+    grams: 709.8
     milliliters: 709.764
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 2 tsp raw honey
@@ -145,44 +144,44 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2288
-    protein_g: 10.4
-    fat_g: 27.3
-    satFat_g: 23.4
-    carbs_g: 73.9
+    energyKcal: 417
+    energyKj: 1745
+    protein_g: 9
+    fat_g: 13.3
+    satFat_g: 9.5
+    carbs_g: 72.1
     fiber_g: 11.5
     sugar_g: 13.5
-    sodium_mg: 680
-    availableCarb_g: 62.4
+    sodium_mg: 672
+    availableCarb_g: 60.6
   glycemic:
-    gi: 55
+    gi: 56
     gl: 34
-    giBand: low
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 70
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 0.81
   inflammation:
-    score: -0.3
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
-    score: 5
-    band: moderate
-    nrf: 29.7
+    score: 7
+    band: high
+    nrf: 49.9
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 59.3
+    minimallyProcessedPct: 77.7
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-26"
   dataSources:
@@ -202,7 +201,7 @@ createdAt: "2026-11-26"
 1. Put the whole squash in a large pot, cover with water and boil for 5–7 minutes to soften slightly. Drain and leave to cool.
 2. Cut the potatoes and carrots into rough chunks. Halve the cooled squash, scoop out the seeds and cut it into chunks.
 3. Return the squash, potatoes and carrots to the pot with about 5 cm of water, bring to a boil, cover and steam until just cooked, stirring now and then and topping up the water if needed.
-4. In a large pot, heat the coconut oil and cook the onions over high heat for about 5 minutes until soft, adding a splash of water if they stick.
+4. In a large pot, heat the olive oil and cook the onions over high heat for about 5 minutes until soft, adding a splash of water if they stick.
 5. Stir in the garlic, ginger and curry powder for 1 minute, then add the coconut milk, honey and salt.
 6. Add the steamed vegetables, bring to a gentle simmer and cook for 10–15 minutes until tender.
 7. Serve topped with cilantro, a squeeze of lime and a pinch of red pepper flakes.

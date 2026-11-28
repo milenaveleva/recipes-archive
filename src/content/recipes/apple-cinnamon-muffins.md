@@ -52,14 +52,12 @@ ingredients:
     fdcId: 171695
     matchConfidence: high
     cooking: baked
-  - raw: ⅓ cup coconut oil, melted
-    quantity: 0.333
-    unit: cup
-    item: coconut oil
-    note: melted
-    grams: 72.6
-    milliliters: 78.783804
-    fdcId: 171412
+  - raw: 5½ tbsp extra virgin olive oil
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 74.3
+    fdcId: 171413
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -166,24 +164,22 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tbsp coconut oil, melted
+  - raw: 1 tbsp extra virgin olive oil
     group: Streusel topping
     quantity: 1
     unit: tbsp
-    item: coconut oil
-    note: melted
-    grams: 13.6
-    milliliters: 14.7868
-    fdcId: 171412
+    item: extra virgin olive oil
+    grams: 13.5
+    fdcId: 171413
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1243
+    energyKcal: 298
+    energyKj: 1246
     protein_g: 4.4
-    fat_g: 9.7
-    satFat_g: 6.4
+    fat_g: 9.9
+    satFat_g: 1.5
     carbs_g: 50.1
     fiber_g: 3
     sugar_g: 24.5
@@ -198,19 +194,19 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 71
   nutriScore:
-    grade: D
-    points: 15
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -11.4
+    nrf: -0.7
     version: NRF9.3
   processing:
     minimallyProcessedPct: 97.8
@@ -232,8 +228,8 @@ createdAt: "2026-11-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F) and line or grease a 12-hole muffin tin.
-2. For the streusel, mix the oats and oat flour in a small bowl, add the honey and melted coconut oil, and rub together with your fingertips until crumbly. Set aside.
-3. In a medium bowl, whisk the ground flaxseeds with the water, then whisk in the honey, applesauce, coconut oil and vanilla.
+2. For the streusel, mix the oats and oat flour in a small bowl, add the honey and olive oil, and rub together with your fingertips until crumbly. Set aside.
+3. In a medium bowl, whisk the ground flaxseeds with the water, then whisk in the honey, applesauce, olive oil and vanilla.
 4. In a second bowl, whisk the oat flour, brown rice flour, baking soda, baking powder and cinnamon until free of lumps.
 5. Stir the wet mixture into the dry until just combined; the batter should be thick but still pourable. Loosen with a splash of water or stiffen with a spoonful of flour if needed.
 6. Fold in the diced apple.

@@ -77,13 +77,13 @@ ingredients:
     matchConfidence: none
     excludeFromNutrition: true
     cooking: baked
-  - raw: 80 g coconut oil
+  - raw: 6 tbsp extra virgin olive oil
     group: For the sponge
-    quantity: 80
-    unit: g
-    item: coconut oil
-    grams: 80
-    fdcId: 171412
+    quantity: 6
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 81
+    fdcId: 171413
     matchConfidence: high
     cooking: baked
   - raw: 350 g tofu
@@ -169,14 +169,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 509
-    energyKj: 2128
+    energyKj: 2129
     protein_g: 14.6
-    fat_g: 38
-    satFat_g: 24.4
+    fat_g: 38.2
+    satFat_g: 17.5
     carbs_g: 34.9
     fiber_g: 5
     sugar_g: 11
-    sodium_mg: 43
+    sodium_mg: 44
     availableCarb_g: 29.9
   glycemic:
     gi: 49
@@ -188,18 +188,18 @@ nutrition:
     measuredGiPct: 37
   nutriScore:
     grade: D
-    points: 14
+    points: 12
     category: general
     version: "2023"
     coverage: 0.69
   inflammation:
-    score: 1
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -9.4
+    nrf: 0.3
     version: NRF9.3
   processing:
     minimallyProcessedPct: 41.4
@@ -221,6 +221,6 @@ createdAt: "2026-11-14"
 ## Method
 
 1. If you have any food sensitivity or follow a special diet, please check the ingredients of all products before making this recipe.
-2. For the sponge, mix the gluten-free flour, almond flour, salt and baking powder, then add the melted coconut oil, almond milk, coffee and the dates blended to a smooth paste with a splash of the coffee. Stir the batter together, pour it into a baking dish lined with baking paper (about 18 x 18 cm) and bake in an oven preheated to 180 °C (fan) for 30 minutes until done.
+2. For the sponge, mix the gluten-free flour, almond flour, salt and baking powder, then add the olive oil, almond milk, coffee and the dates blended to a smooth paste with a splash of the coffee. Stir the batter together, pour it into a baking dish lined with baking paper (about 18 x 18 cm) and bake in an oven preheated to 180 °C (fan) for 30 minutes until done.
 3. Blitz the tofu in a food processor or blender, adding the pitted dates, almond milk and vanilla flavouring as you go, until completely smooth.
 4. Cut the cooled sponge into slices, dip them in the coffee and layer them in glasses with the tofu cream, dusting each layer with cocoa powder; finish the top with cocoa as well. It is worth resting the dessert for a few hours before eating.

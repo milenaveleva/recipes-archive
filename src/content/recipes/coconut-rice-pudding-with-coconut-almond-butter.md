@@ -26,13 +26,13 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
-  - raw: 400 ml coconut milk
+  - raw: 400 ml reduced-fat coconut milk
     quantity: 400
     unit: ml
-    item: coconut milk
-    grams: 382.1
+    item: reduced-fat coconut milk
+    grams: 400
     milliliters: 400
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 4 tbsp coconut almond butter
@@ -80,42 +80,42 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1935
-    protein_g: 8.6
-    fat_g: 32.1
-    satFat_g: 20.5
-    carbs_g: 40.2
+    energyKcal: 353
+    energyKj: 1477
+    protein_g: 7.5
+    fat_g: 20.3
+    satFat_g: 10
+    carbs_g: 38.7
     fiber_g: 3.4
     sugar_g: 3.4
-    sodium_mg: 22
-    availableCarb_g: 36.8
+    sodium_mg: 15
+    availableCarb_g: 35.2
   glycemic:
-    gi: 61
+    gi: 63
     gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 9
+    points: 3
     category: general
     version: "2023"
-    coverage: 0.61
+    coverage: 0.6
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 3.4
+    score: 3
+    band: low
+    nrf: 13.9
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 36.9
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 48.3
+    ultraProcessedPct: 2.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

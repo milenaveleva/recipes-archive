@@ -35,14 +35,14 @@ ingredients:
     fdcId: 169385
     matchConfidence: high
     cooking: boiled
-  - raw: 400 ml coconut milk
+  - raw: 400 ml reduced-fat coconut milk
     group: For the curry base
     quantity: 400
     unit: ml
-    item: coconut milk
-    grams: 382.1
+    item: reduced-fat coconut milk
+    grams: 400
     milliliters: 400
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 400 g canned chopped tomatoes
@@ -80,14 +80,13 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
-  - raw: 2 tbsp coconut oil
+  - raw: 2 tbsp extra virgin olive oil
     group: Spices and fat
     quantity: 2
     unit: tbsp
-    item: coconut oil
-    grams: 27.3
-    milliliters: 29.5736
-    fdcId: 171412
+    item: extra virgin olive oil
+    grams: 27
+    fdcId: 171413
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -161,42 +160,42 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 798
-    energyKj: 3338
-    protein_g: 20.6
-    fat_g: 33.1
-    satFat_g: 24.6
-    carbs_g: 111.8
+    energyKcal: 687
+    energyKj: 2876
+    protein_g: 19.5
+    fat_g: 21.2
+    satFat_g: 9.4
+    carbs_g: 110.3
     fiber_g: 14.6
     sugar_g: 15.5
-    sodium_mg: 859
-    availableCarb_g: 97.3
+    sodium_mg: 852
+    availableCarb_g: 95.7
   glycemic:
-    gi: 55
+    gi: 56
     gl: 53
-    giBand: low
+    giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 0.85
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 12.1
+    nrf: 22.8
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 72.4
+    minimallyProcessedPct: 83.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,7 +217,7 @@ createdAt: "2026-11-14"
 1. **Preparation:** Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 2. Finely chop the onion and grate the garlic and fresh ginger. Wash the fennel bulbs, set aside the green fronds for serving, and cut the bulbs into thin slices.
 3. Cook the brown basmati rice in about 2-2.25 times its volume of lightly salted water for 30-40 minutes, then leave it to rest covered for 10 minutes.
-4. **Cooking:** Heat the coconut oil in a deep pan or pot. Add the sliced fennel and sauté over medium heat for 6-8 minutes until the edges caramelise lightly and it softens.
+4. **Cooking:** Heat the olive oil in a deep pan or pot. Add the sliced fennel and sauté over medium heat for 6-8 minutes until the edges caramelise lightly and it softens.
 5. Add the chopped onion, grated garlic and ginger to the fennel. Sauté for another 2-3 minutes until fragrant. Sprinkle in the garam masala, ground cumin and turmeric, then toast for half a minute to release the aroma of the spices.
 6. Pour in the chopped tomatoes and coconut milk, add the cooked chickpeas and the salt. Stir well, bring to a boil, then simmer gently covered over low heat for 15 minutes so the flavours meld and the sauce thickens slightly.
 7. **Serving:** Taste the curry and, if needed, season with a little more salt. Serve in deep plates with the steamed brown basmati rice, sprinkled with fresh coriander and the reserved fennel fronds, with fresh lime wedges on the side.

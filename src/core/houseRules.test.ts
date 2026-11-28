@@ -363,6 +363,34 @@ describe('soy sauce is low-sodium soy sauce', () => {
   });
 });
 
+describe('coconut oil is extra virgin olive oil', () => {
+  it('swaps coconut oil for the same weight of olive oil in spoons, and the method follows', () => {
+    const fixed = flagsAndFixes(
+      main([{ raw: '2 tbsp coconut oil, melted', fdcId: 171412, grams: 27.3 }, { raw: '400 g potatoes' }], { steps: ['Melt the coconut oil, then add the melted coconut oil to the coconut flakes.'] }),
+      'FORBIDDEN_INGREDIENT',
+    );
+    expect(fixed.value.ingredients[0]).toMatchObject({ raw: '2 tbsp extra virgin olive oil', fdcId: HOUSE_FOODS.oliveOil, grams: 27 });
+    expect(fixed.value.steps).toEqual(['Heat the olive oil, then add the olive oil to the coconut flakes.']);
+  });
+});
+
+describe('coconut milk is reduced-fat coconut milk', () => {
+  it('rewrites coconut milk to reduced-fat coconut milk on its record, keeping the amount', async () => {
+    const { normalizeIngredient } = await import('./houseRules');
+    const a = normalizeIngredient({ raw: '400 ml full-fat coconut milk (canned)', fdcId: 170173, grams: 382 }).value;
+    expect(a).toMatchObject({ raw: '400 ml reduced-fat coconut milk', fdcId: HOUSE_FOODS.coconutMilk });
+    expect(normalizeIngredient(a).value.raw).toBe(a.raw);
+    expect(normalizeIngredient({ raw: '200 ml coconut cream', grams: 200 }).value.raw).toBe('200 ml coconut cream');
+    // A coconut yogurt on the coconut-milk record as a proxy stays a yogurt.
+    expect(normalizeIngredient({ raw: '150 g coconut yogurt', fdcId: 170173, grams: 150 }).value).toMatchObject({ raw: '150 g coconut yogurt', fdcId: 170173 });
+  });
+
+  it('warns about coconut milk that is not the reduced-fat record', () => {
+    expect(codes(recipeOf(main([{ raw: '400 ml coconut milk', fdcId: 170173, grams: 382 }])))).toContain('FULL_FAT_COCONUT_MILK');
+    expect(codes(recipeOf(main([{ raw: '400 ml reduced-fat coconut milk', fdcId: HOUSE_FOODS.coconutMilk, grams: 400 }])))).not.toContain('FULL_FAT_COCONUT_MILK');
+  });
+});
+
 describe('plant milks are unfortified', () => {
   it('re-points a fortified plant drink to its unfortified record', async () => {
     const { normalizeIngredient, HOUSE_FOODS } = await import('./houseRules');

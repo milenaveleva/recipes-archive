@@ -97,13 +97,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 500 ml coconut milk
+  - raw: 500 ml reduced-fat coconut milk
     quantity: 500
     unit: ml
-    item: coconut milk
-    grams: 477.6
+    item: reduced-fat coconut milk
+    grams: 500
     milliliters: 500
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 500 ml vegetable broth
@@ -124,44 +124,44 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 639
-    energyKj: 2673
-    protein_g: 10
-    fat_g: 50.2
-    satFat_g: 26.4
-    carbs_g: 49.1
+    energyKcal: 502
+    energyKj: 2101
+    protein_g: 8.6
+    fat_g: 35.4
+    satFat_g: 13.3
+    carbs_g: 47.2
     fiber_g: 7.4
     sugar_g: 13.1
-    sodium_mg: 377
-    availableCarb_g: 41.8
+    sodium_mg: 368
+    availableCarb_g: 39.8
   glycemic:
-    gi: 46
+    gi: 48
     gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.8
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 44
+    nrf: 63.4
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 62.3
+    minimallyProcessedPct: 79.2
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:

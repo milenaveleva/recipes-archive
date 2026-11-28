@@ -17,13 +17,13 @@ course: Dessert
 lists:
   - Kifli favourites
 ingredients:
-  - raw: 600 ml coconut milk
+  - raw: 600 ml reduced-fat coconut milk
     quantity: 600
     unit: ml
-    item: coconut milk
-    grams: 573.1
+    item: reduced-fat coconut milk
+    grams: 600
     milliliters: 600
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: raw
   - raw: 300 g rolled oats
@@ -93,43 +93,43 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2257
-    protein_g: 11.9
-    fat_g: 33.1
-    satFat_g: 25.7
-    carbs_g: 54.7
+    energyKcal: 408
+    energyKj: 1708
+    protein_g: 10.6
+    fat_g: 18.9
+    satFat_g: 13.2
+    carbs_g: 52.8
     fiber_g: 7.8
     sugar_g: 5.9
-    sodium_mg: 18
-    availableCarb_g: 46.9
+    sodium_mg: 10
+    availableCarb_g: 45
   glycemic:
-    gi: 53
+    gi: 55
     gl: 25
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 94
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 5
     category: general
     version: "2023"
-    coverage: 0.41
+    coverage: 0.4
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: -0.5
+    nrf: 8
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 53.8
+    minimallyProcessedPct: 71
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:

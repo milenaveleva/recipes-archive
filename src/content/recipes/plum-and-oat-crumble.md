@@ -76,12 +76,12 @@ ingredients:
     fdcId: 170554
     matchConfidence: high
     cooking: baked
-  - raw: 10 g coconut oil
-    quantity: 10
-    unit: g
-    item: coconut oil
-    grams: 10
-    fdcId: 171412
+  - raw: ½ tbsp extra virgin olive oil
+    quantity: 0.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 6.8
+    fdcId: 171413
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp cinnamon
@@ -120,11 +120,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 204
-    energyKj: 853
+    energyKcal: 197
+    energyKj: 823
     protein_g: 4.7
-    fat_g: 9.8
-    satFat_g: 2.8
+    fat_g: 9
+    satFat_g: 1
     carbs_g: 27.6
     fiber_g: 7
     sugar_g: 12
@@ -139,19 +139,19 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 43
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 15.1
+    nrf: 21.1
     version: NRF9.3
   processing:
     minimallyProcessedPct: 100
@@ -173,6 +173,6 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Cut the plums into larger pieces, drizzle with the honey, vanilla extract and cinnamon and toss together. Place in heatproof bowls: you can also make it in a baking tray, but it is great in single-serving ramekins too!
-2. Make the "dough": mix the rolled oats and oats ground into flour, add the honey, salt, your chosen seeds and nuts, and the coconut oil. Rub together by hand into crumbs.
+2. Make the "dough": mix the rolled oats and oats ground into flour, add the honey, salt, your chosen seeds and nuts, and the olive oil. Rub together by hand into crumbs.
 3. Pile the topping evenly over the plums.
 4. Bake in an oven preheated to 190 °C (375 °F) for 25–35 minutes until done.

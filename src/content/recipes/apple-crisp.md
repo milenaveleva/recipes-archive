@@ -124,23 +124,22 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: ½ cup coconut oil
+  - raw: 8 tbsp extra virgin olive oil
     group: Topping
-    quantity: 0.5
-    unit: cup
-    item: coconut oil
-    grams: 109
-    milliliters: 118.294
-    fdcId: 171412
+    quantity: 8
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 108
+    fdcId: 171413
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2228
+    energyKcal: 530
+    energyKj: 2216
     protein_g: 5.3
-    fat_g: 37
-    satFat_g: 20.2
+    fat_g: 36.9
+    satFat_g: 7.7
     carbs_g: 51.2
     fiber_g: 8.4
     sugar_g: 29.5
@@ -155,20 +154,20 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: D
-    points: 14
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -13.7
+    nrf: 1.4
     version: NRF9.3
   processing:
     minimallyProcessedPct: 100
@@ -192,7 +191,7 @@ createdAt: "2026-11-26"
 
 1. Heat the oven to 160°C (325°F).
 2. Spread the chopped apples in a baking dish of about 28 × 18 cm and toss them with the cinnamon, lemon juice and lemon zest.
-3. In a bowl, stir together the oats, pecans, coconut, cinnamon, ginger, nutmeg, honey and coconut oil until evenly coated.
+3. In a bowl, stir together the oats, pecans, coconut, cinnamon, ginger, nutmeg, honey and olive oil until evenly coated.
 4. Scatter the oat mixture over the apples.
 5. Bake for 40–45 minutes, until the topping is golden and the apples are tender.
 6. Rest for 10 minutes before serving.

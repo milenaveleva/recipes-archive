@@ -58,13 +58,13 @@ ingredients:
     fdcId: 2685580
     matchConfidence: medium
     cooking: boiled
-  - raw: 160 ml coconut milk
+  - raw: 160 ml reduced-fat coconut milk
     quantity: 160
     unit: ml
-    item: coconut milk
-    grams: 152.8
+    item: reduced-fat coconut milk
+    grams: 160
     milliliters: 160
-    fdcId: 170173
+    fdcId: 9000104
     matchConfidence: high
     cooking: boiled
   - raw: 5 g curry paste
@@ -130,16 +130,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 586
-    energyKj: 2453
-    protein_g: 22.9
-    fat_g: 21.2
-    satFat_g: 9.2
-    carbs_g: 82.5
+    energyKcal: 543
+    energyKj: 2270
+    protein_g: 22.5
+    fat_g: 16.4
+    satFat_g: 5
+    carbs_g: 81.9
     fiber_g: 7.5
     sugar_g: 7.7
-    sodium_mg: 561
-    availableCarb_g: 75
+    sodium_mg: 558
+    availableCarb_g: 74.4
   glycemic:
     gi: 65
     gl: 49
@@ -149,25 +149,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 0.92
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.7
+    score: 7
+    band: high
+    nrf: 46.2
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 66.4
+    minimallyProcessedPct: 71.8
     ultraProcessedPct: 0.7
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
