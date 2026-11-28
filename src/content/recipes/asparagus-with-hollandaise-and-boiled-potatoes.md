@@ -14,7 +14,7 @@ prepTime: PT25M
 cookTime: PT15M
 totalTime: PT40M
 cuisine: German
-course: Main Course
+course: Side Dish
 lists:
   - Kifli favourites
 ingredients:
@@ -136,8 +136,8 @@ nutrition:
     gi: 53
     gl: 16
     giBand: low
-    glBand: low
-    glBasis: meal
+    glBand: medium
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 63
   nutriScore:
