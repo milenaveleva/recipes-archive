@@ -13,7 +13,7 @@ prepTime: PT5M
 cookTime: PT10M
 totalTime: PT15M
 cuisine: Italian
-course: Breakfast
+course: Appetizer
 lists:
   - Kifli favourites
 ingredients:
@@ -104,7 +104,7 @@ nutrition:
     gl: 9
     giBand: low
     glBand: low
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:

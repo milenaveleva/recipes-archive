@@ -13,7 +13,7 @@ prepTime: PT5M
 cookTime: PT10M
 totalTime: PT15M
 cuisine: International
-course: Breakfast
+course: Main Course
 lists:
   - Kifli favourites
 ingredients:

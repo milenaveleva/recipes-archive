@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT10M
 totalTime: PT20M
 cuisine: Hungarian
-course: Breakfast
+course: Main Course
 lists:
   - Kifli favourites
 ingredients:
