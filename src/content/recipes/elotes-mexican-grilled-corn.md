@@ -10,7 +10,7 @@ source:
 author: Kifli Kukták
 servings: 4
 cuisine: Mexican
-course: Side Dish
+course: Appetizer
 lists:
   - Kifli favourites
 ingredients:

@@ -10,7 +10,7 @@ servings: 12
 cookTime: PT20M
 totalTime: PT20M
 cuisine: American
-course: Breakfast
+course: Dessert
 lists:
   - Medical Medium
 ingredients:
@@ -193,8 +193,8 @@ nutrition:
     gi: 61
     gl: 29
     giBand: medium
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 71
   nutriScore:

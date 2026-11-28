@@ -341,11 +341,13 @@ const docsJson = JSON.stringify(docs)
     // Reflect each group's active-selection count on its rail icon, so the
     // compact bar still shows where filters are applied.
     function updateRail() {
-      // Each group tab shows how many of its values are selected.
+      // Each group tab shows the value picked in it (one per group).
       for (const el of root!.querySelectorAll<HTMLElement>('[data-summary-count]')) {
-        const n = selected[el.dataset.summaryCount ?? '']?.length ?? 0;
-        el.textContent = n ? String(n) : '';
-        el.hidden = n === 0;
+        const key = el.dataset.summaryCount ?? '';
+        const value = selected[key]?.[0];
+        const chip = value ? chips.find((c) => c.dataset.facetGroup === key && c.dataset.facetValue === value) : null;
+        el.textContent = chip?.dataset.facetLabel ?? '';
+        el.hidden = !chip;
       }
       for (const btn of railBtns) {
         const key = btn.dataset.railGroup;
@@ -451,12 +453,13 @@ const docsJson = JSON.stringify(docs)
         const group = chip.dataset.facetGroup;
         const value = chip.dataset.facetValue;
         if (!group || !value) return;
-        const set = (selected[group] ??= []);
-        const at = set.indexOf(value);
-        const pressed = at === -1;
-        if (pressed) set.push(value);
-        else set.splice(at, 1);
-        chip.setAttribute('aria-pressed', String(pressed));
+        // One value per group: picking a value replaces the group's previous pick, and
+        // picking the selected value again clears the group. Groups combine with AND.
+        const pressed = !(selected[group] ?? []).includes(value);
+        selected[group] = pressed ? [value] : [];
+        for (const other of chips) {
+          if (other.dataset.facetGroup === group) other.setAttribute('aria-pressed', String(pressed && other === chip));
+        }
         recompute();
       });
     }

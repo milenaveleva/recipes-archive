@@ -23,6 +23,7 @@ const icon = facetIconName(group.key);
         type="button"
         data-facet-group={group.key}
         data-facet-value={v.value}
+        data-facet-label={v.label}
         aria-pressed="false"
         aria-label={`${v.label}, ${v.count} ${v.count === 1 ? 'recipe' : 'recipes'}`}
         class="group/chip inline-flex items-center gap-1.5 rounded-full border border-line bg-card px-3 py-1 font-ui text-sm text-ink-soft transition-colors hover:border-spice hover:text-spice aria-pressed:border-spice aria-pressed:bg-spice aria-pressed:text-paper"

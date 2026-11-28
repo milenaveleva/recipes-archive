@@ -10,7 +10,7 @@ servings: 4
 cookTime: PT35M
 totalTime: PT35M
 cuisine: American
-course: Breakfast
+course: Dessert
 lists:
   - Medical Medium
 ingredients:
@@ -105,8 +105,8 @@ nutrition:
     gi: 57
     gl: 33
     giBand: medium
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
