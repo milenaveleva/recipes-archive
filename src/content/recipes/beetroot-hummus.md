@@ -124,14 +124,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 38.2
+    nrf: 27
+    nr: 38.4
     lim: 11.4
     penalties:
       satFat: 3.6
       freeSugar: 0.1
       sodium: 7.7
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 39
@@ -152,8 +152,8 @@ nutrition:
     zinc: 19
     iron: 18
     magnesium: 18
+    vitE: 17
     potassium: 17
-    vitE: 16
     vitC: 15
     riboflavin: 15
     niacin: 11

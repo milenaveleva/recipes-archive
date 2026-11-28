@@ -187,8 +187,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36
-    nr: 54.2
+    nrf: 37.5
+    nr: 55.7
     lim: 18.2
     penalties:
       satFat: 2.3
@@ -211,8 +211,8 @@ nutrition:
     magnesium: 63
     niacin: 57
     phosphorus: 57
+    vitE: 56
     zinc: 51
-    vitE: 44
     vitB6: 40
     vitK: 38
     thiamin: 38

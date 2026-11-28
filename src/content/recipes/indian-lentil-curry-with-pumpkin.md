@@ -192,8 +192,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.6
-    nr: 48.8
+    nrf: 36.7
+    nr: 48.9
     lim: 12.3
     penalties:
       satFat: 6.9
@@ -223,7 +223,7 @@ nutrition:
     phosphorus: 38
     zinc: 36
     pantothenicAcid: 35
-    vitE: 33
+    vitE: 34
     vitC: 31
     selenium: 29
     potassium: 28

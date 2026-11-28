@@ -193,20 +193,20 @@ nutrition:
     version: "2023"
     coverage: 0.69
   inflammation:
-    score: 0.9
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 5.1
-    nr: 26.9
+    nrf: 8.9
+    nr: 30.8
     lim: 21.8
     penalties:
       satFat: 19.9
       freeSugar: 1.5
       sodium: 0.4
-    coverage: 0.4
+    coverage: 0.72
     energySources:
       - name: "vegan mascarpone-style cream"
         pct: 32
@@ -219,6 +219,7 @@ nutrition:
   micronutrients:
     manganese: 74
     copper: 69
+    vitE: 30
     calcium: 27
     magnesium: 22
     iron: 18
@@ -228,7 +229,6 @@ nutrition:
     riboflavin: 11
     niacin: 11
     potassium: 11
-    vitE: 10
     thiamin: 10
   processing:
     minimallyProcessedPct: 41.4

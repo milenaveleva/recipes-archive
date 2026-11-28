@@ -192,8 +192,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28
-    nr: 40.3
+    nrf: 28.1
+    nr: 40.4
     lim: 12.3
     penalties:
       satFat: 6.9
@@ -224,8 +224,8 @@ nutrition:
     pantothenicAcid: 32
     vitC: 30
     selenium: 29
+    vitE: 28
     potassium: 28
-    vitE: 27
     riboflavin: 18
     choline: 17
     calcium: 11

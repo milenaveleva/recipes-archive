@@ -164,14 +164,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.6
-    nr: 39.1
+    nrf: 29.7
+    nr: 39.3
     lim: 9.6
     penalties:
       satFat: 6.9
       freeSugar: 0
       sodium: 2.7
-    coverage: 0.72
+    coverage: 0.84
     energySources:
       - name: "brown basmati or jasmine rice"
         pct: 57

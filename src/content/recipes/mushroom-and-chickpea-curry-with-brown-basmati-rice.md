@@ -185,15 +185,15 @@ nutrition:
     version: "2023"
     coverage: 0.82
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 2
     band: poor
-    nrf: 19.8
-    nr: 32.3
+    nrf: 19.9
+    nr: 32.5
     lim: 12.5
     penalties:
       satFat: 7.5
@@ -224,7 +224,7 @@ nutrition:
     zinc: 31
     iron: 30
     potassium: 20
-    vitE: 18
+    vitE: 19
     vitK: 16
     vitC: 15
     choline: 14

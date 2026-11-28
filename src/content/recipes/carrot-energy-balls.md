@@ -110,14 +110,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33
+    nrf: 33.1
     nr: 44.7
     lim: 11.6
     penalties:
       satFat: 9.1
       freeSugar: 1.8
       sodium: 0.8
-    coverage: 0.76
+    coverage: 0.85
     energySources:
       - name: "rolled oats"
         pct: 46

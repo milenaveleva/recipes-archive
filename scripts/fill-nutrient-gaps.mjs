@@ -2,7 +2,7 @@
 /**
  * Fill missing per-100g nutrient values in src/data/usda-foods.json with ANALYSED
  * values for the same food in the same state, following the FAO/INFOODS compilation
- * guidelines' preference for analytical data over estimates. Only four kinds of value
+ * guidelines' preference for analytical data over estimates. Only five kinds of value
  * are ever added, each recorded with per-field provenance:
  *
  *   ANALYSED   — the food's own USDA FoodData Central record reports the analyte under
@@ -20,8 +20,13 @@
  *                Frida 6.1, UK CoFID 2021, FSANZ AFCD Release 3 and the Swiss FCDB):
  *                'BORROWED:<SOURCE>:<code>'.
  *
- * Nothing is estimated from a similar food: a field with no such value stays missing,
- * so the engine can report the gap. Original values are never overwritten. The fills
+ *   ESTIMATED  — vitamin E only, for a reviewed food with no exact match: the analysed
+ *                value of a same-food relative of another variety, firmness or processing
+ *                (scripts/nutrient-gap-estimates.json), scaled by fat (tocopherols sit
+ *                in the lipid fraction): 'ESTIMATED:fat-scaled:<SOURCE>:<code>'.
+ *
+ * Nothing else is estimated from a similar food: a field with no such value stays
+ * missing, so the engine can report the gap. Original values are never overwritten. The fills
  * are written to src/data/nutrient-gap-fills.json (fdcId → field → [value,
  * provenance]); serializeFoods (scripts/usda-brands.mjs) layers them onto each food and
  * stamps `gapFill: { field: provenance }`, so they survive every re-clean
@@ -56,6 +61,7 @@ const FOODS_PATH = P('../src/data/usda-foods.json');
 const JAPAN_PATH = P('../src/data/japan-foods.json');
 const FILLS_PATH = P('../src/data/nutrient-gap-fills.json');
 const CROSSWALK_PATH = P('./nutrient-gap-crosswalk.json');
+const ESTIMATES_PATH = P('./nutrient-gap-estimates.json');
 const RECIPES_DIR = P('../src/content/recipes/');
 const log = (m) => process.stderr.write(`${m}\n`);
 const DRY = process.argv.includes('--dry-run');
@@ -233,6 +239,7 @@ function borrowFrom(n, fill, v, tag, exclude = []) {
 function main() {
   const foods = JSON.parse(readFileSync(FOODS_PATH, 'utf8'));
   const crosswalk = JSON.parse(readFileSync(CROSSWALK_PATH, 'utf8'));
+  const estimates = JSON.parse(readFileSync(ESTIMATES_PATH, 'utf8'));
   const used = usedIds();
   log(`Loaded ${foods.length} foods (${used.size} used by recipes), ${Object.keys(crosswalk).filter((k) => k !== '_doc').length} crosswalk entries`);
 
@@ -292,6 +299,17 @@ function main() {
       borrowFrom(n, fill, v, `${e.source}:${e.code}`, e.exclude);
     }
     calcPass(n, fill); // a borrowed kJ/kcal can complete the pair
+    const est = estimates[String(f.fdcId)];
+    if (est && !has(n, est.field) && !fill[est.field]) {
+      // A USDA relative may carry the field as a fill of an earlier run (usda-foods.json
+      // stores `n` with the fills layered on); a relative without it stops the run loudly.
+      let v = lookup(est.source, est.code);
+      if (v && !has(v, est.field) && est.source.startsWith('USDA')) v = byId.get(Number(est.code))?.n;
+      if (!v) throw new Error(`estimate ${f.fdcId}: source ${est.source}:${est.code} not found`);
+      const fat = has(n, 'fat_g') ? n.fat_g : fill.fat_g?.[0];
+      if (!has(v, est.field) || !(v.fat_g > 0) || !(fat >= 0)) throw new Error(`estimate ${f.fdcId}: ${est.source}:${est.code} lacks ${est.field} or fat`);
+      fill[est.field] = [sig((v[est.field] * fat) / v.fat_g), `ESTIMATED:fat-scaled:${est.source}:${est.code}`];
+    }
 
     const isUsed = used.has(f.fdcId);
     const miss = [];
@@ -303,7 +321,7 @@ function main() {
     if (Object.keys(fill).length) fills[f.fdcId] = Object.fromEntries(PANEL.filter((k) => fill[k]).map((k) => [k, fill[k]]));
     for (const [, prov] of Object.values(fill)) {
       const [m, src] = prov.split(':');
-      const key = m === 'BORROWED' || m === 'ANALYSED' ? `${m}:${src}` : m === 'ZERO' ? prov : m;
+      const key = m === 'BORROWED' || m === 'ANALYSED' || m === 'ESTIMATED' ? `${m}:${src}` : m === 'ZERO' ? prov : m;
       bySource[key] ??= { all: 0, used: 0 };
       bySource[key].all++;
       if (isUsed) bySource[key].used++;

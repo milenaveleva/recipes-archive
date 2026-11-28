@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.5
-    nr: 31.2
+    nrf: 18.8
+    nr: 31.5
     lim: 12.8
     penalties:
       satFat: 10.5
@@ -176,9 +176,9 @@ nutrition:
     vitC: 35
     vitA: 23
     phosphorus: 23
+    vitE: 22
     selenium: 22
     zinc: 21
-    vitE: 20
     magnesium: 20
     vitK: 19
     pantothenicAcid: 19

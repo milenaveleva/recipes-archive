@@ -111,14 +111,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.2
-    nr: 32.4
+    nrf: 17.4
+    nr: 32.6
     lim: 15.2
     penalties:
       satFat: 15.1
       freeSugar: 0
       sodium: 0.2
-    coverage: 0.54
+    coverage: 0.6
     energySources:
       - name: "short-grain brown rice"
         pct: 38
@@ -132,7 +132,7 @@ nutrition:
     manganese: 99
     copper: 44
     magnesium: 29
-    vitE: 19
+    vitE: 20
     phosphorus: 18
     niacin: 17
     iron: 16

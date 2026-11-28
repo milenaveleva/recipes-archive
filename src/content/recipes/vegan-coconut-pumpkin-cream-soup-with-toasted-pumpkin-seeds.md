@@ -149,15 +149,15 @@ nutrition:
     version: "2023"
     coverage: 0.8
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 8
     band: high
-    nrf: 67.6
-    nr: 86.4
+    nrf: 67.8
+    nr: 86.6
     lim: 18.8
     penalties:
       satFat: 13.2
@@ -179,7 +179,7 @@ nutrition:
     vitC: 66
     copper: 57
     magnesium: 48
-    vitE: 46
+    vitE: 47
     vitK: 35
     vitB6: 30
     thiamin: 28

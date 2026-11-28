@@ -127,21 +127,21 @@ nutrition:
     version: "2023"
     coverage: 0.89
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 4
     band: low
     nrf: 26.3
-    nr: 49.5
+    nr: 49.6
     lim: 23.3
     penalties:
       satFat: 2.5
       freeSugar: 0.2
       sodium: 20.5
-    coverage: 0.75
+    coverage: 0.86
     energySources:
       - name: "wonton wrappers"
         pct: 48

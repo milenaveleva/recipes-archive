@@ -124,8 +124,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.4
-    nr: 31.4
+    nrf: 12.7
+    nr: 31.7
     lim: 19
     penalties:
       satFat: 16.1

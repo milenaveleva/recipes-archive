@@ -155,21 +155,21 @@ nutrition:
     version: "2023"
     coverage: 0.92
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 7
     band: high
-    nrf: 49.1
+    nrf: 49.2
     nr: 58.4
     lim: 9.2
     penalties:
       satFat: 4.6
       freeSugar: 0.1
       sodium: 4.5
-    coverage: 0.78
+    coverage: 0.86
     energySources:
       - name: "brown rice"
         pct: 54

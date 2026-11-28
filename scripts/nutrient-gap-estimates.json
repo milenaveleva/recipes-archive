@@ -1,0 +1,13 @@
+{
+  "_doc": "Reviewed fat-scaled estimates for vitamin E (α-tocopherol), read by scripts/fill-nutrient-gaps.mjs after every analysed, zero and borrowed fill. Each entry names a same-food relative of another variety, firmness or processing (no exact match exists, see nutrient-gap-crosswalk.json) whose analysed vitamin E is scaled by the target's fat ÷ the relative's fat, since tocopherols sit in the lipid fraction. Only the listed field is filled, marked ESTIMATED:fat-scaled:<SOURCE>:<code>.",
+  "2261420": { "field": "vitE_mg", "source": "USDA-SR", "code": 170568, "note": "almond flour = ground blanched almonds" },
+  "174263": { "field": "vitE_mg", "source": "USDA-SR", "code": 172430, "note": "Spanish peanuts ← peanuts, all types, raw" },
+  "169410": { "field": "vitE_mg", "source": "USDA-SR", "code": 169412, "note": "raw stone-ground tahini ← sesame kernels, dried (decorticated)" },
+  "2261421": { "field": "vitE_mg", "source": "USDA-SR", "code": 169705, "note": "whole-grain oat flour = ground oats" },
+  "82009870": { "field": "vitE_mg", "source": "USDA-SR", "code": 169738, "note": "Ciqual whole-wheat pasta ← USDA whole-wheat pasta, dry" },
+  "170579": { "field": "vitE_mg", "source": "USDA-SR", "code": 170170, "note": "toasted desiccated coconut ← desiccated coconut, not sweetened" },
+  "170173": { "field": "vitE_mg", "source": "AU-AFCD", "code": "F002991", "note": "canned coconut milk ← AFCD canned coconut milk, regular fat (a thinner product)" },
+  "170580": { "field": "vitE_mg", "source": "USDA-SR", "code": 170172, "note": "raw coconut cream ← raw coconut milk (same grated meat, less water)" },
+  "174291": { "field": "vitE_mg", "source": "USDA-SR", "code": 174290, "note": "hard nigari tofu ← extra-firm nigari tofu" },
+  "172475": { "field": "vitE_mg", "source": "USDA-SR", "code": 172476, "note": "firm calcium-sulfate tofu ← regular calcium-sulfate tofu" }
+}

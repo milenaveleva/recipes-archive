@@ -199,8 +199,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 42.7
+    nrf: 30.1
+    nr: 42.9
     lim: 12.7
     penalties:
       satFat: 6.7
@@ -233,7 +233,7 @@ nutrition:
     iron: 28
     niacin: 26
     vitB12: 26
-    vitE: 24
+    vitE: 25
     calcium: 23
     vitA: 16
     potassium: 16

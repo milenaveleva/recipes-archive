@@ -122,21 +122,21 @@ nutrition:
     version: "2023"
     coverage: 0.84
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 4
     band: low
-    nrf: 29.2
-    nr: 44.3
+    nrf: 29.7
+    nr: 44.7
     lim: 15
     penalties:
       satFat: 4.6
       freeSugar: 0.1
       sodium: 10.3
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 32
@@ -152,8 +152,8 @@ nutrition:
     folate: 66
     vitA: 52
     thiamin: 45
+    vitE: 26
     phosphorus: 26
-    vitE: 24
     iron: 24
     zinc: 23
     pantothenicAcid: 22

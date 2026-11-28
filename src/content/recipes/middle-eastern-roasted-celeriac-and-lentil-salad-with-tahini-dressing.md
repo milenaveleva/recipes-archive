@@ -152,21 +152,21 @@ nutrition:
     version: "2023"
     coverage: 0.95
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 4
     band: low
-    nrf: 31.3
-    nr: 47.1
+    nrf: 31.5
+    nr: 47.3
     lim: 15.9
     penalties:
       satFat: 7.1
       freeSugar: 0.1
       sodium: 8.7
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "lentils"
         pct: 26
@@ -187,8 +187,8 @@ nutrition:
     vitB6: 41
     pantothenicAcid: 39
     zinc: 36
+    vitE: 33
     iron: 33
-    vitE: 31
     calcium: 28
     vitC: 27
     vitB12: 26

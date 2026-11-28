@@ -169,7 +169,7 @@ nutrition:
       satFat: 4.9
       freeSugar: 0.2
       sodium: 21.4
-    coverage: 0.8
+    coverage: 0.82
     energySources:
       - name: "tofu"
         pct: 45

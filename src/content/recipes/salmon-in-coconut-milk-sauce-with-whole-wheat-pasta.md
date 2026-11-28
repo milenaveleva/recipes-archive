@@ -141,8 +141,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.8
-    nr: 42.4
+    nrf: 27.9
+    nr: 42.6
     lim: 14.7
     penalties:
       satFat: 12
@@ -171,7 +171,7 @@ nutrition:
     phosphorus: 67
     thiamin: 57
     magnesium: 53
-    vitE: 51
+    vitE: 52
     folate: 44
     riboflavin: 43
     iron: 40

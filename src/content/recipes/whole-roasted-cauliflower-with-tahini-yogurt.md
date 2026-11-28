@@ -202,14 +202,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.3
-    nr: 61.8
+    nrf: 46.5
+    nr: 62.1
     lim: 15.6
     penalties:
       satFat: 6.6
       freeSugar: 0.1
       sodium: 8.8
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 46
@@ -228,7 +228,7 @@ nutrition:
     pantothenicAcid: 27
     manganese: 27
     thiamin: 25
-    vitE: 22
+    vitE: 23
     phosphorus: 19
     riboflavin: 18
     potassium: 16

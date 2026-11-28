@@ -128,8 +128,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.6
-    nr: 33.5
+    nrf: 14.7
+    nr: 33.7
     lim: 18.9
     penalties:
       satFat: 11.9
@@ -156,7 +156,7 @@ nutrition:
     choline: 24
     vitA: 21
     pantothenicAcid: 18
-    vitE: 11
+    vitE: 12
     iron: 10
     magnesium: 10
   processing:

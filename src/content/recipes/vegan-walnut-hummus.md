@@ -141,21 +141,21 @@ nutrition:
     version: "2023"
     coverage: 0.82
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 3
     band: low
-    nrf: 21.1
-    nr: 27.3
+    nrf: 21.4
+    nr: 27.6
     lim: 6.2
     penalties:
       satFat: 4.6
       freeSugar: 0.2
       sodium: 1.4
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 28
@@ -172,7 +172,7 @@ nutrition:
     thiamin: 29
     phosphorus: 17
     zinc: 16
-    vitE: 14
+    vitE: 15
     vitB6: 14
     magnesium: 14
     iron: 13

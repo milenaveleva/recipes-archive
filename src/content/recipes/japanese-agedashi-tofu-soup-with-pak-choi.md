@@ -136,7 +136,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
@@ -166,7 +166,7 @@ nutrition:
     calcium: 119
     selenium: 69
     vitK: 68
-    vitE: 65
+    vitE: 66
     iron: 43
     thiamin: 42
     magnesium: 42

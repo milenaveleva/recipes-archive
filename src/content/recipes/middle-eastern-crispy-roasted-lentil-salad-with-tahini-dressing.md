@@ -183,15 +183,15 @@ nutrition:
     version: "2023"
     coverage: 0.94
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26
-    nr: 44.6
+    nrf: 26.2
+    nr: 44.9
     lim: 18.6
     penalties:
       satFat: 8.6
@@ -223,7 +223,7 @@ nutrition:
     pantothenicAcid: 46
     vitC: 44
     vitA: 43
-    vitE: 41
+    vitE: 43
     magnesium: 34
     niacin: 27
     potassium: 27

@@ -129,21 +129,21 @@ nutrition:
     version: "2023"
     coverage: 0.8
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 1
     band: poor
-    nrf: 7.8
-    nr: 27.2
+    nrf: 7.9
+    nr: 27.4
     lim: 19.4
     penalties:
       satFat: 18.7
       freeSugar: 0.1
       sodium: 0.7
-    coverage: 0.63
+    coverage: 0.71
     energySources:
       - name: "coconut cream"
         pct: 37
@@ -164,7 +164,7 @@ nutrition:
     vitB6: 32
     selenium: 31
     iron: 28
-    vitE: 25
+    vitE: 27
     potassium: 23
     pantothenicAcid: 22
     vitK: 18

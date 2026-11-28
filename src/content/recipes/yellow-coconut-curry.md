@@ -176,8 +176,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.6
-    nr: 76.2
+    nrf: 56.9
+    nr: 76.4
     lim: 19.5
     penalties:
       satFat: 11.3
@@ -210,7 +210,7 @@ nutrition:
     folate: 20
     riboflavin: 17
     zinc: 15
-    vitE: 11
+    vitE: 12
     choline: 11
     calcium: 10
   processing:

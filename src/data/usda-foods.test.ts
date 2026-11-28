@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import foods from './usda-foods.json';
 import fills from './nutrient-gap-fills.json';
+import estimates from '../../scripts/nutrient-gap-estimates.json';
 
 // Data contract for the bundled food table and its gap fills (scripts/fill-nutrient-gaps.mjs):
 // every value is a finite non-negative number, every non-original value carries
-// provenance from an allowed method, and nothing is imputed from a similar food.
+// provenance from an allowed method, and nothing is imputed from a similar food except the
+// reviewed fat-scaled vitamin E estimates (scripts/nutrient-gap-estimates.json).
 
 type Food = { fdcId: number; description: string; n: Record<string, number>; gapFill?: Record<string, string> };
 const FOODS = foods as Food[];
@@ -18,6 +20,12 @@ const PANEL = [
   'vitD_ug', 'vitE_mg', 'vitK_ug', 'thiamin_mg', 'riboflavin_mg', 'niacin_mg', 'vitB6_mg',
   'folate_ug', 'vitB12_ug', 'pantothenicAcid_mg', 'choline_mg',
 ];
+const ESTIMATES = estimates as unknown as Record<string, { field: string; source: string; code: string | number }>;
+/** A fat-scaled estimate is allowed only for the field and relative its reviewed entry names. */
+const isReviewedEstimate = (id: string | number, k: string, prov: string) => {
+  const e = ESTIMATES[String(id)];
+  return !!e && typeof e === 'object' && e.field === k && prov === `ESTIMATED:fat-scaled:${e.source}:${e.code}`;
+};
 const PROVENANCE = /^(ANALYSED:USDA-FDC:\d+#[\d.+]+|CALCULATED:(kcal×4\.184|kJ÷4\.184)|ZERO:[a-z-]+|BORROWED:(USDA-SR|USDA-FOUNDATION|FR-CIQUAL|JP-MEXT|DK-FRIDA|UK-COFID|AU-AFCD|CH-SWISS):[\w-]+)$/;
 
 describe('usda-foods.json nutrient data', () => {
@@ -32,7 +40,7 @@ describe('usda-foods.json nutrient data', () => {
     for (const f of FOODS) {
       for (const [k, prov] of Object.entries(f.gapFill ?? {})) {
         if (f.n[k] == null) bad.push(`${f.fdcId} ${k}: provenance without a value`);
-        if (!PROVENANCE.test(prov) || /IMPUTED/i.test(prov)) bad.push(`${f.fdcId} ${k}: ${prov}`);
+        if ((!PROVENANCE.test(prov) && !isReviewedEstimate(f.fdcId, k, prov)) || /IMPUTED/i.test(prov)) bad.push(`${f.fdcId} ${k}: ${prov}`);
         const src = FILLS[f.fdcId]?.[k];
         if (!src || src[0] !== f.n[k] || src[1] !== prov) bad.push(`${f.fdcId} ${k}: not from nutrient-gap-fills.json`);
       }
@@ -42,7 +50,7 @@ describe('usda-foods.json nutrient data', () => {
 
   it('keeps the fills file free of imputed values', () => {
     const imputed = Object.entries(FILLS).flatMap(([id, byField]) =>
-      Object.entries(byField).filter(([, [, prov]]) => !PROVENANCE.test(prov)).map(([k, [, prov]]) => `${id} ${k}: ${prov}`));
+      Object.entries(byField).filter(([k, [, prov]]) => !PROVENANCE.test(prov) && !isReviewedEstimate(id, k, prov)).map(([k, [, prov]]) => `${id} ${k}: ${prov}`));
     expect(imputed).toEqual([]);
   });
 
