@@ -70,7 +70,9 @@ export const MIN_QUERY = 2;
 /** Single source of truth for the Fuse config, shared by the island and tests. */
 export const FUSE_OPTIONS = {
   keys: FUSE_KEYS as unknown as { name: string; weight: number }[],
-  threshold: 0.4,
+  // 0.2 keeps typos ("salmn", "brocoli") while a real word matches only recipes that
+  // contain it; looser thresholds match stray fragments in the long method text.
+  threshold: 0.2,
   ignoreLocation: true,
   minMatchCharLength: MIN_QUERY,
 };

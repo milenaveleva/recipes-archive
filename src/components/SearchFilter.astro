@@ -243,44 +243,106 @@ const docsJson = JSON.stringify(docs)
       countTimer = setTimeout(() => { countEl.textContent = text; }, 200);
     }
 
+    // What the grid shows. With no search or filter: three random recipes, a fresh
+    // set each visit (the last set is remembered so it isn't repeated). With one:
+    // the matches in grid order, a page at a time, the next page loading as the
+    // marker below the grid nears the viewport.
+    const RANDOM_COUNT = 3;
+    const PAGE = 12;
+    const LAST_KEY = 'recipes:last-random';
+    let randomPick: string[] = [];
+    function pickRandom() {
+      let stored: unknown = [];
+      try { stored = JSON.parse(localStorage.getItem(LAST_KEY) || '[]'); } catch { /* private mode or bad value */ }
+      // Only last picks that still exist count; a recipe since removed doesn't.
+      const last = Array.isArray(stored) ? stored.filter((s): s is string => typeof s === 'string' && cards.has(s)) : [];
+      const all = [...cards.keys()].filter((s) => cards.get(s)?.dataset.pending == null);
+      const pool = all.length - last.length >= RANDOM_COUNT ? all.filter((s) => !last.includes(s)) : all;
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+      randomPick = pool.slice(0, RANDOM_COUNT);
+      try { localStorage.setItem(LAST_KEY, JSON.stringify(randomPick)); } catch { /* private mode */ }
+    }
+
+    let limit = PAGE;
+    let matches: string[] = [];
+    let filtering = false;
+
     function recompute() {
       const q = input?.value.trim() ?? '';
-      const textSlugs = q.length >= MIN_QUERY ? new Set(fuse.search(q).map((r) => r.item.slug)) : null;
+      const ranked = q.length >= MIN_QUERY ? fuse.search(q).map((r) => r.item.slug) : null;
+      const textSlugs = ranked ? new Set(ranked) : null;
+      filtering = textSlugs !== null || facetCount() > 0;
+      // A refreshed grid (a recipe removed by the overlay) may leave fewer than three picks.
+      const real = [...cards.values()].filter((el) => el.dataset.pending == null).length;
+      if (!filtering && randomPick.filter((s) => cards.has(s)).length < Math.min(RANDOM_COUNT, real)) pickRandom();
       const visible = new Set(visibleSlugs(docs, textSlugs, selected));
+      // A search lists the best matches first; filters alone keep the grid order.
+      matches = (ranked ?? [...cards.keys()]).filter((slug) => cards.has(slug) && visible.has(slug));
+      limit = PAGE;
+      render();
+      // Clear appears only when something is actually filtering (a one-letter query doesn't).
+      show(clearBtn, filtering);
+      show(compactClear, filtering);
+      updateRail();
+    }
 
+    function render() {
+      const showSet = new Set(filtering ? matches.slice(0, limit) : randomPick.filter((s) => cards.has(s)));
+      const order = filtering ? [] : [...showSet];
+      const rank = new Map(matches.map((slug, i) => [slug, i]));
       let shown = 0;
       for (const [slug, el] of cards) {
         // Optimistic placeholder cards (mid-publish) aren't in the search index;
-        // keep them visible regardless of the active query/facets.
-        const vis = el.dataset.pending != null || visible.has(slug);
-        // Drop the one-shot load animation the first time a card is filtered out,
-        // so re-showing it (Clear, backspace, deselect) doesn't replay reveal-up.
+        // they stay visible regardless of the query and filters, and aren't counted.
+        const vis = el.dataset.pending != null || showSet.has(slug);
+        // The random picks fade in by their place among the three, not their grid index.
+        if (!filtering && showSet.has(slug)) el.style.animationDelay = `${order.indexOf(slug) * 55}ms`;
+        // Shown in match order (best search match first) without moving the DOM.
+        el.style.order = filtering && showSet.has(slug) ? String(rank.get(slug) ?? 0) : '';
+        // Drop the one-shot load animation the first time a card is hidden, so
+        // re-showing it doesn't replay reveal-up.
         if (!vis) el.classList.remove('reveal');
+        el.toggleAttribute('data-shown', vis);
+        // Inline display keeps the grid right without the index's .js-search CSS.
         el.style.display = vis ? '' : 'none';
-        if (vis) shown += 1;
+        if (showSet.has(slug)) shown += 1;
       }
-
-      // Count/empty reflect *actual* filtering against the live grid (cards.size
-      // tracks overlay inserts/removals); Clear appears for any input.
       const total = cards.size;
-      const activeFilter = textSlugs !== null || facetCount() > 0;
       announce(
-        activeFilter
-          ? `Showing ${shown} of ${total} ${noun(total)}`
-          : `${total} ${noun(total)}`,
+        filtering
+          ? `Showing ${shown} of ${matches.length} matching ${noun(matches.length)}`
+          : `${shown} of ${total} ${noun(total)}, picked at random. Search or filter to see more.`,
       );
       show(emptyEl, shown === 0);
       show(divider, shown > 0); // hide the "The Collection" rule when nothing shows
-      show(clearBtn, q !== '' || facetCount() > 0);
-      show(compactClear, q !== '' || facetCount() > 0);
-      updateRail();
+      requestAnimationFrame(maybeLoadMore);
+    }
+
+    // Load the next page while the marker below the grid is within reach.
+    const marker = document.querySelector<HTMLElement>('[data-load-more]');
+    const REACH = 600;
+    function maybeLoadMore() {
+      if (!filtering || !marker || limit >= matches.length) return;
+      if (marker.getBoundingClientRect().top - window.innerHeight > REACH) return;
+      limit += PAGE;
+      render();
+    }
+    if (marker && 'IntersectionObserver' in window) {
+      new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) maybeLoadMore();
+      }, { rootMargin: `0px 0px ${REACH}px 0px` }).observe(marker);
+    } else {
+      window.addEventListener('scroll', () => requestAnimationFrame(maybeLoadMore), { passive: true });
     }
 
     // Reflect each group's active-selection count on its rail icon, so the
     // compact bar still shows where filters are applied.
     function updateRail() {
       // Each group tab shows how many of its values are selected.
-      for (const el of root.querySelectorAll<HTMLElement>('[data-summary-count]')) {
+      for (const el of root!.querySelectorAll<HTMLElement>('[data-summary-count]')) {
         const n = selected[el.dataset.summaryCount ?? '']?.length ?? 0;
         el.textContent = n ? String(n) : '';
         el.hidden = n === 0;
@@ -425,6 +487,9 @@ const docsJson = JSON.stringify(docs)
     });
 
     show(root, true);
+    pickRandom();
     recompute();
+    // Tells the index's safety timer the script ran, so the grid stays under its control.
+    document.documentElement.setAttribute('data-search-ready', '');
   }
 </script>

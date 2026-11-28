@@ -16,6 +16,18 @@ const facets = facetsOf(docs);
 ---
 
 <BaseLayout>
+  <!-- Runs before the grid paints: with JS on, the search script decides which cards
+       show (three random ones until a filter or search is set), so start them hidden.
+       If that script hasn't reported in (data-search-ready) within 4 s — a failed chunk
+       load or an init error — un-hide the grid so the page is never left blank. -->
+  {count > 0 && (
+    <script is:inline>
+      document.documentElement.classList.add('js-search');
+      setTimeout(function () {
+        if (!document.documentElement.hasAttribute('data-search-ready')) document.documentElement.classList.remove('js-search');
+      }, 4000);
+    </script>
+  )}
   <div class="pt-10 sm:pt-14">
     {count > 0 && <SearchFilter docs={docs} facets={facets} />}
 
@@ -47,6 +59,7 @@ const facets = facetsOf(docs);
           <RecipeGrid recipes={recipes} />
         )
       }
+      {count > 0 && <div data-load-more aria-hidden="true" class="h-px"></div>}
       {count > 0 && (
         <!-- The search script keeps this count current ("Showing N of M recipes"); it is
              an aria-live region, so screen readers hear each settled total. -->

@@ -311,6 +311,13 @@ h1, h2, h3, h4 {
   transition: transform 0.22s ease, opacity 0.18s ease, visibility 0s;
 }
 
+/* Index grid with JS on: a card shows only once the search script marks it
+   (three random picks, or the current page of matches). Optimistic placeholder
+   cards stay visible. Without JS every card shows. */
+.js-search [data-recipe-grid] [data-recipe-slug]:not([data-shown]):not([data-pending]) {
+  display: none;
+}
+
 /* A filter group's panel slides open by animating its single grid row from 0fr to
    1fr (the content's natural height), so no height needs measuring in script. */
 .facet-panel {
