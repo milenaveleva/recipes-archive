@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT10M
 totalTime: PT20M
 cuisine: Korean
-course: Main Course
+course: Appetizer
 lists:
   - Kifli favourites
 ingredients:
@@ -157,7 +157,7 @@ nutrition:
     gl: 51
     giBand: medium
     glBand: high
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
