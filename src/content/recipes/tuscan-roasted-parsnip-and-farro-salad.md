@@ -13,17 +13,17 @@ prepTime: PT15M
 cookTime: PT25M
 totalTime: PT40M
 cuisine: Italian
-course: Salad
+course: Main Course
 lists:
   - Kifli favourites
 ingredients:
-  - raw: 250 g farro, dry
+  - raw: 320 g farro, dry
     group: Salad base and toppings
-    quantity: 250
+    quantity: 320
     unit: g
     item: farro
     note: dry
-    grams: 250
+    grams: 320
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
@@ -115,30 +115,30 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 588
-    energyKj: 2462
-    protein_g: 17.7
-    fat_g: 28.2
+    energyKcal: 649
+    energyKj: 2714
+    protein_g: 19.9
+    fat_g: 28.7
     satFat_g: 5.9
-    carbs_g: 72.6
-    fiber_g: 11.5
+    carbs_g: 85.2
+    fiber_g: 12.8
     sugar_g: 8
     sodium_mg: 898
-    availableCarb_g: 61.1
+    availableCarb_g: 72.4
   glycemic:
     gi: 59
-    gl: 36
+    gl: 43
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.48
+    coverage: 0.42
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -147,10 +147,10 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 17.1
+    nrf: 16.3
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

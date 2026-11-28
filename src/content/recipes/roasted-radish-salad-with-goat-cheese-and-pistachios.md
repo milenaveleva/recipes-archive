@@ -14,7 +14,7 @@ prepTime: PT15M
 cookTime: PT35M
 totalTime: PT50M
 cuisine: International
-course: Salad
+course: Main Course
 lists:
   - Kifli favourites
 ingredients:

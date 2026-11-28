@@ -378,3 +378,12 @@ describe('plant milks are unfortified', () => {
     expect(issues.map((i) => i.code)).toContain('FORTIFIED_PLANT_MILK');
   });
 });
+
+describe('there is no Salad course', () => {
+  it('files an imported salad as a main course, so the grain portion rule applies', async () => {
+    const { normalizeRecipe } = await import('./houseRules');
+    const r = normalizeRecipe({ title: 'Farro salad', course: 'Salad', servings: 4, ingredients: [{ raw: '200 g farro, dry', grams: 200 }], steps: [] });
+    expect(r.value.course).toBe('Main Course');
+    expect(r.changes.some((c) => /no Salad course/.test(c))).toBe(true);
+  });
+});

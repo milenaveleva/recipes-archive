@@ -293,6 +293,7 @@ export default function AddRecipe() {
     setAutoFixes(fixed.changes);
     if (fixed.changes.length) setIngredientsText(fixed.rows.map((r) => r.raw).join('\n'));
     if (fixed.instructions !== f.instructions) setForm((cur) => ({ ...cur, instructions: fixed.instructions }));
+    if (fixed.course !== f.course) setForm((cur) => ({ ...cur, course: fixed.course }));
   }
 
   function parseIngredients() {

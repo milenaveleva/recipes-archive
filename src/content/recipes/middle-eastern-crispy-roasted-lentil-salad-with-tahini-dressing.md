@@ -13,7 +13,7 @@ prepTime: PT15M
 cookTime: PT50M
 totalTime: PT1H5M
 cuisine: Middle Eastern
-course: Salad
+course: Main Course
 lists:
   - Kifli favourites
 ingredients:

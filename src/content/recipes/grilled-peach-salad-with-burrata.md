@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT10M
 totalTime: PT20M
 cuisine: Italian
-course: Salad
+course: Appetizer
 lists:
   - Kifli favourites
 ingredients:
@@ -117,8 +117,8 @@ nutrition:
     gi: 60
     gl: 24
     giBand: medium
-    glBand: medium
-    glBasis: meal
+    glBand: high
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 6
   nutriScore:

@@ -13,7 +13,7 @@ servings: 6
 prepTime: PT15M
 totalTime: PT15M
 cuisine: Mediterranean
-course: Salad
+course: Main Course
 lists:
   - Kifli favourites
 ingredients:

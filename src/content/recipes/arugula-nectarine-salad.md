@@ -8,7 +8,7 @@ source:
   url: https://www.medicalmedium.com/blog/arugula-nectarine-salad
 servings: 2
 cuisine: American
-course: Salad
+course: Main Course
 lists:
   - Medical Medium
 ingredients:

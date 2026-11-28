@@ -174,7 +174,7 @@ export function normalizeEn(en, house, foodById) {
     if (line.proxyOk) entry.proxyOk = true;
     return entry;
   });
-  return { en: { ...en, ingredients, steps: value.steps ?? en.steps, tips: value.tips ?? en.tips }, changes };
+  return { en: { ...en, course: value.course ?? en.course, ingredients, steps: value.steps ?? en.steps, tips: value.tips ?? en.tips }, changes };
 }
 
 /** Gate codes the house rules own: an import still carrying one of these errors is refused. */

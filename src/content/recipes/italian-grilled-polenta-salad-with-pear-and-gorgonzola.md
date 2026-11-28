@@ -13,7 +13,7 @@ prepTime: PT20M
 cookTime: PT20M
 totalTime: PT40M
 cuisine: Italian
-course: Salad
+course: Main Course
 lists:
   - Kifli favourites
 ingredients:

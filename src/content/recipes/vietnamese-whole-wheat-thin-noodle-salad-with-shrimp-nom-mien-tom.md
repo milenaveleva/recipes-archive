@@ -7,23 +7,23 @@ imageAlt: Vietnamese Whole-Wheat Thin Noodle Salad with Shrimp (Nộm miến tô
 source:
   name: kifli.hu
   url: https://www.kifli.hu/sef/12628-vietnami-uevegteszta-salata-garnelaval-nom-mien-tom
-  kcalPerServing: 385
+  kcalPerServing: 403
 author: Kifli Kukták
 servings: 2
 prepTime: PT20M
 cookTime: PT15M
 totalTime: PT35M
 cuisine: Vietnamese
-course: Salad
+course: Main Course
 lists:
   - Kifli favourites
 ingredients:
-  - raw: 150 g whole-wheat thin noodles, dry
-    quantity: 150
+  - raw: 160 g whole-wheat thin noodles, dry
+    quantity: 160
     unit: g
     item: whole-wheat thin noodles
     note: dry
-    grams: 150
+    grams: 160
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
@@ -170,19 +170,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2644
-    protein_g: 34
-    fat_g: 23.8
+    energyKcal: 650
+    energyKj: 2718
+    protein_g: 34.7
+    fat_g: 24
     satFat_g: 3.5
-    carbs_g: 79.1
-    fiber_g: 11.1
-    sugar_g: 16.2
+    carbs_g: 82.8
+    fiber_g: 11.5
+    sugar_g: 16.3
     sodium_mg: 1698
-    availableCarb_g: 68.1
+    availableCarb_g: 71.3
   glycemic:
     gi: 48
-    gl: 33
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -195,17 +195,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 5
     band: moderate
-    nrf: 25.1
+    nrf: 25.2
     version: NRF9.3
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

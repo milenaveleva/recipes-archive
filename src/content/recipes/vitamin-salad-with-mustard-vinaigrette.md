@@ -13,7 +13,7 @@ servings: 4
 prepTime: PT15M
 totalTime: PT15M
 cuisine: International
-course: Salad
+course: Main Course
 lists:
   - Kifli favourites
 ingredients:

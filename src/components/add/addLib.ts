@@ -355,7 +355,7 @@ export function validateRows(
 export function normalizeRows(
   rows: IngredientRow[],
   form: Pick<FormState, 'title' | 'course' | 'servings' | 'instructions'>,
-): { rows: IngredientRow[]; instructions: string; changes: string[] } {
+): { rows: IngredientRow[]; instructions: string; course: string; changes: string[] } {
   // A count row's weight is the engine's portion guess, so only a mass/volume weight is passed on.
   const measured = (r: IngredientRow) => {
     const dim = classifyUnit(r.parsed.unitId ?? r.parsed.unit);
@@ -396,7 +396,7 @@ export function normalizeRows(
   });
   // The method is written back only when a step changed, so its own line structure survives.
   const stepsChanged = (value.steps ?? []).length !== steps.length || (value.steps ?? []).some((st, i) => st !== steps[i]);
-  return { rows: out, instructions: stepsChanged ? (value.steps ?? []).join('\n') : form.instructions, changes };
+  return { rows: out, instructions: stepsChanged ? (value.steps ?? []).join('\n') : form.instructions, course: value.course ?? form.course, changes };
 }
 
 /** House-rule findings on the method/tips text (meat suggestions), kept apart from the

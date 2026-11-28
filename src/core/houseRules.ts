@@ -1032,6 +1032,12 @@ export function normalizeRecipe(
   foodById?: Map<number, FoodRecord>,
 ): NormalizeResult<NormalizableRecipe> {
   const changes: string[] = [];
+  // The archive has no Salad course: a salad is filed as a main course (an appetizer is
+  // the author's call on review), so the main-course portion rule applies to it.
+  if (normalizeCourse(recipe.course) === 'salad') {
+    changes.push(`course "${recipe.course}" → "Main Course" (no Salad course)`);
+    recipe = { ...recipe, course: 'Main Course' };
+  }
   const course = normalizeCourse(recipe.course);
   const servings = recipe.servings && recipe.servings > 0 ? recipe.servings : 4;
   let ings: NormalizableLine[] = [];

@@ -8,7 +8,7 @@ source:
   url: https://www.medicalmedium.com/blog/mango-salsa
 servings: 4
 cuisine: Mexican
-course: Salad
+course: Appetizer
 lists:
   - Medical Medium
 ingredients:
@@ -134,7 +134,7 @@ nutrition:
     gl: 7
     giBand: low
     glBand: low
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:
