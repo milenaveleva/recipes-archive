@@ -14,7 +14,7 @@ prepTime: PT15M
 cookTime: PT15M
 totalTime: PT30M
 cuisine: International
-course: Appetizer
+course: Side Dish
 lists:
   - Kifli favourites
 ingredients:
