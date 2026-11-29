@@ -11,7 +11,7 @@ servings: 2
 prepTime: PT30M
 totalTime: PT30M
 cuisine: Thai
-course: Condiment
+course: Sauce
 ingredients:
   - raw: 2 lemongrass stalks, white part only, sliced
     quantity: 2

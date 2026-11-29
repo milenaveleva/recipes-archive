@@ -12,7 +12,7 @@ servings: 2
 prepTime: PT30M
 totalTime: PT30M
 cuisine: Thai
-course: Condiment
+course: Sauce
 ingredients:
   - raw: 30 g dried red chillies
     quantity: 30
