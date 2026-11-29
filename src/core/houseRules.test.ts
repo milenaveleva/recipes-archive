@@ -421,6 +421,10 @@ describe('generic lines get the record they mean', () => {
     expect(to('1 tsp dried thyme', 173470)).toBe(170938);
     expect(to('200 g Greek yogurt', 330137)).toBe(171304);
     expect(to('200 g nonfat Greek yogurt', 330137)).toBe(330137);
+    expect(to('80 g hemp hearts', 167714)).toBe(170148);
+    expect(to('125 g peanut butter', 173430)).toBe(172470);
+    expect(to('170 g smooth peanut butter, unsalted', 174294)).toBe(172470);
+    expect(to('5 g dried red chilies', 170053)).toBe(168570);
   });
 });
 

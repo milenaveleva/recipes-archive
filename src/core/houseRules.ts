@@ -611,6 +611,10 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   173470: [{ to: 170938, when: /\bdried\b/i }],
   9000119: [{ to: 171328, when: /\bdried\b/i }],
   172232: [{ to: 171317, when: /\bdried\b/i }],
+  167714: [{ to: 170148, when: /\bhemp\b/i }],
+  173430: [{ to: 172470, when: /\bpeanut butter\b/i }],
+  174294: [{ to: 172470, when: /\b(unsalted|no salt|without salt|salt-free)\b/i }],
+  170053: [{ to: 168570, when: /\bdried (red )?chil/i }],
   170935: [{ to: 82011069, when: /\bfresh\b|\bleaves\b/i, unless: /\b(dried|ground|rubbed)\b/i }],
 };
 

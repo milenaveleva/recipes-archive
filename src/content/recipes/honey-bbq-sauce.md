@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: ketchup
     grams: 240
-    fdcId: 9000121
+    fdcId: 168556
     matchConfidence: high
     cooking: boiled
   - raw: 170 g honey
@@ -96,61 +96,62 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 35
-    energyKj: 148
-    protein_g: 0.1
+    energyKcal: 39
+    energyKj: 162
+    protein_g: 0.2
     fat_g: 0
     satFat_g: 0
-    carbs_g: 8.9
+    carbs_g: 10.3
     fiber_g: 0.1
-    sugar_g: 8
-    sodium_mg: 169
-    availableCarb_g: 8.8
+    sugar_g: 9.4
+    sodium_mg: 185
+    availableCarb_g: 10.2
   glycemic:
-    gi: 60
-    gl: 5
+    gi: 62
+    gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 72
   nutriScore:
     grade: E
-    points: 21
+    points: 23
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 1
     band: poor
-    nrf: -40.1
-    nr: 23.9
-    lim: 64
+    nrf: -54.8
+    nr: 13.1
+    lim: 67.8
     penalties:
-      satFat: 0
-      freeSugar: 43.1
-      sodium: 20.9
+      satFat: 0.1
+      freeSugar: 46.9
+      sodium: 20.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 76
+        pct: 70
       - name: "ketchup"
-        pct: 19
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 81
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 73.9
+    ultraProcessedPct: 26.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
