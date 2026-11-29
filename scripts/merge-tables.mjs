@@ -12,7 +12,11 @@
  * lacks is filled from the other twins in table order, and every value names its source as
  * "<SOURCE>:<code>". The merged food keeps the primary record's fdcId; `aliases` lists the
  * twins' fdcIds, so a recipe line on any of them can be re-pointed to it. Custom records are
- * merged like any other food but always lead their group, being reviewed by hand.
+ * merged like any other food but always lead their group, being reviewed by hand. A record whose
+ * core values are mostly copied from another table leads only when no twin measured its own, so
+ * a copy never survives beside its original; a copy is also folded into the measured food with the
+ * same core values under another name, and any other food led by a copy is dropped unless a recipe
+ * uses it today.
  *
  * Foods with the same identity key whose water, protein or fat disagree are not merged: they are
  * written as conflicts for the owner's review, with every value side by side, as are names
@@ -22,10 +26,10 @@
  *
  * Progress and the summary go to stderr.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync, writeSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync, writeSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { SOURCES, NUTRIENT_FIELDS } from './lib/tables/contract.mjs';
-import { filterFood } from './lib/tables/filter.mjs';
+import { filterFood, categoryOf, isBorrowed } from './lib/tables/filter.mjs';
 import { nameKey } from './build-national-foods.mjs';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
@@ -93,6 +97,7 @@ for (const id of Object.keys(SOURCES)) {
   const { readTable } = await import(pathToFileURL(`${HERE}lib/tables/${id}.mjs`).href);
   const all = await readTable({ root: `${HERE}data-raw/tables/${id}/` });
   const kept = all.filter((f) => filterFood(f).keep);
+  for (const f of kept) f.category = categoryOf(f);
   foods.push(...kept);
   log(`[${id}] ${kept.length} plain ingredients`);
 }
@@ -114,7 +119,7 @@ const merged = [];
 const conflicts = [];
 for (const [k, group] of byKey) {
   const custom = (f) => (f.source === 'CUSTOM' ? 0 : 1);
-  const ranked = [...group].sort((a, b) => custom(a) - custom(b) || filled(b) - filled(a) || rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
+  const ranked = [...group].sort((a, b) => custom(a) - custom(b) || isBorrowed(a) - isBorrowed(b) || filled(b) - filled(a) || rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
   const pending = [...ranked];
   const clusters = [];
   while (pending.length) {
@@ -157,6 +162,40 @@ for (const [k, group] of byKey) {
     });
   }
 }
+// A food whose lead is a copy from another table is folded into the measured food carrying the
+// same core values (the copy keeps the original's numbers under its own wording), whatever its name.
+const signature = (n) => ['energyKcal', 'water_g', 'protein_g', 'fat_g', 'carbs_g'].map((k) => (n[k] == null ? '' : Math.round(n[k] * 10))).join('|');
+const leadOf = new Map(foods.map((f) => [tag(f), f]));
+const measured = new Map();
+for (const m of merged) if (!isBorrowed(leadOf.get(`${m.source}:${m.code}`)) && m.per100g.protein_g != null) measured.set(signature(m.per100g), m);
+let copiesFolded = 0;
+for (let i = merged.length - 1; i >= 0; i--) {
+  const m = merged[i];
+  if (!isBorrowed(leadOf.get(`${m.source}:${m.code}`))) continue;
+  const original = measured.get(signature(m.per100g));
+  if (!original) continue;
+  original.aliases.push(m.fdcId, ...m.aliases);
+  original.members.push(...m.members);
+  merged.splice(i, 1);
+  copiesFolded++;
+}
+log(`→ ${copiesFolded} copied records folded into the measured food with the same values`);
+// Any other food led by a copied record is dropped (the owner keeps no copied duplicates), unless a
+// recipe uses it today, so those lines keep a home until they are re-pointed. A copy with the same
+// name as a measured record but different values is one of the reviewed conflicts.
+const RECIPES_DIR = `${HERE}../src/content/recipes/`;
+const usedIds = new Set();
+for (const f of readdirSync(RECIPES_DIR).filter((x) => x.endsWith('.md'))) for (const mm of readFileSync(RECIPES_DIR + f, 'utf8').matchAll(/fdcId: (\d+)/g)) usedIds.add(Number(mm[1]));
+let copiesDropped = 0;
+for (let i = merged.length - 1; i >= 0; i--) {
+  const m = merged[i];
+  if (!isBorrowed(leadOf.get(`${m.source}:${m.code}`))) continue;
+  if ([m.fdcId, ...m.aliases].some((id) => usedIds.has(id))) continue;
+  merged.splice(i, 1);
+  copiesDropped++;
+}
+log(`→ ${copiesDropped} foods known only from a copied record dropped`);
+
 for (const m of merged.filter((x) => x.uncertainName)) conflicts.push({ key: key(m.name, m.category), kind: 'uncertain name', options: [{ lead: `${m.source}:${m.code}`, name: m.name, members: m.members, per100g: m.per100g, note: m.uncertainName }] });
 
 mkdirSync(outDir, { recursive: true });

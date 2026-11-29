@@ -279,6 +279,10 @@
     "keep": false,
     "reason": "juice-flavoured soy drink"
   },
+  "FR-CIQUAL:30181": {
+    "keep": true,
+    "reason": "used by recipes: plain plant-based soy mince is bought as an ingredient"
+  },
   "FR-CIQUAL:31109": {
     "keep": false,
     "reason": "bee pollen, a supplement"

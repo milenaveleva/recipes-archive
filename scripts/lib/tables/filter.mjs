@@ -6,7 +6,7 @@
  *
  * Order: a hand decision in filter-overrides/<table>.json ("<source>:<code>" → { keep, reason })
  * wins;
- * then the data, borrowed, dish and category rules; then the keep-list of named ingredients
+ * then the data, dish and category rules; then the keep-list of named ingredients
  * (leavening, pectin, plain sweeteners, mayonnaise, whole-wheat buns, plain protein powder,
  * collagen and gelatine), which no later rule may remove; then the remaining drop rules, first
  * match wins; a food no rule drops is kept.
@@ -14,8 +14,6 @@
  * Drop rules:
  *   - data: no energy, or none of protein, fat and carbohydrate, or every core value zero (a
  *     food missing only some macronutrients stays; the merge fills them from other tables)
- *   - borrowed: most core values (energy, water, protein, fat, carbohydrate) are copied from
- *     another table, so the food is a duplicate of that table's record
  *   - dish: the table marks it as a recipe or composite dish
  *   - category: fast food, restaurant food, meals and side dishes, baby food, breakfast cereals,
  *     snacks, and every land-animal meat category (beef, pork, poultry, lamb, veal, game, sausages
@@ -45,12 +43,24 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { isBranded, EXCLUDE_IDS, KEEP_IDS, CURATION_DROP_IDS } from '../../usda-brands.mjs';
 
-// Hand decisions, one file per table: filter-overrides/<table>.json, "<source>:<code>" → { keep, reason }.
+// Hand decisions: filter-overrides/<table>.json per table, then filter-overrides/breadth-*.json (the
+// owner's cut to common breads, cheeses and fish), which load last and win over a table file's keep;
+// "<source>:<code>" → { keep, reason }.
 const OVERRIDES_DIR = new URL('./filter-overrides/', import.meta.url);
 const OVERRIDES = Object.assign(
   {},
-  ...(existsSync(OVERRIDES_DIR) ? readdirSync(OVERRIDES_DIR).filter((f) => f.endsWith('.json')) : []).map((f) => JSON.parse(readFileSync(new URL(f, OVERRIDES_DIR), 'utf8'))),
+  ...(existsSync(OVERRIDES_DIR) ? readdirSync(OVERRIDES_DIR).filter((f) => f.endsWith('.json')).sort((a, b) => a.startsWith('breadth') - b.startsWith('breadth') || a.localeCompare(b)) : []).map((f) => JSON.parse(readFileSync(new URL(f, OVERRIDES_DIR), 'utf8'))),
 );
+
+// Categories for foods a table publishes without one (category-overrides.json, "<source>:<code>"
+// → USDA category), so the category rules below see them too.
+const CATEGORY_URL = new URL('./category-overrides.json', import.meta.url);
+const CATEGORY = existsSync(CATEGORY_URL) ? JSON.parse(readFileSync(CATEGORY_URL, 'utf8')) : {};
+
+/** The food's category, or the reviewed one for a food its table publishes without one. */
+export function categoryOf(food) {
+  return food.category ?? CATEGORY[`${food.source}:${food.code}`] ?? null;
+}
 
 /** Named ingredients kept whatever a later rule says (matched against the English name). */
 const KEEP = [
@@ -75,9 +85,9 @@ const DROP_CATEGORIES = new Set([
 // Land-animal meat and products, offal, blood, insects, land snails. MEAT_EXCEPT spares plant,
 // fish and dairy names that share a word, in either word order ("Cheese, goat", "Beans, kidney").
 const MEAT = /\b(beef|veal|pork|pig|piglet|svin|lamb|mutton|goat|chicken(?![- ]of[- ]the[- ]woods)|hen|turkey|duck|goose|quail|pheasant|partridge|ptarmigan|grouse|pigeon|venison|deer|elk|moose|caribou|reindeer|bison|buffalo|rabbit|hare|horse|boar|kangaroo|ostrich|emu|whale|seal|walrus|bear|squirrel|beaver|muskrat|game meat|poultry|meat|minced meat|meatballs?|ham|bacon|prosciutto|pancetta|salami|sausages?|bratwurst|wurst|frankfurters?|hot dogs?|bologna|pepperoni|chorizo|mortadella|pastrami|corned|jerky|schnitzel|kebab|gyros|lard|tallow|suet|dripping|snails?|escargots?|gelatin(?=.*\b(pork|beef|bone)\b))\b/i;
-const MEAT_EXCEPT = /\beggs?\b|\b(cheese|yogh?urt|yogourt|kefir|milk|butter|curd|quark|feta|ricotta|mozzarella)\b.*\b(goat|buffalo|sheep|ewe)\b|\b(goat|buffalo|sheep|ewe)'?s?\b.*\b(cheese|yogh?urt|yogourt|kefir|milk|butter|curd|mozzarella)\b|\bbeef(steak)? tomato|\bturkey berry|\bsea ?bear|\bhamachi\b|\bpigeon ?peas?\b|\bpeas?, pigeon\b|\bhorse ?(mackerel|gram|radish|bean)\b|\bhen[- ]of[- ]the[- ]woods\b|\b(crab|coconut|nut|clam|mussel|lobster|crayfish|shrimp|prawn|fish|shellfish|scallop|oyster|snail-free|walnut|soy|vegetable|plant)[- ](meat)\b|\bmeat (analogue|substitute|alternative)\b|\bsea snails?\b|\bwhelks?\b|\bmoon snails?\b/i;
+const MEAT_EXCEPT = /\beggs?\b|^(nuts, )?coconut\b|\bcoconut (meat|milk|cream|water|flesh)\b|\b(cheese|yogh?urt|yogourt|kefir|milk|butter|curd|quark|feta|ricotta|mozzarella)\b.*\b(goat|buffalo|sheep|ewe)\b|\b(goat|buffalo|sheep|ewe)'?s?\b.*\b(cheese|yogh?urt|yogourt|kefir|milk|butter|curd|mozzarella)\b|\bbeef(steak)? tomato|\bturkey berry|\bsea ?bear|\bhamachi\b|\bpigeon ?peas?\b|\bpeas?, pigeon\b|\bhorse ?(mackerel|gram|radish|bean)\b|\bhen[- ]of[- ]the[- ]woods\b|\b(crab|coconut|nut|clam|mussel|lobster|crayfish|shrimp|prawn|fish|shellfish|scallop|oyster|snail-free|walnut|soy|vegetable|plant)[- ](meat)\b|\bmeat (analogue|substitute|alternative)\b|\bsea snails?\b|\bwhelks?\b|\bmoon snails?\b/i;
 const OFFAL = /\b(liver|kidneys?|hearts?|tripe|gizzards?|tongue|brains?|sweetbreads?|giblets?|offal|lungs?|spleen|intestines?|chitterlings|blood|insects?|crickets?|grasshoppers?|locusts?|larvae?|silkworms?|mealworms?|ants? eggs)\b/i;
-const OFFAL_EXCEPT = /\b(kidney beans?|beans?, kidney|hearts? of palm|palm hearts?|artichoke hearts?|celery hearts?|lettuce hearts?|romaine hearts?|blood oranges?|oranges?, blood|blood clams?|blood cockles?|cod liver oil|monkfish liver|ankimo)\b/i;
+const OFFAL_EXCEPT = /\bartichokes?\b.*\bhearts?\b|\bpalm\b.*\bhearts?\b|\b(kidney beans?|beans?, kidney|hearts? of palm|palm hearts?|artichoke hearts?|celery hearts?|lettuce hearts?|romaine hearts?|blood oranges?|oranges?, blood|blood clams?|blood cockles?|cod liver oil|monkfish liver|ankimo)\b/i;
 
 // Cooking words. A dried, dehydrated or freeze-dried state named after the last cooking word keeps
 // the food (the owner keeps dried products: "grilled and dried" fish), a cooking word named after
@@ -98,14 +108,14 @@ const MILK = /^((whole|skim(med)?|semi[- ]skim(med)?|low[- ]fat|full[- ]fat|fres
 const MILK_EXCEPT = /\b(cheese|yogh?urt|yogourt|quark|kefir|skyr|cream(?! of)|butter(?! ?milk)|bread|breads|rolls?|buns?|chocolate|curd|whey|ghee|tofu|dessert|pudding|soup|sauce|coffee|tea|dulce)\b/i;
 const PLANT_MILK = /\b(oat|almond|soy|soya|rice|coconut|cashew|hemp|pea|hazelnut|spelt|quinoa|macadamia|flax|plant[- ]based)\b/i;
 
-const PROCESSED = /(?<![a-z])sweetened\b|(?<![a-z])flavou?r(ed|s)?\b|(?<![a-z])fortified\b|(?<![a-z])enriched\b|(?<![a-z])instant\b|\bimitation\b|\bsubstitutes?\b|\bcarbonated\b|\bnectar\b|\bbreaded\b|\bbatter(ed|-dipped)?\b|\bpar[- ]fried\b|\bdrink mix|\bcocktail mix|\b(soft|energy|sports) drinks?\b|\bmargarine|^shortening|\bmeatless\b|\bfrog legs?\b|\blemonade\b|macaroni and cheese|\bfast food\b|\brestaurant\b|\bmicrowav|ultraviolet|\boverripe\b|with added (vitamins?|minerals?|calcium|iron|vitamin [a-z]|fib(re|er)|protein|omega)|(vitamins?|calcium|iron) added|\bdiet\b|low calorie|\bspread(s|able)?\b(?!.*\b(nut|peanut|almond|cashew|hazelnut|sesame|tahini|seed)\b)|\bfat spread|\b(high[- ]fructose|fructose-glucose|glucose-fructose|glucose|corn) syrup|\b(aspartame?|sucralose|saccharin|acesulfame|cyclamate|stevia|sweeteners?)\b|\bbreakfast cereals?\b|\bmuesli\b|\bgranola\b|\bgratin\b|\bquorn\b|\bspritzer\b|\bwith cola\b|\bshandy\b|\brusks?\b|\bcornets?\b|\bcandied\b|\bglazed\b|\b(apple|banana|fruit|vegetable|kale|potato|corn|tortilla) (chips|crisps)\b|\bin (light |heavy |extra light )?syrup\b|\bsyrup pack\b|\bwith sugars?\b|\bw\/ sugar\b|\bsugared\b|\b(added|with) sugar\b|\bpopcorn\b|\bpretzels?\b|\bcheese (doodles|curls|puffs|balls)\b|\bcorn snacks?\b|\bsnacks?\b|\(average\)|\baverage of\b/i;
+const PROCESSED = /(?<![a-z])sweetened\b|(?<![a-z])flavou?r(ed|s)?\b|(?<![a-z])fortified\b|(?<![a-z])enriched\b|(?<![a-z])instant\b|\bimitation\b|\bsubstitutes?\b|\bcarbonated\b|\bnectar\b|\bbreaded\b|\bbatter(ed|-dipped)?\b|\bpar[- ]fried\b|\bdrink mix|\bcocktail mix|\b(soft|energy|sports) drinks?\b|\bmargarine|^shortening|\bmeatless\b|\bfrog legs?\b|\blemonade\b|macaroni and cheese|\bfast food\b|\brestaurant\b|\bmicrowav|ultraviolet|\boverripe\b|with added (vitamins?|minerals?|calcium|iron|vitamin [a-z]|fib(re|er)|protein|omega)|(vitamins?|calcium|iron) added|\bdiet\b|low calorie|\bspread(s|able)?\b(?!.*\b(nut|peanut|almond|cashew|hazelnut|sesame|tahini|seed)\b)|\bfat spread|\b(high[- ]fructose|fructose-glucose|glucose-fructose|glucose|corn) syrup|\b(aspartame?|sucralose|saccharin|acesulfame|cyclamate|stevia|sweeteners?)\b|\bbreakfast cereals?\b|\bmuesli\b|\bgranola\b|\bgratin\b|\bquorn\b|\bspritzer\b|\bwith cola\b|\bshandy\b|\brusks?\b|\bcornets?\b|\bcandied\b|\bglazed\b|\b(apple|banana|fruit|vegetable|kale|potato|corn|tortilla) (chips|crisps)\b|\bin (light |heavy |extra light )?syrup\b|\bsyrup pack\b|\bwith sugars?\b|\bw\/ sugar\b|\bsugared\b|\b(added|with) sugar\b|\bpopcorn\b|\bpretzels?\b|\b(prawn|shrimp|fish|rice) crackers?\b(?!.*\bplain\b)|\b(peanut|corn|cheese|rice) puffs\b|\bcheese (doodles|curls|puffs|balls)\b|\bcorn snacks?\b|\bsnacks?\b|\(average\)|\baverage of\b/i;
 // Phrases that negate a PROCESSED word; removed before PROCESSED is tested.
 const NEGATED = /\b(un|not |no added |non-?|no |without (added )?)(sweetened|flavou?red|fortified|enriched|sugars?)\b|\b(no|without) (added )?sugars?( added)?\b|\bfortified wines?\b/gi;
 const POTATO_PRODUCT = /\bpotato(es)?\b.*\b(hash browns?|o'?brien|au gratin|scalloped|puffs?|chips?|crisps|tots?|pancakes?|salad|french fr|fries|wedges|croquettes?|mashed, (dehydrated|granules|flakes))\b|\b(french fries|potato chips|potato crisps)\b/i;
 const DRINK = /\b(drinks?|beverages?|milk tea|bubble tea|latte|cappuc+ino|cortado|frapp[eé]|milkshake|smoothie( mix)?|soda pop|iced tea|squash, (diluted|concentrated)|cordial|colas?|slush|tonic( water)?|alcohol[- ]free|non[- ]alcoholic|root beer|ginger ale|cream soda|sodas?)\b|\b(tea|coffee)\b.*\bwith (milk|sugar|cream)\b/i;
 const DRINK_EXCEPT = /\b(oat|almond|soy|soya|rice|coconut|cashew|hemp|pea|hazelnut|spelt|quinoa|macadamia|plant)[- ]?(based )?(drink|beverage)|(drink|beverage)s?, (plant[- ]based, )?(oat|almond|soy|soya|rice|coconut|cashew|hemp|pea)\b|^(?!.*\b(drink|beverage|spritzer)\b).*\bjuice\b|^beverages?, (tea|coffee|water|cocoa|chicory|herbal)\b(?!.*\b(with (milk|sugar|cream)|sweetened|flavou?r|instant|ready|bottled tea)\b)|\bwater, (tap|bottled|mineral|municipal|well|spring)\b/i;
-const COMPOSITE = /\b(soups?(?!.*\b(broth|stock|bouillon|consomm[eé]|crackers?)\b)|bake(?![- ]off)|torte|pizzas?(?! (dough|base, raw|flour))|sandwich(es)?(?! (bread|loaf))|burgers?(?! buns?)|salads?(?![ ,]*(greens|leaves|rocket|lettuce|onions?|cress|spinach|mix(ed)? leaves|tomato|cucumber|burnet))|sallad|salad dressing|dressing, |casserole|lasagne|lasagna|stew|curry, (?!paste|powder)|ready meal|meal kit|filled|stuffed|stuffing|with (filling|cream filling)|cr[eê]pes?|sushi|p[aâ]t[eé]\b|porridge|tzatziki|ravioli|tortellini|dumplings?|samosas?|quiche|risotto|paella|pilaf|hummus|houmous|guacamole|dips?\b|(spring|cabbage|shrimp|egg|fish|sushi|summer) rolls?|onigiri|gravy|gravies|wraps?\b(?=.*\b(filled|with)\b))\b/i;
-const DESSERT_ANY = /\b(cakes?|cookies?|tarts?|fruit (jelly|paste)|biscuits?(?!,? (savou?ry|crackers?))|gingerbread|brownies|pastr(y|ies)(?![ ,]*(dough|puff|filo|phyllo|shortcrust|sheets?|raw))|doughnuts?|donuts?|muffins?(?!, english|\b.*\benglish)|pancakes?|waffles|pudding|ice creams?|sorbet|sherbet|candy|candies|confectionery|lollipops?|lolly|lollies|marshmallows?|gummies|jelly beans|toffee|fudge|nougat|marzipan|pralines?|brittle|sprinkles|truffles?(?! (mushroom|fungus))|chocolate (bar|bars|candy|spread|milk drink|coated|covered)|(milk|white) chocolate|chocolate, (milk|white)|cereal bars?|granola bars?|muesli bars?|jams?|marmalades?|jell(y|ies)(?!fish)|compotes?|preserves|liquorice|licorice|pastilles?|meringues?|mousse|pies?|sweet buns?|flan|panna cotta|[eé]clairs?|dulce de leche|custard|halva|baklava|wagashi|daifuku|dorayaki|yokan|manju)\b/i;
+const COMPOSITE = /\b(soups?(?!.*\b(broth|stock|bouillon|consomm[eé]|crackers?)\b)|(?<!to[- ])bake(?![- ]off)|torte|pizzas?(?! (dough|base, raw|flour))|sandwich(es)?(?! (bread|loaf))|burgers?(?! buns?)|(?<!\boil, [a-z]+, )salads?(?![ ,]*(greens|leaves|rocket|lettuce|onions?|cress|spinach|mix(ed)? leaves|tomato|cucumber|burnet|or cooking|oil))|sallad|salad dressing|dressing, |casserole|lasagne|lasagna|stew|curry, (?!paste|powder)|ready meal|meal kit|filled|stuffed|stuffing|with (filling|cream filling)|cr[eê]pes?|sushi|p[aâ]t[eé]\b|porridge|tzatziki|ravioli|tortellini|dumplings?|samosas?|quiche|risotto|paella|pilaf|hummus|houmous|guacamole|dips?\b|(spring|cabbage|shrimp|egg|fish|sushi|summer) rolls?(?!.*\bwrappers?\b)(?! wrappers?)|onigiri|gravy|gravies|wraps?\b(?=.*\b(filled|with)\b))\b/i;
+const DESSERT_ANY = /\b(cheesecakes?|cakes?|cookies?|tarts?|fruit (jelly|paste)|biscuits?(?!,? (savou?ry|crackers?))|gingerbread|brownies|(?<!(puff|filo|phyllo|shortcrust|strudel) )pastr(y|ies)(?![ ,]*(dough|puff|filo|phyllo|shortcrust|sheets?|raw))|doughnuts?|donuts?|muffins?(?!, english|\b.*\benglish)|pancakes?|waffles|pudding|ice creams?|sorbet|sherbet|candy|candies|confectionery|lollipops?|lolly|lollies|marshmallows?|gummies|jelly beans|toffee|fudge|nougat|marzipan|pralines?|brittle|sprinkles|truffles?(?! (mushroom|fungus))|chocolate (bar|bars|candy|spread|milk drink|coated|covered)|(milk|white) chocolate|chocolate, (milk|white)|cereal bars?|granola bars?|muesli bars?|jams?|marmalades?|jell(y|ies)(?!fish)|compotes?|preserves|liquorice|licorice|pastilles?|meringues?|mousse|pies?(?! spice)|sweet buns?|flan|panna cotta|[eé]clairs?|dulce de leche|custard|halva|baklava|wagashi|daifuku|dorayaki|yokan|manju)\b/i;
 const DESSERT = /^(candies|candy|confectionery|sweets|puddings?|syrups?|frostings?|icing|ice creams?|ices|frozen (novelties|desserts|yogh?urts?)|sherbet|sorbet|desserts?|gelatin desserts?|jell(y|ies)|jams?|marmalades?|preserves|chewing gum|gums?|pie fillings?|cakes?|cookies|brownies|doughnuts?|pancakes?|waffles|pies?|tarts?|croissants?|danish|toaster pastries|cheesecake|tiramisu|custard|chocolate (bar|candy|spread|milk)|nougat|marzipan|halva|fudge|toffee|caramels?|lollipops?)\b/i;
 // Flavoured dairy named by its fruit or flavour ("Yoghurt, strawberry").
 const FLAVOURED_DAIRY = /\b(yogh?urts?|yogourts?|quark|skyr|kefir|fromage frais|curd|cultured milk)\b(?=.*\b(strawberr|raspberr|blueberr|vanilla|peach|cherr|fruit|apricot|banana|mango|lemon|chocolate|caramel|honey|coffee|forest|berries|rhubarb|pineapple))/i;
@@ -135,6 +145,13 @@ function cookedWord(name) {
   return words.at(-1)[0];
 }
 
+/** Most core values (energy, water, protein, fat, carbohydrate) are copied from another table. */
+export function isBorrowed(food) {
+  const q = food.quality ?? {};
+  const stated = CORE.filter((k) => q[k]);
+  return stated.length >= 3 && stated.filter((k) => q[k] === 'borrowed').length > stated.length / 2;
+}
+
 /** `{ keep, rule }` for one TableFood. */
 export function filterFood(food) {
   const key = `${food.source}:${food.code}`;
@@ -146,9 +163,6 @@ export function filterFood(food) {
   if (p.energyKcal == null || (p.protein_g == null && p.fat_g == null && p.carbs_g == null)) return { keep: false, rule: 'data: missing energy or every macronutrient' };
   if (CORE.every((k) => !p[k])) return { keep: false, rule: 'data: every core value is zero' };
 
-  const q = food.quality ?? {};
-  const stated = CORE.filter((k) => q[k]);
-  if (stated.length >= 3 && stated.filter((k) => q[k] === 'borrowed').length > stated.length / 2) return { keep: false, rule: 'borrowed: most core values copied from another table' };
 
   if (food.source === 'US-FDC') {
     if (CURATION_DROP_IDS.has(food.fdcId)) return { keep: false, rule: 'processed: USDA reviewed drop list' };
@@ -158,8 +172,8 @@ export function filterFood(food) {
 
   // A bread the table computes from a recipe is still a bread.
   if (food.kind === 'dish' && !(BREAD.test(name) && !COMPOSITE.test(name))) return { keep: false, rule: 'dish' };
-  if (MEAT_CATEGORIES.has(food.category)) return { keep: false, rule: `category: ${food.category}` };
-  if (DROP_CATEGORIES.has(food.category)) return { keep: false, rule: `category: ${food.category}` };
+  const category = categoryOf(food);
+  if (MEAT_CATEGORIES.has(category) || DROP_CATEGORIES.has(category)) return { keep: false, rule: `category: ${category}` };
   if (MEAT.test(name) && !MEAT_EXCEPT.test(name)) return { keep: false, rule: `meat: ${name.match(MEAT)[0]}` };
   if (OFFAL.test(name) && !OFFAL_EXCEPT.test(name)) return { keep: false, rule: `offal: ${name.match(OFFAL)[0]}` };
   if (SUPPLEMENT.test(name)) return { keep: false, rule: `supplement: ${name.match(SUPPLEMENT)[0]}` };

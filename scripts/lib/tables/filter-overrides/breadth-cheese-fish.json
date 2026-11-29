@@ -1,0 +1,7458 @@
+{
+  "AU-AFCD:F000002": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "AU-AFCD:F000003": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "AU-AFCD:F000004": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "AU-AFCD:F000005": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "AU-AFCD:F000006": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "AU-AFCD:F000074": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F000386": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F000402": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F002405": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "AU-AFCD:F002406": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "AU-AFCD:F002413": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "AU-AFCD:F002414": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "AU-AFCD:F002428": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "AU-AFCD:F002435": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "AU-AFCD:F002452": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "AU-AFCD:F002462": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "AU-AFCD:F002472": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "AU-AFCD:F002478": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "AU-AFCD:F002479": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "AU-AFCD:F002488": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "AU-AFCD:F003009": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F003973": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F004202": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F004811": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "AU-AFCD:F005228": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F005659": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F005824": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F005922": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F005930": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F006288": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F006289": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F006291": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F007422": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F007424": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F007431": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F007451": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F007454": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F007827": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F007849": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F007853": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F007860": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F007864": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F007973": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F008166": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F008237": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "AU-AFCD:F008263": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F008359": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F008775": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "AU-AFCD:F008828": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F009163": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F009268": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "AU-AFCD:F009271": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F009285": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F009300": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F009560": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "AU-AFCD:F010020": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "BR-TACO:275": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:277": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:278": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:279": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:283": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:285": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:288": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:291": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:292": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:295": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:296": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:298": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:302": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:304": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:307": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:310": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:312": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:314": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:316": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:319": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:321": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:322": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "BR-TACO:461": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "BR-TACO:462": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "BR-TACO:463": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "BR-TACO:464": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "BR-TACO:465": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "BR-TACO:467": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "BR-TACO:468": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "BR-TACO:469": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:105": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:110": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:111": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:119": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:160": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:19": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:29": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:3221": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CA-CNF:3231": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "CA-CNF:3232": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CA-CNF:3233": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CA-CNF:3234": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CA-CNF:3235": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CA-CNF:3241": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CA-CNF:3242": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CA-CNF:34": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:39": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:43": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:44": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:47": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:5563": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:5940": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CA-CNF:6038": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:6995": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7005": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7006": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7007": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7008": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7009": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7010": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7011": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7012": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7041": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7734": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7735": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7736": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7737": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7738": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7739": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7740": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7741": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7742": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7743": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7744": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7745": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7746": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7749": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7753": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7754": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7755": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7756": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7758": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7762": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7764": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7766": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7767": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7768": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7769": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CA-CNF:7770": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CA-CNF:7819": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CH-SWISS:10532": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:1196": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:1197": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:1211": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:1212": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:13391": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CH-SWISS:13392": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CH-SWISS:13924": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:13976": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:13978": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "CH-SWISS:193": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:194": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:211": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:285": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:289": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:413": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:417": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:482": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:505": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:507": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:531": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:533": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:555": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CH-SWISS:558": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CH-SWISS:559": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CH-SWISS:567": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "CH-SWISS:570": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:613": {
+    "keep": false,
+    "reason": "breadth: fat-% duplicate of a kept cheese"
+  },
+  "CH-SWISS:614": {
+    "keep": false,
+    "reason": "breadth: fat-% duplicate of a kept cheese"
+  },
+  "CH-SWISS:615": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "CH-SWISS:616": {
+    "keep": false,
+    "reason": "breadth: fat-% duplicate of a kept cheese"
+  },
+  "CH-SWISS:619": {
+    "keep": false,
+    "reason": "breadth: fat-% duplicate of a kept cheese"
+  },
+  "CH-SWISS:622": {
+    "keep": false,
+    "reason": "breadth: fat-% duplicate of a kept cheese"
+  },
+  "CH-SWISS:757": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:764": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:765": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "CH-SWISS:805": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:M012200": {
+    "keep": false,
+    "reason": "breadth: fat-% duplicate of a kept cheese"
+  },
+  "DE-BLS:M032100": {
+    "keep": false,
+    "reason": "breadth: fat-% duplicate of a kept cheese"
+  },
+  "DE-BLS:M052000": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M0A1000": {
+    "keep": false,
+    "reason": "breadth: fat-% duplicate of a kept cheese"
+  },
+  "DE-BLS:M304600": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M313600": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M3A4300": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M400400": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M400500": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M400700": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M401400": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M401500": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M402400": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M402600": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M404700": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M500300": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M500400": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M500500": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M500600": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M500700": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M501600": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M5B1600": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M601800": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M602600": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M603500": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M6A3700": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M6A9600": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M710700": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M710800": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M713100": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "DE-BLS:M730100": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M741600": {
+    "keep": false,
+    "reason": "breadth: fat-% duplicate of a kept cheese"
+  },
+  "DE-BLS:M7A1600": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M7A6800": {
+    "keep": false,
+    "reason": "breadth: fat-% duplicate of a kept cheese"
+  },
+  "DE-BLS:M810600": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M816000": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M820100": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M820200": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M820500": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M820600": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M827100": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M827800": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DE-BLS:M837500": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "DE-BLS:M8A4000": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "DE-BLS:M8A5000": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "DE-BLS:M8A6000": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "DE-BLS:T020200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T020702": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T033000": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T033600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T041600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T091400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T093400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T094400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T102600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T102702": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T103600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T103802": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T104100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T104400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T104702": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T106600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T107702": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T113902": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T121702": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T121902": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T122200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T124200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T207100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T209200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T213802": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T302200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T306200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T307200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T307600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T313200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T402200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T403600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T406200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T406600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T410100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T410200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T410600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T410702": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T411700": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T411800": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T412200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T412902": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T415200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T415600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T417200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T417400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T417600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T417902": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T422112": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "DE-BLS:T422600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T424200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T501200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T501400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T501600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T502200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T502400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T502600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T506200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T506400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T506600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T507100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T512200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T512400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T512600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T601200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T601400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T601600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T603200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T603400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T603600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T604200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T612200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T615200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T617200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T633200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T710200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T710400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T710800": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T710902": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T720200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T730200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T753200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T753800": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T780200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T780702": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T791200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T792200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T792702": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T793200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T797200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T797902": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T811100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T812702": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T813900": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DE-BLS:T815900": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DE-BLS:T817900": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DE-BLS:T822100": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DE-BLS:T822400": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DE-BLS:T822500": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DE-BLS:T822900": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DE-BLS:T824900": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DE-BLS:T830802": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T831900": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DE-BLS:T832900": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DE-BLS:T860100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DE-BLS:T900300": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:11004": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:11059": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:11067": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:11131": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:11133": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:11146": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:11155": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:11156": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FI-FINELI:11211": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:11571": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:11691": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:29207": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:29228": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FI-FINELI:29239": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:30278": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FI-FINELI:30310": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:30402": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:30406": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:30429": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:32385": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:33120": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:33154": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:33170": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:33171": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:33179": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FI-FINELI:33319": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:33382": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:33414": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:33415": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:33419": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:33420": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:33449": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FI-FINELI:33587": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:34252": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:34253": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:34255": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:34256": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:34590": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FI-FINELI:34591": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FI-FINELI:34592": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FI-FINELI:34598": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FI-FINELI:34602": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FI-FINELI:34752": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:34762": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:34764": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:34765": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:34848": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:35171": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FI-FINELI:622": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FI-FINELI:635": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FI-FINELI:640": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:642": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:643": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:645": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:648": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:649": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:650": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:654": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:657": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:659": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:691": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:698": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FI-FINELI:800": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:8001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:802": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:803": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:804": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:806": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:807": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:809": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:811": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:812": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:813": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:814": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:815": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:816": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:817": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:818": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:819": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:820": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:821": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:822": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:823": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:824": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:825": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:826": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:828": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:830": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:831": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FI-FINELI:832": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:835": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:836": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:837": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:838": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:844": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:845": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:846": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:848": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:856": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:857": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:859": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FI-FINELI:860": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FI-FINELI:862": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:866": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:870": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FI-FINELI:871": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10003": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10005": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10011": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10018": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10021": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10026": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10028": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10035": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10038": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10045": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10048": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10049": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:10081": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FR-CIQUAL:12001": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12003": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12004": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12006": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12007": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12008": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12010": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12015": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12020": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12021": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12022": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12025": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12028": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12029": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12030": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12031": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12033": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12035": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12036": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12037": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12038": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12039": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12040": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12041": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12042": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12045": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12049": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12050": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12051": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12052": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12053": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12059": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12060": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12061": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12063": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12064": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12066": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12067": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12071": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12099": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12105": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12109": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12111": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12112": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12113": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12114": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12115": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12116": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12118": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12119": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12120": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12122": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12300": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12303": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12305": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12306": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12311": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12325": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12355": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12500": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12519": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12520": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12521": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12522": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12523": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12526": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12528": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12720": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12721": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12722": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12724": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12725": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12726": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12729": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12735": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12736": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12737": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12738": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12740": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12741": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12742": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12743": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12747": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12748": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12749": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12751": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12752": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12755": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12758": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12760": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12761": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12762": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12763": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12764": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12765": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12766": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12767": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12771": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12773": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12775": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12776": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12803": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12805": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12807": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12812": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12813": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:12814": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12816": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12820": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12824": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12828": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12830": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12831": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12832": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12833": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12834": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12836": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12839": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12842": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12845": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12846": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12847": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12848": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:12850": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:19585": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:19590": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:19638": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "FR-CIQUAL:19639": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:19641": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:19644": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FR-CIQUAL:19646": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FR-CIQUAL:19650": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FR-CIQUAL:19663": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:19664": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:19666": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "FR-CIQUAL:19711": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FR-CIQUAL:19712": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FR-CIQUAL:19713": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "FR-CIQUAL:25992": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:25993": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:25994": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FR-CIQUAL:25998": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:25999": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26000": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26004": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26005": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26006": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26010": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26013": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26018": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26027": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FR-CIQUAL:26034": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26035": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FR-CIQUAL:26036": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26037": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26039": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26040": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26043": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26047": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26048": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26051": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26052": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26057": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26058": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26063": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26072": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26074": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26076": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26082": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26084": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26085": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26086": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FR-CIQUAL:26091": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26095": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26096": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FR-CIQUAL:26097": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26098": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26099": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26104": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26106": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26107": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26108": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26109": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26111": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26113": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26119": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26122": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26123": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26128": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26133": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26134": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26142": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "FR-CIQUAL:26151": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26152": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26157": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26159": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26177": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26179": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26180": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26181": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26186": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26194": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26205": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26206": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26208": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26210": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26213": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26214": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26219": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26231": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26232": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26233": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26235": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26236": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26237": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26238": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26240": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26241": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "FR-CIQUAL:26242": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FR-CIQUAL:26243": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "FR-CIQUAL:26244": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "FR-CIQUAL:26245": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26275": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26692": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26693": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26694": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26695": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26696": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26697": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:26698": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:27003": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:27008": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:27017": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:27019": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "FR-CIQUAL:27025": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10002": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10006": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10008": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10011": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10013": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10014": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10015": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10017": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10018": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10021": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10023": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10025": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10027": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10029": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10030": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10031": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10032": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10033": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10034": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10037": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10038": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10039": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10040": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10041": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10042": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10043": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10044": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10047": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10050": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10051": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10052": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10053": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10056": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10057": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10060": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10062": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "JP-MEXT:10063": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10065": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10066": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10067": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10071": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10073": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10074": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10075": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10076": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10077": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10078": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10079": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10080": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10083": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10084": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10085": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10098": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10103": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10104": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10106": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10107": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10108": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10109": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10110": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10111": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10113": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10114": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10115": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10116": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10117": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10119": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10121": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10122": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10123": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10124": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10125": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10126": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10128": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10129": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10130": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10132": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10137": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10139": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10141": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10143": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10144": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10146": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10148": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10149": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10151": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10152": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10157": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10158": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10161": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10162": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10163": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10164": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10167": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10168": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10169": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10170": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10171": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10175": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10179": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10180": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10182": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10184": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10185": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10186": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10187": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10188": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10189": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10190": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10191": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10193": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10196": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10197": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10198": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10199": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10202": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10205": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10207": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10208": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10209": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10211": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10212": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10213": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10215": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10216": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10217": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10218": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10219": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10220": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10221": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10222": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10223": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10224": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10225": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10228": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10229": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10230": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10231": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10232": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10233": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10235": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10236": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10237": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10238": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10243": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10244": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10245": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10246": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10247": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10248": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10249": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10250": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10251": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10252": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10253": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10254": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10255": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10256": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10257": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10258": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10260": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10261": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10263": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10264": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10265": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10266": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10267": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10268": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10270": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10271": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10273": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10274": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10275": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10276": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10279": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10280": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10281": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10283": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10286": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10287": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10288": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10289": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10290": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10292": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10294": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10295": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10297": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10298": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10300": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10303": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10304": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10305": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10306": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10310": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10311": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10313": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10314": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10315": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10316": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10317": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10319": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10320": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10321": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10325": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10326": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10327": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10328": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10329": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10332": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10333": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10337": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10338": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10340": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10341": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10342": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10343": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10344": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10345": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10348": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10350": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10352": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10355": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10358": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10360": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10361": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10365": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10366": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10367": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10368": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10370": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10372": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10373": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10374": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10375": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10380": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10381": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10383": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "JP-MEXT:10384": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10385": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10391": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10393": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10396": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10397": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10402": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10404": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10408": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10410": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10411": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10415": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10417": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10418": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10420": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10421": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10422": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10423": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10424": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10425": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10426": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10427": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10428": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10429": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10431": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10432": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10438": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:10445": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10447": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10449": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "JP-MEXT:10450": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10457": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10459": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10467": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "JP-MEXT:10471": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "JP-MEXT:13032": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "JP-MEXT:13033": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "JP-MEXT:13038": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "JP-MEXT:13040": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "JP-MEXT:13055": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "JP-MEXT:13057": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "JP-MEXT:13058": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.025": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.027": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.028": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.030": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.032": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.036": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "NO-MVT:01.038": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.050": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.052": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.053": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.054": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.055": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.066": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.072": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.136": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.138": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.150": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.185": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.186": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.188": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.200": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.212": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.219": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.226": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "NO-MVT:01.251": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.253": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.254": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.261": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.264": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.270": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.336": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.341": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:01.344": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "NO-MVT:04.001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.003": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.004": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.005": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.006": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.008": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.009": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.011": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.014": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.015": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.018": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.019": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.020": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.021": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.022": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.023": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.024": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.029": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.030": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.033": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.037": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.038": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.039": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.041": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.042": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.043": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.045": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.047": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.048": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.049": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.050": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.051": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "NO-MVT:04.052": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.053": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.058": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.061": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.068": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.069": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.070": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.075": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.076": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.079": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.086": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.091": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.097": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.098": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.107": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.108": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.110": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.111": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.112": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.113": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.114": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.115": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.116": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.117": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.118": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.119": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.120": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.123": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.210": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.211": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.220": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.221": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.253": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.256": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.260": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.262": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.270": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.274": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.275": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.285": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.286": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.287": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.288": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.290": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.309": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.310": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.311": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.318": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.321": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.324": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.325": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.326": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.327": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.331": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.332": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.333": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.340": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.341": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.367": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.373": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.378": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.379": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.382": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.385": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.386": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "NO-MVT:04.387": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.389": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.394": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "NO-MVT:04.396": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:100": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:102": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:103": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:104": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:105": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:107": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:109": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:111": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:1200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1202": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1203": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1237": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1240": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1241": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1242": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1243": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1244": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1246": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1247": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1248": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1249": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1250": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1251": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1252": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1253": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1255": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1256": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1257": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1258": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1259": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1260": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1261": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1262": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1263": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1265": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1266": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1267": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1269": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1270": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1271": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1272": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1273": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1274": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1275": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1277": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1278": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1279": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1280": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1281": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1282": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1283": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1284": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1285": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1286": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1287": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1288": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1289": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1290": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1291": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1292": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1293": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1296": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1297": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1302": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1344": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1346": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1347": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1373": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1376": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:1381": {
+    "keep": false,
+    "reason": "breadth: uncommon roe"
+  },
+  "SE-SLV:1382": {
+    "keep": false,
+    "reason": "breadth: uncommon roe"
+  },
+  "SE-SLV:1386": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1389": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1390": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1396": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1398": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:1399": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:1417": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:2255": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:2468": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:3243": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "SE-SLV:3800": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:4586": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:4600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:4602": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:4607": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:4608": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:4609": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:4610": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "SE-SLV:4611": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:4612": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:4613": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:4615": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:5926": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:6070": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:6168": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:6169": {
+    "keep": false,
+    "reason": "breadth: uncommon roe"
+  },
+  "SE-SLV:6173": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:6174": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:6225": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:6478": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "SE-SLV:70": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:71": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:7141": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:7142": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:7156": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "SE-SLV:72": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:73": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:74": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:75": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "SE-SLV:77": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:78": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:79": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:80": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:81": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:82": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:84": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:85": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:87": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:92": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:93": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:94": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:95": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:96": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:97": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "SE-SLV:98": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "TW-FDA:J0200201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0200202": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0200301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0200401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0400101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0400201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0400401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0400501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J04006": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0400601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0400602": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0400603": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0400801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0400901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0400902": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J04010": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401002": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401003": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401004": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401005": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401102": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0401901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J04024": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402402": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402403": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402404": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402405": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0402901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J04031": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403102": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403103": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403104": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403105": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403106": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403107": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403108": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0403901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J04044": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404402": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404403": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404404": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404405": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0404901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J04050": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405002": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405102": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0405901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0406001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0406101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0406201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0406301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0406401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0406501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0406601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0406602": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0406701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0406801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0406901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0407001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0407101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0407201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0407202": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0407301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0407401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0407501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0407601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0407701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0407801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0407901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0408001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0408101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0408201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0408301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0408401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0408501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0408601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0408701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0408801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0408901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J04099": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409902": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409903": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409904": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409905": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0409906": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0410001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0410101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0410201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0410301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0410401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0410501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0410601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0410701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0410801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0410901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0411001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0411101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0411201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0411301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0411401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0411501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0411601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0411701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0411801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0411802": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0411901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0412001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0412002": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0412003": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0412301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0412401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0412501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0412601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0412701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0412801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0412901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0413001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0413101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0413201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0413301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0413401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0413501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0413601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0413701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0413801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0413802": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0413901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0414101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0414201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0414301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0414401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0414501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0414601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0414701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0414808": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0414901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0414902": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415102": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J04153": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415302": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415303": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415304": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415305": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0415901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0416001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0416101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0416201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0416301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0416401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0416601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0416701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0600201": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "TW-FDA:J0600301": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "TW-FDA:J0600401": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "TW-FDA:J0600501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0600601": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "TW-FDA:J0600701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0700301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0700401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0700601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0702101": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "TW-FDA:J0705101": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "TW-FDA:J0707101": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "TW-FDA:J0707201": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "TW-FDA:J0800101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J0800201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J21008": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100802": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J21009": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100902": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2100903": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2101001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2101101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2101201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2101301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2101401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2101501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2101601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2101701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2101801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2101901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2102001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2200101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2200201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2200301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2200401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2200501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2200601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2200701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2300101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2300201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2300301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2500101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2500201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J2600101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3100101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J31002": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3100201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3100202": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3100301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3100401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3100501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3100601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3100701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3100801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3100901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3101001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3101101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3101201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3101301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3200101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J32002": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3200201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3200202": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3300101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J35001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3500101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3500102": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3500201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3500301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3500401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3500501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3500502": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3500601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3500701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3500801": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3500901": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3501101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3501201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3501301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3600101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J3700101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J4100101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J4100201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J4100301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J4100401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J4100501": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:J5100101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:L0500101": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "TW-FDA:L0500201": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "TW-FDA:L0500301": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "TW-FDA:L0500401": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "TW-FDA:R6100101": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "TW-FDA:R6100201": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "TW-FDA:R6100301": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "TW-FDA:R6100401": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "TW-FDA:R6100501": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "TW-FDA:R6100601": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "TW-FDA:R6200401": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "TW-FDA:R6500101": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "TW-FDA:R6700301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "TW-FDA:R6700501": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "TW-FDA:R6900101": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "TW-FDA:R6900201": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "TW-FDA:R7500101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "TW-FDA:R7500201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "TW-FDA:R7500301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "TW-FDA:R7500401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "TW-FDA:R7500402": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "TW-FDA:R7500601": {
+    "keep": false,
+    "reason": "breadth: uncommon roe"
+  },
+  "TW-FDA:R7500701": {
+    "keep": false,
+    "reason": "breadth: uncommon roe"
+  },
+  "TW-FDA:R7500801": {
+    "keep": false,
+    "reason": "breadth: uncommon roe"
+  },
+  "TW-FDA:R7500802": {
+    "keep": false,
+    "reason": "breadth: uncommon roe"
+  },
+  "TW-FDA:R7500901": {
+    "keep": false,
+    "reason": "breadth: uncommon roe"
+  },
+  "TW-FDA:R7501001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "TW-FDA:R7501101": {
+    "keep": false,
+    "reason": "breadth: uncommon roe"
+  },
+  "TW-FDA:R7501201": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "TW-FDA:R7501301": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "UK-COFID:12-132": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-152": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-173": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-175": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-176": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-178": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-181": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-344": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-348": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "UK-COFID:12-357": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-368": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-485": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-486": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-487": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-488": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-489": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-490": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-492": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-493": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-494": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-496": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-526": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-527": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-528": {
+    "keep": false,
+    "reason": "breadth: fat-% duplicate of a kept cheese"
+  },
+  "UK-COFID:12-539": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:12-548": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "UK-COFID:12-549": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "UK-COFID:12-550": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "UK-COFID:12-604": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "UK-COFID:16-001": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-003": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-004": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-005": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-006": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-007": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-035": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-040": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-043": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-062": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "UK-COFID:16-070": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-073": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-078": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-080": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-081": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-091": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-092": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-095": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-098": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-125": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-126": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-131": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-132": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-133": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-142": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-143": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-154": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-155": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-158": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-159": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-169": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-172": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-173": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-175": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-183": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-184": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-185": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-186": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-199": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-221": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-224": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-235": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-247": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-248": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-259": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-260": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-261": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-263": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-272": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-302": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-356": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-360": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-372": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-375": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-378": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-379": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-381": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-383": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-385": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-387": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-393": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-395": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-399": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-401": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-412": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-413": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-416": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-417": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-418": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-419": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-420": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-422": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "UK-COFID:16-424": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-439": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-440": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-448": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-452": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-464": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "UK-COFID:16-482": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-491": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-492": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "UK-COFID:16-497": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:167703": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:167705": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:167735": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:168019": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:168033": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:168098": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:168114": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:168121": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:168124": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:168129": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:168141": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:168149": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:169050": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:169051": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:169080": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:170844": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:170846": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:170849": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:170852": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:170854": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:170855": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:170856": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:170863": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:170897": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:170898": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:170899": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:170900": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:171240": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:171243": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:171246": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:171247": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:171248": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:171249": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:171253": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:171288": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:171290": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:171291": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:171295": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:171948": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171949": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171950": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171951": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171953": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171954": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171958": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171960": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171962": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171965": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171968": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171969": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171972": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171977": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171978": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171981": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171983": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171987": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:171988": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:172176": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:172181": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:172182": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:172201": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:172207": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:172215": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:172216": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:172222": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:172223": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:172224": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:173413": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:173415": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:173416": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:173433": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:173437": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:173438": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:173439": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:173440": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:173452": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:173669": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173670": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173671": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173672": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173673": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173675": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173677": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173680": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173682": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173684": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173685": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173690": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173693": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173695": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173696": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173697": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173700": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173701": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173702": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173705": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173710": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173711": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173712": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173713": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173715": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:173723": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "US-FDC:173724": {
+    "keep": false,
+    "reason": "breadth: fish organ or offcut"
+  },
+  "US-FDC:174184": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:174186": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:174188": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:174189": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:174192": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:174206": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:174210": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:174211": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:174212": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:174224": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:174225": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:174226": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175121": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175122": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175123": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175125": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175128": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175130": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175132": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175133": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175134": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175135": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175140": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "US-FDC:175141": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175144": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175146": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175149": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175150": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175151": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175153": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175157": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175158": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175162": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175163": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175172": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175174": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:175181": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2259795": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:2259796": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:2346384": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:2346385": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:2647440": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:2684440": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2684441": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2684442": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2684443": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2684444": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2684445": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2684446": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747652": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747654": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747656": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747657": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747658": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747666": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747667": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747668": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747669": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747670": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747671": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747672": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2747673": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:2768188": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "US-FDC:325036": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:328841": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "US-FDC:329830": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "US-FDC:746765": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  }
+}

@@ -76,8 +76,8 @@
     "reason": "wrongly matched 'hot dog': relish condiment"
   },
   "US-FDC:168816": {
-    "keep": false,
-    "reason": "dessert: fruit butter spread"
+    "keep": true,
+    "reason": "used by recipes: apple butter is bought as an ingredient"
   },
   "US-FDC:169003": {
     "keep": false,
@@ -340,8 +340,8 @@
     "reason": "cooked dish: refried beans"
   },
   "US-FDC:321358": {
-    "keep": false,
-    "reason": "composite dip: hummus"
+    "keep": true,
+    "reason": "used by recipes: hummus is bought as an ingredient"
   },
   "US-FDC:330415": {
     "keep": false,

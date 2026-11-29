@@ -1,0 +1,4166 @@
+{
+  "AU-AFCD:F000234": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001118": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001120": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001123": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001129": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001135": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001137": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001353": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001360": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001365": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001372": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "AU-AFCD:F001374": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "AU-AFCD:F001376": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "AU-AFCD:F001387": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001401": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001404": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001415": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001450": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001451": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001458": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "AU-AFCD:F001463": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001468": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001479": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001485": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001528": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001529": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001538": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001541": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001544": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001545": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001548": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001553": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001597": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001603": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001609": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001621": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001644": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001647": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001669": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001671": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001672": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F001939": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "AU-AFCD:F005896": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F006503": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F006507": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F006701": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "AU-AFCD:F008173": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "AU-AFCD:F008273": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "AU-AFCD:F009832": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F009833": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F009854": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "AU-AFCD:F009904": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "BR-TACO:13": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "BR-TACO:140": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "BR-TACO:141": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "BR-TACO:34": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "BR-TACO:48": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "BR-TACO:49": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "BR-TACO:50": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "BR-TACO:51": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "BR-TACO:52": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "BR-TACO:53": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "BR-TACO:59": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "BR-TACO:63": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:3700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:3703": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:3712": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:3714": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:3715": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:3726": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:3732": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:4036": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:4044": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:4067": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:4068": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:4082": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:6194": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:6606": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:6761": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "CA-CNF:7193": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7196": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7197": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7198": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7250": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7252": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7253": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7255": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7282": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7289": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7291": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7298": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7303": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7304": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7307": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7309": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7310": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7312": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7313": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7363": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7658": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7685": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7872": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7879": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7889": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7897": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7898": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7901": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7902": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7904": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7905": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7906": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7907": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7908": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7910": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CA-CNF:7913": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7915": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7916": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CA-CNF:7918": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "CH-SWISS:1268": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:1269": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:1272": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "CH-SWISS:14007": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:14016": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:14038": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "CH-SWISS:14077": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:14078": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:14109": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:14230": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:14231": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:14287": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:14294": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:14295": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:14298": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:14303": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:1460": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "CH-SWISS:1463": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:820": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "CH-SWISS:821": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:822": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:823": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:824": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:825": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:826": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:827": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:828": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:829": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:830": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:831": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:832": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:833": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:834": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "CH-SWISS:836": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "CH-SWISS:842": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:843": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:844": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:845": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:846": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:868": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:869": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:871": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:888": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "CH-SWISS:915": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "CH-SWISS:918": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:919": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:920": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "CH-SWISS:924": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:B101000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B106000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B106500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B106700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B106800": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B107300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B107900": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B111000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B111200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B111300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B111400": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B111500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B111600": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B111700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B111800": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B121100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B121200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B121300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B121400": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B121500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B121600": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B131000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B221000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B226000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B226500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B226700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B226800": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B227300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B227700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B231000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B254000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B255500": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "DE-BLS:B255700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B256000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B256500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B256700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B257300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B257700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B259000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B275500": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "DE-BLS:B275700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B276000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B276500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B276700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B276800": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B277300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B277700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B309000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B311000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B314000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B314100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B314200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B406000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B406500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B406700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B406800": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B411000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B416000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B416500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B416700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B416800": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B421000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B426000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B426500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B426700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B426800": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B491000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B491100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B491200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B491300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B491400": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B511000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B511100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B515500": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "DE-BLS:B516000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B516300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B516400": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B516500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B516700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B517700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B521000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B521100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B526000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B526300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B526400": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B526500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B526700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B531000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B551000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B551100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B551200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B551300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B551400": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B551500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B551600": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B551800": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "DE-BLS:B561000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B561100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B561200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B561300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B561400": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B591000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B629000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A1000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A1100": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "DE-BLS:B6A1300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A1400": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "DE-BLS:B6A1500": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "DE-BLS:B6A1600": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "DE-BLS:B6A2100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A2300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A2400": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A2500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A2600": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A2700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A2800": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A2900": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A3000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A3100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A3200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A4000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A4100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A5100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B6A5200": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "DE-BLS:B6A6000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B710600": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B710700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B710800": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B710900": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B717000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B718000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B719000": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "DE-BLS:B780500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B781200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B781300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B781400": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B781500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B781600": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B782100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B821000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B822000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B881100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B881200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8A1000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8A2000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8A3000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8A4000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8A5000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8A6000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8A7000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8A8000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8A9000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8B2000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8B3000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8B4000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8B5000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:B8B6000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D050000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D073000": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D3A7000": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D420000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D432300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D461602": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D463100": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D463500": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D4A6000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D4A6100": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "DE-BLS:D540100": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D540200": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D540300": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D540400": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D615000": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D650100": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D651400": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D651500": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D651700": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D660100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D660300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D660500": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "DE-BLS:D660600": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "DE-BLS:D660700": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D660800": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "DE-BLS:D6A7000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D710200": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D740500": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "DE-BLS:D740600": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "DE-BLS:D741400": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "DE-BLS:D7A3000": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D7A5400": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D7A5500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D7A5600": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "DE-BLS:D9A2300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:D9A2400": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "DE-BLS:D9A2500": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "DE-BLS:D9A4000": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "DE-BLS:W982100": {
+    "keep": false,
+    "reason": "breadth: composite meat pie, not a bread ingredient"
+  },
+  "DE-BLS:X434442": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DE-BLS:X455013": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "DE-BLS:X455243": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "DE-BLS:X9A6020": {
+    "keep": false,
+    "reason": "breadth: duplicate of the kept puff pastry"
+  },
+  "FI-FINELI:1009": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1011": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:1036": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1056": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:11006": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1107": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1108": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1111": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:11120": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:11123": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:11124": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:11126": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1150": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:11730": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:11733": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1193": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:1269": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1270": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1295": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1297": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1298": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1301": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1307": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:1309": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1320": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1326": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:1330": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1331": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1336": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1337": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1338": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1340": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1341": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1342": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1416": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:1502": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1503": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1507": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1520": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1521": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1556": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:1582": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:28974": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:28994": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:28996": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:28998": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29000": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29002": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29003": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29005": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29006": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29007": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29053": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:29232": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29260": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29771": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29772": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29787": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29788": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29789": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:29790": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:29791": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29792": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29793": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:29794": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29798": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29799": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29800": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29801": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29802": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29803": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29804": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29805": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29807": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29808": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29809": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29810": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:29811": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29812": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29813": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:29814": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:30174": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:30311": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:30424": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31566": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:31568": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:31569": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:31572": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:31576": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:31578": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:31579": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:31580": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:31581": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:31626": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:31632": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31685": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31686": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31688": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31689": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31690": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31796": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:31802": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31805": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31809": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31811": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31812": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31813": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31814": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31815": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31816": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31817": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31818": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31819": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31820": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31821": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31822": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31823": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31824": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31826": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31827": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31828": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31829": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31830": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:31831": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31832": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:31833": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31834": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31835": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:31837": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31838": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31839": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31841": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31842": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31854": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31859": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:31860": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31863": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31864": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:31865": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31867": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31868": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31869": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31870": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31871": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31872": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:31876": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31877": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31879": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31880": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31881": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:31924": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32228": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:32459": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32460": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32461": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32462": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32463": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32465": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32466": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32467": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32468": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32469": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32470": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32471": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32472": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32490": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:32511": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:32515": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:32518": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:32534": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32714": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32726": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32728": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32859": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:32867": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:32868": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:32947": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32949": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32950": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32951": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32955": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32956": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32957": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32958": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32959": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32960": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32961": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32962": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32964": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32965": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32966": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32968": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32970": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32975": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32976": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32977": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32978": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32979": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32981": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:32984": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33059": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33098": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33212": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33214": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33215": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33216": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33217": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33219": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33220": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33346": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33471": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33473": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33474": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33558": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33660": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33661": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33663": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33664": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33665": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33666": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33670": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33673": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33674": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33677": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33699": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33708": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33756": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33783": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:33848": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:33863": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:33866": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:33867": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34505": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34506": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34507": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34525": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FI-FINELI:34563": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:34671": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34724": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34726": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34727": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34728": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34822": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34833": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34842": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34978": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:34979": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:35077": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:35094": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:35128": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FI-FINELI:35159": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:35160": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:35161": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:35219": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:35222": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:35227": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:35293": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:35295": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FI-FINELI:35510": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FI-FINELI:35637": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:19688": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FR-CIQUAL:23021": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FR-CIQUAL:23402": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:23440": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FR-CIQUAL:23444": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FR-CIQUAL:23446": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FR-CIQUAL:23480": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FR-CIQUAL:23493": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FR-CIQUAL:23531": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FR-CIQUAL:23805": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FR-CIQUAL:23850": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FR-CIQUAL:23852": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "FR-CIQUAL:37001": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:38414": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:38415": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:38500": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FR-CIQUAL:38501": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "FR-CIQUAL:51550": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7002": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7004": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7007": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7010": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7098": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7099": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7100": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7106": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7107": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7109": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7110": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7111": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7113": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7114": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7115": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7116": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7117": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7130": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7160": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7170": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7180": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7201": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7210": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "FR-CIQUAL:7258": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7260": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7261": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7347": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7349": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7352": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7353": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7354": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7357": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7359": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7407": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7409": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7410": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7414": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7419": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7420": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7422": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7432": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7710": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "FR-CIQUAL:7711": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01028": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01031": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01033": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "JP-MEXT:01034": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01036": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01037": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01148": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01159": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01174": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01175": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01176": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01178": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01205": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01206": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01207": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01208": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01210": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01211": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01212": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "JP-MEXT:01213": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.041": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.042": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.043": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.044": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.045": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.046": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.047": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.048": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.049": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.050": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.051": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.052": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.053": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.060": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.061": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.063": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.064": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.066": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.067": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.068": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.069": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.071": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.075": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.081": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "NO-MVT:05.117": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "NO-MVT:05.129": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.142": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.143": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.144": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.146": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.148": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.187": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "NO-MVT:05.188": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.190": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.206": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.248": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.262": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.263": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.264": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.265": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.271": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.272": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.273": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.283": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.284": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.300": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.301": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.302": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.314": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "NO-MVT:05.341": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.342": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.343": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.354": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.360": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.381": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.385": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.392": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.413": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "NO-MVT:05.414": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "NO-MVT:05.428": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "NO-MVT:05.437": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.452": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.453": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.454": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.455": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.459": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.485": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "NO-MVT:05.489": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "NO-MVT:05.490": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.492": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.493": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.510": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "NO-MVT:05.551": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.552": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "NO-MVT:05.553": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:1371": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "SE-SLV:1589": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:1594": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "SE-SLV:1598": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "SE-SLV:1601": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:1602": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "SE-SLV:1609": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "SE-SLV:1610": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "SE-SLV:1628": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "SE-SLV:1629": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:1630": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:1633": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:164": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:1641": {
+    "keep": false,
+    "reason": "breadth: duplicate of the kept puff pastry"
+  },
+  "SE-SLV:1642": {
+    "keep": false,
+    "reason": "breadth: duplicate of the kept filo pastry"
+  },
+  "SE-SLV:1654": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "SE-SLV:1661": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "SE-SLV:167": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:168": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:169": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:170": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:174": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:178": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:180": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:182": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:185": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:186": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "SE-SLV:187": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:188": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:191": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:193": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:194": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:198": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:200": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:201": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:202": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:204": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:206": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:207": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:208": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:209": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:210": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:213": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:214": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:216": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:217": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:219": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:222": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "SE-SLV:2223": {
+    "keep": false,
+    "reason": "breadth: sweet biscuit, not a bread ingredient"
+  },
+  "SE-SLV:224": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:226": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:227": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:3790": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:3791": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:3793": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:3794": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:3795": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:3797": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:3798": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:3818": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:3819": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:3825": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:5974": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:6083": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:6084": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:6757": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:6758": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "SE-SLV:6759": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:6833": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "SE-SLV:6870": {
+    "keep": false,
+    "reason": "breadth: sweet waffle mix"
+  },
+  "SE-SLV:6875": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:6878": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:6879": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:6880": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:6881": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:6884": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:6928": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "SE-SLV:6966": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "SE-SLV:7160": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "TW-FDA:Q0500401": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "TW-FDA:Q0700301": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "TW-FDA:Q0700401": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "TW-FDA:Q1000101": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "TW-FDA:Q1000201": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "TW-FDA:Q1001001": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "TW-FDA:Q1001101": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "TW-FDA:Q9900301": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "TW-FDA:R0300201": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "TW-FDA:R2300301": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "TW-FDA:R2300401": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "TW-FDA:R2300501": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "TW-FDA:R2300601": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "TW-FDA:R2301201": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "TW-FDA:R2301301": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "TW-FDA:R2400301": {
+    "keep": false,
+    "reason": "breadth: flavoured mantou variant"
+  },
+  "TW-FDA:R2400501": {
+    "keep": false,
+    "reason": "breadth: flavoured mantou variant"
+  },
+  "TW-FDA:R2400601": {
+    "keep": false,
+    "reason": "breadth: sweet mantou variant"
+  },
+  "TW-FDA:R2700301": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "TW-FDA:R2900201": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "TW-FDA:R3000401": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "TW-FDA:R6400101": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "TW-FDA:R6700201": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "UK-COFID:11-1001": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-1006": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-1009": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "UK-COFID:11-1020": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "UK-COFID:11-1029": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "UK-COFID:11-1036": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "UK-COFID:11-1043": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "UK-COFID:11-1050": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "UK-COFID:11-1084": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "UK-COFID:11-1091": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-1111": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "UK-COFID:11-1134": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-1136": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-1144": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-459": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-526": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "UK-COFID:11-530": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "UK-COFID:11-541": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-802": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "UK-COFID:11-805": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "UK-COFID:11-814": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-820": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-823": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-824": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "UK-COFID:11-826": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-827": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "UK-COFID:11-828": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "UK-COFID:11-913": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-915": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-923": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-925": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-947": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-948": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "UK-COFID:11-970": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-971": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-972": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-973": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-974": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-975": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-976": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "UK-COFID:11-977": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-978": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-979": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-980": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-981": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-982": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-983": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-984": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-985": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-986": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-987": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "UK-COFID:11-993": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "UK-COFID:17-664": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "UK-COFID:17-771": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "UK-COFID:17-772": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "US-FDC:167532": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:167533": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:167633": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:167933": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:167934": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:167942": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:167943": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:167944": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "US-FDC:168013": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:168126": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:169004": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:169811": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:169830": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:171838": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:171850": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:171851": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:171852": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:171854": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:171856": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:171861": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:171862": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:171863": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:171864": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172103": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "US-FDC:172104": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "US-FDC:172105": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "US-FDC:172666": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172672": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172673": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172674": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172675": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172676": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172677": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172678": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172679": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172685": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172686": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172687": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172689": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172739": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172741": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172742": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172744": {
+    "keep": false,
+    "reason": "breadth: cake or pastry, not a bread ingredient"
+  },
+  "US-FDC:172750": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172752": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172761": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172762": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172791": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172794": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172795": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172797": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172806": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172809": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172812": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "US-FDC:172816": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172817": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "US-FDC:172818": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172822": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172823": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:172826": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174075": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174076": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174077": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174089": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174090": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174092": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174094": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174099": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174101": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174103": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174104": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174901": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174907": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174911": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174913": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174914": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174917": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174923": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174924": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174925": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174929": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174977": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174978": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174979": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:174997": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "US-FDC:175027": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:175028": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:175029": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:175030": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:175044": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:175050": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "US-FDC:175051": {
+    "keep": false,
+    "reason": "breadth: filled, flavoured or composite bakery item"
+  },
+  "US-FDC:175059": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:175068": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:2758994": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:2758995": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "US-FDC:325871": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  }
+}
