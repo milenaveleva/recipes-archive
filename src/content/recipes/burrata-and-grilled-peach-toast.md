@@ -18,7 +18,7 @@ ingredients:
     quantity: 1
     item: burrata cheese
     grams: 125
-    fdcId: 170845
+    fdcId: 9000128
     matchConfidence: high
     cooking: raw
   - raw: 2 peaches
@@ -67,54 +67,53 @@ ingredients:
     item: balsamic glaze
     grams: 16
     milliliters: 14.7868
-    fdcId: 172241
-    matchConfidence: low
+    fdcId: 9000127
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 424
-    energyKj: 1773
-    protein_g: 19.4
-    fat_g: 21.6
-    satFat_g: 9.8
-    carbs_g: 39.8
+    energyKcal: 430
+    energyKj: 1800
+    protein_g: 15.2
+    fat_g: 22.8
+    satFat_g: 10.8
+    carbs_g: 43.1
     fiber_g: 4.4
-    sugar_g: 14
-    sodium_mg: 477
-    availableCarb_g: 35.3
+    sugar_g: 16
+    sodium_mg: 328
+    availableCarb_g: 38.7
   glycemic:
-    gi: 63
-    gl: 22
+    gi: 64
+    gl: 25
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 53
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 20.1
-    nr: 36.5
-    lim: 16.4
+    nrf: 14.4
+    nr: 30.9
+    lim: 16.6
     penalties:
-      satFat: 11.5
-      freeSugar: 0
-      sodium: 4.9
+      satFat: 12.5
+      freeSugar: 0.7
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "burrata cheese"
-        pct: 44
+        pct: 43
       - name: "slices whole-wheat sourdough bread"
         pct: 25
       - name: "peaches"
@@ -122,25 +121,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 59
-    selenium: 45
-    vitK: 42
-    calcium: 28
-    phosphorus: 27
-    riboflavin: 26
-    zinc: 25
-    thiamin: 24
-    copper: 24
-    folate: 20
-    niacin: 19
+    vitK: 40
+    selenium: 26
+    copper: 23
+    thiamin: 22
+    folate: 19
+    niacin: 18
     vitA: 17
-    vitB6: 17
+    calcium: 15
     magnesium: 14
     vitE: 13
-    vitC: 10
+    riboflavin: 13
+    vitC: 12
   processing:
-    minimallyProcessedPct: 30.5
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 28.4
+    ultraProcessedPct: 4
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

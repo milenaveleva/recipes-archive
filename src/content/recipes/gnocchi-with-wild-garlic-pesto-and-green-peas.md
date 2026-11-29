@@ -25,10 +25,10 @@ ingredients:
     item: wild garlic
     note: ramsons
     grams: 11
-    fdcId: 169994
+    fdcId: 169230
+    proxyOk: true
     matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 500 g potato gnocchi
     group: Main ingredients
     quantity: 500
@@ -45,7 +45,7 @@ ingredients:
     item: Pecorino
     note: finely grated
     grams: 27
-    fdcId: 171249
+    fdcId: 9000139
     matchConfidence: high
     cooking: raw
   - raw: 200 g frozen green peas
@@ -107,19 +107,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 713
-    energyKj: 2982
-    protein_g: 23.2
-    fat_g: 23.6
-    satFat_g: 4.9
-    carbs_g: 105.8
+    energyKcal: 720
+    energyKj: 3013
+    protein_g: 22.2
+    fat_g: 24.3
+    satFat_g: 5.1
+    carbs_g: 106.8
     fiber_g: 11.3
-    sugar_g: 8.9
-    sodium_mg: 1281
-    availableCarb_g: 94.4
+    sugar_g: 8.8
+    sodium_mg: 1386
+    availableCarb_g: 95.6
   glycemic:
-    gi: 56
-    gl: 53
+    gi: 57
+    gl: 54
     giBand: medium
     glBand: high
     glBasis: meal
@@ -132,24 +132,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.01
+    aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 25.3
-    nr: 36.6
-    lim: 11.3
+    nrf: 23.4
+    nr: 35.3
+    lim: 11.9
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 0
-      sodium: 7.8
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 62
+        pct: 61
       - name: "extra virgin olive oil"
         pct: 14
       - name: "frozen green peas"
@@ -157,27 +157,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 186
+    manganese: 189
     copper: 69
-    vitC: 59
+    vitC: 58
     thiamin: 39
-    vitK: 37
     niacin: 37
     vitE: 34
-    folate: 32
-    selenium: 30
-    vitB6: 29
-    zinc: 27
-    phosphorus: 26
+    vitB6: 31
+    folate: 30
+    vitK: 27
+    selenium: 27
+    zinc: 24
     magnesium: 23
-    vitB12: 22
     iron: 20
-    pantothenicAcid: 17
-    potassium: 16
-    calcium: 15
-    riboflavin: 14
+    phosphorus: 19
+    potassium: 17
+    pantothenicAcid: 16
+    vitB12: 16
+    calcium: 14
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 30.6
+    minimallyProcessedPct: 31.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

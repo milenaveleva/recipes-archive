@@ -130,10 +130,9 @@ ingredients:
     item: Thai red curry paste
     grams: 32
     milliliters: 29.5736
-    fdcId: 84006469
+    fdcId: 9000135
     matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 1 tbsp cornstarch
     quantity: 1
     unit: tbsp
@@ -179,27 +178,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1088
+    energyKcal: 261
+    energyKj: 1092
     protein_g: 5.9
-    fat_g: 15.2
-    satFat_g: 10.7
-    carbs_g: 29.2
+    fat_g: 15
+    satFat_g: 10.6
+    carbs_g: 29.8
     fiber_g: 5.9
-    sugar_g: 9.9
-    sodium_mg: 751
-    availableCarb_g: 23
+    sugar_g: 9.8
+    sodium_mg: 830
+    availableCarb_g: 23.7
   glycemic:
     gi: 41
-    gl: 9
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 64
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -211,13 +210,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.9
-    nr: 84.5
-    lim: 34.6
+    nrf: 47.8
+    nr: 83.4
+    lim: 35.7
     penalties:
-      satFat: 20.5
-      freeSugar: 1.5
-      sodium: 12.6
+      satFat: 20.3
+      freeSugar: 1.6
+      sodium: 13.8
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
@@ -231,28 +230,27 @@ nutrition:
   micronutrients:
     vitK: 72
     vitC: 63
-    manganese: 59
+    manganese: 55
     vitA: 53
     copper: 34
     vitB6: 19
     folate: 19
     iron: 19
-    magnesium: 17
-    vitE: 16
+    magnesium: 16
+    vitE: 15
     pantothenicAcid: 13
     potassium: 13
-    thiamin: 11
     riboflavin: 11
     phosphorus: 11
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 57.3
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 57.1
+    ultraProcessedPct: 2.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

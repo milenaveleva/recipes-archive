@@ -1,0 +1,140 @@
+---
+title: Easy Iced Matcha Latte
+description: Matcha whisked with honey and hot water, poured over ice and oat milk.
+image: ./images/easy-iced-matcha-latte.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1692505784/recipe/ff838a7e6748ea30ccde7616d20b0dba.jpg
+imageAlt: Easy Iced Matcha Latte
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1070190f91b05c278d8982cb4aefad7d8d3
+  kcalPerServing: 109
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Japanese
+course: Drink
+ingredients:
+  - raw: 2 tsp matcha powder
+    quantity: 2
+    unit: tsp
+    item: matcha powder
+    grams: 4
+    milliliters: 9.85784
+    matchConfidence: high
+    cooking: raw
+    fdcId: 81016035
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml hot water
+    quantity: 60
+    unit: ml
+    item: hot water
+    grams: 60.1
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 180 ml oat milk, unsweetened
+    quantity: 180
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 185
+    milliliters: 180
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g ice cubes
+    quantity: 100
+    unit: g
+    item: ice cubes
+    grams: 100
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 120
+    energyKj: 504
+    protein_g: 2.7
+    fat_g: 5.3
+    satFat_g: 0.6
+    carbs_g: 16.9
+    fiber_g: 1.6
+    sugar_g: 10.2
+    sodium_mg: 81
+    availableCarb_g: 15.3
+  glycemic:
+    gi: 66
+    gl: 10
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.1
+    nr: 47.4
+    lim: 15.3
+    penalties:
+      satFat: 2.6
+      freeSugar: 9.8
+      sodium: 2.9
+    coverage: 1
+    energySources:
+      - name: "oat milk"
+        pct: 74
+      - name: "honey"
+        pct: 18
+      - name: "matcha powder"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 97
+    vitE: 14
+    folate: 12
+    vitA: 11
+    copper: 11
+    manganese: 11
+  processing:
+    minimallyProcessedPct: 25.8
+    ultraProcessedPct: 74.2
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Put the matcha and honey in a small bowl or jug, pour in the hot water and whisk until no lumps remain.
+2. Fill a tall glass with the ice and pour in the oat milk.
+3. Pour the matcha over the top, stir and drink straight away.

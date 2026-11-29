@@ -1,0 +1,225 @@
+---
+title: Layered Pitaya, Blueberry & Mango Smoothie
+description: "A two-layer smoothie: banana, red pitaya and wild blueberries at the bottom, and banana, mango, pitaya, celery, sprouts and lime on top."
+image: ./images/layered-pitaya-blueberry-mango-smoothie.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1661018101/v3/user-recipes/2519dc54e5fe2365d9b34d2bbfe4f365.jpg
+imageAlt: Layered Pitaya, Blueberry & Mango Smoothie
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1077079ad5f7a044c47a721a803c1197121
+  kcalPerServing: 372
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+ingredients:
+  - raw: 2 bananas
+    group: Bottom layer
+    quantity: 2
+    item: bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: ½ cup red pitaya (dragon fruit), cubed
+    group: Bottom layer
+    quantity: 0.5
+    unit: cup
+    item: red pitaya (dragon fruit)
+    note: cubed
+    grams: 80.5
+    milliliters: 118.294
+    fdcId: 81007111
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 2 cups wild blueberries
+    group: Bottom layer
+    quantity: 2
+    unit: cups
+    item: wild blueberries
+    grams: 280
+    milliliters: 473.176
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 120 ml water (optional)
+    group: Bottom layer
+    quantity: 120
+    unit: ml
+    item: water
+    note: optional
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 banana
+    group: Top layer
+    quantity: 1
+    item: banana
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 mango, peeled and cubed
+    group: Top layer
+    quantity: 1
+    item: mango
+    note: peeled and cubed
+    grams: 200
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: ½ cup red pitaya (dragon fruit), cubed
+    group: Top layer
+    quantity: 0.5
+    unit: cup
+    item: red pitaya (dragon fruit)
+    note: cubed
+    grams: 80.5
+    milliliters: 118.294
+    fdcId: 81007111
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 celery stalk
+    group: Top layer
+    quantity: 1
+    item: celery stalk
+    grams: 40
+    fdcId: 169988
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: ½ cup alfalfa sprouts
+    group: Top layer
+    quantity: 0.5
+    unit: cup
+    item: alfalfa sprouts
+    grams: 16.5
+    milliliters: 118.294
+    fdcId: 168384
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 15 ml lime juice
+    group: Top layer
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 120 ml water (optional)
+    group: Top layer
+    quantity: 120
+    unit: ml
+    item: water
+    note: optional
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 346
+    energyKj: 1447
+    protein_g: 4.4
+    fat_g: 1.5
+    satFat_g: 0.4
+    carbs_g: 85.6
+    fiber_g: 14.4
+    sugar_g: 54.4
+    sodium_mg: 26
+    availableCarb_g: 71.2
+  glycemic:
+    gi: 52
+    gl: 37
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 69
+  nutriScore:
+    grade: C
+    points: 5
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 54.4
+    nr: 63.1
+    lim: 8.8
+    penalties:
+      satFat: 0.5
+      freeSugar: 7.9
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 30
+      - name: "wild blueberries"
+        pct: 23
+      - name: "mango"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 203
+    vitC: 70
+    vitB6: 51
+    copper: 35
+    folate: 31
+    potassium: 27
+    pantothenicAcid: 26
+    magnesium: 26
+    niacin: 20
+    riboflavin: 19
+    thiamin: 17
+    zinc: 15
+    vitE: 12
+    vitK: 11
+    iron: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Blend the bottom-layer ingredients until smooth, adding the water only if needed to get it moving. Pour into a tall glass and rinse the blender.
+2. Blend the top-layer ingredients until smooth, again adding water only if needed.
+3. Spoon the top layer gently over the bottom layer and serve straight away.
+
+## Tips
+
+- Papaya can replace the bananas, and blackberries, cherries or cultivated blueberries can replace the pitaya or wild blueberries.
+- Using at least one frozen fruit keeps the smoothie cold.

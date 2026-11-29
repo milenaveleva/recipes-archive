@@ -79,7 +79,7 @@ ingredients:
   - raw: pea shoots
     item: pea shoots
     grams: 15
-    fdcId: 170419
+    fdcId: 81006019
     matchConfidence: high
     cooking: raw
   - raw: beet leaves or baby salad leaves
@@ -153,16 +153,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 935
-    energyKj: 3914
+    energyKcal: 933
+    energyKj: 3905
     protein_g: 35.3
     fat_g: 54.4
     satFat_g: 10.7
-    carbs_g: 76.9
+    carbs_g: 76.5
     fiber_g: 5.7
-    sugar_g: 7.8
+    sugar_g: 7.6
     sodium_mg: 2438
-    availableCarb_g: 71.2
+    availableCarb_g: 70.9
   glycemic:
     gi: 59
     gl: 42
@@ -170,7 +170,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 3
@@ -185,41 +185,41 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 31.7
+    nrf: 14.8
+    nr: 32.1
     lim: 17.3
     penalties:
       satFat: 5.7
       freeSugar: 0.2
-      sodium: 11.3
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "brown arborio rice"
         pct: 31
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "salmon fillet"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 144
+    manganese: 146
     vitB12: 105
     niacin: 87
     vitB6: 69
-    vitE: 58
+    vitE: 59
+    vitK: 58
     thiamin: 57
-    pantothenicAcid: 55
-    selenium: 53
+    pantothenicAcid: 56
+    selenium: 52
     copper: 51
-    vitK: 50
     phosphorus: 49
     vitD: 44
     magnesium: 41
     riboflavin: 37
-    zinc: 30
-    vitC: 28
-    vitA: 22
+    vitC: 30
+    zinc: 29
+    vitA: 23
     potassium: 20
     folate: 19
     choline: 18
@@ -233,6 +233,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

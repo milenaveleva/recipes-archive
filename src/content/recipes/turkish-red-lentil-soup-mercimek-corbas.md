@@ -1,0 +1,218 @@
+---
+title: Turkish Red Lentil Soup (Mercimek Çorbası)
+description: Red lentils simmered with potato, carrot, onion, garlic, tomato paste and cumin, blended smooth and topped with a garlic and Aleppo pepper olive oil, with lemon to squeeze over.
+image: ./images/turkish-red-lentil-soup-mercimek-corbas.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1666261915/recipe/0d96a31816ee692d4498b6351f383634.jpg
+imageAlt: Turkish Red Lentil Soup (Mercimek Çorbası)
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107018ccbc64189700492daf5e22d03918f
+  kcalPerServing: 261
+servings: 6
+prepTime: PT5M
+cookTime: PT27M
+totalTime: PT32M
+cuisine: Turkish
+course: Soup
+ingredients:
+  - raw: 5 tbsp extra virgin olive oil
+    quantity: 5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 67.5
+    milliliters: 73.934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 medium yellow onion, chopped
+    quantity: 1
+    unit: medium
+    item: yellow onion
+    note: chopped
+    grams: 110
+    fdcId: 790646
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic, minced
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 medium russet potato, peeled and diced
+    quantity: 1
+    unit: medium
+    item: russet potato
+    note: peeled and diced
+    grams: 210
+    fdcId: 170027
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 carrots, peeled and chopped
+    quantity: 2
+    item: carrots
+    note: peeled and chopped
+    grams: 120
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 190 g red lentils, dry
+    quantity: 190
+    unit: g
+    item: red lentils
+    note: dry
+    grams: 190
+    fdcId: 174284
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp tomato paste
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 2685580
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground cumin
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp ground coriander
+    quantity: 0.5
+    unit: tsp
+    item: ground coriander
+    grams: 0.8
+    milliliters: 2.46446
+    fdcId: 170922
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp Aleppo pepper flakes
+    quantity: 2
+    unit: tsp
+    item: Aleppo pepper flakes
+    grams: 3.5
+    milliliters: 9.85784
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 1.4 l water
+    quantity: 1.4
+    unit: l
+    item: water
+    grams: 1402.4
+    milliliters: 1400
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 45 ml lemon juice (1 large lemon, in wedges)
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    note: 1 large lemon, in wedges
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 268
+    energyKj: 1121
+    protein_g: 9.2
+    fat_g: 12.3
+    satFat_g: 1.7
+    carbs_g: 32.5
+    fiber_g: 5.3
+    sugar_g: 3.5
+    sodium_mg: 22
+    availableCarb_g: 27.1
+  glycemic:
+    gi: 44
+    gl: 12
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.17
+  balance:
+    score: 6
+    band: moderate
+    nrf: 39.7
+    nr: 43.5
+    lim: 3.8
+    penalties:
+      satFat: 3.2
+      freeSugar: 0.3
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "red lentils"
+        pct: 42
+      - name: "extra virgin olive oil"
+        pct: 37
+      - name: "russet potato"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 38
+    manganese: 31
+    vitA: 19
+    vitB6: 16
+    iron: 16
+    vitE: 15
+    thiamin: 12
+    vitK: 11
+    zinc: 11
+    vitC: 10
+    folate: 10
+    phosphorus: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat 3 tablespoons of the olive oil in a large pot over medium heat and cook the onion for about 4 minutes, until soft. Add two thirds of the garlic and cook for 1 minute more.
+2. Stir in the potato, carrots, tomato paste, cumin, coriander and 1 teaspoon of the Aleppo pepper and cook for 1–2 minutes.
+3. Add the lentils and water, bring to the boil, then cover partly and simmer for about 20 minutes, until the lentils and potato are very soft.
+4. Blend until smooth, adding a little hot water if it is too thick, and season with salt.
+5. Warm the remaining 2 tablespoons of olive oil in a small pan with the rest of the garlic and Aleppo pepper for about 30 seconds, until fragrant.
+6. Ladle the soup into bowls, drizzle with the spiced oil and serve with lemon wedges to squeeze over.

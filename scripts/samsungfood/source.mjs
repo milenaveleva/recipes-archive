@@ -4,7 +4,7 @@
  * `source.url` is that page.
  */
 export const SOURCE = 'samsungfood.com';
-export const ID_RE = /^[0-9a-f]{20,40}$/;
+export const ID_RE = /^[0-9a-f]{20,64}$/;
 export const urlOf = (id) => `https://app.samsungfood.com/recipes/${id}`;
 
 /** The import id of an archive recipe whose source is a Samsung Food recipe page (its frontmatter `data`), else null. */

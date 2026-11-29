@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: whole-wheat panko breadcrumbs
     grams: 100
-    fdcId: 172689
+    fdcId: 9000124
     matchConfidence: high
     cooking: fried
   - raw: sunflower oil, for frying
@@ -115,10 +115,10 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: sweet chilli sauce
-    grams: 68.3
+    grams: 76
     milliliters: 59.1472
-    fdcId: 171595
-    matchConfidence: medium
+    fdcId: 9000126
+    matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
     group: For serving and sides
@@ -138,24 +138,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 880
-    energyKj: 3682
-    protein_g: 60.2
-    fat_g: 25.7
-    satFat_g: 3.9
-    carbs_g: 103.1
+    energyKcal: 955
+    energyKj: 3997
+    protein_g: 60.7
+    fat_g: 26.3
+    satFat_g: 4
+    carbs_g: 119.9
     fiber_g: 8.6
-    sugar_g: 9.8
-    sodium_mg: 1309
-    availableCarb_g: 94.4
+    sugar_g: 20.1
+    sodium_mg: 1232
+    availableCarb_g: 111.2
   glycemic:
-    gi: 63
-    gl: 59
+    gi: 64
+    gl: 71
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: 0
@@ -168,48 +168,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 33
-    nr: 42.9
+    score: 4
+    band: low
+    nrf: 31.1
+    nr: 41
     lim: 9.9
     penalties:
-      satFat: 2.2
-      freeSugar: 1.2
-      sodium: 6.5
+      satFat: 2.1
+      freeSugar: 2.2
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 33
-      - name: "shrimp"
-        pct: 19
+        pct: 31
       - name: "whole-wheat panko breadcrumbs"
-        pct: 17
+        pct: 20
+      - name: "shrimp"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 168
-    copper: 167
-    selenium: 89
+    manganese: 186
+    copper: 144
+    selenium: 77
+    vitE: 75
     phosphorus: 74
-    vitE: 68
-    magnesium: 57
-    zinc: 56
+    magnesium: 60
+    thiamin: 59
+    zinc: 58
     niacin: 55
-    thiamin: 53
     vitB6: 40
-    pantothenicAcid: 33
+    pantothenicAcid: 36
     vitK: 32
-    riboflavin: 31
-    potassium: 27
-    iron: 26
+    riboflavin: 29
+    iron: 27
+    potassium: 26
+    calcium: 23
     choline: 22
-    vitC: 19
     folate: 19
-    calcium: 19
+    vitC: 17
+    vitA: 10
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 21
+    minimallyProcessedPct: 72.3
+    ultraProcessedPct: 27.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

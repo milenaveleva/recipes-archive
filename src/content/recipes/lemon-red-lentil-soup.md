@@ -64,10 +64,10 @@ ingredients:
     quantity: 1.5
     unit: l
     item: low-sodium vegetable stock
-    grams: 1401.2
+    grams: 1521.7
     milliliters: 1500
-    fdcId: 171583
-    matchConfidence: medium
+    fdcId: 9000130
+    matchConfidence: high
     cooking: boiled
   - raw: 225 g red lentils, dry
     quantity: 225
@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 693
-    energyKj: 2899
-    protein_g: 32.2
-    fat_g: 17.4
-    satFat_g: 2.7
-    carbs_g: 108.6
+    energyKcal: 688
+    energyKj: 2879
+    protein_g: 30.5
+    fat_g: 16.9
+    satFat_g: 2.4
+    carbs_g: 108.4
     fiber_g: 20.6
-    sugar_g: 20.1
-    sodium_mg: 2272
-    availableCarb_g: 88
+    sugar_g: 22.6
+    sodium_mg: 609
+    availableCarb_g: 87.8
   glycemic:
     gi: 34
     gl: 30
@@ -140,30 +140,30 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 7
     band: high
-    nrf: 53.2
-    nr: 69.7
-    lim: 16.6
+    nrf: 60.5
+    nr: 67.2
+    lim: 6.7
     penalties:
-      satFat: 1.9
-      freeSugar: 0.4
-      sodium: 14.3
+      satFat: 1.8
+      freeSugar: 1.1
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 58
+        pct: 59
       - name: "extra virgin olive oil"
         pct: 17
       - name: "carrots"
@@ -171,26 +171,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 162
-    copper: 135
-    manganese: 117
-    vitK: 61
-    thiamin: 52
-    iron: 52
-    vitB6: 44
-    zinc: 41
+    vitA: 153
+    copper: 127
+    manganese: 114
+    vitK: 57
+    iron: 49
+    thiamin: 41
+    vitB6: 40
     folate: 39
-    phosphorus: 34
-    potassium: 34
-    vitC: 33
-    riboflavin: 31
+    zinc: 39
+    potassium: 33
+    phosphorus: 32
+    vitC: 30
     vitE: 25
-    niacin: 25
     magnesium: 24
-    pantothenicAcid: 22
-    calcium: 15
+    riboflavin: 20
+    niacin: 20
+    pantothenicAcid: 14
+    calcium: 13
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 95.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

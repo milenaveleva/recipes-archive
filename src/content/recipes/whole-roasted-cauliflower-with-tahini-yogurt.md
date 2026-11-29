@@ -49,10 +49,10 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: smoked paprika
-    grams: 3.4
+    grams: 3.5
     milliliters: 7.39338
-    fdcId: 171329
-    matchConfidence: medium
+    fdcId: 9000108
+    matchConfidence: high
     cooking: baked
   - raw: ½ tsp garlic powder
     group: For the spiced roasted cauliflower
@@ -171,9 +171,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 334
-    energyKj: 1397
+    energyKj: 1398
     protein_g: 8.3
-    fat_g: 27.5
+    fat_g: 27.6
     satFat_g: 4.4
     carbs_g: 18.7
     fiber_g: 6.3
@@ -200,9 +200,9 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
+    score: 7
+    band: high
+    nrf: 46.6
     nr: 62.1
     lim: 15.6
     penalties:

@@ -110,7 +110,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 50
-    fdcId: 172689
+    fdcId: 9000124
     matchConfidence: high
     cooking: fried
   - raw: 60 g parmesan cheese
@@ -124,19 +124,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2469
-    protein_g: 20.7
-    fat_g: 26.3
-    satFat_g: 5.7
-    carbs_g: 74.8
-    fiber_g: 11.5
-    sugar_g: 7.4
-    sodium_mg: 943
-    availableCarb_g: 63.3
+    energyKcal: 600
+    energyKj: 2511
+    protein_g: 21
+    fat_g: 26.5
+    satFat_g: 5.8
+    carbs_g: 76.6
+    fiber_g: 11.8
+    sugar_g: 7.6
+    sodium_mg: 960
+    availableCarb_g: 64.8
   glycemic:
-    gi: 49
-    gl: 31
+    gi: 50
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -156,45 +156,45 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.7
-    nr: 42.8
+    nrf: 31.1
+    nr: 43.2
     lim: 12.1
     penalties:
-      satFat: 4.9
+      satFat: 4.8
       freeSugar: 0.3
       sodium: 7
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
         pct: 28
       - name: "parmesan cheese"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 134
-    manganese: 132
+    manganese: 136
+    selenium: 131
     vitK: 92
     vitC: 56
-    copper: 55
-    niacin: 36
-    phosphorus: 33
+    copper: 51
+    niacin: 37
+    phosphorus: 34
+    zinc: 32
     magnesium: 31
-    zinc: 31
-    thiamin: 28
+    thiamin: 30
     folate: 28
-    vitE: 24
-    vitB6: 23
-    calcium: 23
+    vitE: 27
+    vitB6: 24
+    calcium: 24
+    pantothenicAcid: 21
+    iron: 21
     riboflavin: 20
-    pantothenicAcid: 20
-    iron: 20
     potassium: 11
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 8
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

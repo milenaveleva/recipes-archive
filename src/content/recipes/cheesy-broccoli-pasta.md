@@ -162,7 +162,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.3
+    nrf: 31.4
     nr: 47.2
     lim: 15.8
     penalties:

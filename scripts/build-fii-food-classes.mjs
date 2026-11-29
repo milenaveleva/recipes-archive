@@ -54,12 +54,15 @@ const log = (...a) => process.stderr.write(a.join(' ') + '\n');
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 
 log('→ loading foods…');
+// usda-foods.json first: its copy of a merged national or custom food carries the gap fills,
+// so a later duplicate of the same fdcId is skipped.
+const seen = new Set();
 const foods = [
   ...read('src/data/usda-foods.json'),
   ...read('src/data/japan-foods.json'),
   ...read('src/data/france-foods.json'),
   ...read('src/data/custom-foods.json'),
-];
+].filter((f) => !seen.has(f.fdcId) && seen.add(f.fdcId));
 const { pureeFreeSugarFraction: PUREE } = read('src/data/fii-parameters.json');
 if (!(PUREE >= 0 && PUREE <= 1)) throw new Error('fii-parameters.json pureeFreeSugarFraction must be in [0, 1]');
 log(`  ${foods.length} foods; purée free-sugar fraction ${PUREE}`);

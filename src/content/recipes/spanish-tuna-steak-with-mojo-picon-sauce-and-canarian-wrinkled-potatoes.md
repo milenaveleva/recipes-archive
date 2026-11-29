@@ -87,7 +87,7 @@ ingredients:
     item: smoked paprika
     grams: 2.3
     milliliters: 4.92892
-    fdcId: 171329
+    fdcId: 9000108
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cumin

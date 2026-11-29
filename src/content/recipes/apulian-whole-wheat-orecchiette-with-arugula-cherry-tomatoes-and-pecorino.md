@@ -62,7 +62,7 @@ ingredients:
     unit: g
     item: aged pecorino
     grams: 60
-    fdcId: 171249
+    fdcId: 9000139
     matchConfidence: high
     cooking: raw
   - raw: 2½ tbsp extra virgin olive oil
@@ -84,49 +84,49 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1884
-    protein_g: 17.6
-    fat_g: 16.1
-    satFat_g: 4.3
-    carbs_g: 64.8
+    energyKcal: 451
+    energyKj: 1888
+    protein_g: 16.4
+    fat_g: 16.8
+    satFat_g: 4.5
+    carbs_g: 64.2
     fiber_g: 8.8
-    sugar_g: 5.4
-    sodium_mg: 714
-    availableCarb_g: 56
+    sugar_g: 5.3
+    sodium_mg: 829
+    availableCarb_g: 55.5
   glycemic:
-    gi: 48
+    gi: 49
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 29.5
-    nr: 41.1
-    lim: 11.6
+    nrf: 27
+    nr: 40
+    lim: 13
     penalties:
-      satFat: 4.7
+      satFat: 5
       freeSugar: 0
-      sodium: 6.9
+      sodium: 8
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette pasta"
-        pct: 63
+        pct: 62
       - name: "extra virgin olive oil"
         pct: 18
       - name: "aged pecorino"
@@ -134,25 +134,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 118
+    selenium: 114
     manganese: 114
     copper: 48
     vitK: 36
     niacin: 31
-    phosphorus: 31
     magnesium: 28
-    zinc: 28
+    zinc: 24
     thiamin: 22
+    phosphorus: 22
     vitC: 21
     folate: 20
-    pantothenicAcid: 19
-    calcium: 19
-    riboflavin: 18
-    vitB6: 18
+    pantothenicAcid: 18
+    vitB6: 17
+    calcium: 17
     iron: 17
     vitE: 16
+    riboflavin: 14
   processing:
-    minimallyProcessedPct: 87.1
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

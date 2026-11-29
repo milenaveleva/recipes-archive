@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: aged pecorino cheese
     grams: 40
-    fdcId: 171249
+    fdcId: 9000139
     matchConfidence: high
     cooking: boiled
   - raw: 200 g whole shrimp, heads on
@@ -91,45 +91,45 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1096
-    energyKj: 4588
-    protein_g: 44.4
-    fat_g: 77.8
-    satFat_g: 16.2
-    carbs_g: 62.2
+    energyKcal: 1099
+    energyKj: 4598
+    protein_g: 40.9
+    fat_g: 79.9
+    satFat_g: 16.9
+    carbs_g: 60.8
     fiber_g: 8.2
-    sugar_g: 2.6
-    sodium_mg: 1471
-    availableCarb_g: 54
+    sugar_g: 2.3
+    sodium_mg: 1779
+    availableCarb_g: 52.6
   glycemic:
-    gi: 44
+    gi: 46
     gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 6
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 27.6
-    lim: 13.2
+    nrf: 11.7
+    nr: 26.4
+    lim: 14.7
     penalties:
-      satFat: 7.4
+      satFat: 7.7
       freeSugar: 0
-      sodium: 5.8
+      sodium: 7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -141,26 +141,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 124
-    manganese: 123
-    copper: 90
+    manganese: 122
+    selenium: 113
+    copper: 88
     vitE: 72
-    phosphorus: 61
-    zinc: 44
     vitK: 43
-    calcium: 41
+    calcium: 37
+    phosphorus: 36
     magnesium: 34
+    zinc: 34
     niacin: 29
-    riboflavin: 22
-    iron: 21
-    thiamin: 19
-    pantothenicAcid: 17
-    vitB6: 13
+    iron: 19
+    thiamin: 18
+    pantothenicAcid: 14
+    riboflavin: 11
+    vitB6: 11
     folate: 11
-    vitB12: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 85.9
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

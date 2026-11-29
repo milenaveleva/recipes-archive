@@ -81,8 +81,8 @@ ingredients:
     group: To top
     item: coconut yogurt
     grams: 60
-    fdcId: 170173
-    matchConfidence: medium
+    fdcId: 9000125
+    matchConfidence: high
     cooking: raw
   - raw: banana
     group: To top
@@ -93,16 +93,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1708
-    protein_g: 10.6
-    fat_g: 18.9
-    satFat_g: 13.2
-    carbs_g: 52.8
+    energyKcal: 393
+    energyKj: 1645
+    protein_g: 10.4
+    fat_g: 16.9
+    satFat_g: 11.5
+    carbs_g: 53.1
     fiber_g: 8.1
-    sugar_g: 7.4
-    sodium_mg: 10
-    availableCarb_g: 44.7
+    sugar_g: 7.2
+    sodium_mg: 11
+    availableCarb_g: 45
   glycemic:
     gi: 55
     gl: 25
@@ -110,7 +110,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 5
@@ -124,39 +124,38 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.6
-    nr: 32
-    lim: 17.3
+    nrf: 16.4
+    nr: 32.4
+    lim: 16
     penalties:
-      satFat: 16.1
-      freeSugar: 1.1
+      satFat: 14.7
+      freeSugar: 1.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 56
+        pct: 58
       - name: "reduced-fat coconut milk"
-        pct: 23
-      - name: "coconut yogurt"
-        pct: 6
+        pct: 24
+      - name: "banana"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 116
-    copper: 52
-    magnesium: 31
+    manganese: 112
+    copper: 49
     selenium: 31
-    iron: 28
-    phosphorus: 27
+    magnesium: 30
+    iron: 26
+    phosphorus: 26
     thiamin: 24
-    zinc: 21
     pantothenicAcid: 20
+    zinc: 20
     vitB6: 12
     folate: 12
-    potassium: 10
   processing:
-    minimallyProcessedPct: 71
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 73.8
+    ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

@@ -96,7 +96,7 @@ nutrition:
     satFat_g: 1.9
     carbs_g: 14.7
     fiber_g: 6.1
-    sugar_g: 3.5
+    sugar_g: 3.6
     sodium_mg: 1838
     availableCarb_g: 8.7
   glycemic:
@@ -112,7 +112,7 @@ nutrition:
     points: 9
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -120,14 +120,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 83.5
+    nrf: 47.6
+    nr: 83.6
     lim: 36
     penalties:
       satFat: 3.8
       freeSugar: 0
       sodium: 32.2
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "tofu"
         pct: 58

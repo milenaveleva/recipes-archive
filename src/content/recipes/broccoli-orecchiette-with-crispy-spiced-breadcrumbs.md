@@ -97,10 +97,9 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 60
-    fdcId: 172688
-    matchConfidence: medium
+    fdcId: 9000124
+    matchConfidence: high
     cooking: fried
-    proxyOk: true
   - raw: 60 g Parmesan
     group: Crispy crumbs and serving
     quantity: 60
@@ -112,24 +111,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2316
-    protein_g: 22.5
-    fat_g: 21.2
-    satFat_g: 5.1
-    carbs_g: 75.8
-    fiber_g: 11.9
-    sugar_g: 5.3
-    sodium_mg: 958
-    availableCarb_g: 63.9
+    energyKcal: 574
+    energyKj: 2400
+    protein_g: 23.5
+    fat_g: 21.5
+    satFat_g: 5.2
+    carbs_g: 79.2
+    fiber_g: 12.4
+    sugar_g: 5.6
+    sodium_mg: 994
+    availableCarb_g: 66.8
   glycemic:
-    gi: 49
-    gl: 31
+    gi: 50
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -144,45 +143,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 56.4
+    nrf: 43.7
+    nr: 56
     lim: 12.3
     penalties:
-      satFat: 4.6
-      freeSugar: 0.2
+      satFat: 4.5
+      freeSugar: 0.3
       sodium: 7.5
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
-        pct: 51
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
       - name: "Parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 133
-    manganese: 132
-    vitK: 105
+    manganese: 139
+    selenium: 136
+    vitK: 106
     vitC: 103
-    copper: 53
-    niacin: 38
-    phosphorus: 37
-    zinc: 33
-    magnesium: 32
-    thiamin: 30
-    vitB6: 29
-    riboflavin: 28
-    pantothenicAcid: 27
-    vitE: 26
+    copper: 55
+    niacin: 40
+    phosphorus: 38
+    zinc: 35
+    thiamin: 33
+    magnesium: 33
+    vitB6: 30
+    riboflavin: 29
+    pantothenicAcid: 28
+    vitE: 27
     folate: 26
-    calcium: 23
-    iron: 21
+    calcium: 24
+    iron: 22
     potassium: 12
   processing:
-    minimallyProcessedPct: 81.9
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 10.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

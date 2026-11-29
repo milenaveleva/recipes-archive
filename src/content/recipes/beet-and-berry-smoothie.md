@@ -1,0 +1,178 @@
+---
+title: Beet and Berry Smoothie
+description: A thick pink smoothie of roasted beetroot, frozen banana, strawberries and raspberries blended with almond milk and chia seeds.
+image: ./images/beet-and-berry-smoothie.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1674621154/v3/user-recipes/78734cda8062886e8f4bc1f3b904f1e4.jpg
+imageAlt: Beet and Berry Smoothie
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1072bc64887de584eb8894fbbcbe2deb37e
+  kcalPerServing: 91
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+ingredients:
+  - raw: 2 large bananas, cut into chunks and frozen
+    quantity: 2
+    unit: large
+    item: bananas
+    note: cut into chunks and frozen
+    grams: 272
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 150 g frozen strawberries
+    quantity: 150
+    unit: g
+    item: frozen strawberries
+    grams: 150
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 125 g frozen raspberries
+    quantity: 125
+    unit: g
+    item: frozen raspberries
+    grams: 125
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 2 large red beets, roasted, peeled and chopped
+    quantity: 2
+    unit: large
+    item: red beets
+    note: roasted, peeled and chopped
+    grams: 300
+    fdcId: 86000043
+    matchConfidence: high
+    cooking: baked
+    prep: blended
+  - raw: 480 ml almond milk, unsweetened
+    quantity: 480
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 531.6
+    milliliters: 480
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 large ice cubes
+    quantity: 4
+    unit: large
+    item: ice cubes
+    grams: 120
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp chia seeds
+    quantity: 2
+    unit: tbsp
+    item: chia seeds
+    grams: 24
+    milliliters: 29.5736
+    fdcId: 170554
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 sprigs mint, to garnish, fresh, optional
+    quantity: 4
+    unit: sprigs
+    item: mint
+    note: to garnish, fresh, optional
+    grams: 4
+    fdcId: 84005700
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 177
+    energyKj: 742
+    protein_g: 4.2
+    fat_g: 3.9
+    satFat_g: 0.4
+    carbs_g: 35.4
+    fiber_g: 8.7
+    sugar_g: 20
+    sodium_mg: 131
+    availableCarb_g: 26.7
+  glycemic:
+    gi: 49
+    gl: 13
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 59
+  nutriScore:
+    grade: C
+    points: 5
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 69.9
+    nr: 79.6
+    lim: 9.7
+    penalties:
+      satFat: 1.2
+      freeSugar: 5.3
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 34
+      - name: "red beets"
+        pct: 22
+      - name: "chia seeds"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 53
+    vitC: 46
+    copper: 31
+    folate: 22
+    vitB6: 20
+    magnesium: 17
+    potassium: 14
+    zinc: 11
+    riboflavin: 10
+    niacin: 10
+    pantothenicAcid: 10
+    iron: 10
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 11.2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Roast the beets ahead of time: wrap them in foil and bake at 200°C for about 1 hour, until tender, then cool, peel and chop.
+2. Put all the ingredients except the mint in a blender and blend until smooth, adding a splash of water if it is too thick.
+3. Pour into glasses and top each with a mint sprig.

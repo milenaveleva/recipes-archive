@@ -182,7 +182,7 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 107.3
+    nrf: 107.4
     nr: 131
     lim: 23.7
     penalties:

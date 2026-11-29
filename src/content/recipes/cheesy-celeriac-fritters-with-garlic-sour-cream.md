@@ -75,7 +75,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 50
-    fdcId: 172689
+    fdcId: 9000124
     matchConfidence: high
     cooking: fried
   - raw: 1 bunch fresh parsley
@@ -139,24 +139,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1957
-    protein_g: 21
-    fat_g: 29.5
+    energyKcal: 478
+    energyKj: 1999
+    protein_g: 21.3
+    fat_g: 29.6
     satFat_g: 9.7
-    carbs_g: 31.9
-    fiber_g: 5.7
-    sugar_g: 4.5
-    sodium_mg: 1212
-    availableCarb_g: 26.2
+    carbs_g: 33.7
+    fiber_g: 5.9
+    sugar_g: 4.6
+    sodium_mg: 1229
+    availableCarb_g: 27.8
   glycemic:
-    gi: 38
-    gl: 10
+    gi: 39
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 47
   nutriScore:
     grade: C
     points: 6
@@ -164,24 +164,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 50.2
-    lim: 21.9
+    nrf: 29
+    nr: 50.6
+    lim: 21.6
     penalties:
-      satFat: 10.3
+      satFat: 10.1
       freeSugar: 0.3
-      sodium: 11.3
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "Trappista cheese"
-        pct: 29
+        pct: 28
       - name: "sunflower oil"
         pct: 26
       - name: "celeriac"
@@ -190,29 +190,29 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 152
-    manganese: 50
-    vitE: 45
-    selenium: 44
+    manganese: 55
+    vitE: 48
     phosphorus: 41
-    copper: 36
-    calcium: 30
+    selenium: 41
+    copper: 32
+    calcium: 31
     riboflavin: 29
-    zinc: 28
+    zinc: 29
     vitC: 26
     vitB6: 22
     vitB12: 22
-    pantothenicAcid: 20
+    pantothenicAcid: 21
     magnesium: 20
     vitA: 18
+    thiamin: 18
     choline: 18
     iron: 18
-    thiamin: 16
-    potassium: 15
-    niacin: 14
-    folate: 13
+    potassium: 16
+    niacin: 15
+    folate: 14
   processing:
-    minimallyProcessedPct: 57.2
-    ultraProcessedPct: 14.1
+    minimallyProcessedPct: 56
+    ultraProcessedPct: 15.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

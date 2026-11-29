@@ -77,9 +77,9 @@ ingredients:
     quantity: 2.25
     unit: tsp
     item: smoked paprika
-    grams: 5
+    grams: 5.2
     milliliters: 11.090069999999999
-    fdcId: 171329
+    fdcId: 9000108
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch saffron
@@ -147,7 +147,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 554
-    energyKj: 2316
+    energyKj: 2317
     protein_g: 28
     fat_g: 17
     satFat_g: 3.6
@@ -179,7 +179,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 32.1
-    nr: 46.1
+    nr: 46.2
     lim: 14.1
     penalties:
       satFat: 3.3
@@ -200,8 +200,8 @@ nutrition:
     selenium: 78
     vitB12: 71
     vitK: 63
+    vitB6: 59
     vitC: 58
-    vitB6: 58
     niacin: 48
     phosphorus: 45
     copper: 43

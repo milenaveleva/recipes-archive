@@ -1,0 +1,281 @@
+---
+title: Sticky Noodles with Homemade Hoisin
+description: Whole-wheat noodles stir-fried with pepper, red onion, tenderstem broccoli and soya beans in a quick hoisin made from raisins, peanut butter and five-spice.
+image: ./images/sticky-noodles-with-homemade-hoisin.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1605278426/recipe/0934ba66a91e6115fe4b308574080797.jpg
+imageAlt: Sticky Noodles with Homemade Hoisin
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1070a2c73a7f83941fdbbe709cd5acf2c7d
+servings: 2
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: Chinese
+course: Main Course
+ingredients:
+  - raw: 2 tbsp raisins
+    group: Hoisin
+    quantity: 2
+    unit: tbsp
+    item: raisins
+    grams: 20.6
+    milliliters: 29.5736
+    fdcId: 168166
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic, crushed
+    group: Hoisin
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: crushed
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp apple cider vinegar
+    group: Hoisin
+    quantity: 1
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 173469
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp tomato paste
+    group: Hoisin
+    quantity: 2
+    unit: tsp
+    item: tomato paste
+    grams: 11
+    milliliters: 9.85784
+    fdcId: 2685580
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp Chinese five-spice powder
+    group: Hoisin
+    quantity: 1
+    unit: tsp
+    item: Chinese five-spice powder
+    milliliters: 4.92892
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 tsp low-sodium soy sauce
+    group: Hoisin
+    quantity: 1
+    unit: tsp
+    item: low-sodium soy sauce
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp crunchy peanut butter
+    group: Hoisin
+    quantity: 2
+    unit: tbsp
+    item: crunchy peanut butter
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 172469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 ml water
+    group: Hoisin
+    quantity: 100
+    unit: ml
+    item: water
+    grams: 100.2
+    milliliters: 100
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 160 g whole-wheat noodles, dry
+    group: Stir-fry
+    quantity: 160
+    unit: g
+    item: whole-wheat noodles
+    note: dry
+    grams: 160
+    fdcId: 168915
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 1 tsp rapeseed oil
+    group: Stir-fry
+    quantity: 1
+    unit: tsp
+    item: rapeseed oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 172336
+    matchConfidence: medium
+    cooking: fried
+  - raw: 6 g fresh ginger, chopped
+    group: Stir-fry
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: chopped
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 yellow bell pepper, thinly sliced
+    group: Stir-fry
+    quantity: 1
+    item: yellow bell pepper
+    note: thinly sliced
+    grams: 150
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 red onions, thinly sliced
+    group: Stir-fry
+    quantity: 2
+    item: red onions
+    note: thinly sliced
+    grams: 220
+    fdcId: 790577
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g tenderstem broccoli, halved
+    group: Stir-fry
+    quantity: 100
+    unit: g
+    item: tenderstem broccoli
+    note: halved
+    grams: 100
+    fdcId: 170379
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g frozen edamame, thawed
+    group: Stir-fry
+    quantity: 100
+    unit: g
+    item: frozen edamame
+    note: thawed
+    grams: 100
+    fdcId: 168410
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 red chili, deseeded and chopped
+    group: Stir-fry
+    quantity: 1
+    item: red chili
+    note: deseeded and chopped
+    grams: 15
+    fdcId: 84002901
+    matchConfidence: high
+    cooking: fried
+  - raw: 10 g basil leaves, fresh
+    group: Stir-fry
+    quantity: 10
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 591
+    energyKj: 2473
+    protein_g: 24.4
+    fat_g: 15.3
+    satFat_g: 2.2
+    carbs_g: 96.4
+    fiber_g: 18
+    sugar_g: 22.8
+    sodium_mg: 116
+    availableCarb_g: 78.4
+  glycemic:
+    gi: 48
+    gl: 37
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.39
+  balance:
+    score: 8
+    band: high
+    nrf: 68.1
+    nr: 70.8
+    lim: 2.8
+    penalties:
+      satFat: 1.9
+      freeSugar: 0.1
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat noodles"
+        pct: 49
+      - name: "crunchy peanut butter"
+        pct: 16
+      - name: "frozen edamame"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 169
+    manganese: 135
+    selenium: 108
+    copper: 87
+    vitK: 76
+    niacin: 52
+    folate: 51
+    vitB6: 41
+    magnesium: 41
+    phosphorus: 36
+    riboflavin: 34
+    zinc: 34
+    thiamin: 32
+    pantothenicAcid: 32
+    vitE: 28
+    iron: 28
+    potassium: 25
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 99
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. For the hoisin, cover the raisins with the boiling water in a tall jug and leave for a few minutes to plump.
+2. Add the garlic, vinegar, tomato paste, tamari and five-spice and blend with a stick blender until smooth, then stir in the peanut butter.
+3. Put the noodles in a heatproof bowl, cover with boiling water and leave for 5 minutes (or cook as the packet says), then drain.
+4. Heat the oil in a non-stick wok and stir-fry the ginger, pepper, onions, broccoli, edamame and chili for about 5 minutes, until softened but still with some bite.
+5. Add the noodles and the hoisin and toss over the heat until everything is coated, loosening with a splash of water if needed.
+6. Scatter over the basil and serve with extra tamari.

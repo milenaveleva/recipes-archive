@@ -24,10 +24,9 @@ ingredients:
     item: chickpea pasta
     note: dry
     grams: 125
-    fdcId: 173756
-    matchConfidence: medium
+    fdcId: 9000133
+    matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
     unit: tbsp
@@ -104,27 +103,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1895
+    energyKcal: 452
+    energyKj: 1891
     protein_g: 19.3
-    fat_g: 20.3
-    satFat_g: 3
-    carbs_g: 53.5
-    fiber_g: 11
-    sugar_g: 11.5
-    sodium_mg: 618
-    availableCarb_g: 42.5
+    fat_g: 20.4
+    satFat_g: 3.1
+    carbs_g: 52.8
+    fiber_g: 11.1
+    sugar_g: 9.2
+    sodium_mg: 612
+    availableCarb_g: 41.7
   glycemic:
-    gi: 35
-    gl: 15
+    gi: 38
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
-    grade: A
-    points: -4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -136,11 +135,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.3
-    nr: 61.6
+    nrf: 52.5
+    nr: 61.9
     lim: 9.4
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0.1
       sodium: 5.9
     coverage: 1
@@ -154,24 +153,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 136
     vitC: 99
-    copper: 86
-    thiamin: 62
-    folate: 55
-    vitK: 51
-    vitB6: 33
-    zinc: 30
+    manganese: 80
+    copper: 72
+    thiamin: 55
+    vitK: 49
+    folate: 35
     magnesium: 28
-    phosphorus: 26
+    vitB6: 26
     iron: 24
-    pantothenicAcid: 23
+    zinc: 23
+    phosphorus: 21
     vitE: 19
-    riboflavin: 16
-    potassium: 15
-    niacin: 14
+    pantothenicAcid: 18
+    potassium: 14
+    riboflavin: 13
     vitA: 12
-    choline: 12
+    niacin: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

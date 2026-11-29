@@ -102,8 +102,8 @@ ingredients:
     item: smoked paprika
     grams: 2.3
     milliliters: 4.92892
-    fdcId: 171329
-    matchConfidence: medium
+    fdcId: 9000108
+    matchConfidence: high
     cooking: boiled
   - raw: 1 tsp dried oregano
     quantity: 1
@@ -133,7 +133,6 @@ ingredients:
     fdcId: 9000122
     matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: sea salt, to taste
     item: sea salt
     note: to taste

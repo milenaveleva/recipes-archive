@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 20
-    fdcId: 172689
+    fdcId: 9000124
     matchConfidence: high
     cooking: baked
   - raw: 20 g grated parmesan cheese
@@ -102,24 +102,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1239
-    protein_g: 14.8
-    fat_g: 20.7
+    energyKcal: 301
+    energyKj: 1261
+    protein_g: 15
+    fat_g: 20.8
     satFat_g: 8.3
-    carbs_g: 14.5
-    fiber_g: 4.8
-    sugar_g: 6.6
-    sodium_mg: 413
-    availableCarb_g: 9.8
+    carbs_g: 15.5
+    fiber_g: 4.9
+    sugar_g: 6.7
+    sodium_mg: 421
+    availableCarb_g: 10.6
   glycemic:
-    gi: 23
-    gl: 2
+    gi: 26
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 30
+    measuredGiPct: 36
   nutriScore:
     grade: B
     points: 2
@@ -127,49 +127,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 29.7
-    nr: 50.1
-    lim: 20.3
+    nrf: 30.2
+    nr: 50.4
+    lim: 20.2
     penalties:
-      satFat: 14
-      freeSugar: 0.2
+      satFat: 13.8
+      freeSugar: 0.3
       sodium: 6.1
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
-        pct: 42
+        pct: 41
       - name: "olive oil"
-        pct: 27
-      - name: "grated parmesan cheese"
+        pct: 26
+      - name: "whole-wheat breadcrumbs"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 27
-    calcium: 25
-    manganese: 25
+    manganese: 27
+    calcium: 26
     vitB12: 24
-    selenium: 23
-    copper: 23
     phosphorus: 21
+    selenium: 21
+    copper: 20
     zinc: 18
     vitC: 17
+    vitE: 17
     riboflavin: 17
     vitA: 16
-    vitE: 15
-    vitB6: 11
+    vitB6: 12
+    thiamin: 11
+    niacin: 11
     magnesium: 11
     potassium: 11
-    niacin: 10
+    pantothenicAcid: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 41.7
-    ultraProcessedPct: 6.9
+    minimallyProcessedPct: 40.9
+    ultraProcessedPct: 8.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

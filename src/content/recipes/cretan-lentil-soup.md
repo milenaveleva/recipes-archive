@@ -1,0 +1,203 @@
+---
+title: Cretan Lentil Soup
+description: A big pot of lentils simmered with red onion, garlic, tomato, bay, oregano and thyme, finished with olives, orange and plenty of olive oil.
+image: ./images/cretan-lentil-soup.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1759610349/v3/user-recipes/31d2cde3f94833f945a01e2d779aeed4.jpg
+imageAlt: Cretan Lentil Soup
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1070194182e86fe7bf7865b259ab057bec6
+  kcalPerServing: 613
+servings: 10
+cuisine: Greek
+course: Soup
+ingredients:
+  - raw: 1000 g brown lentils, dry
+    quantity: 1000
+    unit: g
+    item: brown lentils
+    note: dry
+    grams: 1000
+    fdcId: 2644283
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 red onions, chopped
+    quantity: 2
+    item: red onions
+    note: chopped
+    grams: 300
+    fdcId: 790577
+    matchConfidence: high
+    cooking: boiled
+  - raw: 10 cloves garlic, sliced
+    quantity: 10
+    unit: cloves
+    item: garlic
+    note: sliced
+    grams: 30
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 bay leaves
+    quantity: 4
+    item: bay leaves
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 4 large tomatoes, grated
+    quantity: 4
+    unit: large
+    item: tomatoes
+    note: grated
+    grams: 800
+    fdcId: 170457
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp dried oregano
+    quantity: 2
+    unit: tsp
+    item: dried oregano
+    grams: 2
+    milliliters: 9.85784
+    fdcId: 171328
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp dried thyme
+    quantity: 2
+    unit: tsp
+    item: dried thyme
+    grams: 2
+    milliliters: 9.85784
+    fdcId: 170938
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g black olives, drained
+    quantity: 200
+    unit: g
+    item: black olives
+    note: drained
+    grams: 200
+    fdcId: 84006198
+    matchConfidence: high
+    cooking: boiled
+  - raw: 17 tbsp extra virgin olive oil
+    quantity: 17
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 229.5
+    milliliters: 251.3756
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 oranges, juiced
+    quantity: 2
+    item: oranges
+    note: juiced
+    grams: 170
+    fdcId: 169098
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g roasted tomatoes
+    quantity: 60
+    unit: g
+    item: roasted tomatoes
+    grams: 60
+    fdcId: 170457
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 638
+    energyKj: 2669
+    protein_g: 25.4
+    fat_g: 29.5
+    satFat_g: 3.9
+    carbs_g: 72.2
+    fiber_g: 13.3
+    sugar_g: 7.5
+    sodium_mg: 298
+    availableCarb_g: 58.9
+  glycemic:
+    gi: 19
+    gl: 11
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.1
+    nr: 40.7
+    lim: 5.6
+    penalties:
+      satFat: 3.1
+      freeSugar: 0.4
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "brown lentils"
+        pct: 55
+      - name: "extra virgin olive oil"
+        pct: 32
+      - name: "black olives"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 77
+    copper: 75
+    folate: 58
+    thiamin: 49
+    vitE: 39
+    iron: 38
+    zinc: 32
+    phosphorus: 29
+    vitC: 28
+    vitB6: 28
+    pantothenicAcid: 26
+    vitK: 24
+    magnesium: 23
+    potassium: 21
+    choline: 19
+    niacin: 15
+    riboflavin: 13
+  processing:
+    minimallyProcessedPct: 93.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Rinse the lentils, cover them with cold water in a large pot, bring to the boil for 5 minutes, then drain.
+2. Return the lentils to the pot with the onions, garlic, bay leaves, grated tomatoes, oregano and thyme, and cover with fresh water by about 5 cm.
+3. Bring to the boil, then simmer for 30–40 minutes, stirring now and then and adding water if it gets too thick, until the lentils are soft.
+4. Stir in the olives and the olive oil and simmer for 10 minutes more. Remove the bay leaves.
+5. Take off the heat, stir in the orange juice and season with salt and pepper. Serve topped with the roasted tomatoes.

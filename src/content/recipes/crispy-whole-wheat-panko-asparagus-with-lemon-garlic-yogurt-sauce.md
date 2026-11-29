@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: whole-wheat panko breadcrumbs
     grams: 50
-    fdcId: 172689
+    fdcId: 9000124
     matchConfidence: high
     cooking: baked
   - raw: 30 g finely grated parmesan cheese
@@ -126,24 +126,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1765
-    protein_g: 21.8
-    fat_g: 25.2
-    satFat_g: 7
-    carbs_g: 30.2
-    fiber_g: 7.2
-    sugar_g: 7.4
-    sodium_mg: 1062
-    availableCarb_g: 23
+    energyKcal: 442
+    energyKj: 1849
+    protein_g: 22.5
+    fat_g: 25.6
+    satFat_g: 7.1
+    carbs_g: 33.7
+    fiber_g: 7.6
+    sugar_g: 7.6
+    sodium_mg: 1095
+    availableCarb_g: 26.1
   glycemic:
-    gi: 40
-    gl: 9
+    gi: 44
+    gl: 11
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 55
   nutriScore:
     grade: B
     points: 1
@@ -151,55 +151,55 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 59.8
-    lim: 20
+    nrf: 40.5
+    nr: 60.1
+    lim: 19.5
     penalties:
-      satFat: 8.3
+      satFat: 8
       freeSugar: 0.7
-      sodium: 10.9
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "vegetable oil"
-        pct: 28
-      - name: "eggs"
-        pct: 18
+        pct: 27
       - name: "whole-wheat panko breadcrumbs"
-        pct: 18
+        pct: 22
+      - name: "eggs"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 213
-    selenium: 73
-    copper: 60
+    selenium: 67
+    manganese: 57
     riboflavin: 55
-    manganese: 48
+    copper: 51
     vitC: 40
-    folate: 39
+    folate: 40
+    vitE: 37
     phosphorus: 36
-    choline: 34
-    pantothenicAcid: 32
-    vitE: 31
-    zinc: 31
+    choline: 35
+    pantothenicAcid: 33
+    zinc: 32
+    thiamin: 30
+    niacin: 28
+    calcium: 28
     vitA: 27
+    vitB6: 27
     vitB12: 27
-    thiamin: 26
-    niacin: 26
-    vitB6: 26
-    calcium: 25
-    potassium: 20
-    iron: 19
-    magnesium: 19
+    potassium: 21
+    iron: 20
+    magnesium: 20
   processing:
-    minimallyProcessedPct: 66.3
-    ultraProcessedPct: 18.9
+    minimallyProcessedPct: 63.3
+    ultraProcessedPct: 22.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

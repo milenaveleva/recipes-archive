@@ -54,7 +54,6 @@ ingredients:
     fdcId: 9000122
     matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 1 liter vegetable broth
     group: Main ingredients
     quantity: 1

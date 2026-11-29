@@ -71,8 +71,8 @@ ingredients:
     item: pea shoots or fresh parsley leaves
     note: a little
     grams: 10
-    fdcId: 170416
-    matchConfidence: medium
+    fdcId: 81006019
+    matchConfidence: high
     cooking: raw
   - raw: 200 ml vegetable broth
     quantity: 200
@@ -144,15 +144,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 728
-    energyKj: 3048
+    energyKj: 3047
     protein_g: 20.6
     fat_g: 41.6
     satFat_g: 7.3
     carbs_g: 75.6
     fiber_g: 10.4
     sugar_g: 7.4
-    sodium_mg: 789
-    availableCarb_g: 65.2
+    sodium_mg: 788
+    availableCarb_g: 65.1
   glycemic:
     gi: 50
     gl: 33
@@ -175,9 +175,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.6
-    nr: 41.3
-    lim: 9.8
+    nrf: 31.2
+    nr: 41
+    lim: 9.7
     penalties:
       satFat: 5
       freeSugar: 0
@@ -193,24 +193,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 130
-    manganese: 128
+    manganese: 129
     selenium: 122
-    copper: 61
-    vitC: 60
-    vitE: 55
+    vitK: 101
+    copper: 60
+    vitC: 59
+    vitE: 56
     phosphorus: 34
     niacin: 33
     magnesium: 33
     zinc: 30
     vitB6: 29
     folate: 28
-    iron: 27
-    thiamin: 26
+    thiamin: 27
+    iron: 26
     riboflavin: 22
     pantothenicAcid: 22
     calcium: 20
-    vitA: 17
+    vitA: 16
     potassium: 11
   processing:
     minimallyProcessedPct: 82
@@ -220,6 +220,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
     - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

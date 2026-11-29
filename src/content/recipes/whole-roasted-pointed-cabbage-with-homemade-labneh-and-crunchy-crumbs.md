@@ -55,9 +55,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: whole-wheat panko breadcrumbs
-    grams: 7
+    grams: 6.8
     milliliters: 14.7868
-    fdcId: 172689
+    fdcId: 9000124
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp mixed seeds and nuts (cashews, hazelnuts, macadamia, etc.)
@@ -109,16 +109,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2480
+    energyKcal: 594
+    energyKj: 2485
     protein_g: 20.1
     fat_g: 46.7
     satFat_g: 8.2
-    carbs_g: 28.2
-    fiber_g: 8.8
-    sugar_g: 14.8
-    sodium_mg: 1327
-    availableCarb_g: 19.3
+    carbs_g: 28.4
+    fiber_g: 8.9
+    sugar_g: 14.9
+    sodium_mg: 1329
+    availableCarb_g: 19.5
   glycemic:
     gi: 15
     gl: 3
@@ -141,8 +141,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
-    nr: 48.8
+    nrf: 32.2
+    nr: 48.9
     lim: 16.7
     penalties:
       satFat: 6.9
@@ -169,18 +169,18 @@ nutrition:
     vitB12: 31
     vitB6: 27
     phosphorus: 26
-    selenium: 25
+    selenium: 24
     magnesium: 23
     pantothenicAcid: 22
     calcium: 19
     potassium: 19
     thiamin: 18
     zinc: 17
-    iron: 15
+    iron: 16
     choline: 10
   processing:
-    minimallyProcessedPct: 88.9
-    ultraProcessedPct: 8.7
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 8.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

@@ -117,32 +117,32 @@ ingredients:
     unit: g
     item: aged pecorino
     grams: 60
-    fdcId: 171249
+    fdcId: 9000139
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2494
-    protein_g: 18.7
-    fat_g: 30
-    satFat_g: 5.9
-    carbs_g: 70.8
+    energyKcal: 597
+    energyKj: 2498
+    protein_g: 17.4
+    fat_g: 30.8
+    satFat_g: 6.2
+    carbs_g: 70.3
     fiber_g: 11.6
-    sugar_g: 7.7
-    sodium_mg: 875
-    availableCarb_g: 59.2
+    sugar_g: 7.6
+    sodium_mg: 990
+    availableCarb_g: 58.7
   glycemic:
-    gi: 46
+    gi: 47
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -154,13 +154,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.4
-    nr: 36.8
-    lim: 11.4
+    nrf: 23.5
+    nr: 36
+    lim: 12.4
     penalties:
-      satFat: 5
+      satFat: 5.2
       freeSugar: 0.1
-      sodium: 6.4
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -173,25 +173,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 145
-    selenium: 119
+    selenium: 115
     vitK: 79
     copper: 62
-    phosphorus: 36
     niacin: 35
     magnesium: 32
-    zinc: 32
     vitE: 30
-    thiamin: 22
-    iron: 21
-    pantothenicAcid: 20
-    riboflavin: 19
-    calcium: 19
-    vitB6: 18
-    folate: 17
+    zinc: 29
+    phosphorus: 27
+    thiamin: 21
+    iron: 20
+    pantothenicAcid: 19
+    calcium: 18
+    vitB6: 17
     vitC: 16
+    folate: 16
+    riboflavin: 15
     potassium: 15
   processing:
-    minimallyProcessedPct: 90.3
+    minimallyProcessedPct: 90.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

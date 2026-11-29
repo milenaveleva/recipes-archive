@@ -56,8 +56,8 @@ ingredients:
     unit: g
     item: pecorino
     grams: 50
-    fdcId: 171249
-    matchConfidence: medium
+    fdcId: 9000139
+    matchConfidence: high
     cooking: raw
   - raw: 3 tbsp olive oil
     quantity: 3
@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2240
-    protein_g: 25.1
-    fat_g: 22.8
-    satFat_g: 8.2
-    carbs_g: 62.9
+    energyKcal: 536
+    energyKj: 2243
+    protein_g: 24.1
+    fat_g: 23.4
+    satFat_g: 8.5
+    carbs_g: 62.4
     fiber_g: 7.7
-    sugar_g: 3.2
-    sodium_mg: 648
-    availableCarb_g: 55.2
+    sugar_g: 3.1
+    sodium_mg: 744
+    availableCarb_g: 54.8
   glycemic:
     gi: 49
     gl: 27
@@ -129,10 +129,10 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -144,13 +144,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 36.7
-    lim: 13.1
+    nrf: 21.9
+    nr: 36
+    lim: 14.1
     penalties:
-      satFat: 7.7
+      satFat: 7.9
       freeSugar: 0.1
-      sodium: 5.3
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -162,26 +162,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 128
+    selenium: 125
     manganese: 109
     copper: 45
-    phosphorus: 42
-    calcium: 38
-    zinc: 33
+    calcium: 36
+    phosphorus: 34
+    zinc: 30
     niacin: 29
     magnesium: 27
-    riboflavin: 22
     vitK: 20
     thiamin: 20
-    vitB12: 20
-    pantothenicAcid: 18
-    vitB6: 17
-    iron: 16
+    riboflavin: 18
+    pantothenicAcid: 17
+    vitB6: 16
+    vitB12: 15
+    iron: 15
     vitE: 13
     folate: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 71.6
+    minimallyProcessedPct: 71.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -1,0 +1,189 @@
+---
+title: Creamy Pumpkin Seed Herb Dressing
+description: "A thick, herby dressing made without oil: soaked pumpkin seeds and tahini blended with parsley, chives, tarragon, capers, lemon and miso."
+image: ./images/creamy-pumpkin-seed-herb-dressing.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1784807796/v3/user-recipes/8503409ed871d0c1e4d1204760a8a357.jpg
+imageAlt: Creamy Pumpkin Seed Herb Dressing
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107019f8ed6e6f1710c8892f6d7374e0c77
+  kcalPerServing: 227
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Sauce
+ingredients:
+  - raw: 120 g tahini
+    quantity: 120
+    unit: g
+    item: tahini
+    grams: 120
+    fdcId: 170189
+    matchConfidence: medium
+    cooking: raw
+  - raw: 65 g pumpkin seeds, raw
+    quantity: 65
+    unit: g
+    item: pumpkin seeds
+    note: raw
+    grams: 65
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+  - raw: 2½ tbsp capers, rinsed
+    quantity: 2.5
+    unit: tbsp
+    item: capers
+    note: rinsed
+    grams: 21.5
+    milliliters: 36.967
+    fdcId: 172238
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g parsley, fresh, roughly chopped
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh, roughly chopped
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g chives, fresh, roughly chopped
+    quantity: 10
+    unit: g
+    item: chives
+    note: fresh, roughly chopped
+    grams: 10
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 8 g tarragon leaves, fresh
+    quantity: 8
+    unit: g
+    item: tarragon leaves
+    note: fresh
+    grams: 8
+    fdcId: 82011092
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp white miso
+    quantity: 2
+    unit: tsp
+    item: white miso
+    grams: 12
+    milliliters: 9.85784
+    fdcId: 81017044
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 283
+    energyKj: 1182
+    protein_g: 10.8
+    fat_g: 24.3
+    satFat_g: 3.7
+    carbs_g: 10.8
+    fiber_g: 4.5
+    sugar_g: 0.9
+    sodium_mg: 238
+    availableCarb_g: 6.4
+  glycemic:
+    gi: 20
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.05
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39
+    nr: 49.4
+    lim: 10.4
+    penalties:
+      satFat: 6.6
+      freeSugar: 0.1
+      sodium: 3.7
+    coverage: 1
+    energySources:
+      - name: "tahini"
+        pct: 63
+      - name: "pumpkin seeds"
+        pct: 32
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 82
+    vitK: 58
+    manganese: 53
+    thiamin: 35
+    phosphorus: 34
+    magnesium: 33
+    iron: 29
+    zinc: 25
+    selenium: 22
+    niacin: 16
+    riboflavin: 14
+    folate: 13
+    calcium: 13
+    vitC: 12
+  processing:
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
+    - ANSES Ciqual French food composition table 2020
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Cover the pumpkin seeds with hot water and leave them to soak for at least 15 minutes, then drain.
+2. Put the seeds in a blender with the tahini, capers, parsley, chives, tarragon, lemon juice, garlic and miso.
+3. Add about 120 ml cold water and blend until smooth and creamy, adding more water a spoonful at a time until it pours.
+4. Taste, add more lemon juice if you like, and keep in a sealed jar in the fridge for up to 5 days.
+
+## Tips
+
+- Any soft fresh herbs can stand in for the parsley, chives and tarragon; 2 tbsp nutritional yeast can replace the miso.

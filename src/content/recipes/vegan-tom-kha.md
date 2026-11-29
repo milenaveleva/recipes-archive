@@ -1,0 +1,282 @@
+---
+title: Vegan Tom Kha
+description: A Thai coconut soup scented with lemongrass, ginger and kaffir lime leaves, filled with tofu, mushrooms, broccoli, peppers, parsley root and peas and finished with lime and coriander.
+image: ./images/vegan-tom-kha.jpg
+imageUrl: https://art.whisk.com/image/upload/f_webp,h_600,w_800,c_fill/v1708200463/v3/user-recipes/761447a4360f80d2c539645134c63555.png
+imageAlt: Vegan Tom Kha
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107018db8aa764c7bf3af7212d282837172
+  kcalPerServing: 438
+servings: 6
+prepTime: PT30M
+cookTime: PT30M
+totalTime: PT1H
+cuisine: Thai
+course: Soup
+ingredients:
+  - raw: 400 ml reduced-fat coconut milk
+    quantity: 400
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 405.8
+    milliliters: 400
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 600 ml vegetable broth
+    quantity: 600
+    unit: ml
+    item: vegetable broth
+    grams: 560.5
+    milliliters: 600
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 40 g lemongrass stalks, bruised
+    quantity: 40
+    unit: g
+    item: lemongrass stalks
+    note: bruised
+    grams: 40
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 red onions, sliced
+    quantity: 2
+    item: red onions
+    note: sliced
+    grams: 220
+    fdcId: 790577
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 parsley roots, peeled and sliced
+    quantity: 4
+    item: parsley roots
+    note: peeled and sliced
+    grams: 200
+    fdcId: 84006328
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 2 red chilies, halved
+    quantity: 2
+    item: red chilies
+    note: halved
+    grams: 30
+    fdcId: 84002901
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 18 g grated fresh ginger
+    quantity: 18
+    unit: g
+    item: grated fresh ginger
+    grams: 18
+    fdcId: 169231
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp vegan fish sauce
+    quantity: 3
+    unit: tbsp
+    item: vegan fish sauce
+    grams: 54
+    milliliters: 44.3604
+    fdcId: 9000137
+    matchConfidence: high
+    cooking: boiled
+  - raw: 6 kaffir lime leaves
+    quantity: 6
+    item: kaffir lime leaves
+    grams: 2
+    fdcId: 168155
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 100 g shiitake mushrooms, sliced
+    quantity: 100
+    unit: g
+    item: shiitake mushrooms
+    note: sliced
+    grams: 100
+    fdcId: 169242
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g cherry tomatoes, halved
+    quantity: 100
+    unit: g
+    item: cherry tomatoes
+    note: halved
+    grams: 100
+    fdcId: 83130519
+    matchConfidence: high
+    cooking: boiled
+  - raw: 50 g green peas
+    quantity: 50
+    unit: g
+    item: green peas
+    grams: 50
+    fdcId: 170419
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 red bell peppers, thinly sliced
+    quantity: 2
+    item: red bell peppers
+    note: thinly sliced
+    grams: 240
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g broccoli florets
+    quantity: 100
+    unit: g
+    item: broccoli florets
+    grams: 100
+    fdcId: 170379
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 red chili, thinly sliced
+    quantity: 1
+    item: red chili
+    note: thinly sliced
+    grams: 15
+    fdcId: 84002901
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 limes, halved, to serve
+    quantity: 2
+    item: limes
+    note: halved, to serve
+    grams: 60
+    fdcId: 168155
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g coriander, fresh, chopped
+    quantity: 10
+    unit: g
+    item: coriander
+    note: fresh, chopped
+    grams: 10
+    fdcId: 169997
+    matchConfidence: high
+    cooking: raw
+  - raw: 480 g marinated tofu, cubed
+    quantity: 480
+    unit: g
+    item: marinated tofu
+    note: cubed
+    grams: 480
+    fdcId: 172448
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 207
+    energyKj: 866
+    protein_g: 11.4
+    fat_g: 9.7
+    satFat_g: 6
+    carbs_g: 22.9
+    fiber_g: 5.5
+    sugar_g: 10.8
+    sodium_mg: 1101
+    availableCarb_g: 17
+  glycemic:
+    gi: 33
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 30
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 7
+    band: high
+    nrf: 63.4
+    nr: 102.3
+    lim: 38.8
+    penalties:
+      satFat: 14.5
+      freeSugar: 1.2
+      sodium: 23.1
+    coverage: 1
+    energySources:
+      - name: "marinated tofu"
+        pct: 30
+      - name: "reduced-fat coconut milk"
+        pct: 26
+      - name: "parsley roots"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 84
+    manganese: 43
+    copper: 41
+    vitK: 23
+    vitB6: 20
+    magnesium: 19
+    iron: 18
+    riboflavin: 17
+    phosphorus: 17
+    selenium: 17
+    calcium: 16
+    potassium: 15
+    thiamin: 14
+    niacin: 14
+    pantothenicAcid: 14
+    folate: 13
+    zinc: 13
+    vitA: 10
+  processing:
+    minimallyProcessedPct: 38.6
+    ultraProcessedPct: 3.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Put the coconut milk, broth, honey, lemongrass, ginger, kaffir lime leaves and halved chilies in a large pot and simmer gently over low heat for at least 15 minutes.
+2. Lift out the lemongrass, lime leaves and chilies, pressing them against the side of the pot to keep their flavour in the soup.
+3. Add the onion, parsley root, peppers, broccoli, mushrooms, peas and tofu and simmer for about 10 minutes, until the vegetables are just tender.
+4. Stir in the vegan fish sauce and the cherry tomatoes, warm through, then taste and balance the sweet, sour and salty notes with a squeeze of lime.
+5. Serve hot, scattered with coriander and sliced chili, with lime halves on the side. The flavours deepen if the soup is kept until the next day.
+
+## Tips
+
+- Without vegan fish sauce, mix a little seaweed powder into tamari.

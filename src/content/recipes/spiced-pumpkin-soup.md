@@ -1,0 +1,219 @@
+---
+title: Spiced Pumpkin Soup
+description: Pumpkin simmered with onion, garlic, ginger and warm spices, then blended with light coconut milk and topped with pumpkin seeds.
+image: ./images/spiced-pumpkin-soup.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1616285360/recipe/18909d1017cadda425fc5238c3f80db6.jpg
+imageAlt: Spiced Pumpkin Soup
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1070148aede7cc84071aae3c254c3229d9d
+  kcalPerServing: 98
+servings: 4
+prepTime: PT10M
+cookTime: PT35M
+totalTime: PT45M
+cuisine: American
+course: Soup
+ingredients:
+  - raw: 900 g pumpkin, peeled, seeded and chopped
+    quantity: 900
+    unit: g
+    item: pumpkin
+    note: peeled, seeded and chopped
+    grams: 900
+    fdcId: 168448
+    matchConfidence: high
+    cooking: boiled
+  - raw: 160 g onion, chopped
+    quantity: 160
+    unit: g
+    item: onion
+    note: chopped
+    grams: 160
+    fdcId: 170000
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 cloves garlic, minced
+    quantity: 4
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 6 g fresh ginger, chopped
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: chopped
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp ground cumin
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground coriander
+    quantity: 1
+    unit: tsp
+    item: ground coriander
+    grams: 1.7
+    milliliters: 4.92892
+    fdcId: 170922
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp paprika
+    quantity: 1
+    unit: tsp
+    item: paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried oregano
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ tsp red pepper flakes (optional)
+    quantity: 0.25
+    unit: tsp
+    item: red pepper flakes
+    note: optional
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 480 ml vegetable broth
+    quantity: 480
+    unit: ml
+    item: vegetable broth
+    grams: 448.4
+    milliliters: 480
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 240 ml reduced-fat coconut milk
+    quantity: 240
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 243.5
+    milliliters: 240
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp pumpkin seeds (optional)
+    quantity: 2
+    unit: tbsp
+    item: pumpkin seeds
+    note: optional
+    grams: 14.8
+    milliliters: 29.5736
+    fdcId: 170557
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 161
+    energyKj: 673
+    protein_g: 5
+    fat_g: 7.7
+    satFat_g: 5.1
+    carbs_g: 22.9
+    fiber_g: 2.7
+    sugar_g: 9.3
+    sodium_mg: 341
+    availableCarb_g: 20.2
+  glycemic:
+    gi: 48
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 68
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.45
+  balance:
+    score: 9
+    band: excellent
+    nrf: 112.5
+    nr: 137.8
+    lim: 25.3
+    penalties:
+      satFat: 15.9
+      freeSugar: 0.1
+      sodium: 9.2
+    coverage: 1
+    energySources:
+      - name: "pumpkin"
+        pct: 36
+      - name: "reduced-fat coconut milk"
+        pct: 30
+      - name: "pumpkin seeds"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 99
+    copper: 48
+    manganese: 34
+    vitC: 22
+    riboflavin: 22
+    iron: 20
+    potassium: 19
+    vitE: 18
+    magnesium: 16
+    vitB6: 15
+    phosphorus: 14
+    thiamin: 13
+    pantothenicAcid: 13
+    niacin: 12
+    zinc: 12
+  processing:
+    minimallyProcessedPct: 66.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Put the pumpkin, onion, garlic, ginger, cumin, coriander, paprika, oregano, red pepper flakes and broth in a large pot over medium-high heat.
+2. Bring to a simmer and cook uncovered for 20–30 minutes, until the pumpkin is completely tender.
+3. Add the coconut milk and blend until smooth, in a blender or with a stick blender.
+4. Return to the pot and warm through. Serve in bowls topped with pumpkin seeds.

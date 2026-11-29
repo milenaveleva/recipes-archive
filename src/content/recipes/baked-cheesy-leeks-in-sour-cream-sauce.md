@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 30
-    fdcId: 172689
+    fdcId: 9000124
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sweet paprika
@@ -130,16 +130,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1461
-    protein_g: 16
-    fat_g: 18.2
+    energyKcal: 355
+    energyKj: 1486
+    protein_g: 16.2
+    fat_g: 18.3
     satFat_g: 8.1
-    carbs_g: 33
-    fiber_g: 4.6
-    sugar_g: 7.1
-    sodium_mg: 1256
-    availableCarb_g: 28.3
+    carbs_g: 34
+    fiber_g: 4.7
+    sugar_g: 7.2
+    sodium_mg: 1266
+    availableCarb_g: 29.3
   glycemic:
     gi: 63
     gl: 18
@@ -147,7 +147,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 25
   nutriScore:
     grade: C
     points: 5
@@ -162,13 +162,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 57.5
-    lim: 27.5
+    nrf: 30.5
+    nr: 57.7
+    lim: 27.2
     penalties:
-      satFat: 11.6
+      satFat: 11.4
       freeSugar: 0.3
-      sodium: 15.6
+      sodium: 15.5
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -180,27 +180,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 100
-    manganese: 57
-    copper: 38
-    calcium: 30
+    vitK: 101
+    manganese: 60
+    copper: 35
+    calcium: 31
     vitA: 27
     vitB6: 26
     phosphorus: 26
     folate: 25
+    iron: 25
     vitC: 24
-    iron: 24
-    selenium: 24
+    selenium: 22
     zinc: 20
+    vitE: 19
     riboflavin: 19
     magnesium: 19
-    vitE: 18
-    thiamin: 14
+    thiamin: 15
     vitB12: 13
     potassium: 11
+    niacin: 10
   processing:
-    minimallyProcessedPct: 47.7
-    ultraProcessedPct: 13
+    minimallyProcessedPct: 46.9
+    ultraProcessedPct: 14.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

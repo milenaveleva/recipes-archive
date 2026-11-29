@@ -107,7 +107,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 50
-    fdcId: 172688
+    fdcId: 9000124
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan
@@ -131,24 +131,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2254
-    protein_g: 21.3
-    fat_g: 20
+    energyKcal: 556
+    energyKj: 2324
+    protein_g: 22.1
+    fat_g: 20.3
     satFat_g: 4.1
-    carbs_g: 75.8
-    fiber_g: 11.5
-    sugar_g: 6.6
-    sodium_mg: 284
-    availableCarb_g: 64.3
+    carbs_g: 78.7
+    fiber_g: 11.9
+    sugar_g: 6.9
+    sodium_mg: 315
+    availableCarb_g: 66.7
   glycemic:
-    gi: 48
-    gl: 31
+    gi: 49
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -163,17 +163,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 46.8
-    lim: 6.3
+    nrf: 40.3
+    nr: 46.7
+    lim: 6.5
     penalties:
-      satFat: 3.8
-      freeSugar: 0.2
-      sodium: 2.3
+      satFat: 3.7
+      freeSugar: 0.3
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 15
       - name: "pine nuts"
@@ -181,28 +181,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 161
-    selenium: 126
-    copper: 61
+    manganese: 167
+    selenium: 129
+    copper: 63
     vitC: 60
     vitK: 56
-    niacin: 38
-    phosphorus: 35
-    zinc: 35
-    magnesium: 33
-    thiamin: 32
-    vitB6: 30
+    niacin: 40
+    phosphorus: 37
+    zinc: 36
+    magnesium: 35
+    thiamin: 34
+    vitB6: 31
     pantothenicAcid: 29
-    folate: 26
-    riboflavin: 23
-    iron: 21
-    vitE: 19
-    calcium: 18
+    folate: 27
+    riboflavin: 24
+    iron: 22
+    vitE: 20
+    calcium: 19
+    choline: 13
     potassium: 13
-    choline: 12
   processing:
-    minimallyProcessedPct: 85.1
-    ultraProcessedPct: 5.8
+    minimallyProcessedPct: 82.5
+    ultraProcessedPct: 8.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

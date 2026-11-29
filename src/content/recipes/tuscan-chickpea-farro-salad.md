@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: aged pecorino cheese
     grams: 60
-    fdcId: 171249
+    fdcId: 9000139
     matchConfidence: high
     cooking: raw
   - raw: 30 g pine nuts
@@ -113,16 +113,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 709
-    energyKj: 2966
-    protein_g: 27.2
-    fat_g: 28.3
-    satFat_g: 5.6
-    carbs_g: 96.8
+    energyKcal: 710
+    energyKj: 2970
+    protein_g: 25.9
+    fat_g: 29.1
+    satFat_g: 5.9
+    carbs_g: 96.3
     fiber_g: 13.8
-    sugar_g: 19.7
-    sodium_mg: 296
-    availableCarb_g: 83
+    sugar_g: 19.6
+    sodium_mg: 412
+    availableCarb_g: 82.4
   glycemic:
     gi: 57
     gl: 47
@@ -130,10 +130,10 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 41.9
-    lim: 5.8
+    nrf: 34.5
+    nr: 41.2
+    lim: 6.7
     penalties:
-      satFat: 3.9
+      satFat: 4.1
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "farro"
@@ -165,25 +165,25 @@ nutrition:
   micronutrients:
     manganese: 205
     copper: 111
-    zinc: 50
-    phosphorus: 49
     niacin: 48
     magnesium: 48
     vitK: 47
+    zinc: 47
     thiamin: 43
+    phosphorus: 40
     folate: 39
-    iron: 39
-    pantothenicAcid: 34
+    iron: 38
+    pantothenicAcid: 32
     potassium: 32
-    riboflavin: 27
     vitE: 26
-    vitB6: 26
-    selenium: 24
+    vitB6: 25
+    riboflavin: 23
     vitC: 22
-    calcium: 21
+    selenium: 20
+    calcium: 19
     choline: 13
   processing:
-    minimallyProcessedPct: 91.8
+    minimallyProcessedPct: 91.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -59,10 +59,9 @@ ingredients:
     unit: g
     item: aged Pecorino
     grams: 50
-    fdcId: 171249
+    fdcId: 9000139
     matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and serving
     quantity: 2
@@ -104,16 +103,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 643
-    energyKj: 2689
-    protein_g: 28.1
-    fat_g: 23.4
-    satFat_g: 6.6
-    carbs_g: 86.1
+    energyKcal: 644
+    energyKj: 2695
+    protein_g: 26
+    fat_g: 24.7
+    satFat_g: 7.1
+    carbs_g: 85.2
     fiber_g: 16.7
-    sugar_g: 12.5
-    sodium_mg: 448
-    availableCarb_g: 69.3
+    sugar_g: 12.3
+    sodium_mg: 641
+    availableCarb_g: 68.4
   glycemic:
     gi: 48
     gl: 33
@@ -121,7 +120,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: -1
@@ -136,13 +135,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39
-    nr: 47.1
-    lim: 8.2
+    nrf: 36.1
+    nr: 45.9
+    lim: 9.8
     penalties:
-      satFat: 5.2
+      satFat: 5.5
       freeSugar: 0
-      sodium: 3
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -155,27 +154,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 136
-    selenium: 125
-    copper: 75
+    selenium: 119
+    copper: 74
     vitC: 57
-    vitK: 54
-    thiamin: 49
+    vitK: 53
+    thiamin: 48
     niacin: 47
-    phosphorus: 47
-    zinc: 45
+    zinc: 39
     magnesium: 36
-    vitB6: 33
-    riboflavin: 32
+    phosphorus: 32
+    vitB6: 31
     folate: 29
-    iron: 28
-    calcium: 27
+    iron: 27
+    riboflavin: 25
+    calcium: 25
     vitE: 18
-    pantothenicAcid: 18
-    vitB12: 12
+    pantothenicAcid: 16
     potassium: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 84.9
+    minimallyProcessedPct: 84.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

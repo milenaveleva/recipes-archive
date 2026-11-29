@@ -64,10 +64,10 @@ ingredients:
     item: wild garlic
     note: ramsons
     grams: 100
-    fdcId: 169994
+    fdcId: 169230
+    proxyOk: true
     matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: 100 g grated light cheese
     quantity: 100
     unit: g
@@ -87,24 +87,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 924
-    protein_g: 14.3
+    energyKcal: 231
+    energyKj: 966
+    protein_g: 14.6
     fat_g: 3.9
-    satFat_g: 1.6
-    carbs_g: 31.9
+    satFat_g: 1.5
+    carbs_g: 34.3
     fiber_g: 4.6
-    sugar_g: 1.8
-    sodium_mg: 484
-    availableCarb_g: 27.3
+    sugar_g: 1.7
+    sodium_mg: 485
+    availableCarb_g: 29.7
   glycemic:
-    gi: 65
-    gl: 18
+    gi: 67
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 1
@@ -112,44 +112,46 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
+    aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.2
-    nr: 45.3
-    lim: 13
+    score: 4
+    band: low
+    nrf: 29.3
+    nr: 41.8
+    lim: 12.5
     penalties:
-      satFat: 3.5
+      satFat: 3.4
       freeSugar: 0
-      sodium: 9.5
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 70
+        pct: 67
       - name: "grated light cheese"
         pct: 11
-      - name: "plain cottage cheese"
-        pct: 7
+      - name: "plain skyr"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 66
-    selenium: 34
-    copper: 24
+    manganese: 71
+    selenium: 36
+    copper: 26
     phosphorus: 22
-    zinc: 18
+    zinc: 19
     riboflavin: 17
-    vitK: 16
+    thiamin: 16
     magnesium: 16
-    thiamin: 15
     niacin: 14
+    vitB6: 14
     vitB12: 14
     iron: 11
+    calcium: 10
   processing:
-    minimallyProcessedPct: 82.1
+    minimallyProcessedPct: 82.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -160,6 +162,7 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
 createdAt: "2026-11-14"

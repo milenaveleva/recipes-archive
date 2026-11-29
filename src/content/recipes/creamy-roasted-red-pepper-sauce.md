@@ -1,0 +1,180 @@
+---
+title: Creamy Roasted Red Pepper Sauce
+description: A quick blended sauce of jarred roasted red peppers and raw cashews, sharpened with lemon and cider vinegar and seasoned with smoked paprika and oregano.
+image: ./images/creamy-roasted-red-pepper-sauce.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1775414737/v3/user-recipes/10db95415a55269ffcc3322582b97e09.jpg
+imageAlt: Creamy Roasted Red Pepper Sauce
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107019d5ef7e6c679499d402146bf151e2c
+  kcalPerServing: 184
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Mediterranean
+course: Sauce
+ingredients:
+  - raw: 35 g raw cashews
+    quantity: 35
+    unit: g
+    item: raw cashews
+    grams: 35
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 75 g roasted red peppers, from a jar
+    quantity: 75
+    unit: g
+    item: roasted red peppers
+    note: from a jar
+    grams: 75
+    fdcId: 82020275
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 1 red chili (optional)
+    quantity: 1
+    item: red chili
+    note: optional
+    grams: 15
+    fdcId: 84002901
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp apple cider vinegar
+    quantity: 1
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 173469
+    matchConfidence: high
+    cooking: raw
+  - raw: 1½ tsp honey
+    quantity: 1.5
+    unit: tsp
+    item: honey
+    grams: 10.6
+    milliliters: 7.39338
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp smoked paprika
+    quantity: 0.5
+    unit: tsp
+    item: smoked paprika
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 9000108
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp dried oregano
+    quantity: 0.5
+    unit: tsp
+    item: dried oregano
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 138
+    energyKj: 579
+    protein_g: 4
+    fat_g: 8.1
+    satFat_g: 1.4
+    carbs_g: 14.9
+    fiber_g: 2.2
+    sugar_g: 7.4
+    sodium_mg: 169
+    availableCarb_g: 12.8
+  glycemic:
+    gi: 38
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 72
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 8
+    band: high
+    nrf: 75.4
+    nr: 92.4
+    lim: 17
+    penalties:
+      satFat: 5.1
+      freeSugar: 6.6
+      sodium: 5.3
+    coverage: 1
+    energySources:
+      - name: "raw cashews"
+        pct: 70
+      - name: "honey"
+        pct: 12
+      - name: "roasted red peppers"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 66
+    copper: 50
+    manganese: 19
+    magnesium: 14
+    vitB6: 13
+    zinc: 11
+    iron: 10
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - FSANZ Australian Food Composition Database Release 3
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. For the smoothest sauce, soak the cashews in hot water for 10 minutes, then drain.
+2. Put the cashews, garlic, roasted peppers, chili, lemon juice, vinegar, honey, smoked paprika and oregano in a blender.
+3. Blend until silky, adding a splash of water if needed to loosen. Taste and add more lemon juice if you like it sharper.
+4. Keep in a covered jar in the fridge for up to 5 days.

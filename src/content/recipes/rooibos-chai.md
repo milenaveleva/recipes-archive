@@ -1,0 +1,165 @@
+---
+title: Rooibos Chai
+description: Caffeine-free rooibos tea topped up with coconut milk shaken with nutmeg, ginger, cinnamon, cardamom and black pepper.
+image: ./images/rooibos-chai.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1636146104/recipe/61f06019660abac71c3ad878e4638b45.jpg
+imageAlt: Rooibos Chai
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107ca6778febe8c43cc93f54234b6534e87
+  kcalPerServing: 172
+servings: 10
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Indian
+course: Drink
+ingredients:
+  - raw: 1.6 l rooibos tea, brewed from 8 tea bags
+    quantity: 1.6
+    unit: l
+    item: rooibos tea
+    note: brewed from 8 tea bags
+    grams: 1601.4
+    milliliters: 1600
+    fdcId: 174156
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: water for brewing
+    item: water for brewing
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 800 ml reduced-fat coconut milk
+    quantity: 800
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 811.5
+    milliliters: 800
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp ground nutmeg
+    quantity: 1
+    unit: tsp
+    item: ground nutmeg
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp ground ginger
+    quantity: 1
+    unit: tbsp
+    item: ground ginger
+    grams: 5.2
+    milliliters: 14.7868
+    fdcId: 170926
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp ground cardamom
+    quantity: 1
+    unit: tsp
+    item: ground cardamom
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp ground black pepper
+    quantity: 0.5
+    unit: tsp
+    item: ground black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 70
+    energyKj: 293
+    protein_g: 0.8
+    fat_g: 7
+    satFat_g: 6.2
+    carbs_g: 2.1
+    fiber_g: 0.3
+    sugar_g: 0.8
+    sodium_mg: 6
+    availableCarb_g: 1.8
+  glycemic:
+    gi: 26
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 1
+    band: poor
+    nrf: -17.2
+    nr: 27.6
+    lim: 44.7
+    penalties:
+      satFat: 44.3
+      freeSugar: 0
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "reduced-fat coconut milk"
+        pct: 91
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 26
+    copper: 12
+  processing:
+    minimallyProcessedPct: 8.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Bring about 1.6 litres of water to the boil in a pot, add the tea bags and leave them to steep for at least 10 minutes; longer gives a stronger tea. Remove the bags.
+2. Shake the coconut milk with all the spices in a lidded jar, or blend it with a stick blender, until smooth.
+3. Fill each cup half to two-thirds with the hot tea, top up with the spiced coconut milk and stir.
+
+## Tips
+
+- Almond milk makes a lighter version.

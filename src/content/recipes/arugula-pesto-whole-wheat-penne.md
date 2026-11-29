@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: aged pecorino
     grams: 30
-    fdcId: 171249
+    fdcId: 9000139
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -101,16 +101,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2595
-    protein_g: 21.3
-    fat_g: 34.5
-    satFat_g: 7.1
-    carbs_g: 63.9
+    energyKcal: 621
+    energyKj: 2597
+    protein_g: 20.6
+    fat_g: 34.9
+    satFat_g: 7.3
+    carbs_g: 63.7
     fiber_g: 9
-    sugar_g: 3.8
-    sodium_mg: 818
-    availableCarb_g: 54.9
+    sugar_g: 3.7
+    sodium_mg: 876
+    availableCarb_g: 54.7
   glycemic:
     gi: 48
     gl: 26
@@ -118,7 +118,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 5
@@ -126,20 +126,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 3
-    band: low
-    nrf: 21
-    nr: 32.5
-    lim: 11.6
+    score: 2
+    band: poor
+    nrf: 20.1
+    nr: 32.2
+    lim: 12.1
     penalties:
-      satFat: 5.8
+      satFat: 5.9
       freeSugar: 0.1
-      sodium: 5.7
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -152,25 +152,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 131
-    selenium: 122
-    copper: 68
+    selenium: 120
+    copper: 67
     vitK: 45
-    phosphorus: 35
     magnesium: 32
-    zinc: 32
+    phosphorus: 31
+    zinc: 31
     niacin: 30
-    calcium: 26
+    calcium: 25
     thiamin: 23
     vitE: 22
     folate: 22
-    riboflavin: 20
-    pantothenicAcid: 20
+    pantothenicAcid: 19
     iron: 19
+    riboflavin: 18
     vitB6: 18
     vitC: 12
-    vitB12: 11
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

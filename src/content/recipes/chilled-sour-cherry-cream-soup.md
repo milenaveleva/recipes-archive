@@ -30,8 +30,8 @@ ingredients:
     quantity: 1
     item: tub coconut yogurt
     grams: 150
-    fdcId: 170173
-    matchConfidence: medium
+    fdcId: 9000125
+    matchConfidence: high
     cooking: raw
   - raw: 1 carton plant-based whipping cream
     quantity: 1
@@ -67,68 +67,64 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1117
-    protein_g: 4.4
-    fat_g: 16.9
-    satFat_g: 8.1
-    carbs_g: 28.4
+    energyKcal: 220
+    energyKj: 919
+    protein_g: 3.9
+    fat_g: 10.9
+    satFat_g: 3
+    carbs_g: 29.3
     fiber_g: 3.2
-    sugar_g: 21.6
-    sodium_mg: 21
-    availableCarb_g: 25.2
+    sugar_g: 21
+    sodium_mg: 24
+    availableCarb_g: 26.1
   glycemic:
-    gi: 53
-    gl: 13
+    gi: 52
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 36
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 23.2
-    nr: 38.8
-    lim: 15.6
+    score: 5
+    band: moderate
+    nrf: 35.1
+    nr: 42.5
+    lim: 7.4
     penalties:
-      satFat: 15.3
+      satFat: 6.9
       freeSugar: 0
-      sodium: 0.3
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
-        pct: 29
-      - name: "tub coconut yogurt"
-        pct: 28
+        pct: 35
       - name: "sour cherries"
-        pct: 23
+        pct: 28
+      - name: "dates"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 38
-    manganese: 26
+    copper: 29
     vitE: 19
     vitC: 14
+    manganese: 13
     vitA: 12
-    iron: 12
-    magnesium: 12
-    vitB6: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 43.5
-    ultraProcessedPct: 28.8
-    band: moderately-processed
+    minimallyProcessedPct: 52.9
+    ultraProcessedPct: 47.1
+    band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:

@@ -1,0 +1,208 @@
+---
+title: Artichoke & Red Pepper Shakshuka
+description: Eggs set in a cumin and paprika tomato sauce with onion, garlic, red pepper and artichoke hearts, finished with parsley.
+image: ./images/artichoke-red-pepper-shakshuka.jpg
+imageUrl: https://art.whisk.com/image/upload/f_webp,h_600,w_800,c_fill/v1787175722/recipe/7ab46fd000685ef5131916f2a2ef8710.webp
+imageAlt: Artichoke & Red Pepper Shakshuka
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/10701a01c00f2b37228b40bc53dcdec1695
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: Middle Eastern
+course: Main Course
+ingredients:
+  - raw: 4 tbsp extra virgin olive oil
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 white onion, cut into large slices
+    quantity: 1
+    item: white onion
+    note: cut into large slices
+    grams: 150
+    fdcId: 1104962
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic, crushed and chopped
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: crushed and chopped
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 red bell pepper, cut into thin strips
+    quantity: 1
+    item: red bell pepper
+    note: cut into thin strips
+    grams: 150
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: fried
+  - raw: 5 canned artichoke hearts, cut into pieces
+    quantity: 5
+    item: canned artichoke hearts
+    note: cut into pieces
+    grams: 150
+    fdcId: 82020155
+    matchConfidence: high
+    cooking: boiled
+  - raw: 800 g canned chopped tomatoes
+    quantity: 800
+    unit: g
+    item: canned chopped tomatoes
+    grams: 800
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp ground cumin
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground nutmeg
+    quantity: 1
+    unit: tsp
+    item: ground nutmeg
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground paprika
+    quantity: 1
+    unit: tsp
+    item: ground paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 eggs
+    quantity: 4
+    item: eggs
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 15 g parsley, fresh, chopped
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh, chopped
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 299
+    energyKj: 1252
+    protein_g: 11.4
+    fat_g: 19.4
+    satFat_g: 3.7
+    carbs_g: 24.2
+    fiber_g: 6.4
+    sugar_g: 13.3
+    sodium_mg: 564
+    availableCarb_g: 17.4
+  glycemic:
+    gi: 23
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.3
+  balance:
+    score: 8
+    band: high
+    nrf: 73.2
+    nr: 87.7
+    lim: 14.4
+    penalties:
+      satFat: 6.2
+      freeSugar: 0
+      sodium: 8.2
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 40
+      - name: "eggs"
+        pct: 24
+      - name: "canned chopped tomatoes"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 84
+    vitK: 71
+    copper: 54
+    vitE: 41
+    vitB6: 32
+    selenium: 31
+    riboflavin: 30
+    pantothenicAcid: 27
+    choline: 27
+    iron: 26
+    manganese: 26
+    folate: 21
+    vitA: 20
+    niacin: 20
+    potassium: 19
+    thiamin: 18
+    phosphorus: 17
+    vitB12: 16
+    magnesium: 16
+    zinc: 14
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the olive oil in a wide frying pan and gently cook the onion and garlic over medium-low heat for about 5 minutes, until soft.
+2. Add the pepper strips and artichoke pieces and cook for a few minutes more.
+3. Pour in the tomatoes and season with the paprika, cumin, nutmeg, salt and pepper. Simmer over low heat for about 10 minutes, until the sauce has visibly thickened.
+4. Make 4 hollows in the sauce and crack an egg into each. Cook until the whites begin to set underneath.
+5. Cover the pan, or move it to a 150°C oven, until the whites are set and the yolks are still soft. Scatter over the parsley and serve.

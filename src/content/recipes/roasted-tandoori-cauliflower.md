@@ -1,0 +1,351 @@
+---
+title: Roasted Tandoori Cauliflower
+description: Cauliflower florets coated in a spiced soy-yogurt marinade and roasted until golden, served with a garlicky mint yogurt dip, coriander and pomegranate.
+image: ./images/roasted-tandoori-cauliflower.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1645390595/recipe/a63cb4333f31fa4771599add21263e00.jpg
+imageAlt: Roasted Tandoori Cauliflower
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/101059a331d83b2b6450f757f2873df1bdcdd0920f6
+  kcalPerServing: 361
+servings: 2
+prepTime: PT20M
+cookTime: PT30M
+totalTime: PT50M
+cuisine: Indian
+course: Side Dish
+ingredients:
+  - raw: 1 medium cauliflower, cut into florets
+    group: Cauliflower
+    quantity: 1
+    unit: medium
+    item: cauliflower
+    note: cut into florets
+    grams: 600
+    fdcId: 169986
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 cloves garlic, grated
+    group: Cauliflower
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: grated
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g fresh ginger, grated
+    group: Cauliflower
+    quantity: 10
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 10
+    fdcId: 169231
+    matchConfidence: high
+    cooking: baked
+  - raw: 2½ tbsp plain soy yogurt, unsweetened
+    group: Cauliflower
+    quantity: 2.5
+    unit: tbsp
+    item: plain soy yogurt
+    note: unsweetened
+    grams: 40
+    milliliters: 36.967
+    fdcId: 82019693
+    matchConfidence: high
+    cooking: baked
+  - raw: 30 ml lemon juice
+    group: Cauliflower
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp ground coriander
+    group: Cauliflower
+    quantity: 1
+    unit: tsp
+    item: ground coriander
+    grams: 1.7
+    milliliters: 4.92892
+    fdcId: 170922
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground cumin
+    group: Cauliflower
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp dried fenugreek leaves (kasuri methi)
+    group: Cauliflower
+    quantity: 1
+    unit: tsp
+    item: dried fenugreek leaves
+    note: kasuri methi
+    grams: 1
+    milliliters: 4.92892
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: ⅓ tsp chilli powder
+    group: Cauliflower
+    quantity: 0.333
+    unit: tsp
+    item: chilli powder
+    grams: 0.9
+    milliliters: 1.64133036
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp ground turmeric
+    group: Cauliflower
+    quantity: 0.5
+    unit: tsp
+    item: ground turmeric
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp paprika
+    group: Cauliflower
+    quantity: 1
+    unit: tsp
+    item: paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp salt
+    group: Cauliflower
+    quantity: 0.5
+    unit: tsp
+    item: salt
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 173468
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    group: Cauliflower
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 240 g plain soy yogurt, unsweetened
+    group: Yogurt dip
+    quantity: 240
+    unit: g
+    item: plain soy yogurt
+    note: unsweetened
+    grams: 240
+    fdcId: 82019693
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic, grated
+    group: Yogurt dip
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: grated
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp ground cumin
+    group: Yogurt dip
+    quantity: 0.5
+    unit: tsp
+    item: ground cumin
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lemon juice
+    group: Yogurt dip
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ⅓ tsp chilli flakes
+    group: Yogurt dip
+    quantity: 0.333
+    unit: tsp
+    item: chilli flakes
+    grams: 0.6
+    milliliters: 1.64133036
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp extra virgin olive oil
+    group: Yogurt dip
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g mint, fresh, chopped
+    group: Yogurt dip
+    quantity: 10
+    unit: g
+    item: mint
+    note: fresh, chopped
+    grams: 10
+    fdcId: 82011027
+    matchConfidence: high
+    cooking: raw
+  - raw: salt, to taste
+    group: Yogurt dip
+    item: salt
+    note: to taste
+    grams: 1
+    fdcId: 173468
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g coriander, fresh, chopped
+    group: To serve
+    quantity: 10
+    unit: g
+    item: coriander
+    note: fresh, chopped
+    grams: 10
+    fdcId: 169997
+    matchConfidence: high
+    cooking: raw
+  - raw: chilli flakes, to taste
+    group: To serve
+    item: chilli flakes
+    note: to taste
+    grams: 0.5
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g pomegranate arils (optional)
+    group: To serve
+    quantity: 30
+    unit: g
+    item: pomegranate arils
+    note: optional
+    grams: 30
+    fdcId: 82013018
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 388
+    energyKj: 1622
+    protein_g: 12.8
+    fat_g: 27.2
+    satFat_g: 4
+    carbs_g: 29.5
+    fiber_g: 9.7
+    sugar_g: 10
+    sodium_mg: 937
+    availableCarb_g: 19.8
+  glycemic:
+    gi: 30
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 8
+    band: high
+    nrf: 75.3
+    nr: 91.2
+    lim: 15.9
+    penalties:
+      satFat: 5.1
+      freeSugar: 0.3
+      sodium: 10.5
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 51
+      - name: "cauliflower"
+        pct: 19
+      - name: "plain soy yogurt"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 165
+    vitK: 71
+    manganese: 54
+    folate: 47
+    pantothenicAcid: 42
+    copper: 41
+    vitB6: 40
+    vitE: 34
+    potassium: 28
+    iron: 26
+    choline: 25
+    magnesium: 22
+    phosphorus: 19
+    riboflavin: 18
+    thiamin: 16
+    zinc: 15
+    niacin: 13
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 83.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Mix the garlic, ginger, soy yogurt, lemon juice, all the spices, salt and olive oil for the marinade in a large bowl, crumbling the fenugreek leaves between your fingers.
+2. Add the cauliflower florets and toss until every piece is coated. Leave for 15 minutes, or up to a few hours in the fridge.
+3. Heat the oven to 200°C. Spread the cauliflower on a lined baking tray in one layer and roast for 25–30 minutes, turning once, until golden and tender.
+4. Meanwhile stir all the dip ingredients together and season with salt.
+5. Pile the cauliflower on a plate, scatter with coriander, chilli flakes and pomegranate, and serve with the dip.

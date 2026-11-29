@@ -175,7 +175,7 @@ nutrition:
       satFat: 0.2
       freeSugar: 0.1
       sodium: 3.3
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "potato starch"
         pct: 45

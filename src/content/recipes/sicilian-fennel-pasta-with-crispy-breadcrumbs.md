@@ -96,10 +96,9 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 50
-    fdcId: 172688
-    matchConfidence: medium
+    fdcId: 9000124
+    matchConfidence: high
     cooking: fried
-    proxyOk: true
   - raw: 2½ tbsp extra virgin olive oil
     group: Basics
     quantity: 2.5
@@ -141,24 +140,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2163
-    protein_g: 16
-    fat_g: 16.8
+    energyKcal: 534
+    energyKj: 2233
+    protein_g: 16.8
+    fat_g: 17.1
     satFat_g: 2.2
-    carbs_g: 83.9
-    fiber_g: 12.6
-    sugar_g: 13.5
-    sodium_mg: 776
-    availableCarb_g: 71.3
+    carbs_g: 86.8
+    fiber_g: 13
+    sugar_g: 13.8
+    sodium_mg: 806
+    availableCarb_g: 73.8
   glycemic:
-    gi: 48
-    gl: 34
+    gi: 49
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 2
@@ -173,44 +172,44 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 39.2
-    lim: 9
+    nrf: 30.3
+    nr: 39.4
+    lim: 9.1
     penalties:
       satFat: 2.1
-      freeSugar: 0.3
-      sodium: 6.5
+      freeSugar: 0.4
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 54
+        pct: 53
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 15
       - name: "pine nuts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 165
-    selenium: 121
-    copper: 66
-    vitK: 60
-    niacin: 38
-    magnesium: 33
-    zinc: 31
-    thiamin: 29
-    phosphorus: 29
-    vitE: 22
-    iron: 22
-    pantothenicAcid: 21
-    vitB6: 21
+    manganese: 171
+    selenium: 124
+    copper: 68
+    vitK: 61
+    niacin: 40
+    magnesium: 34
+    zinc: 32
+    thiamin: 31
+    phosphorus: 30
+    vitE: 24
+    iron: 23
+    pantothenicAcid: 22
+    vitB6: 22
     vitC: 19
-    folate: 18
-    riboflavin: 17
+    folate: 19
+    riboflavin: 18
     potassium: 16
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 90.7
+    ultraProcessedPct: 9
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: aged pecorino
     grams: 80
-    fdcId: 171249
+    fdcId: 9000139
     matchConfidence: high
     cooking: raw
   - raw: 40 g pine nuts
@@ -115,27 +115,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2714
-    protein_g: 19.9
-    fat_g: 28.7
-    satFat_g: 6.3
-    carbs_g: 85.2
+    energyKcal: 650
+    energyKj: 2719
+    protein_g: 18.2
+    fat_g: 29.7
+    satFat_g: 6.6
+    carbs_g: 84.5
     fiber_g: 12.8
-    sugar_g: 13.5
-    sodium_mg: 898
-    availableCarb_g: 72.4
+    sugar_g: 13.4
+    sodium_mg: 1052
+    availableCarb_g: 71.7
   glycemic:
-    gi: 59
+    gi: 60
     gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -147,13 +147,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.9
-    nr: 39.7
-    lim: 10.9
+    nrf: 26.6
+    nr: 38.7
+    lim: 12.1
     penalties:
-      satFat: 4.8
+      satFat: 5.1
       freeSugar: 0
-      sodium: 6
+      sodium: 7
     coverage: 1
     energySources:
       - name: "farro"
@@ -166,25 +166,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 167
-    copper: 75
+    copper: 74
     vitK: 52
-    zinc: 47
-    phosphorus: 46
     magnesium: 42
+    zinc: 42
     vitE: 38
     niacin: 37
-    thiamin: 33
-    pantothenicAcid: 31
-    vitB6: 29
+    phosphorus: 34
+    thiamin: 32
+    pantothenicAcid: 29
+    vitB6: 28
     folate: 28
-    selenium: 27
-    calcium: 24
-    iron: 24
+    iron: 23
+    calcium: 22
+    selenium: 22
     vitC: 21
-    riboflavin: 20
     potassium: 20
+    riboflavin: 14
   processing:
-    minimallyProcessedPct: 88.1
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

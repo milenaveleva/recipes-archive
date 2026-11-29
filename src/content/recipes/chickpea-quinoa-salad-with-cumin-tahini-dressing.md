@@ -1,0 +1,254 @@
+---
+title: Chickpea Quinoa Salad with Cumin Tahini Dressing
+description: Chickpeas and quinoa tossed with tomato, cucumber, red onion, parsley, avocado and pistachios in a lemony cumin-tahini dressing.
+image: ./images/chickpea-quinoa-salad-with-cumin-tahini-dressing.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1694983386/v3/user-recipes/be41472587f966bbd9f80ba4f3a732cf.jpg
+imageAlt: Chickpea Quinoa Salad with Cumin Tahini Dressing
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107018aa4e727a2736f9b7a6e5037da4614
+  kcalPerServing: 627
+servings: 2
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Mediterranean
+course: Main Course
+ingredients:
+  - raw: 152 g chickpeas, dry
+    group: Salad
+    quantity: 152
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 152
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 160 g quinoa, dry
+    group: Salad
+    quantity: 160
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 160
+    fdcId: 168874
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 180 g tomato, diced
+    group: Salad
+    quantity: 180
+    unit: g
+    item: tomato
+    note: diced
+    grams: 180
+    fdcId: 170457
+    matchConfidence: high
+    cooking: raw
+  - raw: 130 g cucumber, diced
+    group: Salad
+    quantity: 130
+    unit: g
+    item: cucumber
+    note: diced
+    grams: 130
+    fdcId: 169225
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g red onion, finely diced
+    group: Salad
+    quantity: 80
+    unit: g
+    item: red onion
+    note: finely diced
+    grams: 80
+    fdcId: 790577
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g parsley, fresh, minced
+    group: Salad
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh, minced
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ avocado, diced
+    group: Salad
+    quantity: 0.5
+    item: avocado
+    note: diced
+    grams: 100
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g roasted pistachios
+    group: Salad
+    quantity: 30
+    unit: g
+    item: roasted pistachios
+    grams: 30
+    fdcId: 82015044
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp tahini
+    group: Dressing
+    quantity: 2
+    unit: tbsp
+    item: tahini
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp extra virgin olive oil
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice
+    group: Dressing
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp ground cumin
+    group: Dressing
+    quantity: 0.5
+    unit: tsp
+    item: ground cumin
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp sea salt
+    group: Dressing
+    quantity: 0.5
+    unit: tsp
+    item: sea salt
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 173468
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp water
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: water
+    grams: 14.8
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 947
+    energyKj: 3963
+    protein_g: 35.3
+    fat_g: 38.4
+    satFat_g: 5
+    carbs_g: 123.1
+    fiber_g: 24
+    sugar_g: 18.4
+    sodium_mg: 631
+    availableCarb_g: 99.1
+  glycemic:
+    gi: 44
+    gl: 43
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 85
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.15
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39.3
+    nr: 45
+    lim: 5.7
+    penalties:
+      satFat: 2.7
+      freeSugar: 0.1
+      sodium: 2.9
+    coverage: 1
+    energySources:
+      - name: "quinoa"
+        pct: 31
+      - name: "chickpeas"
+        pct: 30
+      - name: "roasted pistachios"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 238
+    vitK: 165
+    copper: 162
+    folate: 101
+    thiamin: 73
+    vitB6: 67
+    magnesium: 67
+    phosphorus: 63
+    zinc: 55
+    vitC: 53
+    iron: 49
+    pantothenicAcid: 47
+    riboflavin: 44
+    vitE: 38
+    potassium: 37
+    niacin: 30
+    choline: 27
+    calcium: 16
+    selenium: 15
+    vitA: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Rinse the quinoa and simmer it in twice its volume of water or vegetable broth for about 15 minutes, until the liquid is absorbed. Spread it out to cool.
+3. Put the chickpeas, quinoa, tomato, cucumber, red onion, parsley, avocado and pistachios in a large bowl.
+4. Whisk the tahini, olive oil, lemon juice, cumin, salt and water in a small bowl until smooth.
+5. Pour the dressing over the salad and toss until everything is well coated.

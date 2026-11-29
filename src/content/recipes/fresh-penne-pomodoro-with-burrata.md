@@ -74,10 +74,9 @@ ingredients:
     item: burrata
     note: about 100 g
     grams: 100
-    fdcId: 170845
-    matchConfidence: medium
+    fdcId: 9000128
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 10 g rocket (arugula)
     quantity: 10
     unit: g
@@ -132,24 +131,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1172
-    energyKj: 4905
-    protein_g: 41.6
-    fat_g: 79.5
-    satFat_g: 23
-    carbs_g: 81.9
+    energyKcal: 1166
+    energyKj: 4880
+    protein_g: 34.9
+    fat_g: 81.6
+    satFat_g: 24.6
+    carbs_g: 83
     fiber_g: 12.1
     sugar_g: 12.7
-    sodium_mg: 960
-    availableCarb_g: 69.8
+    sodium_mg: 724
+    availableCarb_g: 70.9
   glycemic:
-    gi: 41
-    gl: 29
+    gi: 42
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 4
@@ -162,48 +161,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 3
-    band: low
-    nrf: 22.3
-    nr: 35.6
-    lim: 13.4
+    score: 2
+    band: poor
+    nrf: 19.7
+    nr: 33
+    lim: 13.3
     penalties:
-      satFat: 9.8
+      satFat: 10.6
       freeSugar: 0
-      sodium: 3.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "burrata"
-        pct: 26
+        pct: 25
       - name: "whole-wheat penne"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 152
-    manganese: 138
-    vitK: 114
-    vitB12: 100
-    copper: 82
+    manganese: 137
+    selenium: 121
+    vitK: 112
+    copper: 80
     vitE: 69
-    phosphorus: 61
-    calcium: 59
-    zinc: 58
-    riboflavin: 43
-    niacin: 41
+    niacin: 40
     magnesium: 40
-    vitC: 37
-    vitB6: 37
+    vitC: 39
+    calcium: 38
     vitA: 35
-    thiamin: 35
-    iron: 31
-    pantothenicAcid: 28
-    folate: 27
-    potassium: 20
+    vitB6: 34
+    phosphorus: 33
+    thiamin: 32
+    iron: 32
+    zinc: 32
+    pantothenicAcid: 25
+    folate: 25
+    riboflavin: 22
+    potassium: 19
   processing:
-    minimallyProcessedPct: 68.4
+    minimallyProcessedPct: 68.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

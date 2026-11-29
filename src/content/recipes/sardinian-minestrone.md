@@ -150,7 +150,7 @@ ingredients:
     item: Pecorino Romano cheese, grated
     note: for serving
     grams: 20
-    fdcId: 171249
+    fdcId: 9000139
     matchConfidence: high
     cooking: raw
   - raw: salt, to taste
@@ -169,16 +169,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 685
-    energyKj: 2867
-    protein_g: 24.7
-    fat_g: 27.9
-    satFat_g: 4.6
-    carbs_g: 91.7
+    energyKcal: 686
+    energyKj: 2868
+    protein_g: 24.2
+    fat_g: 28.2
+    satFat_g: 4.7
+    carbs_g: 91.5
     fiber_g: 23.4
-    sugar_g: 18.2
-    sodium_mg: 803
-    availableCarb_g: 68.3
+    sugar_g: 18.1
+    sodium_mg: 841
+    availableCarb_g: 68.1
   glycemic:
     gi: 47
     gl: 32
@@ -201,13 +201,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.7
-    nr: 58.1
-    lim: 8.5
+    nrf: 49.1
+    nr: 57.9
+    lim: 8.8
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 5.1
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -220,23 +220,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 105
-    copper: 103
+    copper: 102
     vitK: 101
     vitB6: 54
     folate: 53
     vitC: 51
     vitE: 45
-    thiamin: 45
+    thiamin: 44
     iron: 41
     magnesium: 40
     potassium: 39
     niacin: 37
-    selenium: 36
-    phosphorus: 35
+    selenium: 35
     vitA: 32
-    zinc: 31
+    phosphorus: 32
+    zinc: 30
     pantothenicAcid: 29
-    riboflavin: 25
+    riboflavin: 24
     calcium: 18
     choline: 15
   processing:

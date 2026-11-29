@@ -1,0 +1,215 @@
+---
+title: 15-Minute Spicy Peanut Noodles
+description: Brown rice noodles tossed in a spicy peanut sauce of garlic and ginger, soy, rice vinegar, sesame oil, sriracha and honey.
+image: ./images/15-minute-spicy-peanut-noodles.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1629010179/recipe/b69ed01d4456ed23a21e441166b5e44b.jpg
+imageAlt: 15-Minute Spicy Peanut Noodles
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1078269eed4d9e54f7c94854e40d2970030
+  kcalPerServing: 916
+servings: 6
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Asian
+course: Main Course
+ingredients:
+  - raw: 480 g brown rice noodles, dry
+    quantity: 480
+    unit: g
+    item: brown rice noodles
+    note: dry
+    grams: 480
+    fdcId: 9000142
+    matchConfidence: high
+    cooking: boiled
+  - raw: 8 large cloves garlic, minced
+    quantity: 8
+    unit: large
+    item: cloves garlic
+    note: minced
+    grams: 40
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 5 g fresh ginger, grated
+    quantity: 5
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 5
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 340 g creamy peanut butter
+    quantity: 340
+    unit: g
+    item: creamy peanut butter
+    grams: 340
+    fdcId: 2262072
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml low-sodium soy sauce
+    quantity: 120
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 109.6
+    milliliters: 120
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 160 ml hot water
+    quantity: 160
+    unit: ml
+    item: hot water
+    grams: 160.3
+    milliliters: 160
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 2 tbsp rice vinegar
+    quantity: 2
+    unit: tbsp
+    item: rice vinegar
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp toasted sesame oil
+    quantity: 2
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 27.2
+    milliliters: 29.5736
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp sriracha
+    quantity: 2
+    unit: tbsp
+    item: sriracha
+    grams: 39
+    milliliters: 29.5736
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp honey
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp ground red pepper
+    quantity: 2
+    unit: tsp
+    item: ground red pepper
+    grams: 3.5
+    milliliters: 9.85784
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 752
+    energyKj: 3146
+    protein_g: 23
+    fat_g: 38.7
+    satFat_g: 6.1
+    carbs_g: 86.9
+    fiber_g: 7.1
+    sugar_g: 10.7
+    sodium_mg: 927
+    availableCarb_g: 79.8
+  glycemic:
+    gi: 48
+    gl: 38
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 19
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.24
+  balance:
+    score: 2
+    band: poor
+    nrf: 13.8
+    nr: 24.9
+    lim: 11.1
+    penalties:
+      satFat: 4
+      freeSugar: 1.7
+      sodium: 5.4
+    coverage: 1
+    energySources:
+      - name: "creamy peanut butter"
+        pct: 44
+      - name: "brown rice noodles"
+        pct: 38
+      - name: "extra virgin olive oil"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    niacin: 64
+    manganese: 56
+    magnesium: 49
+    copper: 38
+    vitE: 31
+    selenium: 23
+    vitB6: 22
+    phosphorus: 22
+    zinc: 18
+    pantothenicAcid: 15
+    iron: 15
+    potassium: 11
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 53.4
+    ultraProcessedPct: 0.8
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Bring a large pot of water to the boil and cook the noodles as the packet directs. Drain.
+2. Meanwhile warm 1 tbsp of the olive oil in a frying pan over low heat and cook the garlic for about 2 minutes, until golden. Add the ginger and cook for 1 minute more.
+3. Take the pan off the heat and whisk in the peanut butter, soy sauce, rice vinegar, sesame oil, sriracha, honey, ground red pepper and the rest of the olive oil. Whisk in the hot water a little at a time until the sauce is smooth and pourable.
+4. Toss the noodles with the sauce until coated and serve.

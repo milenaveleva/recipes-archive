@@ -1,0 +1,230 @@
+---
+title: Cauliflower, Sweet Potato and Red Lentil Soup
+description: Roasted cauliflower and sweet potato blended with red lentils simmered in stock with onion, garlic, ginger and warm spices into a thick soup.
+image: ./images/cauliflower-sweet-potato-and-red-lentil-soup.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1761784948192/recipe/444ae7497571b2c13337a55b3f01e839.jpg
+imageAlt: Cauliflower, Sweet Potato and Red Lentil Soup
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107019b1fa2145b7476834d07b98ddfc518
+  kcalPerServing: 314
+servings: 4
+prepTime: PT10M
+cookTime: PT45M
+totalTime: PT55M
+cuisine: Middle Eastern
+course: Soup
+ingredients:
+  - raw: 190 g red lentils, dry
+    quantity: 190
+    unit: g
+    item: red lentils
+    note: dry
+    grams: 190
+    fdcId: 174284
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 500 g sweet potato, cut into chunks
+    quantity: 500
+    unit: g
+    item: sweet potato
+    note: cut into chunks
+    grams: 500
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 500 g cauliflower, cut into chunks
+    quantity: 500
+    unit: g
+    item: cauliflower
+    note: cut into chunks
+    grams: 500
+    fdcId: 169986
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 brown onion, finely chopped
+    quantity: 1
+    item: brown onion
+    note: finely chopped
+    grams: 110
+    fdcId: 84006225
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic, finely chopped
+    quantity: 2
+    unit: cloves
+    item: garlic
+    note: finely chopped
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 15 g fresh ginger, finely chopped
+    quantity: 15
+    unit: g
+    item: fresh ginger
+    note: finely chopped
+    grams: 15
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 l vegetable broth
+    quantity: 1
+    unit: l
+    item: vegetable broth
+    grams: 934.1
+    milliliters: 1000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 250 ml water
+    quantity: 250
+    unit: ml
+    item: water
+    grams: 250.4
+    milliliters: 250
+    fdcId: 174158
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp ground cumin
+    quantity: 2
+    unit: tsp
+    item: ground cumin
+    grams: 4.2
+    milliliters: 9.85784
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground coriander
+    quantity: 1
+    unit: tsp
+    item: ground coriander
+    grams: 1.7
+    milliliters: 4.92892
+    fdcId: 170922
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground turmeric
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 tbsp extra virgin olive oil
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: pinch of salt and black pepper
+    quantity: 1
+    unit: pinch
+    item: salt and black pepper
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 173468
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 462
+    energyKj: 1935
+    protein_g: 17.1
+    fat_g: 15.5
+    satFat_g: 2.3
+    carbs_g: 68.4
+    fiber_g: 12.6
+    sugar_g: 11.2
+    sodium_mg: 846
+    availableCarb_g: 55.8
+  glycemic:
+    gi: 37
+    gl: 21
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 7
+    band: high
+    nrf: 62.5
+    nr: 73.1
+    lim: 10.6
+    penalties:
+      satFat: 2.5
+      freeSugar: 0.1
+      sodium: 8
+    coverage: 1
+    energySources:
+      - name: "red lentils"
+        pct: 37
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "sweet potato"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 92
+    copper: 80
+    manganese: 71
+    vitC: 64
+    pantothenicAcid: 39
+    vitB6: 38
+    iron: 31
+    vitK: 30
+    thiamin: 29
+    folate: 29
+    potassium: 25
+    zinc: 22
+    magnesium: 21
+    phosphorus: 21
+    riboflavin: 18
+    vitE: 17
+    niacin: 13
+    choline: 13
+  processing:
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the oven to 180°C and line a large baking tray. Spread the sweet potato on the tray, drizzle with 1 tbsp of the olive oil and roast for 15 minutes.
+2. Add the cauliflower to the tray with another 1 tbsp of oil and roast for 30 minutes more, until everything is soft and browned at the edges.
+3. Meanwhile warm the remaining 2 tbsp of oil in a large pot and fry the onion, garlic and ginger for about 2 minutes, until fragrant.
+4. Add the lentils, 500 ml of the broth and the water, bring to the boil and simmer gently for about 15 minutes, until the lentils are soft.
+5. Add the roasted vegetables, cumin, coriander, turmeric and the remaining 500 ml of broth to the pot.
+6. Blend until smooth with a stick blender, warm through and season with salt and pepper.

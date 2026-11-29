@@ -64,12 +64,11 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: red curry paste
-    grams: 18.8
+    grams: 32
     milliliters: 29.5736
-    fdcId: 84006469
+    fdcId: 9000135
     matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 2 tbsp peanut butter
     quantity: 2
     unit: tbsp
@@ -132,24 +131,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2161
-    protein_g: 18.3
+    energyKcal: 522
+    energyKj: 2183
+    protein_g: 18.4
     fat_g: 20.1
     satFat_g: 7.1
-    carbs_g: 69.2
+    carbs_g: 70.5
     fiber_g: 5.7
     sugar_g: 3.7
-    sodium_mg: 399
-    availableCarb_g: 63.5
+    sodium_mg: 577
+    availableCarb_g: 64.7
   glycemic:
     gi: 67
-    gl: 42
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 2
@@ -164,25 +163,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 38.4
-    lim: 10.3
+    nrf: 26.4
+    nr: 38
+    lim: 11.6
     penalties:
-      satFat: 6.9
-      freeSugar: 0
-      sodium: 3.4
+      satFat: 6.8
+      freeSugar: 0.1
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "brown basmati or jasmine rice"
-        pct: 57
+        pct: 56
       - name: "tofu"
         pct: 14
-      - name: "reduced-fat coconut milk"
-        pct: 10
+      - name: "peanut butter"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 154
+    manganese: 150
     vitK: 106
     copper: 63
     selenium: 45
@@ -193,22 +192,21 @@ nutrition:
     vitB6: 31
     calcium: 30
     zinc: 28
-    iron: 23
+    iron: 24
     pantothenicAcid: 17
     folate: 17
-    vitE: 14
     riboflavin: 14
     vitA: 13
     potassium: 13
+    vitE: 12
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 65.5
+    ultraProcessedPct: 2
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -104,7 +104,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 60
-    fdcId: 172689
+    fdcId: 9000124
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan cheese
@@ -128,19 +128,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 605
-    energyKj: 2532
-    protein_g: 20.4
-    fat_g: 26.1
-    satFat_g: 5.4
-    carbs_g: 79.2
-    fiber_g: 10.9
-    sugar_g: 5.2
-    sodium_mg: 997
-    availableCarb_g: 68.3
+    energyKcal: 617
+    energyKj: 2582
+    protein_g: 20.8
+    fat_g: 26.3
+    satFat_g: 5.5
+    carbs_g: 81.4
+    fiber_g: 11.2
+    sugar_g: 5.3
+    sodium_mg: 1017
+    availableCarb_g: 70.2
   glycemic:
     gi: 48
-    gl: 33
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -160,45 +160,45 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.1
-    nr: 37.1
+    nrf: 25.7
+    nr: 37.7
     lim: 12
     penalties:
-      satFat: 4.5
-      freeSugar: 0.3
+      satFat: 4.4
+      freeSugar: 0.4
       sodium: 7.2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 28
-      - name: "Parmesan cheese"
+      - name: "whole-wheat breadcrumbs"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 150
-    selenium: 135
-    manganese: 134
-    copper: 63
+    manganese: 140
+    selenium: 132
+    copper: 58
+    niacin: 40
     phosphorus: 40
-    niacin: 39
+    magnesium: 33
     zinc: 33
-    magnesium: 32
-    thiamin: 28
-    vitB6: 27
-    vitE: 26
+    thiamin: 31
+    vitE: 29
+    vitB6: 28
+    pantothenicAcid: 25
     vitC: 24
-    pantothenicAcid: 24
-    riboflavin: 23
-    iron: 23
-    calcium: 20
+    iron: 24
+    riboflavin: 22
+    calcium: 22
     folate: 17
     potassium: 12
   processing:
-    minimallyProcessedPct: 83.8
-    ultraProcessedPct: 7.6
+    minimallyProcessedPct: 82.2
+    ultraProcessedPct: 9.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

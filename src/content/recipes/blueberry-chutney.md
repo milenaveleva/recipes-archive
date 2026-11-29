@@ -1,0 +1,167 @@
+---
+title: Blueberry Chutney
+description: Blueberries simmered with lemon juice, grated ginger and chili after a quick tempering of mustard seeds, bay, cinnamon and star anise in olive oil.
+image: ./images/blueberry-chutney.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1702706819/recipe/9c9aa82dbd41c2f8dcb1b83172127733.jpg
+imageAlt: Blueberry Chutney
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107018ccba1443e7199a38d3c281ae63838
+  kcalPerServing: 609
+servings: 8
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Indian
+course: Condiment
+ingredients:
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp black mustard seeds
+    quantity: 1
+    unit: tsp
+    item: black mustard seeds
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170929
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 2 small bay leaves
+    quantity: 2
+    unit: small
+    item: bay leaves
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 2 small cinnamon sticks
+    quantity: 2
+    unit: small
+    item: cinnamon sticks
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 2 star anise
+    quantity: 2
+    item: star anise
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 4 g fresh ginger, grated
+    quantity: 4
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 4
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 480 g blueberries
+    quantity: 480
+    unit: g
+    item: blueberries
+    grams: 480
+    fdcId: 171711
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 ml lemon juice
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp chili powder
+    quantity: 1
+    unit: tsp
+    item: chili powder
+    grams: 2.7
+    milliliters: 4.92892
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 68
+    energyKj: 286
+    protein_g: 0.6
+    fat_g: 3.7
+    satFat_g: 0.5
+    carbs_g: 9.6
+    fiber_g: 1.6
+    sugar_g: 6.2
+    sodium_mg: 11
+    availableCarb_g: 7.9
+  glycemic:
+    gi: 51
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34
+    nr: 38.9
+    lim: 4.9
+    penalties:
+      satFat: 3.7
+      freeSugar: 0.6
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "blueberries"
+        pct: 50
+      - name: "extra virgin olive oil"
+        pct: 44
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the olive oil in a frying pan over medium heat and add the mustard seeds. When they start to pop, add the bay leaves, cinnamon sticks and star anise.
+2. Stir in the ginger and cook for a few seconds, until fragrant.
+3. Add the blueberries, lemon juice, chili powder and a pinch of salt. Simmer for 5–7 minutes, stirring, until the berries burst and the juices thicken.
+4. Take off the heat and remove the bay leaves, cinnamon and star anise. Cool completely, then keep in a clean jar in the fridge.

@@ -36,7 +36,7 @@ ingredients:
     quantity: 1
     item: burrata
     grams: 125
-    fdcId: 170845
+    fdcId: 9000128
     matchConfidence: high
     cooking: raw
   - raw: 50 g sun-dried tomatoes
@@ -79,10 +79,9 @@ ingredients:
     item: balsamic glaze
     grams: 16
     milliliters: 14.7868
-    fdcId: 172241
-    matchConfidence: low
+    fdcId: 9000127
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 1 pinch salt
     quantity: 1
     unit: pinch
@@ -103,19 +102,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 512
-    energyKj: 2142
-    protein_g: 21.2
-    fat_g: 29.1
-    satFat_g: 10.8
-    carbs_g: 48.9
-    fiber_g: 8.8
-    sugar_g: 38
-    sodium_mg: 417
-    availableCarb_g: 40.1
+    energyKcal: 519
+    energyKj: 2170
+    protein_g: 17
+    fat_g: 30.3
+    satFat_g: 11.8
+    carbs_g: 52.2
+    fiber_g: 8.7
+    sugar_g: 40
+    sodium_mg: 268
+    availableCarb_g: 43.4
   glycemic:
-    gi: 59
-    gl: 23
+    gi: 60
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
@@ -123,7 +122,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -133,19 +132,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 41.6
-    nr: 55.7
-    lim: 14
+    nrf: 36.6
+    nr: 50.8
+    lim: 14.2
     penalties:
-      satFat: 10.5
-      freeSugar: 0
-      sodium: 3.5
+      satFat: 11.3
+      freeSugar: 0.6
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "burrata"
-        pct: 36
+        pct: 35
       - name: "peaches"
         pct: 23
       - name: "olive oil"
@@ -153,30 +152,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 70
-    vitB12: 59
-    vitK: 55
-    vitC: 43
-    manganese: 37
-    potassium: 35
+    copper: 69
+    vitK: 54
+    vitC: 44
+    manganese: 36
+    potassium: 34
     vitE: 32
-    riboflavin: 32
-    phosphorus: 32
     niacin: 31
-    calcium: 30
-    zinc: 28
     magnesium: 25
     vitA: 24
-    pantothenicAcid: 24
-    vitB6: 24
+    pantothenicAcid: 22
     iron: 22
-    selenium: 22
-    thiamin: 20
-    folate: 13
-    choline: 11
+    thiamin: 18
+    riboflavin: 18
+    calcium: 17
+    vitB6: 14
+    phosphorus: 14
+    folate: 12
+    zinc: 11
   processing:
-    minimallyProcessedPct: 63.5
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 61.3
+    ultraProcessedPct: 3.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

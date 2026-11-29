@@ -22,7 +22,7 @@ ingredients:
     item: rice paper sheets
     note: dry
     grams: 36
-    fdcId: 169742
+    fdcId: 81001169
     matchConfidence: high
     cooking: boiled
   - raw: 2 eggs
@@ -62,18 +62,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 305
-    protein_g: 3
+    energyKcal: 71
+    energyKj: 299
+    protein_g: 2.7
     fat_g: 3.5
     satFat_g: 0.8
-    carbs_g: 7.6
-    fiber_g: 1.5
+    carbs_g: 7.8
+    fiber_g: 1.4
     sugar_g: 0.9
-    sodium_mg: 40
-    availableCarb_g: 6.1
+    sodium_mg: 75
+    availableCarb_g: 6.4
   glycemic:
-    gi: 44
+    gi: 45
     gl: 3
     giBand: low
     glBand: low
@@ -82,7 +82,7 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -93,27 +93,27 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.4
-    nr: 62.3
-    lim: 8
+    nrf: 52.8
+    nr: 63
+    lim: 10.2
     penalties:
-      satFat: 5.6
+      satFat: 5.7
       freeSugar: 0
-      sodium: 2.4
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 33
       - name: "rice paper sheets"
-        pct: 30
+        pct: 28
       - name: "ripe avocado"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 17
     vitK: 15
-    selenium: 11
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -122,6 +122,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

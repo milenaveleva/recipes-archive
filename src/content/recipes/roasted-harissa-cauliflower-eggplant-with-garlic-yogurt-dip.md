@@ -1,0 +1,267 @@
+---
+title: Roasted Harissa Cauliflower & Eggplant with Garlic Yogurt Dip
+description: Cauliflower and eggplant roasted in a harissa, cumin and turmeric coating, layered over a lentil, parsley and dukkah salad and a roasted-garlic tahini yogurt dip.
+image: ./images/roasted-harissa-cauliflower-eggplant-with-garlic-yogurt-dip.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1691019140/recipe/fc6f29cd416c9e34af1623c6d3f666b4.jpg
+imageAlt: Roasted Harissa Cauliflower & Eggplant with Garlic Yogurt Dip
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1070189b89a65aa7c5ab3082e55ab747e7d
+  kcalPerServing: 453
+servings: 2
+prepTime: PT15M
+cookTime: PT40M
+totalTime: PT55M
+cuisine: Middle Eastern
+course: Main Course
+ingredients:
+  - raw: 1 head garlic
+    group: Dip
+    quantity: 1
+    unit: head
+    item: garlic
+    grams: 40
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 245 g thick soy yogurt, unsweetened
+    group: Dip
+    quantity: 245
+    unit: g
+    item: thick soy yogurt
+    note: unsweetened
+    grams: 245
+    fdcId: 82019693
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp tahini
+    group: Dip
+    quantity: 1
+    unit: tbsp
+    item: tahini
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp harissa paste
+    group: Roasted vegetables
+    quantity: 1
+    unit: tbsp
+    item: harissa paste
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 82011112
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil, divided
+    group: Roasted vegetables
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    note: divided
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp ground cumin
+    group: Roasted vegetables
+    quantity: 0.5
+    unit: tsp
+    item: ground cumin
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp ground turmeric
+    group: Roasted vegetables
+    quantity: 0.5
+    unit: tsp
+    item: ground turmeric
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp cornstarch
+    group: Roasted vegetables
+    quantity: 1
+    unit: tbsp
+    item: cornstarch
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 169698
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 pinches salt, divided
+    group: Roasted vegetables
+    quantity: 3
+    unit: pinches
+    item: salt
+    note: divided
+    grams: 1.1
+    milliliters: 0.9241725
+    fdcId: 173468
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 small cauliflower, cut into florets
+    group: Roasted vegetables
+    quantity: 1
+    unit: small
+    item: cauliflower
+    note: cut into florets
+    grams: 500
+    fdcId: 169986
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 eggplant, diced
+    group: Roasted vegetables
+    quantity: 1
+    item: eggplant
+    note: diced
+    grams: 450
+    fdcId: 169228
+    matchConfidence: high
+    cooking: baked
+  - raw: 45 ml lemon juice, from 1 roasted lemon
+    group: Roasted vegetables
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    note: from 1 roasted lemon
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g black lentils, dry
+    group: Lentils
+    quantity: 80
+    unit: g
+    item: black lentils
+    note: dry
+    grams: 80
+    fdcId: 2644283
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 tbsp parsley, fresh, chopped
+    group: Lentils
+    quantity: 4
+    unit: tbsp
+    item: parsley
+    note: fresh, chopped
+    grams: 15
+    milliliters: 59.1472
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp dukkah
+    group: Lentils
+    quantity: 1
+    unit: tsp
+    item: dukkah
+    grams: 3
+    milliliters: 4.92892
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 479
+    energyKj: 2005
+    protein_g: 24.3
+    fat_g: 15.1
+    satFat_g: 2.3
+    carbs_g: 70
+    fiber_g: 19.1
+    sugar_g: 16
+    sodium_mg: 434
+    availableCarb_g: 50.9
+  glycemic:
+    gi: 27
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 41
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 8
+    band: high
+    nrf: 82.5
+    nr: 89.2
+    lim: 6.7
+    penalties:
+      satFat: 2.4
+      freeSugar: 0.4
+      sodium: 3.9
+    coverage: 1
+    energySources:
+      - name: "black lentils"
+        pct: 29
+      - name: "cauliflower"
+        pct: 13
+      - name: "extra virgin olive oil"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 159
+    vitK: 152
+    manganese: 106
+    copper: 91
+    folate: 74
+    vitB6: 60
+    pantothenicAcid: 57
+    thiamin: 46
+    potassium: 41
+    iron: 36
+    phosphorus: 36
+    magnesium: 35
+    choline: 31
+    zinc: 31
+    riboflavin: 29
+    niacin: 25
+    vitE: 20
+    calcium: 16
+    selenium: 12
+  processing:
+    minimallyProcessedPct: 88.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the oven to 200 °C. Rinse the lentils, simmer them in plenty of water for 20–25 minutes until tender, then drain.
+2. Peel the loose papery skin off the garlic head, slice about 5 mm off the top to expose the cloves, wrap it in foil and roast for 40 minutes. Let it cool a little, then squeeze out the soft cloves.
+3. While the garlic roasts, stir most of the olive oil with the harissa, cumin, turmeric, cornstarch and a pinch of salt. Toss the cauliflower and eggplant in it until well coated, spread on a baking tray with the lemon halves, cut side up, and roast for 30 minutes.
+4. Mix the lentils with the rest of the olive oil, the parsley, the dukkah and a pinch of salt.
+5. For the dip, squeeze the juice from the roasted lemon and stir it into the yogurt with the roasted garlic, the tahini and a pinch of salt.
+6. Spread the dip on plates, top with the lentils and then the roasted vegetables.

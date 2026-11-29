@@ -81,10 +81,10 @@ ingredients:
     quantity: 960
     unit: ml
     item: low-sodium vegetable stock
-    grams: 896.7
+    grams: 973.9
     milliliters: 960
-    fdcId: 171583
-    matchConfidence: medium
+    fdcId: 9000130
+    matchConfidence: high
     cooking: boiled
   - raw: 240 ml reduced-fat coconut milk
     quantity: 240
@@ -147,18 +147,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2257
-    protein_g: 9.7
-    fat_g: 36.8
+    energyKcal: 538
+    energyKj: 2251
+    protein_g: 9.1
+    fat_g: 36.7
     satFat_g: 9.2
-    carbs_g: 51.6
+    carbs_g: 51.5
     fiber_g: 9.3
-    sugar_g: 19.3
-    sodium_mg: 1198
-    availableCarb_g: 42.3
+    sugar_g: 20
+    sodium_mg: 665
+    availableCarb_g: 42.2
   glycemic:
-    gi: 48
+    gi: 49
     gl: 21
     giBand: low
     glBand: medium
@@ -167,25 +167,25 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 7
     band: high
-    nrf: 57.3
-    nr: 75.6
-    lim: 18.3
+    nrf: 60.3
+    nr: 74.5
+    lim: 14.3
     penalties:
-      satFat: 8.6
-      freeSugar: 0.1
-      sodium: 9.7
+      satFat: 8.5
+      freeSugar: 0.4
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -197,26 +197,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 161
-    thiamin: 74
-    manganese: 65
-    vitC: 53
-    copper: 46
+    vitA: 158
+    thiamin: 70
+    manganese: 64
+    vitC: 52
+    copper: 43
     vitE: 39
     magnesium: 38
-    vitB6: 33
-    pantothenicAcid: 31
-    niacin: 30
+    vitB6: 31
+    niacin: 29
+    pantothenicAcid: 28
     folate: 28
     potassium: 28
-    phosphorus: 24
-    iron: 23
-    riboflavin: 20
-    vitK: 18
-    zinc: 17
+    phosphorus: 23
+    iron: 22
+    vitK: 17
+    riboflavin: 17
+    zinc: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 87.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

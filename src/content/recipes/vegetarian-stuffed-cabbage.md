@@ -78,10 +78,10 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: smoked paprika
-    grams: 3.4
+    grams: 3.5
     milliliters: 7.39338
-    fdcId: 171329
-    matchConfidence: medium
+    fdcId: 9000108
+    matchConfidence: high
     cooking: boiled
   - raw: 84 g brown rice, dry
     quantity: 84
@@ -306,8 +306,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.4
-    nr: 73.3
+    nrf: 46.5
+    nr: 73.4
     lim: 26.9
     penalties:
       satFat: 4

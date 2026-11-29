@@ -542,6 +542,7 @@ export const HOUSE_FOODS = {
   brownRice: 169703,
   wholeWheatFlour: 790085,
   wholeWheatBread: 172688,
+  wholeWheatBreadcrumbs: 9000124,
   lemonJuice: 167747,
   redWineVinegar: 172240,
   lowSodiumSoySauce: 172473,
@@ -583,6 +584,34 @@ export const UNFORTIFIED_PLANT_MILK: Readonly<Record<number, number>> = {
   1999630: HOUSE_FOODS.soyMilk,
   2257046: HOUSE_FOODS.oatMilk,
   82018905: HOUSE_FOODS.oatMilk,
+};
+
+/**
+ * Records the matcher tends to pick for a generic line, and the record the line means: a
+ * variety or form USDA lists first (Florida avocado, grape tomatoes, baby zucchini, frozen sweet
+ * potato, nonfat yogurt), a cooked record for a line stored raw, or a near-namesake (grapeseed
+ * for rapeseed oil, maitake for cremini, fresh herb for a dried one). `when` must match the line
+ * for the swap, and `unless` must not; the line keeps its grams.
+ */
+export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; when?: RegExp; unless?: RegExp }[]>> = {
+  171707: [{ to: 171705, unless: /\bflorida\b/i }],
+  321360: [{ to: 170457, unless: /\b(grape|cherry)\b/i }],
+  168565: [{ to: 169291, unless: /\bbaby\b/i }],
+  169306: [{ to: 168482, unless: /\bfrozen\b/i }],
+  330137: [{ to: HOUSE_FOODS.greekYogurt, unless: /non-?fat|fat-free|\b0 ?%|skimmed|\bskyr\b/i }],
+  2647437: [{ to: 171284, unless: /non-?fat|fat-free|\b0 ?%|skimmed/i }],
+  168411: [{ to: 168410, unless: /\b(cooked|prepared)\b/i }],
+  172186: [{ to: 171287, when: /\beggs?\b/i }],
+  172185: [{ to: 171287, when: /\beggs?\b/i }],
+  170004: [{ to: 790646, unless: /saut|caramel/i }],
+  173928: [{ to: 171688, when: /\bapples?\b/i, unless: /\b(cooked|stewed|boiled)\b/i }],
+  171028: [{ to: 172336, when: /\b(rapeseed|canola)\b/i }],
+  169403: [{ to: 168434, when: /\b(cremini|crimini|brown|chestnut) mushrooms?\b/i }],
+  170924: [{ to: 9000110, when: /\bgaram masala\b/i }],
+  173470: [{ to: 170938, when: /\bdried\b/i }],
+  9000119: [{ to: 171328, when: /\bdried\b/i }],
+  172232: [{ to: 171317, when: /\bdried\b/i }],
+  170935: [{ to: 82011069, when: /\bfresh\b|\bleaves\b/i }],
 };
 
 /** Dry/raw record and its cooked or canned counterpart, for converting a cooked staple to dry by dry matter. */
@@ -864,6 +893,10 @@ export function normalizeIngredient(
     set({ fdcId: UNFORTIFIED_PLANT_MILK[cur.fdcId] }, 'plant milk → unfortified record');
   }
 
+  // A variety, form or namesake the matcher picks for a generic line → the record the line means.
+  const variant = cur.fdcId != null ? VARIANT_RECORDS[cur.fdcId]?.find((v) => (!v.when || v.when.test(cur.raw)) && !(v.unless && v.unless.test(cur.raw))) : undefined;
+  if (variant) set({ fdcId: variant.to }, 'generic record for the line');
+
   // Coconut milk → reduced-fat coconut milk, on its record (the same volume).
   if (isCoconutMilk(p.item, cur.fdcId) && !isReducedFatCoconutMilk(p.item, cur.fdcId)) {
     const note = p.note?.replace(/\b(full[- ]fat|canned|tinned|unsweetened)\b,?\s*/gi, '').replace(/^[,\s(]+|[,\s)]+$/g, '').trim() || null;
@@ -1034,7 +1067,7 @@ function swapForbidden(
     return { raw: lineText(amount, 'whole-wheat flour', note), fdcId: HOUSE_FOODS.wholeWheatFlour };
   }
   if (why.startsWith('white bread') || why.startsWith('white breadcrumbs')) {
-    if (/\bcrumbs\b|\bbreadcrumbs\b|\bpanko\b/.test(t)) return { raw: lineText(amount, 'whole-wheat breadcrumbs', note), fdcId: HOUSE_FOODS.wholeWheatBread, proxyOk: true };
+    if (/\bcrumbs\b|\bbreadcrumbs\b|\bpanko\b/.test(t)) return { raw: lineText(amount, 'whole-wheat breadcrumbs', note), fdcId: HOUSE_FOODS.wholeWheatBreadcrumbs };
     return { raw: lineText(amount, p.item.replace(/\b(white|plain)\s+/i, 'whole-wheat '), note), fdcId: HOUSE_FOODS.wholeWheatBread };
   }
   if (why.startsWith('sweetener')) {

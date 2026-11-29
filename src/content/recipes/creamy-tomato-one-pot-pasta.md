@@ -55,10 +55,9 @@ ingredients:
     unit: g
     item: dry lentil pasta
     grams: 225
-    fdcId: 172420
-    matchConfidence: medium
+    fdcId: 9000134
+    matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 6 g basil leaves, fresh, to serve
     quantity: 6
     unit: g
@@ -121,12 +120,11 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: dried Italian herbs
-    grams: 3
+    grams: 3.3
     milliliters: 14.7868
-    fdcId: 171328
-    matchConfidence: medium
+    fdcId: 9000107
+    matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 2 1/2 cups water
     group: Pasta sauce
     quantity: 2.5
@@ -140,19 +138,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1361
-    protein_g: 19.4
-    fat_g: 6.2
-    satFat_g: 1.1
-    carbs_g: 53
+    energyKcal: 319
+    energyKj: 1333
+    protein_g: 19.6
+    fat_g: 6.7
+    satFat_g: 1
+    carbs_g: 52.5
     fiber_g: 11.2
-    sugar_g: 9.2
-    sodium_mg: 138
-    availableCarb_g: 41.8
+    sugar_g: 9.1
+    sodium_mg: 136
+    availableCarb_g: 41.2
   glycemic:
-    gi: 32
-    gl: 13
+    gi: 42
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -160,55 +158,54 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -7
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.36
+    aromaticAdjustment: -0.3
   balance:
     score: 7
     band: high
-    nrf: 61.4
-    nr: 65
-    lim: 3.5
+    nrf: 62.2
+    nr: 65.6
+    lim: 3.4
     penalties:
-      satFat: 1.7
+      satFat: 1.6
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "dry lentil pasta"
-        pct: 61
+        pct: 60
       - name: "cashews"
-        pct: 19
+        pct: 20
       - name: "diced tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    thiamin: 87
-    copper: 84
-    manganese: 61
-    folate: 41
-    vitC: 33
-    vitB6: 33
-    iron: 33
-    vitK: 31
-    zinc: 27
-    pantothenicAcid: 24
-    phosphorus: 23
-    magnesium: 22
-    riboflavin: 21
-    potassium: 20
-    niacin: 17
-    choline: 14
-    vitE: 11
+    thiamin: 63
+    copper: 53
+    vitC: 32
+    iron: 32
+    manganese: 26
+    vitK: 25
+    magnesium: 24
+    vitB6: 21
+    potassium: 18
+    riboflavin: 15
+    phosphorus: 12
+    zinc: 12
+    niacin: 11
+    vitE: 10
+    pantothenicAcid: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 94.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

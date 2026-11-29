@@ -43,8 +43,8 @@ ingredients:
     unit: g
     item: burrata cheese
     grams: 150
-    fdcId: 170845
-    matchConfidence: medium
+    fdcId: 9000128
+    matchConfidence: high
     cooking: raw
   - raw: 20 g fresh basil
     group: Main ingredients
@@ -105,45 +105,45 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1022
-    energyKj: 4277
-    protein_g: 44
-    fat_g: 65.4
-    satFat_g: 19.8
-    carbs_g: 73.6
+    energyKcal: 1018
+    energyKj: 4258
+    protein_g: 39
+    fat_g: 66.9
+    satFat_g: 21
+    carbs_g: 74.4
     fiber_g: 12.1
     sugar_g: 5.5
-    sodium_mg: 1679
-    availableCarb_g: 61.6
+    sodium_mg: 1502
+    availableCarb_g: 62.4
   glycemic:
-    gi: 44
-    gl: 27
+    gi: 45
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 32.3
-    lim: 16.8
+    nrf: 13.2
+    nr: 30
+    lim: 16.7
     penalties:
-      satFat: 9.7
+      satFat: 10.3
       freeSugar: 0
-      sodium: 7.1
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -155,29 +155,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 151
-    manganese: 138
-    copper: 106
-    vitB12: 83
-    phosphorus: 65
-    vitK: 59
-    zinc: 56
-    calcium: 55
-    vitB6: 54
-    thiamin: 46
+    manganese: 137
+    selenium: 127
+    copper: 105
+    vitK: 57
+    vitB6: 52
+    thiamin: 44
+    phosphorus: 44
     magnesium: 40
-    riboflavin: 37
+    calcium: 39
+    zinc: 36
     vitE: 34
-    niacin: 33
+    niacin: 32
     iron: 27
     vitA: 24
-    pantothenicAcid: 22
-    folate: 17
-    potassium: 14
+    riboflavin: 21
+    pantothenicAcid: 20
+    folate: 16
+    vitB12: 12
+    potassium: 12
   processing:
-    minimallyProcessedPct: 69.9
+    minimallyProcessedPct: 70.3
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 150
-    fdcId: 172689
+    fdcId: 9000124
     matchConfidence: high
     cooking: fried
   - raw: 14 tbsp extra virgin olive oil
@@ -54,24 +54,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2655
-    protein_g: 17.1
-    fat_g: 49.6
-    satFat_g: 7.1
-    carbs_g: 38.6
-    fiber_g: 13.3
-    sugar_g: 11.6
-    sodium_mg: 222
-    availableCarb_g: 25.3
+    energyKcal: 665
+    energyKj: 2781
+    protein_g: 18.1
+    fat_g: 50.1
+    satFat_g: 7.2
+    carbs_g: 43.9
+    fiber_g: 13.9
+    sugar_g: 11.9
+    sodium_mg: 272
+    availableCarb_g: 30
   glycemic:
-    gi: 48
-    gl: 12
+    gi: 52
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: -4
@@ -79,53 +79,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 52.6
-    lim: 7.7
+    nrf: 45.4
+    nr: 53.2
+    lim: 7.8
     penalties:
-      satFat: 5.6
-      freeSugar: 0.6
-      sodium: 1.5
+      satFat: 5.4
+      freeSugar: 0.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 66
+        pct: 63
       - name: "whole-wheat breadcrumbs"
-        pct: 18
+        pct: 22
       - name: "white asparagus"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 183
-    copper: 128
-    vitE: 85
-    manganese: 73
-    iron: 64
-    thiamin: 61
+    vitK: 184
+    copper: 115
+    vitE: 93
+    manganese: 86
+    thiamin: 68
+    iron: 66
     riboflavin: 59
-    selenium: 55
-    folate: 50
-    niacin: 41
-    zinc: 31
-    vitB6: 29
+    folate: 52
+    selenium: 46
+    niacin: 44
+    zinc: 33
+    vitB6: 31
     phosphorus: 28
+    pantothenicAcid: 26
+    magnesium: 26
     vitC: 25
-    magnesium: 25
-    pantothenicAcid: 24
     potassium: 22
     vitA: 19
     choline: 17
-    calcium: 13
+    calcium: 16
   processing:
-    minimallyProcessedPct: 81.9
-    ultraProcessedPct: 18.1
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 21.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

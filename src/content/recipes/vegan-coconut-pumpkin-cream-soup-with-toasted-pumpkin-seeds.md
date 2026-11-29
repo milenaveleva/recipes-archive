@@ -86,7 +86,7 @@ ingredients:
     item: pumpkin seed oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 172370
+    fdcId: 9000129
     matchConfidence: high
     cooking: raw
   - raw: 3½ tbsp olive oil
@@ -124,11 +124,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2101
+    energyKcal: 503
+    energyKj: 2106
     protein_g: 8.6
     fat_g: 35.4
-    satFat_g: 13.3
+    satFat_g: 13.4
     carbs_g: 47.2
     fiber_g: 7.4
     sugar_g: 14.3
@@ -156,11 +156,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.3
-    nr: 86.6
-    lim: 18.3
+    nrf: 67.4
+    nr: 85.8
+    lim: 18.4
     penalties:
-      satFat: 13.2
+      satFat: 13.3
       freeSugar: 1.9
       sodium: 3.2
     coverage: 1
@@ -179,20 +179,20 @@ nutrition:
     vitC: 66
     copper: 57
     magnesium: 48
-    vitE: 47
-    vitK: 35
+    vitE: 44
     vitB6: 30
     thiamin: 28
     niacin: 28
     iron: 28
     potassium: 27
+    vitK: 25
     pantothenicAcid: 23
     phosphorus: 22
     folate: 20
     zinc: 17
     calcium: 13
   processing:
-    minimallyProcessedPct: 79.2
+    minimallyProcessedPct: 79.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

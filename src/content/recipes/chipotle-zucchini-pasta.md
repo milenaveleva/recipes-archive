@@ -35,12 +35,11 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: chipotle seasoning
-    grams: 1.3
+    grams: 1.4
     milliliters: 2.46446
-    fdcId: 171319
-    matchConfidence: medium
+    fdcId: 9000109
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 1 clove garlic, roughly chopped
     quantity: 1
     unit: clove
@@ -113,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 746
+    energyKcal: 179
+    energyKj: 747
     protein_g: 6.7
     fat_g: 8.6
-    satFat_g: 1.3
-    carbs_g: 24.1
+    satFat_g: 1.2
+    carbs_g: 24.2
     fiber_g: 7.9
-    sugar_g: 12.6
-    sodium_mg: 452
-    availableCarb_g: 16.2
+    sugar_g: 12.9
+    sodium_mg: 434
+    availableCarb_g: 16.4
   glycemic:
     gi: 26
     gl: 4
@@ -145,13 +144,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 108.3
-    nr: 123.6
-    lim: 15.3
+    nrf: 107.4
+    nr: 122.2
+    lim: 14.8
     penalties:
       satFat: 3.5
       freeSugar: 0.7
-      sodium: 11
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "mashed avocado"
@@ -163,9 +162,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 78
+    vitC: 79
     copper: 44
-    vitB6: 43
+    vitB6: 42
     manganese: 37
     riboflavin: 30
     folate: 29
@@ -173,15 +172,15 @@ nutrition:
     potassium: 27
     vitK: 23
     magnesium: 22
-    vitE: 21
+    vitE: 20
     thiamin: 20
     niacin: 19
     iron: 16
     phosphorus: 15
     zinc: 15
   processing:
-    minimallyProcessedPct: 73.9
-    ultraProcessedPct: 15.2
+    minimallyProcessedPct: 74
+    ultraProcessedPct: 15.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-26"

@@ -30,10 +30,10 @@ ingredients:
     item: wild garlic leaf
     note: ramsons
     grams: 5
-    fdcId: 169994
+    fdcId: 169230
+    proxyOk: true
     matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 100 g green asparagus
     quantity: 100
     unit: g
@@ -128,24 +128,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1259
+    energyKcal: 302
+    energyKj: 1265
     protein_g: 4.6
     fat_g: 26.9
     satFat_g: 3.7
-    carbs_g: 12.9
+    carbs_g: 13.3
     fiber_g: 4.8
     sugar_g: 5.5
     sodium_mg: 589
-    availableCarb_g: 8.1
+    availableCarb_g: 8.5
   glycemic:
-    gi: 28
+    gi: 30
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 53
   nutriScore:
     grade: C
     points: 3
@@ -153,15 +153,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.07
+    aromaticAdjustment: -0.15
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 48
+    nrf: 32.8
+    nr: 47.6
     lim: 14.8
     penalties:
       satFat: 6.2
@@ -176,12 +176,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 120
-    vitC: 43
+    vitK: 118
+    vitC: 42
     vitE: 30
+    manganese: 22
     copper: 21
-    manganese: 21
-    folate: 18
+    folate: 17
     thiamin: 15
     riboflavin: 15
     vitB6: 14

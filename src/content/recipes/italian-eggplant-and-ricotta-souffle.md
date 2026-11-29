@@ -104,7 +104,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 30
-    fdcId: 172689
+    fdcId: 9000124
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp fine salt
@@ -139,24 +139,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1793
-    protein_g: 20.7
-    fat_g: 30.5
+    energyKcal: 434
+    energyKj: 1818
+    protein_g: 20.9
+    fat_g: 30.6
     satFat_g: 10.7
-    carbs_g: 19.4
-    fiber_g: 5.2
+    carbs_g: 20.5
+    fiber_g: 5.3
     sugar_g: 6.6
-    sodium_mg: 994
-    availableCarb_g: 14.2
+    sodium_mg: 1004
+    availableCarb_g: 15.2
   glycemic:
-    gi: 21
-    gl: 3
+    gi: 24
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 28
   nutriScore:
     grade: C
     points: 5
@@ -171,11 +171,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.8
-    nr: 43.5
-    lim: 22.7
+    nrf: 21.3
+    nr: 43.9
+    lim: 22.6
     penalties:
-      satFat: 12.5
+      satFat: 12.3
       freeSugar: 0.2
       sodium: 10.1
     coverage: 1
@@ -189,29 +189,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 45
+    selenium: 43
     riboflavin: 38
     calcium: 34
+    manganese: 32
     vitB12: 31
     phosphorus: 31
     vitK: 30
-    manganese: 29
-    copper: 27
-    vitE: 26
+    vitE: 27
     pantothenicAcid: 25
     vitA: 24
+    copper: 24
     choline: 23
     zinc: 18
     vitB6: 15
     magnesium: 15
     folate: 14
     potassium: 13
-    thiamin: 11
+    thiamin: 12
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 44.4
-    ultraProcessedPct: 14.3
+    minimallyProcessedPct: 43.8
+    ultraProcessedPct: 15.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

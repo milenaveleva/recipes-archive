@@ -95,7 +95,7 @@ ingredients:
     item: tortilla chips
     note: nachos
     grams: 18
-    fdcId: 175036
+    fdcId: 9000131
     matchConfidence: high
     cooking: raw
   - raw: ¾ tbsp extra virgin olive oil
@@ -110,24 +110,24 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1047
-    protein_g: 11.5
-    fat_g: 10.1
-    satFat_g: 3.6
-    carbs_g: 34
-    fiber_g: 3.7
-    sugar_g: 11.1
-    sodium_mg: 150
-    availableCarb_g: 30.3
+    energyKcal: 263
+    energyKj: 1100
+    protein_g: 11.6
+    fat_g: 11.1
+    satFat_g: 3.7
+    carbs_g: 34.8
+    fiber_g: 3.6
+    sugar_g: 11
+    sodium_mg: 166
+    availableCarb_g: 31.2
   glycemic:
-    gi: 50
+    gi: 49
     gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -140,29 +140,29 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
-    band: moderate
-    nrf: 33
-    nr: 42.9
+    score: 4
+    band: low
+    nrf: 31.4
+    nr: 41.2
     lim: 9.8
     penalties:
-      satFat: 7.1
+      satFat: 7
       freeSugar: 0.1
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "sweetcorn"
-        pct: 52
+        pct: 49
       - name: "cheddar cheese"
-        pct: 16
+        pct: 15
       - name: "Greek yogurt"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     pantothenicAcid: 23
-    thiamin: 20
-    phosphorus: 20
+    thiamin: 19
+    phosphorus: 19
     riboflavin: 17
     niacin: 17
     magnesium: 17
@@ -170,14 +170,14 @@ nutrition:
     folate: 16
     manganese: 16
     vitB12: 14
-    selenium: 14
     copper: 14
-    zinc: 13
-    vitB6: 12
+    selenium: 13
+    zinc: 12
+    vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 5.4
+    minimallyProcessedPct: 71
+    ultraProcessedPct: 13.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

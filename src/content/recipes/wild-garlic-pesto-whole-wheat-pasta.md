@@ -24,10 +24,10 @@ ingredients:
     unit: bunch
     item: wild garlic
     grams: 100
-    fdcId: 169994
+    fdcId: 169230
+    proxyOk: true
     matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 100 g pine nuts
     group: For the pesto
     quantity: 100
@@ -88,7 +88,7 @@ ingredients:
     quantity: 150
     unit: g
     item: grated cheese
-    grams: 40
+    grams: 150
     fdcId: 173431
     matchConfidence: high
     cooking: boiled
@@ -146,27 +146,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1019
-    energyKj: 4263
-    protein_g: 36.4
-    fat_g: 69.9
-    satFat_g: 14.8
-    carbs_g: 70
-    fiber_g: 9.8
-    sugar_g: 6.8
-    sodium_mg: 1126
-    availableCarb_g: 60.2
+    energyKcal: 1163
+    energyKj: 4865
+    protein_g: 47.6
+    fat_g: 77.4
+    satFat_g: 19.5
+    carbs_g: 78.1
+    fiber_g: 9.7
+    sugar_g: 6.9
+    sodium_mg: 1597
+    availableCarb_g: 68.4
   glycemic:
-    gi: 45
-    gl: 27
+    gi: 46
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 5
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -174,51 +174,51 @@ nutrition:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.22
+    aromaticAdjustment: -0.33
   balance:
     score: 3
     band: low
-    nrf: 24.4
-    nr: 36.5
-    lim: 12.1
+    nrf: 21.9
+    nr: 36.2
+    lim: 14.4
     penalties:
-      satFat: 7.3
+      satFat: 8.4
       freeSugar: 0
-      sodium: 4.8
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 28
+        pct: 24
       - name: "olive oil"
-        pct: 20
-      - name: "pine nuts"
         pct: 17
+      - name: "pine nuts"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 213
-    vitK: 162
-    selenium: 135
-    copper: 96
-    vitE: 71
-    phosphorus: 64
-    zinc: 55
-    calcium: 52
-    magnesium: 49
-    niacin: 37
-    riboflavin: 30
-    iron: 30
-    thiamin: 29
-    vitA: 26
-    vitC: 24
-    pantothenicAcid: 23
-    folate: 22
-    vitB6: 20
-    vitB12: 15
-    potassium: 12
+    manganese: 226
+    selenium: 152
+    vitK: 123
+    copper: 101
+    phosphorus: 82
+    calcium: 80
+    vitE: 72
+    zinc: 64
+    magnesium: 51
+    niacin: 38
+    riboflavin: 37
+    vitB6: 37
+    thiamin: 32
+    iron: 31
+    vitA: 27
+    pantothenicAcid: 26
+    vitB12: 24
+    folate: 18
+    vitC: 17
+    potassium: 13
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 63.3
+    ultraProcessedPct: 9.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

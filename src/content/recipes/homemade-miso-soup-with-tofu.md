@@ -107,8 +107,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 71
+    nrf: 22.4
+    nr: 71.1
     lim: 48.7
     penalties:
       satFat: 3.3

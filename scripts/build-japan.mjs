@@ -87,6 +87,11 @@ const CURATED_EN = {
   '17045': 'Miso, rice, red (aka)',
   '17082': "Yeast, baker's, fresh (compressed)",
   '17083': "Yeast, baker's, active dry",
+  '01169': 'Rice paper (rice spring roll wrappers), dry',
+  '06019': 'Pea shoots (tōmyō), stems and leaves, raw',
+  '07111': 'Dragon fruit (pitaya), raw',
+  '16035': 'Matcha (powdered green tea)',
+  '17004': 'Doubanjiang (chili bean paste)',
 };
 
 function buildVector(main, fat, carb) {

@@ -1,0 +1,109 @@
+---
+title: Kombu Dashi
+description: A light, savoury Japanese stock made by steeping dried kombu in water, either cold overnight or gently heated.
+image: ./images/kombu-dashi.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1591849351/recipe/b7645071cbdd551c874c92cb09203bf7.jpg
+imageAlt: Kombu Dashi
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/10701923ede01d47e5bb88bf3b931115863
+  kcalPerServing: 29
+servings: 1
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: Japanese
+course: Sauce
+ingredients:
+  - raw: 10 g kombu (dried kelp)
+    quantity: 10
+    unit: g
+    item: kombu
+    note: dried kelp
+    grams: 10
+    fdcId: 82020990
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 960 ml water
+    quantity: 960
+    unit: ml
+    item: water
+    grams: 961.7
+    milliliters: 960
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 22
+    energyKj: 94
+    protein_g: 0.8
+    fat_g: 0.3
+    satFat_g: 0.1
+    carbs_g: 5.9
+    fiber_g: 3.5
+    sugar_g: 0.3
+    sodium_mg: 243
+    availableCarb_g: 2.4
+  glycemic:
+    gi: 71
+    gl: 2
+    giBand: high
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 12
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 281.8
+    nr: 330.7
+    lim: 48.9
+    penalties:
+      satFat: 1.7
+      freeSugar: 0
+      sodium: 47.2
+    coverage: 1
+    energySources:
+      - name: "kombu"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    magnesium: 24
+    selenium: 22
+    potassium: 20
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Leave the white powder on the kombu, as it carries much of the flavour; cut a few slits into the piece instead.
+2. Cold method: put the kombu and water in a jar or bottle and leave in the fridge for at least 2–3 hours, or overnight, then remove the kombu.
+3. Hot method: put the kombu and water in a pot and warm slowly over medium-low heat. Take it off the heat just before it boils and lift out the kombu.

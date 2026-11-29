@@ -1,0 +1,212 @@
+---
+title: Lentil, Broccoli and Egg Salad with Crunchy Seeds
+description: Puy lentils, steamed tenderstem broccoli, baby kale and avocado in a lemon-honey dressing, topped with jammy eggs, honey-tamari toasted seeds and basil.
+image: ./images/lentil-broccoli-and-egg-salad-with-crunchy-seeds.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1708561895/recipe/d82d5b8a9c432cc42beac2aa28341370.jpg
+imageAlt: Lentil, Broccoli and Egg Salad with Crunchy Seeds
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107019919ab09bf7ee980aa59e1ddc63b9b
+  kcalPerServing: 373
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: British
+course: Main Course
+ingredients:
+  - raw: 4 eggs
+    quantity: 4
+    item: eggs
+    grams: 176
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 200 g tenderstem broccoli, larger spears halved
+    quantity: 200
+    unit: g
+    item: tenderstem broccoli
+    note: larger spears halved
+    grams: 200
+    fdcId: 170379
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 3 tbsp mixed seeds (pumpkin and sunflower)
+    quantity: 3
+    unit: tbsp
+    item: mixed seeds
+    note: pumpkin and sunflower
+    grams: 26.3
+    milliliters: 44.3604
+    fdcId: 170562
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp honey, plus 1 tsp for the dressing
+    quantity: 1
+    unit: tbsp
+    item: honey
+    note: plus 1 tsp for the dressing
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp low-sodium soy sauce
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 85 g puy lentils, dry
+    quantity: 85
+    unit: g
+    item: puy lentils
+    note: dry
+    grams: 85
+    fdcId: 86001804
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 60 g baby kale
+    quantity: 60
+    unit: g
+    item: baby kale
+    grams: 60
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large ripe avocado, sliced
+    quantity: 1
+    unit: large
+    item: ripe avocado
+    note: sliced
+    grams: 200
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g basil leaves, fresh, chopped
+    quantity: 5
+    unit: g
+    item: basil leaves
+    note: fresh, chopped
+    grams: 5
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 378
+    energyKj: 1582
+    protein_g: 15.2
+    fat_g: 25.9
+    satFat_g: 4.3
+    carbs_g: 27.9
+    fiber_g: 11
+    sugar_g: 6.5
+    sodium_mg: 213
+    availableCarb_g: 16.9
+  glycemic:
+    gi: 35
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 26
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 57.1
+    nr: 67.7
+    lim: 10.6
+    penalties:
+      satFat: 5.7
+      freeSugar: 2.5
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 24
+      - name: "ripe avocado"
+        pct: 21
+      - name: "eggs"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 106
+    vitC: 69
+    copper: 48
+    vitE: 40
+    selenium: 37
+    pantothenicAcid: 36
+    riboflavin: 33
+    manganese: 33
+    folate: 30
+    vitB6: 26
+    choline: 23
+    phosphorus: 22
+    zinc: 21
+    iron: 20
+    thiamin: 19
+    magnesium: 19
+    potassium: 16
+    vitA: 14
+    niacin: 14
+    vitB12: 14
+  processing:
+    minimallyProcessedPct: 99.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Rinse the lentils, cover with plenty of water and simmer for 20–25 minutes, until tender but holding their shape. Drain.
+2. Put the eggs in a pan of cold water, bring to a simmer and cook for 6 minutes for slightly soft yolks. Cool under cold running water, peel and halve.
+3. Steam the broccoli for 3–4 minutes, until still firm to the bite, then refresh under cold water.
+4. Toast the seeds in a small non-stick pan over medium heat for a few minutes, then add 1 tbsp of the honey and the tamari and cook for 1–2 minutes more, until sticky. Leave to cool.
+5. Shake the olive oil, lemon juice, the remaining honey, ½ tsp water and a little salt and pepper together in a jar.
+6. Toss the warm lentils with the kale, avocado, broccoli and most of the dressing in a large bowl. Top with the eggs and seeds, drizzle over the rest of the dressing and scatter with basil.

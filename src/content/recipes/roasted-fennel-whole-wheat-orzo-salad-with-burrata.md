@@ -96,7 +96,7 @@ ingredients:
     quantity: 2
     item: burrata cheeses
     grams: 250
-    fdcId: 170845
+    fdcId: 9000128
     matchConfidence: high
     cooking: raw
   - raw: 30 g pine nuts
@@ -110,45 +110,45 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1131
-    energyKj: 4731
-    protein_g: 46.1
-    fat_g: 68.2
-    satFat_g: 22.4
-    carbs_g: 95.1
+    energyKcal: 1123
+    energyKj: 4700
+    protein_g: 37.7
+    fat_g: 70.8
+    satFat_g: 24.4
+    carbs_g: 96.4
     fiber_g: 19
     sugar_g: 22.9
-    sodium_mg: 1914
-    availableCarb_g: 76
+    sodium_mg: 1619
+    availableCarb_g: 77.4
   glycemic:
-    gi: 41
-    gl: 31
+    gi: 42
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 31
-    nr: 48.2
-    lim: 17.3
+    nrf: 27.7
+    nr: 44.9
+    lim: 17.1
     penalties:
-      satFat: 9.9
+      satFat: 10.9
       freeSugar: 0
-      sodium: 7.4
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "burrata cheeses"
@@ -160,29 +160,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 189
-    vitK: 174
-    selenium: 156
-    vitB12: 119
-    vitC: 100
-    copper: 91
-    phosphorus: 72
-    zinc: 71
-    calcium: 69
+    manganese: 187
+    vitK: 171
+    selenium: 118
+    vitC: 103
+    copper: 89
     magnesium: 53
     vitE: 51
-    riboflavin: 51
     niacin: 44
     vitA: 43
-    folate: 43
-    iron: 37
-    thiamin: 36
-    pantothenicAcid: 36
-    potassium: 32
-    vitB6: 29
-    choline: 11
+    calcium: 43
+    folate: 40
+    iron: 38
+    zinc: 37
+    phosphorus: 36
+    thiamin: 33
+    pantothenicAcid: 32
+    potassium: 30
+    vitB6: 26
+    riboflavin: 24
   processing:
-    minimallyProcessedPct: 66.9
+    minimallyProcessedPct: 67.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

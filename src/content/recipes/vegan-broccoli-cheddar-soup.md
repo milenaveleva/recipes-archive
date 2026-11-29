@@ -1,0 +1,211 @@
+---
+title: Vegan Broccoli Cheddar Soup
+description: Potato, carrot and broccoli simmered and blended with cashews, nutritional yeast and smoked paprika into a thick, cheesy-tasting soup.
+image: ./images/vegan-broccoli-cheddar-soup.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1657685797/recipe/29dcae09703ae0366a7d5c1bcb2d0d24.jpg
+imageAlt: Vegan Broccoli Cheddar Soup
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107018ccbc7bdeb703288e6a2d0aa9fc4a6
+  kcalPerServing: 209
+servings: 6
+prepTime: PT5M
+cookTime: PT25M
+totalTime: PT30M
+cuisine: American
+course: Soup
+ingredients:
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 small sweet onion, chopped
+    quantity: 1
+    unit: small
+    item: sweet onion
+    note: chopped
+    grams: 70
+    fdcId: 170008
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic, minced
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 medium russet potato, peeled and chopped
+    quantity: 1
+    unit: medium
+    item: russet potato
+    note: peeled and chopped
+    grams: 200
+    fdcId: 170027
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 medium carrots, peeled and chopped
+    quantity: 3
+    unit: medium
+    item: carrots
+    note: peeled and chopped
+    grams: 180
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 360 g broccoli, finely chopped
+    quantity: 360
+    unit: g
+    item: broccoli
+    note: finely chopped
+    grams: 360
+    fdcId: 170379
+    matchConfidence: high
+    cooking: boiled
+  - raw: 70 g cashews, raw
+    quantity: 70
+    unit: g
+    item: cashews
+    note: raw
+    grams: 70
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1.2 l water
+    quantity: 1.2
+    unit: l
+    item: water
+    grams: 1202.1
+    milliliters: 1200
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 30 g nutritional yeast
+    quantity: 30
+    unit: g
+    item: nutritional yeast
+    grams: 30
+    fdcId: 82011009
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp smoked paprika
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 200 g vegan cheddar, shredded (optional)
+    quantity: 200
+    unit: g
+    item: vegan cheddar, shredded
+    note: optional
+    grams: 200
+    fdcId: 84010574
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 286
+    energyKj: 1196
+    protein_g: 7.4
+    fat_g: 18
+    satFat_g: 8.2
+    carbs_g: 27.4
+    fiber_g: 5.5
+    sugar_g: 4.1
+    sodium_mg: 317
+    availableCarb_g: 22
+  glycemic:
+    gi: 43
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 49
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.15
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.6
+    nr: 62.8
+    lim: 19.2
+    penalties:
+      satFat: 14.4
+      freeSugar: 0
+      sodium: 4.8
+    coverage: 1
+    energySources:
+      - name: "vegan cheddar, shredded"
+        pct: 35
+      - name: "cashews"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    thiamin: 64
+    vitC: 57
+    vitK: 56
+    copper: 43
+    vitA: 28
+    vitB6: 23
+    folate: 21
+    manganese: 21
+    magnesium: 16
+    phosphorus: 16
+    pantothenicAcid: 15
+    riboflavin: 14
+    zinc: 14
+    niacin: 13
+    potassium: 13
+    vitE: 12
+    iron: 11
+  processing:
+    minimallyProcessedPct: 65.4
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - FSANZ Australian Food Composition Database Release 3
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the olive oil in a large pot over medium heat and cook the onion for about 5 minutes until soft. Add the garlic and cook for 1 minute more.
+2. Add the potato, carrots, half the broccoli, the cashews and the water. Bring to the boil, then simmer for 15 minutes until the potato is soft.
+3. Blend the soup until smooth with the nutritional yeast and smoked paprika.
+4. Return it to the pot, add the rest of the broccoli and simmer for 5 minutes until just tender. Stir in the vegan cheddar until melted, season with salt and serve.

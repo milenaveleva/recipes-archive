@@ -408,6 +408,22 @@ describe('plant milks are unfortified', () => {
   });
 });
 
+describe('generic lines get the record they mean', () => {
+  it('re-points a variety, form or namesake the matcher picks', async () => {
+    const { normalizeIngredient } = await import('./houseRules');
+    const to = (raw: string, fdcId: number) => normalizeIngredient({ raw, fdcId, grams: 100 }).value.fdcId;
+    expect(to('1 avocado', 171707)).toBe(171705);
+    expect(to('1 Florida avocado', 171707)).toBe(171707);
+    expect(to('400 g tomatoes', 321360)).toBe(170457);
+    expect(to('200 g grape tomatoes', 321360)).toBe(321360);
+    expect(to('1 tbsp rapeseed oil', 171028)).toBe(172336);
+    expect(to('1 tbsp grapeseed oil', 171028)).toBe(171028);
+    expect(to('1 tsp dried thyme', 173470)).toBe(170938);
+    expect(to('200 g Greek yogurt', 330137)).toBe(171304);
+    expect(to('200 g nonfat Greek yogurt', 330137)).toBe(330137);
+  });
+});
+
 describe('there is no Salad or Breakfast course', () => {
   it('files an imported salad as a main course, so the grain portion rule applies', async () => {
     const { normalizeRecipe } = await import('./houseRules');

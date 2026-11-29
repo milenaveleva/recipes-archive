@@ -32,10 +32,9 @@ ingredients:
     item: balsamic glaze
     grams: 32
     milliliters: 29.5736
-    fdcId: 172241
-    matchConfidence: low
+    fdcId: 9000127
+    matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: 3 tbsp olive oil
     quantity: 3
     unit: tbsp
@@ -106,19 +105,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 257
-    energyKj: 1074
-    protein_g: 4.3
+    energyKcal: 277
+    energyKj: 1160
+    protein_g: 4.2
     fat_g: 20.5
     satFat_g: 2.9
-    carbs_g: 16.9
-    fiber_g: 7
-    sugar_g: 3.6
-    sodium_mg: 195
-    availableCarb_g: 9.9
+    carbs_g: 22.2
+    fiber_g: 6.9
+    sugar_g: 7.6
+    sodium_mg: 192
+    availableCarb_g: 15.2
   glycemic:
-    gi: 34
-    gl: 3
+    gi: 44
+    gl: 7
     giBand: low
     glBand: low
     glBasis: portion
@@ -126,49 +125,49 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 5
-    band: moderate
-    nrf: 37.4
-    nr: 46.3
-    lim: 8.9
+    score: 4
+    band: low
+    nrf: 31.7
+    nr: 42.2
+    lim: 10.5
     penalties:
-      satFat: 5.6
-      freeSugar: 0
-      sodium: 3.3
+      satFat: 5.2
+      freeSugar: 2.3
+      sodium: 3
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 70
+        pct: 65
       - name: "artichokes"
-        pct: 22
+        pct: 20
       - name: "balsamic glaze"
-        pct: 5
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 33
-    vitB6: 27
     vitK: 25
     vitE: 22
-    magnesium: 19
-    manganese: 19
     folate: 18
+    magnesium: 18
+    manganese: 18
     vitC: 17
-    iron: 12
+    vitB6: 11
+    iron: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 12.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

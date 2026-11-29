@@ -1,0 +1,235 @@
+---
+title: Roasted Cabbage Steaks with Peanut Sauce
+description: Thick slices of savoy cabbage brushed with a gingery peanut, sriracha and coconut aminos sauce and roasted until golden, served on quinoa with cashews and cilantro.
+image: ./images/roasted-cabbage-steaks-with-peanut-sauce.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1688870087/recipe/f014b642239700979808315f72d32c08.jpg
+imageAlt: Roasted Cabbage Steaks with Peanut Sauce
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107018e2958a3e7761982b84a3791466023
+  kcalPerServing: 300
+servings: 4
+prepTime: PT10M
+cookTime: PT35M
+totalTime: PT45M
+cuisine: American
+course: Main Course
+ingredients:
+  - raw: 1 savoy cabbage, sliced 2.5 cm thick
+    quantity: 1
+    item: savoy cabbage
+    note: sliced 2.5 cm thick
+    grams: 800
+    fdcId: 170388
+    matchConfidence: high
+    cooking: baked
+  - raw: 85 g smooth peanut butter, unsalted
+    group: Peanut sauce
+    quantity: 85
+    unit: g
+    item: smooth peanut butter
+    note: unsalted
+    grams: 85
+    fdcId: 172470
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tsp sriracha
+    group: Peanut sauce
+    quantity: 3
+    unit: tsp
+    item: sriracha
+    grams: 19.5
+    milliliters: 14.78676
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp coconut aminos
+    group: Peanut sauce
+    quantity: 2
+    unit: tbsp
+    item: coconut aminos
+    grams: 36
+    milliliters: 29.5736
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp avocado oil
+    group: Peanut sauce
+    quantity: 1
+    unit: tbsp
+    item: avocado oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 173573
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp honey
+    group: Peanut sauce
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g fresh ginger, grated
+    group: Peanut sauce
+    quantity: 10
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 10
+    fdcId: 169231
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp warm water
+    group: Peanut sauce
+    quantity: 1
+    unit: tbsp
+    item: warm water
+    grams: 14.8
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: ½ tsp sea salt
+    group: Peanut sauce
+    quantity: 0.5
+    unit: tsp
+    item: sea salt
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 173468
+    matchConfidence: medium
+    cooking: baked
+  - raw: 320 g quinoa, dry
+    group: To serve
+    quantity: 320
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 320
+    fdcId: 168874
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 40 g roasted cashews, chopped
+    group: To serve
+    quantity: 40
+    unit: g
+    item: roasted cashews
+    note: chopped
+    grams: 40
+    fdcId: 82015054
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g cilantro, fresh, chopped
+    group: To serve
+    quantity: 10
+    unit: g
+    item: cilantro
+    note: fresh, chopped
+    grams: 10
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 602
+    energyKj: 2520
+    protein_g: 21.9
+    fat_g: 24.2
+    satFat_g: 4
+    carbs_g: 79.6
+    fiber_g: 13.9
+    sugar_g: 16.6
+    sodium_mg: 740
+    availableCarb_g: 65.7
+  glycemic:
+    gi: 50
+    gl: 33
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.2
+    nr: 53.5
+    lim: 10.3
+    penalties:
+      satFat: 3.3
+      freeSugar: 1.6
+      sodium: 5.3
+    coverage: 1
+    energySources:
+      - name: "quinoa"
+        pct: 49
+      - name: "smooth peanut butter"
+        pct: 21
+      - name: "roasted cashews"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 125
+    manganese: 110
+    copper: 99
+    magnesium: 67
+    folate: 61
+    vitC: 51
+    vitB6: 51
+    phosphorus: 43
+    zinc: 37
+    thiamin: 36
+    vitE: 34
+    iron: 30
+    niacin: 29
+    riboflavin: 27
+    potassium: 24
+    pantothenicAcid: 23
+    choline: 17
+    selenium: 17
+    vitA: 12
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 96.3
+    ultraProcessedPct: 0.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the oven to 200°C and line a large baking sheet.
+2. Whisk the peanut butter, sriracha, coconut aminos, avocado oil, honey, ginger, warm water and salt until very smooth.
+3. Lay the cabbage steaks on the sheet (about 6 should fit) and brush the sauce generously over both sides.
+4. Roast for 30–35 minutes, until golden brown and tender.
+5. Meanwhile rinse the quinoa and simmer it in twice its volume of water for about 15 minutes, until the water is absorbed.
+6. Serve the cabbage steaks on the quinoa, topped with the cashews and cilantro.
