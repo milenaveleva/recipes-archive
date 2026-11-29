@@ -13,7 +13,7 @@ prepTime: PT5M
 cookTime: PT55M
 totalTime: PT1H
 cuisine: American
-course: Dessert
+course: Snack
 ingredients:
   - raw: 65 g pumpkin seeds
     quantity: 65

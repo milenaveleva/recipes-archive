@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT10M
 totalTime: PT20M
 cuisine: American
-course: Dessert
+course: Snack
 ingredients:
   - raw: 15 g puffed brown rice
     quantity: 15

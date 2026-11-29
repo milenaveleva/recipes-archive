@@ -13,7 +13,7 @@ prepTime: PT15M
 cookTime: PT15M
 totalTime: PT30M
 cuisine: American
-course: Dessert
+course: Snack
 ingredients:
   - raw: 326 g dark chocolate chips
     quantity: 326

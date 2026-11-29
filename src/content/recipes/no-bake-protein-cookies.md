@@ -12,7 +12,7 @@ servings: 12
 prepTime: PT30M
 totalTime: PT30M
 cuisine: American
-course: Dessert
+course: Snack
 ingredients:
   - raw: 60 g walnuts
     quantity: 60

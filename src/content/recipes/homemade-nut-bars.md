@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT50M
 totalTime: PT1H
 cuisine: American
-course: Dessert
+course: Snack
 ingredients:
   - raw: 105 g almonds, lightly toasted
     quantity: 105
