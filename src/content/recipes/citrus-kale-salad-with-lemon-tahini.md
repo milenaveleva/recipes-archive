@@ -87,8 +87,8 @@ ingredients:
     unit: g
     item: tahini
     grams: 120
-    fdcId: 170189
-    matchConfidence: medium
+    fdcId: 169410
+    matchConfidence: high
     cooking: raw
   - raw: 60 ml cold water
     group: Dressing
@@ -143,24 +143,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2817
-    protein_g: 17.7
-    fat_g: 53.1
-    satFat_g: 7
-    carbs_g: 44.9
+    energyKcal: 658
+    energyKj: 2754
+    protein_g: 18.2
+    fat_g: 49.6
+    satFat_g: 6.5
+    carbs_g: 47.9
     fiber_g: 15.4
     sugar_g: 15.8
-    sodium_mg: 171
-    availableCarb_g: 29.6
+    sodium_mg: 147
+    availableCarb_g: 32.6
   glycemic:
-    gi: 41
-    gl: 12
+    gi: 39
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 21
   nutriScore:
     grade: A
     points: -1
@@ -168,24 +168,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.2
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 51.9
-    lim: 6.4
+    nrf: 44.5
+    nr: 50.5
+    lim: 6
     penalties:
-      satFat: 5.2
+      satFat: 4.9
       freeSugar: 0.1
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 53
+        pct: 52
       - name: "avocado"
         pct: 18
       - name: "sunflower seeds"
@@ -195,23 +195,23 @@ nutrition:
   micronutrients:
     copper: 162
     vitK: 108
-    thiamin: 82
+    thiamin: 85
     manganese: 75
     vitC: 63
-    vitE: 51
-    phosphorus: 50
-    riboflavin: 49
-    selenium: 49
+    vitE: 55
+    phosphorus: 51
+    riboflavin: 50
     folate: 42
-    iron: 40
+    niacin: 40
     zinc: 39
-    niacin: 38
-    magnesium: 37
+    magnesium: 38
     pantothenicAcid: 36
     vitB6: 32
-    calcium: 32
+    calcium: 31
     potassium: 23
+    iron: 19
     vitA: 12
+    selenium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

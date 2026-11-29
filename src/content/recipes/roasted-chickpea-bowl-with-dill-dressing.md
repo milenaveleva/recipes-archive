@@ -24,7 +24,7 @@ ingredients:
     item: brown rice
     note: dry
     grams: 240
-    fdcId: 169706
+    fdcId: 169703
     matchConfidence: high
     cooking: boiled
   - raw: 82 g chickpeas, dry
@@ -40,7 +40,7 @@ ingredients:
     quantity: 1
     item: cucumber
     grams: 200
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 150 g cottage cheese
@@ -95,16 +95,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1975
-    protein_g: 19.5
-    fat_g: 4.9
+    energyKcal: 479
+    energyKj: 2005
+    protein_g: 19.6
+    fat_g: 5.2
     satFat_g: 1.1
-    carbs_g: 88.4
-    fiber_g: 8.3
-    sugar_g: 10.3
+    carbs_g: 89.4
+    fiber_g: 8.4
+    sugar_g: 10.5
     sodium_mg: 273
-    availableCarb_g: 80
+    availableCarb_g: 81
   glycemic:
     gi: 60
     gl: 48
@@ -112,7 +112,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -127,9 +127,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.2
-    nr: 39.8
-    lim: 3.7
+    nrf: 34.3
+    nr: 37.9
+    lim: 3.6
     penalties:
       satFat: 1.2
       freeSugar: 0
@@ -145,23 +145,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 191
-    copper: 52
-    magnesium: 38
-    vitB6: 37
-    thiamin: 35
-    pantothenicAcid: 32
+    manganese: 160
+    copper: 51
+    thiamin: 42
+    niacin: 38
+    vitB6: 35
+    phosphorus: 34
+    selenium: 34
+    magnesium: 33
     folate: 31
-    phosphorus: 31
-    niacin: 27
-    zinc: 26
+    pantothenicAcid: 27
+    zinc: 27
     vitC: 24
-    iron: 19
+    riboflavin: 19
+    iron: 17
     potassium: 17
-    riboflavin: 16
+    vitK: 13
     vitB12: 13
+    choline: 10
   processing:
-    minimallyProcessedPct: 92.4
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

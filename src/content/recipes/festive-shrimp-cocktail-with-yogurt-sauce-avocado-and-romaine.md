@@ -31,7 +31,7 @@ ingredients:
     quantity: 2
     item: ripe avocados
     grams: 300
-    fdcId: 171706
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon or lime juice
@@ -40,8 +40,8 @@ ingredients:
     item: lemon or lime juice
     grams: 46
     milliliters: 45
-    fdcId: 168156
-    matchConfidence: medium
+    fdcId: 167747
+    matchConfidence: high
     cooking: raw
   - raw: 60 g Greek yogurt
     quantity: 60
@@ -136,18 +136,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 420
-    energyKj: 1757
+    energyKcal: 414
+    energyKj: 1733
     protein_g: 57.5
-    fat_g: 17.3
+    fat_g: 16.8
     satFat_g: 2.7
-    carbs_g: 12.5
-    fiber_g: 6.3
-    sugar_g: 3.5
-    sodium_mg: 617
-    availableCarb_g: 6.2
+    carbs_g: 12.3
+    fiber_g: 6.2
+    sugar_g: 3.9
+    sodium_mg: 616
+    availableCarb_g: 6
   glycemic:
-    gi: 25
+    gi: 26
     gl: 2
     giBand: low
     glBand: low
@@ -168,44 +168,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.1
-    nr: 71.6
-    lim: 10.5
+    nrf: 62.2
+    nr: 72.9
+    lim: 10.6
     penalties:
-      satFat: 3.2
-      freeSugar: 0.8
-      sodium: 6.4
+      satFat: 3.3
+      freeSugar: 0.9
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "king prawns (or shrimp)"
-        pct: 54
+        pct: 55
       - name: "ripe avocados"
-        pct: 30
+        pct: 29
       - name: "olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 135
+    copper: 137
     vitK: 75
     phosphorus: 52
     zinc: 39
-    folate: 35
+    folate: 34
     vitE: 33
     magnesium: 30
     potassium: 27
     vitA: 26
-    pantothenicAcid: 25
-    vitB6: 17
+    pantothenicAcid: 24
+    vitC: 18
     calcium: 17
-    vitC: 16
-    riboflavin: 16
+    vitB6: 16
+    riboflavin: 15
     iron: 14
-    manganese: 14
-    niacin: 11
+    manganese: 13
+    niacin: 10
   processing:
-    minimallyProcessedPct: 97.9
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 2.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

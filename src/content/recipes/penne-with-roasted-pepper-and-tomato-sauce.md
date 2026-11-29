@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: red bell pepper
     grams: 200
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: boiled
   - raw: 220 g canned chopped tomatoes
@@ -127,17 +127,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 420
-    energyKj: 1757
+    energyKj: 1759
     protein_g: 13.2
-    fat_g: 12.9
+    fat_g: 12.8
     satFat_g: 1.8
-    carbs_g: 69.7
-    fiber_g: 10.1
+    carbs_g: 70
+    fiber_g: 9.6
     sugar_g: 8.3
-    sodium_mg: 423
-    availableCarb_g: 59.6
+    sodium_mg: 422
+    availableCarb_g: 59.9
   glycemic:
-    gi: 46
+    gi: 45
     gl: 27
     giBand: low
     glBand: medium
@@ -156,10 +156,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.9
-    nr: 52.5
+    score: 7
+    band: high
+    nrf: 46.8
+    nr: 53.4
     lim: 6.6
     penalties:
       satFat: 2.2
@@ -176,8 +176,8 @@ nutrition:
   micronutrients:
     manganese: 115
     selenium: 114
-    vitC: 65
-    copper: 56
+    vitC: 72
+    copper: 57
     niacin: 36
     vitB6: 27
     thiamin: 26
@@ -186,9 +186,9 @@ nutrition:
     vitE: 23
     phosphorus: 22
     vitK: 21
+    riboflavin: 20
     pantothenicAcid: 20
     iron: 19
-    riboflavin: 18
     folate: 17
     vitA: 11
   processing:

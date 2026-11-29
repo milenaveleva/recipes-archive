@@ -38,7 +38,7 @@ ingredients:
     item: red lentils
     note: dry
     grams: 145
-    fdcId: 82020535
+    fdcId: 174284
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp tahini
@@ -126,64 +126,64 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 681
-    protein_g: 10.4
-    fat_g: 3.4
-    satFat_g: 0.5
-    carbs_g: 26.5
-    fiber_g: 6.6
+    energyKcal: 171
+    energyKj: 717
+    protein_g: 9.3
+    fat_g: 3.8
+    satFat_g: 0.6
+    carbs_g: 27.3
+    fiber_g: 5.3
     sugar_g: 3.5
     sodium_mg: 71
-    availableCarb_g: 19.9
+    availableCarb_g: 22
   glycemic:
-    gi: 43
+    gi: 39
     gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 70
   nutriScore:
     grade: A
-    points: -9
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 7
-    band: high
-    nrf: 52.1
-    nr: 55.8
+    score: 6
+    band: moderate
+    nrf: 45.8
+    nr: 49.5
     lim: 3.7
     penalties:
-      satFat: 1.5
+      satFat: 1.6
       freeSugar: 0.3
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 59
+        pct: 61
       - name: "tahini"
-        pct: 21
+        pct: 20
       - name: "beetroot"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 35
-    manganese: 32
-    folate: 15
-    thiamin: 14
-    iron: 14
-    zinc: 14
-    phosphorus: 13
+    copper: 45
+    manganese: 39
+    folate: 17
+    thiamin: 16
+    iron: 15
+    zinc: 13
     vitB6: 12
+    phosphorus: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -192,7 +192,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

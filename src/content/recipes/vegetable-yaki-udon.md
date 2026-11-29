@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: mushrooms
     grams: 300
-    fdcId: 1999629
+    fdcId: 169251
     matchConfidence: high
     cooking: fried
   - raw: 30 g spring onions
@@ -107,16 +107,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 769
-    energyKj: 3218
-    protein_g: 17.6
-    fat_g: 48.8
+    energyKcal: 765
+    energyKj: 3199
+    protein_g: 17.9
+    fat_g: 48.7
     satFat_g: 7.4
-    carbs_g: 74.8
-    fiber_g: 10.6
+    carbs_g: 73.6
+    fiber_g: 9.5
     sugar_g: 11.6
-    sodium_mg: 661
-    availableCarb_g: 63.6
+    sodium_mg: 659
+    availableCarb_g: 64.1
   glycemic:
     gi: 49
     gl: 31
@@ -124,7 +124,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 3
@@ -139,11 +139,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.8
-    nr: 22.9
+    nrf: 12.4
+    nr: 22.6
     lim: 10.1
     penalties:
-      satFat: 4.8
+      satFat: 4.9
       freeSugar: 1.5
       sodium: 3.7
     coverage: 1
@@ -152,27 +152,25 @@ nutrition:
         pct: 53
       - name: "whole-wheat udon noodles"
         pct: 37
-      - name: "mushrooms"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 169
+    selenium: 140
     manganese: 118
-    copper: 110
+    copper: 98
     vitK: 97
-    riboflavin: 63
-    niacin: 63
+    niacin: 61
+    riboflavin: 59
     pantothenicAcid: 56
-    phosphorus: 33
+    phosphorus: 32
     zinc: 31
     vitE: 29
+    thiamin: 28
     magnesium: 28
-    thiamin: 27
-    vitB6: 22
+    vitB6: 24
+    iron: 19
     folate: 18
-    iron: 17
-    potassium: 17
+    potassium: 15
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0

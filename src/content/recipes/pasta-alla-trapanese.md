@@ -42,8 +42,8 @@ ingredients:
     unit: g
     item: almonds
     grams: 60
-    fdcId: 2346393
-    matchConfidence: medium
+    fdcId: 170567
+    matchConfidence: high
     cooking: baked
   - raw: 30 g fresh basil
     group: Sauce and pasta
@@ -99,21 +99,21 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 50
-    fdcId: 173431
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2429
-    protein_g: 20.9
-    fat_g: 27.8
-    satFat_g: 5.1
-    carbs_g: 69.5
-    fiber_g: 10.9
-    sugar_g: 7.5
-    sodium_mg: 706
-    availableCarb_g: 58.6
+    energyKcal: 577
+    energyKj: 2414
+    protein_g: 20.6
+    fat_g: 27.4
+    satFat_g: 4.8
+    carbs_g: 69.7
+    fiber_g: 11.1
+    sugar_g: 7.4
+    sodium_mg: 641
+    availableCarb_g: 58.5
   glycemic:
     gi: 46
     gl: 27
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 43.5
-    lim: 9.7
+    nrf: 34.7
+    nr: 43.7
+    lim: 9
     penalties:
-      satFat: 4.4
+      satFat: 4.2
       freeSugar: 0
-      sodium: 5.3
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (busiate or fusilli)"
@@ -154,16 +154,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 132
+    manganese: 133
     selenium: 120
-    copper: 67
+    copper: 69
     vitE: 49
     vitK: 38
-    magnesium: 36
+    magnesium: 37
     niacin: 35
-    phosphorus: 35
+    phosphorus: 34
     zinc: 32
-    riboflavin: 29
+    riboflavin: 28
     thiamin: 26
     vitC: 23
     pantothenicAcid: 21
@@ -174,7 +174,7 @@ nutrition:
     potassium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 91.1
+    minimallyProcessedPct: 91.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

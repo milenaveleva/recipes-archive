@@ -64,7 +64,7 @@ ingredients:
     item: white beans
     note: dry
     grams: 50
-    fdcId: 82020501
+    fdcId: 175202
     matchConfidence: high
     cooking: boiled
   - raw: 80 g hemp hearts
@@ -81,7 +81,7 @@ ingredients:
     item: white miso
     grams: 17.2
     milliliters: 14.7868
-    fdcId: 172442
+    fdcId: 81017044
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp nutritional yeast
@@ -123,16 +123,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 920
-    protein_g: 12.5
-    fat_g: 12.6
-    satFat_g: 1.3
-    carbs_g: 19.7
-    fiber_g: 7.3
+    energyKcal: 224
+    energyKj: 938
+    protein_g: 12.9
+    fat_g: 12.4
+    satFat_g: 1.2
+    carbs_g: 20.2
+    fiber_g: 7.1
     sugar_g: 3.3
-    sodium_mg: 374
-    availableCarb_g: 12.4
+    sodium_mg: 317
+    availableCarb_g: 13.1
   glycemic:
     gi: 36
     gl: 5
@@ -140,7 +140,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 13
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: -2
@@ -155,48 +155,49 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.7
-    nr: 85
-    lim: 10.3
+    nrf: 75.5
+    nr: 84.5
+    lim: 9
     penalties:
-      satFat: 2.8
+      satFat: 2.7
       freeSugar: 0.1
-      sodium: 7.4
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 50
+        pct: 49
       - name: "white beans"
-        pct: 17
+        pct: 19
       - name: "artichoke hearts in brine"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 143
-    manganese: 101
-    copper: 58
+    manganese: 98
+    copper: 60
     magnesium: 49
     thiamin: 40
-    phosphorus: 36
-    folate: 27
+    phosphorus: 35
+    folate: 28
     zinc: 27
-    iron: 22
-    niacin: 19
-    vitA: 17
+    iron: 23
+    niacin: 20
+    potassium: 17
+    vitA: 16
     vitB6: 16
-    potassium: 16
     vitC: 14
     riboflavin: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 82.3
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 82.5
+    ultraProcessedPct: 6.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
     - ANSES Ciqual French food composition table 2020
     - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

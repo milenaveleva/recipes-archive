@@ -25,7 +25,7 @@ ingredients:
     unit: g
     item: frozen raspberries
     grams: 125
-    fdcId: 168209
+    fdcId: 167755
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 150
-    fdcId: 168173
+    fdcId: 167762
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -69,27 +69,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 843
-    protein_g: 3.6
+    energyKcal: 197
+    energyKj: 824
+    protein_g: 3.9
     fat_g: 1.4
     satFat_g: 0.5
-    carbs_g: 48.6
-    fiber_g: 9.5
-    sugar_g: 26.6
-    sodium_mg: 194
-    availableCarb_g: 39.1
+    carbs_g: 47.1
+    fiber_g: 10.8
+    sugar_g: 25.5
+    sodium_mg: 192
+    availableCarb_g: 36.3
   glycemic:
     gi: 42
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1
@@ -100,8 +100,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.8
-    nr: 86.4
+    nrf: 85.2
+    nr: 100.8
     lim: 15.6
     penalties:
       satFat: 1.3
@@ -110,7 +110,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 52
+        pct: 53
       - name: "frozen raspberries"
         pct: 17
       - name: "coconut water"
@@ -118,18 +118,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 63
-    manganese: 54
-    vitB6: 32
+    vitC: 83
+    manganese: 58
+    vitB6: 33
     copper: 29
     magnesium: 24
     potassium: 23
-    riboflavin: 22
-    pantothenicAcid: 16
+    riboflavin: 18
+    pantothenicAcid: 15
     folate: 15
-    thiamin: 13
-    niacin: 11
-    iron: 11
+    thiamin: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

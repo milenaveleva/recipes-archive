@@ -54,7 +54,7 @@ ingredients:
     unit: small
     item: red chilli
     grams: 10
-    fdcId: 84002901
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 4 sun-dried tomatoes
@@ -123,7 +123,7 @@ ingredients:
     item: whole-wheat pasta
     note: dry
     grams: 320
-    fdcId: 82009870
+    fdcId: 169738
     matchConfidence: high
     cooking: boiled
   - raw: 4 tbsp pumpkin seeds
@@ -145,19 +145,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2064
-    protein_g: 15.3
-    fat_g: 13.1
-    satFat_g: 2
-    carbs_g: 85.1
-    fiber_g: 10.6
-    sugar_g: 9
+    energyKcal: 492
+    energyKj: 2060
+    protein_g: 17
+    fat_g: 13.6
+    satFat_g: 2.1
+    carbs_g: 84.7
+    fiber_g: 13
+    sugar_g: 9.8
     sodium_mg: 1203
-    availableCarb_g: 74.4
+    availableCarb_g: 71.8
   glycemic:
     gi: 49
-    gl: 36
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
@@ -165,7 +165,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -175,10 +175,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.2
-    nr: 58.9
+    score: 7
+    band: high
+    nrf: 50.4
+    nr: 63.1
     lim: 12.7
     penalties:
       satFat: 2.1
@@ -195,23 +195,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 106
+    manganese: 147
+    selenium: 122
+    copper: 78
     vitA: 72
-    magnesium: 40
-    copper: 38
-    vitB6: 37
-    pantothenicAcid: 36
-    vitC: 33
-    niacin: 28
-    zinc: 28
-    thiamin: 26
-    phosphorus: 26
-    iron: 25
-    vitE: 23
+    niacin: 53
+    magnesium: 48
+    vitB6: 43
+    pantothenicAcid: 39
+    phosphorus: 37
+    zinc: 35
+    thiamin: 33
+    vitC: 32
+    iron: 26
+    vitE: 24
+    riboflavin: 24
+    folate: 21
     potassium: 20
-    riboflavin: 17
-    selenium: 17
-    folate: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -221,7 +221,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -31,15 +31,15 @@ ingredients:
     unit: g
     item: zucchini
     grams: 200
-    fdcId: 2685568
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: baked
   - raw: 300 g red bell pepper
     quantity: 300
     unit: g
     item: red bell pepper
     grams: 300
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: baked
   - raw: 500 g tomatoes
@@ -131,16 +131,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 521
-    energyKj: 2178
-    protein_g: 16
-    fat_g: 18.8
+    energyKcal: 522
+    energyKj: 2183
+    protein_g: 16.1
+    fat_g: 18.7
     satFat_g: 2.5
-    carbs_g: 80.1
-    fiber_g: 13.1
+    carbs_g: 80.4
+    fiber_g: 12.5
     sugar_g: 14
-    sodium_mg: 97
-    availableCarb_g: 67
+    sodium_mg: 98
+    availableCarb_g: 67.2
   glycemic:
     gi: 45
     gl: 30
@@ -163,8 +163,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.5
-    nr: 75.7
+    nrf: 74.2
+    nr: 77.4
     lim: 3.2
     penalties:
       satFat: 2.4
@@ -181,23 +181,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 133
-    vitC: 122
+    manganese: 134
+    vitC: 133
     selenium: 115
-    copper: 67
+    copper: 68
     vitA: 66
     vitK: 46
-    vitB6: 44
+    vitB6: 45
     niacin: 42
     vitE: 41
     magnesium: 34
-    thiamin: 31
+    thiamin: 32
     zinc: 30
     phosphorus: 29
     folate: 28
+    riboflavin: 27
     pantothenicAcid: 26
-    riboflavin: 24
-    iron: 23
+    iron: 24
     potassium: 21
   processing:
     minimallyProcessedPct: 88.9

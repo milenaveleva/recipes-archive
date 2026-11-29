@@ -29,7 +29,7 @@ ingredients:
     item: raw almonds
     note: roughly chopped
     grams: 210
-    fdcId: 86000035
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 130 g pumpkin seeds
@@ -124,27 +124,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 703
-    energyKj: 2942
+    energyKcal: 694
+    energyKj: 2902
     protein_g: 19.8
-    fat_g: 50.3
-    satFat_g: 11.2
-    carbs_g: 50.3
-    fiber_g: 12
-    sugar_g: 19.7
+    fat_g: 49.5
+    satFat_g: 11.1
+    carbs_g: 51.4
+    fiber_g: 12.7
+    sugar_g: 18.9
     sodium_mg: 201
-    availableCarb_g: 38.3
+    availableCarb_g: 38.7
   glycemic:
-    gi: 55
-    gl: 21
+    gi: 52
+    gl: 20
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -153,19 +153,19 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.9
-    nr: 39.6
+    nrf: 27.6
+    nr: 41.4
     lim: 13.7
     penalties:
       satFat: 8
       freeSugar: 4.5
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "raw almonds"
-        pct: 30
+        pct: 29
       - name: "pumpkin seeds"
         pct: 17
       - name: "rolled oats"
@@ -173,21 +173,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 156
-    copper: 104
-    vitE: 70
-    magnesium: 68
+    manganese: 154
+    copper: 106
+    vitE: 75
+    magnesium: 69
     phosphorus: 41
-    zinc: 39
-    riboflavin: 31
+    zinc: 38
+    riboflavin: 36
     iron: 29
-    selenium: 23
-    thiamin: 18
-    niacin: 16
+    selenium: 24
+    thiamin: 20
+    niacin: 19
+    pantothenicAcid: 15
     potassium: 14
-    pantothenicAcid: 13
     calcium: 12
-    folate: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -196,7 +195,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

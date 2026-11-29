@@ -21,7 +21,7 @@ ingredients:
     item: chickpeas
     note: dry
     grams: 100
-    fdcId: 2644282
+    fdcId: 173756
     matchConfidence: high
     cooking: boiled
   - raw: 70 g red cabbage, shredded
@@ -106,19 +106,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2082
-    protein_g: 25.7
-    fat_g: 9.4
-    satFat_g: 2.5
-    carbs_g: 85.3
-    fiber_g: 19.6
-    sugar_g: 23.1
-    sodium_mg: 98
-    availableCarb_g: 65.7
+    energyKcal: 504
+    energyKj: 2107
+    protein_g: 24.9
+    fat_g: 9.2
+    satFat_g: 2.4
+    carbs_g: 87.9
+    fiber_g: 19.8
+    sugar_g: 23.3
+    sodium_mg: 112
+    availableCarb_g: 68.1
   glycemic:
     gi: 36
-    gl: 24
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -126,24 +126,24 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 84.4
-    nr: 91.2
-    lim: 6.9
+    nrf: 81.8
+    nr: 85.5
+    lim: 3.7
     penalties:
-      satFat: 2.5
-      freeSugar: 3.5
-      sodium: 0.9
+      satFat: 2.4
+      freeSugar: 0.3
+      sodium: 1
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -153,26 +153,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 234
-    manganese: 208
+    vitK: 241
+    manganese: 233
     vitC: 106
-    copper: 84
+    folate: 100
+    copper: 74
     vitA: 62
-    magnesium: 43
-    iron: 41
-    folate: 37
-    potassium: 32
-    zinc: 32
-    phosphorus: 31
+    vitB6: 44
+    iron: 38
+    thiamin: 36
+    magnesium: 33
+    zinc: 29
     vitE: 27
-    vitB6: 23
-    calcium: 20
-    riboflavin: 16
-    thiamin: 12
-    niacin: 10
+    riboflavin: 27
+    potassium: 27
+    pantothenicAcid: 26
+    choline: 24
+    phosphorus: 24
+    calcium: 17
+    niacin: 16
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 4.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"

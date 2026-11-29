@@ -214,7 +214,7 @@ ingredients:
     item: mint
     note: fresh, chopped
     grams: 10
-    fdcId: 82011027
+    fdcId: 173475
     matchConfidence: high
     cooking: raw
   - raw: salt, to taste
@@ -250,21 +250,21 @@ ingredients:
     item: pomegranate arils
     note: optional
     grams: 30
-    fdcId: 82013018
-    matchConfidence: medium
+    fdcId: 169134
+    matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1622
-    protein_g: 12.8
+    energyKcal: 387
+    energyKj: 1621
+    protein_g: 12.9
     fat_g: 27.2
     satFat_g: 4
-    carbs_g: 29.5
-    fiber_g: 9.7
-    sugar_g: 10
+    carbs_g: 29.6
+    fiber_g: 9.9
+    sugar_g: 9.8
     sodium_mg: 937
-    availableCarb_g: 19.8
+    availableCarb_g: 19.7
   glycemic:
     gi: 30
     gl: 6
@@ -287,8 +287,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.3
-    nr: 91.2
+    nrf: 75.5
+    nr: 91.4
     lim: 15.9
     penalties:
       satFat: 5.1
@@ -306,16 +306,16 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 165
-    vitK: 71
-    manganese: 54
-    folate: 47
+    vitK: 73
+    manganese: 55
+    folate: 48
     pantothenicAcid: 42
-    copper: 41
+    copper: 42
     vitB6: 40
-    vitE: 34
+    vitE: 33
     potassium: 28
-    iron: 26
-    choline: 25
+    iron: 27
+    choline: 26
     magnesium: 22
     phosphorus: 19
     riboflavin: 18
@@ -324,7 +324,7 @@ nutrition:
     niacin: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 83.9
+    minimallyProcessedPct: 83.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

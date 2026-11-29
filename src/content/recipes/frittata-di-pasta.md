@@ -25,7 +25,7 @@ ingredients:
     note: dry
     group: Main ingredients
     grams: 110
-    fdcId: 82009870
+    fdcId: 169738
     matchConfidence: high
     cooking: fried
   - raw: 4 eggs
@@ -42,8 +42,8 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 100
-    fdcId: 171247
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: fried
   - raw: 100 g mozzarella, diced
     group: Main ingredients
@@ -96,78 +96,80 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1753
-    protein_g: 22.5
-    fat_g: 24.6
-    satFat_g: 9.9
-    carbs_g: 27.3
-    fiber_g: 2.2
-    sugar_g: 1.9
-    sodium_mg: 683
-    availableCarb_g: 25.1
+    energyKcal: 412
+    energyKj: 1723
+    protein_g: 24.9
+    fat_g: 24.1
+    satFat_g: 9.8
+    carbs_g: 24.5
+    fiber_g: 3
+    sugar_g: 2.1
+    sodium_mg: 528
+    availableCarb_g: 21.5
   glycemic:
-    gi: 37
-    gl: 9
+    gi: 35
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 82
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 2
-    band: poor
-    nrf: 14.7
-    nr: 33.7
-    lim: 18.9
+    score: 3
+    band: low
+    nrf: 20.7
+    nr: 38.2
+    lim: 17.5
     penalties:
       satFat: 11.9
       freeSugar: 0
-      sodium: 7.1
+      sodium: 5.6
     coverage: 1
     energySources:
-      - name: "grated Parmesan"
-        pct: 25
       - name: "whole-wheat pasta"
-        pct: 23
+        pct: 24
+      - name: "grated Parmesan"
+        pct: 24
       - name: "mozzarella"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 54
-    vitB12: 37
-    riboflavin: 31
-    phosphorus: 31
-    calcium: 29
+    selenium: 85
+    manganese: 39
+    vitB12: 36
+    calcium: 36
+    phosphorus: 36
+    riboflavin: 33
     zinc: 27
-    manganese: 25
     choline: 24
-    vitA: 21
-    pantothenicAcid: 18
-    vitE: 12
-    iron: 10
-    magnesium: 10
+    vitA: 20
+    copper: 20
+    pantothenicAcid: 19
+    magnesium: 13
+    vitE: 11
+    vitB6: 11
+    iron: 11
+    niacin: 10
   processing:
-    minimallyProcessedPct: 57.1
+    minimallyProcessedPct: 58
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

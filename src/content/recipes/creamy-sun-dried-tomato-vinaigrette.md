@@ -17,7 +17,7 @@ ingredients:
   - raw: 5 small sun-dried tomatoes, oil-packed, drained
     quantity: 5
     unit: small
-    item: sun-dried tomatoes
+    item: oil-packed sun-dried tomatoes
     note: oil-packed, drained
     grams: 28
     fdcId: 169384
@@ -131,7 +131,7 @@ nutrition:
     energySources:
       - name: "tahini"
         pct: 72
-      - name: "sun-dried tomatoes"
+      - name: "oil-packed sun-dried tomatoes"
         pct: 13
       - name: "jarred roasted red bell pepper"
         pct: 5

@@ -21,8 +21,8 @@ ingredients:
     item: whole-wheat spaghetti
     note: dry
     grams: 320
-    fdcId: 82009870
-    matchConfidence: medium
+    fdcId: 169738
+    matchConfidence: high
     cooking: boiled
   - raw: 1 large onion
     group: Main ingredients
@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: mascarpone
     grams: 200
-    fdcId: 83120490
+    fdcId: 82019584
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tbsp extra virgin olive oil
@@ -121,77 +121,78 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 700
-    energyKj: 2927
-    protein_g: 17.3
-    fat_g: 39.6
-    satFat_g: 18.4
-    carbs_g: 71.7
-    fiber_g: 7.2
-    sugar_g: 9.6
-    sodium_mg: 201
-    availableCarb_g: 64.5
+    energyKcal: 673
+    energyKj: 2818
+    protein_g: 18.9
+    fat_g: 37.4
+    satFat_g: 16.5
+    carbs_g: 71.4
+    fiber_g: 9.7
+    sugar_g: 10.3
+    sodium_mg: 182
+    availableCarb_g: 61.7
   glycemic:
     gi: 45
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 2
     band: poor
-    nrf: 15
-    nr: 29.4
-    lim: 14.4
+    nrf: 19.9
+    nr: 33.3
+    lim: 13.4
     penalties:
-      satFat: 13.1
+      satFat: 12.3
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 40
+        pct: 42
       - name: "mascarpone"
-        pct: 31
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 74
-    vitA: 30
+    selenium: 118
+    manganese: 115
+    copper: 51
+    phosphorus: 33
+    niacin: 32
+    zinc: 30
+    vitA: 29
+    magnesium: 28
+    thiamin: 26
     vitE: 25
     vitC: 23
-    phosphorus: 23
-    zinc: 23
-    magnesium: 21
-    thiamin: 19
-    calcium: 19
-    vitK: 18
-    pantothenicAcid: 18
-    riboflavin: 17
-    vitB6: 15
-    iron: 15
-    selenium: 15
-    vitB12: 12
+    pantothenicAcid: 22
+    riboflavin: 21
+    vitK: 20
+    vitB6: 20
+    calcium: 18
+    folate: 17
+    iron: 17
     potassium: 12
-    folate: 11
-    copper: 11
+    vitB12: 11
   processing:
-    minimallyProcessedPct: 63.3
+    minimallyProcessedPct: 65.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

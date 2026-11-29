@@ -99,7 +99,7 @@ ingredients:
     unit: g
     item: new potatoes
     grams: 300
-    fdcId: 170029
+    fdcId: 170026
     matchConfidence: high
     cooking: boiled
   - raw: ½ red onion
@@ -134,27 +134,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 513
-    energyKj: 2146
-    protein_g: 32.2
-    fat_g: 28.1
+    energyKcal: 523
+    energyKj: 2189
+    protein_g: 32.5
+    fat_g: 28
     satFat_g: 4.3
-    carbs_g: 33.7
-    fiber_g: 4.5
-    sugar_g: 6.5
-    sodium_mg: 856
-    availableCarb_g: 29.2
+    carbs_g: 36.1
+    fiber_g: 5.1
+    sugar_g: 5.8
+    sodium_mg: 839
+    availableCarb_g: 31
   glycemic:
-    gi: 53
-    gl: 15
-    giBand: low
+    gi: 57
+    gl: 18
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -166,13 +166,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 45.8
-    lim: 11.6
+    nrf: 36.9
+    nr: 48.1
+    lim: 11.2
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 0.1
-      sodium: 7.3
+      sodium: 7
     coverage: 1
     energySources:
       - name: "sea bass fillets"
@@ -180,33 +180,33 @@ nutrition:
       - name: "olive oil"
         pct: 23
       - name: "new potatoes"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 103
+    vitK: 102
     selenium: 102
-    vitB6: 55
+    vitB6: 66
+    vitC: 47
     vitD: 38
     vitE: 35
-    copper: 35
-    phosphorus: 34
-    vitC: 33
+    phosphorus: 33
+    copper: 32
     pantothenicAcid: 29
-    niacin: 28
+    niacin: 27
     magnesium: 27
     potassium: 27
     thiamin: 25
-    choline: 22
-    manganese: 22
+    manganese: 23
+    choline: 21
     riboflavin: 19
     vitB12: 17
-    iron: 14
+    iron: 15
     vitA: 13
-    folate: 13
-    zinc: 13
+    folate: 12
+    zinc: 12
   processing:
-    minimallyProcessedPct: 99.5
+    minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

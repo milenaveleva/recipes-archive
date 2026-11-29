@@ -106,20 +106,20 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 60
-    fdcId: 173431
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2400
-    protein_g: 23.5
-    fat_g: 21.5
-    satFat_g: 5.2
+    energyKcal: 570
+    energyKj: 2386
+    protein_g: 23.2
+    fat_g: 21.2
+    satFat_g: 4.8
     carbs_g: 79.2
     fiber_g: 12.4
-    sugar_g: 5.6
-    sodium_mg: 994
+    sugar_g: 5.5
+    sodium_mg: 916
     availableCarb_g: 66.8
   glycemic:
     gi: 50
@@ -131,7 +131,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
+    nrf: 44.5
     nr: 56
-    lim: 12.3
+    lim: 11.5
     penalties:
-      satFat: 4.5
+      satFat: 4.2
       freeSugar: 0.3
-      sodium: 7.5
+      sodium: 7
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
         pct: 49
       - name: "extra virgin olive oil"
         pct: 21
-      - name: "Parmesan"
-        pct: 11
+      - name: "whole-wheat breadcrumbs"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,21 +167,21 @@ nutrition:
     vitC: 103
     copper: 55
     niacin: 40
-    phosphorus: 38
-    zinc: 35
+    phosphorus: 37
+    zinc: 34
     thiamin: 33
     magnesium: 33
     vitB6: 30
     riboflavin: 29
-    pantothenicAcid: 28
     vitE: 27
+    pantothenicAcid: 27
     folate: 26
-    calcium: 24
+    calcium: 23
     iron: 22
     potassium: 12
   processing:
-    minimallyProcessedPct: 79.1
-    ultraProcessedPct: 10.1
+    minimallyProcessedPct: 79.5
+    ultraProcessedPct: 10.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

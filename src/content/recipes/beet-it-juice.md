@@ -64,19 +64,19 @@ ingredients:
     item: lemon
     note: peeled
     grams: 10
-    fdcId: 167746
+    fdcId: 167747
     matchConfidence: high
     cooking: raw
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1715
+    energyKcal: 409
+    energyKj: 1712
     protein_g: 7.4
     fat_g: 2
     satFat_g: 0.3
-    carbs_g: 100.5
-    fiber_g: 23
+    carbs_g: 100.2
+    fiber_g: 22.7
     sugar_g: 63.2
     sodium_mg: 364
     availableCarb_g: 77.5
@@ -102,12 +102,12 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 112.4
-    nr: 147.4
-    lim: 35
+    nrf: 111.8
+    nr: 146.9
+    lim: 35.1
     penalties:
       satFat: 0.4
-      freeSugar: 30.8
+      freeSugar: 30.9
       sodium: 3.9
     coverage: 1
     energySources:
@@ -123,7 +123,7 @@ nutrition:
     vitA: 326
     manganese: 64
     folate: 62
-    vitC: 61
+    vitC: 60
     vitK: 59
     copper: 52
     vitB6: 46
@@ -135,7 +135,7 @@ nutrition:
     magnesium: 24
     vitE: 23
     phosphorus: 18
-    iron: 17
+    iron: 16
     zinc: 15
     calcium: 13
     choline: 11

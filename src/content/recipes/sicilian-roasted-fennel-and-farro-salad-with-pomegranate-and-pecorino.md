@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: baby spinach
     grams: 100
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: raw
   - raw: 50 g shelled plain pistachios
@@ -111,16 +111,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2394
+    energyKcal: 573
+    energyKj: 2396
     protein_g: 18.8
-    fat_g: 25.1
+    fat_g: 25
     satFat_g: 5.7
-    carbs_g: 76.3
-    fiber_g: 12.5
+    carbs_g: 76.6
+    fiber_g: 12.6
     sugar_g: 15.2
-    sodium_mg: 463
-    availableCarb_g: 63.8
+    sodium_mg: 455
+    availableCarb_g: 63.9
   glycemic:
     gi: 58
     gl: 37
@@ -142,8 +142,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 45.9
+    nrf: 38.6
+    nr: 47.2
     lim: 8.6
     penalties:
       satFat: 5
@@ -161,23 +161,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 180
-    manganese: 114
-    copper: 74
-    magnesium: 39
+    manganese: 119
+    copper: 76
+    magnesium: 38
     niacin: 36
     zinc: 36
     phosphorus: 33
     thiamin: 32
     vitB6: 31
+    vitC: 29
     folate: 29
-    vitC: 28
     vitE: 28
+    iron: 26
     potassium: 25
-    iron: 24
     pantothenicAcid: 22
+    vitA: 21
     selenium: 21
     calcium: 20
-    vitA: 16
     riboflavin: 15
   processing:
     minimallyProcessedPct: 89.7

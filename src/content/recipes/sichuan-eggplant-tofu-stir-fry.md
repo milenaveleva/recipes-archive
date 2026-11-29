@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 400
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: fried
   - raw: 1 eggplant
@@ -136,19 +136,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 919
-    energyKj: 3847
-    protein_g: 46.2
-    fat_g: 43.1
-    satFat_g: 5.8
-    carbs_g: 97
-    fiber_g: 13.7
-    sugar_g: 15.3
-    sodium_mg: 908
-    availableCarb_g: 83.3
+    energyKcal: 797
+    energyKj: 3336
+    protein_g: 31.6
+    fat_g: 36.2
+    satFat_g: 5.1
+    carbs_g: 93.8
+    fiber_g: 11.1
+    sugar_g: 14.3
+    sodium_mg: 888
+    availableCarb_g: 82.7
   glycemic:
-    gi: 59
-    gl: 49
+    gi: 63
+    gl: 52
     giBand: medium
     glBand: high
     glBasis: meal
@@ -166,48 +166,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 41.3
-    nr: 50
-    lim: 8.7
+    nrf: 32.7
+    nr: 42.2
+    lim: 9.5
     penalties:
-      satFat: 3.1
-      freeSugar: 1.3
-      sodium: 4.3
+      satFat: 3.2
+      freeSugar: 1.5
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 32
+        pct: 37
       - name: "tofu"
-        pct: 31
+        pct: 21
       - name: "sunflower oil"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 240
-    copper: 153
-    calcium: 113
-    selenium: 94
-    thiamin: 66
-    magnesium: 65
-    phosphorus: 60
-    zinc: 53
-    vitB6: 51
-    niacin: 48
+    manganese: 195
+    copper: 113
+    selenium: 78
+    pantothenicAcid: 58
+    magnesium: 54
+    vitK: 51
+    calcium: 51
+    vitB6: 49
+    thiamin: 48
+    phosphorus: 47
     vitE: 46
-    vitK: 46
-    iron: 46
-    riboflavin: 33
-    folate: 30
-    pantothenicAcid: 29
-    potassium: 27
+    niacin: 46
+    zinc: 44
+    iron: 39
+    riboflavin: 26
+    potassium: 22
+    folate: 20
     vitC: 19
+    choline: 19
   processing:
-    minimallyProcessedPct: 67.2
+    minimallyProcessedPct: 77.5
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:

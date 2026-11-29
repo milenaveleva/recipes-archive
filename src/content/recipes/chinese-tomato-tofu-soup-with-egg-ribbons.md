@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 300
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: boiled
   - raw: 400 g tomatoes
@@ -137,18 +137,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1008
-    protein_g: 18.4
-    fat_g: 14.1
-    satFat_g: 2.5
-    carbs_g: 13.9
-    fiber_g: 3.5
-    sugar_g: 5
-    sodium_mg: 1286
-    availableCarb_g: 10.4
+    energyKcal: 195
+    energyKj: 817
+    protein_g: 12.9
+    fat_g: 11.5
+    satFat_g: 2.3
+    carbs_g: 12.7
+    fiber_g: 2.5
+    sugar_g: 4.7
+    sodium_mg: 1279
+    availableCarb_g: 10.2
   glycemic:
-    gi: 25
+    gi: 28
     gl: 3
     giBand: low
     glBand: low
@@ -167,46 +167,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 6
-    band: moderate
-    nrf: 44
-    nr: 72.6
-    lim: 28.6
+    score: 4
+    band: low
+    nrf: 31.5
+    nr: 66
+    lim: 34.5
     penalties:
-      satFat: 5.3
+      satFat: 5.9
       freeSugar: 0.2
-      sodium: 23.2
+      sodium: 28.5
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 45
+        pct: 32
       - name: "eggs"
-        pct: 15
+        pct: 18
       - name: "vegetable oil"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 51
-    copper: 46
-    calcium: 43
-    selenium: 38
-    vitK: 31
-    riboflavin: 20
-    phosphorus: 19
-    vitC: 18
-    thiamin: 18
-    iron: 18
-    zinc: 17
-    magnesium: 16
+    manganese: 35
+    vitK: 33
+    selenium: 32
+    copper: 31
+    pantothenicAcid: 23
+    calcium: 20
+    riboflavin: 18
+    vitC: 17
+    choline: 17
+    iron: 15
     vitB6: 14
-    choline: 13
+    phosphorus: 14
+    zinc: 13
     vitA: 12
-    pantothenicAcid: 12
-    folate: 12
-    potassium: 12
+    magnesium: 12
+    thiamin: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 50
+    minimallyProcessedPct: 61.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

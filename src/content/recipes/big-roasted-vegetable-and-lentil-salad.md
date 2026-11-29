@@ -82,7 +82,7 @@ ingredients:
     note: chopped
     grams: 9
     milliliters: 14.7868
-    fdcId: 82015054
+    fdcId: 170162
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp pistachios, chopped
@@ -168,16 +168,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1976
-    protein_g: 19.8
-    fat_g: 18.3
+    energyKcal: 469
+    energyKj: 1964
+    protein_g: 19.9
+    fat_g: 18.1
     satFat_g: 2.8
     carbs_g: 65.5
-    fiber_g: 18.1
+    fiber_g: 17.9
     sugar_g: 12.5
     sodium_mg: 318
-    availableCarb_g: 47.2
+    availableCarb_g: 47.5
   glycemic:
     gi: 38
     gl: 18
@@ -185,7 +185,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 51
   nutriScore:
     grade: A
     points: -3
@@ -199,11 +199,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.1
-    nr: 91.1
+    nrf: 85.6
+    nr: 91.6
     lim: 6
     penalties:
-      satFat: 3
+      satFat: 2.9
       freeSugar: 0.1
       sodium: 2.9
     coverage: 1
@@ -224,22 +224,22 @@ nutrition:
     manganese: 67
     riboflavin: 51
     vitB6: 51
+    selenium: 47
     pantothenicAcid: 45
-    selenium: 45
     folate: 38
     magnesium: 35
     thiamin: 34
+    iron: 30
     potassium: 30
-    iron: 29
     phosphorus: 28
-    zinc: 27
+    zinc: 28
     vitE: 21
     niacin: 15
     calcium: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 86
-    ultraProcessedPct: 14
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 14.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"

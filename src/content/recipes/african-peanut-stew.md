@@ -64,7 +64,7 @@ ingredients:
     item: green chilli
     note: chopped
     grams: 15
-    fdcId: 84002896
+    fdcId: 170497
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp paprika
@@ -169,7 +169,7 @@ ingredients:
     item: red kidney beans
     note: dry
     grams: 90
-    fdcId: 82020525
+    fdcId: 173744
     matchConfidence: high
     cooking: boiled
   - raw: ½ small butternut squash, peeled and diced
@@ -214,7 +214,7 @@ ingredients:
     item: peanuts
     note: finely chopped
     grams: 70
-    fdcId: 174263
+    fdcId: 2515376
     matchConfidence: high
     cooking: raw
   - raw: 20 g coriander, fresh, chopped
@@ -249,24 +249,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2595
-    protein_g: 25.9
-    fat_g: 31.9
-    satFat_g: 5.9
-    carbs_g: 71.2
-    fiber_g: 17.1
-    sugar_g: 23.4
-    sodium_mg: 831
-    availableCarb_g: 54
+    energyKcal: 622
+    energyKj: 2602
+    protein_g: 25.4
+    fat_g: 30.8
+    satFat_g: 5.7
+    carbs_g: 72.9
+    fiber_g: 16.4
+    sugar_g: 23.5
+    sodium_mg: 828
+    availableCarb_g: 56.4
   glycemic:
     gi: 41
-    gl: 22
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: 0
@@ -281,11 +281,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.7
-    nr: 76.6
-    lim: 12
+    nrf: 64
+    nr: 75.8
+    lim: 11.8
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 1.4
       sodium: 5.8
     coverage: 1
@@ -295,30 +295,30 @@ nutrition:
       - name: "peanuts"
         pct: 16
       - name: "red kidney beans"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 107
-    copper: 98
-    vitA: 88
-    vitC: 75
-    niacin: 75
+    manganese: 100
+    copper: 90
+    vitA: 87
+    vitC: 79
+    niacin: 71
     vitE: 60
-    vitK: 58
+    vitK: 59
+    vitB6: 53
     magnesium: 53
-    vitB6: 52
     thiamin: 48
-    folate: 47
+    folate: 48
     pantothenicAcid: 37
-    iron: 37
     phosphorus: 35
+    iron: 34
     potassium: 34
-    zinc: 30
+    zinc: 31
     riboflavin: 27
+    choline: 16
+    selenium: 16
     calcium: 15
-    choline: 11
-    selenium: 11
   processing:
     minimallyProcessedPct: 94.7
     ultraProcessedPct: 0
@@ -327,8 +327,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

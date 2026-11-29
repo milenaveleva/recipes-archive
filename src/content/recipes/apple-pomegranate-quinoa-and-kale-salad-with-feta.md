@@ -63,8 +63,8 @@ ingredients:
     item: pomegranate seeds
     grams: 44
     milliliters: 59.147
-    fdcId: 82013018
-    matchConfidence: medium
+    fdcId: 169134
+    matchConfidence: high
     cooking: raw
   - raw: 30 g walnuts, coarsely chopped
     group: Salad
@@ -73,7 +73,7 @@ ingredients:
     item: walnuts
     note: coarsely chopped
     grams: 30
-    fdcId: 86000647
+    fdcId: 170187
     matchConfidence: high
     cooking: raw
   - raw: 38 g feta, crumbled
@@ -164,16 +164,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2108
-    protein_g: 15.2
-    fat_g: 19.5
+    energyKcal: 501
+    energyKj: 2097
+    protein_g: 15.3
+    fat_g: 19.6
     satFat_g: 3.3
     carbs_g: 68.9
-    fiber_g: 9.2
+    fiber_g: 9.4
     sugar_g: 14.6
     sodium_mg: 275
-    availableCarb_g: 59.7
+    availableCarb_g: 59.5
   glycemic:
     gi: 52
     gl: 31
@@ -189,16 +189,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 5
     band: moderate
-    nrf: 38.9
-    nr: 46.3
-    lim: 7.4
+    nrf: 39.4
+    nr: 46.9
+    lim: 7.5
     penalties:
       satFat: 3.3
       freeSugar: 1.7
@@ -206,7 +206,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 58
+        pct: 59
       - name: "extra virgin olive oil"
         pct: 12
       - name: "walnuts"
@@ -214,25 +214,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 111
-    manganese: 97
-    copper: 65
+    vitK: 112
+    manganese: 100
+    copper: 70
     magnesium: 45
     vitC: 38
-    riboflavin: 35
+    riboflavin: 36
     folate: 35
     phosphorus: 35
-    vitB6: 30
+    vitB6: 32
     zinc: 29
     thiamin: 27
     iron: 25
     vitE: 23
+    selenium: 17
     pantothenicAcid: 16
-    selenium: 16
+    potassium: 15
     calcium: 14
-    potassium: 14
     niacin: 12
-    choline: 11
+    choline: 12
     vitA: 10
   processing:
     minimallyProcessedPct: 95
@@ -243,7 +243,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

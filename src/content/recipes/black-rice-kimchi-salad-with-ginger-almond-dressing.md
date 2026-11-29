@@ -71,7 +71,7 @@ ingredients:
     item: cucumber
     note: diced
     grams: 300
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 16 g cilantro, fresh, chopped
@@ -128,8 +128,8 @@ ingredients:
     item: almond butter
     grams: 32
     milliliters: 29.5736
-    fdcId: 2262074
-    matchConfidence: medium
+    fdcId: 168588
+    matchConfidence: high
     cooking: raw
   - raw: 6 g fresh ginger, grated
     group: Dressing
@@ -173,24 +173,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2450
-    protein_g: 23.8
-    fat_g: 19.7
-    satFat_g: 2.6
-    carbs_g: 87
-    fiber_g: 15
-    sugar_g: 10.3
-    sodium_mg: 269
-    availableCarb_g: 72
+    energyKcal: 590
+    energyKj: 2469
+    protein_g: 23.9
+    fat_g: 19.8
+    satFat_g: 2.5
+    carbs_g: 87.9
+    fiber_g: 14.9
+    sugar_g: 10.6
+    sodium_mg: 270
+    availableCarb_g: 73
   glycemic:
-    gi: 50
+    gi: 49
     gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -1
@@ -198,16 +198,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 7
     band: high
-    nrf: 51.6
-    nr: 56.6
-    lim: 5
+    nrf: 52
+    nr: 56.9
+    lim: 4.9
     penalties:
       satFat: 2.2
       freeSugar: 0.8
@@ -224,25 +224,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 211
-    folate: 105
-    copper: 98
-    vitK: 92
+    folate: 103
+    vitK: 97
+    copper: 95
     vitC: 67
     niacin: 59
     magnesium: 55
     phosphorus: 44
     riboflavin: 43
     thiamin: 42
-    vitB6: 40
-    zinc: 36
+    vitB6: 39
+    zinc: 37
     iron: 31
     pantothenicAcid: 30
+    vitE: 29
     potassium: 29
-    vitE: 25
     choline: 17
     calcium: 15
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

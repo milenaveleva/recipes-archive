@@ -35,8 +35,8 @@ ingredients:
     item: courgette
     note: zucchini
     grams: 400
-    fdcId: 2685568
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: baked
   - raw: 160 g onion
     group: Main ingredients
@@ -126,24 +126,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1665
-    protein_g: 23.7
-    fat_g: 13.3
+    energyKcal: 399
+    energyKj: 1668
+    protein_g: 23.9
+    fat_g: 13.4
     satFat_g: 4
-    carbs_g: 49.1
-    fiber_g: 6.9
+    carbs_g: 49
+    fiber_g: 7
     sugar_g: 5.6
-    sodium_mg: 203
-    availableCarb_g: 42.2
+    sodium_mg: 207
+    availableCarb_g: 41.9
   glycemic:
-    gi: 44
+    gi: 45
     gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -158,17 +158,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 49.4
+    nrf: 42.9
+    nr: 50.2
     lim: 7.2
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (elbow macaroni)"
-        pct: 51
+        pct: 50
       - name: "eggs"
         pct: 41
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,24 +176,24 @@ nutrition:
   micronutrients:
     selenium: 145
     manganese: 84
-    riboflavin: 52
+    riboflavin: 51
     choline: 51
-    copper: 47
     vitK: 46
+    copper: 46
     pantothenicAcid: 41
     phosphorus: 35
     vitB12: 34
     zinc: 32
-    vitB6: 28
+    vitB6: 27
     vitA: 26
     niacin: 23
     iron: 23
     magnesium: 23
+    vitC: 22
     folate: 21
-    vitC: 20
-    thiamin: 18
+    thiamin: 19
     vitE: 14
-    potassium: 11
+    potassium: 12
     vitD: 10
   processing:
     minimallyProcessedPct: 98.8

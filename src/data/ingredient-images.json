@@ -1,13 +1,4 @@
 {
-  "167746": {
-    "item": "lemon",
-    "image": "167746.webp",
-    "file": "File:Lemon.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Lemon.jpg",
-    "author": "André Karwath aka Aka",
-    "licence": "CC BY-SA 2.5",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5"
-  },
   "167747": {
     "item": "lemon juice",
     "image": "167747.webp",
@@ -36,7 +27,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "167762": {
-    "item": "chopped fresh strawberries",
+    "item": "frozen strawberries",
     "image": "167762.webp",
     "file": "File:Garden strawberry (Fragaria × ananassa) halved.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_halved.jpg",
@@ -81,7 +72,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "168155": {
-    "item": "lime",
+    "item": "lime leaves",
     "image": "168155.webp",
     "file": "File:Lime - whole and halved.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Lime_-_whole_and_halved.jpg",
@@ -125,39 +116,12 @@
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "168166": {
-    "item": "raisins",
-    "image": "168166.webp",
-    "file": "File:BLACK RAISINS.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:BLACK_RAISINS.jpg",
-    "author": "Ranjithkumar Murugesan",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "168173": {
-    "item": "frozen strawberries",
-    "image": "168173.webp",
-    "file": "File:Garden strawberry (Fragaria × ananassa) single2.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg",
-    "author": "Ivar Leidus",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "168191": {
     "item": "Medjool dates",
     "image": "168191.webp",
     "file": "File:Świeży daktyle odmiany MEDJOOL.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:%C5%9Awie%C5%BCy_daktyle_odmiany_MEDJOOL.jpg",
     "author": "ORGANIChouse",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "168209": {
-    "item": "frozen raspberries",
-    "image": "168209.webp",
-    "file": "File:Raspberries (Rubus idaeus).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg",
-    "author": "Ivar Leidus",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
@@ -287,17 +251,8 @@
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
-  "168457": {
-    "item": "kombu",
-    "image": "168457.webp",
-    "file": "File:Kombu.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Kombu.jpg",
-    "author": "Alice Wiegand, (Lyzzy)",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-  },
   "168462": {
-    "item": "fresh spinach",
+    "item": "baby spinach",
     "image": "168462.webp",
     "file": "File:Spinacia oleracea Spinazie bloeiend.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_Spinazie_bloeiend.jpg",
@@ -458,7 +413,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
   "169097": {
-    "item": "blood orange",
+    "item": "orange",
     "image": "169097.webp",
     "file": "File:BloodOrange.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:BloodOrange.jpg",
@@ -537,7 +492,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "169225": {
-    "item": "cucumber",
+    "item": "long cucumber",
     "image": "169225.webp",
     "file": "File:ARS cucumber.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
@@ -617,7 +572,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
   },
   "169249": {
-    "item": "lettuce leaves",
+    "item": "lettuce",
     "image": "169249.webp",
     "file": "File:Iceberg lettuce in SB.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_in_SB.jpg",
@@ -694,17 +649,8 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
-  "169383": {
-    "item": "yellow bell pepper",
-    "image": "169383.webp",
-    "file": "File:Red, Yellow, and Green bell peppers.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Red,_Yellow,_and_Green_bell_peppers.jpg",
-    "author": "Jiafei Slay Queen",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
   "169384": {
-    "item": "sun-dried tomatoes",
+    "item": "oil-packed sun-dried tomatoes",
     "image": "169384.webp",
     "file": "File:Sun-dried tomato cookedC.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Sun-dried_tomato_cookedC.jpg",
@@ -847,15 +793,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "169745": {
-    "item": "farro (spelt grains)",
-    "image": "169745.webp",
-    "file": "File:Triticum spelta, spelt (3).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Triticum_spelta,_spelt_(3).jpg",
-    "author": "Rasbak",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
   "169765": {
     "item": "pickled ginger",
     "image": "169765.webp",
@@ -882,14 +819,6 @@
     "author": "ASADAL, Inc.",
     "licence": "CC BY 2.0 kr",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en"
-  },
-  "169919": {
-    "item": "orange",
-    "image": "169919.webp",
-    "file": "File:Ambersweet oranges.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Ambersweet_oranges.jpg",
-    "author": "Unknown",
-    "licence": "Public domain"
   },
   "169928": {
     "item": "peaches",
@@ -923,15 +852,6 @@
     "file": "File:Four Different Varieties of Green Beans (Phaseolus vulgaris).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Four_Different_Varieties_of_Green_Beans_(Phaseolus_vulgaris).jpg",
     "author": "Christopher Franz",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "169968": {
-    "item": "frozen broccoli",
-    "image": "169968.webp",
-    "file": "File:Romanesco broccoli (Brassica oleracea).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Romanesco_broccoli_(Brassica_oleracea).jpg",
-    "author": "Ivar Leidus",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
@@ -1048,15 +968,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
-  "170016": {
-    "item": "frozen peas",
-    "image": "170016.webp",
-    "file": "File:(Pisum sativum), A pea is a most commonly green.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:(Pisum_sativum),_A_pea_is_a_most_commonly_green.JPG",
-    "author": "David Adam Kess",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "170026": {
     "item": "potatoes",
     "image": "170026.webp",
@@ -1066,7 +977,7 @@
     "licence": "Public domain"
   },
   "170027": {
-    "item": "potatoes",
+    "item": "russet potato",
     "image": "170027.webp",
     "file": "File:Solanum tuberosum Red Scarlett20170523 7825.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Solanum_tuberosum_Red_Scarlett20170523_7825.jpg",
@@ -1074,17 +985,8 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "170028": {
-    "item": "potatoes",
-    "image": "170028.webp",
-    "file": "File:Solanales - Solanum tuberosum - 4.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Solanales_-_Solanum_tuberosum_-_4.jpg",
-    "author": "DenesFeri",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "170029": {
-    "item": "new potatoes",
+    "item": "red potatoes",
     "image": "170029.webp",
     "file": "File:20 Baby potatoes - young potatoes cleaned and cut before cooking - British cuisine.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:20_Baby_potatoes_-_young_potatoes_cleaned_and_cut_before_cooking_-_British_cuisine.jpg",
@@ -1154,15 +1056,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "170108": {
-    "item": "red bell pepper",
-    "image": "170108.webp",
-    "file": "File:Red bell pepper.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Red_bell_pepper.jpg",
-    "author": "AntanO",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "170148": {
     "item": "hemp seeds",
     "image": "170148.webp",
@@ -1182,31 +1075,13 @@
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
   "170151": {
-    "item": "toasted sesame seeds",
+    "item": "toasted white sesame seeds",
     "image": "170151.webp",
     "file": "File:Toasted sesame seeds.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Toasted_sesame_seeds.jpg",
     "author": "ASADAL, Inc.",
     "licence": "CC BY 2.0 kr",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en"
-  },
-  "170152": {
-    "item": "sesame seeds",
-    "image": "170152.webp",
-    "file": "File:Sesame seeds2.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Sesame_seeds2.jpg",
-    "author": "Tiia Monto",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "170158": {
-    "item": "almonds, roasted and chopped",
-    "image": "170158.webp",
-    "file": "File:Almond with two kernels.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Almond_with_two_kernels.jpg",
-    "author": "Ivar Leidus",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "170162": {
     "item": "cashews",
@@ -1270,15 +1145,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
-  "170185": {
-    "item": "roasted pistachios",
-    "image": "170185.webp",
-    "file": "File:Roasted & Salted (51994480044).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Roasted_%26_Salted_(51994480044).jpg",
-    "author": "Martin Cooper",
-    "licence": "CC BY 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
   "170187": {
     "item": "walnuts",
     "image": "170187.webp",
@@ -1287,15 +1153,6 @@
     "author": "Lmbuga (Luis Miguel Bugallo Sánchez)",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "170189": {
-    "item": "tahini",
-    "image": "170189.webp",
-    "file": "File:Tahini with oil.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Tahini_with_oil.JPG",
-    "author": "Miansari66",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "170273": {
     "item": "dark chocolate",
@@ -1439,15 +1296,6 @@
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "170459": {
-    "item": "tomato paste",
-    "image": "170459.webp",
-    "file": "File:Tomato paste on spoon.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Tomato_paste_on_spoon.jpg",
-    "author": "SKopp",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
   "170460": {
     "item": "passata",
     "image": "170460.webp",
@@ -1537,15 +1385,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "170557": {
-    "item": "pumpkin seeds",
-    "image": "170557.webp",
-    "file": "File:Pumpkin Seeds macro 1.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Pumpkin_Seeds_macro_1.jpg",
-    "author": "Daniel Schwen",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-  },
   "170562": {
     "item": "sunflower seeds",
     "image": "170562.webp",
@@ -1562,24 +1401,6 @@
     "author": "Ivar Leidus",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "170568": {
-    "item": "almonds",
-    "image": "170568.webp",
-    "file": "File:Almond shell.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Almond_shell.jpg",
-    "author": "Ivar Leidus",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "170579": {
-    "item": "toasted shredded coconut",
-    "image": "170579.webp",
-    "file": "File:Coconut Cookies (4801683503).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Coconut_Cookies_(4801683503).jpg",
-    "author": "Miia Ranta from Finland",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
   "170580": {
     "item": "coconut cream",
@@ -1841,7 +1662,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "171241": {
-    "item": "Trappist cheese",
+    "item": "Gouda cheese",
     "image": "171241.webp",
     "file": "File:TrappistenKaeseOffen 1.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:TrappistenKaeseOffen_1.jpg",
@@ -1857,15 +1678,6 @@
     "author": "Annie Mole",
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
-  "171247": {
-    "item": "grated Parmesan",
-    "image": "171247.webp",
-    "file": "File:Parmesan cheese 20.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Parmesan_cheese_20.jpg",
-    "author": "Weekend2",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "171284": {
     "item": "plain yogurt",
@@ -2116,15 +1928,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
-  "171706": {
-    "item": "ripe avocados",
-    "image": "171706.webp",
-    "file": "File:Ripe Avocado Pear.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Ripe_Avocado_Pear.jpg",
-    "author": "Bambi Cia",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "171710": {
     "item": "frozen blackberries",
     "image": "171710.webp",
@@ -2167,15 +1970,6 @@
     "author": "Marc Kupper",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-  },
-  "171726": {
-    "item": "dates",
-    "image": "171726.webp",
-    "file": "File:Dates 2.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Dates_2.jpg",
-    "author": "Ayshamarjana",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "171881": {
     "item": "coffee",
@@ -2331,7 +2125,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
   "172442": {
-    "item": "white miso",
+    "item": "mellow white miso",
     "image": "172442.webp",
     "file": "File:White Miso, Dosanko Larmen, Paris July 2016 01.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:White_Miso,_Dosanko_Larmen,_Paris_July_2016_01.jpg",
@@ -2367,7 +2161,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "172470": {
-    "item": "smooth peanut butter",
+    "item": "peanut butter",
     "image": "172470.webp",
     "file": "File:Peanut butter glass 4.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Peanut_butter_glass_4.jpg",
@@ -2383,15 +2177,6 @@
     "author": "국립국어원",
     "licence": "CC BY-SA 2.0 kr",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en"
-  },
-  "172475": {
-    "item": "tofu",
-    "image": "172475.webp",
-    "file": "File:Japanese SilkyTofu (Kinugoshi Tofu).JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Japanese_SilkyTofu_(Kinugoshi_Tofu).JPG",
-    "author": "DryPot",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
   "172684": {
     "item": "slices rye bread",
@@ -2571,7 +2356,7 @@
     "licence": "Public domain"
   },
   "173687": {
-    "item": "smoked salmon slices",
+    "item": "smoked salmon",
     "image": "173687.webp",
     "file": "File:Liat Portal for Foodie Disorder - Homemade smoked salmon sandwich with Israeli salad.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Homemade_smoked_salmon_sandwich_with_Israeli_salad.jpg",
@@ -2597,15 +2382,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "173734": {
-    "item": "black beans",
-    "image": "173734.webp",
-    "file": "File:Black Beans 2.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Black_Beans_2.JPG",
-    "author": "Wilfredor",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-  },
   "173744": {
     "item": "red kidney beans",
     "image": "173744.webp",
@@ -2623,15 +2399,6 @@
     "author": "Sanjay Acharya",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-  },
-  "173806": {
-    "item": "roasted peanuts",
-    "image": "173806.webp",
-    "file": "File:Dry Roasted Virginia Peanuts.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Dry_Roasted_Virginia_Peanuts.jpg",
-    "author": "Gogerr",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "173941": {
     "item": "dried apricots",
@@ -2714,15 +2481,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "174182": {
-    "item": "anchovy fillets",
-    "image": "174182.webp",
-    "file": "File:Acciughe sotto sale.vaschetta portacciughe sott'olio - cropped.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Acciughe_sotto_sale.vaschetta_portacciughe_sott%27olio_-_cropped.jpg",
-    "author": "Roger469",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
   "174183": {
     "item": "anchovy fillets",
     "image": "174183.webp",
@@ -2759,15 +2517,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "174263": {
-    "item": "peanuts",
-    "image": "174263.webp",
-    "file": "File:Peanuts (Arachis hypogaea) - in shell, shell cracked open, shelled, peeled.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Peanuts_(Arachis_hypogaea)_-_in_shell,_shell_cracked_open,_shelled,_peeled.jpg",
-    "author": "Ivar Leidus",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "174284": {
     "item": "red lentils",
     "image": "174284.webp",
@@ -2787,7 +2536,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "174290": {
-    "item": "extra-firm tofu",
+    "item": "tofu",
     "image": "174290.webp",
     "file": "File:Zuming soft tofu.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Zuming_soft_tofu.jpg",
@@ -2830,15 +2579,6 @@
     "author": "fugzu",
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
-  "174928": {
-    "item": "whole-wheat breadcrumbs",
-    "image": "174928.webp",
-    "file": "File:011221-Spicy-IMG 3990.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:011221-Spicy-IMG_3990.jpg",
-    "author": "Safa.daneshvar",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "175103": {
     "item": "filtered water",
@@ -2929,15 +2669,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "175193": {
-    "item": "kidney beans",
-    "image": "175193.webp",
-    "file": "File:Kidney beans 2.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Kidney_beans_2.jpg",
-    "author": "Tiia Monto",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "175202": {
     "item": "white beans",
     "image": "175202.webp",
@@ -2974,14 +2705,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "323604": {
-    "item": "eggs",
-    "image": "323604.webp",
-    "file": "File:6-Pack-Chicken-Eggs.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:6-Pack-Chicken-Eggs.jpg",
-    "author": "Evan-Amos",
-    "licence": "Public domain"
-  },
   "330137": {
     "item": "plain skyr",
     "image": "330137.webp",
@@ -3016,15 +2739,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Raw_egg.jpg",
     "author": "by jefras a.k.a Joăo Estęvăo A. de Freitas. \"There are no usage restrictions for this photo.\"",
     "licence": "Public domain"
-  },
-  "748967": {
-    "item": "eggs",
-    "image": "748967.webp",
-    "file": "File:Eggs in basket 2020 G1.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Eggs_in_basket_2020_G1.jpg",
-    "author": "George Chernilevsky",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "790085": {
     "item": "whole-wheat flour",
@@ -3080,17 +2794,8 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
-  "1999632": {
-    "item": "baby spinach",
-    "image": "1999632.webp",
-    "file": "File:Spinacia oleracea - Albugo occidentalis - Whitney Cranshaw, Colorado State University.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_-_Albugo_occidentalis_-_Whitney_Cranshaw,_Colorado_State_University.jpg",
-    "author": "Whitney Cranshaw, Colorado State University, Bugwood.org",
-    "licence": "CC BY 3.0 us",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
-  },
   "1999634": {
-    "item": "Roma tomatoes",
+    "item": "Roma tomato",
     "image": "1999634.webp",
     "file": "File:Roma tomatoes (509115549).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Roma_tomatoes_(509115549).jpg",
@@ -3162,7 +2867,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "2262072": {
-    "item": "peanut butter",
+    "item": "creamy peanut butter",
     "image": "2262072.webp",
     "file": "File:2020-03-24 20 57 22 An open jar of Skippy Creamy Peanut Butter in the Dulles section of Sterling, Loudoun County, Virginia.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:2020-03-24_20_57_22_An_open_jar_of_Skippy_Creamy_Peanut_Butter_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
@@ -3171,7 +2876,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "2262074": {
-    "item": "almond butter",
+    "item": "coconut almond butter",
     "image": "2262074.webp",
     "file": "File:Breville Boss- Almond Butter (square crop).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Breville_Boss-_Almond_Butter_(square_crop).jpg",
@@ -3185,24 +2890,6 @@
     "file": "File:Brown Flax Seeds.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Brown_Flax_Seeds.jpg",
     "author": "Sanjay Acharya",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "2346392": {
-    "item": "pine nuts",
-    "image": "2346392.webp",
-    "file": "File:Siberian pine nuts-1.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Siberian_pine_nuts-1.jpg",
-    "author": "Eugene Zelenko",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "2346393": {
-    "item": "raw almonds",
-    "image": "2346393.webp",
-    "file": "File:Almonds 1.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Almonds_1.jpg",
-    "author": "Loadmaster (David R. Tribble This image was made by Loadmaster (David R. Tribble). Email the author: David R. Tribble Also see my personal gallery at Google Photos",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
@@ -3266,17 +2953,8 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
-  "2515375": {
-    "item": "hazelnuts",
-    "image": "2515375.webp",
-    "file": "File:Hazelnuts.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Hazelnuts.jpg",
-    "author": "Fir0002 at English Wikipedia",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-  },
   "2515376": {
-    "item": "peanuts, chopped",
+    "item": "peanuts",
     "image": "2515376.webp",
     "file": "File:Roasted Peanuts with shell.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Roasted_Peanuts_with_shell.jpg",
@@ -3293,49 +2971,13 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "2644282": {
-    "item": "chickpeas",
-    "image": "2644282.webp",
-    "file": "File:Ordinary chickpeas in a ceramic bowl.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
-    "author": "AlixSaz",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "2644283": {
-    "item": "brown lentils",
-    "image": "2644283.webp",
-    "file": "File:Lentil sprouts 01.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Lentil_sprouts_01.jpg",
-    "author": "L Maule",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
   "2685568": {
-    "item": "courgette",
+    "item": "round zucchini",
     "image": "2685568.webp",
     "file": "File:Courgette Cucurbita pepo 2.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Courgette_Cucurbita_pepo_2.jpg",
     "author": "Meanos",
     "licence": "Public domain"
-  },
-  "2685572": {
-    "item": "bok choy",
-    "image": "2685572.webp",
-    "file": "File:Brassica rapa var. chinensis (leaf).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Brassica_rapa_var._chinensis_(leaf).jpg",
-    "author": "おむこさん志望",
-    "licence": "CC BY 2.5",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.5"
-  },
-  "2685578": {
-    "item": "canned whole tomatoes",
-    "image": "2685578.webp",
-    "file": "File:Canned tomatoes.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Canned_tomatoes.jpg",
-    "author": "Selinarif",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "2685580": {
     "item": "tomato paste",
@@ -3572,7 +3214,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "9000115": {
-    "item": "sumac",
+    "item": "za'atar",
     "image": "9000115.webp",
     "file": "File:Sumac.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Sumac.jpg",
@@ -3626,7 +3268,7 @@
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "9000121": {
-    "item": "ketchup",
+    "item": "unsweetened ketchup",
     "image": "9000121.webp",
     "file": "File:Ketchup 20160918 181342 (cropped).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Ketchup_20160918_181342_(cropped).jpg",
@@ -3706,7 +3348,7 @@
     "licence": "Public domain"
   },
   "9000130": {
-    "item": "vegetable broth",
+    "item": "low-sodium vegetable broth",
     "image": "9000130.webp",
     "file": "File:Vegetable Broth (140491815).jpeg",
     "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Broth_(140491815).jpeg",
@@ -4001,14 +3643,6 @@
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
   },
-  "82002013": {
-    "item": "orange juice",
-    "image": "82002013.webp",
-    "file": "File:Orange juice 1 edit1.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg",
-    "author": "Agency of the United States Department of Agriculture Edited Version by: Arad",
-    "licence": "Public domain"
-  },
   "82004090": {
     "item": "potato starch",
     "image": "82004090.webp",
@@ -4017,15 +3651,6 @@
     "author": "Jon Pallbo (Jon.Pallbo@gmail.com)",
     "licence": "Public domain"
   },
-  "82004101": {
-    "item": "sweet potatoes",
-    "image": "82004101.webp",
-    "file": "File:Sweet Potato Snack.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Sweet_Potato_Snack.jpg",
-    "author": "Louiesemendez",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "82007262": {
     "item": "whole-wheat burger buns",
     "image": "82007262.webp",
@@ -4033,15 +3658,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Burger_King_double_cheeseburger.jpg",
     "author": "Luke",
     "licence": "Public domain"
-  },
-  "82009340": {
-    "item": "quinoa",
-    "image": "82009340.webp",
-    "file": "File:Colored quinoa Genebank INIA Juliaca.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Colored_quinoa_Genebank_INIA_Juliaca.JPG",
-    "author": "Michael Hermann",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "82009870": {
     "item": "whole-wheat ramen noodles",
@@ -4070,23 +3686,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
-  "82011027": {
-    "item": "mint",
-    "image": "82011027.webp",
-    "file": "File:Mint leaves raster.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Mint_leaves_raster.jpg",
-    "author": "Aviavlad",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "82011052": {
-    "item": "whole cloves",
-    "image": "82011052.webp",
-    "file": "File:Cloves.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Cloves.JPG",
-    "author": "Jorge Barrios",
-    "licence": "Public domain"
-  },
   "82011069": {
     "item": "sage leaves",
     "image": "82011069.webp",
@@ -4095,15 +3694,6 @@
     "author": "iNaturalist.org (Alina Majcen) (Alina%20Majcen)",
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "82011083": {
-    "item": "sea salt",
-    "image": "82011083.webp",
-    "file": "File:Sea Salt - Macro (51840172425).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Sea_Salt_-_Macro_(51840172425).jpg",
-    "author": "ajay_suresh",
-    "licence": "CC BY 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "82011092": {
     "item": "tarragon leaves",
@@ -4149,15 +3739,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "82013018": {
-    "item": "pomegranate seeds",
-    "image": "82013018.webp",
-    "file": "File:Pomegranate Juice (2019).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg",
-    "author": "Augustus Binu : flickr",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
   "82013032": {
     "item": "Kalamata olives",
     "image": "82013032.webp",
@@ -4177,39 +3758,12 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "82013997": {
-    "item": "fresh berries",
+    "item": "mixed berries",
     "image": "82013997.webp",
     "file": "File:Alaska wild berries.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Alaska_wild_berries.jpg",
     "author": "U.S. Fish and Wildlife Service",
     "licence": "Public domain"
-  },
-  "82015026": {
-    "item": "pecans",
-    "image": "82015026.webp",
-    "file": "File:2 pecan nut halves.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:2_pecan_nut_halves.jpg",
-    "author": "Unknown",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-  },
-  "82015044": {
-    "item": "roasted pistachios",
-    "image": "82015044.webp",
-    "file": "File:Roasted pistachio.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Roasted_pistachio.jpg",
-    "author": "毒島みるく",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "82015054": {
-    "item": "cashews",
-    "image": "82015054.webp",
-    "file": "File:Cashew apples.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Cashew_apples.jpg",
-    "author": "Abhishek Jacob",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "82019584": {
     "item": "mascarpone",
@@ -4229,14 +3783,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
-  "82020023": {
-    "item": "celery stalks",
-    "image": "82020023.webp",
-    "file": "File:Celery (1).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Celery_(1).jpg",
-    "author": "Renee Comet (Photographer)",
-    "licence": "Public domain"
-  },
   "82020155": {
     "item": "canned artichoke hearts",
     "image": "82020155.webp",
@@ -4255,24 +3801,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "82020183": {
-    "item": "bean sprouts",
-    "image": "82020183.webp",
-    "file": "File:Organic mixed beans shoots.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Organic_mixed_beans_shoots.jpg",
-    "author": "Unknown",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-  },
-  "82020218": {
-    "item": "kale",
-    "image": "82020218.webp",
-    "file": "File:Brassica - Gardenology.org-IMG 0606 bbg09.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Brassica_-_Gardenology.org-IMG_0606_bbg09.jpg",
-    "author": "Raffi Kojian",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
   "82020275": {
     "item": "roasted red peppers",
     "image": "82020275.webp",
@@ -4281,33 +3809,6 @@
     "author": "Thriving Vegetarian",
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
-  "82020501": {
-    "item": "white beans",
-    "image": "82020501.webp",
-    "file": "File:Porotos alubia blancos hidratados en remojo.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Porotos_alubia_blancos_hidratados_en_remojo.jpg",
-    "author": "Horacio Cambeiro",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "82020525": {
-    "item": "red kidney beans",
-    "image": "82020525.webp",
-    "file": "File:Red Speckled Kidney Beans.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Red_Speckled_Kidney_Beans.jpg",
-    "author": "Sanjay Acharya",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "82020535": {
-    "item": "red lentils",
-    "image": "82020535.webp",
-    "file": "File:3 types of lentil.png",
-    "source": "https://commons.wikimedia.org/wiki/File:3_types_of_lentil.png",
-    "author": "User:Justinc",
-    "licence": "CC BY-SA 2.5",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5"
   },
   "82020584": {
     "item": "vine tomatoes",
@@ -4371,15 +3872,6 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
-  "82025948": {
-    "item": "vegetable broth",
-    "image": "82025948.webp",
-    "file": "File:Vegetable broth, Icosium, Paris 001.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Vegetable_broth,_Icosium,_Paris_001.jpg",
-    "author": "Guilhem Vellut from Paris, France",
-    "licence": "CC BY 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
   "82026065": {
     "item": "sardines",
     "image": "82026065.webp",
@@ -4397,15 +3889,6 @@
     "author": "Unknown",
     "licence": "Public domain"
   },
-  "82031074": {
-    "item": "dark chocolate, at least 70% cocoa",
-    "image": "82031074.webp",
-    "file": "File:Three Bars (1).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Three_Bars_(1).jpg",
-    "author": "Lynnereal",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "83110876": {
     "item": "red rice",
     "image": "83110876.webp",
@@ -4414,15 +3897,6 @@
     "author": "Sengai Podhuvan",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "83120490": {
-    "item": "mascarpone",
-    "image": "83120490.webp",
-    "file": "File:Mascarpone 2.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Mascarpone_2.jpg",
-    "author": "Ramagliolo9 at Italian Wikipedia",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "83130089": {
     "item": "French green lentils",
@@ -4442,15 +3916,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "83130336": {
-    "item": "sauerkraut",
-    "image": "83130336.webp",
-    "file": "File:02021 0635 (2) Sauerkraut with salmon.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:02021_0635_(2)_Sauerkraut_with_salmon.jpg",
-    "author": "Silar",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "83130519": {
     "item": "cherry tomatoes",
     "image": "83130519.webp",
@@ -4459,33 +3924,6 @@
     "author": "Luc Viatour",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-  },
-  "83130627": {
-    "item": "zucchini",
-    "image": "83130627.webp",
-    "file": "File:Five Zucchini (30066254678).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Five_Zucchini_(30066254678).jpg",
-    "author": "Willis Lam",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
-  },
-  "83140371": {
-    "item": "kiwis",
-    "image": "83140371.webp",
-    "file": "File:Kiwi aka.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Kiwi_aka.jpg",
-    "author": "André Karwath aka Aka",
-    "licence": "CC BY-SA 2.5",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5"
-  },
-  "83140811": {
-    "item": "cashews",
-    "image": "83140811.webp",
-    "file": "File:CASHEW NUTS.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:CASHEW_NUTS.jpg",
-    "author": "Ranjithkumar Murugesan",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "84000141": {
     "item": "artichoke hearts in brine",
@@ -4511,33 +3949,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Halloumislice_zoom.jpg",
     "author": "Halloumislicefresh.jpg: J.P.Lon derivative work: Zlerman (talk)",
     "licence": "Public domain"
-  },
-  "84002896": {
-    "item": "green chilli",
-    "image": "84002896.webp",
-    "file": "File:Madame Jeanette and other chillies.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Madame_Jeanette_and_other_chillies.jpg",
-    "author": "Takeaway",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "84002901": {
-    "item": "red chili",
-    "image": "84002901.webp",
-    "file": "File:Capsicum annuum-Red Chilli Pepper 01.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum-Red_Chilli_Pepper_01.jpg",
-    "author": "Sabina Bajracharya",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "84005700": {
-    "item": "mint",
-    "image": "84005700.webp",
-    "file": "File:Mentha sp.001 - A Pobra do Caramiñal.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Mentha_sp.001_-_A_Pobra_do_Carami%C3%B1al.JPG",
-    "author": "Fernando Losada Rodríguez",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "84005972": {
     "item": "mustard powder",
@@ -4600,15 +4011,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
-  "84007864": {
-    "item": "smoked salmon",
-    "image": "84007864.webp",
-    "file": "File:2014 smoked salmon and egg salad toasted baguette.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:2014_smoked_salmon_and_egg_salad_toasted_baguette.JPG",
-    "author": "Takeaway",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
   "84008204": {
     "item": "crushed dried nori",
     "image": "84008204.webp",
@@ -4618,14 +4020,6 @@
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
-  "84008803": {
-    "item": "alfalfa sprouts",
-    "image": "84008803.webp",
-    "file": "File:Medicago sativa (alfalfa).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Medicago_sativa_(alfalfa).jpg",
-    "author": "No machine-readable author provided. Hans B.~commonswiki assumed (based on copyright claims).",
-    "licence": "Public domain"
-  },
   "84009039": {
     "item": "white sweet potato",
     "image": "84009039.webp",
@@ -4634,15 +4028,6 @@
     "author": "Jason Lam",
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
-  },
-  "84009076": {
-    "item": "tahini",
-    "image": "84009076.webp",
-    "file": "File:Tahini Production-Mosul 02.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Tahini_Production-Mosul_02.jpg",
-    "author": "Abdulsalam Al Dabbagh",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "84009788": {
     "item": "mixed greens",
@@ -4662,15 +4047,6 @@
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
-  "86000035": {
-    "item": "raw almonds",
-    "image": "86000035.webp",
-    "file": "File:Almond in an open shell.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Almond_in_an_open_shell.jpg",
-    "author": "GeXeS",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "86000043": {
     "item": "red beets",
     "image": "86000043.webp",
@@ -4679,15 +4055,6 @@
     "author": "BriannaWalther",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "86000647": {
-    "item": "walnuts",
-    "image": "86000647.webp",
-    "file": "File:Walnuts - whole and open with halved kernel.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Walnuts_-_whole_and_open_with_halved_kernel.jpg",
-    "author": "Ivar Leidus",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "86001240": {
     "item": "raw hulled buckwheat groats",
@@ -4742,17 +4109,8 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
-  "86001828": {
-    "item": "frozen mango",
-    "image": "86001828.webp",
-    "file": "File:Mango fruit Nam Dok Mai.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Mango_fruit_Nam_Dok_Mai.jpg",
-    "author": "Ivar Leidus",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "86001831": {
-    "item": "mixed berries",
+    "item": "frozen mixed berries and mango",
     "image": "86001831.webp",
     "file": "File:Prague Praha 2014 Holmstad Mixed berries bær.JPG",
     "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_Mixed_berries_b%C3%A6r.JPG",
@@ -4867,15 +4225,6 @@
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
-  "item:oregano": {
-    "item": "oregano",
-    "image": "item-oregano.webp",
-    "file": "File:Oregano for sale.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Oregano_for_sale.jpg",
-    "author": "Jeffery Martin",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
   "item:star anise": {
     "item": "star anise",
     "image": "item-star-anise.webp",
@@ -4892,14 +4241,5 @@
     "source": "https://commons.wikimedia.org/wiki/File:Sumac_fruit.JPG",
     "author": "No machine-readable author provided. BourrinOman assumed (based on copyright claims).",
     "licence": "Public domain"
-  },
-  "item:zucchini": {
-    "item": "zucchini",
-    "image": "item-zucchini.webp",
-    "file": "File:Calabacín, Múnich, Alemania, 2013-03-30, DD 01.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Calabac%C3%ADn,_M%C3%BAnich,_Alemania,_2013-03-30,_DD_01.JPG",
-    "author": "Diego Delso",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   }
 }

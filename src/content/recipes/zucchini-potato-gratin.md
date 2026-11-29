@@ -24,7 +24,7 @@ ingredients:
     item: potatoes
     note: waxy or all-purpose
     grams: 400
-    fdcId: 170028
+    fdcId: 170026
     matchConfidence: high
     cooking: baked
   - raw: 400 g zucchini
@@ -82,7 +82,7 @@ ingredients:
     quantity: 2
     item: eggs
     grams: 100
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch black pepper
@@ -105,24 +105,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1332
-    protein_g: 13.9
-    fat_g: 20.3
+    energyKcal: 325
+    energyKj: 1360
+    protein_g: 14.3
+    fat_g: 20.1
     satFat_g: 6.6
-    carbs_g: 21.1
-    fiber_g: 3.5
-    sugar_g: 4.1
-    sodium_mg: 254
-    availableCarb_g: 17.6
+    carbs_g: 22.9
+    fiber_g: 3.2
+    sugar_g: 3.8
+    sodium_mg: 247
+    availableCarb_g: 19.6
   glycemic:
-    gi: 55
-    gl: 10
-    giBand: low
+    gi: 61
+    gl: 12
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 79
   nutriScore:
     grade: B
     points: 2
@@ -137,47 +137,47 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
-    nr: 48.5
-    lim: 13.8
+    nrf: 37.6
+    nr: 51.1
+    lim: 13.4
     penalties:
-      satFat: 10.4
+      satFat: 10.1
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
         pct: 29
       - name: "potatoes"
-        pct: 22
+        pct: 24
       - name: "olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 26
-    vitB12: 25
+    vitC: 35
+    vitB6: 31
     selenium: 25
-    vitB6: 24
-    riboflavin: 23
-    copper: 23
+    riboflavin: 24
+    vitB12: 24
+    copper: 24
     phosphorus: 22
     manganese: 19
     vitE: 18
     zinc: 18
-    choline: 17
-    pantothenicAcid: 16
+    pantothenicAcid: 17
+    potassium: 17
     calcium: 16
-    potassium: 16
-    vitA: 14
+    choline: 15
     vitK: 14
-    folate: 13
+    vitA: 13
+    iron: 13
     magnesium: 13
+    folate: 12
     thiamin: 11
-    iron: 11
   processing:
-    minimallyProcessedPct: 58.6
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 59.4
+    ultraProcessedPct: 11.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

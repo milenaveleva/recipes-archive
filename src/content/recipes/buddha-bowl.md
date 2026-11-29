@@ -49,8 +49,8 @@ ingredients:
     quantity: 1
     item: red bell pepper
     grams: 120
-    fdcId: 170108
-    matchConfidence: medium
+    fdcId: 2258590
+    matchConfidence: high
     cooking: baked
   - raw: 2 carrots
     quantity: 2
@@ -134,24 +134,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 783
-    energyKj: 3276
-    protein_g: 25.2
-    fat_g: 19.5
-    satFat_g: 2.2
-    carbs_g: 146.7
-    fiber_g: 29.3
+    energyKcal: 784
+    energyKj: 3281
+    protein_g: 25
+    fat_g: 19.3
+    satFat_g: 2.1
+    carbs_g: 147.5
+    fiber_g: 28.2
     sugar_g: 29.6
-    sodium_mg: 216
-    availableCarb_g: 117.4
+    sodium_mg: 211
+    availableCarb_g: 118.1
   glycemic:
-    gi: 45
+    gi: 44
     gl: 52
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 22
   nutriScore:
     grade: A
     points: -3
@@ -165,9 +165,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 123
-    nr: 125.9
-    lim: 2.9
+    nrf: 124.2
+    nr: 127.1
+    lim: 2.8
     penalties:
       satFat: 1.4
       freeSugar: 0.3
@@ -175,7 +175,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Japanese sweet potato"
-        pct: 41
+        pct: 40
       - name: "white beans"
         pct: 17
       - name: "walnuts"
@@ -184,15 +184,15 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 421
-    vitC: 354
-    manganese: 172
+    vitC: 370
+    manganese: 173
     vitA: 171
-    copper: 163
+    copper: 165
     folate: 112
-    vitB6: 91
-    thiamin: 77
-    iron: 75
-    riboflavin: 71
+    vitB6: 92
+    thiamin: 78
+    riboflavin: 75
+    iron: 74
     potassium: 66
     vitE: 61
     pantothenicAcid: 60
@@ -201,7 +201,7 @@ nutrition:
     calcium: 43
     zinc: 42
     phosphorus: 41
-    selenium: 22
+    selenium: 21
     choline: 16
   processing:
     minimallyProcessedPct: 100

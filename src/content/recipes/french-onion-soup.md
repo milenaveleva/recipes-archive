@@ -21,8 +21,8 @@ ingredients:
     item: white onions
     note: sliced
     grams: 440
-    fdcId: 170000
-    matchConfidence: medium
+    fdcId: 1104962
+    matchConfidence: high
     cooking: fried
   - raw: 3 garlic cloves, minced
     group: Main ingredients
@@ -194,70 +194,70 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1189
-    protein_g: 7.4
-    fat_g: 10.6
+    energyKcal: 279
+    energyKj: 1166
+    protein_g: 7.2
+    fat_g: 10.7
     satFat_g: 1.6
-    carbs_g: 42.2
-    fiber_g: 4.3
-    sugar_g: 13
-    sodium_mg: 1510
-    availableCarb_g: 37.8
+    carbs_g: 40.3
+    fiber_g: 3.8
+    sugar_g: 14.6
+    sodium_mg: 1508
+    availableCarb_g: 36.6
   glycemic:
-    gi: 43
-    gl: 16
+    gi: 53
+    gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 13
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 1
     band: poor
-    nrf: 4.7
-    nr: 33.7
-    lim: 29
+    nrf: 3.1
+    nr: 32.7
+    lim: 29.6
     penalties:
       satFat: 2.8
-      freeSugar: 3.1
-      sodium: 23.1
+      freeSugar: 3.2
+      sodium: 23.5
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 34
+        pct: 35
       - name: "slices whole-grain gluten-free bread"
-        pct: 30
+        pct: 31
       - name: "white onions"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 55
-    manganese: 30
+    copper: 56
+    manganese: 29
     magnesium: 19
-    thiamin: 18
-    vitB6: 17
-    riboflavin: 14
+    thiamin: 14
     phosphorus: 14
-    zinc: 14
-    selenium: 14
-    vitC: 11
+    zinc: 13
+    selenium: 13
+    riboflavin: 12
     iron: 11
+    vitC: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 59.3
-    ultraProcessedPct: 30.4
+    minimallyProcessedPct: 58.5
+    ultraProcessedPct: 31
     band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-26"

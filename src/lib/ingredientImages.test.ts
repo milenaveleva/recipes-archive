@@ -23,6 +23,11 @@ describe('ingredient images', () => {
     expect(new Set(files).size).toBe(files.length);
   });
 
+  it('no two pictured ingredients carry the same name', () => {
+    const names = entries.map(([, c]) => c.item.toLowerCase());
+    expect(names.filter((n, i) => names.indexOf(n) !== i)).toEqual([]);
+  });
+
   it('every food line in a recipe has a picture', () => {
     const missing = collect().map((e: { key: string }) => e.key).filter((k: string) => !ingredientImages[k]);
     expect(missing).toEqual([]);

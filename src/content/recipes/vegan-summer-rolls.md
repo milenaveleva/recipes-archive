@@ -111,7 +111,7 @@ ingredients:
     item: mint leaves
     note: fresh
     grams: 28
-    fdcId: 84005700
+    fdcId: 173475
     matchConfidence: high
     cooking: raw
   - raw: 128 g green lettuce leaves
@@ -218,13 +218,13 @@ nutrition:
     protein_g: 5
     fat_g: 6.1
     satFat_g: 1
-    carbs_g: 16.6
+    carbs_g: 16.5
     fiber_g: 1.8
     sugar_g: 6.2
     sodium_mg: 161
     availableCarb_g: 14.7
   glycemic:
-    gi: 46
+    gi: 47
     gl: 7
     giBand: low
     glBand: low
@@ -245,8 +245,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.2
-    nr: 69.2
+    nrf: 58.8
+    nr: 69.8
     lim: 11
     penalties:
       satFat: 3.9
@@ -263,9 +263,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 33
+    vitC: 32
     manganese: 18
-    copper: 16
+    copper: 17
     vitK: 13
   processing:
     minimallyProcessedPct: 57.2
@@ -276,7 +276,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - MEXT Standard Tables of Food Composition in Japan 2020
-    - FSANZ Australian Food Composition Database Release 3
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

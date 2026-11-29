@@ -46,8 +46,8 @@ ingredients:
     item: Parmesan
     note: finely grated
     grams: 30
-    fdcId: 171247
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: boiled
   - raw: 320 g whole-wheat tagliatelle, dry
     group: Main ingredients
@@ -115,24 +115,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 549
-    energyKj: 2297
-    protein_g: 16.6
-    fat_g: 24.2
-    satFat_g: 4.1
-    carbs_g: 72.5
+    energyKcal: 547
+    energyKj: 2288
+    protein_g: 17.2
+    fat_g: 24
+    satFat_g: 4
+    carbs_g: 71.7
     fiber_g: 8.5
     sugar_g: 4.6
-    sodium_mg: 357
-    availableCarb_g: 64
+    sodium_mg: 311
+    availableCarb_g: 63.2
   glycemic:
     gi: 51
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 2
@@ -145,15 +145,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.5
-    nr: 32.1
-    lim: 6.5
+    nrf: 26.5
+    nr: 32.7
+    lim: 6.2
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -165,15 +165,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 129
-    selenium: 124
+    manganese: 128
+    selenium: 123
     vitK: 62
     copper: 56
     vitB6: 31
     vitE: 30
     niacin: 30
     phosphorus: 29
-    zinc: 29
+    zinc: 28
     magnesium: 26
     thiamin: 24
     pantothenicAcid: 18
@@ -181,10 +181,10 @@ nutrition:
     riboflavin: 15
     vitC: 14
     folate: 14
-    calcium: 12
+    calcium: 13
   processing:
-    minimallyProcessedPct: 82
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 82.3
+    ultraProcessedPct: 12.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

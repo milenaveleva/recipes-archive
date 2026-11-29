@@ -87,7 +87,7 @@ ingredients:
     item: walnuts, chopped
     note: optional
     grams: 30
-    fdcId: 86000647
+    fdcId: 170187
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp almond butter (optional)
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1566
-    protein_g: 10.1
-    fat_g: 24.3
+    energyKcal: 371
+    energyKj: 1553
+    protein_g: 10.2
+    fat_g: 24.4
     satFat_g: 4.1
-    carbs_g: 33.4
-    fiber_g: 12.2
+    carbs_g: 33.1
+    fiber_g: 12.1
     sugar_g: 13.3
     sodium_mg: 116
-    availableCarb_g: 21.2
+    availableCarb_g: 21
   glycemic:
     gi: 43
     gl: 9
@@ -144,47 +144,47 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 48.4
-    lim: 7.8
+    nrf: 41
+    nr: 49
+    lim: 8
     penalties:
-      satFat: 5.5
+      satFat: 5.6
       freeSugar: 1
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "chia seeds"
         pct: 26
-      - name: "walnuts, chopped"
-        pct: 14
       - name: "granola"
+        pct: 13
+      - name: "walnuts, chopped"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 71
-    copper: 55
-    magnesium: 40
+    manganese: 74
+    copper: 60
+    magnesium: 41
     phosphorus: 28
     vitE: 23
+    selenium: 22
     thiamin: 21
-    selenium: 21
     niacin: 19
     iron: 19
     zinc: 19
     calcium: 17
     vitK: 16
-    riboflavin: 15
+    riboflavin: 14
     vitC: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 75.6
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 75.4
+    ultraProcessedPct: 11.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 250
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: boiled
   - raw: 200 g wonton wrappers
@@ -102,18 +102,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1256
-    protein_g: 18
-    fat_g: 10
-    satFat_g: 1.5
-    carbs_g: 37.2
-    fiber_g: 3.3
-    sugar_g: 4.3
-    sodium_mg: 1418
-    availableCarb_g: 33.9
+    energyKcal: 262
+    energyKj: 1096
+    protein_g: 13.4
+    fat_g: 7.8
+    satFat_g: 1.3
+    carbs_g: 36.2
+    fiber_g: 2.5
+    sugar_g: 4
+    sodium_mg: 1412
+    availableCarb_g: 33.8
   glycemic:
-    gi: 47
+    gi: 48
     gl: 16
     giBand: low
     glBand: low
@@ -127,49 +127,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 3
-    band: low
-    nrf: 25.9
-    nr: 49.7
-    lim: 23.8
+    score: 2
+    band: poor
+    nrf: 15.5
+    nr: 42.2
+    lim: 26.7
     penalties:
       satFat: 2.5
-      freeSugar: 0.7
-      sodium: 20.5
+      freeSugar: 0.8
+      sodium: 23.4
     coverage: 1
     energySources:
       - name: "wonton wrappers"
-        pct: 48
+        pct: 56
       - name: "tofu"
-        pct: 30
+        pct: 20
       - name: "sesame oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 56
-    selenium: 47
-    copper: 42
-    calcium: 39
-    thiamin: 37
-    vitK: 35
-    riboflavin: 28
-    folate: 28
+    selenium: 42
+    manganese: 42
+    vitK: 36
+    thiamin: 31
+    copper: 30
+    riboflavin: 25
+    folate: 25
     niacin: 22
-    iron: 22
-    phosphorus: 16
-    magnesium: 15
-    zinc: 15
+    iron: 20
+    calcium: 19
+    pantothenicAcid: 16
     vitB6: 13
+    magnesium: 12
+    phosphorus: 12
+    zinc: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 15.3
-    ultraProcessedPct: 48.5
+    minimallyProcessedPct: 17.6
+    ultraProcessedPct: 55.5
     band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

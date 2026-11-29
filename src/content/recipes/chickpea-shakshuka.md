@@ -84,7 +84,7 @@ ingredients:
     unit: g
     item: canned whole tomatoes
     grams: 400
-    fdcId: 2685578
+    fdcId: 170501
     matchConfidence: high
     cooking: boiled
   - raw: 4 eggs
@@ -139,24 +139,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1779
-    protein_g: 19.4
-    fat_g: 16.7
+    energyKcal: 438
+    energyKj: 1833
+    protein_g: 20.2
+    fat_g: 16.8
     satFat_g: 4.4
-    carbs_g: 51.4
-    fiber_g: 7.3
-    sugar_g: 8.2
-    sodium_mg: 559
-    availableCarb_g: 43.6
+    carbs_g: 54.4
+    fiber_g: 8.4
+    sugar_g: 10
+    sodium_mg: 633
+    availableCarb_g: 45.6
   glycemic:
-    gi: 52
+    gi: 51
     gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: 0
@@ -169,49 +169,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.2
-    nr: 56.1
-    lim: 10.9
+    score: 7
+    band: high
+    nrf: 47.1
+    nr: 58.5
+    lim: 11.3
     penalties:
-      satFat: 5.2
+      satFat: 5
       freeSugar: 0
-      sodium: 5.7
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "whole-grain sourdough bread"
-        pct: 28
+        pct: 27
       - name: "chickpeas"
-        pct: 23
+        pct: 22
       - name: "eggs"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    thiamin: 81
+    manganese: 65
+    vitC: 62
     selenium: 62
-    manganese: 61
-    vitC: 60
-    riboflavin: 47
-    vitK: 46
-    folate: 45
-    copper: 42
-    vitB6: 34
-    choline: 29
-    phosphorus: 26
+    copper: 56
+    vitK: 49
+    riboflavin: 46
+    folate: 46
+    thiamin: 40
+    vitB6: 36
+    choline: 30
+    pantothenicAcid: 28
+    vitE: 27
+    phosphorus: 27
+    niacin: 26
     vitB12: 25
-    vitA: 24
-    pantothenicAcid: 24
-    niacin: 23
-    zinc: 23
-    vitE: 22
-    iron: 22
-    magnesium: 18
-    potassium: 14
-    calcium: 13
+    zinc: 25
+    iron: 24
+    vitA: 23
+    magnesium: 20
+    potassium: 16
+    calcium: 14
   processing:
-    minimallyProcessedPct: 59.6
+    minimallyProcessedPct: 57.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

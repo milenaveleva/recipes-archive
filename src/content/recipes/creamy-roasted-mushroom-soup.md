@@ -21,7 +21,7 @@ ingredients:
     item: cashews
     note: raw
     grams: 105
-    fdcId: 83140811
+    fdcId: 170162
     matchConfidence: high
     cooking: raw
   - raw: 900 g cremini mushrooms, trimmed
@@ -80,11 +80,11 @@ ingredients:
   - raw: 720 ml vegetable broth, low-sodium
     quantity: 720
     unit: ml
-    item: vegetable broth
+    item: low-sodium vegetable broth
     note: low-sodium
     grams: 720
     milliliters: 720
-    fdcId: 82025948
+    fdcId: 9000130
     matchConfidence: medium
     cooking: boiled
   - raw: 81 g butter beans, dry
@@ -117,75 +117,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1904
-    protein_g: 17.5
-    fat_g: 27.2
-    satFat_g: 4.7
-    carbs_g: 40.8
+    energyKcal: 448
+    energyKj: 1873
+    protein_g: 17.1
+    fat_g: 25.7
+    satFat_g: 4
+    carbs_g: 44.7
     fiber_g: 8.1
-    sugar_g: 10.7
-    sodium_mg: 622
-    availableCarb_g: 32.7
+    sugar_g: 12.2
+    sodium_mg: 286
+    availableCarb_g: 36.6
   glycemic:
-    gi: 41
-    gl: 13
+    gi: 38
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 19
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 4
-    band: low
-    nrf: 31
-    nr: 42.2
-    lim: 11.2
+    score: 5
+    band: moderate
+    nrf: 35.3
+    nr: 43
+    lim: 7.7
     penalties:
-      satFat: 5.2
-      freeSugar: 0
-      sodium: 5.9
+      satFat: 4.5
+      freeSugar: 0.4
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "butter beans"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 207
-    selenium: 127
-    riboflavin: 89
-    pantothenicAcid: 73
-    manganese: 62
-    thiamin: 57
-    niacin: 57
+    copper: 209
+    selenium: 122
+    riboflavin: 86
+    pantothenicAcid: 72
+    manganese: 61
+    niacin: 55
     zinc: 44
-    phosphorus: 42
-    vitB6: 40
+    phosphorus: 43
+    vitB6: 39
+    thiamin: 35
+    magnesium: 35
     potassium: 35
-    magnesium: 34
-    folate: 29
-    iron: 28
-    vitE: 15
+    iron: 27
+    folate: 26
+    vitE: 16
+    vitK: 16
     choline: 14
     vitB12: 10
   processing:
-    minimallyProcessedPct: 96.9
+    minimallyProcessedPct: 95.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -194,7 +195,6 @@ nutrition:
     - USDA FoodData Central
     - MEXT Standard Tables of Food Composition in Japan 2020
     - ANSES Ciqual French food composition table 2020
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

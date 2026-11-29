@@ -56,7 +56,7 @@ ingredients:
     item: zucchini
     note: chopped
     grams: 250
-    fdcId: 83130627
+    fdcId: 169291
     matchConfidence: high
     cooking: boiled
   - raw: 60 g spinach
@@ -82,7 +82,7 @@ ingredients:
     item: vegetable broth
     grams: 730.4
     milliliters: 720
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
   - raw: ¼ cup nutritional yeast
@@ -124,16 +124,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 673
-    protein_g: 5.6
-    fat_g: 10.8
+    energyKcal: 163
+    energyKj: 680
+    protein_g: 6
+    fat_g: 11
     satFat_g: 4
-    carbs_g: 13.3
-    fiber_g: 4
-    sugar_g: 5.5
-    sodium_mg: 145
-    availableCarb_g: 9.2
+    carbs_g: 13.7
+    fiber_g: 4.4
+    sugar_g: 5.2
+    sodium_mg: 592
+    availableCarb_g: 9.3
   glycemic:
     gi: 21
     gl: 2
@@ -144,53 +144,55 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 9
-    band: excellent
-    nrf: 88.1
-    nr: 105.3
-    lim: 17.2
+    score: 8
+    band: high
+    nrf: 81.9
+    nr: 110.4
+    lim: 28.5
     penalties:
-      satFat: 12.3
-      freeSugar: 0.9
-      sodium: 3.9
+      satFat: 12.4
+      freeSugar: 0.2
+      sodium: 15.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 37
       - name: "reduced-fat coconut milk"
-        pct: 19
+        pct: 18
       - name: "broccoli florets"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 150
-    vitC: 68
-    thiamin: 44
-    manganese: 26
-    folate: 25
+    vitK: 151
+    vitC: 76
+    thiamin: 48
+    manganese: 29
+    folate: 24
+    riboflavin: 21
+    vitB6: 20
     copper: 18
-    vitB6: 16
-    riboflavin: 15
-    vitA: 14
-    vitE: 14
-    magnesium: 14
-    potassium: 14
-    pantothenicAcid: 13
+    vitA: 16
+    pantothenicAcid: 15
+    vitE: 13
+    magnesium: 13
+    potassium: 13
+    niacin: 12
     iron: 12
     phosphorus: 11
+    zinc: 10
   processing:
-    minimallyProcessedPct: 76.9
+    minimallyProcessedPct: 76
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,7 +200,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -77,8 +77,8 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 40
-    fdcId: 174928
-    matchConfidence: medium
+    fdcId: 9000124
+    matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan
     group: For the crunchy topping
@@ -131,19 +131,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2513
-    protein_g: 20.9
-    fat_g: 25
+    energyKcal: 600
+    energyKj: 2509
+    protein_g: 21.5
+    fat_g: 25.1
     satFat_g: 4.7
-    carbs_g: 81
-    fiber_g: 11.1
-    sugar_g: 10.6
-    sodium_mg: 304
-    availableCarb_g: 69.8
+    carbs_g: 80.3
+    fiber_g: 11.6
+    sugar_g: 10.7
+    sodium_mg: 301
+    availableCarb_g: 68.7
   glycemic:
-    gi: 51
-    gl: 35
+    gi: 50
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -163,12 +163,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 43.6
-    lim: 6.1
+    nrf: 38.6
+    nr: 44.9
+    lim: 6.3
     penalties:
       satFat: 3.9
-      freeSugar: 0
+      freeSugar: 0.2
       sodium: 2.2
     coverage: 1
     energySources:
@@ -181,28 +181,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 149
-    selenium: 125
+    manganese: 159
+    selenium: 128
     vitC: 67
-    copper: 64
+    copper: 65
     vitK: 63
     niacin: 39
-    phosphorus: 35
-    thiamin: 34
-    zinc: 34
-    magnesium: 33
-    pantothenicAcid: 31
-    vitB6: 28
-    folate: 28
-    riboflavin: 25
+    phosphorus: 37
+    zinc: 36
+    magnesium: 35
+    pantothenicAcid: 32
+    thiamin: 31
+    vitB6: 29
+    folate: 26
+    vitE: 24
+    riboflavin: 23
     iron: 23
-    vitE: 21
     calcium: 18
     potassium: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 85.4
+    ultraProcessedPct: 6.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

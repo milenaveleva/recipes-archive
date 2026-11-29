@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: baby spinach
     grams: 30
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -82,15 +82,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 144
-    energyKj: 601
+    energyKj: 603
     protein_g: 2.7
     fat_g: 1.3
     satFat_g: 0.1
-    carbs_g: 34.5
-    fiber_g: 4.5
+    carbs_g: 34.7
+    fiber_g: 4.6
     sugar_g: 25.6
-    sodium_mg: 31
-    availableCarb_g: 30
+    sodium_mg: 26
+    availableCarb_g: 30.1
   glycemic:
     gi: 56
     gl: 17
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 150.4
-    nr: 160.7
-    lim: 10.3
+    nrf: 153.5
+    nr: 163.6
+    lim: 10.2
     penalties:
       satFat: 0.5
       freeSugar: 8.9
-      sodium: 0.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "mango"
         pct: 31
       - name: "kiwis"
-        pct: 31
+        pct: 30
       - name: "pineapple"
         pct: 28
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,15 +133,15 @@ nutrition:
   micronutrients:
     vitC: 149
     vitK: 137
-    manganese: 43
-    copper: 34
+    manganese: 45
+    copper: 35
     folate: 26
+    vitA: 17
     vitB6: 17
     vitE: 15
-    vitA: 14
-    magnesium: 13
     potassium: 13
     riboflavin: 12
+    magnesium: 12
     pantothenicAcid: 11
     thiamin: 10
   processing:

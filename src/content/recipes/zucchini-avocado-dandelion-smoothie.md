@@ -31,7 +31,7 @@ ingredients:
     item: zucchini
     note: diced
     grams: 40
-    fdcId: 83130627
+    fdcId: 169291
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -67,13 +67,13 @@ nutrition:
     energyKcal: 321
     energyKj: 1341
     protein_g: 13.4
-    fat_g: 25.5
+    fat_g: 25.6
     satFat_g: 2.8
-    carbs_g: 16
-    fiber_g: 6.8
-    sugar_g: 4.6
-    sodium_mg: 275
-    availableCarb_g: 9.2
+    carbs_g: 16.1
+    fiber_g: 7
+    sugar_g: 4.8
+    sodium_mg: 278
+    availableCarb_g: 9.1
   glycemic:
     gi: 11
     gl: 1
@@ -95,13 +95,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.4
-    nr: 77.8
-    lim: 8.3
+    nrf: 70.6
+    nr: 79
+    lim: 8.4
     penalties:
       satFat: 4.4
-      freeSugar: 0.2
-      sodium: 3.7
+      freeSugar: 0.3
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "hemp seeds"
@@ -113,22 +113,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 269
-    manganese: 116
-    copper: 82
-    magnesium: 64
+    vitK: 270
+    manganese: 117
+    copper: 81
+    magnesium: 63
     phosphorus: 47
-    thiamin: 42
+    thiamin: 43
     zinc: 34
+    vitC: 29
     vitE: 29
+    vitB6: 28
     iron: 28
-    niacin: 26
-    vitB6: 26
-    folate: 25
-    vitA: 24
-    vitC: 24
-    riboflavin: 23
-    potassium: 20
+    niacin: 27
+    riboflavin: 25
+    folate: 24
+    vitA: 23
+    potassium: 19
     pantothenicAcid: 17
     calcium: 10
   processing:
@@ -139,7 +139,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

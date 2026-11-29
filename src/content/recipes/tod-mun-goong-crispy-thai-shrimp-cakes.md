@@ -80,7 +80,7 @@ ingredients:
     quantity: 1
     item: egg
     grams: 50
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: fried
   - raw: 100 g whole-wheat panko breadcrumbs
@@ -125,7 +125,7 @@ ingredients:
     quantity: 1
     item: cucumber
     grams: 200
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 1 lime
@@ -138,24 +138,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 955
-    energyKj: 3997
-    protein_g: 60.7
-    fat_g: 26.3
-    satFat_g: 4
-    carbs_g: 119.9
-    fiber_g: 8.6
-    sugar_g: 20.1
-    sodium_mg: 1232
-    availableCarb_g: 111.2
+    energyKcal: 959
+    energyKj: 4013
+    protein_g: 60.8
+    fat_g: 26.1
+    satFat_g: 3.9
+    carbs_g: 121.3
+    fiber_g: 8.4
+    sugar_g: 20.4
+    sodium_mg: 1235
+    availableCarb_g: 112.8
   glycemic:
     gi: 64
-    gl: 71
+    gl: 72
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: 0
@@ -170,11 +170,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.1
-    nr: 41
-    lim: 9.9
+    nrf: 31
+    nr: 40.8
+    lim: 9.8
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 2.2
       sodium: 5.6
     coverage: 1
@@ -189,28 +189,28 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 186
-    copper: 144
+    copper: 143
     selenium: 77
     vitE: 75
     phosphorus: 74
-    magnesium: 60
+    magnesium: 61
     thiamin: 59
     zinc: 58
-    niacin: 55
-    vitB6: 40
+    niacin: 56
+    vitB6: 41
+    vitK: 40
     pantothenicAcid: 36
-    vitK: 32
     riboflavin: 29
-    iron: 27
+    iron: 28
     potassium: 26
-    calcium: 23
-    choline: 22
-    folate: 19
+    calcium: 24
+    choline: 20
+    folate: 18
     vitC: 17
     vitA: 10
   processing:
-    minimallyProcessedPct: 72.3
-    ultraProcessedPct: 27.2
+    minimallyProcessedPct: 72.5
+    ultraProcessedPct: 27.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

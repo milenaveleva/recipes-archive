@@ -83,8 +83,8 @@ ingredients:
     quantity: 1
     item: red bell pepper
     grams: 120
-    fdcId: 170108
-    matchConfidence: medium
+    fdcId: 2258590
+    matchConfidence: high
     cooking: baked
   - raw: ½ cup macadamia nuts, soaked for 1–2 hours
     group: Red pepper dip
@@ -120,19 +120,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 874
-    energyKj: 3655
-    protein_g: 17.5
-    fat_g: 76.8
+    energyKcal: 875
+    energyKj: 3660
+    protein_g: 17.4
+    fat_g: 76.6
     satFat_g: 11.7
-    carbs_g: 47.3
-    fiber_g: 26.3
+    carbs_g: 48.1
+    fiber_g: 25.2
     sugar_g: 14.9
-    sodium_mg: 110
-    availableCarb_g: 21
+    sodium_mg: 105
+    availableCarb_g: 21.7
   glycemic:
     gi: 17
-    gl: 3
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
@@ -151,9 +151,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.2
-    nr: 90.5
-    lim: 7.3
+    nrf: 84.3
+    nr: 91.6
+    lim: 7.2
     penalties:
       satFat: 6.7
       freeSugar: 0
@@ -170,15 +170,15 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 998
-    vitC: 253
-    manganese: 213
+    vitC: 269
+    manganese: 214
     vitA: 142
-    copper: 101
-    thiamin: 92
+    copper: 104
+    thiamin: 93
     folate: 90
     vitE: 80
     vitB6: 78
-    riboflavin: 56
+    riboflavin: 60
     pantothenicAcid: 54
     calcium: 53
     magnesium: 52
@@ -186,9 +186,9 @@ nutrition:
     niacin: 42
     potassium: 38
     phosphorus: 25
-    zinc: 24
+    zinc: 23
     choline: 17
-    selenium: 16
+    selenium: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

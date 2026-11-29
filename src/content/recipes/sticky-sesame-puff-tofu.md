@@ -79,7 +79,7 @@ ingredients:
     item: red chilli
     note: finely sliced
     grams: 15
-    fdcId: 84002901
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 15 g fresh ginger, minced
@@ -129,8 +129,8 @@ ingredients:
     item: tahini
     grams: 30
     milliliters: 29.5736
-    fdcId: 170189
-    matchConfidence: medium
+    fdcId: 169410
+    matchConfidence: high
     cooking: fried
   - raw: 3 tbsp sesame seeds
     group: Sauce
@@ -174,16 +174,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 483
-    energyKj: 2021
-    protein_g: 18.7
-    fat_g: 29
+    energyKcal: 481
+    energyKj: 2012
+    protein_g: 18.8
+    fat_g: 28.6
     satFat_g: 4.5
-    carbs_g: 44
-    fiber_g: 6.3
-    sugar_g: 21.7
-    sodium_mg: 831
-    availableCarb_g: 37.8
+    carbs_g: 44.3
+    fiber_g: 6.1
+    sugar_g: 21.8
+    sodium_mg: 827
+    availableCarb_g: 38.2
   glycemic:
     gi: 51
     gl: 19
@@ -191,7 +191,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 34
   nutriScore:
     grade: B
     points: 1
@@ -204,14 +204,14 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.48
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.5
-    nr: 58.3
+    nrf: 38.9
+    nr: 57.7
     lim: 18.8
     penalties:
-      satFat: 4.7
-      freeSugar: 6.6
+      satFat: 4.6
+      freeSugar: 6.7
       sodium: 7.5
     coverage: 1
     energySources:
@@ -226,33 +226,32 @@ nutrition:
   micronutrients:
     copper: 92
     vitK: 81
-    vitC: 73
+    vitC: 72
     manganese: 68
     calcium: 43
-    selenium: 42
-    iron: 32
+    selenium: 37
+    iron: 29
     magnesium: 29
     pantothenicAcid: 28
-    phosphorus: 27
-    vitB6: 26
+    vitB6: 27
+    phosphorus: 26
     zinc: 26
     folate: 25
-    thiamin: 24
+    thiamin: 23
     riboflavin: 22
     vitA: 19
     potassium: 15
     niacin: 14
-    vitE: 11
+    vitE: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 71.8
+    minimallyProcessedPct: 71.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

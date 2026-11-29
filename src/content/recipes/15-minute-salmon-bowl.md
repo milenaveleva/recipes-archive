@@ -101,7 +101,7 @@ ingredients:
     item: cucumber
     note: chopped
     grams: 100
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: red onion, sliced
@@ -175,16 +175,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 582
-    energyKj: 2436
+    energyKcal: 583
+    energyKj: 2441
     protein_g: 25
     fat_g: 20.3
-    satFat_g: 3.8
-    carbs_g: 76.7
-    fiber_g: 8.8
-    sugar_g: 7.8
+    satFat_g: 3.7
+    carbs_g: 77.1
+    fiber_g: 8.7
+    sugar_g: 7.9
     sodium_mg: 932
-    availableCarb_g: 68
+    availableCarb_g: 68.4
   glycemic:
     gi: 65
     gl: 44
@@ -208,12 +208,12 @@ nutrition:
     score: 4
     band: low
     nrf: 30.3
-    nr: 40.5
+    nr: 40.4
     lim: 10.2
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -227,7 +227,7 @@ nutrition:
   micronutrients:
     manganese: 129
     niacin: 73
-    copper: 66
+    copper: 65
     vitB12: 59
     vitB6: 57
     selenium: 53
@@ -236,8 +236,8 @@ nutrition:
     folate: 46
     phosphorus: 41
     magnesium: 40
+    vitK: 31
     riboflavin: 30
-    vitK: 29
     zinc: 28
     vitC: 26
     vitE: 26

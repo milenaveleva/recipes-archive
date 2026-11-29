@@ -64,8 +64,8 @@ ingredients:
     item: tomato paste
     grams: 16
     milliliters: 14.7868
-    fdcId: 170459
-    matchConfidence: medium
+    fdcId: 2685580
+    matchConfidence: high
     cooking: raw
   - raw: 1/3 cup crushed tomatoes
     quantity: 0.333
@@ -113,17 +113,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 179
-    energyKj: 747
+    energyKj: 750
     protein_g: 6.7
     fat_g: 8.6
     satFat_g: 1.2
-    carbs_g: 24.2
+    carbs_g: 24.3
     fiber_g: 7.9
-    sugar_g: 12.9
+    sugar_g: 12.8
     sodium_mg: 434
     availableCarb_g: 16.4
   glycemic:
-    gi: 26
+    gi: 27
     gl: 4
     giBand: low
     glBand: low
@@ -144,26 +144,26 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 107.4
-    nr: 122.2
-    lim: 14.8
+    nrf: 107.1
+    nr: 121.8
+    lim: 14.7
     penalties:
       satFat: 3.5
       freeSugar: 0.7
-      sodium: 10.6
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "mashed avocado"
         pct: 34
       - name: "zucchini"
-        pct: 29
+        pct: 28
       - name: "almond milk"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 79
-    copper: 44
+    vitC: 78
+    copper: 43
     vitB6: 42
     manganese: 37
     riboflavin: 30
@@ -179,7 +179,7 @@ nutrition:
     phosphorus: 15
     zinc: 15
   processing:
-    minimallyProcessedPct: 74
+    minimallyProcessedPct: 73.8
     ultraProcessedPct: 15.1
     band: minimally-processed
     method: NOVA (energy-weighted)

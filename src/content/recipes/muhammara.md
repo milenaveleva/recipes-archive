@@ -19,7 +19,7 @@ ingredients:
     quantity: 2
     item: red peppers
     grams: 300
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: grilled
   - raw: 1 small onion, finely diced
@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: walnuts
     grams: 50
-    fdcId: 86000647
+    fdcId: 170187
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp whole-wheat breadcrumbs
@@ -136,8 +136,8 @@ ingredients:
     unit: g
     item: pomegranate seeds
     grams: 30
-    fdcId: 82013018
-    matchConfidence: medium
+    fdcId: 169134
+    matchConfidence: high
     cooking: raw
   - raw: salt, to taste
     item: salt
@@ -155,18 +155,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1388
-    protein_g: 4.1
+    energyKcal: 328
+    energyKj: 1371
+    protein_g: 4.2
     fat_g: 26.1
-    satFat_g: 3.2
-    carbs_g: 22.8
-    fiber_g: 4.4
-    sugar_g: 13.3
-    sodium_mg: 166
+    satFat_g: 3.3
+    carbs_g: 23
+    fiber_g: 3.8
+    sugar_g: 13.4
+    sodium_mg: 163
     availableCarb_g: 18.5
   glycemic:
-    gi: 49
+    gi: 48
     gl: 9
     giBand: low
     glBand: low
@@ -180,44 +180,45 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 7
     band: high
-    nrf: 53.7
-    nr: 65.1
-    lim: 11.4
+    nrf: 56.9
+    nr: 68.5
+    lim: 11.6
     penalties:
-      satFat: 4.8
-      freeSugar: 4.4
+      satFat: 5
+      freeSugar: 4.5
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "walnuts"
-        pct: 26
+        pct: 25
       - name: "pomegranate molasses"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 101
-    vitK: 48
+    vitC: 111
+    vitK: 49
+    copper: 34
+    manganese: 33
     vitE: 32
-    manganese: 27
-    copper: 24
-    vitB6: 20
+    vitB6: 23
     vitA: 19
     iron: 15
+    riboflavin: 14
     folate: 13
-    riboflavin: 11
     magnesium: 11
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 86.4
+    minimallyProcessedPct: 86.2
     ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -225,7 +226,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

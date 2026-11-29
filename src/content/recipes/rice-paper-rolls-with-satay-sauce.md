@@ -104,8 +104,8 @@ ingredients:
     unit: g
     item: peanut butter
     grams: 85
-    fdcId: 2262072
-    matchConfidence: medium
+    fdcId: 172470
+    matchConfidence: high
     cooking: raw
   - raw: 4 tbsp low-sodium soy sauce
     group: Satay sauce
@@ -180,27 +180,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1833
-    protein_g: 17
-    fat_g: 25
-    satFat_g: 4
-    carbs_g: 44.6
-    fiber_g: 7.6
-    sugar_g: 12.2
-    sodium_mg: 743
-    availableCarb_g: 36.9
+    energyKcal: 440
+    energyKj: 1841
+    protein_g: 16.7
+    fat_g: 25.4
+    satFat_g: 4.4
+    carbs_g: 44.5
+    fiber_g: 7.4
+    sugar_g: 13
+    sodium_mg: 700
+    availableCarb_g: 37.1
   glycemic:
-    gi: 41
-    gl: 15
+    gi: 43
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 30
+    measuredGiPct: 21
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -212,13 +212,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 54
+    nrf: 42.1
+    nr: 54.2
     lim: 12.1
     penalties:
-      satFat: 4.6
+      satFat: 5
       freeSugar: 0.1
-      sodium: 7.4
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -230,30 +230,30 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 72
-    manganese: 66
+    copper: 69
+    manganese: 65
     vitC: 43
     pantothenicAcid: 37
-    niacin: 35
     vitK: 34
-    magnesium: 31
-    selenium: 31
-    vitB6: 28
+    niacin: 30
+    magnesium: 30
+    vitB6: 29
+    folate: 26
+    selenium: 25
+    vitE: 24
     calcium: 24
-    folate: 23
-    phosphorus: 23
-    zinc: 23
     iron: 22
+    phosphorus: 22
+    zinc: 22
     vitA: 20
-    vitE: 19
+    riboflavin: 19
     thiamin: 17
-    riboflavin: 17
     potassium: 17
-    choline: 12
+    choline: 11
   processing:
-    minimallyProcessedPct: 55.1
+    minimallyProcessedPct: 83.8
     ultraProcessedPct: 0.3
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:

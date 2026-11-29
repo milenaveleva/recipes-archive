@@ -29,8 +29,8 @@ ingredients:
     item: sweet potatoes
     note: peeled and cut into chunks
     grams: 500
-    fdcId: 82004101
-    matchConfidence: medium
+    fdcId: 168482
+    matchConfidence: high
     cooking: baked
   - raw: 2 tbsp smoked paprika
     quantity: 2
@@ -115,7 +115,7 @@ ingredients:
     item: red pepper
     note: chopped
     grams: 150
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: boiled
   - raw: 800 g canned chopped tomatoes
@@ -159,13 +159,13 @@ nutrition:
     energyKcal: 552
     energyKj: 2308
     protein_g: 22
-    fat_g: 13.3
+    fat_g: 13.1
     satFat_g: 1.9
-    carbs_g: 95.9
-    fiber_g: 22.5
-    sugar_g: 23.1
-    sodium_mg: 535
-    availableCarb_g: 73.4
+    carbs_g: 94.8
+    fiber_g: 22.3
+    sugar_g: 21.3
+    sodium_mg: 553
+    availableCarb_g: 72.1
   glycemic:
     gi: 36
     gl: 26
@@ -173,7 +173,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -1
@@ -181,50 +181,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 9
     band: excellent
-    nrf: 94.3
-    nr: 100.3
-    lim: 6
+    nrf: 94.7
+    nr: 100.8
+    lim: 6.1
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "kidney beans"
         pct: 22
       - name: "sweet potatoes"
-        pct: 20
+        pct: 19
       - name: "black beans"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 134
-    copper: 114
-    manganese: 77
-    vitC: 73
-    iron: 63
-    vitB6: 61
-    thiamin: 51
+    copper: 115
+    manganese: 78
+    vitC: 77
+    vitB6: 62
+    iron: 62
+    thiamin: 52
     vitE: 50
     folate: 47
-    potassium: 47
+    potassium: 46
+    magnesium: 43
     pantothenicAcid: 42
-    magnesium: 42
     vitK: 37
     niacin: 35
+    riboflavin: 34
     phosphorus: 34
-    riboflavin: 32
     zinc: 27
-    calcium: 21
-    choline: 12
+    calcium: 20
+    choline: 14
     selenium: 10
   processing:
     minimallyProcessedPct: 87.8
@@ -234,7 +234,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

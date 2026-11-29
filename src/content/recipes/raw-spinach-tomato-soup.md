@@ -45,7 +45,7 @@ ingredients:
     note: freshly squeezed
     grams: 83
     milliliters: 80
-    fdcId: 82002013
+    fdcId: 169098
     matchConfidence: high
     cooking: raw
   - raw: 120 g baby spinach
@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: baby spinach
     grams: 120
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: raw
   - raw: 2 basil leaves, fresh
@@ -74,24 +74,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 656
+    energyKcal: 158
+    energyKj: 662
     protein_g: 4.5
-    fat_g: 8.8
+    fat_g: 8.7
     satFat_g: 1.3
-    carbs_g: 19.1
-    fiber_g: 7.9
+    carbs_g: 20.1
+    fiber_g: 8.3
     sugar_g: 11.6
-    sodium_mg: 96
-    availableCarb_g: 11.2
+    sodium_mg: 77
+    availableCarb_g: 11.9
   glycemic:
     gi: 39
-    gl: 4
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -4
@@ -106,13 +106,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 152.4
-    nr: 163.6
-    lim: 11.2
+    nrf: 163.8
+    nr: 174.3
+    lim: 10.5
     penalties:
-      satFat: 4.1
+      satFat: 4
       freeSugar: 4.4
-      sodium: 2.7
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "avocado"
@@ -125,19 +125,20 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 262
-    vitC: 93
+    vitC: 94
+    vitA: 52
     folate: 48
-    vitA: 39
-    copper: 29
-    manganese: 26
+    manganese: 37
+    copper: 33
     vitE: 25
     riboflavin: 24
     potassium: 24
     vitB6: 23
-    magnesium: 23
     thiamin: 21
+    magnesium: 21
     pantothenicAcid: 20
     niacin: 17
+    iron: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -146,7 +147,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

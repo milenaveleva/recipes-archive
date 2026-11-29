@@ -59,8 +59,8 @@ ingredients:
     item: roasted pistachios
     note: unsalted
     grams: 30
-    fdcId: 170185
-    matchConfidence: medium
+    fdcId: 170184
+    matchConfidence: high
     cooking: raw
   - raw: 80 g quinoa, dry
     group: Salad
@@ -129,21 +129,21 @@ ingredients:
     item: sea salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 82011083
+    fdcId: 173468
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1046
-    energyKj: 4376
-    protein_g: 26.3
-    fat_g: 52
-    satFat_g: 7.1
-    carbs_g: 134.6
-    fiber_g: 30.2
+    energyKcal: 1042
+    energyKj: 4361
+    protein_g: 26
+    fat_g: 51.9
+    satFat_g: 7.2
+    carbs_g: 134.2
+    fiber_g: 30.3
     sugar_g: 48.7
-    sodium_mg: 788
-    availableCarb_g: 104.4
+    sodium_mg: 885
+    availableCarb_g: 104
   glycemic:
     gi: 52
     gl: 54
@@ -164,15 +164,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 7
-    band: high
-    nrf: 46.7
-    nr: 54.9
-    lim: 8.2
+    score: 6
+    band: moderate
+    nrf: 46.5
+    nr: 55.2
+    lim: 8.7
     penalties:
       satFat: 3.4
       freeSugar: 1.5
-      sodium: 3.3
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -185,24 +185,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 159
-    vitC: 131
-    manganese: 128
-    vitK: 126
-    vitB6: 90
+    vitC: 132
+    vitK: 129
+    manganese: 127
+    vitB6: 101
     folate: 87
     pantothenicAcid: 76
-    magnesium: 76
-    thiamin: 63
-    phosphorus: 60
+    magnesium: 75
+    thiamin: 67
+    phosphorus: 61
+    vitE: 59
     potassium: 59
-    vitE: 57
-    riboflavin: 51
+    riboflavin: 49
     zinc: 46
-    iron: 45
+    iron: 44
     niacin: 40
-    choline: 28
     calcium: 25
-    selenium: 23
+    choline: 24
+    selenium: 22
     vitA: 20
   processing:
     minimallyProcessedPct: 98.9
@@ -212,7 +212,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: potatoes
     grams: 200
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: boiled
   - raw: 150 g carrots
@@ -72,7 +72,7 @@ ingredients:
     item: red lentils
     note: dry
     grams: 100
-    fdcId: 172420
+    fdcId: 174284
     matchConfidence: high
     cooking: boiled
   - raw: 5 g fresh parsley
@@ -111,17 +111,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 303
-    energyKj: 1267
-    protein_g: 10.9
-    fat_g: 10.7
-    satFat_g: 1.2
-    carbs_g: 43.3
-    fiber_g: 6.8
-    sugar_g: 5.2
-    sodium_mg: 428
-    availableCarb_g: 36.6
+    energyKj: 1269
+    protein_g: 10.6
+    fat_g: 11
+    satFat_g: 1.3
+    carbs_g: 42.8
+    fiber_g: 7.3
+    sugar_g: 5.1
+    sodium_mg: 429
+    availableCarb_g: 35.5
   glycemic:
-    gi: 49
+    gi: 50
     gl: 18
     giBand: low
     glBand: low
@@ -142,11 +142,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.1
-    nr: 58.1
-    lim: 8.1
+    nrf: 53.2
+    nr: 61.4
+    lim: 8.2
     penalties:
-      satFat: 1.9
+      satFat: 2.1
       freeSugar: 0
       sodium: 6.2
     coverage: 1
@@ -160,21 +160,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    copper: 46
     vitA: 43
-    manganese: 36
-    copper: 32
+    manganese: 41
+    vitK: 32
     vitE: 31
-    vitK: 31
-    vitB6: 30
-    folate: 23
-    thiamin: 22
-    iron: 17
-    vitC: 13
-    pantothenicAcid: 13
-    potassium: 13
+    vitB6: 26
+    vitC: 20
+    iron: 18
+    thiamin: 16
+    potassium: 14
+    folate: 13
     zinc: 13
     phosphorus: 12
-    niacin: 11
+    niacin: 10
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

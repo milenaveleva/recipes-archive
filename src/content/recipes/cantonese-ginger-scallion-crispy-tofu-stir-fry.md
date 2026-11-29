@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 400
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: fried
   - raw: 30 g ginger
@@ -102,77 +102,78 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 895
-    energyKj: 3743
-    protein_g: 44.9
-    fat_g: 43.5
-    satFat_g: 5.8
-    carbs_g: 89.6
-    fiber_g: 9.6
-    sugar_g: 4.1
-    sodium_mg: 906
-    availableCarb_g: 80
+    energyKcal: 773
+    energyKj: 3233
+    protein_g: 30.3
+    fat_g: 36.5
+    satFat_g: 5.1
+    carbs_g: 86.4
+    fiber_g: 7
+    sugar_g: 3.1
+    sodium_mg: 886
+    availableCarb_g: 79.4
   glycemic:
-    gi: 61
-    gl: 49
+    gi: 65
+    gl: 52
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 5
-    band: moderate
-    nrf: 38.8
-    nr: 46.5
-    lim: 7.6
+    score: 4
+    band: low
+    nrf: 29.5
+    nr: 37.8
+    lim: 8.3
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0
-      sodium: 4.4
+      sodium: 5
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 33
+        pct: 38
       - name: "tofu"
-        pct: 32
+        pct: 21
       - name: "sunflower oil"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 226
-    copper: 143
-    calcium: 113
-    selenium: 94
-    thiamin: 62
-    magnesium: 61
-    phosphorus: 57
-    vitK: 54
-    zinc: 52
-    iron: 45
+    manganese: 182
+    copper: 103
+    selenium: 78
+    vitK: 58
+    calcium: 51
+    pantothenicAcid: 50
+    magnesium: 50
+    phosphorus: 45
     vitE: 44
-    vitB6: 43
-    niacin: 42
-    riboflavin: 29
-    folate: 25
-    pantothenicAcid: 22
-    potassium: 20
+    thiamin: 44
+    vitB6: 42
+    zinc: 42
+    niacin: 40
+    iron: 38
+    riboflavin: 21
+    choline: 18
+    folate: 15
+    potassium: 15
   processing:
-    minimallyProcessedPct: 66.3
+    minimallyProcessedPct: 76.7
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:

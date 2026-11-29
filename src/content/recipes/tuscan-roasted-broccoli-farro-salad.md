@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 40
-    fdcId: 170568
+    fdcId: 170567
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan cheese
@@ -113,16 +113,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 924
-    energyKj: 3866
-    protein_g: 36.2
-    fat_g: 49
+    energyKcal: 922
+    energyKj: 3857
+    protein_g: 36.1
+    fat_g: 48.5
     satFat_g: 9.7
-    carbs_g: 101.6
-    fiber_g: 18.6
+    carbs_g: 102.2
+    fiber_g: 19.1
     sugar_g: 26.3
-    sodium_mg: 1731
-    availableCarb_g: 83
+    sodium_mg: 1727
+    availableCarb_g: 83.1
   glycemic:
     gi: 56
     gl: 47
@@ -145,8 +145,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.4
-    nr: 70.9
+    nrf: 58.2
+    nr: 71.7
     lim: 13.5
     penalties:
       satFat: 5.3
@@ -165,27 +165,27 @@ nutrition:
   micronutrients:
     vitK: 228
     vitC: 202
-    manganese: 164
+    manganese: 167
     copper: 142
-    vitE: 75
+    vitE: 77
     magnesium: 71
-    phosphorus: 68
+    phosphorus: 67
+    riboflavin: 65
     niacin: 65
-    riboflavin: 59
     pantothenicAcid: 58
     zinc: 58
-    potassium: 55
+    potassium: 56
     thiamin: 54
     folate: 51
-    iron: 50
+    iron: 51
     vitB6: 46
-    calcium: 44
-    selenium: 43
+    calcium: 45
+    selenium: 44
     vitA: 19
     choline: 18
     vitB12: 15
   processing:
-    minimallyProcessedPct: 88.8
+    minimallyProcessedPct: 88.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -73,8 +73,8 @@ ingredients:
     item: red chilies
     note: halved
     grams: 30
-    fdcId: 84002901
-    matchConfidence: medium
+    fdcId: 170106
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
   - raw: 18 g grated fresh ginger
@@ -149,7 +149,7 @@ ingredients:
     item: red chili
     note: thinly sliced
     grams: 15
-    fdcId: 84002901
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 2 limes, halved, to serve
@@ -157,7 +157,7 @@ ingredients:
     item: limes
     note: halved, to serve
     grams: 60
-    fdcId: 168155
+    fdcId: 168156
     matchConfidence: high
     cooking: raw
   - raw: 10 g coriander, fresh, chopped
@@ -181,16 +181,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 207
-    energyKj: 866
+    energyKcal: 206
+    energyKj: 864
     protein_g: 11.4
     fat_g: 9.7
     satFat_g: 6
-    carbs_g: 22.9
-    fiber_g: 5.5
+    carbs_g: 22.6
+    fiber_g: 5.1
     sugar_g: 10.8
-    sodium_mg: 1101
-    availableCarb_g: 17
+    sodium_mg: 1102
+    availableCarb_g: 17.1
   glycemic:
     gi: 33
     gl: 6
@@ -206,20 +206,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 7
     band: high
-    nrf: 63.4
-    nr: 102.3
-    lim: 38.8
+    nrf: 62
+    nr: 101.2
+    lim: 39.1
     penalties:
       satFat: 14.5
-      freeSugar: 1.2
-      sodium: 23.1
+      freeSugar: 1.4
+      sodium: 23.2
     coverage: 1
     energySources:
       - name: "marinated tofu"
@@ -231,26 +231,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 84
+    vitC: 83
     manganese: 43
     copper: 41
     vitK: 23
     vitB6: 20
     magnesium: 19
-    iron: 18
     riboflavin: 17
+    iron: 17
     phosphorus: 17
     selenium: 17
     calcium: 16
     potassium: 15
     thiamin: 14
     niacin: 14
-    pantothenicAcid: 14
+    pantothenicAcid: 13
     folate: 13
     zinc: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 38.6
+    minimallyProcessedPct: 38.4
     ultraProcessedPct: 3.3
     band: moderately-processed
     method: NOVA (energy-weighted)

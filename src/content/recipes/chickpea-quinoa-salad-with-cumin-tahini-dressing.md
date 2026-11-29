@@ -52,7 +52,7 @@ ingredients:
     item: cucumber
     note: diced
     grams: 130
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 80 g red onion, finely diced
@@ -90,7 +90,7 @@ ingredients:
     unit: g
     item: roasted pistachios
     grams: 30
-    fdcId: 82015044
+    fdcId: 170184
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp tahini
@@ -156,18 +156,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 947
-    energyKj: 3963
-    protein_g: 35.3
-    fat_g: 38.4
-    satFat_g: 5
-    carbs_g: 123.1
-    fiber_g: 24
-    sugar_g: 18.4
-    sodium_mg: 631
-    availableCarb_g: 99.1
+    energyKcal: 945
+    energyKj: 3955
+    protein_g: 35.6
+    fat_g: 38.1
+    satFat_g: 5.1
+    carbs_g: 123.8
+    fiber_g: 23.9
+    sugar_g: 18.6
+    sodium_mg: 630
+    availableCarb_g: 99.9
   glycemic:
-    gi: 44
+    gi: 43
     gl: 43
     giBand: low
     glBand: high
@@ -181,15 +181,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 45
+    nrf: 39.6
+    nr: 45.3
     lim: 5.7
     penalties:
       satFat: 2.7
@@ -207,22 +207,22 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 238
-    vitK: 165
-    copper: 162
-    folate: 101
-    thiamin: 73
-    vitB6: 67
+    vitK: 172
+    copper: 160
+    folate: 100
+    thiamin: 74
+    vitB6: 70
     magnesium: 67
     phosphorus: 63
-    zinc: 55
+    zinc: 56
     vitC: 53
     iron: 49
-    pantothenicAcid: 47
-    riboflavin: 44
-    vitE: 38
+    pantothenicAcid: 48
+    riboflavin: 43
+    vitE: 39
     potassium: 37
     niacin: 30
-    choline: 27
+    choline: 28
     calcium: 16
     selenium: 15
     vitA: 10
@@ -234,7 +234,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

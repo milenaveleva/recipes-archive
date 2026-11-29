@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 400
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: boiled
   - raw: 200 g fresh spinach
@@ -129,16 +129,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1018
-    protein_g: 21.8
-    fat_g: 14.1
-    satFat_g: 2.1
-    carbs_g: 13.5
-    fiber_g: 5.2
-    sugar_g: 4.2
-    sodium_mg: 1081
-    availableCarb_g: 8.3
+    energyKcal: 182
+    energyKj: 763
+    protein_g: 14.5
+    fat_g: 10.6
+    satFat_g: 1.7
+    carbs_g: 11.9
+    fiber_g: 3.9
+    sugar_g: 3.7
+    sodium_mg: 1071
+    availableCarb_g: 8
   glycemic:
     gi: 20
     gl: 2
@@ -161,44 +161,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.7
-    nr: 102.5
-    lim: 23.8
+    nrf: 72.5
+    nr: 103
+    lim: 30.5
     penalties:
-      satFat: 4.2
-      freeSugar: 0.2
-      sodium: 19.3
+      satFat: 4.7
+      freeSugar: 0.3
+      sodium: 25.5
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 59
+        pct: 46
       - name: "sesame oil"
-        pct: 13
+        pct: 17
       - name: "sesame seeds"
-        pct: 6
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 223
-    manganese: 83
-    copper: 73
-    calcium: 60
-    selenium: 38
-    magnesium: 30
+    vitK: 225
+    manganese: 60
+    copper: 53
+    selenium: 30
     vitA: 29
-    iron: 28
-    riboflavin: 27
-    folate: 27
-    thiamin: 24
-    phosphorus: 24
-    zinc: 24
-    vitB6: 23
+    pantothenicAcid: 29
+    calcium: 29
+    riboflavin: 24
+    iron: 24
+    magnesium: 24
+    vitB6: 22
+    folate: 22
+    zinc: 19
     vitC: 17
+    phosphorus: 17
     niacin: 16
-    potassium: 16
-    pantothenicAcid: 15
+    thiamin: 14
+    potassium: 14
   processing:
-    minimallyProcessedPct: 34.1
+    minimallyProcessedPct: 45.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

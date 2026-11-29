@@ -129,8 +129,8 @@ ingredients:
     item: bok choy
     note: chopped
     grams: 140
-    fdcId: 2685572
-    matchConfidence: medium
+    fdcId: 170390
+    matchConfidence: high
     cooking: boiled
   - raw: 75 g frozen shelled edamame
     quantity: 75
@@ -176,16 +176,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1478
-    protein_g: 21.9
+    energyKcal: 350
+    energyKj: 1466
+    protein_g: 22.2
     fat_g: 8.6
     satFat_g: 1.3
-    carbs_g: 51.3
-    fiber_g: 10.9
-    sugar_g: 9.8
-    sodium_mg: 445
-    availableCarb_g: 40.4
+    carbs_g: 50.4
+    fiber_g: 10.7
+    sugar_g: 9.6
+    sodium_mg: 479
+    availableCarb_g: 39.7
   glycemic:
     gi: 38
     gl: 15
@@ -193,7 +193,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -2
@@ -208,13 +208,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.6
-    nr: 68.5
-    lim: 7.9
+    nrf: 63.2
+    nr: 71.5
+    lim: 8.3
     penalties:
       satFat: 1.8
       freeSugar: 0.6
-      sodium: 5.5
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat ramen noodles"
@@ -226,27 +226,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 85
-    copper: 76
-    thiamin: 66
+    manganese: 84
+    copper: 75
+    vitK: 72
+    thiamin: 68
     folate: 53
-    vitK: 46
-    magnesium: 46
-    pantothenicAcid: 43
-    niacin: 36
-    zinc: 36
-    riboflavin: 34
-    vitB6: 33
+    magnesium: 47
+    pantothenicAcid: 44
+    vitB6: 41
+    riboflavin: 38
+    niacin: 38
+    zinc: 35
     phosphorus: 33
-    iron: 25
+    vitC: 28
+    iron: 26
     potassium: 25
-    vitA: 22
-    vitC: 21
+    vitA: 19
     selenium: 17
-    calcium: 12
+    calcium: 14
   processing:
-    minimallyProcessedPct: 73.1
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 72.9
+    ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"

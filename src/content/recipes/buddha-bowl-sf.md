@@ -84,7 +84,7 @@ ingredients:
     item: brown rice
     note: dry
     grams: 320
-    fdcId: 169706
+    fdcId: 169703
     matchConfidence: high
     cooking: boiled
   - raw: 65 g chickpeas, dry
@@ -93,7 +93,7 @@ ingredients:
     item: chickpeas
     note: dry
     grams: 65
-    fdcId: 2644282
+    fdcId: 173756
     matchConfidence: high
     cooking: boiled
   - raw: 105 g sauerkraut
@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 595
-    energyKj: 2491
-    protein_g: 16.1
-    fat_g: 16.6
-    satFat_g: 2.4
-    carbs_g: 99.2
-    fiber_g: 12.3
-    sugar_g: 9.3
-    sodium_mg: 277
-    availableCarb_g: 86.9
+    energyKcal: 600
+    energyKj: 2512
+    protein_g: 16
+    fat_g: 16.9
+    satFat_g: 2.5
+    carbs_g: 99.6
+    fiber_g: 12.5
+    sugar_g: 9.4
+    sodium_mg: 280
+    availableCarb_g: 87.1
   glycemic:
     gi: 59
     gl: 52
@@ -172,12 +172,12 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.3
-    nr: 56.9
-    lim: 4.5
+    nrf: 50.6
+    nr: 54.7
+    lim: 4.1
     penalties:
-      satFat: 2
-      freeSugar: 0.4
+      satFat: 2.1
+      freeSugar: 0
       sodium: 2
     coverage: 1
     energySources:
@@ -190,24 +190,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 192
+    manganese: 165
     copper: 99
     vitA: 88
     vitK: 81
-    thiamin: 51
+    thiamin: 62
     vitC: 49
-    magnesium: 48
-    vitB6: 43
-    niacin: 37
-    phosphorus: 37
-    pantothenicAcid: 35
+    niacin: 49
+    vitB6: 45
+    magnesium: 41
+    phosphorus: 38
     zinc: 34
-    iron: 25
-    riboflavin: 21
-    potassium: 21
-    calcium: 20
-    folate: 16
-    vitE: 10
+    pantothenicAcid: 33
+    selenium: 29
+    folate: 27
+    riboflavin: 26
+    iron: 23
+    potassium: 20
+    calcium: 18
+    vitE: 13
+    choline: 10
   processing:
     minimallyProcessedPct: 99.2
     ultraProcessedPct: 0

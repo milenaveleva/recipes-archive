@@ -65,8 +65,8 @@ ingredients:
     item: dried red chili
     note: broken into pieces
     grams: 3
-    fdcId: 170932
-    matchConfidence: medium
+    fdcId: 168570
+    matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground turmeric
     quantity: 1
@@ -92,8 +92,8 @@ ingredients:
     item: red chili powder
     grams: 1.8
     milliliters: 4.92892
-    fdcId: 170932
-    matchConfidence: medium
+    fdcId: 171319
+    matchConfidence: high
     cooking: fried
   - raw: 1 tsp salt
     quantity: 1
@@ -143,17 +143,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 602
-    energyKj: 2519
+    energyKj: 2517
     protein_g: 13.1
-    fat_g: 30.2
-    satFat_g: 4.6
-    carbs_g: 80.1
-    fiber_g: 20.6
-    sugar_g: 24.3
-    sodium_mg: 2590
-    availableCarb_g: 59.5
+    fat_g: 29.8
+    satFat_g: 4.5
+    carbs_g: 80.4
+    fiber_g: 20.8
+    sugar_g: 25.2
+    sodium_mg: 2643
+    availableCarb_g: 59.6
   glycemic:
-    gi: 33
+    gi: 34
     gl: 20
     giBand: low
     glBand: medium
@@ -167,20 +167,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 8
     band: high
-    nrf: 81
-    nr: 103.6
-    lim: 22.6
+    nrf: 78.9
+    nr: 101.8
+    lim: 22.9
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 0.1
-      sodium: 18.7
+      sodium: 19.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -192,24 +192,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 201
-    vitK: 155
-    vitA: 136
-    manganese: 96
-    vitB6: 78
+    vitC: 197
+    vitK: 156
+    vitA: 132
+    manganese: 95
+    vitB6: 74
     copper: 61
-    pantothenicAcid: 59
-    vitE: 48
+    pantothenicAcid: 60
     folate: 47
-    potassium: 47
-    iron: 37
-    magnesium: 36
+    potassium: 46
+    vitE: 43
+    iron: 38
+    magnesium: 35
     choline: 31
     riboflavin: 30
-    thiamin: 29
+    thiamin: 28
     phosphorus: 26
+    niacin: 21
     zinc: 21
-    niacin: 20
     calcium: 20
   processing:
     minimallyProcessedPct: 100

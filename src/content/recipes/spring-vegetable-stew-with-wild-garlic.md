@@ -97,7 +97,7 @@ ingredients:
     unit: g
     item: baby spinach
     grams: 50
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: boiled
   - raw: 1 lime, juiced
@@ -128,24 +128,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1265
+    energyKcal: 303
+    energyKj: 1267
     protein_g: 4.6
-    fat_g: 26.9
+    fat_g: 26.8
     satFat_g: 3.7
-    carbs_g: 13.3
-    fiber_g: 4.8
+    carbs_g: 13.4
+    fiber_g: 4.9
     sugar_g: 5.5
-    sodium_mg: 589
+    sodium_mg: 585
     availableCarb_g: 8.5
   glycemic:
-    gi: 30
+    gi: 29
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 52
   nutriScore:
     grade: C
     points: 3
@@ -160,13 +160,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
-    nr: 47.6
-    lim: 14.8
+    nrf: 34
+    nr: 48.7
+    lim: 14.7
     penalties:
       satFat: 6.2
       freeSugar: 0.1
-      sodium: 8.5
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -177,18 +177,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 118
-    vitC: 42
+    vitC: 43
     vitE: 30
-    manganese: 22
+    manganese: 24
     copper: 21
     folate: 17
     thiamin: 15
     riboflavin: 15
     vitB6: 14
+    vitA: 12
+    iron: 11
     magnesium: 11
-    vitA: 10
     niacin: 10
-    iron: 10
     potassium: 10
     zinc: 10
   processing:

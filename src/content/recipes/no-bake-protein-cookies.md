@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: walnuts
     grams: 60
-    fdcId: 86000647
+    fdcId: 170187
     matchConfidence: high
     cooking: raw
   - raw: 65 g pumpkin seeds
@@ -100,76 +100,74 @@ ingredients:
     item: dark chocolate, at least 70% cocoa
     note: optional
     grams: 30
-    fdcId: 82031074
-    matchConfidence: medium
+    fdcId: 170273
+    matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 750
+    energyKcal: 177
+    energyKj: 742
     protein_g: 8.5
-    fat_g: 9.8
-    satFat_g: 1.7
-    carbs_g: 16.8
+    fat_g: 9.7
+    satFat_g: 1.6
+    carbs_g: 16.7
     fiber_g: 2.8
-    sugar_g: 12.3
+    sugar_g: 12.4
     sodium_mg: 70
-    availableCarb_g: 13.9
+    availableCarb_g: 14
   glycemic:
-    gi: 45
+    gi: 44
     gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 84
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
-    nr: 42.7
-    lim: 6.9
+    nrf: 36.4
+    nr: 43.4
+    lim: 7
     penalties:
-      satFat: 4.7
-      freeSugar: 0.5
+      satFat: 4.6
+      freeSugar: 0.7
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 24
+        pct: 25
       - name: "walnuts"
-        pct: 19
+        pct: 18
       - name: "pumpkin seeds"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 37
-    copper: 34
+    manganese: 40
+    copper: 37
     magnesium: 23
-    iron: 15
+    iron: 16
     phosphorus: 15
     zinc: 11
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 18.6
+    minimallyProcessedPct: 81.1
+    ultraProcessedPct: 18.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -21,7 +21,7 @@ ingredients:
     item: raisins
     grams: 20.6
     milliliters: 29.5736
-    fdcId: 168166
+    fdcId: 168165
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic, crushed
@@ -169,7 +169,7 @@ ingredients:
     item: red chili
     note: deseeded and chopped
     grams: 15
-    fdcId: 84002901
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 10 g basil leaves, fresh
@@ -185,18 +185,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 591
-    energyKj: 2473
-    protein_g: 24.4
+    energyKj: 2472
+    protein_g: 24.5
     fat_g: 15.3
     satFat_g: 2.2
-    carbs_g: 96.4
-    fiber_g: 18
-    sugar_g: 22.8
-    sodium_mg: 116
-    availableCarb_g: 78.4
+    carbs_g: 96.2
+    fiber_g: 17.3
+    sugar_g: 23
+    sodium_mg: 117
+    availableCarb_g: 78.9
   glycemic:
     gi: 48
-    gl: 37
+    gl: 38
     giBand: low
     glBand: medium
     glBasis: meal
@@ -214,10 +214,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 68.1
-    nr: 70.8
+    nrf: 67
+    nr: 69.8
     lim: 2.8
     penalties:
       satFat: 1.9
@@ -234,22 +234,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 169
-    manganese: 135
+    vitC: 166
+    manganese: 136
     selenium: 108
-    copper: 87
-    vitK: 76
+    copper: 86
+    vitK: 77
     niacin: 52
     folate: 51
-    vitB6: 41
+    vitB6: 43
     magnesium: 41
     phosphorus: 36
-    riboflavin: 34
     zinc: 34
+    riboflavin: 33
     thiamin: 32
     pantothenicAcid: 32
-    vitE: 28
-    iron: 28
+    vitE: 27
+    iron: 27
     potassium: 25
     calcium: 10
   processing:
@@ -260,7 +260,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

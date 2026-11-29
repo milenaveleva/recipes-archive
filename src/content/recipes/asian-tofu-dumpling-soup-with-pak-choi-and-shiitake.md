@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 400
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: boiled
   - raw: 30 g cornstarch
@@ -127,19 +127,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1134
-    protein_g: 21.5
-    fat_g: 14
-    satFat_g: 2.1
-    carbs_g: 20.4
-    fiber_g: 5.2
-    sugar_g: 5.3
-    sodium_mg: 1060
-    availableCarb_g: 15.2
+    energyKcal: 210
+    energyKj: 879
+    protein_g: 14.2
+    fat_g: 10.6
+    satFat_g: 1.7
+    carbs_g: 18.8
+    fiber_g: 3.9
+    sugar_g: 4.8
+    sodium_mg: 1050
+    availableCarb_g: 14.9
   glycemic:
-    gi: 29
-    gl: 4
+    gi: 35
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
@@ -152,51 +152,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 70.5
-    nr: 91.5
-    lim: 21
+    nrf: 62.7
+    nr: 88.7
+    lim: 26.1
     penalties:
-      satFat: 3.8
+      satFat: 4.1
       freeSugar: 0.2
-      sodium: 17
+      sodium: 21.7
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 53
-      - name: "cornstarch"
-        pct: 11
+        pct: 40
       - name: "sesame oil"
-        pct: 11
+        pct: 15
+      - name: "cornstarch"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 70
-    copper: 67
-    calcium: 62
-    vitK: 45
-    selenium: 38
+    vitK: 47
+    copper: 47
+    manganese: 47
     vitA: 34
-    vitC: 27
-    vitB6: 25
-    riboflavin: 24
-    iron: 24
-    magnesium: 24
-    phosphorus: 24
-    thiamin: 23
-    zinc: 23
-    folate: 19
-    niacin: 17
-    pantothenicAcid: 16
-    potassium: 15
+    calcium: 31
+    pantothenicAcid: 30
+    selenium: 30
+    vitC: 26
+    vitB6: 24
+    riboflavin: 21
+    iron: 20
+    magnesium: 19
+    phosphorus: 18
+    zinc: 18
+    niacin: 16
+    thiamin: 14
+    folate: 14
+    potassium: 12
   processing:
-    minimallyProcessedPct: 40.8
+    minimallyProcessedPct: 52.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

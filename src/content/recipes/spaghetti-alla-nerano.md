@@ -31,8 +31,8 @@ ingredients:
     unit: g
     item: zucchini
     grams: 800
-    fdcId: 2685568
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
     quantity: 3
@@ -64,8 +64,8 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 80
-    fdcId: 173431
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: raw
   - raw: 10 g fresh basil
     quantity: 10
@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2401
+    energyKcal: 571
+    energyKj: 2390
     protein_g: 21
-    fat_g: 27.6
-    satFat_g: 6.7
-    carbs_g: 67.4
-    fiber_g: 9.1
-    sugar_g: 7.4
-    sodium_mg: 2119
-    availableCarb_g: 58.3
+    fat_g: 27.4
+    satFat_g: 6.1
+    carbs_g: 67
+    fiber_g: 9.6
+    sugar_g: 7.3
+    sodium_mg: 2031
+    availableCarb_g: 57.4
   glycemic:
     gi: 47
     gl: 27
@@ -113,7 +113,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 6
@@ -128,13 +128,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 38.6
-    lim: 21.9
+    nrf: 19.5
+    nr: 40.4
+    lim: 20.8
     penalties:
-      satFat: 5.8
+      satFat: 5.4
       freeSugar: 0
-      sodium: 16
+      sodium: 15.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -146,27 +146,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 124
+    manganese: 126
     selenium: 123
-    copper: 57
+    copper: 55
     phosphorus: 36
+    vitC: 35
     niacin: 34
     zinc: 33
-    vitB6: 32
-    magnesium: 31
-    vitC: 30
-    riboflavin: 30
+    magnesium: 32
+    vitB6: 31
+    riboflavin: 29
     vitK: 28
-    thiamin: 25
-    calcium: 25
+    thiamin: 26
     vitE: 23
-    pantothenicAcid: 23
+    calcium: 23
+    pantothenicAcid: 22
     folate: 19
-    iron: 17
-    potassium: 13
-    vitB12: 12
+    iron: 19
+    potassium: 14
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 85.5
+    minimallyProcessedPct: 86.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

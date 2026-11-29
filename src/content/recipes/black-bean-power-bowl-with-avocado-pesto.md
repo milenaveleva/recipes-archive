@@ -73,8 +73,8 @@ ingredients:
     item: kale
     note: chopped
     grams: 200
-    fdcId: 82020218
-    matchConfidence: medium
+    fdcId: 168421
+    matchConfidence: high
     cooking: boiled
   - raw: 1 clove garlic, minced
     quantity: 1
@@ -99,7 +99,7 @@ ingredients:
     unit: g
     item: sauerkraut
     grams: 70
-    fdcId: 83130336
+    fdcId: 169279
     matchConfidence: high
     cooking: raw
   - raw: 2 spring onions, sliced, for garnish
@@ -163,29 +163,29 @@ ingredients:
     unit: g
     item: walnuts
     grams: 15
-    fdcId: 86000647
+    fdcId: 170187
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2170
-    protein_g: 22.3
-    fat_g: 11.7
+    energyKcal: 510
+    energyKj: 2132
+    protein_g: 21.6
+    fat_g: 12
     satFat_g: 1.8
-    carbs_g: 91.1
-    fiber_g: 19
-    sugar_g: 10.9
-    sodium_mg: 276
-    availableCarb_g: 72.5
+    carbs_g: 89.2
+    fiber_g: 18.5
+    sugar_g: 10.4
+    sodium_mg: 297
+    availableCarb_g: 70.7
   glycemic:
-    gi: 54
-    gl: 39
+    gi: 55
+    gl: 38
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -2
@@ -193,24 +193,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 8
     band: high
-    nrf: 79.1
-    nr: 83.2
-    lim: 4
+    nrf: 72.5
+    nr: 76.8
+    lim: 4.3
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 53
+        pct: 54
       - name: "black beans"
         pct: 15
       - name: "avocado"
@@ -218,37 +218,34 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 280
-    manganese: 137
-    vitC: 130
-    copper: 123
-    folate: 59
-    pantothenicAcid: 50
-    vitB6: 49
+    vitK: 246
+    manganese: 145
+    vitC: 113
+    copper: 87
+    folate: 56
+    pantothenicAcid: 48
     thiamin: 46
-    niacin: 46
-    magnesium: 45
-    zinc: 44
-    phosphorus: 42
+    magnesium: 46
+    niacin: 45
+    vitB6: 45
+    zinc: 43
+    phosphorus: 41
     iron: 37
-    vitA: 33
-    potassium: 32
-    riboflavin: 30
-    vitE: 26
+    riboflavin: 35
+    potassium: 31
     selenium: 23
-    calcium: 16
+    vitA: 20
+    calcium: 19
+    vitE: 17
     choline: 14
   processing:
-    minimallyProcessedPct: 99.7
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 400
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: fried
   - raw: 50 g cornstarch
@@ -111,19 +111,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 715
-    energyKj: 2993
-    protein_g: 40.5
-    fat_g: 48.2
-    satFat_g: 6.1
-    carbs_g: 39.7
-    fiber_g: 7.1
-    sugar_g: 6.8
-    sodium_mg: 2258
-    availableCarb_g: 32.6
+    energyKcal: 593
+    energyKj: 2483
+    protein_g: 25.9
+    fat_g: 41.3
+    satFat_g: 5.4
+    carbs_g: 36.5
+    fiber_g: 4.5
+    sugar_g: 5.8
+    sodium_mg: 2238
+    availableCarb_g: 32
   glycemic:
-    gi: 35
-    gl: 11
+    gi: 41
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
@@ -141,47 +141,48 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 7
-    band: high
-    nrf: 46.7
-    nr: 64.8
-    lim: 18.1
+    score: 5
+    band: moderate
+    nrf: 36.2
+    nr: 57.4
+    lim: 21.1
     penalties:
-      satFat: 4.3
-      freeSugar: 0.1
-      sodium: 13.7
+      satFat: 4.6
+      freeSugar: 0.2
+      sodium: 16.4
     coverage: 1
     energySources:
-      - name: "tofu"
-        pct: 40
       - name: "sunflower oil"
+        pct: 34
+      - name: "tofu"
         pct: 28
       - name: "cornstarch"
-        pct: 13
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 128
-    copper: 120
-    calcium: 119
-    selenium: 69
-    vitK: 68
+    manganese: 84
+    copper: 80
+    vitK: 73
     vitE: 66
-    iron: 43
-    thiamin: 42
-    magnesium: 42
-    phosphorus: 40
-    zinc: 37
+    calcium: 57
+    selenium: 53
+    pantothenicAcid: 43
     vitC: 36
-    riboflavin: 34
+    iron: 36
     vitA: 31
-    folate: 31
-    vitB6: 29
-    potassium: 20
-    niacin: 15
-    pantothenicAcid: 14
+    magnesium: 31
+    vitB6: 28
+    phosphorus: 28
+    zinc: 28
+    riboflavin: 26
+    thiamin: 24
+    folate: 21
+    potassium: 16
+    choline: 15
+    niacin: 13
   processing:
-    minimallyProcessedPct: 54.8
+    minimallyProcessedPct: 66
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

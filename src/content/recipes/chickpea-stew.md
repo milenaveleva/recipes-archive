@@ -39,15 +39,15 @@ ingredients:
     item: tomato paste
     grams: 32
     milliliters: 29.5736
-    fdcId: 170459
-    matchConfidence: medium
+    fdcId: 2685580
+    matchConfidence: high
     cooking: fried
   - raw: 1 roasted red bell pepper
     quantity: 1
     item: roasted red bell pepper
     grams: 120
-    fdcId: 170108
-    matchConfidence: medium
+    fdcId: 2258590
+    matchConfidence: high
     cooking: baked
   - raw: 179 g chickpeas, dry
     quantity: 179
@@ -121,16 +121,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2554
+    energyKcal: 612
+    energyKj: 2561
     protein_g: 27.4
     fat_g: 22.5
     satFat_g: 3.2
-    carbs_g: 84.8
-    fiber_g: 21.2
-    sugar_g: 20.4
-    sodium_mg: 189
-    availableCarb_g: 63.6
+    carbs_g: 85.4
+    fiber_g: 20.7
+    sugar_g: 20.3
+    sodium_mg: 187
+    availableCarb_g: 64.1
   glycemic:
     gi: 37
     gl: 23
@@ -138,7 +138,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: -6
@@ -153,8 +153,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 86.2
-    nr: 90.3
+    nrf: 86.9
+    nr: 91
     lim: 4.1
     penalties:
       satFat: 2.6
@@ -165,33 +165,33 @@ nutrition:
       - name: "chickpeas"
         pct: 55
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
       - name: "cauliflower rice"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 219
-    manganese: 200
+    vitC: 226
+    manganese: 201
     folate: 93
     copper: 73
-    vitB6: 70
+    vitB6: 71
     vitK: 59
     pantothenicAcid: 58
     iron: 51
     choline: 41
     vitE: 40
-    thiamin: 39
+    thiamin: 40
     potassium: 39
-    riboflavin: 34
+    riboflavin: 37
     magnesium: 33
+    phosphorus: 32
     zinc: 32
-    phosphorus: 31
     niacin: 25
     vitA: 24
     calcium: 14
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

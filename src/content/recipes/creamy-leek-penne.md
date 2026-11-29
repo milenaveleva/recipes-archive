@@ -60,8 +60,8 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 60
-    fdcId: 173431
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: raw
   - raw: 1 organic lemon (zest and 1 tbsp juice)
     group: Main ingredients
@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2431
-    protein_g: 19.4
-    fat_g: 26.5
-    satFat_g: 5.6
+    energyKcal: 578
+    energyKj: 2417
+    protein_g: 19.1
+    fat_g: 26.1
+    satFat_g: 5.2
     carbs_g: 72.7
     fiber_g: 8.8
-    sugar_g: 6.3
-    sodium_mg: 874
-    availableCarb_g: 63.9
+    sugar_g: 6.1
+    sodium_mg: 796
+    availableCarb_g: 63.8
   glycemic:
     gi: 52
     gl: 33
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -146,45 +146,45 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.1
-    nr: 36.5
-    lim: 11.5
+    nrf: 25.8
+    nr: 36.4
+    lim: 10.6
     penalties:
-      satFat: 4.8
+      satFat: 4.5
       freeSugar: 0.1
-      sodium: 6.5
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 48
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 22
-      - name: "Parmesan"
-        pct: 11
+      - name: "plant-based cooking cream"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 125
-    selenium: 122
+    selenium: 121
     copper: 57
     vitK: 40
     vitE: 34
-    phosphorus: 32
-    niacin: 31
-    magnesium: 30
+    phosphorus: 31
+    niacin: 30
+    magnesium: 29
     zinc: 28
     vitB6: 25
     thiamin: 23
     iron: 23
     folate: 21
-    calcium: 21
+    calcium: 20
     pantothenicAcid: 18
     riboflavin: 16
     vitC: 15
     vitA: 12
   processing:
-    minimallyProcessedPct: 79.4
-    ultraProcessedPct: 9.9
+    minimallyProcessedPct: 79.8
+    ultraProcessedPct: 10
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

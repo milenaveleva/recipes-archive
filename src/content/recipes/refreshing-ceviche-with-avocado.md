@@ -51,7 +51,7 @@ ingredients:
     quantity: 1
     item: cucumber
     grams: 200
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 1 avocado
@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1164
+    energyKcal: 283
+    energyKj: 1185
     protein_g: 25.7
     fat_g: 12.3
     satFat_g: 1.9
-    carbs_g: 20.7
-    fiber_g: 7.7
-    sugar_g: 6.8
+    carbs_g: 22.2
+    fiber_g: 7.5
+    sugar_g: 7.1
     sodium_mg: 161
-    availableCarb_g: 13
+    availableCarb_g: 14.7
   glycemic:
     gi: 14
     gl: 2
@@ -127,42 +127,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.7
-    nr: 86.8
-    lim: 7.1
+    nrf: 78.4
+    nr: 85.3
+    lim: 6.9
     penalties:
-      satFat: 3.4
+      satFat: 3.3
       freeSugar: 1.1
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 43
+        pct: 42
       - name: "white sea fish fillet"
-        pct: 37
+        pct: 36
       - name: "limes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 77
-    vitC: 67
+    vitC: 66
+    vitK: 52
     vitB12: 47
-    vitK: 44
-    vitB6: 41
-    copper: 38
+    vitB6: 40
     pantothenicAcid: 35
+    copper: 35
     niacin: 29
+    phosphorus: 29
     potassium: 29
-    folate: 28
-    phosphorus: 28
+    folate: 26
     vitE: 22
     magnesium: 22
     thiamin: 20
     riboflavin: 20
     choline: 20
-    manganese: 15
-    zinc: 13
+    manganese: 16
+    zinc: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

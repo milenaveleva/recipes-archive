@@ -49,8 +49,8 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 50
-    fdcId: 171247
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: raw
   - raw: 50 g walnuts (or cashews)
     quantity: 50
@@ -112,16 +112,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2104
-    protein_g: 18.2
-    fat_g: 21.1
-    satFat_g: 3.9
-    carbs_g: 68.1
+    energyKcal: 500
+    energyKj: 2092
+    protein_g: 18.9
+    fat_g: 20.9
+    satFat_g: 3.8
+    carbs_g: 67
     fiber_g: 10.4
     sugar_g: 4
-    sodium_mg: 244
-    availableCarb_g: 57.7
+    sodium_mg: 182
+    availableCarb_g: 56.6
   glycemic:
     gi: 47
     gl: 27
@@ -129,7 +129,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: 0
@@ -137,20 +137,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 48.3
-    lim: 6
+    nrf: 43.8
+    nr: 49.2
+    lim: 5.4
     penalties:
       satFat: 3.8
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -163,14 +163,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 131
-    selenium: 124
+    selenium: 122
     vitK: 105
     vitC: 69
     copper: 66
-    niacin: 32
-    zinc: 32
+    niacin: 33
     magnesium: 31
     phosphorus: 31
+    zinc: 31
     thiamin: 26
     folate: 25
     vitB6: 24
@@ -178,11 +178,9 @@ nutrition:
     pantothenicAcid: 22
     iron: 19
     vitE: 17
-    calcium: 13
-    vitA: 10
-    potassium: 10
+    calcium: 16
   processing:
-    minimallyProcessedPct: 91.6
+    minimallyProcessedPct: 92.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

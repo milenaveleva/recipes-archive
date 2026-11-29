@@ -37,7 +37,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 170000
+    fdcId: 790577
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -130,24 +130,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 640
-    energyKj: 2679
+    energyKcal: 641
+    energyKj: 2683
     protein_g: 25.3
     fat_g: 30.4
     satFat_g: 9.4
-    carbs_g: 73.2
-    fiber_g: 10
-    sugar_g: 7.4
-    sodium_mg: 1240
+    carbs_g: 73.3
+    fiber_g: 10.2
+    sugar_g: 7.8
+    sodium_mg: 1239
     availableCarb_g: 63.1
   glycemic:
-    gi: 46
-    gl: 29
+    gi: 47
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 3
@@ -163,7 +163,7 @@ nutrition:
     score: 4
     band: low
     nrf: 31.4
-    nr: 47.2
+    nr: 47.3
     lim: 15.8
     penalties:
       satFat: 7.3
@@ -184,24 +184,24 @@ nutrition:
     manganese: 125
     vitK: 66
     vitC: 64
-    copper: 60
+    copper: 61
     phosphorus: 42
     zinc: 41
     vitE: 39
-    riboflavin: 32
-    niacin: 32
+    niacin: 33
     magnesium: 32
-    thiamin: 28
+    riboflavin: 31
+    thiamin: 27
     calcium: 27
     pantothenicAcid: 26
-    vitB6: 26
+    vitB6: 25
     folate: 24
     vitA: 23
     iron: 19
-    potassium: 11
+    potassium: 12
   processing:
-    minimallyProcessedPct: 55.5
-    ultraProcessedPct: 20
+    minimallyProcessedPct: 55.6
+    ultraProcessedPct: 19.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

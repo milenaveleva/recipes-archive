@@ -33,7 +33,7 @@ ingredients:
     item: orange
     note: peeled
     grams: 85
-    fdcId: 169098
+    fdcId: 169097
     matchConfidence: high
     cooking: raw
     prep: juiced
@@ -57,15 +57,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 39
-    energyKj: 162
+    energyKj: 163
     protein_g: 0.5
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 9.7
-    fiber_g: 0.5
-    sugar_g: 5.6
+    carbs_g: 9.9
+    fiber_g: 0.7
+    sugar_g: 5.7
     sodium_mg: 3
-    availableCarb_g: 9.3
+    availableCarb_g: 9.2
   glycemic:
     gi: 58
     gl: 5
@@ -73,7 +73,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 53
   nutriScore:
     grade: E
     points: 11
@@ -81,19 +81,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 4
-    band: low
-    nrf: 29.6
-    nr: 59.4
-    lim: 29.8
+    score: 5
+    band: moderate
+    nrf: 32.1
+    nr: 62.1
+    lim: 30.1
     penalties:
       satFat: 0.6
-      freeSugar: 28.8
+      freeSugar: 29.1
       sodium: 0.3
     coverage: 1
     energySources:
@@ -106,7 +106,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 13
+    vitC: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

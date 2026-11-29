@@ -63,8 +63,8 @@ ingredients:
     item: courgette
     note: zucchini
     grams: 350
-    fdcId: 2685568
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp extra virgin olive oil
     group: Main ingredients
@@ -128,16 +128,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2004
-    protein_g: 16.9
-    fat_g: 18.9
+    energyKcal: 480
+    energyKj: 2007
+    protein_g: 17.1
+    fat_g: 19
     satFat_g: 3.7
-    carbs_g: 66.1
-    fiber_g: 8.6
+    carbs_g: 65.9
+    fiber_g: 8.8
     sugar_g: 6
-    sodium_mg: 167
-    availableCarb_g: 57.5
+    sodium_mg: 174
+    availableCarb_g: 57.1
   glycemic:
     gi: 47
     gl: 27
@@ -145,7 +145,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 1
@@ -160,13 +160,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.4
-    nr: 35.8
-    lim: 5.4
+    nrf: 31.3
+    nr: 36.8
+    lim: 5.5
     penalties:
       satFat: 3.9
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -179,22 +179,22 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 118
-    manganese: 116
-    copper: 52
+    manganese: 117
+    copper: 51
     niacin: 31
     phosphorus: 29
+    magnesium: 28
     zinc: 28
-    magnesium: 27
     thiamin: 23
     vitB6: 23
     vitE: 22
-    riboflavin: 20
     vitK: 19
+    riboflavin: 19
     pantothenicAcid: 18
+    vitC: 17
     folate: 16
-    vitC: 15
-    iron: 15
-    calcium: 14
+    iron: 16
+    calcium: 13
   processing:
     minimallyProcessedPct: 83.8
     ultraProcessedPct: 8

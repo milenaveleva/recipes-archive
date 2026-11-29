@@ -120,7 +120,7 @@ ingredients:
     item: almonds
     note: a few
     grams: 10
-    fdcId: 170568
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: cashews, a few
@@ -148,12 +148,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 312
-    energyKj: 1306
+    energyKj: 1305
     protein_g: 11.5
-    fat_g: 11.1
+    fat_g: 11
     satFat_g: 1.6
-    carbs_g: 45.1
-    fiber_g: 11.9
+    carbs_g: 45.2
+    fiber_g: 12
     sugar_g: 12.2
     sodium_mg: 786
     availableCarb_g: 33.2
@@ -179,8 +179,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.4
-    nr: 94
+    nrf: 80.7
+    nr: 94.3
     lim: 13.6
     penalties:
       satFat: 2.5
@@ -201,16 +201,16 @@ nutrition:
     vitC: 98
     copper: 54
     vitA: 44
-    manganese: 42
+    manganese: 43
     thiamin: 37
     vitB6: 37
     folate: 24
+    riboflavin: 22
+    niacin: 22
     magnesium: 22
-    riboflavin: 21
-    niacin: 21
+    potassium: 21
     iron: 20
     phosphorus: 20
-    potassium: 20
     zinc: 19
     vitE: 17
     pantothenicAcid: 17

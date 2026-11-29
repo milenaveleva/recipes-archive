@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: baby spinach
     grams: 100
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: boiled
   - raw: 1 onion
@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 672
-    energyKj: 2812
+    energyKcal: 673
+    energyKj: 2815
     protein_g: 21.3
     fat_g: 19.2
     satFat_g: 9.2
-    carbs_g: 109.6
-    fiber_g: 11.5
+    carbs_g: 110
+    fiber_g: 11.7
     sugar_g: 11.1
-    sodium_mg: 823
-    availableCarb_g: 98.1
+    sodium_mg: 815
+    availableCarb_g: 98.3
   glycemic:
     gi: 55
     gl: 54
@@ -176,7 +176,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -191,8 +191,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.7
-    nr: 48.9
+    nrf: 37.8
+    nr: 49.9
     lim: 12.2
     penalties:
       satFat: 6.8
@@ -209,15 +209,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 172
+    manganese: 176
     vitK: 120
-    copper: 100
+    copper: 102
     thiamin: 62
-    vitA: 52
-    niacin: 51
+    vitA: 57
+    niacin: 52
     vitB6: 50
-    iron: 46
-    magnesium: 46
+    iron: 48
+    magnesium: 45
     folate: 43
     phosphorus: 38
     pantothenicAcid: 36
@@ -228,6 +228,7 @@ nutrition:
     selenium: 28
     riboflavin: 27
     choline: 17
+    calcium: 10
   processing:
     minimallyProcessedPct: 83.5
     ultraProcessedPct: 0

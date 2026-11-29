@@ -62,7 +62,7 @@ ingredients:
     item: cucumber
     note: sliced
     grams: 200
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: ½ avocado, diced
@@ -87,7 +87,7 @@ ingredients:
     item: mint leaves
     note: fresh, chopped
     grams: 12
-    fdcId: 84005700
+    fdcId: 173475
     matchConfidence: high
     cooking: raw
   - raw: 8 g coriander leaves, fresh, chopped
@@ -106,7 +106,7 @@ ingredients:
     note: crushed
     grams: 18.3
     milliliters: 29.5736
-    fdcId: 174263
+    fdcId: 2515376
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp chili flakes
@@ -161,16 +161,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 619
-    energyKj: 2590
-    protein_g: 23
-    fat_g: 18.1
-    satFat_g: 2.4
-    carbs_g: 100.5
-    fiber_g: 13.9
-    sugar_g: 23
-    sodium_mg: 209
-    availableCarb_g: 86.2
+    energyKcal: 621
+    energyKj: 2598
+    protein_g: 22.9
+    fat_g: 17.7
+    satFat_g: 2.3
+    carbs_g: 102
+    fiber_g: 13.7
+    sugar_g: 23.2
+    sodium_mg: 208
+    availableCarb_g: 87.9
   glycemic:
     gi: 47
     gl: 41
@@ -192,11 +192,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.6
-    nr: 64
-    lim: 5.3
+    nrf: 58.4
+    nr: 63.7
+    lim: 5.2
     penalties:
-      satFat: 1.9
+      satFat: 1.8
       freeSugar: 2
       sodium: 1.5
     coverage: 1
@@ -210,24 +210,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 116
+    vitC: 115
     folate: 81
-    copper: 66
-    vitK: 65
-    manganese: 62
+    vitK: 71
+    copper: 61
+    manganese: 60
     vitA: 54
     magnesium: 45
     riboflavin: 36
     vitB6: 32
     pantothenicAcid: 29
     vitE: 27
+    iron: 26
     thiamin: 25
-    iron: 25
-    niacin: 24
-    potassium: 24
+    potassium: 25
+    niacin: 22
     phosphorus: 20
     zinc: 19
-    choline: 14
+    choline: 15
   processing:
     minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
@@ -236,7 +236,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

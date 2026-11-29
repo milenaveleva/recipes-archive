@@ -74,8 +74,8 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 100
-    fdcId: 173431
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: raw
   - raw: 10 g fresh parsley
     quantity: 10
@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 608
-    energyKj: 2546
-    protein_g: 26.5
-    fat_g: 24.2
-    satFat_g: 6.5
-    carbs_g: 79.2
+    energyKcal: 603
+    energyKj: 2522
+    protein_g: 26
+    fat_g: 23.7
+    satFat_g: 5.9
+    carbs_g: 79.1
     fiber_g: 11.8
-    sugar_g: 13.4
-    sodium_mg: 857
-    availableCarb_g: 67.4
+    sugar_g: 13.2
+    sodium_mg: 727
+    availableCarb_g: 67.3
   glycemic:
     gi: 43
     gl: 29
@@ -134,8 +134,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -145,49 +145,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.2
-    nr: 49.7
-    lim: 11.5
+    nrf: 39.5
+    nr: 49.6
+    lim: 10.1
     penalties:
-      satFat: 5.4
+      satFat: 4.9
       freeSugar: 0
-      sodium: 6.1
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
-        pct: 46
-      - name: "Parmesan"
-        pct: 17
+        pct: 47
       - name: "plant-based cooking cream"
+        pct: 16
+      - name: "Parmesan"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 129
-    selenium: 127
+    selenium: 126
     copper: 91
     vitK: 50
     vitE: 47
     niacin: 44
-    phosphorus: 43
+    phosphorus: 42
     magnesium: 37
-    zinc: 37
-    vitB6: 36
+    zinc: 36
     thiamin: 35
-    calcium: 33
+    vitB6: 35
+    calcium: 32
     iron: 31
     pantothenicAcid: 29
     vitC: 27
-    riboflavin: 26
+    riboflavin: 25
     folate: 21
     potassium: 18
-    vitB12: 15
     vitA: 14
+    vitB12: 13
   processing:
-    minimallyProcessedPct: 56.6
-    ultraProcessedPct: 15.8
+    minimallyProcessedPct: 57.2
+    ultraProcessedPct: 15.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

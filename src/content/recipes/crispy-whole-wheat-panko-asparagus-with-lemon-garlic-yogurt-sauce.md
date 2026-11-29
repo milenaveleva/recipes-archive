@@ -30,7 +30,7 @@ ingredients:
     quantity: 2
     item: eggs
     grams: 100
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: baked
   - raw: 50 g whole-wheat panko breadcrumbs
@@ -126,16 +126,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1849
-    protein_g: 22.5
-    fat_g: 25.6
-    satFat_g: 7.1
-    carbs_g: 33.7
+    energyKcal: 439
+    energyKj: 1839
+    protein_g: 22.6
+    fat_g: 25.3
+    satFat_g: 7
+    carbs_g: 33.6
     fiber_g: 7.6
-    sugar_g: 7.6
-    sodium_mg: 1095
-    availableCarb_g: 26.1
+    sugar_g: 7.7
+    sodium_mg: 1102
+    availableCarb_g: 26
   glycemic:
     gi: 44
     gl: 11
@@ -158,13 +158,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 60.1
-    lim: 19.5
+    nrf: 40.7
+    nr: 60.3
+    lim: 19.6
     penalties:
       satFat: 8
-      freeSugar: 0.7
-      sodium: 10.8
+      freeSugar: 0.8
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "vegetable oil"
@@ -172,34 +172,34 @@ nutrition:
       - name: "whole-wheat panko breadcrumbs"
         pct: 22
       - name: "eggs"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 213
     selenium: 67
     manganese: 57
-    riboflavin: 55
-    copper: 51
+    riboflavin: 56
+    copper: 55
     vitC: 40
     folate: 40
     vitE: 37
-    phosphorus: 36
-    choline: 35
+    phosphorus: 37
     pantothenicAcid: 33
+    choline: 32
     zinc: 32
-    thiamin: 30
+    vitB6: 30
+    thiamin: 29
     niacin: 28
     calcium: 28
-    vitA: 27
-    vitB6: 27
-    vitB12: 27
+    vitA: 26
+    vitB12: 24
     potassium: 21
     iron: 20
     magnesium: 20
   processing:
-    minimallyProcessedPct: 63.3
-    ultraProcessedPct: 22.6
+    minimallyProcessedPct: 63.1
+    ultraProcessedPct: 22.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

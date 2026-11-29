@@ -63,8 +63,8 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 11
-    fdcId: 2515375
-    matchConfidence: medium
+    fdcId: 170581
+    matchConfidence: high
     cooking: raw
   - raw: 11½ tbsp extra virgin olive oil
     group: Main ingredients
@@ -107,16 +107,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3013
-    protein_g: 22.2
-    fat_g: 24.3
+    energyKcal: 722
+    energyKj: 3019
+    protein_g: 22.3
+    fat_g: 24.7
     satFat_g: 5.1
-    carbs_g: 106.8
-    fiber_g: 11.3
+    carbs_g: 106.3
+    fiber_g: 11.4
     sugar_g: 8.8
     sodium_mg: 1386
-    availableCarb_g: 95.6
+    availableCarb_g: 94.9
   glycemic:
     gi: 57
     gl: 54
@@ -143,7 +143,7 @@ nutrition:
     nr: 35.3
     lim: 11.9
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 0
       sodium: 8.4
     coverage: 1
@@ -158,26 +158,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 189
-    copper: 69
+    copper: 71
     vitC: 58
-    thiamin: 39
-    niacin: 37
-    vitE: 34
-    vitB6: 31
+    thiamin: 41
+    niacin: 38
+    vitE: 33
+    vitB6: 33
     folate: 30
+    selenium: 28
     vitK: 27
-    selenium: 27
     zinc: 24
     magnesium: 23
     iron: 20
-    phosphorus: 19
+    phosphorus: 18
     potassium: 17
     pantothenicAcid: 16
     vitB12: 16
     calcium: 14
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 31.2
+    minimallyProcessedPct: 31.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

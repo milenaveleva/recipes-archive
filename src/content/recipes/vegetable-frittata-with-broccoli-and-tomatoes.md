@@ -55,7 +55,7 @@ ingredients:
     quantity: 8
     item: eggs
     grams: 400
-    fdcId: 323604
+    fdcId: 171287
     matchConfidence: high
     cooking: baked
   - raw: 200 ml unsweetened oat milk
@@ -97,16 +97,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1359
-    protein_g: 21
-    fat_g: 22.7
-    satFat_g: 8.8
-    carbs_g: 9.8
+    energyKcal: 318
+    energyKj: 1329
+    protein_g: 21.3
+    fat_g: 21.9
+    satFat_g: 8.5
+    carbs_g: 9.6
     fiber_g: 2
-    sugar_g: 4.1
-    sodium_mg: 443
-    availableCarb_g: 7.8
+    sugar_g: 4.3
+    sodium_mg: 464
+    availableCarb_g: 7.6
   glycemic:
     gi: 23
     gl: 2
@@ -114,7 +114,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 35
   nutriScore:
     grade: C
     points: 3
@@ -122,52 +122,54 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 61.9
-    lim: 19.5
+    nrf: 44.1
+    nr: 63.9
+    lim: 19.8
     penalties:
-      satFat: 13.5
+      satFat: 13.4
       freeSugar: 0
-      sodium: 5.9
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 46
+        pct: 45
       - name: "Edam cheese"
-        pct: 27
+        pct: 28
       - name: "olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 77
+    selenium: 65
     vitC: 52
     vitK: 51
-    riboflavin: 51
-    vitB12: 42
-    choline: 41
-    pantothenicAcid: 34
-    phosphorus: 31
-    vitA: 30
-    folate: 27
-    zinc: 23
+    riboflavin: 47
+    choline: 45
+    vitB12: 38
+    pantothenicAcid: 33
+    phosphorus: 32
+    vitA: 29
+    zinc: 24
     calcium: 21
-    vitB6: 19
-    vitE: 15
-    iron: 15
-    thiamin: 12
-    vitD: 11
-    manganese: 11
-    potassium: 10
+    folate: 19
+    vitB6: 18
+    vitE: 17
+    copper: 17
+    iron: 14
+    manganese: 12
+    potassium: 11
+    vitD: 10
+    thiamin: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 64.9
-    ultraProcessedPct: 7.7
+    minimallyProcessedPct: 64.1
+    ultraProcessedPct: 7.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

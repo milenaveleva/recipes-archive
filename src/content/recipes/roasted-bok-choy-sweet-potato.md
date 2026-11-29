@@ -108,8 +108,8 @@ ingredients:
     item: tahini
     grams: 5
     milliliters: 4.92892
-    fdcId: 170189
-    matchConfidence: medium
+    fdcId: 169410
+    matchConfidence: high
     cooking: raw
   - raw: 2 tbsp water
     quantity: 2
@@ -123,16 +123,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 570
-    energyKj: 2386
+    energyKcal: 569
+    energyKj: 2381
     protein_g: 8.9
-    fat_g: 20.3
+    fat_g: 20
     satFat_g: 2.7
-    carbs_g: 102.6
+    carbs_g: 102.9
     fiber_g: 12.9
     sugar_g: 20.5
-    sodium_mg: 234
-    availableCarb_g: 89.7
+    sodium_mg: 232
+    availableCarb_g: 90
   glycemic:
     gi: 50
     gl: 45
@@ -155,7 +155,7 @@ nutrition:
     score: 8
     band: high
     nrf: 85
-    nr: 90.8
+    nr: 90.7
     lim: 5.8
     penalties:
       satFat: 2.4
@@ -180,13 +180,13 @@ nutrition:
     vitB6: 65
     copper: 65
     potassium: 42
+    thiamin: 41
     vitE: 40
-    thiamin: 40
     pantothenicAcid: 35
     magnesium: 33
     calcium: 32
-    iron: 29
     riboflavin: 28
+    iron: 27
     niacin: 24
     phosphorus: 23
     zinc: 15

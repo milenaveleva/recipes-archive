@@ -87,7 +87,7 @@ ingredients:
     item: a little lemon juice or wine vinegar
     grams: 10
     fdcId: 172240
-    matchConfidence: medium
+    matchConfidence: high
     cooking: boiled
   - raw: fresh herbs
     item: herbs

@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: fresh baby spinach
     grams: 30
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: raw
   - raw: 10 g fresh chives
@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 997
+    energyKcal: 239
+    energyKj: 998
     protein_g: 9.1
     fat_g: 14.6
     satFat_g: 5.4
-    carbs_g: 18.2
+    carbs_g: 18.3
     fiber_g: 2
     sugar_g: 2.1
-    sodium_mg: 258
-    availableCarb_g: 16.2
+    sodium_mg: 255
+    availableCarb_g: 16.3
   glycemic:
     gi: 52
     gl: 8
@@ -114,14 +114,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 21.4
-    nr: 38.5
+    nrf: 22.5
+    nr: 39.4
     lim: 17
     penalties:
       satFat: 11.3
@@ -139,18 +139,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 41
-    manganese: 31
+    manganese: 32
     vitB12: 24
     riboflavin: 21
     selenium: 21
     calcium: 15
     phosphorus: 14
+    vitA: 13
     vitE: 13
-    vitA: 12
     thiamin: 11
     pantothenicAcid: 11
-    magnesium: 11
-    copper: 10
+    copper: 11
+    magnesium: 10
   processing:
     minimallyProcessedPct: 29
     ultraProcessedPct: 31.7

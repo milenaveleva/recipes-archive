@@ -123,23 +123,23 @@ ingredients:
     note: optional
     grams: 14.8
     milliliters: 29.5736
-    fdcId: 170557
-    matchConfidence: medium
+    fdcId: 170556
+    matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 673
+    energyKcal: 160
+    energyKj: 671
     protein_g: 5
     fat_g: 7.7
     satFat_g: 5.1
-    carbs_g: 22.9
+    carbs_g: 22.7
     fiber_g: 2.7
     sugar_g: 9.3
     sodium_mg: 341
-    availableCarb_g: 20.2
+    availableCarb_g: 20.1
   glycemic:
-    gi: 48
+    gi: 49
     gl: 10
     giBand: low
     glBand: low
@@ -153,24 +153,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
     score: 9
     band: excellent
-    nrf: 112.5
-    nr: 137.8
-    lim: 25.3
+    nrf: 113.4
+    nr: 138.8
+    lim: 25.4
     penalties:
-      satFat: 15.9
+      satFat: 16
       freeSugar: 0.1
-      sodium: 9.2
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "pumpkin"
-        pct: 36
+        pct: 37
       - name: "reduced-fat coconut milk"
         pct: 30
       - name: "pumpkin seeds"
@@ -184,17 +184,17 @@ nutrition:
     vitC: 22
     riboflavin: 22
     iron: 20
+    vitE: 19
     potassium: 19
-    vitE: 18
-    magnesium: 16
+    magnesium: 17
     vitB6: 15
-    phosphorus: 14
-    thiamin: 13
+    phosphorus: 15
+    thiamin: 14
     pantothenicAcid: 13
     niacin: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 66.7
+    minimallyProcessedPct: 66.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

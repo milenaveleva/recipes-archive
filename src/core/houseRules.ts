@@ -626,6 +626,82 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   170935: [{ to: 82011069, when: /\bfresh\b|\bleaves\b/i, unless: /\b(dried|ground|rubbed)\b/i }],
 };
 
+/**
+ * Records of the same food as a record the recipes already use (another food table's entry, a
+ * second USDA record, a roasted, frozen or blanched form): every line is moved to the one record,
+ * so an ingredient has one composition and one picture across all recipes. Applied after
+ * VARIANT_RECORDS; the line keeps its grams.
+ */
+export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
+  169919: 169097, // Oranges, raw, with peel → Oranges, raw, all commercial varieties
+  170108: 2258590, // Peppers, sweet, red, raw → Peppers, bell, red, raw
+  168166: 168165, // Raisins, seeded → Raisins, dark, seedless
+  168173: 167762, // Strawberries, frozen, unsweetened → Strawberries, raw
+  168209: 167755, // Raspberries, frozen, red, unsweetened → Raspberries, raw
+  169383: 2258589, // Peppers, sweet, yellow, raw → Peppers, bell, yellow, raw
+  169968: 170379, // Broccoli, frozen, chopped, unprepared → Broccoli, raw
+  170016: 170419, // Peas, green, frozen, unprepared → Peas, green, raw
+  170028: 170026, // Potatoes, white, flesh and skin, raw → Potatoes, flesh and skin, raw
+  170152: 170150, // Seeds, sesame seed kernels, toasted, without  → Seeds, sesame seeds, whole, dried
+  170158: 170567, // Nuts, almonds, dry roasted, without salt adde → Nuts, almonds
+  170185: 170184, // Nuts, pistachio nuts, dry roasted, without sa → Nuts, pistachio nuts, raw
+  170189: 169410, // Seeds, sesame butter, tahini, from roasted an → Seeds, sesame butter, tahini, from raw and st
+  170459: 2685580, // Tomato products, canned, paste, without salt  → Tomato, paste, canned, without salt added
+  170557: 170556, // Seeds, pumpkin and squash seed kernels, roast → Seeds, pumpkin and squash seed kernels, dried
+  170568: 170567, // Nuts, almonds, blanched → Nuts, almonds
+  170579: 170170, // Nuts, coconut meat, dried (desiccated), toast → Nuts, coconut meat, dried (desiccated), not s
+  171247: 170848, // Cheese, parmesan, grated → Cheese, parmesan, hard
+  171706: 171705, // Avocados, raw, California → Avocados, raw, all commercial varieties
+  171726: 168191, // Dates, deglet noor → Dates, medjool
+  173734: 175186, // Beans, black, mature seeds, raw → Beans, black turtle, mature seeds, raw
+  173806: 2515376, // Peanuts, all types, dry-roasted, without salt → Peanuts, raw
+  174263: 2515376, // Peanuts, spanish, raw → Peanuts, raw
+  174928: 9000124, // Bread, crumbs, dry, grated, plain → Bread crumbs, whole-wheat, dry
+  175193: 173744, // Beans, kidney, all types, mature seeds, raw → Beans, kidney, red, mature seeds, raw
+  323604: 171287, // Egg, whole, raw, frozen, pasteurized → Egg, whole, raw, fresh
+  748967: 171287, // Eggs, Grade A, Large, egg whole → Egg, whole, raw, fresh
+  1999632: 168462, // Spinach, baby → Spinach, raw
+  2346392: 170591, // Nuts, pine nuts, raw → Nuts, pine nuts, dried
+  2346393: 170567, // Nuts, almonds, whole, raw → Nuts, almonds
+  2515375: 170581, // Nuts, hazelnuts or filberts, raw → Nuts, hazelnuts or filberts
+  2644282: 173756, // Chickpeas, (garbanzo beans, bengal gram), dry → Chickpeas (garbanzo beans, bengal gram), matu
+  2644283: 172420, // Lentils, dry → Lentils, raw
+  2685572: 170390, // Cabbage, bok choy, raw → Cabbage, chinese (pak-choi), raw
+  2685578: 170501, // Tomatoes, whole, canned, solids and liquids,  → Tomatoes, crushed, canned
+  82002013: 169098, // Orange juice, freshly squeezed → Orange juice, raw
+  82004101: 168482, // Sweet potato, raw → Sweet potato, raw, unprepared
+  82009340: 168874, // Quinoa, raw → Quinoa, uncooked
+  82011027: 173475, // Mint, fresh → Spearmint, fresh
+  82011052: 171321, // Spices, cloves → Spices, cloves, ground
+  82011083: 173468, // Salt, grey sea → Salt, table
+  82013018: 169134, // Pomegranate, arils, raw → Pomegranates, raw
+  82015026: 170182, // Pecans → Nuts, pecans
+  82015044: 170184, // Pistachios, roasted → Nuts, pistachio nuts, raw
+  82015054: 170162, // Cashews, roasted, unsalted → Nuts, cashew nuts, raw
+  82020023: 169988, // Celery, stalk, raw → Celery, raw
+  82020183: 169957, // Mung bean sprouts, raw → Mung beans, mature seeds, sprouted, raw
+  82020218: 168421, // Kale, curly, raw → Kale, raw
+  82020501: 175202, // Beans, white (haricot), mature seeds, dry → Beans, white, mature seeds, raw
+  82020525: 173744, // Beans, kidney, red, mature seeds, dry → Beans, kidney, red, mature seeds, raw
+  82020535: 174284, // Lentils, red, dry → Lentils, pink or red, raw
+  82025948: 9000130, // Broth, vegetable, from dehydrated, reconstitu → Broth, vegetable, low sodium, ready to serve
+  82031074: 170273, // Chocolate, dark, at least 70% cocoa → Chocolate, dark, 70-85% cacao solids
+  83120490: 82019584, // Cheese, Mascarpone → Cheese, mascarpone
+  83130336: 169279, // Sauerkraut, drained → Sauerkraut, canned, solids and liquids
+  83130627: 169291, // Courgette, raw → Squash, summer, zucchini, includes skin, raw
+  83140371: 2710831, // Kiwi fruit, flesh only, raw → Kiwifruit (kiwi), green, peeled, raw
+  83140811: 170162, // Cashew nuts, kernel only, plain → Nuts, cashew nuts, raw
+  84002896: 170497, // Chilli (chili), green, raw → Peppers, hot chili, green, raw
+  84002901: 170106, // Chilli (chili), red, raw → Peppers, hot chili, red, raw
+  84005700: 173475, // Mint, fresh, raw → Spearmint, fresh
+  84007864: 173687, // Salmon, smoked, sliced → Fish, salmon, chinook, smoked
+  84008803: 168384, // Sprout, alfalfa, fresh, raw → Alfalfa seeds, sprouted, raw
+  84009076: 169410, // Tahini, sesame seed pulp → Seeds, sesame butter, tahini, from raw and st
+  86000035: 170567, // Almonds, raw → Nuts, almonds
+  86000647: 170187, // Walnuts, dried → Nuts, walnuts, english
+  86001828: 169910, // Mango, frozen → Mangos, raw
+};
+
 /** Dry/raw record and its cooked or canned counterpart, for converting a cooked staple to dry by dry matter. */
 interface StapleRecord {
   re: RegExp;
@@ -908,6 +984,7 @@ export function normalizeIngredient(
   // A variety, form or namesake the matcher picks for a generic line → the record the line means.
   const variant = cur.fdcId != null ? VARIANT_RECORDS[cur.fdcId]?.find((v) => (!v.when || v.when.test(cur.raw)) && !(v.unless && v.unless.test(cur.raw))) : undefined;
   if (variant) set({ fdcId: variant.to }, 'generic record for the line');
+  if (cur.fdcId != null && SAME_FOOD_RECORDS[cur.fdcId] != null) set({ fdcId: SAME_FOOD_RECORDS[cur.fdcId] }, 'one record per food');
 
   // Coconut milk → reduced-fat coconut milk, on its record (the same volume).
   if (isCoconutMilk(p.item, cur.fdcId) && !isReducedFatCoconutMilk(p.item, cur.fdcId)) {

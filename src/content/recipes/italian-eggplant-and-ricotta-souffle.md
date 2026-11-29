@@ -40,7 +40,7 @@ ingredients:
     quantity: 3
     item: eggs
     grams: 150
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: baked
   - raw: 80 g parmesan cheese
@@ -139,16 +139,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1818
-    protein_g: 20.9
-    fat_g: 30.6
+    energyKcal: 433
+    energyKj: 1810
+    protein_g: 21
+    fat_g: 30.4
     satFat_g: 10.7
-    carbs_g: 20.5
+    carbs_g: 20.4
     fiber_g: 5.3
-    sugar_g: 6.6
-    sodium_mg: 1004
-    availableCarb_g: 15.2
+    sugar_g: 6.7
+    sodium_mg: 1009
+    availableCarb_g: 15.1
   glycemic:
     gi: 24
     gl: 4
@@ -172,8 +172,8 @@ nutrition:
     score: 3
     band: low
     nrf: 21.3
-    nr: 43.9
-    lim: 22.6
+    nr: 44
+    lim: 22.7
     penalties:
       satFat: 12.3
       freeSugar: 0.2
@@ -190,28 +190,28 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 43
-    riboflavin: 38
+    riboflavin: 39
     calcium: 34
-    manganese: 32
-    vitB12: 31
-    phosphorus: 31
+    manganese: 33
+    phosphorus: 32
     vitK: 30
+    vitB12: 30
     vitE: 27
+    copper: 27
     pantothenicAcid: 25
-    vitA: 24
-    copper: 24
-    choline: 23
-    zinc: 18
-    vitB6: 15
-    magnesium: 15
+    vitA: 23
+    choline: 21
+    zinc: 19
+    vitB6: 18
+    magnesium: 16
     folate: 14
-    potassium: 13
-    thiamin: 12
+    potassium: 14
+    thiamin: 11
+    iron: 11
     niacin: 10
-    iron: 10
   processing:
-    minimallyProcessedPct: 43.8
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 43.6
+    ultraProcessedPct: 15.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

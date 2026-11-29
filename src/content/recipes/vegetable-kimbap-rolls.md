@@ -30,7 +30,7 @@ ingredients:
     quantity: 2
     item: nori sheets
     grams: 5
-    fdcId: 84008204
+    fdcId: 82020987
     matchConfidence: high
     cooking: raw
   - raw: 1 carrot
@@ -44,7 +44,7 @@ ingredients:
     quantity: 1
     item: cucumber
     grams: 200
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 30 g fresh spinach
@@ -102,24 +102,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1903
-    protein_g: 11.8
-    fat_g: 8.5
+    energyKcal: 459
+    energyKj: 1919
+    protein_g: 11.5
+    fat_g: 8.4
     satFat_g: 1.4
-    carbs_g: 84.1
-    fiber_g: 6.5
-    sugar_g: 3.6
-    sodium_mg: 732
-    availableCarb_g: 77.6
+    carbs_g: 85.8
+    fiber_g: 6.4
+    sugar_g: 4
+    sodium_mg: 770
+    availableCarb_g: 79.4
   glycemic:
-    gi: 68
-    gl: 52
+    gi: 66
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 2
@@ -133,38 +133,38 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35
-    nr: 43.5
-    lim: 8.6
+    nrf: 33.4
+    nr: 42.2
+    lim: 8.8
     penalties:
-      satFat: 1.6
+      satFat: 1.5
       freeSugar: 0
-      sodium: 7
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 80
+        pct: 79
       - name: "sesame oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 186
-    vitK: 72
-    copper: 52
-    magnesium: 47
+    manganese: 187
+    vitK: 79
+    copper: 49
+    magnesium: 48
     vitA: 40
+    vitB12: 40
     vitB6: 38
-    thiamin: 34
+    thiamin: 36
     niacin: 33
     pantothenicAcid: 31
-    phosphorus: 28
-    folate: 24
-    zinc: 24
-    iron: 19
-    vitC: 16
+    phosphorus: 27
+    zinc: 25
+    iron: 22
+    riboflavin: 16
     potassium: 15
-    riboflavin: 12
+    folate: 14
   processing:
     minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
@@ -173,7 +173,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

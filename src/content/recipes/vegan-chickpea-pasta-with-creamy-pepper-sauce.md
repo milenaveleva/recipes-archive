@@ -48,7 +48,7 @@ ingredients:
     quantity: 2
     item: red bell peppers
     grams: 300
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: fried
   - raw: 85 g plain cashews
@@ -103,16 +103,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1891
-    protein_g: 19.3
-    fat_g: 20.4
+    energyKcal: 453
+    energyKj: 1894
+    protein_g: 19.2
+    fat_g: 20.3
     satFat_g: 3.1
-    carbs_g: 52.8
-    fiber_g: 11.1
+    carbs_g: 53.2
+    fiber_g: 10.4
     sugar_g: 9.2
-    sodium_mg: 612
-    availableCarb_g: 41.7
+    sodium_mg: 609
+    availableCarb_g: 42.1
   glycemic:
     gi: 38
     gl: 16
@@ -120,7 +120,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.5
-    nr: 61.9
+    nrf: 54
+    nr: 63.3
     lim: 9.4
     penalties:
       satFat: 3.5
       freeSugar: 0.1
-      sodium: 5.9
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -153,21 +153,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 99
+    vitC: 109
     manganese: 80
-    copper: 72
+    copper: 73
     thiamin: 55
     vitK: 49
     folate: 35
     magnesium: 28
-    vitB6: 26
+    vitB6: 27
     iron: 24
     zinc: 23
     phosphorus: 21
     vitE: 19
     pantothenicAcid: 18
+    riboflavin: 16
     potassium: 14
-    riboflavin: 13
     vitA: 12
     niacin: 12
   processing:

@@ -22,7 +22,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 320
-    fdcId: 82009340
+    fdcId: 168874
     matchConfidence: high
     cooking: boiled
   - raw: 640 ml water
@@ -62,7 +62,7 @@ ingredients:
     item: cucumber
     note: diced
     grams: 300
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 130 g carrots, diced
@@ -120,8 +120,8 @@ ingredients:
     item: peanut butter
     grams: 64
     milliliters: 59.1472
-    fdcId: 2262072
-    matchConfidence: medium
+    fdcId: 172470
+    matchConfidence: high
     cooking: raw
   - raw: 1 tsp coconut aminos
     group: Dressing
@@ -163,24 +163,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2016
-    protein_g: 18.4
-    fat_g: 16.4
-    satFat_g: 2.5
-    carbs_g: 71.8
-    fiber_g: 10.6
-    sugar_g: 10.9
-    sodium_mg: 224
-    availableCarb_g: 60.8
+    energyKcal: 495
+    energyKj: 2071
+    protein_g: 18.8
+    fat_g: 16.7
+    satFat_g: 2.8
+    carbs_g: 72.1
+    fiber_g: 10.2
+    sugar_g: 11.8
+    sodium_mg: 191
+    availableCarb_g: 61.5
   glycemic:
-    gi: 47
-    gl: 28
+    gi: 48
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -1
@@ -195,51 +195,51 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.3
-    nr: 76
-    lim: 4.8
+    nrf: 69.9
+    nr: 74.6
+    lim: 4.6
     penalties:
-      satFat: 2.6
+      satFat: 2.8
       freeSugar: 0.2
-      sodium: 2
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "quinoa"
         pct: 59
       - name: "peanut butter"
-        pct: 20
+        pct: 19
       - name: "peanuts, chopped"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 106
     manganese: 101
-    copper: 76
-    magnesium: 55
+    copper: 72
+    magnesium: 54
+    vitK: 50
     vitB6: 47
     folate: 45
-    vitK: 44
     vitA: 42
-    phosphorus: 40
-    niacin: 37
-    thiamin: 34
+    phosphorus: 39
+    thiamin: 35
+    vitE: 34
+    niacin: 33
     zinc: 33
-    riboflavin: 31
-    vitE: 30
+    riboflavin: 32
     iron: 27
-    pantothenicAcid: 25
-    potassium: 23
-    selenium: 10
+    pantothenicAcid: 26
+    potassium: 22
+    selenium: 18
+    choline: 16
   processing:
-    minimallyProcessedPct: 79.8
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

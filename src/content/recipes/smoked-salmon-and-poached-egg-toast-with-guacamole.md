@@ -35,7 +35,7 @@ ingredients:
     quantity: 2
     item: eggs
     grams: 100
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: boiled
   - raw: 1 lime
@@ -65,8 +65,8 @@ ingredients:
     item: white vinegar
     grams: 15
     milliliters: 14.7868
-    fdcId: 173469
-    matchConfidence: medium
+    fdcId: 172237
+    matchConfidence: high
     cooking: boiled
   - raw: salt, to taste
     item: salt
@@ -84,24 +84,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1357
-    protein_g: 19.9
-    fat_g: 15.8
+    energyKcal: 322
+    energyKj: 1346
+    protein_g: 20
+    fat_g: 15.6
     satFat_g: 3.4
-    carbs_g: 26.2
+    carbs_g: 26.1
     fiber_g: 5.9
     sugar_g: 2.4
-    sodium_mg: 841
-    availableCarb_g: 20.4
+    sodium_mg: 847
+    availableCarb_g: 20.2
   glycemic:
-    gi: 44
+    gi: 45
     gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 3
@@ -117,12 +117,12 @@ nutrition:
     score: 4
     band: low
     nrf: 28.2
-    nr: 45.7
-    lim: 17.5
+    nr: 46
+    lim: 17.7
     penalties:
       satFat: 5.2
-      freeSugar: 1
-      sodium: 11.3
+      freeSugar: 1.1
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "slices rye bread"
@@ -130,33 +130,33 @@ nutrition:
       - name: "guacamole"
         pct: 25
       - name: "eggs"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 86
-    selenium: 81
-    vitD: 49
+    vitB12: 84
+    selenium: 80
+    vitD: 48
     pantothenicAcid: 39
-    riboflavin: 35
-    choline: 35
-    copper: 33
+    riboflavin: 37
+    copper: 37
+    choline: 32
     folate: 31
     vitK: 30
     niacin: 30
-    thiamin: 22
-    vitB6: 20
-    phosphorus: 20
+    vitB6: 23
+    phosphorus: 21
+    thiamin: 20
     manganese: 20
     vitE: 16
     iron: 16
     vitC: 15
-    zinc: 14
-    vitA: 13
+    zinc: 15
     magnesium: 12
+    vitA: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 50
+    minimallyProcessedPct: 49.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

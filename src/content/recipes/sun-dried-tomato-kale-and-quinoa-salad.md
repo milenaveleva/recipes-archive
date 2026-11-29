@@ -89,8 +89,8 @@ ingredients:
     item: tahini
     grams: 22.5
     milliliters: 22.1802
-    fdcId: 170189
-    matchConfidence: medium
+    fdcId: 169410
+    matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
     group: Dressing
@@ -130,7 +130,7 @@ ingredients:
     item: sea salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 82011083
+    fdcId: 173468
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp dried oregano
@@ -145,24 +145,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2706
-    protein_g: 22.5
-    fat_g: 30.7
-    satFat_g: 4.1
-    carbs_g: 79.1
+    energyKcal: 644
+    energyKj: 2694
+    protein_g: 22.6
+    fat_g: 30
+    satFat_g: 4
+    carbs_g: 79.6
     fiber_g: 19.6
     sugar_g: 11.1
-    sodium_mg: 390
-    availableCarb_g: 59.5
+    sodium_mg: 435
+    availableCarb_g: 60.1
   glycemic:
-    gi: 49
+    gi: 48
     gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -2
@@ -177,13 +177,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.7
-    nr: 76.7
-    lim: 6
+    nrf: 70.2
+    nr: 76.4
+    lim: 6.3
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0.2
-      sodium: 2.6
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -200,30 +200,29 @@ nutrition:
     manganese: 141
     copper: 128
     folate: 67
-    magnesium: 63
-    riboflavin: 62
+    riboflavin: 63
+    magnesium: 62
     vitB6: 61
-    thiamin: 59
+    thiamin: 60
     phosphorus: 52
     pantothenicAcid: 45
-    iron: 44
     zinc: 41
+    iron: 40
     potassium: 38
-    vitE: 34
-    niacin: 34
+    vitE: 35
+    niacin: 35
     vitA: 32
     calcium: 30
-    selenium: 25
-    choline: 17
+    selenium: 18
+    choline: 16
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 86.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

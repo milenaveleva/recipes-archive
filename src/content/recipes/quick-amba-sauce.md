@@ -55,8 +55,6 @@ ingredients:
     item: sumac
     grams: 0.8
     milliliters: 1.23223
-    fdcId: 9000115
-    matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
   - raw: ¼ tsp cayenne pepper

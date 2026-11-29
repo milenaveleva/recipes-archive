@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: red bell pepper
     grams: 250
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: baked
   - raw: 140 g onion
@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1841
+    energyKcal: 441
+    energyKj: 1843
     protein_g: 13.5
-    fat_g: 14.1
+    fat_g: 14
     satFat_g: 1.3
-    carbs_g: 72
-    fiber_g: 11
+    carbs_g: 72.4
+    fiber_g: 10.4
     sugar_g: 8.4
-    sodium_mg: 52
-    availableCarb_g: 61
+    sodium_mg: 50
+    availableCarb_g: 61.4
   glycemic:
     gi: 47
     gl: 28
@@ -147,9 +147,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.4
-    nr: 61.4
-    lim: 2
+    nrf: 60.6
+    nr: 62.6
+    lim: 1.9
     penalties:
       satFat: 1.5
       freeSugar: 0
@@ -163,22 +163,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 122
+    manganese: 123
     selenium: 115
-    vitC: 94
+    vitC: 102
     vitK: 64
-    copper: 53
+    copper: 54
     niacin: 36
-    vitB6: 32
+    vitB6: 33
     magnesium: 28
     vitE: 27
+    thiamin: 26
     zinc: 26
-    thiamin: 25
     phosphorus: 23
     iron: 22
     folate: 21
+    riboflavin: 20
     pantothenicAcid: 19
-    riboflavin: 18
     vitA: 15
     potassium: 11
   processing:

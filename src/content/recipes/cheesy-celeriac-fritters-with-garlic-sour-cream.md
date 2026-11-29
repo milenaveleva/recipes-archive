@@ -40,7 +40,7 @@ ingredients:
     quantity: 2
     item: eggs
     grams: 100
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -139,16 +139,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 1999
-    protein_g: 21.3
-    fat_g: 29.6
+    energyKcal: 477
+    energyKj: 1994
+    protein_g: 21.4
+    fat_g: 29.5
     satFat_g: 9.7
-    carbs_g: 33.7
+    carbs_g: 33.6
     fiber_g: 5.9
-    sugar_g: 4.6
-    sodium_mg: 1229
-    availableCarb_g: 27.8
+    sugar_g: 4.7
+    sodium_mg: 1232
+    availableCarb_g: 27.7
   glycemic:
     gi: 39
     gl: 11
@@ -172,8 +172,8 @@ nutrition:
     score: 4
     band: low
     nrf: 29
-    nr: 50.6
-    lim: 21.6
+    nr: 50.7
+    lim: 21.7
     penalties:
       satFat: 10.1
       freeSugar: 0.3
@@ -194,25 +194,25 @@ nutrition:
     vitE: 48
     phosphorus: 41
     selenium: 41
-    copper: 32
-    calcium: 31
-    riboflavin: 29
+    copper: 34
+    calcium: 32
+    riboflavin: 30
     zinc: 29
     vitC: 26
-    vitB6: 22
-    vitB12: 22
+    vitB6: 24
     pantothenicAcid: 21
+    vitB12: 21
     magnesium: 20
     vitA: 18
-    thiamin: 18
-    choline: 18
     iron: 18
+    thiamin: 17
+    choline: 16
     potassium: 16
     niacin: 15
     folate: 14
   processing:
-    minimallyProcessedPct: 56
-    ultraProcessedPct: 15.9
+    minimallyProcessedPct: 55.9
+    ultraProcessedPct: 16
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

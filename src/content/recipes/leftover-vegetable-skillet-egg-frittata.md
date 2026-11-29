@@ -30,7 +30,7 @@ ingredients:
     quantity: 6
     item: eggs
     grams: 300
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: fried
   - raw: 150 g plant-based sour cream
@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: Trappist cheese
     grams: 150
-    fdcId: 171241
+    fdcId: 173419
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -109,16 +109,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1700
-    protein_g: 23.6
-    fat_g: 25.7
-    satFat_g: 9.9
-    carbs_g: 19.9
+    energyKcal: 403
+    energyKj: 1686
+    protein_g: 23.8
+    fat_g: 25.8
+    satFat_g: 10.2
+    carbs_g: 19.5
     fiber_g: 5.8
-    sugar_g: 5.7
-    sodium_mg: 940
-    availableCarb_g: 14.2
+    sugar_g: 5
+    sodium_mg: 1008
+    availableCarb_g: 13.7
   glycemic:
     gi: 13
     gl: 2
@@ -141,13 +141,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
-    nr: 55.3
-    lim: 22.2
+    nrf: 33.4
+    nr: 57
+    lim: 23.6
     penalties:
-      satFat: 12.1
+      satFat: 12.7
       freeSugar: 0
-      sodium: 10.1
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "Trappist cheese"
@@ -161,28 +161,27 @@ nutrition:
   micronutrients:
     vitK: 58
     selenium: 54
-    vitA: 50
-    choline: 45
-    riboflavin: 44
-    vitB12: 40
-    phosphorus: 34
+    vitA: 52
+    riboflavin: 48
+    choline: 40
+    vitB12: 37
+    phosphorus: 35
     vitE: 30
-    zinc: 29
-    calcium: 27
-    manganese: 26
+    calcium: 28
+    zinc: 28
+    manganese: 27
     pantothenicAcid: 25
-    copper: 18
+    copper: 24
+    vitB6: 18
+    iron: 17
     folate: 16
-    iron: 16
-    thiamin: 13
-    vitB6: 13
     magnesium: 13
     vitC: 12
-    vitD: 11
+    thiamin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 63
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 62.6
+    ultraProcessedPct: 4.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

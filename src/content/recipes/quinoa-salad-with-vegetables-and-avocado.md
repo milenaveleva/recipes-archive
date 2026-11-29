@@ -39,7 +39,7 @@ ingredients:
     quantity: 1
     item: cucumber
     grams: 300
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 2 avocados
@@ -121,24 +121,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1976
-    protein_g: 10.6
+    energyKcal: 476
+    energyKj: 1991
+    protein_g: 10.7
     fat_g: 28
-    satFat_g: 4
-    carbs_g: 49.2
-    fiber_g: 11.3
-    sugar_g: 8.2
+    satFat_g: 3.9
+    carbs_g: 50.3
+    fiber_g: 11.2
+    sugar_g: 8.4
     sodium_mg: 58
-    availableCarb_g: 37.8
+    availableCarb_g: 39.1
   glycemic:
-    gi: 47
+    gi: 46
     gl: 18
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -1
@@ -153,11 +153,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
-    nr: 49.4
-    lim: 4.8
+    nrf: 44.3
+    nr: 49
+    lim: 4.7
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 0.1
       sodium: 0.5
     coverage: 1
@@ -171,14 +171,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 84
-    copper: 65
-    manganese: 60
+    vitK: 90
+    copper: 62
+    manganese: 61
     vitC: 42
-    folate: 41
+    folate: 40
     vitE: 37
-    vitB6: 36
     magnesium: 36
+    vitB6: 35
     pantothenicAcid: 34
     phosphorus: 26
     thiamin: 24
@@ -186,7 +186,7 @@ nutrition:
     riboflavin: 23
     zinc: 23
     iron: 20
-    niacin: 18
+    niacin: 19
     choline: 11
   processing:
     minimallyProcessedPct: 100

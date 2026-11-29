@@ -19,8 +19,8 @@ ingredients:
     unit: g
     item: tahini
     grams: 120
-    fdcId: 170189
-    matchConfidence: medium
+    fdcId: 169410
+    matchConfidence: high
     cooking: raw
   - raw: 65 g pumpkin seeds, raw
     quantity: 65
@@ -96,18 +96,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1182
-    protein_g: 10.8
-    fat_g: 24.3
-    satFat_g: 3.7
-    carbs_g: 10.8
+    energyKcal: 275
+    energyKj: 1151
+    protein_g: 11
+    fat_g: 22.6
+    satFat_g: 3.5
+    carbs_g: 12.3
     fiber_g: 4.5
     sugar_g: 0.9
-    sodium_mg: 238
-    availableCarb_g: 6.4
+    sodium_mg: 225
+    availableCarb_g: 7.9
   glycemic:
-    gi: 20
+    gi: 19
     gl: 1
     giBand: low
     glBand: low
@@ -116,50 +116,49 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 10
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 5
     band: moderate
-    nrf: 39
-    nr: 49.4
-    lim: 10.4
+    nrf: 37.7
+    nr: 47.7
+    lim: 10
     penalties:
-      satFat: 6.6
+      satFat: 6.3
       freeSugar: 0.1
-      sodium: 3.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 63
+        pct: 62
       - name: "pumpkin seeds"
-        pct: 32
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 82
+    copper: 83
     vitK: 58
     manganese: 53
-    thiamin: 35
-    phosphorus: 34
+    thiamin: 37
+    phosphorus: 35
     magnesium: 33
-    iron: 29
     zinc: 25
-    selenium: 22
-    niacin: 16
-    riboflavin: 14
+    iron: 18
+    niacin: 17
+    riboflavin: 15
     folate: 13
     calcium: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -64,8 +64,8 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 60
-    fdcId: 173431
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
     quantity: 1
@@ -96,15 +96,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2188
-    protein_g: 18.3
-    fat_g: 21.1
-    satFat_g: 5
-    carbs_g: 71.3
+    energyKcal: 520
+    energyKj: 2174
+    protein_g: 17.9
+    fat_g: 20.7
+    satFat_g: 4.6
+    carbs_g: 71.2
     fiber_g: 8.9
-    sugar_g: 5.4
-    sodium_mg: 383
+    sugar_g: 5.3
+    sodium_mg: 305
     availableCarb_g: 62.4
   glycemic:
     gi: 53
@@ -128,13 +128,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.5
-    nr: 36.4
-    lim: 7.9
+    nrf: 29.3
+    nr: 36.2
+    lim: 7
     penalties:
-      satFat: 4.8
+      satFat: 4.4
       freeSugar: 0
-      sodium: 3.2
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -142,30 +142,30 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "Parmesan"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 122
     manganese: 122
+    selenium: 121
     vitK: 72
     copper: 52
     niacin: 31
     phosphorus: 30
     magnesium: 28
     zinc: 27
-    vitB6: 24
+    vitB6: 23
     iron: 23
     thiamin: 22
     vitE: 21
-    calcium: 20
     folate: 19
-    riboflavin: 17
+    calcium: 19
     pantothenicAcid: 17
+    riboflavin: 16
     vitC: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -72,7 +72,7 @@ ingredients:
     item: red chilli, chopped
     note: optional
     grams: 15
-    fdcId: 84002901
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 3 green onions, chopped (optional)
@@ -139,12 +139,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 145
-    energyKj: 606
+    energyKj: 605
     protein_g: 8.4
     fat_g: 6.3
     satFat_g: 1.8
     carbs_g: 14.5
-    fiber_g: 0.5
+    fiber_g: 0.4
     sugar_g: 12.3
     sodium_mg: 730
     availableCarb_g: 14
@@ -170,12 +170,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.2
-    nr: 44.1
-    lim: 44.3
+    nrf: -0.9
+    nr: 43.5
+    lim: 44.4
     penalties:
       satFat: 6.2
-      freeSugar: 16.2
+      freeSugar: 16.3
       sodium: 21.9
     coverage: 1
     energySources:
@@ -194,8 +194,8 @@ nutrition:
     vitB12: 16
     pantothenicAcid: 14
     manganese: 12
-    vitC: 11
     phosphorus: 11
+    vitC: 10
     copper: 10
   processing:
     minimallyProcessedPct: 92.8
@@ -205,7 +205,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

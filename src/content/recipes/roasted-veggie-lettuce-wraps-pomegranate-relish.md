@@ -91,8 +91,8 @@ ingredients:
     note: toasted
     grams: 29.5
     milliliters: 59.147
-    fdcId: 170557
-    matchConfidence: medium
+    fdcId: 170556
+    matchConfidence: high
     cooking: raw
   - raw: 5 g fresh ginger
     quantity: 5
@@ -159,16 +159,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 823
-    energyKj: 3441
-    protein_g: 26.9
+    energyKcal: 818
+    energyKj: 3423
+    protein_g: 27
     fat_g: 32.4
     satFat_g: 5.5
-    carbs_g: 126.9
-    fiber_g: 31.7
-    sugar_g: 42.5
-    sodium_mg: 323
-    availableCarb_g: 95.2
+    carbs_g: 125.7
+    fiber_g: 31.5
+    sugar_g: 42.6
+    sodium_mg: 320
+    availableCarb_g: 94.1
   glycemic:
     gi: 53
     gl: 49
@@ -184,18 +184,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.44
   balance:
     score: 9
     band: excellent
-    nrf: 95.3
-    nr: 100.6
+    nrf: 96.7
+    nr: 102
     lim: 5.3
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 0.3
       sodium: 1.7
     coverage: 1
@@ -203,30 +203,30 @@ nutrition:
       - name: "white sweet potato"
         pct: 27
       - name: "pumpkin seeds"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 320
+    vitK: 321
     vitC: 258
     manganese: 193
-    copper: 144
+    copper: 146
     folate: 103
-    magnesium: 91
+    magnesium: 94
     potassium: 84
-    pantothenicAcid: 82
-    iron: 78
-    vitB6: 76
-    phosphorus: 67
+    pantothenicAcid: 83
+    iron: 79
+    vitB6: 77
+    phosphorus: 68
     vitA: 65
-    vitE: 53
-    zinc: 48
+    vitE: 57
+    zinc: 49
     riboflavin: 45
-    niacin: 40
+    niacin: 41
+    thiamin: 40
     choline: 40
-    thiamin: 35
     calcium: 32
     selenium: 16
   processing:

@@ -98,7 +98,7 @@ ingredients:
     item: peanut butter ((or tahini for nut-free option))
     grams: 24
     milliliters: 22.1802
-    fdcId: 2262072
+    fdcId: 172470
     matchConfidence: high
     cooking: fried
   - raw: 6 g fresh ginger, finely grated
@@ -213,24 +213,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 841
-    energyKj: 3520
-    protein_g: 28.9
-    fat_g: 34.6
-    satFat_g: 5.1
-    carbs_g: 116.1
-    fiber_g: 21
-    sugar_g: 24
-    sodium_mg: 690
-    availableCarb_g: 95
+    energyKcal: 842
+    energyKj: 3525
+    protein_g: 28.7
+    fat_g: 34.9
+    satFat_g: 5.4
+    carbs_g: 116
+    fiber_g: 20.9
+    sugar_g: 24.5
+    sodium_mg: 667
+    availableCarb_g: 95.1
   glycemic:
-    gi: 56
-    gl: 53
+    gi: 57
+    gl: 54
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: 0
@@ -245,13 +245,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.5
+    nrf: 31.6
     nr: 40.8
     lim: 9.3
     penalties:
-      satFat: 3
+      satFat: 3.2
       freeSugar: 2.6
-      sodium: 3.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -264,25 +264,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 178
-    niacin: 136
-    folate: 111
-    copper: 105
+    niacin: 133
+    folate: 112
+    copper: 103
     pantothenicAcid: 95
     riboflavin: 73
     vitK: 66
+    vitB6: 63
     thiamin: 62
-    vitB6: 62
     magnesium: 61
     phosphorus: 58
     zinc: 50
     potassium: 45
-    selenium: 37
+    selenium: 34
     iron: 32
     vitC: 30
-    vitE: 27
+    vitE: 30
     choline: 18
   processing:
-    minimallyProcessedPct: 87.2
+    minimallyProcessedPct: 95.6
     ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)

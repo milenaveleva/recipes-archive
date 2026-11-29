@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: frozen green peas
     grams: 450
-    fdcId: 170016
+    fdcId: 170419
     matchConfidence: high
     cooking: raw
   - raw: ½ red onion
@@ -42,7 +42,7 @@ ingredients:
     item: mint
     note: fresh
     grams: 15
-    fdcId: 82011027
+    fdcId: 173475
     matchConfidence: high
     cooking: raw
   - raw: 150 g plain yogurt
@@ -112,18 +112,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 480
-    protein_g: 6.1
+    energyKcal: 118
+    energyKj: 493
+    protein_g: 6.3
     fat_g: 3.3
     satFat_g: 1
-    carbs_g: 16.1
-    fiber_g: 4.7
-    sugar_g: 6.8
-    sodium_mg: 191
-    availableCarb_g: 11.4
+    carbs_g: 16.7
+    fiber_g: 5.8
+    sugar_g: 7.2
+    sodium_mg: 98
+    availableCarb_g: 11
   glycemic:
-    gi: 31
+    gi: 36
     gl: 4
     giBand: low
     glBand: low
@@ -132,47 +132,48 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 8
-    band: high
-    nrf: 72.3
-    nr: 83.9
-    lim: 11.7
+    score: 9
+    band: excellent
+    nrf: 93.4
+    nr: 101.3
+    lim: 7.9
     penalties:
-      satFat: 4.3
+      satFat: 4.1
       freeSugar: 0.2
-      sodium: 7.2
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 60
+        pct: 62
       - name: "plain yogurt"
         pct: 16
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 22
-    vitK: 22
-    thiamin: 21
-    manganese: 17
-    copper: 15
-    folate: 14
-    pantothenicAcid: 13
-    vitA: 12
-    riboflavin: 11
+    vitC: 44
+    thiamin: 22
+    copper: 21
+    vitK: 20
+    manganese: 20
+    folate: 16
+    riboflavin: 13
+    zinc: 13
+    niacin: 12
+    vitB6: 11
     iron: 11
-    niacin: 10
+    phosphorus: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -181,7 +182,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -59,8 +59,8 @@ ingredients:
     unit: g
     item: peanut butter
     grams: 115
-    fdcId: 2262072
-    matchConfidence: medium
+    fdcId: 172470
+    matchConfidence: high
     cooking: raw
   - raw: 5 g finely chopped ginger
     quantity: 5
@@ -150,24 +150,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2227
-    protein_g: 22.6
-    fat_g: 18.3
-    satFat_g: 3.1
-    carbs_g: 80.4
-    fiber_g: 13.6
-    sugar_g: 9.5
-    sodium_mg: 553
-    availableCarb_g: 66.4
+    energyKcal: 535
+    energyKj: 2237
+    protein_g: 22
+    fat_g: 18.8
+    satFat_g: 3.6
+    carbs_g: 80.3
+    fiber_g: 13.2
+    sugar_g: 10.6
+    sodium_mg: 495
+    availableCarb_g: 66.7
   glycemic:
-    gi: 43
-    gl: 29
+    gi: 46
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -1
@@ -175,7 +175,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
@@ -183,12 +183,12 @@ nutrition:
     score: 8
     band: high
     nrf: 67.4
-    nr: 74.9
+    nr: 75
     lim: 7.6
     penalties:
-      satFat: 2.9
+      satFat: 3.4
       freeSugar: 0.1
-      sodium: 4.5
+      sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -201,27 +201,27 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 151
-    manganese: 144
-    selenium: 128
+    manganese: 143
+    selenium: 120
     vitK: 100
-    copper: 69
-    niacin: 68
-    magnesium: 43
-    vitB6: 39
+    copper: 65
+    niacin: 61
+    magnesium: 41
+    vitB6: 40
     vitA: 38
-    phosphorus: 36
-    zinc: 36
-    pantothenicAcid: 32
-    folate: 32
+    folate: 36
+    phosphorus: 34
+    zinc: 34
+    pantothenicAcid: 33
+    vitE: 31
     thiamin: 31
-    riboflavin: 29
-    vitE: 24
+    riboflavin: 31
     iron: 22
-    potassium: 18
+    potassium: 17
   processing:
-    minimallyProcessedPct: 67.3
+    minimallyProcessedPct: 99.1
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:

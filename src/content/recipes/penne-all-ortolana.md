@@ -32,7 +32,7 @@ ingredients:
     quantity: 1
     item: red bell pepper
     grams: 150
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: fried
   - raw: 250 g brown cremini mushrooms
@@ -114,15 +114,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 498
-    energyKj: 2082
-    protein_g: 18.8
-    fat_g: 19.8
+    energyKj: 2084
+    protein_g: 18.7
+    fat_g: 19.7
     satFat_g: 4.5
-    carbs_g: 68.2
-    fiber_g: 9.4
+    carbs_g: 68.5
+    fiber_g: 9.1
     sugar_g: 7.2
-    sodium_mg: 815
-    availableCarb_g: 58.8
+    sodium_mg: 814
+    availableCarb_g: 59
   glycemic:
     gi: 46
     gl: 27
@@ -145,8 +145,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 47.8
+    nrf: 36.8
+    nr: 48.4
     lim: 11.6
     penalties:
       satFat: 4.5
@@ -164,11 +164,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 149
-    manganese: 116
-    copper: 82
-    vitC: 57
+    manganese: 117
+    copper: 83
+    vitC: 61
     niacin: 46
-    riboflavin: 40
+    riboflavin: 41
     pantothenicAcid: 35
     phosphorus: 35
     zinc: 34

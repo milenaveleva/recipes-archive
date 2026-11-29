@@ -81,6 +81,7 @@ ingredients:
     matchConfidence: none
     excludeFromNutrition: true
     cooking: baked
+    fdcId: 171328
   - raw: thyme, optional
     item: thyme
     note: optional

@@ -188,21 +188,21 @@ ingredients:
     unit: g
     item: bok choy
     grams: 150
-    fdcId: 2685572
-    matchConfidence: medium
+    fdcId: 170390
+    matchConfidence: high
     cooking: blanched
 nutrition:
   perServing:
-    energyKcal: 646
-    energyKj: 2703
-    protein_g: 28.3
+    energyKcal: 643
+    energyKj: 2691
+    protein_g: 28.7
     fat_g: 18.6
     satFat_g: 3.7
-    carbs_g: 97
-    fiber_g: 12.3
-    sugar_g: 14
-    sodium_mg: 2674
-    availableCarb_g: 84.7
+    carbs_g: 96
+    fiber_g: 12.1
+    sugar_g: 13.9
+    sodium_mg: 2710
+    availableCarb_g: 83.9
   glycemic:
     gi: 46
     gl: 39
@@ -210,7 +210,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 2
@@ -218,20 +218,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 44.8
-    lim: 21.2
+    nrf: 24.9
+    nr: 46.5
+    lim: 21.5
     penalties:
       satFat: 2.9
       freeSugar: 0.3
-      sodium: 18
+      sodium: 18.3
     coverage: 1
     energySources:
       - name: "whole-wheat ramen noodles"
@@ -243,26 +243,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 109
-    copper: 72
-    riboflavin: 58
-    selenium: 56
-    pantothenicAcid: 50
-    vitK: 49
+    manganese: 108
+    vitK: 77
+    copper: 71
+    riboflavin: 62
+    selenium: 57
+    pantothenicAcid: 51
     vitB12: 42
-    zinc: 41
-    vitA: 40
-    iron: 38
-    thiamin: 36
-    magnesium: 35
-    phosphorus: 35
-    folate: 32
-    vitC: 31
-    vitB6: 31
-    choline: 29
-    niacin: 26
+    iron: 40
+    zinc: 40
+    vitB6: 39
+    vitC: 38
+    thiamin: 38
+    vitA: 37
+    magnesium: 36
+    phosphorus: 36
+    folate: 31
+    choline: 30
+    niacin: 28
     potassium: 20
-    calcium: 16
+    calcium: 19
   processing:
     minimallyProcessedPct: 85.4
     ultraProcessedPct: 0

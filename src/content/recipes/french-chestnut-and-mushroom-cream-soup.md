@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: cremini mushrooms
     grams: 500
-    fdcId: 169251
+    fdcId: 168434
     matchConfidence: high
     cooking: boiled
   - raw: 250 g cooked chestnuts
@@ -132,25 +132,25 @@ nutrition:
   perServing:
     energyKcal: 442
     energyKj: 1850
-    protein_g: 12.7
-    fat_g: 18.5
+    protein_g: 12
+    fat_g: 18.2
     satFat_g: 2.4
-    carbs_g: 59.3
-    fiber_g: 7.5
-    sugar_g: 9.6
-    sodium_mg: 1483
-    availableCarb_g: 51.8
+    carbs_g: 60.6
+    fiber_g: 7
+    sugar_g: 9.2
+    sodium_mg: 1485
+    availableCarb_g: 53.6
   glycemic:
-    gi: 53
+    gi: 52
     gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 52
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -162,8 +162,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23
-    nr: 40.4
+    nrf: 22.6
+    nr: 40
     lim: 17.4
     penalties:
       satFat: 2.7
@@ -180,22 +180,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 98
-    riboflavin: 57
-    selenium: 55
-    thiamin: 47
-    niacin: 45
+    copper: 122
+    selenium: 90
+    riboflavin: 65
+    thiamin: 49
+    niacin: 47
+    manganese: 38
     pantothenicAcid: 35
-    manganese: 34
-    folate: 33
+    folate: 35
     vitE: 29
     vitB6: 29
-    vitC: 24
-    phosphorus: 24
-    potassium: 23
+    phosphorus: 27
+    potassium: 26
+    zinc: 23
+    vitC: 22
     magnesium: 22
-    iron: 16
-    zinc: 16
+    iron: 15
   processing:
     minimallyProcessedPct: 50.8
     ultraProcessedPct: 13

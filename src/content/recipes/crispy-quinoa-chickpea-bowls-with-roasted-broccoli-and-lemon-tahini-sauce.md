@@ -92,7 +92,7 @@ ingredients:
     unit: g
     item: tahini
     grams: 120
-    fdcId: 84009076
+    fdcId: 169410
     matchConfidence: high
     cooking: raw
   - raw: zest of 1 Meyer lemon
@@ -180,7 +180,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 240
-    fdcId: 82009340
+    fdcId: 168874
     matchConfidence: high
     cooking: boiled
   - raw: 1 avocado, sliced
@@ -215,24 +215,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1120
-    energyKj: 4684
-    protein_g: 36.6
-    fat_g: 61.6
-    satFat_g: 8.1
-    carbs_g: 118
-    fiber_g: 26.7
-    sugar_g: 19.2
-    sodium_mg: 790
-    availableCarb_g: 91.4
+    energyKcal: 1091
+    energyKj: 4566
+    protein_g: 36.2
+    fat_g: 56.5
+    satFat_g: 7.8
+    carbs_g: 122
+    fiber_g: 25
+    sugar_g: 19.1
+    sodium_mg: 788
+    availableCarb_g: 97
   glycemic:
-    gi: 45
-    gl: 41
+    gi: 43
+    gl: 42
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -1
@@ -247,8 +247,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.5
-    nr: 56.3
+    nrf: 47.5
+    nr: 55.4
     lim: 7.9
     penalties:
       satFat: 3.6
@@ -257,44 +257,42 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 26
+        pct: 27
       - name: "tahini"
-        pct: 24
+        pct: 21
       - name: "chickpeas"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 239
-    manganese: 209
+    manganese: 215
     vitC: 191
-    copper: 171
-    folate: 98
-    magnesium: 90
-    thiamin: 78
-    phosphorus: 73
-    vitB6: 68
-    zinc: 65
-    vitE: 57
-    riboflavin: 56
-    pantothenicAcid: 55
-    iron: 54
-    niacin: 41
-    potassium: 37
-    selenium: 25
-    calcium: 24
-    choline: 18
+    copper: 172
+    folate: 108
+    thiamin: 89
+    phosphorus: 74
+    magnesium: 69
+    vitB6: 67
+    riboflavin: 64
+    zinc: 62
+    pantothenicAcid: 60
+    vitE: 59
+    iron: 48
+    niacin: 40
+    potassium: 39
+    choline: 28
+    calcium: 27
+    selenium: 23
     vitA: 10
   processing:
-    minimallyProcessedPct: 99.7
+    minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

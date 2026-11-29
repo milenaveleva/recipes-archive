@@ -42,7 +42,7 @@ ingredients:
     item: Parmesan or Grana Padano cheese
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: baked
   - raw: 140 g plain creamy or Greek yogurt
@@ -86,18 +86,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1301
-    protein_g: 17.8
-    fat_g: 17.6
-    satFat_g: 7
+    energyKcal: 305
+    energyKj: 1277
+    protein_g: 17.3
+    fat_g: 17
+    satFat_g: 6.4
     carbs_g: 22
     fiber_g: 5.3
-    sugar_g: 11.4
-    sodium_mg: 963
-    availableCarb_g: 16.8
+    sugar_g: 11.2
+    sodium_mg: 833
+    availableCarb_g: 16.7
   glycemic:
-    gi: 28
+    gi: 29
     gl: 5
     giBand: low
     glBand: low
@@ -118,19 +118,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.4
-    nr: 104.2
-    lim: 24.8
+    nrf: 82.7
+    nr: 105
+    lim: 22.3
     penalties:
-      satFat: 11.3
+      satFat: 10.5
       freeSugar: 0
-      sodium: 13.5
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "Parmesan or Grana Padano cheese"
-        pct: 33
+        pct: 32
       - name: "carrots"
-        pct: 23
+        pct: 24
       - name: "plain creamy or Greek yogurt"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,25 +138,25 @@ nutrition:
   micronutrients:
     vitA: 164
     vitK: 126
-    calcium: 35
+    calcium: 34
     riboflavin: 30
-    vitB12: 30
-    phosphorus: 28
+    vitB12: 29
+    phosphorus: 27
     selenium: 24
     vitC: 21
     vitB6: 20
     pantothenicAcid: 16
     potassium: 16
     vitE: 15
-    zinc: 15
     copper: 15
     manganese: 15
+    zinc: 14
     thiamin: 12
     niacin: 12
     folate: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 66.6
+    minimallyProcessedPct: 67.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

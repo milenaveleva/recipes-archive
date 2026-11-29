@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cucumber
     grams: 150
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 80 g feta cheese
@@ -89,24 +89,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1167
+    energyKcal: 283
+    energyKj: 1182
     protein_g: 7.1
     fat_g: 22.4
-    satFat_g: 7.3
-    carbs_g: 14.8
-    fiber_g: 1.4
-    sugar_g: 10.3
+    satFat_g: 7.2
+    carbs_g: 15.9
+    fiber_g: 1.2
+    sugar_g: 10.5
     sodium_mg: 461
-    availableCarb_g: 13.5
+    availableCarb_g: 14.7
   glycemic:
-    gi: 41
+    gi: 39
     gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 69
   nutriScore:
     grade: C
     points: 3
@@ -120,17 +120,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.1
-    nr: 36.5
-    lim: 22.4
+    nrf: 14
+    nr: 36
+    lim: 22.1
     penalties:
-      satFat: 13
+      satFat: 12.8
       freeSugar: 2.2
-      sodium: 7.2
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 43
+        pct: 42
       - name: "feta cheese"
         pct: 38
       - name: "watermelon"
@@ -138,23 +138,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitK: 35
     riboflavin: 30
-    vitK: 29
     vitB12: 28
     calcium: 18
+    pantothenicAcid: 17
     vitC: 16
-    pantothenicAcid: 16
     vitB6: 16
-    copper: 16
     vitE: 15
+    phosphorus: 14
     zinc: 14
-    phosphorus: 13
+    copper: 13
     vitA: 12
     selenium: 12
     thiamin: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 62
+    minimallyProcessedPct: 62.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

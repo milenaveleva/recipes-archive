@@ -101,8 +101,8 @@ ingredients:
     item: red bell pepper
     note: sliced
     grams: 120
-    fdcId: 170108
-    matchConfidence: medium
+    fdcId: 2258590
+    matchConfidence: high
     cooking: fried
   - raw: 1 zucchini, cut into thick matchsticks
     group: Bowls
@@ -110,8 +110,8 @@ ingredients:
     item: zucchini
     note: cut into thick matchsticks
     grams: 200
-    fdcId: 83130627
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: fried
   - raw: 1 carrot, cut into thick matchsticks
     group: Bowls
@@ -138,8 +138,8 @@ ingredients:
     unit: g
     item: bean sprouts
     grams: 125
-    fdcId: 82020183
-    matchConfidence: medium
+    fdcId: 169957
+    matchConfidence: high
     cooking: fried
   - raw: 200 g spinach
     group: Bowls
@@ -180,16 +180,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1893
-    protein_g: 11.6
-    fat_g: 10.8
+    energyKcal: 454
+    energyKj: 1898
+    protein_g: 11.7
+    fat_g: 10.9
     satFat_g: 1.7
-    carbs_g: 79.9
+    carbs_g: 80.5
     fiber_g: 7.5
-    sugar_g: 10.1
+    sugar_g: 10.5
     sodium_mg: 325
-    availableCarb_g: 72.4
+    availableCarb_g: 72.7
   glycemic:
     gi: 63
     gl: 46
@@ -197,7 +197,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -1
@@ -212,11 +212,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.7
-    nr: 57.2
+    nrf: 53
+    nr: 59.5
     lim: 6.5
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 1.5
       sodium: 3.1
     coverage: 1
@@ -228,21 +228,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 212
-    manganese: 134
-    copper: 57
-    vitC: 56
-    niacin: 45
-    vitB6: 44
-    magnesium: 43
+    vitK: 221
+    manganese: 137
+    vitC: 68
+    copper: 58
+    niacin: 47
+    vitB6: 47
     vitA: 42
-    thiamin: 40
-    folate: 35
+    magnesium: 42
+    thiamin: 41
+    folate: 34
     selenium: 32
+    riboflavin: 30
     phosphorus: 30
-    pantothenicAcid: 28
+    pantothenicAcid: 29
     zinc: 27
-    riboflavin: 24
     iron: 22
     potassium: 21
     vitE: 16
@@ -257,7 +257,6 @@ nutrition:
     - USDA FoodData Central
     - MEXT Standard Tables of Food Composition in Japan 2020
     - ANSES Ciqual French food composition table 2020
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

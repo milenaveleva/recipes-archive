@@ -30,7 +30,7 @@ ingredients:
     item: vegetable broth
     grams: 60.9
     milliliters: 60
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp onion powder
@@ -117,15 +117,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 374
+    energyKcal: 90
+    energyKj: 375
     protein_g: 4.4
-    fat_g: 0.8
+    fat_g: 0.9
     satFat_g: 0.1
     carbs_g: 18.6
     fiber_g: 4.7
-    sugar_g: 11.4
-    sodium_mg: 171
+    sugar_g: 11.3
+    sodium_mg: 208
     availableCarb_g: 13.9
   glycemic:
     gi: 35
@@ -149,13 +149,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 132.4
-    nr: 146.8
-    lim: 14.4
+    nrf: 130.9
+    nr: 147
+    lim: 16.1
     penalties:
-      satFat: 0.7
-      freeSugar: 5.3
-      sodium: 8.3
+      satFat: 0.8
+      freeSugar: 5.2
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "plum tomatoes"
@@ -169,7 +169,7 @@ nutrition:
   micronutrients:
     thiamin: 46
     vitC: 41
-    copper: 22
+    copper: 23
     vitB6: 19
     vitK: 17
     potassium: 17
@@ -180,7 +180,7 @@ nutrition:
     vitE: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -20,7 +20,7 @@ ingredients:
     item: lettuce
     note: chopped
     grams: 190
-    fdcId: 169247
+    fdcId: 169249
     matchConfidence: high
     cooking: raw
   - raw: 1 orange
@@ -36,8 +36,8 @@ ingredients:
     item: pomegranate seeds
     grams: 22
     milliliters: 29.5736
-    fdcId: 82013018
-    matchConfidence: medium
+    fdcId: 169134
+    matchConfidence: high
     cooking: raw
   - raw: 5 g mint, fresh, chopped
     quantity: 5
@@ -45,7 +45,7 @@ ingredients:
     item: mint
     note: fresh, chopped
     grams: 5
-    fdcId: 82011027
+    fdcId: 173475
     matchConfidence: high
     cooking: raw
   - raw: 15 g parsley, fresh, chopped
@@ -77,24 +77,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 126
-    energyKj: 529
-    protein_g: 2.3
-    fat_g: 7.3
+    energyKcal: 124
+    energyKj: 521
+    protein_g: 2.4
+    fat_g: 7.2
     satFat_g: 1
-    carbs_g: 14.8
-    fiber_g: 4.3
-    sugar_g: 10.1
-    sodium_mg: 15
-    availableCarb_g: 10.5
+    carbs_g: 14.5
+    fiber_g: 3.7
+    sugar_g: 9.6
+    sodium_mg: 34
+    availableCarb_g: 10.8
   glycemic:
-    gi: 49
+    gi: 48
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: -4
@@ -102,40 +102,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 127.8
-    nr: 132.3
-    lim: 4.5
+    nrf: 125.7
+    nr: 130.9
+    lim: 5.2
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 0.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
       - name: "orange"
-        pct: 24
+        pct: 25
       - name: "lettuce"
-        pct: 13
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 187
-    vitC: 55
-    vitA: 51
-    folate: 41
-    vitB6: 15
-    copper: 13
+    vitK: 207
+    vitC: 61
+    vitA: 44
+    folate: 19
+    vitB6: 17
+    manganese: 14
     thiamin: 12
+    copper: 11
     vitE: 10
     iron: 10
-    manganese: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -144,7 +144,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

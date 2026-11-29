@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 200
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: boiled
   - raw: 15 ml dried wakame seaweed
@@ -89,18 +89,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1039
-    protein_g: 24.1
-    fat_g: 12.9
-    satFat_g: 1.9
-    carbs_g: 14.7
-    fiber_g: 6.1
-    sugar_g: 3.6
-    sodium_mg: 1838
-    availableCarb_g: 8.7
+    energyKcal: 187
+    energyKj: 784
+    protein_g: 16.7
+    fat_g: 9.5
+    satFat_g: 1.6
+    carbs_g: 13.1
+    fiber_g: 4.8
+    sugar_g: 3.1
+    sodium_mg: 1828
+    availableCarb_g: 8.4
   glycemic:
-    gi: 25
+    gi: 26
     gl: 2
     giBand: low
     glBand: low
@@ -114,46 +114,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 47.6
-    nr: 83.6
-    lim: 36
+    score: 4
+    band: low
+    nrf: 31.4
+    nr: 77.9
+    lim: 46.6
     penalties:
-      satFat: 3.8
+      satFat: 4.2
       freeSugar: 0
-      sodium: 32.2
+      sodium: 42.4
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 58
+        pct: 44
       - name: "miso paste"
-        pct: 24
+        pct: 32
       - name: "sesame seeds"
-        pct: 10
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 80
-    manganese: 76
-    calcium: 60
-    vitK: 51
-    selenium: 42
-    magnesium: 31
-    iron: 27
-    zinc: 27
-    phosphorus: 24
-    thiamin: 21
-    riboflavin: 19
-    folate: 15
+    copper: 60
+    manganese: 54
+    vitK: 53
+    selenium: 34
+    calcium: 30
+    magnesium: 25
+    iron: 24
+    zinc: 22
+    pantothenicAcid: 21
+    phosphorus: 18
+    riboflavin: 15
     vitB6: 13
-    potassium: 12
+    thiamin: 12
+    choline: 11
+    folate: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 14.5
+    minimallyProcessedPct: 19.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

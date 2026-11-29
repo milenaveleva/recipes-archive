@@ -27,7 +27,7 @@ ingredients:
     item: kiwis
     note: peeled
     grams: 150
-    fdcId: 83140371
+    fdcId: 2710831
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -44,7 +44,7 @@ ingredients:
     quantity: 2
     item: celery stalks
     grams: 80
-    fdcId: 82020023
+    fdcId: 169988
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -107,24 +107,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1253
-    protein_g: 6.1
-    fat_g: 13.6
-    satFat_g: 2
-    carbs_g: 46.4
-    fiber_g: 13.8
-    sugar_g: 24.3
-    sodium_mg: 91
-    availableCarb_g: 32.3
+    energyKcal: 304
+    energyKj: 1270
+    protein_g: 6.3
+    fat_g: 13.5
+    satFat_g: 1.9
+    carbs_g: 47.7
+    fiber_g: 13.1
+    sugar_g: 24.5
+    sodium_mg: 93
+    availableCarb_g: 34.6
   glycemic:
-    gi: 45
-    gl: 15
+    gi: 46
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 64
   nutriScore:
     grade: C
     points: 3
@@ -138,11 +138,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.4
-    nr: 92.2
-    lim: 8.7
+    nrf: 76.6
+    nr: 85.3
+    lim: 8.6
     penalties:
-      satFat: 3.3
+      satFat: 3.2
       freeSugar: 4.1
       sodium: 1.3
     coverage: 1
@@ -150,30 +150,30 @@ nutrition:
       - name: "avocado"
         pct: 40
       - name: "banana"
-        pct: 18
+        pct: 17
       - name: "apple"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 138
-    vitC: 93
-    copper: 66
-    folate: 47
-    pantothenicAcid: 37
+    vitK: 171
+    vitC: 82
+    copper: 63
+    folate: 43
     vitB6: 36
     manganese: 36
-    vitE: 28
-    potassium: 27
-    riboflavin: 24
+    pantothenicAcid: 33
+    riboflavin: 28
+    potassium: 26
+    vitE: 25
     magnesium: 24
-    niacin: 18
-    vitA: 17
-    thiamin: 16
-    iron: 15
+    thiamin: 19
+    niacin: 19
+    vitA: 18
+    iron: 14
+    zinc: 13
     phosphorus: 12
     calcium: 10
-    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -182,8 +182,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

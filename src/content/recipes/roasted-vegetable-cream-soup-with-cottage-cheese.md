@@ -94,7 +94,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 30
-    fdcId: 170568
+    fdcId: 170567
     matchConfidence: high
     cooking: fried
   - raw: 30 g hazelnuts
@@ -140,15 +140,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1340
+    energyKcal: 319
+    energyKj: 1335
     protein_g: 15.9
-    fat_g: 18.8
+    fat_g: 18.6
     satFat_g: 2.3
-    carbs_g: 26.6
-    fiber_g: 7.2
-    sugar_g: 15.3
-    sodium_mg: 1112
+    carbs_g: 26.9
+    fiber_g: 7.5
+    sugar_g: 15.2
+    sodium_mg: 1110
     availableCarb_g: 18.4
   glycemic:
     gi: 21
@@ -165,16 +165,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 9
     band: excellent
-    nrf: 104.7
-    nr: 123.5
-    lim: 18.8
+    nrf: 105.9
+    nr: 124.8
+    lim: 18.9
     penalties:
       satFat: 3.6
       freeSugar: 0.1
@@ -191,12 +191,12 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 159
-    manganese: 66
+    manganese: 67
     vitA: 58
     copper: 57
-    vitE: 47
+    vitE: 48
+    riboflavin: 38
     vitB6: 37
-    riboflavin: 35
     vitK: 27
     thiamin: 24
     folate: 24
@@ -206,10 +206,10 @@ nutrition:
     pantothenicAcid: 20
     vitB12: 18
     niacin: 17
-    zinc: 16
-    iron: 15
+    zinc: 17
+    iron: 16
     calcium: 14
-    selenium: 13
+    selenium: 14
   processing:
     minimallyProcessedPct: 82.8
     ultraProcessedPct: 0

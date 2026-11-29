@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 50
-    fdcId: 170568
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 80 g pitted dates (about 8)
@@ -80,14 +80,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 56
-    energyKj: 233
+    energyKj: 232
     protein_g: 1.5
-    fat_g: 2.4
+    fat_g: 2.3
     satFat_g: 1.1
-    carbs_g: 7.8
+    carbs_g: 7.9
     fiber_g: 1.5
     sugar_g: 2.3
-    sodium_mg: 10
+    sodium_mg: 9
     availableCarb_g: 6.3
   glycemic:
     gi: 54
@@ -104,19 +104,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 45.6
+    nrf: 34.4
+    nr: 46.6
     lim: 12.2
     penalties:
       satFat: 9.9
       freeSugar: 1.6
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -124,7 +124,7 @@ nutrition:
       - name: "desiccated coconut"
         pct: 20
       - name: "almonds"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

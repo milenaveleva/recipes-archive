@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 300
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: boiled
   - raw: 150 g shiitake mushrooms
@@ -65,7 +65,7 @@ ingredients:
     quantity: 2
     item: eggs
     grams: 100
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: boiled
   - raw: 1000 ml vegetable broth
@@ -130,18 +130,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1004
-    protein_g: 19
-    fat_g: 12.9
-    satFat_g: 2.3
-    carbs_g: 15.3
-    fiber_g: 3.6
-    sugar_g: 4.2
-    sodium_mg: 1182
-    availableCarb_g: 11.6
+    energyKcal: 193
+    energyKj: 808
+    protein_g: 13.6
+    fat_g: 10.2
+    satFat_g: 2.1
+    carbs_g: 14
+    fiber_g: 2.7
+    sugar_g: 3.9
+    sodium_mg: 1178
+    availableCarb_g: 11.4
   glycemic:
-    gi: 24
+    gi: 27
     gl: 3
     giBand: low
     glBand: low
@@ -155,52 +155,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.4
-    nr: 68.8
-    lim: 26.5
+    score: 4
+    band: low
+    nrf: 29.5
+    nr: 61.6
+    lim: 32.1
     penalties:
-      satFat: 4.9
-      freeSugar: 0.2
-      sodium: 21.4
+      satFat: 5.3
+      freeSugar: 0.3
+      sodium: 26.5
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 45
+        pct: 32
       - name: "eggs"
-        pct: 15
+        pct: 19
       - name: "sesame oil"
-        pct: 13
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 51
-    copper: 44
-    calcium: 42
-    selenium: 42
-    riboflavin: 27
-    vitA: 21
-    pantothenicAcid: 21
-    phosphorus: 21
-    zinc: 19
-    thiamin: 17
-    iron: 17
-    magnesium: 17
-    vitK: 16
-    vitB6: 15
-    niacin: 14
-    choline: 13
-    folate: 11
-    vitB12: 10
-    potassium: 10
+    selenium: 36
+    manganese: 35
+    pantothenicAcid: 31
+    copper: 31
+    riboflavin: 24
+    vitA: 20
+    calcium: 19
+    vitK: 18
+    choline: 17
+    phosphorus: 17
+    vitB6: 16
+    zinc: 16
+    iron: 15
+    niacin: 13
+    magnesium: 13
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 47.3
+    minimallyProcessedPct: 58.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

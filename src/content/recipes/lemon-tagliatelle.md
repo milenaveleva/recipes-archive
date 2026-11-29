@@ -48,8 +48,8 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 100
-    fdcId: 173431
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: raw
   - raw: 50 g pecorino
     quantity: 50
@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2243
-    protein_g: 24.1
-    fat_g: 23.4
-    satFat_g: 8.5
+    energyKcal: 530
+    energyKj: 2219
+    protein_g: 23.5
+    fat_g: 22.8
+    satFat_g: 7.8
     carbs_g: 62.4
     fiber_g: 7.7
-    sugar_g: 3.1
-    sodium_mg: 744
-    availableCarb_g: 54.8
+    sugar_g: 2.9
+    sodium_mg: 614
+    availableCarb_g: 54.7
   glycemic:
     gi: 49
     gl: 27
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -144,44 +144,44 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.9
-    nr: 36
-    lim: 14.1
+    nrf: 23.1
+    nr: 35.7
+    lim: 12.6
     penalties:
-      satFat: 7.9
+      satFat: 7.4
       freeSugar: 0.1
-      sodium: 6
+      sodium: 5
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 53
       - name: "Parmesan"
-        pct: 19
+        pct: 18
       - name: "olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 125
+    selenium: 124
     manganese: 109
-    copper: 45
-    calcium: 36
+    copper: 44
+    calcium: 35
     phosphorus: 34
-    zinc: 30
     niacin: 29
-    magnesium: 27
+    zinc: 29
+    magnesium: 26
     vitK: 20
     thiamin: 20
     riboflavin: 18
-    pantothenicAcid: 17
+    pantothenicAcid: 16
     vitB6: 16
-    vitB12: 15
     iron: 15
     vitE: 13
     folate: 13
+    vitB12: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 71.5
+    minimallyProcessedPct: 72.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

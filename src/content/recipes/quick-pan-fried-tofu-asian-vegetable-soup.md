@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 300
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: medium
     cooking: fried
   - raw: 200 g broccoli florets
@@ -103,18 +103,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1779
-    protein_g: 34.1
-    fat_g: 23.6
-    satFat_g: 3.1
-    carbs_g: 29.5
-    fiber_g: 10.2
-    sugar_g: 10.5
-    sodium_mg: 1788
-    availableCarb_g: 19.3
+    energyKcal: 334
+    energyKj: 1396
+    protein_g: 23.1
+    fat_g: 18.4
+    satFat_g: 2.6
+    carbs_g: 27.1
+    fiber_g: 8.3
+    sugar_g: 9.7
+    sodium_mg: 1773
+    availableCarb_g: 18.9
   glycemic:
-    gi: 19
+    gi: 23
     gl: 4
     giBand: low
     glBand: low
@@ -133,47 +133,48 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 9
-    band: excellent
-    nrf: 86.3
-    nr: 108.4
-    lim: 22.2
+    score: 8
+    band: high
+    nrf: 83.2
+    nr: 110.5
+    lim: 27.3
     penalties:
-      satFat: 3.7
+      satFat: 3.9
       freeSugar: 0.2
-      sodium: 18.3
+      sodium: 23.1
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 51
+        pct: 37
       - name: "sunflower oil"
-        pct: 19
+        pct: 24
       - name: "broccoli florets"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 119
-    manganese: 109
-    copper: 93
+    vitK: 123
     vitC: 89
-    calcium: 87
-    selenium: 60
+    manganese: 76
+    copper: 63
+    pantothenicAcid: 58
     vitA: 51
-    riboflavin: 45
+    selenium: 48
     vitB6: 41
-    phosphorus: 39
-    thiamin: 37
-    pantothenicAcid: 36
-    magnesium: 36
-    zinc: 36
+    calcium: 40
+    riboflavin: 39
     vitE: 34
-    iron: 33
-    niacin: 31
-    folate: 30
-    potassium: 26
+    niacin: 30
+    phosphorus: 30
+    zinc: 29
+    iron: 28
+    magnesium: 28
+    thiamin: 23
+    folate: 23
+    potassium: 23
+    choline: 15
   processing:
-    minimallyProcessedPct: 42.6
+    minimallyProcessedPct: 54.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -20,8 +20,8 @@ ingredients:
     item: black beans
     note: dry
     grams: 140
-    fdcId: 173734
-    matchConfidence: medium
+    fdcId: 175186
+    matchConfidence: high
     cooking: boiled
   - raw: 125 g zucchini, shredded
     quantity: 125
@@ -192,16 +192,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 678
-    energyKj: 2838
-    protein_g: 27.6
-    fat_g: 32.3
-    satFat_g: 3.8
-    carbs_g: 79.3
+    energyKcal: 677
+    energyKj: 2833
+    protein_g: 27.3
+    fat_g: 31.9
+    satFat_g: 3.7
+    carbs_g: 79.9
     fiber_g: 27.1
     sugar_g: 11.2
-    sodium_mg: 686
-    availableCarb_g: 52.2
+    sodium_mg: 689
+    availableCarb_g: 52.7
   glycemic:
     gi: 35
     gl: 18
@@ -224,8 +224,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.2
-    nr: 58.4
+    nrf: 53
+    nr: 60.2
     lim: 7.2
     penalties:
       satFat: 2.8
@@ -243,24 +243,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 149
-    copper: 141
-    manganese: 128
+    copper: 149
+    manganese: 126
     folate: 64
-    magnesium: 63
     thiamin: 61
-    zinc: 46
+    magnesium: 61
+    iron: 55
+    phosphorus: 49
     vitB6: 45
-    phosphorus: 45
     vitC: 44
-    iron: 44
-    potassium: 37
+    zinc: 39
+    potassium: 38
     selenium: 35
     pantothenicAcid: 31
     niacin: 29
     riboflavin: 27
-    calcium: 24
+    calcium: 26
     vitA: 17
-    choline: 16
     vitE: 15
   processing:
     minimallyProcessedPct: 94.3

@@ -22,7 +22,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 240
-    fdcId: 82009340
+    fdcId: 168874
     matchConfidence: high
     cooking: boiled
   - raw: 30 g mixed salad leaves
@@ -79,7 +79,7 @@ ingredients:
     item: mint
     note: fresh, chopped
     grams: 10
-    fdcId: 84005700
+    fdcId: 173475
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp low-sodium soy sauce
@@ -124,19 +124,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 696
-    energyKj: 2912
-    protein_g: 18.5
+    energyKcal: 704
+    energyKj: 2944
+    protein_g: 19.3
     fat_g: 43.9
     satFat_g: 4.7
-    carbs_g: 65.2
+    carbs_g: 64.4
     fiber_g: 11.6
-    sugar_g: 7.9
+    sugar_g: 7.8
     sodium_mg: 505
-    availableCarb_g: 53.6
+    availableCarb_g: 52.8
   glycemic:
     gi: 48
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -157,16 +157,16 @@ nutrition:
     score: 5
     band: moderate
     nrf: 32.3
-    nr: 39
-    lim: 6.7
+    nr: 38.9
+    lim: 6.6
     penalties:
       satFat: 3.4
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 41
+        pct: 42
       - name: "pecans"
         pct: 33
       - name: "extra virgin olive oil"
@@ -175,21 +175,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 161
-    copper: 109
-    magnesium: 57
-    folate: 52
+    copper: 110
+    magnesium: 58
+    folate: 53
     thiamin: 45
     phosphorus: 42
     zinc: 42
     vitE: 36
     vitB6: 33
+    iron: 33
     riboflavin: 31
-    iron: 31
-    vitC: 27
+    vitC: 26
     pantothenicAcid: 23
     potassium: 22
     vitK: 21
+    choline: 16
     niacin: 15
+    selenium: 15
     vitA: 11
   processing:
     minimallyProcessedPct: 98.9
@@ -199,7 +201,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

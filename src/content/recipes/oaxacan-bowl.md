@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: pecans
     grams: 55
-    fdcId: 82015026
+    fdcId: 170182
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp honey
@@ -164,16 +164,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 658
-    energyKj: 2754
-    protein_g: 20
-    fat_g: 28.4
-    satFat_g: 3.1
-    carbs_g: 87.5
-    fiber_g: 19.3
-    sugar_g: 23.3
+    energyKcal: 647
+    energyKj: 2709
+    protein_g: 19.9
+    fat_g: 28.2
+    satFat_g: 2.9
+    carbs_g: 87.6
+    fiber_g: 19.7
+    sugar_g: 23.4
     sodium_mg: 831
-    availableCarb_g: 68.2
+    availableCarb_g: 67.9
   glycemic:
     gi: 38
     gl: 26
@@ -189,50 +189,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 8
     band: high
-    nrf: 79.6
-    nr: 89.2
-    lim: 9.6
+    nrf: 81.2
+    nr: 90.8
+    lim: 9.7
     penalties:
       satFat: 2.3
       freeSugar: 1.8
-      sodium: 5.5
+      sodium: 5.6
     coverage: 1
     energySources:
-      - name: "pecans"
-        pct: 31
       - name: "black beans"
-        pct: 30
+        pct: 31
+      - name: "pecans"
+        pct: 29
       - name: "sweet potato"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 221
-    manganese: 112
+    vitC: 222
+    manganese: 114
     copper: 109
     vitA: 97
-    thiamin: 55
+    thiamin: 57
     vitB6: 55
-    iron: 47
     vitK: 46
+    iron: 46
     magnesium: 41
     folate: 39
     potassium: 36
     phosphorus: 33
-    zinc: 31
-    pantothenicAcid: 29
+    pantothenicAcid: 30
+    zinc: 30
     riboflavin: 28
     niacin: 21
     vitE: 20
     calcium: 17
-    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -241,7 +240,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

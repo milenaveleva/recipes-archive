@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: baby spinach
     grams: 100
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: raw
   - raw: 60 g sun-dried tomatoes
@@ -109,16 +109,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 770
-    energyKj: 3223
+    energyKcal: 772
+    energyKj: 3228
     protein_g: 33.6
-    fat_g: 38.2
+    fat_g: 38
     satFat_g: 8.3
-    carbs_g: 84.9
-    fiber_g: 13.4
+    carbs_g: 85.5
+    fiber_g: 13.8
     sugar_g: 17.9
-    sodium_mg: 582
-    availableCarb_g: 71.5
+    sodium_mg: 566
+    availableCarb_g: 71.8
   glycemic:
     gi: 49
     gl: 35
@@ -129,7 +129,7 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -141,17 +141,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 53.3
-    lim: 8.8
+    nrf: 46.5
+    nr: 55.2
+    lim: 8.7
     penalties:
       satFat: 5.4
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 16
       - name: "pine nuts"
@@ -160,25 +160,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 229
-    manganese: 201
-    selenium: 153
-    copper: 123
-    magnesium: 61
+    manganese: 210
+    selenium: 154
+    copper: 126
+    magnesium: 59
     phosphorus: 56
     riboflavin: 54
     niacin: 53
     zinc: 51
-    vitC: 49
+    vitC: 50
     folate: 48
+    iron: 47
+    vitA: 45
     thiamin: 43
     pantothenicAcid: 43
-    iron: 43
     vitE: 40
     potassium: 39
-    vitA: 34
     vitB6: 32
     choline: 31
-    calcium: 29
+    calcium: 30
     vitB12: 27
   processing:
     minimallyProcessedPct: 89.2

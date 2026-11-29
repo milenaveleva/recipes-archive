@@ -47,8 +47,8 @@ ingredients:
     item: red bell pepper
     note: diced
     grams: 75
-    fdcId: 170108
-    matchConfidence: medium
+    fdcId: 2258590
+    matchConfidence: high
     cooking: boiled
   - raw: 1 cup crushed tomatoes
     quantity: 1
@@ -65,8 +65,8 @@ ingredients:
     item: tomato paste
     grams: 85.2
     milliliters: 78.783804
-    fdcId: 170459
-    matchConfidence: medium
+    fdcId: 2685580
+    matchConfidence: high
     cooking: boiled
   - raw: 210 g kidney beans, dry
     quantity: 210
@@ -74,8 +74,8 @@ ingredients:
     item: kidney beans
     note: dry
     grams: 210
-    fdcId: 175193
-    matchConfidence: medium
+    fdcId: 173744
+    matchConfidence: high
     cooking: boiled
   - raw: 2 cups water
     quantity: 2
@@ -161,45 +161,45 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1470
-    protein_g: 21.1
-    fat_g: 1.9
+    energyKcal: 356
+    energyKj: 1490
+    protein_g: 20.3
+    fat_g: 2.1
     satFat_g: 0.3
-    carbs_g: 68.2
-    fiber_g: 23.6
-    sugar_g: 15.1
-    sodium_mg: 721
-    availableCarb_g: 44.6
+    carbs_g: 69.7
+    fiber_g: 16.8
+    sugar_g: 14.8
+    sodium_mg: 713
+    availableCarb_g: 52.7
   glycemic:
-    gi: 38
-    gl: 17
+    gi: 37
+    gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 2
+    measuredGiPct: 64
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 9
-    band: excellent
-    nrf: 91.9
-    nr: 102.3
-    lim: 10.5
+    score: 8
+    band: high
+    nrf: 81.7
+    nr: 92
+    lim: 10.2
     penalties:
       satFat: 0.4
       freeSugar: 1.1
-      sodium: 8.9
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "kidney beans"
@@ -211,27 +211,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 87
-    manganese: 54
-    vitC: 53
-    iron: 47
+    copper: 72
+    manganese: 57
+    vitC: 55
+    iron: 43
     folate: 40
     vitB6: 38
-    potassium: 33
-    thiamin: 31
+    thiamin: 34
+    potassium: 32
     magnesium: 30
-    vitE: 29
-    vitK: 28
+    vitE: 28
     vitA: 27
     phosphorus: 27
-    niacin: 23
-    zinc: 23
-    riboflavin: 22
+    niacin: 24
+    riboflavin: 23
+    zinc: 22
+    vitK: 21
     pantothenicAcid: 15
-    calcium: 14
+    choline: 14
+    calcium: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 82.7
+    minimallyProcessedPct: 82.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

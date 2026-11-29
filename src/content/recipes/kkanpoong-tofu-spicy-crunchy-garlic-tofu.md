@@ -79,8 +79,8 @@ ingredients:
     item: Korean green chilies
     note: sliced
     grams: 20
-    fdcId: 84002896
-    matchConfidence: medium
+    fdcId: 170497
+    matchConfidence: high
     cooking: fried
   - raw: 2 scallions, whites chopped, greens sliced on the diagonal
     group: Sauce
@@ -169,21 +169,21 @@ ingredients:
     item: toasted sesame seeds
     grams: 9
     milliliters: 14.7868
-    fdcId: 170151
+    fdcId: 170150
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 710
-    energyKj: 2972
-    protein_g: 25.9
-    fat_g: 51.9
+    energyKj: 2971
+    protein_g: 25.8
+    fat_g: 52
     satFat_g: 5.5
-    carbs_g: 44.6
-    fiber_g: 6.8
-    sugar_g: 23.1
+    carbs_g: 44
+    fiber_g: 5.5
+    sugar_g: 23.5
     sodium_mg: 1446
-    availableCarb_g: 37.8
+    availableCarb_g: 38.5
   glycemic:
     gi: 52
     gl: 20
@@ -191,7 +191,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 45
   nutriScore:
     grade: C
     points: 4
@@ -206,13 +206,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.6
-    nr: 40.6
+    nrf: 23.4
+    nr: 41.4
     lim: 18
     penalties:
       satFat: 3.9
       freeSugar: 5.2
-      sodium: 8.8
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "rapeseed oil"
@@ -224,22 +224,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 88
-    copper: 73
+    manganese: 89
+    copper: 83
     selenium: 60
-    vitK: 56
+    vitK: 57
     calcium: 56
     vitE: 47
     pantothenicAcid: 41
     iron: 36
+    vitC: 32
     zinc: 29
+    vitB6: 28
     magnesium: 28
-    vitB6: 27
     phosphorus: 27
-    vitC: 22
     riboflavin: 18
-    thiamin: 16
-    choline: 15
+    thiamin: 17
+    choline: 16
     potassium: 13
     folate: 12
     vitA: 11
@@ -254,7 +254,6 @@ nutrition:
     - USDA FoodData Central
     - MEXT Standard Tables of Food Composition in Japan 2020
     - ANSES Ciqual French food composition table 2020
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

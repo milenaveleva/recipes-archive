@@ -42,7 +42,7 @@ ingredients:
     item: cucumbers
     note: thinly sliced
     grams: 600
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 2 large carrots, julienned
@@ -117,7 +117,7 @@ ingredients:
     unit: g
     item: tahini
     grams: 120
-    fdcId: 84009076
+    fdcId: 169410
     matchConfidence: high
     cooking: raw
   - raw: 1½ tsp white miso
@@ -127,7 +127,7 @@ ingredients:
     item: white miso
     grams: 8.6
     milliliters: 7.39338
-    fdcId: 172442
+    fdcId: 81017044
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sambal oelek
@@ -227,87 +227,87 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 822
-    energyKj: 3439
-    protein_g: 37.3
-    fat_g: 39.6
-    satFat_g: 5.3
-    carbs_g: 89.6
-    fiber_g: 23.7
-    sugar_g: 16.5
-    sodium_mg: 654
-    availableCarb_g: 65.9
+    energyKcal: 802
+    energyKj: 3357
+    protein_g: 36.5
+    fat_g: 35.7
+    satFat_g: 5
+    carbs_g: 95.6
+    fiber_g: 22.1
+    sugar_g: 16.9
+    sodium_mg: 624
+    availableCarb_g: 73.4
   glycemic:
-    gi: 45
-    gl: 30
+    gi: 43
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 70
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 7
     band: high
-    nrf: 58.3
-    nr: 66
-    lim: 7.6
+    nrf: 57.5
+    nr: 65
+    lim: 7.5
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 1
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 36
+        pct: 37
       - name: "tahini"
-        pct: 24
+        pct: 21
       - name: "frozen shelled edamame"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 194
-    manganese: 164
-    magnesium: 96
-    folate: 94
-    vitK: 90
-    thiamin: 84
-    vitC: 74
-    phosphorus: 72
-    vitB6: 66
-    zinc: 65
-    riboflavin: 63
-    iron: 61
-    pantothenicAcid: 53
-    vitA: 46
-    selenium: 43
+    copper: 189
+    manganese: 169
+    vitK: 101
+    folate: 99
+    thiamin: 92
+    magnesium: 80
+    vitC: 73
+    phosphorus: 73
+    riboflavin: 69
+    vitB6: 64
+    zinc: 63
+    pantothenicAcid: 57
+    iron: 57
+    vitA: 47
     vitB12: 41
+    potassium: 40
     niacin: 39
-    potassium: 38
-    calcium: 37
-    vitE: 31
+    calcium: 39
+    vitE: 33
+    selenium: 32
     choline: 28
   processing:
-    minimallyProcessedPct: 92.9
+    minimallyProcessedPct: 92.7
     ultraProcessedPct: 0.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
     - ANSES Ciqual French food composition table 2020
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

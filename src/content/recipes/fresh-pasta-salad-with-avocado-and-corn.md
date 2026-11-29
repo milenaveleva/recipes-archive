@@ -63,7 +63,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 170000
+    fdcId: 790577
     matchConfidence: high
     cooking: raw
   - raw: 125 g cherry tomatoes
@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1964
-    protein_g: 13.2
+    energyKcal: 470
+    energyKj: 1969
+    protein_g: 13.1
     fat_g: 18.6
-    satFat_g: 2.6
-    carbs_g: 70.1
-    fiber_g: 11.3
-    sugar_g: 6.1
+    satFat_g: 2.7
+    carbs_g: 70.3
+    fiber_g: 11.4
+    sugar_g: 6.5
     sodium_mg: 87
     availableCarb_g: 58.9
   glycemic:
-    gi: 47
-    gl: 28
+    gi: 49
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
@@ -137,16 +137,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 4
     band: low
-    nrf: 30.5
-    nr: 34.2
-    lim: 3.7
+    nrf: 30.6
+    nr: 34.4
+    lim: 3.8
     penalties:
       satFat: 2.8
       freeSugar: 0.1
@@ -164,7 +164,7 @@ nutrition:
   micronutrients:
     selenium: 113
     manganese: 111
-    copper: 53
+    copper: 54
     niacin: 35
     magnesium: 26
     zinc: 26
@@ -174,9 +174,9 @@ nutrition:
     phosphorus: 23
     vitK: 22
     vitE: 20
-    vitB6: 20
-    vitC: 17
-    riboflavin: 16
+    vitB6: 19
+    vitC: 18
+    riboflavin: 15
     iron: 15
     potassium: 10
   processing:

@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 300
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: fried
   - raw: 200 g whole-wheat thin noodles, dry
@@ -150,24 +150,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 918
-    energyKj: 3842
-    protein_g: 45.1
-    fat_g: 48.4
-    satFat_g: 19.2
-    carbs_g: 92.4
-    fiber_g: 14.3
-    sugar_g: 10
-    sodium_mg: 1815
-    availableCarb_g: 78.1
+    energyKcal: 827
+    energyKj: 3459
+    protein_g: 34.2
+    fat_g: 43.2
+    satFat_g: 18.7
+    carbs_g: 90
+    fiber_g: 12.3
+    sugar_g: 9.3
+    sodium_mg: 1800
+    availableCarb_g: 77.6
   glycemic:
-    gi: 45
-    gl: 35
+    gi: 47
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 3
@@ -175,52 +175,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 30.7
-    nr: 49.9
-    lim: 19.2
+    nrf: 23.4
+    nr: 44.3
+    lim: 20.9
     penalties:
-      satFat: 10.4
-      freeSugar: 0.1
-      sodium: 8.6
+      satFat: 11.3
+      freeSugar: 0.2
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
-        pct: 38
-      - name: "tofu"
-        pct: 24
+        pct: 43
       - name: "reduced-fat coconut milk"
-        pct: 17
+        pct: 19
+      - name: "tofu"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 262
-    selenium: 191
-    copper: 146
-    calcium: 86
-    magnesium: 64
-    iron: 60
-    phosphorus: 57
-    zinc: 56
-    thiamin: 52
+    manganese: 228
+    selenium: 179
+    copper: 116
+    magnesium: 56
+    iron: 55
     vitE: 50
-    niacin: 47
-    vitK: 43
-    riboflavin: 36
+    pantothenicAcid: 50
+    zinc: 50
+    phosphorus: 48
+    vitK: 47
+    niacin: 46
+    calcium: 40
+    thiamin: 38
     vitB6: 34
-    folate: 32
+    riboflavin: 30
     vitC: 29
-    pantothenicAcid: 29
-    potassium: 21
+    folate: 24
+    potassium: 17
+    choline: 13
   processing:
-    minimallyProcessedPct: 54.8
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 60.9
+    ultraProcessedPct: 2.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

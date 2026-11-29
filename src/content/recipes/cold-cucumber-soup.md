@@ -29,7 +29,7 @@ ingredients:
     item: cashews
     note: raw
     grams: 140
-    fdcId: 83140811
+    fdcId: 170162
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -83,70 +83,69 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 475
-    energyKj: 1989
-    protein_g: 7.8
-    fat_g: 44.1
-    satFat_g: 7.1
-    carbs_g: 14.5
+    energyKcal: 469
+    energyKj: 1962
+    protein_g: 7.9
+    fat_g: 42.6
+    satFat_g: 6.5
+    carbs_g: 19.2
     fiber_g: 2.3
-    sugar_g: 5.3
-    sodium_mg: 109
-    availableCarb_g: 12.2
+    sugar_g: 5.8
+    sodium_mg: 108
+    availableCarb_g: 16.9
   glycemic:
-    gi: 23
+    gi: 20
     gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 56
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 2
     band: poor
-    nrf: 17.4
-    nr: 25.9
-    lim: 8.5
+    nrf: 19.2
+    nr: 27.2
+    lim: 8
     penalties:
-      satFat: 7.5
+      satFat: 7
       freeSugar: 0
       sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 50
+        pct: 51
       - name: "cashews"
-        pct: 42
+        pct: 41
       - name: "cucumbers"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 93
-    vitK: 44
-    manganese: 35
-    magnesium: 30
-    vitE: 27
-    thiamin: 26
+    copper: 97
+    vitK: 54
+    manganese: 34
+    magnesium: 32
+    vitE: 28
     zinc: 23
-    phosphorus: 20
-    selenium: 20
-    pantothenicAcid: 19
-    iron: 17
-    vitB6: 16
+    phosphorus: 21
+    thiamin: 18
+    pantothenicAcid: 18
+    iron: 18
+    vitB6: 15
+    selenium: 14
     potassium: 12
-    folate: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -155,7 +154,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

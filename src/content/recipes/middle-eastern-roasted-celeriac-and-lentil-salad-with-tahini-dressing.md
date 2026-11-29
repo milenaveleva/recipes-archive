@@ -113,7 +113,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 40
-    fdcId: 170568
+    fdcId: 170567
     matchConfidence: high
     cooking: fried
   - raw: 20 g fresh parsley
@@ -127,15 +127,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2272
+    energyKcal: 542
+    energyKj: 2267
     protein_g: 22.6
-    fat_g: 29.9
+    fat_g: 29.7
     satFat_g: 7.7
-    carbs_g: 52
-    fiber_g: 10.4
+    carbs_g: 52.3
+    fiber_g: 10.7
     sugar_g: 6.8
-    sodium_mg: 1082
+    sodium_mg: 1080
     availableCarb_g: 41.6
   glycemic:
     gi: 29
@@ -157,10 +157,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 4
-    band: low
-    nrf: 31.5
-    nr: 47.3
+    score: 5
+    band: moderate
+    nrf: 32.1
+    nr: 48
     lim: 15.9
     penalties:
       satFat: 7.1
@@ -179,15 +179,15 @@ nutrition:
   micronutrients:
     vitK: 130
     copper: 87
-    folate: 62
-    manganese: 58
+    folate: 61
+    manganese: 60
     thiamin: 57
-    riboflavin: 49
-    phosphorus: 46
+    riboflavin: 52
+    phosphorus: 45
     vitB6: 41
     pantothenicAcid: 39
     zinc: 36
-    vitE: 33
+    vitE: 34
     iron: 33
     calcium: 28
     vitC: 27

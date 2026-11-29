@@ -85,7 +85,7 @@ ingredients:
     item: lime
     note: cut into wedges
     grams: 67
-    fdcId: 168155
+    fdcId: 168156
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -136,16 +136,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2880
-    protein_g: 13.2
-    fat_g: 26.6
+    energyKcal: 685
+    energyKj: 2866
+    protein_g: 13
+    fat_g: 26.5
     satFat_g: 3.8
-    carbs_g: 110.7
-    fiber_g: 24
+    carbs_g: 109.4
+    fiber_g: 22.4
     sugar_g: 27.6
     sodium_mg: 303
-    availableCarb_g: 86.8
+    availableCarb_g: 87
   glycemic:
     gi: 41
     gl: 35
@@ -155,8 +155,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -167,12 +167,12 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 95.6
-    nr: 100.8
-    lim: 5.1
+    nrf: 94.6
+    nr: 100.1
+    lim: 5.5
     penalties:
       satFat: 2.7
-      freeSugar: 0.5
+      freeSugar: 0.8
       sodium: 1.9
     coverage: 1
     energySources:
@@ -187,23 +187,23 @@ nutrition:
   micronutrients:
     vitA: 270
     vitC: 131
-    copper: 104
+    copper: 101
     manganese: 86
-    pantothenicAcid: 84
+    pantothenicAcid: 83
     vitB6: 73
     vitK: 65
     vitE: 51
-    folate: 48
-    potassium: 48
+    folate: 49
+    potassium: 49
     thiamin: 40
     magnesium: 38
     riboflavin: 37
     niacin: 31
-    iron: 27
+    iron: 25
     phosphorus: 25
     zinc: 23
     choline: 17
-    calcium: 16
+    calcium: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

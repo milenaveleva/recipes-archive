@@ -20,7 +20,7 @@ ingredients:
     item: frozen mango
     note: diced
     grams: 330
-    fdcId: 86001828
+    fdcId: 169910
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -47,64 +47,67 @@ ingredients:
     item: mint leaves
     note: to garnish, fresh, optional
     grams: 1
-    fdcId: 82011027
-    matchConfidence: medium
+    fdcId: 173475
+    matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 491
-    protein_g: 0.5
-    fat_g: 0.2
-    satFat_g: 0
-    carbs_g: 30.7
-    fiber_g: 4.4
-    sugar_g: 21.7
-    sodium_mg: 4
-    availableCarb_g: 26.3
+    energyKcal: 125
+    energyKj: 522
+    protein_g: 1.9
+    fat_g: 0.8
+    satFat_g: 0.2
+    carbs_g: 31.4
+    fiber_g: 4.7
+    sugar_g: 26.7
+    sodium_mg: 3
+    availableCarb_g: 26.7
   glycemic:
-    gi: 61
-    gl: 16
-    giBand: medium
+    gi: 50
+    gl: 13
+    giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 6
+    measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 101.6
-    nr: 111.5
-    lim: 9.9
+    nrf: 128.7
+    nr: 140.6
+    lim: 11.9
     penalties:
-      satFat: 0
-      freeSugar: 9.7
-      sodium: 0.2
+      satFat: 0.6
+      freeSugar: 11.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen mango"
-        pct: 78
+        pct: 79
       - name: "mixed berries"
-        pct: 16
+        pct: 15
       - name: "orange juice"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 73
-    copper: 15
-    vitE: 14
-    manganese: 12
+    vitC: 112
+    copper: 25
+    folate: 23
+    vitB6: 13
+    vitE: 12
+    manganese: 11
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -114,7 +117,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -91,29 +91,29 @@ ingredients:
     group: Alternative serving
     item: fresh berries
     grams: 60
-    fdcId: 167755
+    fdcId: 82013997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 412
-    energyKj: 1726
+    energyKj: 1724
     protein_g: 5.1
     fat_g: 26.6
     satFat_g: 8.8
-    carbs_g: 43.4
-    fiber_g: 10.6
-    sugar_g: 26.6
-    sodium_mg: 30
-    availableCarb_g: 32.8
+    carbs_g: 43.5
+    fiber_g: 10.4
+    sugar_g: 27.1
+    sodium_mg: 31
+    availableCarb_g: 33.1
   glycemic:
-    gi: 51
+    gi: 52
     gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 5
@@ -121,14 +121,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 39.7
+    nrf: 23.3
+    nr: 42.1
     lim: 18.8
     penalties:
       satFat: 10.6
@@ -146,20 +146,20 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 88
-    manganese: 48
-    vitC: 28
-    pantothenicAcid: 28
+    manganese: 46
+    vitC: 38
+    pantothenicAcid: 27
     magnesium: 25
     iron: 24
     vitE: 18
     folate: 18
-    vitK: 17
     vitB6: 17
+    vitK: 16
     potassium: 16
     zinc: 15
-    niacin: 13
     phosphorus: 13
     riboflavin: 12
+    niacin: 12
     thiamin: 10
   processing:
     minimallyProcessedPct: 54.1
@@ -169,6 +169,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

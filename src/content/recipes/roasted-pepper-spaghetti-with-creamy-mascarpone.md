@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: red bell peppers
     grams: 450
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: baked
   - raw: 1 head garlic
@@ -52,8 +52,8 @@ ingredients:
     unit: g
     item: mascarpone
     grams: 60
-    fdcId: 83120490
-    matchConfidence: medium
+    fdcId: 82019584
+    matchConfidence: high
     cooking: boiled
   - raw: 1 bunch fresh thyme
     group: For the sauce
@@ -91,8 +91,8 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 25
-    fdcId: 174928
-    matchConfidence: medium
+    fdcId: 9000124
+    matchConfidence: high
     cooking: fried
   - raw: 30 g Parmesan
     group: For the crunchy crumbs
@@ -115,24 +115,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2587
-    protein_g: 23.5
-    fat_g: 21
-    satFat_g: 11.8
-    carbs_g: 92
-    fiber_g: 14.5
-    sugar_g: 13.9
-    sodium_mg: 1489
-    availableCarb_g: 77.6
+    energyKcal: 604
+    energyKj: 2528
+    protein_g: 24
+    fat_g: 19
+    satFat_g: 10.6
+    carbs_g: 92.6
+    fiber_g: 13
+    sugar_g: 14
+    sodium_mg: 1464
+    availableCarb_g: 77.4
   glycemic:
-    gi: 50
-    gl: 38
+    gi: 48
+    gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 75
   nutriScore:
     grade: C
     points: 4
@@ -140,60 +140,60 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 8
     band: high
-    nrf: 74.6
-    nr: 94.5
-    lim: 20
+    nrf: 81.8
+    nr: 101.3
+    lim: 19.6
     penalties:
-      satFat: 9.5
-      freeSugar: 0
+      satFat: 8.8
+      freeSugar: 0.2
       sodium: 10.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 46
+        pct: 47
       - name: "mascarpone"
-        pct: 21
-      - name: "Parmesan"
+        pct: 19
+      - name: "red bell peppers"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 289
-    manganese: 147
-    selenium: 132
-    vitB6: 65
-    copper: 61
-    vitA: 56
+    vitC: 318
+    manganese: 162
+    selenium: 133
+    vitB6: 68
+    copper: 68
+    vitA: 55
     niacin: 49
-    riboflavin: 42
-    thiamin: 41
-    folate: 39
-    phosphorus: 39
+    riboflavin: 47
+    phosphorus: 41
+    thiamin: 39
+    magnesium: 37
     zinc: 37
-    magnesium: 35
-    pantothenicAcid: 33
-    vitE: 31
-    iron: 31
+    folate: 35
+    vitE: 34
+    pantothenicAcid: 34
+    iron: 29
     calcium: 28
     potassium: 17
-    vitK: 13
-    vitB12: 13
+    vitK: 14
+    vitB12: 11
   processing:
-    minimallyProcessedPct: 61.4
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 63.2
+    ultraProcessedPct: 8
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

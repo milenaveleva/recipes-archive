@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 360
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: fried
   - raw: 160 g brown rice, dry
@@ -41,7 +41,7 @@ ingredients:
     quantity: 2
     item: eggs
     grams: 100
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: fried
   - raw: 1 carrot
@@ -128,79 +128,79 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 920
-    energyKj: 3847
-    protein_g: 49.5
-    fat_g: 46.9
-    satFat_g: 7.2
-    carbs_g: 82.9
-    fiber_g: 12.2
-    sugar_g: 7.9
-    sodium_mg: 699
-    availableCarb_g: 70.7
+    energyKcal: 807
+    energyKj: 3377
+    protein_g: 36.4
+    fat_g: 40.4
+    satFat_g: 6.5
+    carbs_g: 79.9
+    fiber_g: 9.9
+    sugar_g: 7
+    sodium_mg: 687
+    availableCarb_g: 70
   glycemic:
-    gi: 58
-    gl: 41
+    gi: 62
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 46.3
-    nr: 53.5
-    lim: 7.2
+    nrf: 39.4
+    nr: 47.2
+    lim: 7.7
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 32
+        pct: 36
       - name: "tofu"
-        pct: 28
+        pct: 19
       - name: "sunflower oil"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 220
-    copper: 142
-    selenium: 116
-    calcium: 105
-    thiamin: 70
-    phosphorus: 64
-    magnesium: 62
-    zinc: 59
-    vitK: 54
-    iron: 49
+    manganese: 181
+    copper: 110
+    selenium: 102
+    pantothenicAcid: 60
+    vitK: 59
+    phosphorus: 53
+    thiamin: 52
+    magnesium: 52
+    zinc: 51
+    calcium: 49
     vitE: 48
-    niacin: 48
-    riboflavin: 46
-    vitB6: 46
-    vitA: 37
-    pantothenicAcid: 34
-    choline: 34
-    folate: 32
-    vitC: 26
-    potassium: 23
-    vitB12: 18
+    vitB6: 48
+    niacin: 47
+    iron: 43
+    riboflavin: 41
+    choline: 41
+    vitA: 35
+    vitC: 25
+    folate: 23
+    potassium: 19
+    vitB12: 16
   processing:
-    minimallyProcessedPct: 70.8
+    minimallyProcessedPct: 80.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

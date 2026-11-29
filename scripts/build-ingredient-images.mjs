@@ -208,6 +208,7 @@ async function main() {
     if (existsSync(OUT_DIR + manifest[k].image)) unlinkSync(OUT_DIR + manifest[k].image);
     delete manifest[k];
   }
+  for (const e of entries) if (manifest[e.key]) manifest[e.key].item = e.item;
   const todo = entries.filter((e) => {
     const m = manifest[e.key];
     const o = overrides[e.key];

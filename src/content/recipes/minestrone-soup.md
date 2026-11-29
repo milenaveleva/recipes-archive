@@ -79,7 +79,7 @@ ingredients:
     quantity: 2
     item: potatoes
     grams: 300
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: boiled
   - raw: 1 can peeled chopped tomatoes
@@ -164,24 +164,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1918
-    protein_g: 19
+    energyKcal: 457
+    energyKj: 1912
+    protein_g: 18.9
     fat_g: 15.2
     satFat_g: 3.4
-    carbs_g: 67.2
-    fiber_g: 13
-    sugar_g: 13.8
+    carbs_g: 66.8
+    fiber_g: 13.6
+    sugar_g: 13.9
     sodium_mg: 1489
-    availableCarb_g: 54.2
+    availableCarb_g: 53.2
   glycemic:
     gi: 44
-    gl: 24
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: 0
@@ -194,15 +194,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.3
-    nr: 64.3
-    lim: 17.9
+    score: 7
+    band: high
+    nrf: 48.8
+    nr: 66.8
+    lim: 18
     penalties:
       satFat: 3.7
       freeSugar: 0.1
-      sodium: 14.1
+      sodium: 14.2
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -217,8 +217,8 @@ nutrition:
     vitK: 140
     manganese: 98
     copper: 71
-    vitB6: 41
-    vitC: 38
+    vitC: 46
+    vitB6: 39
     vitA: 37
     folate: 35
     thiamin: 32
@@ -231,8 +231,8 @@ nutrition:
     riboflavin: 24
     pantothenicAcid: 24
     calcium: 22
+    zinc: 22
     phosphorus: 21
-    zinc: 21
     choline: 12
   processing:
     minimallyProcessedPct: 83.2

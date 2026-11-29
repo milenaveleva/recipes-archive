@@ -43,8 +43,8 @@ ingredients:
     unit: g
     item: tomato paste
     grams: 70
-    fdcId: 170459
-    matchConfidence: medium
+    fdcId: 2685580
+    matchConfidence: high
     cooking: boiled
   - raw: 4 cloves fresh garlic
     group: Main ingredients
@@ -84,16 +84,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1937
+    energyKcal: 464
+    energyKj: 1942
     protein_g: 13.9
     fat_g: 16.4
     satFat_g: 2.3
-    carbs_g: 72.8
-    fiber_g: 10.1
-    sugar_g: 9.5
+    carbs_g: 73
+    fiber_g: 10.2
+    sugar_g: 9.4
     sodium_mg: 634
-    availableCarb_g: 62.6
+    availableCarb_g: 62.8
   glycemic:
     gi: 47
     gl: 30
@@ -116,13 +116,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 43.5
-    lim: 9.2
+    nrf: 34.2
+    nr: 43.4
+    lim: 9.1
     penalties:
       satFat: 2.5
-      freeSugar: 0.8
-      sodium: 6
+      freeSugar: 0.7
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -136,15 +136,15 @@ nutrition:
   micronutrients:
     selenium: 117
     manganese: 117
-    copper: 82
+    copper: 80
     niacin: 39
     vitE: 34
-    magnesium: 28
+    magnesium: 29
     iron: 26
     zinc: 26
-    vitC: 24
     vitB6: 24
     phosphorus: 24
+    vitC: 23
     pantothenicAcid: 22
     thiamin: 19
     riboflavin: 19
@@ -152,7 +152,7 @@ nutrition:
     vitK: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 88.7
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

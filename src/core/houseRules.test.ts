@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { readdirSync, readFileSync } from 'node:fs';
 import {
   checkHouseRules,
   normalizeRecipe,
@@ -9,6 +10,8 @@ import {
   findDuplicateRecipes,
   oliveOilAmount,
   HOUSE_FOODS,
+  SAME_FOOD_RECORDS,
+  VARIANT_RECORDS,
   type NormalizableLine,
   type NormalizableRecipe,
 } from './houseRules';
@@ -446,5 +449,21 @@ describe('kitchen kit is not an ingredient', () => {
   });
   it.each(['parchment-baked salmon', 'jarred roasted peppers', 'nori sheets', 'rice paper', 'string beans'])('keeps %s', (item) => {
     expect(isKitchenKit(item)).toBe(false);
+  });
+});
+
+describe('one record per food', () => {
+  it('never chains: a same-food target is not itself swapped', () => {
+    for (const to of Object.values(SAME_FOOD_RECORDS)) {
+      expect(SAME_FOOD_RECORDS[to], String(to)).toBeUndefined();
+      expect(VARIANT_RECORDS[to], String(to)).toBeUndefined();
+    }
+  });
+  it('no recipe line sits on a record that has a same-food twin', () => {
+    const used = new Set<number>();
+    for (const f of readdirSync('src/content/recipes').filter((x) => x.endsWith('.md'))) {
+      for (const m of readFileSync(`src/content/recipes/${f}`, 'utf8').matchAll(/fdcId: (\d+)/g)) used.add(Number(m[1]));
+    }
+    expect(Object.keys(SAME_FOOD_RECORDS).map(Number).filter((id) => used.has(id))).toEqual([]);
   });
 });

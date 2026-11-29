@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 200
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 1 lime
@@ -85,16 +85,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1019
-    protein_g: 16.6
-    fat_g: 17.2
+    energyKcal: 243
+    energyKj: 1015
+    protein_g: 17
+    fat_g: 17.1
     satFat_g: 3.4
-    carbs_g: 6.2
-    fiber_g: 1.4
-    sugar_g: 3
-    sodium_mg: 487
-    availableCarb_g: 4.9
+    carbs_g: 5.8
+    fiber_g: 1.7
+    sugar_g: 2.7
+    sodium_mg: 518
+    availableCarb_g: 4.1
   glycemic:
     gi: 10
     gl: 0
@@ -105,28 +105,28 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.5
-    nr: 51.3
-    lim: 15.8
+    nrf: 42.8
+    nr: 59.2
+    lim: 16.4
     penalties:
       satFat: 6.9
       freeSugar: 0.2
-      sodium: 8.7
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 42
       - name: "smoked salmon"
         pct: 24
       - name: "Greek yogurt"
@@ -135,23 +135,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 84
-    vitK: 70
     vitD: 45
-    selenium: 40
-    copper: 24
-    vitA: 23
+    selenium: 39
+    vitA: 30
+    copper: 26
     riboflavin: 19
-    vitC: 17
-    vitE: 17
-    niacin: 17
-    phosphorus: 15
-    pantothenicAcid: 14
-    vitB6: 13
-    manganese: 12
-    choline: 11
-    folate: 10
+    vitE: 18
+    vitK: 18
+    niacin: 16
+    phosphorus: 16
+    manganese: 16
+    pantothenicAcid: 15
+    magnesium: 15
+    vitC: 13
+    vitB6: 12
+    folate: 11
+    choline: 10
   processing:
-    minimallyProcessedPct: 66.1
+    minimallyProcessedPct: 66
     ultraProcessedPct: 9.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -159,6 +160,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
+    - FSANZ Australian Food Composition Database Release 3
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

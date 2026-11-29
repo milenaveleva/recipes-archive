@@ -45,11 +45,11 @@ ingredients:
   - raw: 950 ml vegetable broth, low-sodium
     quantity: 950
     unit: ml
-    item: vegetable broth
+    item: low-sodium vegetable broth
     note: low-sodium
     grams: 950
     milliliters: 950
-    fdcId: 82025948
+    fdcId: 9000130
     matchConfidence: medium
     cooking: boiled
   - raw: 1½ tbsp low-sodium soy sauce
@@ -99,18 +99,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 191
-    energyKj: 798
-    protein_g: 17
-    fat_g: 7
-    satFat_g: 1.7
-    carbs_g: 20.4
+    energyKcal: 184
+    energyKj: 770
+    protein_g: 15.4
+    fat_g: 6.2
+    satFat_g: 1
+    carbs_g: 21.3
     fiber_g: 5.4
-    sugar_g: 5.9
-    sodium_mg: 1636
-    availableCarb_g: 15
+    sugar_g: 8.9
+    sodium_mg: 752
+    availableCarb_g: 15.8
   glycemic:
-    gi: 27
+    gi: 26
     gl: 4
     giBand: low
     glBand: low
@@ -119,55 +119,55 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.6
-    nr: 82.4
-    lim: 41.8
+    score: 7
+    band: high
+    nrf: 58.6
+    nr: 81.4
+    lim: 22.7
     penalties:
-      satFat: 4.5
-      freeSugar: 0
-      sodium: 37.3
+      satFat: 2.8
+      freeSugar: 2.1
+      sodium: 17.8
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 44
+        pct: 45
       - name: "shiitake mushrooms"
-        pct: 20
-      - name: "vegetable broth"
-        pct: 13
+        pct: 21
+      - name: "low-sodium vegetable broth"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 56
-    thiamin: 53
+    manganese: 54
     vitK: 48
     copper: 48
     pantothenicAcid: 43
     selenium: 37
     vitB6: 36
-    niacin: 32
-    riboflavin: 31
-    calcium: 28
+    niacin: 29
+    riboflavin: 28
+    calcium: 27
     zinc: 23
     phosphorus: 22
-    iron: 21
-    magnesium: 21
-    folate: 17
+    magnesium: 20
+    iron: 18
+    folate: 16
     potassium: 16
     vitC: 15
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 48.6
+    minimallyProcessedPct: 36.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -175,7 +175,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - MEXT Standard Tables of Food Composition in Japan 2020
-    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

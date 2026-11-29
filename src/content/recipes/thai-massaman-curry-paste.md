@@ -101,8 +101,8 @@ ingredients:
     item: whole cloves
     grams: 0.5
     milliliters: 1.23223
-    fdcId: 82011052
-    matchConfidence: medium
+    fdcId: 171321
+    matchConfidence: high
     cooking: raw
   - raw: ½ cinnamon stick
     quantity: 0.5
@@ -131,7 +131,7 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 115
+    energyKcal: 114
     energyKj: 479
     protein_g: 3.9
     fat_g: 1.3
@@ -163,8 +163,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 88.2
-    nr: 107.1
+    nrf: 88.3
+    nr: 107.3
     lim: 18.9
     penalties:
       satFat: 0.9

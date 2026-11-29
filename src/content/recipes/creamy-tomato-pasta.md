@@ -73,8 +73,8 @@ ingredients:
     unit: g
     item: tomato paste
     grams: 100
-    fdcId: 170459
-    matchConfidence: medium
+    fdcId: 2685580
+    matchConfidence: high
     cooking: fried
   - raw: 1 large onion
     group: Main ingredients
@@ -146,16 +146,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 693
-    energyKj: 2900
+    energyKcal: 695
+    energyKj: 2909
     protein_g: 25.2
-    fat_g: 36.1
+    fat_g: 36.2
     satFat_g: 7.8
-    carbs_g: 73.5
-    fiber_g: 10
-    sugar_g: 9.6
-    sodium_mg: 408
-    availableCarb_g: 63.5
+    carbs_g: 74
+    fiber_g: 10.2
+    sugar_g: 9.5
+    sodium_mg: 409
+    availableCarb_g: 63.8
   glycemic:
     gi: 48
     gl: 31
@@ -178,8 +178,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 38.8
+    nrf: 30.2
+    nr: 38.7
     lim: 8.5
     penalties:
       satFat: 5.6
@@ -197,13 +197,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 128
-    manganese: 120
-    copper: 67
+    manganese: 121
+    copper: 65
     vitE: 55
     phosphorus: 41
     niacin: 36
     zinc: 34
-    magnesium: 32
+    magnesium: 33
     calcium: 29
     vitB6: 25
     vitK: 24
@@ -214,11 +214,11 @@ nutrition:
     vitA: 17
     folate: 16
     potassium: 14
-    vitC: 13
     vitB12: 13
+    vitC: 12
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 14.8
+    minimallyProcessedPct: 66
+    ultraProcessedPct: 14.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

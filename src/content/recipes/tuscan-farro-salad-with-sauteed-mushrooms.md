@@ -24,7 +24,7 @@ ingredients:
     item: farro (spelt grains)
     note: dry
     grams: 160
-    fdcId: 169745
+    fdcId: 2710828
     matchConfidence: high
     cooking: boiled
   - raw: 350 g cremini (brown button) mushrooms
@@ -143,27 +143,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 868
-    energyKj: 3631
-    protein_g: 30.4
-    fat_g: 53.5
-    satFat_g: 10.3
-    carbs_g: 77.3
-    fiber_g: 12.6
-    sugar_g: 14.6
-    sodium_mg: 1642
-    availableCarb_g: 64.7
+    energyKcal: 873
+    energyKj: 3651
+    protein_g: 28.8
+    fat_g: 54
+    satFat_g: 10.4
+    carbs_g: 78.8
+    fiber_g: 9.9
+    sugar_g: 14.7
+    sodium_mg: 1637
+    availableCarb_g: 68.9
   glycemic:
-    gi: 54
-    gl: 35
-    giBand: low
+    gi: 57
+    gl: 39
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 75
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -173,10 +173,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 3
-    band: low
-    nrf: 21.2
-    nr: 35.4
+    score: 2
+    band: poor
+    nrf: 18.8
+    nr: 32.9
     lim: 14.1
     penalties:
       satFat: 5.9
@@ -184,37 +184,37 @@ nutrition:
       sodium: 8.2
     coverage: 1
     energySources:
+      - name: "farro (spelt grains)"
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 32
-      - name: "farro (spelt grains)"
-        pct: 31
       - name: "walnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 184
-    manganese: 156
+    copper: 181
+    manganese: 143
     selenium: 114
     riboflavin: 81
-    niacin: 75
     pantothenicAcid: 70
-    phosphorus: 64
-    zinc: 57
-    vitB6: 53
+    niacin: 69
+    phosphorus: 62
+    zinc: 62
+    vitB6: 54
     vitK: 46
-    magnesium: 46
-    thiamin: 40
-    vitE: 37
+    magnesium: 43
+    thiamin: 41
+    vitE: 38
     calcium: 35
-    iron: 34
     potassium: 31
+    iron: 29
     folate: 28
     vitB12: 22
     vitA: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 88
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

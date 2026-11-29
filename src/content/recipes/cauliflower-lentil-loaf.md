@@ -114,7 +114,7 @@ ingredients:
   - raw: 80 ml ketchup, unsweetened
     quantity: 80
     unit: ml
-    item: ketchup
+    item: unsweetened ketchup
     note: unsweetened
     grams: 81.2
     milliliters: 80

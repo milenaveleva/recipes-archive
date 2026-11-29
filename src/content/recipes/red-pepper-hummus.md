@@ -20,7 +20,7 @@ ingredients:
     unit: medium
     item: red peppers
     grams: 240
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: grilled
   - raw: 143 g chickpeas, dry
@@ -72,7 +72,7 @@ ingredients:
     item: sea salt, to taste
     note: optional
     grams: 1
-    fdcId: 82011083
+    fdcId: 173468
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp water
@@ -100,24 +100,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1318
-    protein_g: 16.3
-    fat_g: 5
+    energyKcal: 316
+    energyKj: 1323
+    protein_g: 16.2
+    fat_g: 4.7
     satFat_g: 0.5
-    carbs_g: 55.5
-    fiber_g: 11.7
+    carbs_g: 56.2
+    fiber_g: 10.5
     sugar_g: 13.4
-    sodium_mg: 184
-    availableCarb_g: 43.8
+    sodium_mg: 212
+    availableCarb_g: 44.5
   glycemic:
     gi: 35
-    gl: 15
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -6
@@ -132,40 +132,40 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 100.1
-    nr: 103.9
-    lim: 3.8
+    nrf: 102.5
+    nr: 106.7
+    lim: 4.1
     penalties:
       satFat: 0.8
       freeSugar: 0.4
-      sodium: 2.5
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 86
+        pct: 85
       - name: "red peppers"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 159
-    manganese: 138
+    vitC: 175
+    manganese: 140
     folate: 58
-    copper: 40
-    vitB6: 38
-    thiamin: 23
+    copper: 42
+    vitB6: 39
+    thiamin: 24
     vitA: 22
+    riboflavin: 22
     pantothenicAcid: 21
-    iron: 20
-    zinc: 19
+    iron: 19
     vitE: 18
-    riboflavin: 17
+    zinc: 18
     phosphorus: 16
     choline: 15
     magnesium: 15
     vitK: 14
     potassium: 14
-    niacin: 12
+    niacin: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -174,7 +174,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -19,8 +19,8 @@ ingredients:
     unit: g
     item: mixed berries
     grams: 70
-    fdcId: 86001831
-    matchConfidence: medium
+    fdcId: 82013997
+    matchConfidence: high
     cooking: raw
   - raw: 3 cherries
     quantity: 3
@@ -156,16 +156,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 857
-    energyKj: 3587
-    protein_g: 54.8
-    fat_g: 55.2
+    energyKcal: 855
+    energyKj: 3577
+    protein_g: 55
+    fat_g: 54.9
     satFat_g: 9.4
-    carbs_g: 44.8
-    fiber_g: 16.7
-    sugar_g: 20.6
-    sodium_mg: 422
-    availableCarb_g: 28.1
+    carbs_g: 45.4
+    fiber_g: 18
+    sugar_g: 20.4
+    sodium_mg: 424
+    availableCarb_g: 27.3
   glycemic:
     gi: 31
     gl: 8
@@ -173,7 +173,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -2
@@ -185,15 +185,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.1
-    nr: 46.1
-    lim: 10
+    nrf: 40.6
+    nr: 50.6
+    lim: 10.1
     penalties:
       satFat: 5.5
       freeSugar: 2.4
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "macadamia nuts"
@@ -205,33 +205,33 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 137
-    copper: 89
-    iron: 69
-    magnesium: 48
+    manganese: 125
+    copper: 92
+    iron: 72
+    vitC: 71
+    magnesium: 49
     thiamin: 44
     selenium: 42
-    vitC: 41
     phosphorus: 37
-    calcium: 28
-    vitE: 24
+    calcium: 29
+    vitE: 22
     niacin: 22
-    zinc: 21
+    zinc: 22
+    folate: 16
     potassium: 16
-    vitK: 15
+    riboflavin: 15
     pantothenicAcid: 15
-    folate: 15
-    vitB6: 13
-    riboflavin: 11
+    vitB6: 15
+    vitK: 14
   processing:
-    minimallyProcessedPct: 65.8
-    ultraProcessedPct: 34.2
+    minimallyProcessedPct: 65.7
+    ultraProcessedPct: 34.3
     band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - ANSES Ciqual French food composition table 2020
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

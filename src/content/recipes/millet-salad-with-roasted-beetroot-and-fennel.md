@@ -46,7 +46,7 @@ ingredients:
     quantity: 1
     item: orange
     grams: 130
-    fdcId: 169919
+    fdcId: 169097
     matchConfidence: high
     cooking: raw
   - raw: 3 radishes
@@ -91,16 +91,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2126
-    protein_g: 15.7
+    energyKcal: 503
+    energyKj: 2104
+    protein_g: 15.6
     fat_g: 11.6
     satFat_g: 1.7
-    carbs_g: 87.7
-    fiber_g: 16.1
-    sugar_g: 11.6
+    carbs_g: 86.5
+    fiber_g: 15.5
+    sugar_g: 10.6
     sodium_mg: 1040
-    availableCarb_g: 71.5
+    availableCarb_g: 71
   glycemic:
     gi: 69
     gl: 49
@@ -116,19 +116,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 33
-    nr: 43.6
-    lim: 10.6
+    score: 4
+    band: low
+    nrf: 30.9
+    nr: 41.6
+    lim: 10.7
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 8.9
+      sodium: 9
     coverage: 1
     energySources:
       - name: "millet"
@@ -141,21 +141,21 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 108
-    copper: 92
+    copper: 91
     folate: 47
-    vitC: 38
     vitK: 36
     thiamin: 34
-    niacin: 33
-    magnesium: 33
+    vitC: 32
+    niacin: 32
     vitB6: 32
-    pantothenicAcid: 30
-    phosphorus: 27
+    magnesium: 32
+    pantothenicAcid: 29
     riboflavin: 26
-    iron: 23
+    phosphorus: 26
+    iron: 22
     zinc: 22
     potassium: 18
-    vitE: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -265,7 +265,7 @@ ingredients:
     item: cucumber
     note: diced
     grams: 75
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: ¼ red onion, diced
@@ -299,16 +299,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 698
-    energyKj: 2921
+    energyKcal: 699
+    energyKj: 2925
     protein_g: 22.9
     fat_g: 35
     satFat_g: 5.4
-    carbs_g: 84.2
+    carbs_g: 84.4
     fiber_g: 13.5
     sugar_g: 24
     sodium_mg: 785
-    availableCarb_g: 70.6
+    availableCarb_g: 70.9
   glycemic:
     gi: 47
     gl: 33
@@ -332,8 +332,8 @@ nutrition:
     score: 3
     band: low
     nrf: 25.3
-    nr: 38.5
-    lim: 13.2
+    nr: 38.4
+    lim: 13.1
     penalties:
       satFat: 3.9
       freeSugar: 4.4
@@ -343,7 +343,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 30
       - name: "whole-wheat pitas"
-        pct: 23
+        pct: 22
       - name: "chickpeas, dry"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -351,7 +351,7 @@ nutrition:
   micronutrients:
     manganese: 115
     copper: 101
-    vitK: 68
+    vitK: 70
     niacin: 64
     selenium: 63
     riboflavin: 61
@@ -360,8 +360,8 @@ nutrition:
     folate: 41
     phosphorus: 41
     vitE: 37
-    iron: 36
-    vitB6: 35
+    iron: 37
+    vitB6: 34
     zinc: 34
     magnesium: 29
     vitC: 27

@@ -143,7 +143,7 @@ ingredients:
     item: black lentils
     note: dry
     grams: 80
-    fdcId: 2644283
+    fdcId: 172420
     matchConfidence: high
     cooking: boiled
   - raw: 4 tbsp parsley, fresh, chopped
@@ -169,19 +169,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2005
-    protein_g: 24.3
-    fat_g: 15.1
+    energyKcal: 480
+    energyKj: 2007
+    protein_g: 24.7
+    fat_g: 14.8
     satFat_g: 2.3
-    carbs_g: 70
+    carbs_g: 70.5
     fiber_g: 19.1
     sugar_g: 16
-    sodium_mg: 434
-    availableCarb_g: 50.9
+    sodium_mg: 436
+    availableCarb_g: 51.4
   glycemic:
-    gi: 27
-    gl: 13
+    gi: 33
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -201,11 +201,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.5
-    nr: 89.2
+    nrf: 80.9
+    nr: 87.7
     lim: 6.7
     penalties:
-      satFat: 2.4
+      satFat: 2.3
       freeSugar: 0.4
       sodium: 3.9
     coverage: 1
@@ -221,22 +221,22 @@ nutrition:
   micronutrients:
     vitC: 159
     vitK: 152
-    manganese: 106
-    copper: 91
+    manganese: 103
+    copper: 89
     folate: 74
     vitB6: 60
     pantothenicAcid: 57
     thiamin: 46
-    potassium: 41
-    iron: 36
-    phosphorus: 36
-    magnesium: 35
+    potassium: 39
+    iron: 35
+    phosphorus: 34
     choline: 31
-    zinc: 31
+    magnesium: 30
     riboflavin: 29
+    zinc: 29
     niacin: 25
     vitE: 20
-    calcium: 16
+    calcium: 15
     selenium: 12
   processing:
     minimallyProcessedPct: 88.6

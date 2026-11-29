@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: pine nuts
     grams: 30
-    fdcId: 2346392
+    fdcId: 170591
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chilli flakes
@@ -131,19 +131,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2324
-    protein_g: 22.1
-    fat_g: 20.3
+    energyKcal: 558
+    energyKj: 2334
+    protein_g: 22
+    fat_g: 20.8
     satFat_g: 4.1
-    carbs_g: 78.7
+    carbs_g: 78.2
     fiber_g: 11.9
     sugar_g: 6.9
     sodium_mg: 315
-    availableCarb_g: 66.7
+    availableCarb_g: 66.3
   glycemic:
     gi: 49
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -163,9 +163,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
-    nr: 46.7
-    lim: 6.5
+    nrf: 40.2
+    nr: 46.6
+    lim: 6.4
     penalties:
       satFat: 3.7
       freeSugar: 0.3
@@ -173,25 +173,25 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 14
       - name: "pine nuts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 167
+    manganese: 162
     selenium: 129
-    copper: 63
+    copper: 64
     vitC: 60
-    vitK: 56
+    vitK: 59
     niacin: 40
     phosphorus: 37
     zinc: 36
     magnesium: 35
-    thiamin: 34
-    vitB6: 31
+    thiamin: 32
+    vitB6: 30
     pantothenicAcid: 29
     folate: 27
     riboflavin: 24
@@ -201,7 +201,7 @@ nutrition:
     choline: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 82.5
+    minimallyProcessedPct: 82.6
     ultraProcessedPct: 8.7
     band: minimally-processed
     method: NOVA (energy-weighted)

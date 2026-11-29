@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: bean-based meat substitute
     grams: 400
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -156,7 +156,7 @@ ingredients:
     item: tomato paste
     grams: 5.3
     milliliters: 4.92892
-    fdcId: 170459
+    fdcId: 2685580
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tbsp sweet paprika
@@ -274,27 +274,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2374
-    protein_g: 30.7
-    fat_g: 27.4
-    satFat_g: 4.5
-    carbs_g: 58.3
-    fiber_g: 17.5
-    sugar_g: 11
-    sodium_mg: 2986
-    availableCarb_g: 40.7
+    energyKcal: 507
+    energyKj: 2119
+    protein_g: 23.4
+    fat_g: 24
+    satFat_g: 4.2
+    carbs_g: 56.7
+    fiber_g: 16.2
+    sugar_g: 10.4
+    sodium_mg: 2976
+    availableCarb_g: 40.4
   glycemic:
-    gi: 51
-    gl: 21
+    gi: 54
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 66
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -306,47 +306,47 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.5
-    nr: 73.4
-    lim: 26.9
+    nrf: 40.3
+    nr: 70
+    lim: 29.7
     penalties:
-      satFat: 4
+      satFat: 4.2
       freeSugar: 0
-      sodium: 22.9
+      sodium: 25.5
     coverage: 1
     energySources:
-      - name: "bean-based meat substitute"
-        pct: 25
       - name: "oil"
-        pct: 21
+        pct: 24
+      - name: "bean-based meat substitute"
+        pct: 16
       - name: "brown rice"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 115
-    manganese: 115
-    selenium: 81
-    calcium: 66
-    vitK: 61
+    copper: 95
+    manganese: 93
+    selenium: 73
+    vitK: 64
     vitC: 60
-    vitB6: 57
-    iron: 56
-    thiamin: 44
-    riboflavin: 43
-    folate: 42
-    magnesium: 40
-    phosphorus: 39
-    zinc: 35
-    niacin: 30
-    pantothenicAcid: 27
-    potassium: 27
+    vitB6: 56
+    iron: 52
+    pantothenicAcid: 42
+    riboflavin: 39
+    folate: 37
+    thiamin: 35
+    calcium: 35
+    magnesium: 34
+    phosphorus: 33
+    zinc: 31
+    niacin: 29
+    choline: 27
     vitE: 25
-    choline: 21
+    potassium: 25
     vitA: 19
   processing:
-    minimallyProcessedPct: 49.8
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 55.8
+    ultraProcessedPct: 1.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

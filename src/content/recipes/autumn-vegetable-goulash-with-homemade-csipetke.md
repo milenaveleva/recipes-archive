@@ -116,7 +116,7 @@ ingredients:
     quantity: 1
     item: egg
     grams: 50
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: boiled
   - raw: 10 g fresh parsley leaves
@@ -132,14 +132,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 399
-    energyKj: 1670
+    energyKj: 1667
     protein_g: 10.6
-    fat_g: 13.2
+    fat_g: 13.1
     satFat_g: 1.8
-    carbs_g: 63.2
+    carbs_g: 63.1
     fiber_g: 12.2
-    sugar_g: 10.2
-    sodium_mg: 710
+    sugar_g: 10.3
+    sodium_mg: 712
     availableCarb_g: 50.9
   glycemic:
     gi: 53
@@ -164,12 +164,12 @@ nutrition:
     score: 7
     band: high
     nrf: 65.4
-    nr: 75.3
-    lim: 9.9
+    nr: 75.4
+    lim: 10
     penalties:
       satFat: 2.2
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -181,12 +181,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 76
+    vitA: 75
     vitK: 70
     manganese: 69
     vitE: 46
-    copper: 44
-    vitB6: 43
+    copper: 45
+    vitB6: 44
     vitC: 36
     thiamin: 26
     niacin: 25
@@ -199,7 +199,7 @@ nutrition:
     pantothenicAcid: 20
     zinc: 19
     folate: 18
-    choline: 13
+    choline: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

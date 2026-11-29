@@ -117,7 +117,7 @@ ingredients:
     unit: g
     item: pine nuts
     grams: 60
-    fdcId: 2346392
+    fdcId: 170591
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -142,16 +142,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2763
-    protein_g: 26.8
-    fat_g: 26.2
+    energyKcal: 665
+    energyKj: 2782
+    protein_g: 26.5
+    fat_g: 27.3
     satFat_g: 3.2
-    carbs_g: 90.4
+    carbs_g: 89.6
     fiber_g: 17.1
     sugar_g: 6.8
-    sodium_mg: 233
-    availableCarb_g: 73.3
+    sodium_mg: 234
+    availableCarb_g: 72.5
   glycemic:
     gi: 44
     gl: 32
@@ -159,7 +159,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -2
@@ -174,8 +174,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    nr: 52.2
+    nrf: 48
+    nr: 52
     lim: 4
     penalties:
       satFat: 2.4
@@ -184,7 +184,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (e.g. shells or fusilli)"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 18
       - name: "pine nuts"
@@ -192,21 +192,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 202
-    thiamin: 158
+    manganese: 193
+    thiamin: 155
     selenium: 123
-    copper: 87
-    vitK: 86
+    vitK: 92
+    copper: 90
     vitC: 84
     folate: 54
     niacin: 51
-    zinc: 49
-    phosphorus: 46
-    magnesium: 45
+    zinc: 50
+    magnesium: 47
+    phosphorus: 47
     pantothenicAcid: 37
-    vitB6: 35
     riboflavin: 34
     iron: 34
+    vitB6: 33
     vitE: 30
     potassium: 22
     calcium: 11

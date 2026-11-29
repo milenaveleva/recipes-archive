@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: cremini mushrooms
     grams: 250
-    fdcId: 169251
+    fdcId: 168434
     matchConfidence: high
     cooking: boiled
   - raw: 320 g pearl barley, dry
@@ -125,14 +125,14 @@ nutrition:
   perServing:
     energyKcal: 449
     energyKj: 1878
-    protein_g: 15.6
-    fat_g: 9
+    protein_g: 15.2
+    fat_g: 8.9
     satFat_g: 1.1
-    carbs_g: 82.5
-    fiber_g: 21.5
-    sugar_g: 9.1
+    carbs_g: 83.2
+    fiber_g: 21.2
+    sugar_g: 8.9
     sodium_mg: 935
-    availableCarb_g: 61.1
+    availableCarb_g: 62
   glycemic:
     gi: 28
     gl: 17
@@ -140,7 +140,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -2
@@ -155,8 +155,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.6
-    nr: 75
+    nrf: 64.5
+    nr: 74.8
     lim: 10.3
     penalties:
       satFat: 1.2
@@ -173,23 +173,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 115
+    vitC: 114
     vitK: 107
-    copper: 93
-    selenium: 68
-    manganese: 67
-    niacin: 42
+    copper: 104
+    selenium: 85
+    manganese: 69
+    niacin: 43
     vitB6: 36
-    riboflavin: 30
+    riboflavin: 34
     magnesium: 28
-    phosphorus: 27
+    phosphorus: 28
     vitE: 26
-    potassium: 25
-    thiamin: 24
+    potassium: 26
+    thiamin: 25
+    zinc: 25
     pantothenicAcid: 23
     iron: 21
-    zinc: 21
-    folate: 16
+    folate: 17
     choline: 13
   processing:
     minimallyProcessedPct: 95.2

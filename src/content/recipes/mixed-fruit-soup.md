@@ -40,7 +40,7 @@ ingredients:
     quantity: 1
     item: orange
     grams: 130
-    fdcId: 169919
+    fdcId: 169097
     matchConfidence: high
     cooking: boiled
   - raw: juice of 1 lemon
@@ -86,7 +86,7 @@ ingredients:
     unit: g
     item: mixed berries
     grams: 750
-    fdcId: 86001831
+    fdcId: 82013997
     matchConfidence: high
     cooking: boiled
   - raw: 2 apples
@@ -122,72 +122,74 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1060
-    protein_g: 3.7
-    fat_g: 7.4
+    energyKcal: 244
+    energyKj: 1023
+    protein_g: 3.9
+    fat_g: 6.8
     satFat_g: 0.8
-    carbs_g: 48.5
-    fiber_g: 9.2
-    sugar_g: 35.2
-    sodium_mg: 45
-    availableCarb_g: 39.3
+    carbs_g: 48.8
+    fiber_g: 11.5
+    sugar_g: 34.1
+    sodium_mg: 49
+    availableCarb_g: 37.2
   glycemic:
-    gi: 52
+    gi: 53
     gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 52
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 66.7
-    nr: 76.2
-    lim: 9.4
+    score: 9
+    band: excellent
+    nrf: 90.1
+    nr: 99.9
+    lim: 9.8
     penalties:
       satFat: 1.6
-      freeSugar: 7
-      sodium: 0.8
+      freeSugar: 7.3
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "mixed berries"
-        pct: 31
+        pct: 30
       - name: "plant-based whipping cream"
-        pct: 24
+        pct: 25
       - name: "apples"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 86
-    manganese: 71
-    vitE: 27
-    copper: 22
-    potassium: 11
-    pantothenicAcid: 10
-    magnesium: 10
+    vitC: 126
+    manganese: 46
+    copper: 27
+    vitE: 23
+    riboflavin: 13
+    iron: 12
+    potassium: 12
+    folate: 11
+    magnesium: 11
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 75.7
-    ultraProcessedPct: 24.3
+    minimallyProcessedPct: 74.8
+    ultraProcessedPct: 25.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

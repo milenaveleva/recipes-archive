@@ -84,7 +84,7 @@ ingredients:
     note: toasted
     grams: 4
     milliliters: 7.3934
-    fdcId: 170152
+    fdcId: 170150
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp smoked paprika
@@ -126,15 +126,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 502
-    energyKj: 2100
+    energyKj: 2101
     protein_g: 11.3
     fat_g: 27.7
     satFat_g: 4.1
-    carbs_g: 60.6
-    fiber_g: 19.5
+    carbs_g: 60.5
+    fiber_g: 19.3
     sugar_g: 19.4
-    sodium_mg: 326
-    availableCarb_g: 41.1
+    sodium_mg: 325
+    availableCarb_g: 41.2
   glycemic:
     gi: 56
     gl: 22
@@ -157,8 +157,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.7
-    nr: 92.4
+    nrf: 85.4
+    nr: 93
     lim: 7.7
     penalties:
       satFat: 4.1
@@ -176,23 +176,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 144
-    copper: 101
-    manganese: 63
+    copper: 113
+    manganese: 65
     vitC: 60
     vitK: 57
     vitE: 56
     pantothenicAcid: 55
     niacin: 49
     potassium: 45
-    vitB6: 43
+    vitB6: 44
     riboflavin: 41
     folate: 38
     magnesium: 31
-    phosphorus: 27
-    zinc: 27
-    thiamin: 26
-    iron: 24
-    calcium: 13
+    phosphorus: 26
+    zinc: 26
+    thiamin: 25
+    iron: 25
+    calcium: 15
     selenium: 13
     choline: 10
   processing:

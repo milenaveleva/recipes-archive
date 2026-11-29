@@ -142,7 +142,7 @@ ingredients:
     item: pumpkin seeds
     note: roasted
     grams: 20
-    fdcId: 170557
+    fdcId: 170556
     matchConfidence: high
     cooking: raw
   - raw: 4 tsp reduced-fat coconut milk
@@ -158,15 +158,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 301
-    energyKj: 1261
+    energyKj: 1258
     protein_g: 9.9
     fat_g: 20.8
     satFat_g: 8.5
-    carbs_g: 24.7
+    carbs_g: 24.5
     fiber_g: 8.4
     sugar_g: 8.4
-    sodium_mg: 82
-    availableCarb_g: 16.3
+    sodium_mg: 81
+    availableCarb_g: 16.1
   glycemic:
     gi: 36
     gl: 6
@@ -182,18 +182,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 7
     band: high
-    nrf: 60.9
-    nr: 76.1
-    lim: 15.2
+    nrf: 61.4
+    nr: 76.7
+    lim: 15.3
     penalties:
-      satFat: 14
+      satFat: 14.1
       freeSugar: 0
       sodium: 1.2
     coverage: 1
@@ -209,7 +209,7 @@ nutrition:
   micronutrients:
     vitC: 101
     manganese: 72
-    thiamin: 59
+    thiamin: 60
     vitB6: 39
     copper: 36
     folate: 34
@@ -224,7 +224,7 @@ nutrition:
     zinc: 17
     riboflavin: 16
   processing:
-    minimallyProcessedPct: 78.8
+    minimallyProcessedPct: 78.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

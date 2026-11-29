@@ -32,7 +32,7 @@ ingredients:
     quantity: 2
     item: red bell peppers
     grams: 300
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: baked
   - raw: 1 head garlic
@@ -49,7 +49,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 170000
+    fdcId: 790577
     matchConfidence: high
     cooking: baked
   - raw: 10 g fresh basil
@@ -106,8 +106,8 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 30
-    fdcId: 171247
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: raw
   - raw: ¾ tsp salt
     group: Pantry staples
@@ -131,24 +131,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 484
-    energyKj: 2024
-    protein_g: 19.6
-    fat_g: 12.2
+    energyKcal: 483
+    energyKj: 2023
+    protein_g: 20
+    fat_g: 11.9
     satFat_g: 4.1
-    carbs_g: 82
-    fiber_g: 12
-    sugar_g: 13.2
-    sodium_mg: 675
-    availableCarb_g: 70
+    carbs_g: 81.8
+    fiber_g: 11.4
+    sugar_g: 13.6
+    sodium_mg: 625
+    availableCarb_g: 69.6
   glycemic:
-    gi: 47
+    gi: 48
     gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: 0
@@ -163,13 +163,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.6
-    nr: 67.9
-    lim: 10.3
+    nrf: 60.2
+    nr: 70.1
+    lim: 9.9
     penalties:
       satFat: 4.3
       freeSugar: 0
-      sodium: 6.1
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -181,28 +181,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 132
-    selenium: 125
-    vitC: 112
-    copper: 69
+    manganese: 133
+    selenium: 123
+    vitC: 122
+    copper: 71
     niacin: 41
     vitB6: 38
+    phosphorus: 35
     magnesium: 34
-    phosphorus: 34
-    zinc: 33
+    riboflavin: 33
     thiamin: 31
-    riboflavin: 31
+    zinc: 31
     pantothenicAcid: 29
-    folate: 24
     vitA: 23
+    folate: 23
     iron: 23
     vitK: 21
     potassium: 21
     vitE: 19
-    calcium: 16
-    vitB12: 15
+    calcium: 17
+    vitB12: 14
   processing:
-    minimallyProcessedPct: 84.2
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

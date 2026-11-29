@@ -56,8 +56,8 @@ ingredients:
     item: almond butter
     grams: 16
     milliliters: 14.7868
-    fdcId: 2262074
-    matchConfidence: medium
+    fdcId: 168588
+    matchConfidence: high
     cooking: raw
   - raw: ¼ tsp ground cinnamon
     quantity: 0.25
@@ -89,24 +89,24 @@ ingredients:
     fdcId: 9000140
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1366
+    energyKcal: 328
+    energyKj: 1374
     protein_g: 8.8
-    fat_g: 12
+    fat_g: 12.4
     satFat_g: 1.1
-    carbs_g: 53.5
-    fiber_g: 9.9
+    carbs_g: 53.1
+    fiber_g: 10
     sugar_g: 28.7
-    sodium_mg: 241
-    availableCarb_g: 43.6
+    sodium_mg: 242
+    availableCarb_g: 43.1
   glycemic:
-    gi: 49
+    gi: 48
     gl: 21
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 5
@@ -114,18 +114,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 69.8
-    nr: 78.4
-    lim: 8.7
+    nrf: 72.2
+    nr: 80.9
+    lim: 8.6
     penalties:
-      satFat: 1.7
-      freeSugar: 3.8
+      satFat: 1.6
+      freeSugar: 3.7
       sodium: 3.2
     coverage: 1
     energySources:
@@ -141,25 +141,25 @@ nutrition:
     vitK: 258
     manganese: 77
     copper: 49
+    vitE: 48
     vitC: 42
-    vitE: 40
     folate: 39
     vitB6: 37
-    magnesium: 35
+    magnesium: 36
     vitA: 32
     riboflavin: 32
     potassium: 22
     iron: 21
-    niacin: 16
+    niacin: 15
     phosphorus: 14
     pantothenicAcid: 13
-    thiamin: 12
+    calcium: 12
     zinc: 12
-    calcium: 11
+    thiamin: 11
   processing:
-    minimallyProcessedPct: 58.2
-    ultraProcessedPct: 12.2
-    band: moderately-processed
+    minimallyProcessedPct: 87.9
+    ultraProcessedPct: 12.1
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:

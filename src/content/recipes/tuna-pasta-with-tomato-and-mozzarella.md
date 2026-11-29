@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: red onion
     grams: 80
-    fdcId: 170000
+    fdcId: 790577
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -136,18 +136,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2041
+    energyKcal: 489
+    energyKj: 2044
     protein_g: 32.9
     fat_g: 11.9
     satFat_g: 4.4
-    carbs_g: 68.3
-    fiber_g: 9.4
-    sugar_g: 6.8
-    sodium_mg: 550
+    carbs_g: 68.4
+    fiber_g: 9.5
+    sugar_g: 7.1
+    sodium_mg: 549
     availableCarb_g: 59
   glycemic:
-    gi: 45
+    gi: 46
     gl: 27
     giBand: low
     glBand: medium
@@ -168,8 +168,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 46.7
+    nrf: 37.4
+    nr: 46.8
     lim: 9.4
     penalties:
       satFat: 4.5
@@ -187,24 +187,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 203
-    manganese: 115
+    manganese: 114
     vitB12: 77
     niacin: 74
     copper: 61
     phosphorus: 41
     zinc: 36
-    vitB6: 34
+    vitB6: 33
     magnesium: 31
     thiamin: 26
-    riboflavin: 25
     calcium: 25
+    riboflavin: 24
     iron: 24
     pantothenicAcid: 20
     vitC: 15
     folate: 15
     vitE: 14
     vitK: 12
-    potassium: 11
+    potassium: 12
   processing:
     minimallyProcessedPct: 67.8
     ultraProcessedPct: 0

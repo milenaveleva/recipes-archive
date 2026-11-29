@@ -103,8 +103,8 @@ ingredients:
     note: toasted
     grams: 29.5
     milliliters: 59.1472
-    fdcId: 170557
-    matchConfidence: medium
+    fdcId: 170556
+    matchConfidence: high
     cooking: raw
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
@@ -147,24 +147,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2251
+    energyKcal: 537
+    energyKj: 2246
     protein_g: 9.1
     fat_g: 36.7
     satFat_g: 9.2
-    carbs_g: 51.5
-    fiber_g: 9.3
-    sugar_g: 20
+    carbs_g: 51.2
+    fiber_g: 9.2
+    sugar_g: 20.1
     sodium_mg: 665
-    availableCarb_g: 42.2
+    availableCarb_g: 42
   glycemic:
     gi: 49
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 58
   nutriScore:
     grade: B
     points: 1
@@ -179,8 +179,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.3
-    nr: 74.5
+    nrf: 60.7
+    nr: 75
     lim: 14.3
     penalties:
       satFat: 8.5
@@ -198,18 +198,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 158
-    thiamin: 70
+    thiamin: 72
     manganese: 64
     vitC: 52
-    copper: 43
-    vitE: 39
-    magnesium: 38
+    copper: 44
+    vitE: 40
+    magnesium: 39
     vitB6: 31
     niacin: 29
     pantothenicAcid: 28
     folate: 28
     potassium: 28
-    phosphorus: 23
+    phosphorus: 24
     iron: 22
     vitK: 17
     riboflavin: 17

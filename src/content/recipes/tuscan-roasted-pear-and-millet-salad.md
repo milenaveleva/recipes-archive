@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 40
-    fdcId: 170568
+    fdcId: 170567
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
@@ -123,16 +123,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 905
-    energyKj: 3789
+    energyKcal: 903
+    energyKj: 3779
     protein_g: 25.9
-    fat_g: 47.6
+    fat_g: 47.1
     satFat_g: 13
-    carbs_g: 98.8
-    fiber_g: 15.1
-    sugar_g: 27.4
-    sodium_mg: 377
-    availableCarb_g: 79.7
+    carbs_g: 99.4
+    fiber_g: 15.6
+    sugar_g: 27.3
+    sodium_mg: 373
+    availableCarb_g: 79.8
   glycemic:
     gi: 67
     gl: 53
@@ -140,10 +140,10 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -155,8 +155,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 33.5
+    nrf: 23.8
+    nr: 34.2
     lim: 10.4
     penalties:
       satFat: 7.2
@@ -169,25 +169,25 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 20
       - name: "goat cheese"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 154
-    manganese: 86
-    vitE: 55
+    manganese: 89
+    vitE: 57
+    riboflavin: 57
     vitK: 55
-    riboflavin: 51
     magnesium: 45
     vitB6: 43
-    phosphorus: 41
-    thiamin: 32
+    phosphorus: 39
     niacin: 32
+    thiamin: 31
     iron: 29
-    folate: 28
+    folate: 27
+    pantothenicAcid: 26
     zinc: 26
     vitA: 25
-    pantothenicAcid: 25
     calcium: 17
     vitC: 14
     potassium: 14

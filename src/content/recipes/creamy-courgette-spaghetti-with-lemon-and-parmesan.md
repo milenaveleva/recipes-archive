@@ -72,8 +72,8 @@ ingredients:
     item: courgette
     note: zucchini
     grams: 500
-    fdcId: 2685568
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: fried
   - raw: 2 tbsp rapeseed or sunflower oil
     group: Main ingredients
@@ -134,16 +134,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1985
-    protein_g: 16.4
-    fat_g: 18
+    energyKcal: 476
+    energyKj: 1990
+    protein_g: 16.7
+    fat_g: 18.2
     satFat_g: 2.5
-    carbs_g: 67.8
-    fiber_g: 9.1
+    carbs_g: 67.6
+    fiber_g: 9.4
     sugar_g: 7.3
-    sodium_mg: 116
-    availableCarb_g: 58.7
+    sodium_mg: 126
+    availableCarb_g: 58.2
   glycemic:
     gi: 47
     gl: 27
@@ -151,7 +151,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -166,9 +166,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.7
-    nr: 41.5
-    lim: 3.7
+    nrf: 39.2
+    nr: 43
+    lim: 3.8
     penalties:
       satFat: 2.7
       freeSugar: 0
@@ -184,23 +184,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 121
+    manganese: 123
     selenium: 116
-    copper: 58
+    copper: 57
     vitK: 55
     niacin: 32
+    vitC: 30
     magnesium: 30
     vitE: 29
+    phosphorus: 29
     zinc: 29
-    phosphorus: 28
     vitB6: 27
-    vitC: 26
-    thiamin: 24
+    thiamin: 25
     riboflavin: 21
     pantothenicAcid: 20
     folate: 19
-    iron: 17
-    potassium: 11
+    iron: 18
+    potassium: 12
     calcium: 10
   processing:
     minimallyProcessedPct: 79.7

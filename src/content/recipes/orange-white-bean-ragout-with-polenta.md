@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: plain tofu
     grams: 180
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: medium
     cooking: boiled
   - raw: juice of 1 orange
@@ -163,16 +163,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2824
-    protein_g: 35.3
-    fat_g: 18.3
-    satFat_g: 2.3
-    carbs_g: 99
-    fiber_g: 15
-    sugar_g: 12
-    sodium_mg: 674
-    availableCarb_g: 84
+    energyKcal: 620
+    energyKj: 2595
+    protein_g: 28.7
+    fat_g: 15.2
+    satFat_g: 2
+    carbs_g: 97.6
+    fiber_g: 13.9
+    sugar_g: 11.5
+    sodium_mg: 665
+    availableCarb_g: 83.7
   glycemic:
     gi: 52
     gl: 43
@@ -183,59 +183,59 @@ nutrition:
     measuredGiPct: 27
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 7
-    band: high
-    nrf: 47.2
-    nr: 54.4
-    lim: 7.2
+    score: 6
+    band: moderate
+    nrf: 42.8
+    nr: 50.3
+    lim: 7.6
     penalties:
-      satFat: 1.7
-      freeSugar: 1.2
-      sodium: 4.3
+      satFat: 1.6
+      freeSugar: 1.3
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "cornmeal"
-        pct: 33
+        pct: 36
       - name: "white beans"
-        pct: 20
+        pct: 22
       - name: "plain tofu"
-        pct: 19
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 125
-    copper: 111
-    thiamin: 78
-    calcium: 61
-    selenium: 53
-    folate: 51
-    iron: 51
-    magnesium: 45
-    vitK: 44
-    vitB6: 38
-    phosphorus: 38
-    zinc: 37
+    manganese: 105
+    copper: 93
+    thiamin: 70
+    iron: 48
+    vitK: 46
+    folate: 46
+    selenium: 46
+    magnesium: 40
+    vitB6: 37
     vitC: 34
-    potassium: 28
-    riboflavin: 24
-    pantothenicAcid: 19
-    niacin: 17
+    calcium: 33
+    zinc: 33
+    pantothenicAcid: 32
+    phosphorus: 32
+    potassium: 26
+    riboflavin: 21
+    niacin: 16
+    choline: 15
     vitE: 13
     vitA: 11
-    choline: 10
   processing:
-    minimallyProcessedPct: 78.1
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 85
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

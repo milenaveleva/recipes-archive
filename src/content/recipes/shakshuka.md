@@ -46,7 +46,7 @@ ingredients:
     quantity: 2
     item: roasted bell peppers
     grams: 200
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp paprika
@@ -100,16 +100,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 826
+    energyKcal: 198
+    energyKj: 828
     protein_g: 9.1
-    fat_g: 12.5
+    fat_g: 12.4
     satFat_g: 2.6
-    carbs_g: 14.7
-    fiber_g: 3.9
+    carbs_g: 15
+    fiber_g: 3.4
     sugar_g: 8
-    sodium_mg: 272
-    availableCarb_g: 10.8
+    sodium_mg: 270
+    availableCarb_g: 11.1
   glycemic:
     gi: 17
     gl: 2
@@ -130,15 +130,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 8
-    band: high
-    nrf: 85.7
-    nr: 98.4
-    lim: 12.7
+    score: 9
+    band: excellent
+    nrf: 87.6
+    nr: 100.3
+    lim: 12.6
     penalties:
       satFat: 6.7
       freeSugar: 0
-      sodium: 6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "eggs"
@@ -150,12 +150,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 71
+    vitC: 77
     selenium: 30
+    copper: 29
     vitK: 28
-    copper: 28
+    riboflavin: 28
     vitE: 26
-    riboflavin: 26
     vitB6: 26
     choline: 25
     vitA: 21
@@ -168,7 +168,7 @@ nutrition:
     thiamin: 12
     niacin: 12
     potassium: 11
-    zinc: 11
+    zinc: 10
   processing:
     minimallyProcessedPct: 83.8
     ultraProcessedPct: 0

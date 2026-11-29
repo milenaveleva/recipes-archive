@@ -85,8 +85,8 @@ ingredients:
     item: mint
     note: to garnish, fresh, optional
     grams: 4
-    fdcId: 84005700
-    matchConfidence: medium
+    fdcId: 173475
+    matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
@@ -121,8 +121,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.9
-    nr: 79.6
+    nrf: 70.1
+    nr: 79.8
     lim: 9.7
     penalties:
       satFat: 1.2
@@ -140,17 +140,17 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 53
-    vitC: 46
+    vitC: 45
     copper: 31
     folate: 22
     vitB6: 20
     magnesium: 17
     potassium: 14
+    iron: 11
     zinc: 11
     riboflavin: 10
     niacin: 10
     pantothenicAcid: 10
-    iron: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 88.8
@@ -160,7 +160,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -45,7 +45,7 @@ ingredients:
     item: red chili
     note: optional
     grams: 15
-    fdcId: 84002901
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -96,23 +96,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 138
-    energyKj: 579
+    energyKj: 577
     protein_g: 4
     fat_g: 8.1
     satFat_g: 1.4
-    carbs_g: 14.9
-    fiber_g: 2.2
-    sugar_g: 7.4
+    carbs_g: 14.7
+    fiber_g: 1.7
+    sugar_g: 7.5
     sodium_mg: 169
-    availableCarb_g: 12.8
+    availableCarb_g: 13
   glycemic:
-    gi: 38
+    gi: 39
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: C
     points: 3
@@ -120,18 +120,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 8
     band: high
-    nrf: 75.4
-    nr: 92.4
-    lim: 17
+    nrf: 71.8
+    nr: 88.9
+    lim: 17.1
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 6.6
       sodium: 5.3
     coverage: 1
@@ -145,11 +145,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 66
+    vitC: 62
     copper: 50
     manganese: 19
-    magnesium: 14
-    vitB6: 13
+    vitB6: 15
+    magnesium: 15
     zinc: 11
     iron: 10
     phosphorus: 10
@@ -162,7 +162,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
-    - FSANZ Australian Food Composition Database Release 3
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

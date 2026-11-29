@@ -19,8 +19,8 @@ ingredients:
     note: soaked overnight and rinsed
     grams: 150
     milliliters: 473.176
-    fdcId: 2346393
-    matchConfidence: medium
+    fdcId: 170567
+    matchConfidence: high
     cooking: raw
   - raw: 8 cups filtered water
     quantity: 8
@@ -50,16 +50,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1009
-    energyKj: 4221
-    protein_g: 33.1
-    fat_g: 76.7
+    energyKcal: 1001
+    energyKj: 4190
+    protein_g: 32.7
+    fat_g: 74.9
     satFat_g: 5.7
-    carbs_g: 66
-    fiber_g: 19.4
+    carbs_g: 68.4
+    fiber_g: 22
     sugar_g: 38.4
-    sodium_mg: 212
-    availableCarb_g: 46.6
+    sodium_mg: 214
+    availableCarb_g: 46.4
   glycemic:
     gi: 35
     gl: 16
@@ -67,7 +67,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: 0
@@ -75,18 +75,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 49
-    nr: 59
-    lim: 10.1
+    nrf: 50.7
+    nr: 60.8
+    lim: 10.2
     penalties:
       satFat: 2.8
-      freeSugar: 6.3
+      freeSugar: 6.4
       sodium: 0.9
     coverage: 1
     energySources:
@@ -98,20 +98,20 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 256
-    copper: 192
-    manganese: 146
+    copper: 212
+    manganese: 148
     riboflavin: 134
-    magnesium: 103
-    phosphorus: 63
-    zinc: 41
-    niacin: 40
-    calcium: 36
-    iron: 34
+    magnesium: 107
+    phosphorus: 60
+    zinc: 44
+    niacin: 39
+    calcium: 38
+    iron: 33
     potassium: 31
-    thiamin: 22
+    thiamin: 28
     pantothenicAcid: 22
+    vitB6: 19
     folate: 18
-    vitB6: 16
     choline: 15
     selenium: 11
   processing:

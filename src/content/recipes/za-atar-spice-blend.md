@@ -48,7 +48,7 @@ ingredients:
     item: toasted sesame seeds
     grams: 9
     milliliters: 14.7868
-    fdcId: 170151
+    fdcId: 170150
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sumac
@@ -57,8 +57,6 @@ ingredients:
     item: sumac
     grams: 9
     milliliters: 14.7868
-    fdcId: 9000115
-    matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
   - raw: ½ tsp kosher salt
@@ -82,16 +80,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 414
-    protein_g: 3.6
-    fat_g: 6.9
-    satFat_g: 0.8
-    carbs_g: 10
-    fiber_g: 5.2
+    energyKcal: 100
+    energyKj: 417
+    protein_g: 3.7
+    fat_g: 7.1
+    satFat_g: 0.9
+    carbs_g: 9.8
+    fiber_g: 5
     sugar_g: 0.4
     sodium_mg: 1179
-    availableCarb_g: 4.8
+    availableCarb_g: 4.7
   glycemic:
     gi: 45
     gl: 2
@@ -107,24 +105,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 8
     band: high
-    nrf: 81.3
-    nr: 137.4
-    lim: 56.1
+    nrf: 79.7
+    nr: 135.5
+    lim: 55.8
     penalties:
-      satFat: 4.3
+      satFat: 4.4
       freeSugar: 0
-      sodium: 51.8
+      sodium: 51.4
     coverage: 1
     energySources:
       - name: "toasted sesame seeds"
-        pct: 51
+        pct: 52
       - name: "ground cumin"
         pct: 24
       - name: "ground coriander"
@@ -133,11 +131,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     iron: 56
+    copper: 55
     vitK: 43
-    copper: 39
     manganese: 34
-    calcium: 19
     magnesium: 19
+    calcium: 18
     zinc: 13
     thiamin: 12
   processing:

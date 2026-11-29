@@ -121,7 +121,7 @@ ingredients:
     item: roasted cashews
     note: chopped
     grams: 40
-    fdcId: 82015054
+    fdcId: 170162
     matchConfidence: high
     cooking: raw
   - raw: 10 g cilantro, fresh, chopped
@@ -136,24 +136,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 602
-    energyKj: 2520
-    protein_g: 21.9
-    fat_g: 24.2
+    energyKcal: 596
+    energyKj: 2493
+    protein_g: 22
+    fat_g: 23.8
     satFat_g: 4
-    carbs_g: 79.6
-    fiber_g: 13.9
-    sugar_g: 16.6
+    carbs_g: 79.7
+    fiber_g: 13.4
+    sugar_g: 16.5
     sodium_mg: 740
-    availableCarb_g: 65.7
+    availableCarb_g: 66.3
   glycemic:
-    gi: 50
+    gi: 49
     gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 1
@@ -168,42 +168,42 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 53.5
-    lim: 10.3
+    nrf: 43.7
+    nr: 54.1
+    lim: 10.4
     penalties:
       satFat: 3.3
-      freeSugar: 1.6
-      sodium: 5.3
+      freeSugar: 1.7
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "quinoa"
         pct: 49
       - name: "smooth peanut butter"
         pct: 21
-      - name: "roasted cashews"
-        pct: 10
+      - name: "savoy cabbage"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 125
+    vitK: 124
     manganese: 110
     copper: 99
     magnesium: 67
     folate: 61
+    vitB6: 53
     vitC: 51
-    vitB6: 51
-    phosphorus: 43
-    zinc: 37
+    phosphorus: 44
+    zinc: 38
     thiamin: 36
     vitE: 34
-    iron: 30
+    iron: 31
     niacin: 29
     riboflavin: 27
     potassium: 24
     pantothenicAcid: 23
+    selenium: 21
     choline: 17
-    selenium: 17
     vitA: 12
     calcium: 11
   processing:
@@ -214,7 +214,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

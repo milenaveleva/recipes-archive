@@ -29,7 +29,7 @@ ingredients:
     item: white miso
     grams: 34.4
     milliliters: 29.5736
-    fdcId: 172442
+    fdcId: 81017044
     matchConfidence: high
     cooking: grilled
   - raw: 1 tbsp sake
@@ -87,27 +87,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1810
-    protein_g: 37.8
-    fat_g: 24.8
-    satFat_g: 5.5
-    carbs_g: 9.7
+    energyKcal: 434
+    energyKj: 1816
+    protein_g: 37.3
+    fat_g: 24.2
+    satFat_g: 5.4
+    carbs_g: 11.9
     fiber_g: 1.3
     sugar_g: 3.9
-    sodium_mg: 987
-    availableCarb_g: 8.5
+    sodium_mg: 758
+    availableCarb_g: 10.6
   glycemic:
-    gi: 33
-    gl: 3
+    gi: 36
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -118,17 +118,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
+    nrf: 24.4
     nr: 39.4
-    lim: 17.5
+    lim: 15
     penalties:
-      satFat: 6.3
+      satFat: 6.2
       freeSugar: 1.2
-      sodium: 9.9
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "skin-on salmon fillets"
-        pct: 82
+        pct: 81
       - name: "white miso"
         pct: 8
       - name: "mirin"
@@ -137,26 +137,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 172
-    niacin: 94
-    selenium: 77
+    niacin: 95
     vitD: 75
-    vitB6: 61
-    pantothenicAcid: 44
+    selenium: 75
+    vitB6: 60
+    pantothenicAcid: 43
     phosphorus: 36
     vitE: 33
-    thiamin: 31
-    choline: 27
-    riboflavin: 26
-    copper: 21
-    vitK: 18
-    magnesium: 15
+    thiamin: 30
+    choline: 25
+    riboflavin: 24
+    copper: 17
+    vitK: 15
     potassium: 15
+    magnesium: 14
     folate: 13
-    manganese: 12
-    zinc: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 86
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

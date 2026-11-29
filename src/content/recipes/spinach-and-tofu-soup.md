@@ -28,7 +28,7 @@ ingredients:
     item: button mushrooms
     note: sliced
     grams: 70
-    fdcId: 1999629
+    fdcId: 169251
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp rapeseed oil
@@ -131,16 +131,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 305
-    protein_g: 3.8
+    energyKcal: 72
+    energyKj: 303
+    protein_g: 3.9
     fat_g: 4.6
     satFat_g: 0.6
-    carbs_g: 5.4
-    fiber_g: 0.9
+    carbs_g: 5.3
+    fiber_g: 0.8
     sugar_g: 2.4
     sodium_mg: 713
-    availableCarb_g: 4.4
+    availableCarb_g: 4.5
   glycemic:
     gi: 32
     gl: 1
@@ -163,13 +163,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.4
-    nr: 68.2
-    lim: 48.8
+    nrf: 19.1
+    nr: 68.1
+    lim: 49
     penalties:
       satFat: 3.9
       freeSugar: 2.3
-      sodium: 42.6
+      sodium: 42.8
     coverage: 1
     energySources:
       - name: "rapeseed oil"
@@ -182,13 +182,12 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 48
-    copper: 24
+    copper: 23
     pantothenicAcid: 15
     manganese: 13
     riboflavin: 12
-    selenium: 12
   processing:
-    minimallyProcessedPct: 57.3
+    minimallyProcessedPct: 57
     ultraProcessedPct: 0.4
     band: moderately-processed
     method: NOVA (energy-weighted)

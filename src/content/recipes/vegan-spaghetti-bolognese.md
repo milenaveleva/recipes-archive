@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: red bell pepper
     grams: 25
-    fdcId: 170108
+    fdcId: 2258590
     matchConfidence: high
     cooking: fried
   - raw: 50 g red lentils, dry
@@ -140,7 +140,7 @@ nutrition:
     fat_g: 10.4
     satFat_g: 1.5
     carbs_g: 85.2
-    fiber_g: 14.2
+    fiber_g: 14.1
     sugar_g: 10.8
     sodium_mg: 338
     availableCarb_g: 71
@@ -151,7 +151,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -2
@@ -166,8 +166,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.7
-    nr: 51.7
+    nrf: 46.8
+    nr: 51.8
     lim: 5
     penalties:
       satFat: 1.6
@@ -188,16 +188,16 @@ nutrition:
     selenium: 117
     thiamin: 100
     copper: 76
-    niacin: 48
+    niacin: 49
     zinc: 35
     phosphorus: 34
+    vitC: 33
     magnesium: 33
-    vitC: 32
     vitB6: 31
     folate: 31
     iron: 27
+    riboflavin: 25
     pantothenicAcid: 25
-    riboflavin: 24
     vitE: 23
     vitK: 21
     potassium: 20

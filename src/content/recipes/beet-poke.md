@@ -84,7 +84,7 @@ ingredients:
     note: toasted
     grams: 2.7
     milliliters: 4.92892
-    fdcId: 170152
+    fdcId: 170150
     matchConfidence: high
     cooking: raw
   - raw: 40 g cilantro, fresh
@@ -117,14 +117,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 532
-    energyKj: 2224
-    protein_g: 13.4
+    energyKj: 2225
+    protein_g: 13.5
     fat_g: 26.4
     satFat_g: 3.7
     carbs_g: 71.6
-    fiber_g: 21.6
-    sugar_g: 42.6
-    sodium_mg: 688
+    fiber_g: 21.4
+    sugar_g: 42.5
+    sodium_mg: 687
     availableCarb_g: 50.1
   glycemic:
     gi: 53
@@ -147,8 +147,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.5
-    nr: 85.6
+    nrf: 75.9
+    nr: 86
     lim: 10.1
     penalties:
       satFat: 3.5
@@ -168,21 +168,21 @@ nutrition:
     vitK: 178
     folate: 122
     vitC: 98
-    manganese: 85
-    copper: 84
+    copper: 91
+    manganese: 86
     vitA: 61
     potassium: 51
     magnesium: 49
-    vitB6: 41
-    pantothenicAcid: 40
+    vitB6: 42
+    pantothenicAcid: 39
     vitE: 38
+    iron: 36
     riboflavin: 35
-    iron: 35
-    zinc: 27
-    thiamin: 24
+    zinc: 26
     niacin: 24
+    thiamin: 23
     phosphorus: 23
-    calcium: 18
+    calcium: 20
   processing:
     minimallyProcessedPct: 96.7
     ultraProcessedPct: 0

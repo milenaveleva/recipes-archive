@@ -152,8 +152,8 @@ ingredients:
     item: roasted almonds
     note: chopped
     grams: 45
-    fdcId: 170158
-    matchConfidence: medium
+    fdcId: 170567
+    matchConfidence: high
     cooking: raw
   - raw: 15 g flat-leaf parsley, fresh, finely chopped
     group: Lentil salad
@@ -187,16 +187,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2723
+    energyKcal: 648
+    energyKj: 2711
     protein_g: 25
-    fat_g: 28.8
+    fat_g: 28.4
     satFat_g: 3.4
-    carbs_g: 81.4
-    fiber_g: 16.1
-    sugar_g: 22.4
-    sodium_mg: 1046
-    availableCarb_g: 65.3
+    carbs_g: 81.5
+    fiber_g: 16.3
+    sugar_g: 22.3
+    sodium_mg: 1045
+    availableCarb_g: 65.1
   glycemic:
     gi: 40
     gl: 26
@@ -219,8 +219,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.9
-    nr: 57.3
+    nrf: 46.5
+    nr: 57.9
     lim: 11.4
     penalties:
       satFat: 2.6
@@ -230,35 +230,35 @@ nutrition:
     energySources:
       - name: "black lentils"
         pct: 36
-      - name: "roasted almonds"
-        pct: 14
       - name: "sun-dried tomato hummus"
         pct: 14
+      - name: "roasted almonds"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 94
     vitK: 93
-    copper: 87
-    manganese: 87
-    vitE: 52
+    copper: 86
+    manganese: 86
+    vitE: 53
     folate: 50
-    thiamin: 44
+    thiamin: 46
     iron: 39
-    riboflavin: 33
     vitB6: 33
+    riboflavin: 32
     zinc: 31
-    magnesium: 30
+    magnesium: 29
     phosphorus: 29
     pantothenicAcid: 26
     potassium: 23
     niacin: 22
     choline: 19
     vitC: 16
-    selenium: 14
+    selenium: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

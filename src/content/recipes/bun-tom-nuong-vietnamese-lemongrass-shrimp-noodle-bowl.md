@@ -32,7 +32,7 @@ ingredients:
     quantity: 1
     item: cucumber
     grams: 200
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 1 carrot
@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: roasted peanuts
     grams: 40
-    fdcId: 173806
+    fdcId: 2515376
     matchConfidence: high
     cooking: raw
   - raw: 300 g shrimp
@@ -155,24 +155,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 760
-    energyKj: 3180
-    protein_g: 50.3
-    fat_g: 27.3
-    satFat_g: 3.6
-    carbs_g: 89.2
-    fiber_g: 12.9
-    sugar_g: 18.4
-    sodium_mg: 2369
-    availableCarb_g: 76.3
+    energyKcal: 758
+    energyKj: 3171
+    protein_g: 50.1
+    fat_g: 26
+    satFat_g: 3.3
+    carbs_g: 91.7
+    fiber_g: 12.6
+    sugar_g: 18.6
+    sodium_mg: 2368
+    availableCarb_g: 79.1
   glycemic:
-    gi: 47
+    gi: 46
     gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 2
@@ -180,18 +180,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 5
     band: moderate
-    nrf: 37.1
-    nr: 55.3
-    lim: 18.2
+    nrf: 37.9
+    nr: 55.9
+    lim: 18
     penalties:
-      satFat: 2.4
+      satFat: 2.2
       freeSugar: 2.3
       sodium: 13.6
     coverage: 1
@@ -206,23 +206,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 160
-    copper: 140
-    selenium: 123
+    copper: 137
+    selenium: 127
+    vitE: 66
     magnesium: 63
-    vitE: 62
     phosphorus: 57
-    niacin: 55
+    niacin: 53
     zinc: 53
-    vitB6: 41
-    vitK: 38
-    vitC: 36
+    vitK: 46
+    vitB6: 39
+    thiamin: 38
+    folate: 36
     vitA: 35
+    vitC: 35
     iron: 35
-    folate: 31
-    thiamin: 29
-    pantothenicAcid: 28
+    pantothenicAcid: 32
     potassium: 27
-    riboflavin: 24
+    riboflavin: 23
     calcium: 17
   processing:
     minimallyProcessedPct: 98.7

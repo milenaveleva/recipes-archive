@@ -60,8 +60,8 @@ ingredients:
     unit: g
     item: almond butter
     grams: 128
-    fdcId: 2262074
-    matchConfidence: medium
+    fdcId: 168588
+    matchConfidence: high
     cooking: raw
   - raw: 5 tbsp honey
     quantity: 5
@@ -119,24 +119,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 663
+    energyKcal: 159
+    energyKj: 667
     protein_g: 4.7
-    fat_g: 12.2
+    fat_g: 12.4
     satFat_g: 1.4
-    carbs_g: 10.4
-    fiber_g: 2.3
+    carbs_g: 10.2
+    fiber_g: 2.4
     sugar_g: 6.1
-    sodium_mg: 11
-    availableCarb_g: 8.1
+    sodium_mg: 12
+    availableCarb_g: 7.9
   glycemic:
-    gi: 51
+    gi: 49
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 78
   nutriScore:
     grade: D
     points: 11
@@ -144,23 +144,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 45.8
-    lim: 11.7
+    nrf: 36.9
+    nr: 48.5
+    lim: 11.6
     penalties:
-      satFat: 4.5
-      freeSugar: 6.9
+      satFat: 4.4
+      freeSugar: 6.8
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "almond butter"
-        pct: 30
+        pct: 31
       - name: "sunflower seeds"
         pct: 16
       - name: "pumpkin seeds"
@@ -168,16 +168,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 32
+    copper: 31
     manganese: 28
-    vitE: 22
+    vitE: 26
     magnesium: 19
     phosphorus: 12
     zinc: 10
   processing:
-    minimallyProcessedPct: 69.6
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:

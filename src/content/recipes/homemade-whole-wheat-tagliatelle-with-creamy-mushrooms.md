@@ -32,7 +32,7 @@ ingredients:
     quantity: 2
     item: eggs
     grams: 100
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: boiled
   - raw: 260 g wild mushrooms
@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: wild mushrooms
     grams: 260
-    fdcId: 169251
+    fdcId: 169403
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -133,27 +133,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 777
-    energyKj: 3251
-    protein_g: 36.8
-    fat_g: 35.2
-    satFat_g: 9.5
-    carbs_g: 80.9
-    fiber_g: 12.5
-    sugar_g: 4.6
-    sodium_mg: 1638
-    availableCarb_g: 68.4
+    energyKcal: 786
+    energyKj: 3290
+    protein_g: 35.4
+    fat_g: 34.7
+    satFat_g: 9.4
+    carbs_g: 85.6
+    fiber_g: 14.8
+    sugar_g: 4.8
+    sodium_mg: 1639
+    availableCarb_g: 70.9
   glycemic:
     gi: 47
-    gl: 32
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 43
-    lim: 15.3
+    nrf: 27.1
+    nr: 42.1
+    lim: 15.1
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0
-      sodium: 9.2
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 47
       - name: "plant-based cooking cream"
         pct: 13
       - name: "Grana Padano cheese"
@@ -183,30 +183,31 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 172
-    copper: 110
-    selenium: 95
+    vitD: 187
+    manganese: 173
+    copper: 103
+    niacin: 81
     vitK: 80
-    riboflavin: 65
-    pantothenicAcid: 62
-    niacin: 59
-    phosphorus: 49
-    thiamin: 47
-    zinc: 45
-    magnesium: 43
+    selenium: 78
+    thiamin: 52
+    riboflavin: 51
+    phosphorus: 48
+    zinc: 48
+    magnesium: 44
     vitE: 42
-    iron: 37
-    choline: 34
+    choline: 38
+    iron: 35
+    pantothenicAcid: 33
     calcium: 31
     vitB6: 30
-    vitA: 25
-    potassium: 23
-    folate: 21
-    vitB12: 20
-    vitC: 15
+    vitA: 24
+    folate: 22
+    potassium: 20
+    vitB12: 16
+    vitC: 12
   processing:
-    minimallyProcessedPct: 73.9
-    ultraProcessedPct: 12.9
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 12.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

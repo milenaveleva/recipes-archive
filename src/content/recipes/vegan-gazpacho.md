@@ -51,7 +51,7 @@ ingredients:
     item: celery stalk
     note: chopped
     grams: 40
-    fdcId: 82020023
+    fdcId: 169988
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -129,14 +129,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 121
-    energyKj: 508
+    energyKj: 506
     protein_g: 3.4
     fat_g: 5.2
     satFat_g: 0.8
-    carbs_g: 18
+    carbs_g: 17.8
     fiber_g: 4.2
     sugar_g: 10.4
-    sodium_mg: 416
+    sodium_mg: 417
     availableCarb_g: 13.4
   glycemic:
     gi: 22
@@ -161,12 +161,12 @@ nutrition:
     score: 9
     band: excellent
     nrf: 123
-    nr: 141.2
-    lim: 18.3
+    nr: 141.4
+    lim: 18.4
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.2
-      sodium: 14.9
+      sodium: 15
     coverage: 1
     energySources:
       - name: "ripe tomatoes"
@@ -179,14 +179,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 77
-    vitK: 40
+    vitK: 43
     copper: 25
     vitB6: 21
     manganese: 20
     potassium: 18
-    folate: 17
     vitA: 16
-    vitE: 15
+    vitE: 16
+    folate: 16
     thiamin: 13
     pantothenicAcid: 12
     niacin: 11
@@ -199,7 +199,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

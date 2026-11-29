@@ -81,8 +81,8 @@ ingredients:
     unit: g
     item: peanut butter
     grams: 10
-    fdcId: 2262072
-    matchConfidence: medium
+    fdcId: 172470
+    matchConfidence: high
     cooking: raw
   - raw: 250 g frozen raspberries
     group: For the raspberry layer
@@ -142,14 +142,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 260
-    energyKj: 1086
+    energyKj: 1087
     protein_g: 7.1
     fat_g: 15.5
     satFat_g: 3
     carbs_g: 31.1
     fiber_g: 9.7
-    sugar_g: 17
-    sodium_mg: 35
+    sugar_g: 17.1
+    sodium_mg: 32
     availableCarb_g: 21.4
   glycemic:
     gi: 44
@@ -158,7 +158,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -1
@@ -178,7 +178,7 @@ nutrition:
     penalties:
       satFat: 5.8
       freeSugar: 2.7
-      sodium: 0.6
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -197,11 +197,11 @@ nutrition:
     vitE: 15
     iron: 15
     zinc: 15
-    riboflavin: 11
+    riboflavin: 12
     potassium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 93.5
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 3.6
     band: minimally-processed
     method: NOVA (energy-weighted)

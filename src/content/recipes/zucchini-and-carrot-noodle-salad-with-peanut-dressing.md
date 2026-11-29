@@ -28,7 +28,7 @@ ingredients:
     unit: medium
     item: zucchini
     grams: 400
-    fdcId: 83130627
+    fdcId: 169291
     matchConfidence: high
     cooking: raw
   - raw: 6 g fresh ginger, minced
@@ -73,7 +73,7 @@ ingredients:
     item: firm tofu
     note: cubed
     grams: 225
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: raw
   - raw: 150 g shelled edamame, thawed (optional)
@@ -157,78 +157,78 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 794
-    energyKj: 3322
-    protein_g: 47.3
-    fat_g: 46.3
-    satFat_g: 8.4
-    carbs_g: 62.3
-    fiber_g: 15.2
+    energyKcal: 725
+    energyKj: 3033
+    protein_g: 38.9
+    fat_g: 42.6
+    satFat_g: 8.1
+    carbs_g: 61.2
+    fiber_g: 14.8
     sugar_g: 35.1
-    sodium_mg: 371
-    availableCarb_g: 47.1
+    sodium_mg: 376
+    availableCarb_g: 46.4
   glycemic:
-    gi: 35
-    gl: 16
+    gi: 37
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 46
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.4
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 7
     band: high
-    nrf: 61.5
-    nr: 68.9
-    lim: 7.4
+    nrf: 60.7
+    nr: 68.6
+    lim: 7.9
     penalties:
-      satFat: 5.3
+      satFat: 5.6
       freeSugar: 0.1
-      sodium: 2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 47
+        pct: 52
       - name: "firm tofu"
-        pct: 20
+        pct: 13
       - name: "shelled edamame, thawed"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 160
-    copper: 142
-    vitK: 94
-    folate: 89
-    vitA: 75
-    calcium: 75
-    magnesium: 72
-    niacin: 68
-    phosphorus: 56
-    vitB6: 53
-    vitE: 52
-    zinc: 50
-    potassium: 47
-    selenium: 46
-    riboflavin: 45
-    thiamin: 44
-    iron: 43
-    pantothenicAcid: 41
-    vitC: 34
-    choline: 18
+    manganese: 142
+    copper: 112
+    vitK: 98
+    folate: 79
+    vitA: 74
+    niacin: 72
+    vitC: 63
+    vitB6: 63
+    magnesium: 63
+    pantothenicAcid: 58
+    riboflavin: 51
+    vitE: 49
+    phosphorus: 48
+    zinc: 45
+    potassium: 41
+    calcium: 39
+    thiamin: 38
+    iron: 38
+    selenium: 34
+    choline: 28
   processing:
-    minimallyProcessedPct: 78.9
+    minimallyProcessedPct: 86.4
     ultraProcessedPct: 0.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -236,7 +236,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - MEXT Standard Tables of Food Composition in Japan 2020
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

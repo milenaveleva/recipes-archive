@@ -21,7 +21,7 @@ ingredients:
     item: chickpeas
     note: dry
     grams: 200
-    fdcId: 2644282
+    fdcId: 173756
     matchConfidence: high
     cooking: boiled
   - raw: 1 clove garlic, minced
@@ -45,8 +45,8 @@ ingredients:
     unit: g
     item: tahini
     grams: 79
-    fdcId: 170189
-    matchConfidence: medium
+    fdcId: 169410
+    matchConfidence: high
     cooking: raw
   - raw: ½ tsp kosher salt
     quantity: 0.5
@@ -90,22 +90,20 @@ ingredients:
     note: to serve
     grams: 0.2
     milliliters: 0.3080575
-    fdcId: 9000115
-    matchConfidence: medium
     cooking: raw
-    proxyOk: true
+    excludeFromNutrition: true
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 706
-    protein_g: 7.1
-    fat_g: 8.6
-    satFat_g: 1.1
-    carbs_g: 17.7
+    energyKcal: 168
+    energyKj: 701
+    protein_g: 6.9
+    fat_g: 8
+    satFat_g: 1
+    carbs_g: 18.9
     fiber_g: 4
-    sugar_g: 2.8
-    sodium_mg: 159
-    availableCarb_g: 13.8
+    sugar_g: 2.9
+    sodium_mg: 158
+    availableCarb_g: 14.9
   glycemic:
     gi: 36
     gl: 5
@@ -113,7 +111,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -4
@@ -121,36 +119,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 28
-    nr: 38
-    lim: 10
+    nrf: 25.7
+    nr: 33.1
+    lim: 7.4
     penalties:
-      satFat: 3.4
-      freeSugar: 2.6
+      satFat: 3.1
+      freeSugar: 0.2
       sodium: 4.1
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 55
+        pct: 56
       - name: "tahini"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 45
-    copper: 32
-    phosphorus: 12
-    iron: 11
-    thiamin: 10
+    manganese: 52
+    copper: 30
+    folate: 18
+    thiamin: 17
+    phosphorus: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 100

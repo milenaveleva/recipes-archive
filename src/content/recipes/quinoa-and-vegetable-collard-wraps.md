@@ -37,7 +37,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 320
-    fdcId: 82009340
+    fdcId: 168874
     matchConfidence: high
     cooking: boiled
   - raw: 1 medium cucumber, cut into sticks
@@ -46,7 +46,7 @@ ingredients:
     item: cucumber
     note: cut into sticks
     grams: 200
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 1 medium tomato, sliced
@@ -79,29 +79,29 @@ ingredients:
     unit: g
     item: alfalfa sprouts
     grams: 15
-    fdcId: 84008803
+    fdcId: 168384
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1889
-    protein_g: 15.7
+    energyKcal: 462
+    energyKj: 1933
+    protein_g: 16.5
     fat_g: 16
     satFat_g: 2.1
     carbs_g: 67.1
-    fiber_g: 13
-    sugar_g: 5.9
-    sodium_mg: 169
-    availableCarb_g: 54.2
+    fiber_g: 12.9
+    sugar_g: 6
+    sodium_mg: 168
+    availableCarb_g: 54.3
   glycemic:
-    gi: 49
+    gi: 48
     gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -1
@@ -115,9 +115,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59
-    nr: 63
-    lim: 4
+    nrf: 57.7
+    nr: 61.5
+    lim: 3.9
     penalties:
       satFat: 2.3
       freeSugar: 0
@@ -125,7 +125,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 63
+        pct: 64
       - name: "hummus"
         pct: 15
       - name: "avocado"
@@ -133,35 +133,34 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 165
+    vitK: 170
     manganese: 102
-    copper: 80
+    copper: 78
     magnesium: 51
-    folate: 50
-    vitA: 40
+    folate: 49
+    vitA: 41
     vitB6: 39
     phosphorus: 37
-    vitE: 31
+    zinc: 32
     thiamin: 31
     riboflavin: 31
-    zinc: 31
+    vitE: 30
     pantothenicAcid: 28
     iron: 27
-    vitC: 23
-    potassium: 21
+    selenium: 23
+    vitC: 22
+    potassium: 22
     niacin: 18
+    choline: 17
     calcium: 13
-    selenium: 10
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

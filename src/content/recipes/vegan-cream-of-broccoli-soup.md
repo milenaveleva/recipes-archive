@@ -30,8 +30,8 @@ ingredients:
     item: yellow onions
     note: chopped
     grams: 300
-    fdcId: 170000
-    matchConfidence: medium
+    fdcId: 790646
+    matchConfidence: high
     cooking: boiled
   - raw: 450 g carrots, chopped
     quantity: 450
@@ -74,7 +74,7 @@ ingredients:
     unit: kg
     item: frozen broccoli
     grams: 1800
-    fdcId: 169968
+    fdcId: 170379
     matchConfidence: high
     cooking: boiled
   - raw: 1.9 l vegetable broth
@@ -83,7 +83,7 @@ ingredients:
     item: vegetable broth
     grams: 1927.4
     milliliters: 1900
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
   - raw: 60 g nutritional yeast
@@ -112,66 +112,67 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 59
-    energyKj: 247
-    protein_g: 3.7
-    fat_g: 1.6
-    satFat_g: 0.2
-    carbs_g: 9.5
-    fiber_g: 4
-    sugar_g: 3.4
-    sodium_mg: 173
-    availableCarb_g: 5.5
+    energyKcal: 66
+    energyKj: 274
+    protein_g: 3.9
+    fat_g: 1.7
+    satFat_g: 0.3
+    carbs_g: 10.9
+    fiber_g: 3.7
+    sugar_g: 3.7
+    sodium_mg: 373
+    availableCarb_g: 7.1
   glycemic:
-    gi: 26
-    gl: 1
+    gi: 30
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 18
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 10
     band: excellent
-    nrf: 178.3
-    nr: 194.1
-    lim: 15.8
+    nrf: 179.1
+    nr: 206.4
+    lim: 27.3
     penalties:
-      satFat: 1.9
-      freeSugar: 1.1
-      sodium: 12.7
+      satFat: 2.3
+      freeSugar: 0.3
+      sodium: 24.8
     coverage: 1
     energySources:
       - name: "frozen broccoli"
-        pct: 33
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 15
       - name: "nutritional yeast"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 69
-    vitC: 41
-    thiamin: 29
-    vitA: 21
-    folate: 16
-    manganese: 14
-    riboflavin: 10
-    vitB6: 10
+    vitK: 81
+    vitC: 64
+    thiamin: 31
+    vitA: 20
+    folate: 15
+    riboflavin: 12
+    vitB6: 12
+    manganese: 12
+    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 94.6
+    minimallyProcessedPct: 93.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

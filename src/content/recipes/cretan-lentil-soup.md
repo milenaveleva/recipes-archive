@@ -18,7 +18,7 @@ ingredients:
     item: brown lentils
     note: dry
     grams: 1000
-    fdcId: 2644283
+    fdcId: 172420
     matchConfidence: high
     cooking: boiled
   - raw: 2 red onions, chopped
@@ -108,24 +108,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 638
-    energyKj: 2669
-    protein_g: 25.4
-    fat_g: 29.5
+    energyKcal: 639
+    energyKj: 2673
+    protein_g: 26.4
+    fat_g: 28.6
     satFat_g: 3.9
-    carbs_g: 72.2
+    carbs_g: 73.4
     fiber_g: 13.3
     sugar_g: 7.5
-    sodium_mg: 298
-    availableCarb_g: 58.9
+    sodium_mg: 303
+    availableCarb_g: 60.1
   glycemic:
-    gi: 19
-    gl: 11
+    gi: 33
+    gl: 20
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -6
@@ -133,20 +133,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
-    nr: 40.7
+    nrf: 32.3
+    nr: 37.9
     lim: 5.6
     penalties:
       satFat: 3.1
       freeSugar: 0.4
-      sodium: 2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -158,23 +158,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 77
-    copper: 75
+    copper: 69
+    manganese: 69
     folate: 58
     thiamin: 49
     vitE: 39
-    iron: 38
-    zinc: 32
-    phosphorus: 29
+    iron: 35
     vitC: 28
     vitB6: 28
+    zinc: 28
     pantothenicAcid: 26
     vitK: 24
-    magnesium: 23
-    potassium: 21
+    phosphorus: 22
     choline: 19
+    potassium: 17
     niacin: 15
     riboflavin: 13
+    magnesium: 13
   processing:
     minimallyProcessedPct: 93.4
     ultraProcessedPct: 0

@@ -37,7 +37,7 @@ ingredients:
     quantity: 4
     item: eggs
     grams: 200
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: boiled
   - raw: 4 slices whole-wheat baguette
@@ -90,16 +90,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1200
-    protein_g: 9.6
-    fat_g: 18.9
+    energyKcal: 284
+    energyKj: 1190
+    protein_g: 9.7
+    fat_g: 18.7
     satFat_g: 3.5
-    carbs_g: 20.1
+    carbs_g: 20
     fiber_g: 1.9
     sugar_g: 0.4
-    sodium_mg: 771
-    availableCarb_g: 18.2
+    sodium_mg: 778
+    availableCarb_g: 18
   glycemic:
     gi: 67
     gl: 12
@@ -107,7 +107,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: D
     points: 15
@@ -123,39 +123,39 @@ nutrition:
     score: 2
     band: poor
     nrf: 11.5
-    nr: 29.3
-    lim: 17.8
+    nr: 29.5
+    lim: 18
     penalties:
       satFat: 6.1
       freeSugar: 0
-      sodium: 11.7
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 42
       - name: "eggs"
-        pct: 26
+        pct: 25
       - name: "slices whole-wheat baguette"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 48
-    choline: 25
-    riboflavin: 23
+    riboflavin: 24
+    choline: 22
     vitE: 18
-    thiamin: 18
-    vitB12: 18
+    vitB6: 17
+    thiamin: 16
+    vitB12: 16
+    copper: 16
     folate: 15
+    manganese: 14
     pantothenicAcid: 13
-    vitB6: 13
     phosphorus: 13
-    manganese: 13
-    copper: 12
-    vitA: 10
-    zinc: 10
+    zinc: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 75
+    minimallyProcessedPct: 74.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

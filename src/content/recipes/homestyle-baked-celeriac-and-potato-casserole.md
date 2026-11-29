@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: potatoes
     grams: 500
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: baked
   - raw: 1 onion
@@ -57,7 +57,7 @@ ingredients:
     quantity: 3
     item: eggs
     grams: 150
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: baked
   - raw: 350 g plant-based sour cream
@@ -150,24 +150,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2362
+    energyKcal: 560
+    energyKj: 2343
     protein_g: 26.8
-    fat_g: 30.8
+    fat_g: 30.6
     satFat_g: 12.3
-    carbs_g: 48.7
-    fiber_g: 7
-    sugar_g: 6
-    sodium_mg: 1260
-    availableCarb_g: 41.8
+    carbs_g: 47.9
+    fiber_g: 8
+    sugar_g: 6.3
+    sodium_mg: 1266
+    availableCarb_g: 39.9
   glycemic:
-    gi: 42
-    gl: 18
+    gi: 43
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 48
   nutriScore:
     grade: C
     points: 3
@@ -180,15 +180,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 30.2
-    nr: 50.8
-    lim: 20.6
+    score: 5
+    band: moderate
+    nrf: 33.7
+    nr: 54.5
+    lim: 20.8
     penalties:
       satFat: 10.9
       freeSugar: 0
-      sodium: 9.7
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "Trappista cheese"
@@ -200,30 +200,30 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 130
-    phosphorus: 55
-    vitB6: 51
-    copper: 44
-    riboflavin: 40
+    vitK: 131
+    phosphorus: 56
+    vitC: 49
+    vitB6: 49
+    copper: 49
+    riboflavin: 41
     calcium: 40
     selenium: 40
     manganese: 38
-    vitC: 34
-    zinc: 34
+    zinc: 35
     pantothenicAcid: 33
     potassium: 31
-    vitB12: 30
     vitE: 29
-    choline: 26
+    vitB12: 29
     magnesium: 26
-    vitA: 25
-    iron: 24
-    thiamin: 20
+    vitA: 24
+    choline: 24
+    iron: 23
+    thiamin: 19
+    niacin: 18
     folate: 18
-    niacin: 17
   processing:
-    minimallyProcessedPct: 61.4
-    ultraProcessedPct: 6.9
+    minimallyProcessedPct: 61.1
+    ultraProcessedPct: 7
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

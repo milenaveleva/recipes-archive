@@ -45,8 +45,8 @@ ingredients:
     item: red onion
     note: about 70 g
     grams: 70
-    fdcId: 170000
-    matchConfidence: medium
+    fdcId: 790577
+    matchConfidence: high
     cooking: boiled
   - raw: 1 medium onion (about 70 g)
     group: Main ingredients
@@ -141,19 +141,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 263
-    energyKj: 1102
+    energyKcal: 264
+    energyKj: 1105
     protein_g: 13.9
     fat_g: 10.2
     satFat_g: 4
-    carbs_g: 32.1
-    fiber_g: 4.5
-    sugar_g: 5.7
-    sodium_mg: 1145
+    carbs_g: 32.2
+    fiber_g: 4.6
+    sugar_g: 6
+    sodium_mg: 1144
     availableCarb_g: 27.6
   glycemic:
-    gi: 40
-    gl: 11
+    gi: 42
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
@@ -173,19 +173,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.2
-    nr: 55
-    lim: 26.8
+    nrf: 28.3
+    nr: 55.1
+    lim: 26.7
     penalties:
       satFat: 7.6
       freeSugar: 0.3
-      sodium: 18.9
+      sodium: 18.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 40
       - name: "grated Parmesan cheese"
-        pct: 32
+        pct: 31
       - name: "rapeseed or cooking oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -196,21 +196,21 @@ nutrition:
     manganese: 52
     copper: 27
     calcium: 23
-    phosphorus: 22
+    phosphorus: 23
     vitC: 19
     riboflavin: 18
     zinc: 17
     vitA: 16
     thiamin: 16
+    niacin: 16
     vitB6: 16
     magnesium: 16
-    niacin: 15
     pantothenicAcid: 12
     folate: 12
     vitB12: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 64.1
+    minimallyProcessedPct: 64.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

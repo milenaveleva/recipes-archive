@@ -90,7 +90,7 @@ ingredients:
     quantity: 1
     item: cucumber
     grams: 200
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -158,24 +158,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 924
-    energyKj: 3864
+    energyKcal: 929
+    energyKj: 3885
     protein_g: 35.7
     fat_g: 57.7
-    satFat_g: 15.9
-    carbs_g: 74.4
-    fiber_g: 15.8
-    sugar_g: 13.8
+    satFat_g: 15.8
+    carbs_g: 75.9
+    fiber_g: 15.6
+    sugar_g: 14.1
     sodium_mg: 2111
-    availableCarb_g: 58.7
+    availableCarb_g: 60.3
   glycemic:
-    gi: 35
-    gl: 20
+    gi: 34
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 58
   nutriScore:
     grade: C
     points: 3
@@ -190,11 +190,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.3
-    nr: 44.9
-    lim: 18.6
+    nrf: 26.2
+    nr: 44.7
+    lim: 18.5
     penalties:
-      satFat: 8.6
+      satFat: 8.5
       freeSugar: 0.1
       sodium: 9.9
     coverage: 1
@@ -204,33 +204,33 @@ nutrition:
       - name: "brown lentils"
         pct: 25
       - name: "feta cheese"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 232
-    copper: 120
+    vitK: 240
+    copper: 116
     manganese: 94
-    folate: 86
+    folate: 84
     riboflavin: 81
     thiamin: 77
     phosphorus: 57
     zinc: 57
     vitB12: 53
-    vitB6: 52
+    vitB6: 51
     iron: 50
+    pantothenicAcid: 47
     calcium: 47
-    pantothenicAcid: 46
-    vitC: 44
     vitE: 44
     vitA: 43
+    vitC: 43
     magnesium: 34
     niacin: 27
     potassium: 27
-    selenium: 23
+    selenium: 24
     choline: 18
   processing:
-    minimallyProcessedPct: 78.5
+    minimallyProcessedPct: 78.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

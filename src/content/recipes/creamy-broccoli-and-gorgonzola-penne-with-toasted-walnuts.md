@@ -119,20 +119,20 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 30
-    fdcId: 173431
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 947
-    energyKj: 3961
-    protein_g: 39.7
-    fat_g: 58
-    satFat_g: 18.3
+    energyKcal: 943
+    energyKj: 3946
+    protein_g: 39.4
+    fat_g: 57.7
+    satFat_g: 17.9
     carbs_g: 76.7
     fiber_g: 12.9
-    sugar_g: 7
-    sodium_mg: 1985
+    sugar_g: 6.8
+    sodium_mg: 1907
     availableCarb_g: 63.8
   glycemic:
     gi: 43
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.8
+    nrf: 30.2
     nr: 48.5
-    lim: 18.8
+    lim: 18.3
     penalties:
-      satFat: 9.6
+      satFat: 9.5
       freeSugar: 0
-      sodium: 9.1
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -179,23 +179,23 @@ nutrition:
     vitK: 127
     vitC: 120
     copper: 98
-    phosphorus: 62
-    zinc: 55
-    pantothenicAcid: 50
-    calcium: 49
+    phosphorus: 61
+    zinc: 54
+    pantothenicAcid: 49
     vitE: 48
+    calcium: 48
     riboflavin: 47
-    magnesium: 45
+    magnesium: 44
     vitB6: 41
     niacin: 39
     folate: 38
     thiamin: 34
-    vitA: 27
-    vitB12: 26
+    vitA: 26
     iron: 26
+    vitB12: 24
     potassium: 19
   processing:
-    minimallyProcessedPct: 58.9
+    minimallyProcessedPct: 59.1
     ultraProcessedPct: 12.2
     band: moderately-processed
     method: NOVA (energy-weighted)

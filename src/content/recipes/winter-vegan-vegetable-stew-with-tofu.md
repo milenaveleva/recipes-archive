@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 400
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: raw
   - raw: a few drops of lemon juice
@@ -78,18 +78,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1044
-    protein_g: 17.5
-    fat_g: 20.2
-    satFat_g: 2.9
-    carbs_g: 3.8
-    fiber_g: 2.5
-    sugar_g: 1.5
-    sodium_mg: 639
-    availableCarb_g: 1.3
+    energyKcal: 189
+    energyKj: 789
+    protein_g: 10.2
+    fat_g: 16.7
+    satFat_g: 2.5
+    carbs_g: 2.2
+    fiber_g: 1.2
+    sugar_g: 1
+    sodium_mg: 629
+    availableCarb_g: 1
   glycemic:
-    gi: 15
+    gi: 16
     gl: 0
     giBand: low
     glBand: low
@@ -97,48 +97,46 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.8
-    nr: 60.7
-    lim: 16.9
+    score: 4
+    band: low
+    nrf: 26.4
+    nr: 47.7
+    lim: 21.3
     penalties:
-      satFat: 5.7
+      satFat: 6.7
       freeSugar: 0.1
-      sodium: 11.1
+      sodium: 14.5
     coverage: 1
     energySources:
-      - name: "tofu"
-        pct: 58
       - name: "olive oil"
-        pct: 40
+        pct: 53
+      - name: "tofu"
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 55
-    calcium: 53
-    copper: 44
-    vitK: 41
-    selenium: 32
-    iron: 16
-    phosphorus: 15
-    zinc: 15
-    thiamin: 14
-    magnesium: 14
+    vitK: 43
+    manganese: 32
+    selenium: 24
+    copper: 24
+    calcium: 22
+    pantothenicAcid: 18
+    iron: 13
     vitE: 11
+    zinc: 10
   processing:
-    minimallyProcessedPct: 41.4
+    minimallyProcessedPct: 54.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

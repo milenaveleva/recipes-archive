@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 200
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp vegetable oil
@@ -75,8 +75,8 @@ ingredients:
     item: peanut butter
     grams: 32
     milliliters: 29.5736
-    fdcId: 2262072
-    matchConfidence: medium
+    fdcId: 172470
+    matchConfidence: high
     cooking: boiled
   - raw: 250 ml reduced-fat coconut milk
     quantity: 250
@@ -131,24 +131,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2183
-    protein_g: 18.4
-    fat_g: 20.1
+    energyKcal: 492
+    energyKj: 2058
+    protein_g: 14.6
+    fat_g: 18.5
     satFat_g: 7.1
-    carbs_g: 70.5
-    fiber_g: 5.7
-    sugar_g: 3.7
-    sodium_mg: 577
-    availableCarb_g: 64.7
+    carbs_g: 69.6
+    fiber_g: 5
+    sugar_g: 3.8
+    sodium_mg: 556
+    availableCarb_g: 64.6
   glycemic:
-    gi: 67
-    gl: 43
+    gi: 68
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -156,53 +156,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.4
-    nr: 38
-    lim: 11.6
+    nrf: 22
+    nr: 34.2
+    lim: 12.1
     penalties:
-      satFat: 6.8
+      satFat: 7.2
       freeSugar: 0.1
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "brown basmati or jasmine rice"
-        pct: 56
-      - name: "tofu"
-        pct: 14
+        pct: 60
       - name: "peanut butter"
-        pct: 9
+        pct: 10
+      - name: "reduced-fat coconut milk"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 150
-    vitK: 106
-    copper: 63
-    selenium: 45
-    niacin: 44
-    magnesium: 41
-    thiamin: 39
-    phosphorus: 33
+    manganese: 139
+    vitK: 108
+    copper: 52
+    niacin: 42
+    magnesium: 38
+    selenium: 38
+    thiamin: 35
     vitB6: 31
-    calcium: 30
-    zinc: 28
-    iron: 24
-    pantothenicAcid: 17
-    folate: 17
-    riboflavin: 14
+    phosphorus: 29
+    pantothenicAcid: 25
+    zinc: 25
+    iron: 22
+    folate: 15
+    calcium: 15
+    vitE: 14
     vitA: 13
-    potassium: 13
-    vitE: 12
+    riboflavin: 13
+    potassium: 11
   processing:
-    minimallyProcessedPct: 65.5
-    ultraProcessedPct: 2
-    band: moderately-processed
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 2.1
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:

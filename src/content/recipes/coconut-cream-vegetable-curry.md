@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: fresh baby spinach
     grams: 60
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: boiled
   - raw: 56 g chickpeas, dry
@@ -179,15 +179,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 261
-    energyKj: 1092
+    energyKj: 1093
     protein_g: 5.9
     fat_g: 15
     satFat_g: 10.6
-    carbs_g: 29.8
+    carbs_g: 29.9
     fiber_g: 5.9
     sugar_g: 9.8
-    sodium_mg: 830
-    availableCarb_g: 23.7
+    sodium_mg: 826
+    availableCarb_g: 23.8
   glycemic:
     gi: 41
     gl: 10
@@ -203,18 +203,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 47.8
-    nr: 83.4
-    lim: 35.7
+    nrf: 48.9
+    nr: 84.5
+    lim: 35.6
     penalties:
-      satFat: 20.3
+      satFat: 20.2
       freeSugar: 1.6
       sodium: 13.8
     coverage: 1
@@ -230,12 +230,12 @@ nutrition:
   micronutrients:
     vitK: 72
     vitC: 63
-    manganese: 55
-    vitA: 53
+    manganese: 57
+    vitA: 55
     copper: 34
+    iron: 20
     vitB6: 19
     folate: 19
-    iron: 19
     magnesium: 16
     vitE: 15
     pantothenicAcid: 13
@@ -243,6 +243,7 @@ nutrition:
     riboflavin: 11
     phosphorus: 11
     thiamin: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 57.1
     ultraProcessedPct: 2.7

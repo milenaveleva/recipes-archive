@@ -21,7 +21,7 @@ ingredients:
     quantity: 1
     item: organic orange
     grams: 130
-    fdcId: 169919
+    fdcId: 169097
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -61,19 +61,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 948
-    protein_g: 3.9
-    fat_g: 1.1
+    energyKcal: 206
+    energyKj: 861
+    protein_g: 3.5
+    fat_g: 0.9
     satFat_g: 0.3
-    carbs_g: 56.1
-    fiber_g: 11.4
-    sugar_g: 33.9
-    sodium_mg: 46
-    availableCarb_g: 44.8
+    carbs_g: 51.3
+    fiber_g: 8.6
+    sugar_g: 29.8
+    sodium_mg: 44
+    availableCarb_g: 42.7
   glycemic:
-    gi: 48
-    gl: 22
+    gi: 49
+    gl: 21
     giBand: low
     glBand: high
     glBasis: portion
@@ -86,44 +86,44 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 120.5
-    nr: 129.5
-    lim: 9
+    nrf: 110.1
+    nr: 118.9
+    lim: 8.8
     penalties:
       satFat: 0.7
-      freeSugar: 7.5
+      freeSugar: 7.2
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 47
+        pct: 52
       - name: "organic orange"
-        pct: 36
+        pct: 30
       - name: "carrot"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 118
-    manganese: 68
+    vitC: 92
+    manganese: 70
     vitA: 58
-    vitB6: 39
-    copper: 26
-    pantothenicAcid: 20
+    vitB6: 37
+    copper: 25
     potassium: 20
     folate: 19
-    thiamin: 18
-    iron: 16
-    magnesium: 16
-    riboflavin: 15
-    niacin: 14
+    pantothenicAcid: 18
+    thiamin: 16
+    magnesium: 15
+    riboflavin: 14
+    niacin: 13
+    iron: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

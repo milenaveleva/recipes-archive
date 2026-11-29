@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: frozen peas
     grams: 300
-    fdcId: 170016
+    fdcId: 170419
     matchConfidence: high
     cooking: fried
   - raw: 250 g ricotta cheese
@@ -111,18 +111,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2430
-    protein_g: 24.7
+    energyKcal: 584
+    energyKj: 2443
+    protein_g: 24.9
     fat_g: 22.6
     satFat_g: 8
-    carbs_g: 75.5
-    fiber_g: 11.1
-    sugar_g: 6.5
-    sodium_mg: 958
-    availableCarb_g: 64.4
+    carbs_g: 76.1
+    fiber_g: 12
+    sugar_g: 7
+    sodium_mg: 881
+    availableCarb_g: 64.1
   glycemic:
-    gi: 45
+    gi: 46
     gl: 29
     giBand: low
     glBand: medium
@@ -130,26 +130,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.1
-    nr: 39.2
-    lim: 14.1
+    nrf: 28.6
+    nr: 42.1
+    lim: 13.5
     penalties:
-      satFat: 6.9
+      satFat: 6.8
       freeSugar: 0.1
-      sodium: 7.2
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -162,26 +162,27 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 128
-    manganese: 118
-    copper: 54
-    phosphorus: 39
-    niacin: 37
-    riboflavin: 34
-    zinc: 34
-    thiamin: 33
-    magnesium: 31
-    pantothenicAcid: 26
+    manganese: 121
+    copper: 59
+    phosphorus: 41
+    niacin: 38
+    zinc: 37
+    riboflavin: 36
+    vitC: 34
+    thiamin: 34
+    magnesium: 32
     calcium: 26
-    vitK: 24
-    iron: 23
-    vitA: 20
-    vitB6: 19
-    folate: 19
+    vitB6: 23
+    vitK: 22
+    iron: 22
+    pantothenicAcid: 20
+    folate: 20
     vitB12: 19
-    vitC: 18
-    vitE: 13
+    vitA: 15
+    vitE: 14
+    potassium: 10
   processing:
-    minimallyProcessedPct: 74.9
+    minimallyProcessedPct: 75.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

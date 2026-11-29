@@ -55,14 +55,14 @@ ingredients:
     unit: g
     item: baby spinach
     grams: 30
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: fried
   - raw: 1 egg
     quantity: 1
     item: egg
     grams: 50
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: fried
   - raw: 80 g long-grain brown rice (dry)
@@ -102,15 +102,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2103
-    protein_g: 16.1
-    fat_g: 18
+    energyKcal: 501
+    energyKj: 2095
+    protein_g: 16.2
+    fat_g: 17.7
     satFat_g: 2.9
-    carbs_g: 69.6
-    fiber_g: 5.4
-    sugar_g: 3.9
-    sodium_mg: 808
+    carbs_g: 69.9
+    fiber_g: 5.6
+    sugar_g: 4
+    sodium_mg: 805
     availableCarb_g: 64.2
   glycemic:
     gi: 67
@@ -132,10 +132,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 4
-    band: low
-    nrf: 30.5
-    nr: 40.4
+    score: 5
+    band: moderate
+    nrf: 32.4
+    nr: 42.3
     lim: 9.9
     penalties:
       satFat: 2.9
@@ -144,33 +144,33 @@ nutrition:
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
-        pct: 58
+        pct: 59
       - name: "rapeseed oil"
         pct: 18
       - name: "egg"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 153
-    manganese: 118
-    selenium: 60
-    copper: 40
-    niacin: 39
-    thiamin: 37
+    manganese: 124
+    selenium: 61
+    copper: 45
+    niacin: 40
+    riboflavin: 37
     vitC: 36
-    magnesium: 36
-    riboflavin: 35
+    thiamin: 36
+    vitB6: 36
     pantothenicAcid: 35
-    vitB6: 33
-    phosphorus: 33
-    choline: 32
+    magnesium: 35
+    phosphorus: 34
+    choline: 29
     folate: 26
     zinc: 26
+    vitA: 24
     vitE: 24
-    vitA: 19
-    vitB12: 18
-    iron: 15
+    iron: 18
+    vitB12: 16
     potassium: 15
   processing:
     minimallyProcessedPct: 98.3

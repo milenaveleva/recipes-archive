@@ -24,7 +24,7 @@ ingredients:
     item: brown lentils
     note: dry
     grams: 250
-    fdcId: 2644283
+    fdcId: 172420
     matchConfidence: high
     cooking: boiled
   - raw: 300 g grapes
@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: baby spinach
     grams: 100
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: raw
   - raw: 50 g walnuts
@@ -137,19 +137,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 579
-    energyKj: 2423
-    protein_g: 23
-    fat_g: 29.9
+    energyKcal: 580
+    energyKj: 2428
+    protein_g: 23.6
+    fat_g: 29.3
     satFat_g: 6.8
-    carbs_g: 60.7
-    fiber_g: 9.9
+    carbs_g: 61.8
+    fiber_g: 10.1
     sugar_g: 15.3
-    sodium_mg: 970
-    availableCarb_g: 50.8
+    sodium_mg: 966
+    availableCarb_g: 51.7
   glycemic:
-    gi: 27
-    gl: 14
+    gi: 37
+    gl: 19
     giBand: low
     glBand: low
     glBasis: meal
@@ -169,13 +169,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 43.4
-    lim: 13.3
+    nrf: 29.6
+    nr: 42.8
+    lim: 13.2
     penalties:
       satFat: 5.9
       freeSugar: 0.1
-      sodium: 7.3
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -188,25 +188,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 222
-    copper: 79
+    copper: 76
     manganese: 76
     folate: 56
     thiamin: 41
     riboflavin: 37
     iron: 35
     vitB6: 33
-    zinc: 33
-    phosphorus: 31
-    vitC: 30
-    magnesium: 28
+    vitC: 31
+    zinc: 31
+    phosphorus: 27
     pantothenicAcid: 25
+    vitA: 22
     vitE: 21
     vitB12: 21
+    magnesium: 20
     calcium: 19
-    potassium: 19
-    vitA: 17
+    potassium: 17
     choline: 15
-    niacin: 12
+    niacin: 13
     selenium: 10
   processing:
     minimallyProcessedPct: 86.3

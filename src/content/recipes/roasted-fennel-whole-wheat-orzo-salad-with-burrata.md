@@ -40,7 +40,7 @@ ingredients:
     quantity: 1
     item: orange
     grams: 180
-    fdcId: 169919
+    fdcId: 169097
     matchConfidence: high
     cooking: raw
   - raw: 100 g rocket
@@ -110,19 +110,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1123
-    energyKj: 4700
-    protein_g: 37.7
-    fat_g: 70.8
+    energyKcal: 1109
+    energyKj: 4640
+    protein_g: 37.4
+    fat_g: 70.6
     satFat_g: 24.4
-    carbs_g: 96.4
-    fiber_g: 19
-    sugar_g: 22.9
-    sodium_mg: 1619
-    availableCarb_g: 77.4
+    carbs_g: 93.1
+    fiber_g: 17.2
+    sugar_g: 20.1
+    sodium_mg: 1617
+    availableCarb_g: 75.9
   glycemic:
     gi: 42
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -135,18 +135,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.7
-    nr: 44.9
-    lim: 17.1
+    nrf: 25.1
+    nr: 42.4
+    lim: 17.4
     penalties:
-      satFat: 10.9
+      satFat: 11
       freeSugar: 0
       sodium: 6.3
     coverage: 1
@@ -156,31 +156,31 @@ nutrition:
       - name: "whole-wheat orzo pasta"
         pct: 25
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 187
+    manganese: 188
     vitK: 171
-    selenium: 118
-    vitC: 103
-    copper: 89
-    magnesium: 53
-    vitE: 51
-    niacin: 44
+    selenium: 117
+    copper: 88
+    vitC: 85
+    magnesium: 52
+    vitE: 50
     vitA: 43
-    calcium: 43
+    niacin: 42
+    calcium: 41
     folate: 40
-    iron: 38
     zinc: 37
     phosphorus: 36
-    thiamin: 33
-    pantothenicAcid: 32
-    potassium: 30
-    vitB6: 26
+    iron: 35
+    thiamin: 32
+    pantothenicAcid: 31
+    potassium: 29
     riboflavin: 24
+    vitB6: 24
   processing:
-    minimallyProcessedPct: 67.4
+    minimallyProcessedPct: 67
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

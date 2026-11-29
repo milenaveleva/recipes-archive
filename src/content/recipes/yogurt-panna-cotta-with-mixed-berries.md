@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: frozen mixed berries
     grams: 200
-    fdcId: 86001831
+    fdcId: 82013997
     matchConfidence: high
     cooking: boiled
   - raw: 6 g agar powder (divided)
@@ -76,24 +76,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 767
-    protein_g: 4.5
-    fat_g: 4.7
+    energyKcal: 181
+    energyKj: 758
+    protein_g: 4.7
+    fat_g: 4.4
     satFat_g: 2.2
-    carbs_g: 33.7
-    fiber_g: 2.4
-    sugar_g: 28
-    sodium_mg: 63
-    availableCarb_g: 31.3
+    carbs_g: 34.3
+    fiber_g: 3.7
+    sugar_g: 27.9
+    sodium_mg: 65
+    availableCarb_g: 30.6
   glycemic:
-    gi: 56
-    gl: 18
+    gi: 57
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 5
@@ -101,46 +101,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.4
-    nr: 47
-    lim: 26.6
+    score: 5
+    band: moderate
+    nrf: 35.6
+    nr: 62.5
+    lim: 26.9
     penalties:
       satFat: 6.1
-      freeSugar: 19
-      sodium: 1.5
+      freeSugar: 19.2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 35
+        pct: 36
       - name: "plain yogurt"
-        pct: 33
+        pct: 34
       - name: "frozen mixed berries"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 29
-    vitC: 26
-    riboflavin: 12
+    vitC: 46
+    manganese: 18
+    riboflavin: 16
     vitB12: 12
     calcium: 12
     pantothenicAcid: 11
+    magnesium: 10
     phosphorus: 10
+    copper: 10
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 90.8
+    ultraProcessedPct: 9.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

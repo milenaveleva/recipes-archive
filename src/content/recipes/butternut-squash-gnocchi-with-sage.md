@@ -40,8 +40,8 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 20
-    fdcId: 173431
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: boiled
   - raw: 1 egg
     quantity: 1
@@ -78,15 +78,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1715
-    protein_g: 17.1
-    fat_g: 8.6
-    satFat_g: 2.1
+    energyKcal: 409
+    energyKj: 1710
+    protein_g: 17
+    fat_g: 8.5
+    satFat_g: 1.9
     carbs_g: 72.4
     fiber_g: 10
     sugar_g: 3.2
-    sodium_mg: 785
+    sodium_mg: 759
     availableCarb_g: 62.4
   glycemic:
     gi: 67
@@ -98,7 +98,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -109,13 +109,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.3
+    nrf: 47.7
     nr: 58.2
-    lim: 10.9
+    lim: 10.5
     penalties:
-      satFat: 2.5
+      satFat: 2.4
       freeSugar: 0
-      sodium: 8.3
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -132,8 +132,8 @@ nutrition:
     vitA: 53
     magnesium: 34
     niacin: 33
-    phosphorus: 33
     zinc: 33
+    phosphorus: 32
     thiamin: 25
     selenium: 25
     iron: 24
@@ -144,9 +144,9 @@ nutrition:
     riboflavin: 15
     potassium: 14
     folate: 12
-    calcium: 11
+    calcium: 10
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 95.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

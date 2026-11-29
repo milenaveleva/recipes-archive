@@ -26,8 +26,8 @@ ingredients:
     quantity: 1
     item: red bell pepper
     grams: 120
-    fdcId: 170108
-    matchConfidence: medium
+    fdcId: 2258590
+    matchConfidence: high
     cooking: boiled
   - raw: 2 cups baby romaine
     quantity: 2
@@ -69,7 +69,7 @@ ingredients:
     item: chickpeas
     note: dry
     grams: 60
-    fdcId: 2644282
+    fdcId: 173756
     matchConfidence: high
     cooking: boiled
   - raw: 30 ml lime juice
@@ -148,24 +148,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 708
-    energyKj: 2964
-    protein_g: 20.9
-    fat_g: 22.8
+    energyKcal: 713
+    energyKj: 2984
+    protein_g: 20.3
+    fat_g: 22.5
     satFat_g: 3
-    carbs_g: 115.1
-    fiber_g: 23.4
+    carbs_g: 117.4
+    fiber_g: 22.3
     sugar_g: 24.6
-    sodium_mg: 281
-    availableCarb_g: 91.7
+    sodium_mg: 285
+    availableCarb_g: 93.9
   glycemic:
-    gi: 54
-    gl: 49
+    gi: 53
+    gl: 50
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 32
+    measuredGiPct: 33
   nutriScore:
     grade: A
     points: -1
@@ -173,19 +173,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 8
     band: high
-    nrf: 77.8
-    nr: 83.3
-    lim: 5.5
+    nrf: 78
+    nr: 82.2
+    lim: 4.1
     penalties:
       satFat: 2.1
-      freeSugar: 1.6
+      freeSugar: 0.3
       sodium: 1.7
     coverage: 1
     energySources:
@@ -198,27 +198,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 209
-    manganese: 188
-    vitK: 150
-    copper: 89
+    vitC: 224
+    manganese: 204
+    vitK: 155
+    folate: 85
+    copper: 85
     vitA: 70
     vitE: 51
-    folate: 47
-    magnesium: 41
-    potassium: 40
-    iron: 37
-    vitB6: 31
-    phosphorus: 28
-    zinc: 27
-    pantothenicAcid: 24
-    riboflavin: 18
-    calcium: 17
-    thiamin: 14
-    niacin: 13
+    vitB6: 44
+    potassium: 37
+    pantothenicAcid: 35
+    magnesium: 35
+    iron: 34
+    thiamin: 29
+    riboflavin: 29
+    zinc: 25
+    phosphorus: 24
+    niacin: 17
+    choline: 16
+    calcium: 14
   processing:
     minimallyProcessedPct: 93.5
-    ultraProcessedPct: 5.7
+    ultraProcessedPct: 5.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"

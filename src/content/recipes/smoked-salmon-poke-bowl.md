@@ -30,7 +30,7 @@ ingredients:
     item: smoked salmon
     note: sliced
     grams: 100
-    fdcId: 84007864
+    fdcId: 173687
     matchConfidence: high
     cooking: raw
   - raw: 50 g shelled edamame, frozen
@@ -82,7 +82,7 @@ ingredients:
     item: firm tofu
     note: diced
     grams: 50
-    fdcId: 172475
+    fdcId: 174290
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp walnuts, crushed
@@ -101,7 +101,7 @@ ingredients:
     item: toasted sesame seeds
     grams: 9
     milliliters: 14.7868
-    fdcId: 170151
+    fdcId: 170150
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp flaxseeds
@@ -133,19 +133,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1148
-    energyKj: 4802
-    protein_g: 71.6
-    fat_g: 61.4
-    satFat_g: 16.7
-    carbs_g: 87.4
-    fiber_g: 14.9
-    sugar_g: 9.6
-    sodium_mg: 2652
-    availableCarb_g: 72.5
+    energyKcal: 1047
+    energyKj: 4380
+    protein_g: 62
+    fat_g: 54.1
+    satFat_g: 15.8
+    carbs_g: 86.4
+    fiber_g: 14
+    sugar_g: 9.3
+    sodium_mg: 2304
+    availableCarb_g: 72.3
   glycemic:
-    gi: 45
-    gl: 32
+    gi: 47
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
@@ -164,48 +164,48 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.9
-    nr: 45.3
-    lim: 17.3
+    nrf: 28.6
+    nr: 45.7
+    lim: 17.1
     penalties:
-      satFat: 7.3
+      satFat: 7.5
       freeSugar: 0
-      sodium: 10
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "red rice"
-        pct: 25
-      - name: "smoked salmon"
-        pct: 16
+        pct: 27
       - name: "blue cheese"
-        pct: 15
+        pct: 17
+      - name: "smoked salmon"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 215
-    copper: 159
-    niacin: 125
-    phosphorus: 109
-    vitB12: 104
-    selenium: 102
-    thiamin: 98
-    pantothenicAcid: 92
-    magnesium: 89
-    riboflavin: 73
-    vitB6: 73
-    zinc: 70
-    folate: 65
-    calcium: 63
-    iron: 48
+    manganese: 204
+    copper: 186
+    vitB12: 177
+    selenium: 128
+    phosphorus: 95
+    vitD: 92
+    niacin: 92
+    pantothenicAcid: 90
+    magnesium: 82
+    riboflavin: 71
+    zinc: 67
+    folate: 63
+    vitB6: 62
+    thiamin: 60
+    choline: 52
+    iron: 49
+    calcium: 48
     vitC: 43
-    potassium: 38
-    choline: 33
-    vitD: 27
-    vitK: 22
-    vitA: 21
-    vitE: 21
+    potassium: 32
+    vitE: 26
+    vitA: 24
+    vitK: 24
   processing:
-    minimallyProcessedPct: 60.6
+    minimallyProcessedPct: 66.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -213,7 +213,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

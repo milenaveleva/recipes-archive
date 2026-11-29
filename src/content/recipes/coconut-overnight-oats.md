@@ -74,8 +74,8 @@ ingredients:
     group: To top
     item: toasted shredded coconut
     grams: 10
-    fdcId: 170579
-    matchConfidence: medium
+    fdcId: 170170
+    matchConfidence: high
     cooking: raw
   - raw: coconut yogurt
     group: To top
@@ -93,16 +93,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
+    energyKcal: 394
+    energyKj: 1650
     protein_g: 10.4
-    fat_g: 16.9
-    satFat_g: 11.5
-    carbs_g: 53.1
+    fat_g: 17.3
+    satFat_g: 11.8
+    carbs_g: 52.7
     fiber_g: 8.1
     sugar_g: 7.2
     sodium_mg: 11
-    availableCarb_g: 45
+    availableCarb_g: 44.5
   glycemic:
     gi: 55
     gl: 25
@@ -110,7 +110,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 5
@@ -124,11 +124,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.4
-    nr: 32.4
-    lim: 16
+    nrf: 16
+    nr: 32.3
+    lim: 16.3
     penalties:
-      satFat: 14.7
+      satFat: 15
       freeSugar: 1.2
       sodium: 0.1
     coverage: 1
@@ -144,7 +144,7 @@ nutrition:
   micronutrients:
     manganese: 112
     copper: 49
-    selenium: 31
+    selenium: 32
     magnesium: 30
     iron: 26
     phosphorus: 26
@@ -154,7 +154,7 @@ nutrition:
     vitB6: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 73.8
+    minimallyProcessedPct: 73.9
     ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)

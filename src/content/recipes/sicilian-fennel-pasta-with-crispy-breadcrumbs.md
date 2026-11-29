@@ -69,7 +69,7 @@ ingredients:
     unit: g
     item: pine nuts
     grams: 30
-    fdcId: 2346392
+    fdcId: 170591
     matchConfidence: high
     cooking: baked
   - raw: 30 g raisins
@@ -140,16 +140,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2233
-    protein_g: 16.8
-    fat_g: 17.1
+    energyKcal: 536
+    energyKj: 2243
+    protein_g: 16.7
+    fat_g: 17.6
     satFat_g: 2.2
-    carbs_g: 86.8
+    carbs_g: 86.3
     fiber_g: 13
     sugar_g: 13.8
-    sodium_mg: 806
-    availableCarb_g: 73.8
+    sodium_mg: 807
+    availableCarb_g: 73.4
   glycemic:
     gi: 49
     gl: 36
@@ -173,12 +173,12 @@ nutrition:
     score: 4
     band: low
     nrf: 30.3
-    nr: 39.4
+    nr: 39.3
     lim: 9.1
     penalties:
       satFat: 2.1
       freeSugar: 0.4
-      sodium: 6.6
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -190,15 +190,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 171
+    manganese: 167
     selenium: 124
-    copper: 68
-    vitK: 61
+    copper: 69
+    vitK: 64
     niacin: 40
-    magnesium: 34
+    magnesium: 35
     zinc: 32
-    thiamin: 31
     phosphorus: 30
+    thiamin: 29
     vitE: 24
     iron: 23
     pantothenicAcid: 22
@@ -207,8 +207,9 @@ nutrition:
     folate: 19
     riboflavin: 18
     potassium: 16
+    calcium: 10
   processing:
-    minimallyProcessedPct: 90.7
+    minimallyProcessedPct: 90.8
     ultraProcessedPct: 9
     band: minimally-processed
     method: NOVA (energy-weighted)

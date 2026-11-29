@@ -91,6 +91,7 @@ ingredients:
     matchConfidence: none
     excludeFromNutrition: true
     cooking: boiled
+    fdcId: 169291
   - raw: mushrooms, optional
     group: If you prefer a different version
     item: mushrooms

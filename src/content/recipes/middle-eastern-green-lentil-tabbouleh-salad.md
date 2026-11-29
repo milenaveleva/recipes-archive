@@ -24,7 +24,7 @@ ingredients:
     item: green lentils
     note: dry
     grams: 250
-    fdcId: 2644283
+    fdcId: 172420
     matchConfidence: high
     cooking: boiled
   - raw: 250 g cherry tomatoes
@@ -157,19 +157,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 693
-    energyKj: 2899
-    protein_g: 29.9
-    fat_g: 29.4
+    energyKcal: 694
+    energyKj: 2902
+    protein_g: 30.5
+    fat_g: 28.8
     satFat_g: 7.5
-    carbs_g: 85.3
+    carbs_g: 86.1
     fiber_g: 13.8
     sugar_g: 7.8
-    sodium_mg: 1294
-    availableCarb_g: 71.5
+    sodium_mg: 1297
+    availableCarb_g: 72.3
   glycemic:
-    gi: 33
-    gl: 24
+    gi: 40
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
@@ -189,8 +189,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.1
-    nr: 51.1
+    nrf: 35.5
+    nr: 49.5
     lim: 14.1
     penalties:
       satFat: 5.4
@@ -208,24 +208,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 319
-    manganese: 141
-    copper: 91
+    manganese: 136
+    copper: 87
     folate: 62
     thiamin: 60
     vitC: 59
     selenium: 59
-    iron: 52
-    zinc: 49
+    iron: 51
+    zinc: 46
     riboflavin: 44
-    phosphorus: 43
     pantothenicAcid: 42
     vitB6: 41
-    magnesium: 39
+    phosphorus: 40
+    magnesium: 32
     vitE: 28
     niacin: 27
     vitB12: 26
-    calcium: 24
-    potassium: 23
+    calcium: 23
+    potassium: 21
     vitA: 20
     choline: 18
   processing:

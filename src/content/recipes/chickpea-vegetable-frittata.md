@@ -71,8 +71,8 @@ ingredients:
     item: red bell peppers
     note: diced
     grams: 240
-    fdcId: 170108
-    matchConfidence: medium
+    fdcId: 2258590
+    matchConfidence: high
     cooking: fried
   - raw: 1 medium zucchini, diced
     group: Vegetables
@@ -100,8 +100,8 @@ ingredients:
     item: Roma tomato
     note: diced
     grams: 62
-    fdcId: 170457
-    matchConfidence: medium
+    fdcId: 1999634
+    matchConfidence: high
     cooking: fried
   - raw: 225 g white mushrooms, sliced
     group: Vegetables
@@ -144,16 +144,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 657
-    energyKj: 2747
-    protein_g: 35.9
-    fat_g: 16.9
+    energyKcal: 658
+    energyKj: 2753
+    protein_g: 35.7
+    fat_g: 16.8
     satFat_g: 2.1
-    carbs_g: 94.8
-    fiber_g: 20.2
-    sugar_g: 25.3
-    sodium_mg: 118
-    availableCarb_g: 74.6
+    carbs_g: 95.5
+    fiber_g: 19
+    sugar_g: 25.2
+    sodium_mg: 112
+    availableCarb_g: 75.3
   glycemic:
     gi: 39
     gl: 29
@@ -164,7 +164,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -8
+    points: -7
     category: general
     version: "2023"
     coverage: 1
@@ -176,13 +176,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 89
-    nr: 91.3
-    lim: 2.4
+    nrf: 90.6
+    nr: 92.9
+    lim: 2.3
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -194,24 +194,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 319
-    vitC: 203
-    copper: 185
+    vitK: 317
+    vitC: 220
+    copper: 187
     folate: 160
     manganese: 115
-    vitB6: 80
-    thiamin: 71
+    vitB6: 81
+    thiamin: 72
+    riboflavin: 66
     magnesium: 66
-    riboflavin: 63
-    iron: 63
-    pantothenicAcid: 60
+    iron: 62
+    pantothenicAcid: 59
     niacin: 50
     phosphorus: 50
     potassium: 48
-    zinc: 48
+    zinc: 47
     selenium: 41
     vitA: 32
-    vitE: 30
+    vitE: 31
     calcium: 13
   processing:
     minimallyProcessedPct: 100

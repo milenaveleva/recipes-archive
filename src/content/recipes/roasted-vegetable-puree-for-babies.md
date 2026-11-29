@@ -69,7 +69,7 @@ ingredients:
     item: cooking oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 172370
+    fdcId: 171413
     matchConfidence: high
     cooking: baked
   - raw: 100 ml soup broth
@@ -87,7 +87,7 @@ nutrition:
     energyKj: 1297
     protein_g: 4.6
     fat_g: 14.3
-    satFat_g: 2.2
+    satFat_g: 2
     carbs_g: 43.1
     fiber_g: 7.7
     sugar_g: 12.9
@@ -108,18 +108,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 8
-    band: high
-    nrf: 85.4
-    nr: 94.8
-    lim: 9.4
+    score: 9
+    band: excellent
+    nrf: 87.7
+    nr: 96.7
+    lim: 9.1
     penalties:
-      satFat: 3.6
+      satFat: 3.3
       freeSugar: 0.1
       sodium: 5.7
     coverage: 1
@@ -134,14 +134,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 165
-    vitK: 60
+    vitK: 46
     copper: 37
     pantothenicAcid: 29
     vitB6: 29
     manganese: 29
     vitC: 23
+    vitE: 23
     potassium: 21
-    vitE: 18
     thiamin: 18
     magnesium: 14
     riboflavin: 13

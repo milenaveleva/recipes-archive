@@ -93,8 +93,8 @@ ingredients:
     item: tomato paste
     grams: 16
     milliliters: 14.7868
-    fdcId: 170459
-    matchConfidence: medium
+    fdcId: 2685580
+    matchConfidence: high
     cooking: boiled
   - raw: 340 g tomato sauce
     quantity: 340
@@ -142,15 +142,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 550
-    energyKj: 2300
+    energyKj: 2302
     protein_g: 16
     fat_g: 30.2
     satFat_g: 3.5
-    carbs_g: 67.4
-    fiber_g: 15.6
+    carbs_g: 67.5
+    fiber_g: 15.7
     sugar_g: 28.3
     sodium_mg: 1427
-    availableCarb_g: 51.8
+    availableCarb_g: 51.9
   glycemic:
     gi: 23
     gl: 12
@@ -191,7 +191,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 172
+    copper: 171
     manganese: 103
     pantothenicAcid: 82
     vitB6: 82
@@ -206,13 +206,13 @@ nutrition:
     vitE: 35
     phosphorus: 34
     folate: 32
-    vitC: 30
+    vitC: 29
     vitA: 24
     vitK: 20
     choline: 20
-    calcium: 19
+    calcium: 20
   processing:
-    minimallyProcessedPct: 90
+    minimallyProcessedPct: 89.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

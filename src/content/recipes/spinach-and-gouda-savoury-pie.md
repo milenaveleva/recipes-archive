@@ -62,7 +62,7 @@ ingredients:
     quantity: 3
     item: eggs
     grams: 150
-    fdcId: 748967
+    fdcId: 171287
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp ground nutmeg
@@ -93,18 +93,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 367
-    energyKj: 1537
-    protein_g: 11
-    fat_g: 26.6
+    energyKcal: 366
+    energyKj: 1533
+    protein_g: 11.1
+    fat_g: 26.5
     satFat_g: 10.3
-    carbs_g: 21.5
+    carbs_g: 21.4
     fiber_g: 1.4
-    sugar_g: 2.1
-    sodium_mg: 303
+    sugar_g: 2.2
+    sodium_mg: 305
     availableCarb_g: 20
   glycemic:
-    gi: 46
+    gi: 47
     gl: 9
     giBand: low
     glBand: low
@@ -125,9 +125,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.2
-    nr: 26.7
-    lim: 17.6
+    nrf: 9.1
+    nr: 26.8
+    lim: 17.7
     penalties:
       satFat: 14
       freeSugar: 0
@@ -144,23 +144,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 82
-    selenium: 35
-    riboflavin: 23
-    vitA: 22
+    selenium: 34
+    riboflavin: 24
     folate: 22
-    manganese: 19
-    thiamin: 16
+    vitA: 21
+    manganese: 20
+    thiamin: 15
     phosphorus: 14
-    vitB12: 12
-    copper: 12
+    copper: 13
     niacin: 11
-    choline: 11
+    vitB12: 11
     calcium: 11
     iron: 11
     zinc: 11
+    choline: 10
   processing:
-    minimallyProcessedPct: 10.7
-    ultraProcessedPct: 59.3
+    minimallyProcessedPct: 10.5
+    ultraProcessedPct: 59.4
     band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

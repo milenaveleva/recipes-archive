@@ -71,8 +71,8 @@ ingredients:
     item: almonds, roasted and chopped
     note: optional
     grams: 30
-    fdcId: 170158
-    matchConfidence: medium
+    fdcId: 170567
+    matchConfidence: high
     cooking: raw
   - raw: 3 tbsp white miso
     group: Dressing
@@ -112,7 +112,7 @@ ingredients:
     note: toasted
     grams: 16
     milliliters: 29.5736
-    fdcId: 170152
+    fdcId: 170150
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lime juice
@@ -147,19 +147,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 705
-    energyKj: 2950
-    protein_g: 37
-    fat_g: 26
+    energyKcal: 703
+    energyKj: 2940
+    protein_g: 37.1
+    fat_g: 25.8
     satFat_g: 3
-    carbs_g: 89.5
-    fiber_g: 23.9
-    sugar_g: 18.9
-    sodium_mg: 1181
-    availableCarb_g: 65.6
+    carbs_g: 89.4
+    fiber_g: 23.7
+    sugar_g: 18.8
+    sodium_mg: 1178
+    availableCarb_g: 65.7
   glycemic:
     gi: 36
-    gl: 24
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
@@ -172,17 +172,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 57.5
-    nr: 67.8
+    nrf: 59.1
+    nr: 69.3
     lim: 10.3
     penalties:
-      satFat: 2.2
+      satFat: 2.1
       freeSugar: 0.9
       sodium: 7.3
     coverage: 1
@@ -191,33 +191,33 @@ nutrition:
         pct: 23
       - name: "cannellini beans"
         pct: 19
-      - name: "almonds, roasted and chopped"
-        pct: 13
+      - name: "shelled edamame"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 176
+    manganese: 179
+    copper: 142
     vitK: 125
-    copper: 120
     folate: 107
+    iron: 56
     magnesium: 56
     vitC: 55
     vitA: 54
-    iron: 53
-    riboflavin: 51
-    zinc: 48
-    thiamin: 47
-    phosphorus: 44
-    vitE: 42
+    riboflavin: 49
+    thiamin: 46
+    zinc: 46
+    vitE: 43
+    phosphorus: 43
+    vitB6: 38
     potassium: 37
-    vitB6: 35
+    calcium: 28
     pantothenicAcid: 27
     choline: 26
-    niacin: 23
-    calcium: 22
+    niacin: 22
     selenium: 17
   processing:
-    minimallyProcessedPct: 91.5
+    minimallyProcessedPct: 91.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -110,7 +110,7 @@ ingredients:
     item: raisins
     grams: 10.3
     milliliters: 14.7868
-    fdcId: 168166
+    fdcId: 168165
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -130,23 +130,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 609
-    energyKj: 2549
-    protein_g: 20.2
+    energyKj: 2550
+    protein_g: 20.3
     fat_g: 47.9
     satFat_g: 11.2
-    carbs_g: 28.9
-    fiber_g: 10
-    sugar_g: 19.8
+    carbs_g: 29
+    fiber_g: 9.7
+    sugar_g: 19.9
     sodium_mg: 1287
-    availableCarb_g: 19
+    availableCarb_g: 19.3
   glycemic:
-    gi: 27
+    gi: 28
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 54
   nutriScore:
     grade: C
     points: 4
@@ -161,8 +161,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 34.2
+    nrf: 15.6
+    nr: 33.9
     lim: 18.4
     penalties:
       satFat: 9.2
@@ -187,8 +187,8 @@ nutrition:
     manganese: 38
     selenium: 35
     pantothenicAcid: 33
-    riboflavin: 29
     vitB6: 29
+    riboflavin: 28
     niacin: 28
     phosphorus: 24
     potassium: 21
@@ -197,9 +197,9 @@ nutrition:
     vitA: 14
     thiamin: 14
     choline: 14
-    iron: 14
+    iron: 13
+    calcium: 12
     zinc: 12
-    calcium: 11
   processing:
     minimallyProcessedPct: 73.7
     ultraProcessedPct: 3.7

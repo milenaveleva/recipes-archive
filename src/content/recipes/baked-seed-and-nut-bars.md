@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: unsalted almonds
     grams: 350
-    fdcId: 170568
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 100 g frozen cranberries, thawed and patted dry
@@ -88,15 +88,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 657
+    energyKcal: 156
+    energyKj: 651
     protein_g: 5
-    fat_g: 10.2
+    fat_g: 9.9
     satFat_g: 1.3
-    carbs_g: 13.8
-    fiber_g: 2.3
+    carbs_g: 14.1
+    fiber_g: 2.6
     sugar_g: 8.1
-    sodium_mg: 9
+    sodium_mg: 6
     availableCarb_g: 11.5
   glycemic:
     gi: 51
@@ -105,7 +105,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 9
@@ -117,19 +117,19 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.8
-    nr: 44.2
+    score: 5
+    band: moderate
+    nrf: 33.3
+    nr: 46.7
     lim: 13.4
     penalties:
       satFat: 4.2
-      freeSugar: 8.9
+      freeSugar: 9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "unsalted almonds"
-        pct: 44
+        pct: 43
       - name: "honey"
         pct: 16
       - name: "pumpkin seeds"
@@ -138,9 +138,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 29
-    manganese: 24
-    vitE: 21
+    manganese: 25
+    vitE: 22
     magnesium: 16
+    riboflavin: 12
     phosphorus: 10
   processing:
     minimallyProcessedPct: 94.9

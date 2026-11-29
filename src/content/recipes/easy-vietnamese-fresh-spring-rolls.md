@@ -43,7 +43,7 @@ ingredients:
     quantity: 0.5
     item: cucumber
     grams: 100
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 1 carrot
@@ -62,24 +62,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 71
-    energyKj: 299
+    energyKcal: 72
+    energyKj: 302
     protein_g: 2.7
     fat_g: 3.5
     satFat_g: 0.8
-    carbs_g: 7.8
+    carbs_g: 8.1
     fiber_g: 1.4
-    sugar_g: 0.9
+    sugar_g: 1
     sodium_mg: 75
-    availableCarb_g: 6.4
+    availableCarb_g: 6.7
   glycemic:
-    gi: 45
+    gi: 44
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 11
+    measuredGiPct: 10
   nutriScore:
     grade: A
     points: 0
@@ -93,13 +93,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.8
-    nr: 63
-    lim: 10.2
+    nrf: 52.2
+    nr: 62.3
+    lim: 10.1
     penalties:
-      satFat: 5.7
+      satFat: 5.6
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "eggs"
@@ -112,7 +112,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 17
-    vitK: 15
+    vitK: 16
     selenium: 10
   processing:
     minimallyProcessedPct: 100

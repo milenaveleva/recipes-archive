@@ -73,7 +73,7 @@ ingredients:
     item: white miso
     grams: 17.2
     milliliters: 14.7868
-    fdcId: 172442
+    fdcId: 81017044
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp salt
@@ -87,18 +87,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 90
-    energyKj: 378
-    protein_g: 7.1
-    fat_g: 5.6
+    energyKcal: 91
+    energyKj: 379
+    protein_g: 7
+    fat_g: 5.5
     satFat_g: 0.9
-    carbs_g: 4.8
+    carbs_g: 5.1
     fiber_g: 1.5
     sugar_g: 2
-    sodium_mg: 306
-    availableCarb_g: 3.3
+    sodium_mg: 268
+    availableCarb_g: 3.6
   glycemic:
-    gi: 32
+    gi: 34
     gl: 1
     giBand: low
     glBand: low
@@ -107,7 +107,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -117,19 +117,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 6
-    band: moderate
-    nrf: 45
-    nr: 65.3
-    lim: 20.3
+    score: 7
+    band: high
+    nrf: 46.8
+    nr: 65.2
+    lim: 18.3
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 0.6
-      sodium: 14.7
+      sodium: 12.9
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 54
+        pct: 53
       - name: "extra virgin olive oil"
         pct: 22
       - name: "yellow onion"
@@ -137,20 +137,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 21
+    manganese: 20
     thiamin: 19
     copper: 16
     selenium: 14
     calcium: 13
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 40.1
+    minimallyProcessedPct: 40
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
     - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

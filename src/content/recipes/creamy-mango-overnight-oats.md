@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 45
-    fdcId: 2346396
+    fdcId: 169705
     matchConfidence: high
     cooking: raw
   - raw: 100 g Greek yogurt or skyr
@@ -95,18 +95,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1304
-    protein_g: 10.3
-    fat_g: 8.8
+    energyKcal: 314
+    energyKj: 1314
+    protein_g: 11.1
+    fat_g: 9
     satFat_g: 3.6
-    carbs_g: 52
+    carbs_g: 51.4
     fiber_g: 7.8
     sugar_g: 30.9
     sodium_mg: 65
-    availableCarb_g: 44.2
+    availableCarb_g: 43.6
   glycemic:
-    gi: 51
+    gi: 50
     gl: 22
     giBand: low
     glBand: high
@@ -126,9 +126,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 58.2
-    lim: 13.7
+    nrf: 45.9
+    nr: 59.5
+    lim: 13.6
     penalties:
       satFat: 5.7
       freeSugar: 7
@@ -136,30 +136,30 @@ nutrition:
     coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 27
+        pct: 28
       - name: "freeze-dried mango"
         pct: 21
       - name: "Greek yogurt or skyr"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 66
     vitC: 62
-    manganese: 50
-    copper: 42
-    selenium: 28
+    copper: 47
+    thiamin: 23
+    phosphorus: 22
     folate: 21
+    magnesium: 21
     riboflavin: 20
-    phosphorus: 19
-    magnesium: 18
+    selenium: 19
     pantothenicAcid: 17
-    thiamin: 16
     vitB6: 16
     vitB12: 16
+    zinc: 15
     vitE: 13
-    zinc: 13
     niacin: 12
-    iron: 11
+    iron: 12
     potassium: 10
   processing:
     minimallyProcessedPct: 97.1

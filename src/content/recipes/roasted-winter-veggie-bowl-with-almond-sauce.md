@@ -52,8 +52,8 @@ ingredients:
     item: zucchini
     note: cut into 2.5 cm slices
     grams: 200
-    fdcId: 83130627
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: baked
   - raw: ½ yellow bell pepper, chopped
     group: Roasted vegetables
@@ -193,15 +193,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 746
-    energyKj: 3121
+    energyKj: 3120
     protein_g: 31.2
-    fat_g: 29.8
+    fat_g: 30
     satFat_g: 3.3
-    carbs_g: 99.9
-    fiber_g: 22.7
-    sugar_g: 15.2
-    sodium_mg: 299
-    availableCarb_g: 77.2
+    carbs_g: 100.2
+    fiber_g: 23.2
+    sugar_g: 15.5
+    sodium_mg: 307
+    availableCarb_g: 77
   glycemic:
     gi: 44
     gl: 34
@@ -224,13 +224,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.9
-    nr: 74.9
+    nrf: 71.9
+    nr: 75.9
     lim: 4
     penalties:
       satFat: 2.2
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "red quinoa"
@@ -242,25 +242,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 190
-    copper: 119
-    vitC: 112
-    vitK: 89
-    selenium: 88
-    folate: 78
-    vitE: 74
-    magnesium: 66
+    manganese: 193
+    vitC: 125
+    copper: 116
+    vitK: 90
+    selenium: 86
+    folate: 76
+    vitE: 73
+    magnesium: 65
+    riboflavin: 55
+    vitB6: 54
     phosphorus: 53
     iron: 51
-    riboflavin: 50
-    vitB6: 49
-    vitA: 48
-    potassium: 46
+    vitA: 47
     pantothenicAcid: 45
+    potassium: 44
     zinc: 44
-    thiamin: 38
-    niacin: 30
-    calcium: 17
+    thiamin: 40
+    niacin: 32
+    calcium: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

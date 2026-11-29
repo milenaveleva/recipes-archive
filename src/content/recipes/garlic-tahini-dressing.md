@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: raw tahini
     grams: 60
-    fdcId: 84009076
+    fdcId: 169410
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -43,7 +43,7 @@ ingredients:
     item: dates
     note: pitted
     grams: 16
-    fdcId: 171726
+    fdcId: 168191
     matchConfidence: high
     cooking: raw
   - raw: 120 ml water
@@ -58,24 +58,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1192
-    protein_g: 6.5
-    fat_g: 25
-    satFat_g: 3.2
-    carbs_g: 11.3
-    fiber_g: 4.8
-    sugar_g: 5.3
-    sodium_mg: 25
-    availableCarb_g: 6.6
+    energyKcal: 257
+    energyKj: 1077
+    protein_g: 5.7
+    fat_g: 21.2
+    satFat_g: 3
+    carbs_g: 14.9
+    fiber_g: 3.4
+    sugar_g: 5.5
+    sodium_mg: 23
+    availableCarb_g: 11.5
   glycemic:
-    gi: 51
-    gl: 3
+    gi: 37
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 48
   nutriScore:
     grade: D
     points: 11
@@ -83,39 +83,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
-    nrf: 22.9
-    nr: 28.9
-    lim: 6
+    score: 2
+    band: poor
+    nrf: 17.8
+    nr: 23.9
+    lim: 6.1
     penalties:
-      satFat: 5.6
+      satFat: 5.7
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "raw tahini"
-        pct: 70
+        pct: 66
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
       - name: "dates"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 56
-    thiamin: 25
-    magnesium: 24
-    phosphorus: 18
-    manganese: 17
-    zinc: 16
-    niacin: 13
-    selenium: 12
+    copper: 58
+    thiamin: 33
+    manganese: 22
+    phosphorus: 19
+    zinc: 13
+    riboflavin: 12
+    niacin: 12
+    calcium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -124,7 +124,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

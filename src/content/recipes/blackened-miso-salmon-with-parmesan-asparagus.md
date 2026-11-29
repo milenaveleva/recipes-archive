@@ -52,7 +52,7 @@ ingredients:
     item: white miso
     grams: 17.2
     milliliters: 14.7868
-    fdcId: 172442
+    fdcId: 81017044
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
@@ -112,8 +112,8 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 35
-    fdcId: 173431
-    matchConfidence: medium
+    fdcId: 170848
+    matchConfidence: high
     cooking: baked
   - raw: 30 ml lime juice, for the asparagus
     group: Asparagus
@@ -143,7 +143,7 @@ ingredients:
     item: pumpkin seeds
     grams: 7.4
     milliliters: 14.7868
-    fdcId: 170557
+    fdcId: 170556
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sesame seeds
@@ -162,7 +162,7 @@ ingredients:
     unit: g
     item: baby spinach
     grams: 30
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: raw
   - raw: 2 avocados, thinly sliced
@@ -187,19 +187,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1510
-    energyKj: 6319
-    protein_g: 72.7
-    fat_g: 91.8
-    satFat_g: 18.2
-    carbs_g: 110.1
-    fiber_g: 20
-    sugar_g: 24.6
-    sodium_mg: 1772
-    availableCarb_g: 90.1
+    energyKcal: 1507
+    energyKj: 6304
+    protein_g: 72.1
+    fat_g: 91.1
+    satFat_g: 17.7
+    carbs_g: 111.2
+    fiber_g: 20.1
+    sugar_g: 24.5
+    sodium_mg: 1562
+    availableCarb_g: 91.1
   glycemic:
-    gi: 44
-    gl: 40
+    gi: 45
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
@@ -212,20 +212,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 4
     band: low
-    nrf: 27.8
-    nr: 41.3
-    lim: 13.5
+    nrf: 28.9
+    nr: 41.6
+    lim: 12.8
     penalties:
-      satFat: 6
+      satFat: 5.9
       freeSugar: 2.4
-      sodium: 5.1
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "salmon fillets"
@@ -240,33 +240,34 @@ nutrition:
     vitB12: 263
     niacin: 199
     manganese: 194
-    vitK: 182
-    copper: 145
-    vitB6: 130
-    selenium: 122
-    pantothenicAcid: 115
-    vitE: 113
+    vitK: 180
+    copper: 144
+    vitB6: 129
+    selenium: 121
+    vitE: 114
+    pantothenicAcid: 114
     vitD: 99
     phosphorus: 99
     thiamin: 94
-    riboflavin: 82
     folate: 82
-    magnesium: 74
-    zinc: 56
+    riboflavin: 81
+    magnesium: 73
+    iron: 54
     potassium: 54
-    iron: 52
+    zinc: 54
     vitC: 51
-    choline: 47
-    vitA: 32
-    calcium: 31
+    choline: 46
+    vitA: 34
+    calcium: 30
   processing:
-    minimallyProcessedPct: 93
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

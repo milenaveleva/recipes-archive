@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: cucumber
     grams: 100
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 50 g mung bean sprouts
@@ -98,7 +98,7 @@ ingredients:
     item: rice vinegar
     grams: 15
     milliliters: 14.7868
-    fdcId: 173469
+    fdcId: 81017016
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp low-sodium soy sauce
@@ -170,24 +170,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2718
+    energyKcal: 654
+    energyKj: 2736
     protein_g: 34.7
     fat_g: 24
     satFat_g: 3.5
-    carbs_g: 82.8
-    fiber_g: 11.5
-    sugar_g: 16.3
+    carbs_g: 84
+    fiber_g: 11.4
+    sugar_g: 16.5
     sodium_mg: 1698
-    availableCarb_g: 71.3
+    availableCarb_g: 72.6
   glycemic:
     gi: 48
-    gl: 34
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 3
@@ -202,35 +202,35 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 45.1
-    lim: 16.7
+    nrf: 28.2
+    nr: 44.8
+    lim: 16.6
     penalties:
       satFat: 2.7
       freeSugar: 2.7
-      sodium: 11.4
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
         pct: 43
       - name: "sesame oil"
-        pct: 19
+        pct: 18
       - name: "unsalted peanuts"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 140
+    manganese: 139
     selenium: 122
-    copper: 105
-    vitK: 56
+    copper: 103
+    vitK: 60
     niacin: 48
     magnesium: 48
     phosphorus: 43
-    zinc: 41
+    zinc: 42
     vitA: 38
     thiamin: 33
-    folate: 32
+    folate: 31
     pantothenicAcid: 28
     vitB6: 28
     riboflavin: 24
@@ -247,6 +247,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

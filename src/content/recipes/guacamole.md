@@ -21,7 +21,7 @@ ingredients:
     quantity: 2
     item: avocados
     grams: 300
-    fdcId: 171706
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
   - raw: ½ lime
@@ -80,15 +80,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 141
-    energyKj: 590
+    energyKcal: 136
+    energyKj: 568
     protein_g: 2.1
-    fat_g: 11.6
+    fat_g: 11.1
     satFat_g: 1.6
-    carbs_g: 10.2
-    fiber_g: 5.9
-    sugar_g: 2
-    sodium_mg: 48
+    carbs_g: 10.1
+    fiber_g: 5.8
+    sugar_g: 2.2
+    sodium_mg: 47
     availableCarb_g: 4.3
   glycemic:
     gi: 34
@@ -105,38 +105,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 48.3
-    nr: 55.7
-    lim: 7.3
+    nrf: 50.7
+    nr: 58.3
+    lim: 7.6
     penalties:
-      satFat: 5.7
+      satFat: 5.9
       freeSugar: 0.1
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 89
+        pct: 88
       - name: "shallot"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    pantothenicAcid: 23
-    folate: 19
-    copper: 18
-    vitC: 17
-    vitB6: 17
+    pantothenicAcid: 22
+    copper: 19
+    vitC: 18
+    folate: 17
     vitK: 16
-    vitE: 11
-    potassium: 11
+    vitB6: 16
+    vitE: 12
     niacin: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

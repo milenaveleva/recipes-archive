@@ -40,7 +40,7 @@ ingredients:
     item: zucchini
     note: sliced
     grams: 200
-    fdcId: 83130627
+    fdcId: 169291
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
@@ -60,8 +60,8 @@ ingredients:
     item: pak choi
     note: halved, white bases and green tops separated
     grams: 200
-    fdcId: 2685572
-    matchConfidence: medium
+    fdcId: 170390
+    matchConfidence: high
     cooking: fried
   - raw: 15 g fresh ginger, finely chopped
     group: Broth
@@ -174,29 +174,29 @@ ingredients:
     unit: g
     item: toasted sesame seeds
     grams: 10
-    fdcId: 170151
+    fdcId: 170150
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1917
-    protein_g: 15.9
-    fat_g: 12.1
+    energyKcal: 454
+    energyKj: 1901
+    protein_g: 16.3
+    fat_g: 12.3
     satFat_g: 1.8
-    carbs_g: 77.9
-    fiber_g: 13.7
-    sugar_g: 15.9
-    sodium_mg: 806
-    availableCarb_g: 64.3
+    carbs_g: 76.8
+    fiber_g: 13.8
+    sugar_g: 16
+    sodium_mg: 865
+    availableCarb_g: 63
   glycemic:
-    gi: 46
+    gi: 47
     gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -2
@@ -204,24 +204,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 7
     band: high
-    nrf: 59.1
-    nr: 69.4
-    lim: 10.2
+    nrf: 64.4
+    nr: 75.3
+    lim: 10.9
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0.7
-      sodium: 7.7
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "whole-wheat noodle nests"
-        pct: 46
+        pct: 47
       - name: "extra virgin olive oil"
         pct: 13
       - name: "white miso"
@@ -229,27 +229,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 90
-    vitK: 85
-    copper: 72
-    vitC: 55
-    folate: 46
-    selenium: 46
+    vitK: 124
+    manganese: 91
+    vitC: 81
+    copper: 77
+    selenium: 45
+    vitB6: 44
+    folate: 44
     magnesium: 42
-    potassium: 38
-    vitA: 37
-    pantothenicAcid: 33
-    niacin: 32
-    iron: 29
-    vitB6: 28
-    phosphorus: 28
+    niacin: 38
+    potassium: 36
+    pantothenicAcid: 35
+    vitA: 32
+    riboflavin: 32
+    iron: 31
+    thiamin: 29
+    phosphorus: 29
     zinc: 27
-    thiamin: 24
-    riboflavin: 21
-    calcium: 19
-    vitE: 17
+    calcium: 21
+    vitE: 16
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -258,7 +258,6 @@ nutrition:
     - USDA FoodData Central
     - MEXT Standard Tables of Food Composition in Japan 2020
     - ANSES Ciqual French food composition table 2020
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

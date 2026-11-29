@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: fresh baby spinach
     grams: 40
-    fdcId: 1999632
+    fdcId: 168462
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -72,23 +72,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 289
-    energyKj: 1210
+    energyKj: 1211
     protein_g: 5.3
     fat_g: 14.3
     satFat_g: 1.5
-    carbs_g: 38.8
-    fiber_g: 4
+    carbs_g: 38.9
+    fiber_g: 4.1
     sugar_g: 20
-    sodium_mg: 122
+    sodium_mg: 119
     availableCarb_g: 34.8
   glycemic:
-    gi: 60
+    gi: 59
     gl: 21
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: D
     points: 8
@@ -96,15 +96,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 50.3
-    lim: 6.9
+    nrf: 44.5
+    nr: 51.4
+    lim: 6.8
     penalties:
       satFat: 2.6
       freeSugar: 2.4
@@ -123,7 +123,7 @@ nutrition:
     vitK: 69
     vitC: 58
     copper: 44
-    manganese: 41
+    manganese: 43
     vitB6: 22
     vitE: 19
     magnesium: 16

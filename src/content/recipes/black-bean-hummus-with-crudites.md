@@ -145,8 +145,8 @@ ingredients:
     item: yellow bell pepper
     note: cut into wedges
     grams: 150
-    fdcId: 169383
-    matchConfidence: medium
+    fdcId: 2258589
+    matchConfidence: high
     cooking: raw
   - raw: 1 red bell pepper, cut into wedges
     group: Crudités
@@ -154,8 +154,8 @@ ingredients:
     item: red bell pepper
     note: cut into wedges
     grams: 120
-    fdcId: 170108
-    matchConfidence: medium
+    fdcId: 2258590
+    matchConfidence: high
     cooking: raw
   - raw: 3 celery stalks, cut into sticks
     group: Crudités
@@ -178,14 +178,14 @@ nutrition:
   perServing:
     energyKcal: 204
     energyKj: 853
-    protein_g: 8.3
-    fat_g: 5.2
+    protein_g: 8.2
+    fat_g: 5.1
     satFat_g: 0.8
-    carbs_g: 35.2
-    fiber_g: 10.1
-    sugar_g: 9.8
-    sodium_mg: 176
-    availableCarb_g: 25.2
+    carbs_g: 35.5
+    fiber_g: 9.8
+    sugar_g: 10
+    sodium_mg: 174
+    availableCarb_g: 25.4
   glycemic:
     gi: 30
     gl: 7
@@ -208,17 +208,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 165.3
-    nr: 171.3
+    nrf: 156.7
+    nr: 162.7
     lim: 6
     penalties:
       satFat: 2
       freeSugar: 0.3
-      sodium: 3.8
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 40
+        pct: 39
       - name: "diced ripe avocado"
         pct: 23
       - name: "carrots (orange and purple)"
@@ -226,20 +226,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 146
+    vitC: 132
     vitA: 66
-    copper: 41
+    copper: 39
     vitK: 35
     folate: 34
-    vitB6: 27
-    manganese: 27
+    vitB6: 30
+    manganese: 28
+    thiamin: 24
     pantothenicAcid: 24
-    thiamin: 23
     potassium: 23
-    vitE: 20
-    magnesium: 18
-    iron: 17
-    riboflavin: 16
+    riboflavin: 19
+    vitE: 18
+    magnesium: 17
+    iron: 16
     niacin: 15
     phosphorus: 15
     zinc: 11

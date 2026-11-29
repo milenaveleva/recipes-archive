@@ -115,7 +115,7 @@ ingredients:
     item: lime
     note: cut into wedges
     grams: 60
-    fdcId: 168155
+    fdcId: 168156
     matchConfidence: high
     cooking: raw
   - raw: fresh cilantro, a little
@@ -132,29 +132,29 @@ ingredients:
     item: cucumber
     note: sliced
     grams: 150
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 706
-    energyKj: 2953
+    energyKcal: 708
+    energyKj: 2963
     protein_g: 51.1
-    fat_g: 22.8
+    fat_g: 22.7
     satFat_g: 3.8
-    carbs_g: 73.8
-    fiber_g: 5.1
-    sugar_g: 6.7
+    carbs_g: 74.3
+    fiber_g: 4.3
+    sugar_g: 6.9
     sodium_mg: 1915
-    availableCarb_g: 68.7
+    availableCarb_g: 70
   glycemic:
-    gi: 58
+    gi: 57
     gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -169,17 +169,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
-    nr: 46.5
-    lim: 15.3
+    nrf: 30.5
+    nr: 45.9
+    lim: 15.4
     penalties:
       satFat: 2.7
-      freeSugar: 0.8
+      freeSugar: 1
       sodium: 11.8
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 42
+        pct: 41
       - name: "cod fillet"
         pct: 23
       - name: "sunflower oil"
@@ -188,27 +188,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 178
-    manganese: 115
+    manganese: 116
     vitB12: 88
     vitB6: 65
     niacin: 64
     phosphorus: 64
+    vitK: 58
     vitE: 55
-    vitK: 52
     choline: 52
     magnesium: 52
-    copper: 51
+    copper: 47
     thiamin: 45
     riboflavin: 39
     pantothenicAcid: 37
-    zinc: 33
+    zinc: 34
     potassium: 30
-    vitC: 27
-    iron: 21
-    folate: 20
+    vitC: 26
+    iron: 20
+    folate: 19
     vitA: 14
     vitD: 13
-    calcium: 10
   processing:
     minimallyProcessedPct: 98.4
     ultraProcessedPct: 0

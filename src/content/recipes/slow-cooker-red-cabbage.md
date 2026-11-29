@@ -80,7 +80,7 @@ ingredients:
     item: vegetable broth
     grams: 202.9
     milliliters: 200
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tbsp extra virgin olive oil
@@ -94,15 +94,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 667
-    protein_g: 2.2
+    energyKcal: 160
+    energyKj: 668
+    protein_g: 2.3
     fat_g: 2.8
     satFat_g: 0.4
     carbs_g: 34.3
     fiber_g: 5.3
     sugar_g: 26
-    sodium_mg: 48
+    sodium_mg: 109
     availableCarb_g: 29
   glycemic:
     gi: 51
@@ -119,20 +119,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 7
     band: high
-    nrf: 55.4
-    nr: 71
-    lim: 15.6
+    nrf: 54.2
+    nr: 71.4
+    lim: 17.2
     penalties:
       satFat: 1.3
-      freeSugar: 13
-      sodium: 1.3
+      freeSugar: 12.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "Granny Smith apples"
@@ -146,10 +146,10 @@ nutrition:
   micronutrients:
     vitC: 52
     vitK: 41
+    vitB6: 16
     manganese: 16
-    vitB6: 15
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
