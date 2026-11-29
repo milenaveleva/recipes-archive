@@ -601,8 +601,8 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   330137: [{ to: HOUSE_FOODS.greekYogurt, unless: /non-?fat|fat-free|\b0 ?%|skimmed|\bskyr\b/i }],
   2647437: [{ to: 171284, unless: /non-?fat|fat-free|\b0 ?%|skimmed/i }],
   168411: [{ to: 168410, unless: /\b(cooked|prepared)\b/i }],
-  172186: [{ to: 171287, when: /\beggs?\b/i }],
-  172185: [{ to: 171287, when: /\beggs?\b/i }],
+  172186: [{ to: 171287, when: /\beggs?\b/i, unless: /\b(yolks?|whites?)\b/i }],
+  172185: [{ to: 171287, when: /\beggs?\b/i, unless: /\b(yolks?|whites?)\b/i }],
   170004: [{ to: 790646, unless: /saut|caramel/i }],
   173928: [{ to: 171688, when: /\bapples?\b/i, unless: /\b(cooked|stewed|boiled)\b/i }],
   171028: [{ to: 172336, when: /\b(rapeseed|canola)\b/i }],
@@ -611,7 +611,7 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   173470: [{ to: 170938, when: /\bdried\b/i }],
   9000119: [{ to: 171328, when: /\bdried\b/i }],
   172232: [{ to: 171317, when: /\bdried\b/i }],
-  170935: [{ to: 82011069, when: /\bfresh\b|\bleaves\b/i }],
+  170935: [{ to: 82011069, when: /\bfresh\b|\bleaves\b/i, unless: /\b(dried|ground|rubbed)\b/i }],
 };
 
 /** Dry/raw record and its cooked or canned counterpart, for converting a cooked staple to dry by dry matter. */
