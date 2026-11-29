@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT15M
 totalTime: PT25M
 cuisine: American
-course: Appetizer
+course: Sauce
 ingredients:
   - raw: 1 tsp rapeseed oil
     quantity: 1
