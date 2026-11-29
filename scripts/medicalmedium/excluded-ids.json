@@ -2,6 +2,8 @@
   "description": "medicalmedium.com recipe ids the import must never (re)build: recipes removed by the owner (value = \"removed: <reason>\").",
   "ids": {
     "apple-cinnamon-muffins": "removed: deleted by the owner (Apple Cinnamon Muffins)",
-    "apple-crisp": "removed: deleted by the owner (Apple Crisp)"
+    "apple-crisp": "removed: deleted by the owner (Apple Crisp)",
+    "banana-pancakes": "removed: deleted by the owner (Banana Pancakes)",
+    "banana-strawberry-baked-oatmeal": "removed: deleted by the owner (Banana Strawberry Baked Oatmeal)"
   }
 }

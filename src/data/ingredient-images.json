@@ -1971,17 +1971,8 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
-  "171881": {
-    "item": "coffee",
-    "image": "171881.webp",
-    "file": "File:Latte and dark coffee.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg",
-    "author": "Bex Walton",
-    "licence": "CC BY 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
   "171890": {
-    "item": "cold-brew coffee",
+    "item": "shot espresso",
     "image": "171890.webp",
     "file": "File:Preparation of cold brew coffee 06.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Preparation_of_cold_brew_coffee_06.jpg",
@@ -2015,15 +2006,6 @@
     "author": "Peachyeung316",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "172177": {
-    "item": "Brie cheese",
-    "image": "172177.webp",
-    "file": "File:Brie 01.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Brie_01.jpg",
-    "author": "Coyau",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "172231": {
     "item": "ground turmeric",
@@ -2410,7 +2392,7 @@
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
   "173944": {
-    "item": "ripe banana",
+    "item": "banana",
     "image": "173944.webp",
     "file": "File:Bananas on black background 02.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Bananas_on_black_background_02.jpg",
@@ -3617,7 +3599,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "81017083": {
-    "item": "active dry yeast",
+    "item": "dried yeast",
     "image": "81017083.webp",
     "file": "File:Spoon with active dry yeast for baking bread.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Spoon_with_active_dry_yeast_for_baking_bread.jpg",
@@ -3809,15 +3791,6 @@
     "author": "Thriving Vegetarian",
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
-  "82020584": {
-    "item": "vine tomatoes",
-    "image": "82020584.webp",
-    "file": "File:Grape tomatoes on the vine at Ljubljana Central Market.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Grape_tomatoes_on_the_vine_at_Ljubljana_Central_Market.JPG",
-    "author": "domdomegg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "82020906": {
     "item": "silken tofu",
@@ -4124,15 +4097,6 @@
     "file": "File:BasilPesto.JPG",
     "source": "https://commons.wikimedia.org/wiki/File:BasilPesto.JPG",
     "author": "Ɱ",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "item:aluminum-free baking powder": {
-    "item": "aluminum-free baking powder",
-    "image": "item-aluminum-free-baking-powder.webp",
-    "file": "File:BakingPowder.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:BakingPowder.jpg",
-    "author": "Lou Sander",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },

@@ -1,4 +1,7 @@
 {
   "description": "Samsung Food recipe ids the import must never (re)build: recipes removed by the owner (value = \"removed: <reason>\").",
-  "ids": {}
+  "ids": {
+    "1011d31f9e598b516079e7621fe5a0f8f802e797f66": "removed: deleted by the owner (Honey BBQ Sauce)",
+    "107019b3f2fc9fa7ab6b598939f51e857bd": "removed: deleted by the owner (Coconut Bacon)"
+  }
 }
