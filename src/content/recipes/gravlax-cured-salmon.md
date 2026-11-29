@@ -71,11 +71,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: plastic wrap
-    item: plastic wrap
-    matchConfidence: none
-    excludeFromNutrition: true
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 282

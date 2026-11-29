@@ -103,14 +103,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: raw
-  - raw: 1 sheet cling film
-    group: You will also need
-    quantity: 1
-    item: sheet cling film
-    fdcId: 174158
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: raw
   - raw: 1 tsp salt
     group: Pantry staples
     quantity: 1

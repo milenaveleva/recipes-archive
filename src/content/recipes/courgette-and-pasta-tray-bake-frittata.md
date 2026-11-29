@@ -94,14 +94,6 @@ ingredients:
     fdcId: 170457
     matchConfidence: high
     cooking: baked
-  - raw: 1 sheet baking parchment
-    group: Equipment
-    quantity: 1
-    item: sheet baking parchment
-    grams: 5
-    matchConfidence: none
-    excludeFromNutrition: true
-    cooking: baked
   - raw: 1 tbsp basil pesto
     group: For serving (optional)
     quantity: 1

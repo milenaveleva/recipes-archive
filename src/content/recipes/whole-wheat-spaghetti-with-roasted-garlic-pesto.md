@@ -86,15 +86,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 piece aluminium foil (about 30 × 30 cm)
-    group: Pantry staples
-    quantity: 1
-    unit: piece
-    item: aluminium foil
-    note: about 30 × 30 cm
-    matchConfidence: none
-    excludeFromNutrition: true
-    cooking: baked
   - raw: 1 pinch salt
     group: Pantry staples
     quantity: 1

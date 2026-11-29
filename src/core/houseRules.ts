@@ -13,6 +13,7 @@
  *     sweetener but honey. Read from the line text and the matched food.
  *   - FORBIDDEN_WORDING [error]: "handful", "≈" conversion notes, substitution annotations
  *     ("in place of", "instead of", …), and "dried"/"uncooked" on a staple (the lists say "dry").
+ *   - KITCHEN_EQUIPMENT [error]: baking paper, foil, cling film, string, jars listed as ingredients
  *   - MEAT_SUGGESTION [error]: the method or tips suggest adding meat.
  *   - NOT_DRY_STAPLE [error]: a grain, pasta or pulse listed canned/cooked instead of as the
  *     dry record, its note just "dry" and its soaking and cooking a method step
@@ -223,6 +224,12 @@ const FOOD_COOKED_STATE = /\b(cooked|boiled|canned|drained|steamed|microwaved|re
 const SUBSTITUTION = /\b(in place of|instead of|replaces? the|replacing|swap(ped)? for|classic version)\b/;
 const STAPLE_STATE_WORD = /\b(dried|uncooked)\b/;
 
+/** Kitchen kit that imported recipes sometimes list as an ingredient; it belongs in the method, not the list. */
+const KITCHEN_KIT = /^(?:\d+\s*)?(?:(?:pieces?|sheets?|rolls?) (?:of )?)?(?:baking paper|baking parchment|parchment(?: paper)?|greaseproof paper|cling ?film|plastic wrap|(?:aluminium|aluminum|tin) foil|foil|kitchen (?:string|twine|paper)|butcher'?s twine|skewers?|toothpicks?|cocktail sticks?|muffin (?:cases|liners)|cupcake liners|(?:preserving|glass|mason|kilner) jars?|jars?)$/i;
+export function isKitchenKit(item: string): boolean {
+  return KITCHEN_KIT.test(item.trim());
+}
+
 /** Wording problems on one line (raw, item, note). */
 export function wordingProblems(ing: Pick<ValidatableIngredient, 'raw' | 'item' | 'note'>): string[] {
   const text = fold(`${ing.raw} ${ing.item ?? ''} ${ing.note ?? ''}`);
@@ -285,6 +292,7 @@ export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number,
     const food = ing.fdcId != null ? foodById.get(ing.fdcId) : undefined;
     const why = forbiddenReason(`${item} ${ing.note ?? ''}`, food);
     if (why) out.push({ severity: 'error', code: 'FORBIDDEN_INGREDIENT', ingredientIndex: idx, message: `${label(ing)}: ${why}` });
+    if (isKitchenKit(item)) out.push({ severity: 'error', code: 'KITCHEN_EQUIPMENT', ingredientIndex: idx, message: `${label(ing)}: kitchen kit, not an ingredient; drop the line` });
     for (const w of wordingProblems(ing)) out.push({ severity: 'error', code: 'FORBIDDEN_WORDING', ingredientIndex: idx, message: `${label(ing)}: ${w}` });
     const nd = notDryStaple(ing, food);
     if (nd) out.push({ severity: 'error', code: 'NOT_DRY_STAPLE', ingredientIndex: idx, message: `${label(ing)}: ${nd}` });

@@ -60,12 +60,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: medium
     cooking: raw
-  - raw: cling film
-    group: Equipment
-    item: cling film
-    matchConfidence: none
-    excludeFromNutrition: true
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 630

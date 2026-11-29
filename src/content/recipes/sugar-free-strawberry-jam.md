@@ -45,11 +45,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: glass jars
-    item: glass jars
-    matchConfidence: none
-    excludeFromNutrition: true
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 227

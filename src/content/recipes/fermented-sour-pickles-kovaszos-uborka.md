@@ -50,14 +50,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1.7 l preserving jar
-    quantity: 1.7
-    unit: l
-    item: preserving jar
-    milliliters: 1700
-    matchConfidence: none
-    excludeFromNutrition: true
-    cooking: raw
   - raw: 2 tbsp salt
     quantity: 2
     unit: tbsp

@@ -97,13 +97,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: aluminium foil
-    group: Also needed
-    item: aluminium foil
-    grams: 5
-    matchConfidence: none
-    excludeFromNutrition: true
-    cooking: baked
   - raw: salt, to taste
     group: Pantry staples
     item: salt

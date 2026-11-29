@@ -76,12 +76,6 @@ ingredients:
     fdcId: 170845
     matchConfidence: high
     cooking: baked
-  - raw: 1 sheet baking paper
-    quantity: 1
-    item: sheet baking paper
-    matchConfidence: none
-    excludeFromNutrition: true
-    cooking: baked
   - raw: salt, 1 pinch
     quantity: 1
     unit: pinch

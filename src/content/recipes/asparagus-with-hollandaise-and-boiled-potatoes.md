@@ -93,14 +93,6 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
-  - raw: 1 piece kitchen string
-    group: You will also need
-    quantity: 1
-    unit: piece
-    item: kitchen string
-    matchConfidence: none
-    excludeFromNutrition: true
-    cooking: boiled
   - raw: 1 tbsp + 1 pinch salt
     quantity: 1
     unit: tbsp

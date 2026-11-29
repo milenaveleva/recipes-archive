@@ -63,12 +63,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 sheet baking paper
-    quantity: 1
-    item: sheet baking paper
-    matchConfidence: none
-    excludeFromNutrition: true
-    cooking: baked
   - raw: 100 g salad leaves
     quantity: 100
     unit: g

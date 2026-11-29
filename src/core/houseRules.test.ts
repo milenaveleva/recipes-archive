@@ -4,6 +4,7 @@ import {
   normalizeRecipe,
   normalizeIngredient,
   forbiddenReason,
+  isKitchenKit,
   meatSuggestions,
   findDuplicateRecipes,
   oliveOilAmount,
@@ -436,5 +437,14 @@ describe('there is no Salad or Breakfast course', () => {
     expect(r.changes.some((c) => /no Salad course/.test(c))).toBe(true);
     const b = normalizeRecipe({ title: 'Porridge', course: 'Breakfast', servings: 2, ingredients: [], steps: [] });
     expect(b.value.course).toBe('Main Course');
+  });
+});
+
+describe('kitchen kit is not an ingredient', () => {
+  it.each(['sheet baking paper', 'baking parchment', 'cling film', 'plastic wrap', 'aluminium foil', 'kitchen string', 'preserving jar', 'glass jars', '1 piece aluminium foil'])('flags %s', (item) => {
+    expect(isKitchenKit(item)).toBe(true);
+  });
+  it.each(['parchment-baked salmon', 'jarred roasted peppers', 'nori sheets', 'rice paper', 'string beans'])('keeps %s', (item) => {
+    expect(isKitchenKit(item)).toBe(false);
   });
 });
