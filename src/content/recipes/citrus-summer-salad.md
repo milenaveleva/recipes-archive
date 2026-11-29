@@ -12,7 +12,7 @@ servings: 2
 prepTime: PT10M
 totalTime: PT10M
 cuisine: Mediterranean
-course: Side Dish
+course: Appetizer
 ingredients:
   - raw: 190 g lettuce, chopped
     quantity: 190

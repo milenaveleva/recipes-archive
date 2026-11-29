@@ -13,7 +13,7 @@ prepTime: PT5M
 cookTime: PT15M
 totalTime: PT20M
 cuisine: Korean
-course: Side Dish
+course: Appetizer
 ingredients:
   - raw: 12 eggs
     group: Eggs
