@@ -13,7 +13,7 @@ prepTime: PT10M
 cookTime: PT15M
 totalTime: PT25M
 cuisine: Japanese
-course: Main Course
+course: Soup
 ingredients:
   - raw: 2 cloves garlic, minced
     group: Broth
@@ -125,13 +125,13 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
-  - raw: 160 g whole-wheat ramen noodles, dry
+  - raw: 180 g whole-wheat ramen noodles, dry
     group: Noodles
-    quantity: 160
+    quantity: 180
     unit: g
     item: whole-wheat ramen noodles
     note: dry
-    grams: 160
+    grams: 180
     fdcId: 82009870
     matchConfidence: medium
     cooking: boiled
@@ -193,24 +193,24 @@ ingredients:
     cooking: blanched
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2556
-    protein_g: 27.1
-    fat_g: 18.4
+    energyKcal: 646
+    energyKj: 2703
+    protein_g: 28.3
+    fat_g: 18.6
     satFat_g: 3.7
-    carbs_g: 89.6
-    fiber_g: 11.7
-    sugar_g: 13.8
-    sodium_mg: 2673
-    availableCarb_g: 78
+    carbs_g: 97
+    fiber_g: 12.3
+    sugar_g: 14
+    sodium_mg: 2674
+    availableCarb_g: 84.7
   glycemic:
     gi: 46
-    gl: 35
+    gl: 39
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 2
@@ -218,53 +218,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 3
     band: low
-    nrf: 23.7
-    nr: 46.1
-    lim: 22.4
+    nrf: 23.6
+    nr: 44.8
+    lim: 21.2
     penalties:
-      satFat: 3
+      satFat: 2.9
       freeSugar: 0.3
-      sodium: 19
+      sodium: 18
     coverage: 1
     energySources:
       - name: "whole-wheat ramen noodles"
-        pct: 46
+        pct: 49
       - name: "eggs"
-        pct: 12
+        pct: 11
       - name: "toasted sesame oil"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 101
+    manganese: 109
     copper: 72
     riboflavin: 58
-    selenium: 55
+    selenium: 56
+    pantothenicAcid: 50
     vitK: 49
-    pantothenicAcid: 49
     vitB12: 42
+    zinc: 41
     vitA: 40
-    zinc: 39
-    iron: 37
-    thiamin: 34
-    phosphorus: 34
-    magnesium: 33
+    iron: 38
+    thiamin: 36
+    magnesium: 35
+    phosphorus: 35
+    folate: 32
     vitC: 31
     vitB6: 31
-    folate: 31
     choline: 29
     niacin: 26
-    potassium: 19
+    potassium: 20
     calcium: 16
   processing:
-    minimallyProcessedPct: 84.6
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
