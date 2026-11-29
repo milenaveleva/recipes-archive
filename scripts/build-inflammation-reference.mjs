@@ -68,7 +68,8 @@ function robustStats(values) {
 
 function build({ PARAMS, pooledDensities, rawScore, scoreComposition }, { nutrientsFor }) {
   log('→ reading composition data…');
-  const foods = read('src/data/usda-foods.json');
+  // National-table records (`secondary`) repeat foods USDA already carries; the referent is the USDA corpus.
+  const foods = read('src/data/usda-foods.json').filter((f) => !f.secondary);
   const polyphenols = read('src/data/polyphenols.json');
   const { fallbackMinN = 50 } = read('src/data/fii-parameters.json');
   const items = foods.map((f) => ({ grams: 100, nutrients: nutrientsFor(f, polyphenols), fdcId: f.fdcId }));

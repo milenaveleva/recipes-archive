@@ -62,7 +62,7 @@ ingredients:
     unit: tbsp
     item: dried cranberries
     note: unsweetened
-    grams: 6
+    grams: 40
     milliliters: 59.1472
     fdcId: 9000120
     matchConfidence: high
@@ -89,72 +89,74 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 464
-    energyKj: 1940
-    protein_g: 10.9
-    fat_g: 20.7
+    energyKcal: 512
+    energyKj: 2143
+    protein_g: 11.5
+    fat_g: 20.9
     satFat_g: 2.6
-    carbs_g: 71.2
-    fiber_g: 10.3
-    sugar_g: 14.4
-    sodium_mg: 28
-    availableCarb_g: 60.8
+    carbs_g: 84.1
+    fiber_g: 14.6
+    sugar_g: 18.5
+    sodium_mg: 31
+    availableCarb_g: 69.5
   glycemic:
-    gi: 24
-    gl: 14
+    gi: 28
+    gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 14
+    measuredGiPct: 13
   nutriScore:
     grade: A
     points: -5
     category: general
     version: "2023"
-    coverage: 0.34
+    coverage: 0.36
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.3
-    nr: 58.3
-    lim: 14
+    score: 7
+    band: high
+    nrf: 47.2
+    nr: 59.5
+    lim: 12.3
     penalties:
-      satFat: 2.8
-      freeSugar: 10.9
+      satFat: 2.5
+      freeSugar: 9.4
       sodium: 0.3
-    coverage: 0.34
+    coverage: 0.36
     energySources:
       - name: "acorn squash"
-        pct: 39
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 23
       - name: "walnuts"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 179
+    copper: 187
     selenium: 112
-    pantothenicAcid: 95
-    riboflavin: 85
-    manganese: 77
+    pantothenicAcid: 103
+    manganese: 93
+    riboflavin: 87
     niacin: 68
     thiamin: 66
-    potassium: 56
-    vitB6: 54
-    vitC: 48
-    magnesium: 43
-    phosphorus: 37
-    zinc: 31
+    potassium: 58
+    vitB6: 56
+    vitC: 47
+    magnesium: 45
+    phosphorus: 38
+    zinc: 32
     folate: 28
-    iron: 26
-    calcium: 17
-    vitE: 14
+    iron: 27
+    vitE: 26
+    calcium: 18
+    vitK: 13
+    choline: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

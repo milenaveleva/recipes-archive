@@ -2366,7 +2366,7 @@
   "9000117": { "gi": 15, "giSource": "non-starchy / minor carb source (nominal)", "giConfidence": "low" },
   "9000118": { "gi": 52, "giSource": "Atkinson global category median", "giConfidence": "predicted" },
   "9000119": { "gi": 15, "giSource": "non-starchy / minor carb source (nominal)", "giConfidence": "low" },
-  "9000120": { "gi": 59, "giSource": "predicted (sugar + FRUIT AND FRUIT PRODUCTS starch proxy)", "giConfidence": "predicted" },
+  "9000120": { "gi": 58, "giSource": "predicted (sugar + FRUIT AND FRUIT PRODUCTS starch proxy)", "giConfidence": "predicted" },
   "9000121": { "gi": 57, "giSource": "predicted (sugar + SOUPS starch proxy)", "giConfidence": "predicted" },
   "9000122": { "gi": 61, "giSource": "predicted (sugar + SOUPS starch proxy)", "giConfidence": "predicted" },
   "9000123": { "gi": 52, "giSource": "predicted (sugar + PASTA AND NOODLES starch proxy)", "giConfidence": "predicted" },
