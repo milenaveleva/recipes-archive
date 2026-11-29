@@ -1,0 +1,246 @@
+---
+title: Squash Soup with Roasted Apples
+description: Roasted butternut squash, apple and carrot blended with onion, garlic, garam masala, ginger, vegetable stock and reduced-fat coconut milk, finished with sesame oil, soy sauce, nutritional yeast and toasted pumpkin seeds.
+image: ./images/squash-soup-with-roasted-apples.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1769354966/v3/user-recipes/19f0e3b5ad8b8db3a2b6a442213bb566.jpg
+imageAlt: Squash Soup with Roasted Apples
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107019bf5c7d07971d49d4792239ca684be
+  kcalPerServing: 481
+servings: 4
+prepTime: PT20M
+cookTime: PT50M
+totalTime: PT1H10M
+cuisine: Indian
+course: Soup
+ingredients:
+  - raw: 1 medium onion, diced
+    quantity: 1
+    unit: medium
+    item: onion
+    note: diced
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic, minced
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 900 g butternut squash, peeled, seeded and cubed
+    quantity: 900
+    unit: g
+    item: butternut squash
+    note: peeled, seeded and cubed
+    grams: 900
+    fdcId: 169295
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 Honeycrisp apples, peeled, cored and diced
+    quantity: 2
+    item: Honeycrisp apples
+    note: peeled, cored and diced
+    grams: 300
+    fdcId: 1750343
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 large carrots, peeled and chopped
+    quantity: 2
+    unit: large
+    item: carrots
+    note: peeled and chopped
+    grams: 144
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp garam masala
+    quantity: 1
+    unit: tsp
+    item: garam masala
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 170924
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: ½ tsp ground ginger
+    quantity: 0.5
+    unit: tsp
+    item: ground ginger
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: fried
+  - raw: 960 ml low-sodium vegetable stock
+    quantity: 960
+    unit: ml
+    item: low-sodium vegetable stock
+    grams: 896.7
+    milliliters: 960
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 240 ml reduced-fat coconut milk
+    quantity: 240
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 243.5
+    milliliters: 240
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 tbsp pumpkin seeds, toasted
+    group: To serve
+    quantity: 4
+    unit: tbsp
+    item: pumpkin seeds
+    note: toasted
+    grams: 29.5
+    milliliters: 59.1472
+    fdcId: 170557
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 tbsp extra virgin olive oil
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp toasted sesame oil
+    group: To serve
+    quantity: 4
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 54.4
+    milliliters: 59.1472
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tbsp low-sodium soy sauce
+    group: To serve
+    quantity: 4
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 tbsp nutritional yeast
+    group: To serve
+    quantity: 4
+    unit: tbsp
+    item: nutritional yeast
+    grams: 20
+    milliliters: 59.1472
+    fdcId: 82011009
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 539
+    energyKj: 2254
+    protein_g: 9.7
+    fat_g: 36.8
+    satFat_g: 9.2
+    carbs_g: 51.4
+    fiber_g: 9.3
+    sugar_g: 18.7
+    sodium_mg: 1197
+    availableCarb_g: 42.1
+  glycemic:
+    gi: 48
+    gl: 20
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 58
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 0.9
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.3
+  balance:
+    score: 7
+    band: high
+    nrf: 55.6
+    nr: 74.9
+    lim: 19.3
+    penalties:
+      satFat: 9.5
+      freeSugar: 0.1
+      sodium: 9.7
+    coverage: 0.89
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "toasted sesame oil"
+        pct: 22
+      - name: "butternut squash"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 161
+    thiamin: 74
+    manganese: 63
+    vitC: 50
+    copper: 46
+    vitE: 39
+    magnesium: 38
+    vitB6: 32
+    niacin: 30
+    pantothenicAcid: 29
+    potassium: 28
+    folate: 27
+    phosphorus: 24
+    iron: 22
+    riboflavin: 20
+    zinc: 17
+    vitK: 16
+    calcium: 12
+  processing:
+    minimallyProcessedPct: 87.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the oven to 190°C. Toss the squash, apples and carrots with half of the olive oil and spread on a lined tray.
+2. Roast for 25–30 minutes, until tender and lightly caramelised.
+3. Heat the rest of the olive oil in a large pot over medium-low heat and cook the onion for 5–6 minutes, until soft and translucent.
+4. Add the garlic and cook for 30–45 seconds off the direct heat, then stir in the garam masala and ginger for 30 seconds.
+5. Add the roasted vegetables, stock and coconut milk, bring to a gentle simmer and cook for 10–12 minutes.
+6. Blend until smooth, return to the pot and warm through for 2–3 minutes.
+7. Ladle into four bowls and finish each with 1 tbsp each of sesame oil, soy sauce, nutritional yeast and pumpkin seeds.

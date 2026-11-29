@@ -1,0 +1,234 @@
+---
+title: Stuffed Sweet Potato
+description: A roasted sweet potato filled with chili-lime chickpeas, roasted grape tomatoes and lime-mashed avocado, finished with radishes, jalapeño and cilantro.
+image: ./images/stuffed-sweet-potato.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1703281074/v3/user-recipes/d6cd8f8cdccbdcb63521eb5f2e841090.jpg
+imageAlt: Stuffed Sweet Potato
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107018c9142b1847d1eaec942f19150e601
+  kcalPerServing: 549
+servings: 1
+prepTime: PT15M
+cookTime: PT45M
+totalTime: PT1H
+cuisine: Mexican
+course: Main Course
+ingredients:
+  - raw: 350 g sweet potato
+    quantity: 350
+    unit: g
+    item: sweet potato
+    grams: 350
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 96 g grape tomatoes
+    quantity: 96
+    unit: g
+    item: grape tomatoes
+    grams: 96
+    fdcId: 321360
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 radishes
+    quantity: 4
+    item: radishes
+    grams: 20
+    fdcId: 169276
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large jalapeño pepper
+    quantity: 1
+    unit: large
+    item: jalapeño pepper
+    grams: 20
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g arugula (optional)
+    quantity: 20
+    unit: g
+    item: arugula
+    note: optional
+    grams: 20
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 g chickpeas, dry
+    quantity: 16
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 16
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ avocado
+    quantity: 0.5
+    item: avocado
+    grams: 70
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lime juice
+    quantity: 30
+    unit: ml
+    item: lime juice
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 lime, cut into wedges
+    quantity: 1
+    item: lime
+    note: cut into wedges
+    grams: 30
+    fdcId: 168156
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp pomegranate seeds (optional)
+    quantity: 1
+    unit: tbsp
+    item: pomegranate seeds
+    note: optional
+    grams: 10.9
+    milliliters: 14.7868
+    fdcId: 169134
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 g cilantro, fresh
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp chili powder
+    quantity: 1
+    unit: tsp
+    item: chili powder
+    grams: 2.7
+    milliliters: 4.92892
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 676
+    energyKj: 2827
+    protein_g: 12.9
+    fat_g: 26.5
+    satFat_g: 3.8
+    carbs_g: 106.2
+    fiber_g: 22.2
+    sugar_g: 26.9
+    sodium_mg: 302
+    availableCarb_g: 84
+  glycemic:
+    gi: 42
+    gl: 34
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 93.8
+    nr: 99.1
+    lim: 5.4
+    penalties:
+      satFat: 2.8
+      freeSugar: 0.6
+      sodium: 1.9
+    coverage: 1
+    energySources:
+      - name: "sweet potato"
+        pct: 45
+      - name: "extra virgin olive oil"
+        pct: 18
+      - name: "avocado"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 270
+    vitC: 119
+    copper: 100
+    manganese: 86
+    pantothenicAcid: 82
+    vitB6: 72
+    vitK: 65
+    vitE: 50
+    folate: 48
+    potassium: 48
+    thiamin: 39
+    riboflavin: 37
+    magnesium: 37
+    niacin: 30
+    iron: 25
+    phosphorus: 25
+    zinc: 23
+    choline: 17
+    calcium: 15
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat the oven to 200°C. Rub the sweet potato and the grape tomatoes with the olive oil.
+3. Roast the sweet potato for 45–60 minutes, until a fork slides in easily. Roast the tomatoes on a sheet pan for the last 15–20 minutes, until they burst and colour.
+4. Meanwhile put the chickpeas in a bowl with half of the lemon juice and the chili powder and leave them to marinate.
+5. Mash the avocado in a small bowl with the lime juice and the rest of the lemon juice until creamy.
+6. Thinly slice the radishes and the jalapeño.
+7. Split the sweet potato open (peel it if you prefer) and spoon over the chickpeas, then the roasted tomatoes and some of the jalapeño.
+8. Top with the avocado mash, the arugula, the pomegranate seeds, chopped cilantro, the radishes and the rest of the jalapeño, and serve with the lime wedges.

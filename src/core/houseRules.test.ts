@@ -216,6 +216,7 @@ describe('forbiddenReason allowlist (the documented exceptions)', () => {
     'butter beans', 'plant-based cooking cream', 'cream cheese', 'coconut cream', 'whole-wheat spaghetti', 'brown rice',
     'whole-wheat flour', 'chickpea flour', 'whole-wheat panko breadcrumbs', 'salmon', 'shrimp', 'sugar snap peas',
     'lamb\'s lettuce', 'soba noodles', 'rice paper sheets', 'salt, for the pasta water', 'ginger beer',
+    '1 medium spaghetti squash',
   ];
   for (const t of ok) it(`allows ${t}`, () => expect(forbiddenReason(t)).toBeNull());
 

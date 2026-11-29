@@ -1,0 +1,241 @@
+---
+title: Mushroom and Walnut Bolognese
+description: A cremini mushroom and walnut ragù with onion, carrot, celery, tomato sauce, soy sauce and balsamic vinegar, tossed with roasted spaghetti squash strands.
+image: ./images/mushroom-and-walnut-bolognese.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1769353188/v3/user-recipes/3e8ac6f2bc5884665010d143f8ee8acf.jpg
+imageAlt: Mushroom and Walnut Bolognese
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107019bf5aef82c77908c3e45c541d32000
+  kcalPerServing: 547
+servings: 2
+prepTime: PT15M
+cookTime: PT1H
+totalTime: PT1H15M
+cuisine: Italian
+course: Main Course
+ingredients:
+  - raw: 225 g cremini mushrooms, chopped
+    quantity: 225
+    unit: g
+    item: cremini mushrooms
+    note: chopped
+    grams: 225
+    fdcId: 168434
+    matchConfidence: medium
+    cooking: fried
+  - raw: 40 g onion, chopped
+    quantity: 40
+    unit: g
+    item: onion
+    note: chopped
+    grams: 40
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g carrots, chopped
+    quantity: 40
+    unit: g
+    item: carrots
+    note: chopped
+    grams: 40
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g celery, chopped
+    quantity: 40
+    unit: g
+    item: celery
+    note: chopped
+    grams: 40
+    fdcId: 169988
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 cloves garlic, chopped
+    quantity: 2
+    unit: cloves
+    item: garlic
+    note: chopped
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 g walnuts, chopped
+    quantity: 60
+    unit: g
+    item: walnuts
+    note: chopped
+    grams: 60
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp garlic powder
+    quantity: 1
+    unit: tbsp
+    item: garlic powder
+    grams: 9.7
+    milliliters: 14.7868
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp Italian seasoning
+    quantity: 1
+    unit: tbsp
+    item: Italian seasoning
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 1 tbsp tomato paste
+    quantity: 1
+    unit: tbsp
+    item: tomato paste
+    grams: 16
+    milliliters: 14.7868
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 340 g tomato sauce
+    quantity: 340
+    unit: g
+    item: tomato sauce
+    grams: 340
+    fdcId: 170054
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp low-sodium soy sauce
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp balsamic vinegar
+    quantity: 2
+    unit: tbsp
+    item: balsamic vinegar
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 172241
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 medium spaghetti squash
+    quantity: 1
+    unit: medium
+    item: spaghetti squash
+    grams: 1000
+    fdcId: 169298
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 548
+    energyKj: 2294
+    protein_g: 15.9
+    fat_g: 30.1
+    satFat_g: 3.5
+    carbs_g: 67.4
+    fiber_g: 15.6
+    sugar_g: 28.3
+    sodium_mg: 1427
+    availableCarb_g: 51.8
+  glycemic:
+    gi: 23
+    gl: 12
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 3
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.33
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.1
+    nr: 57.2
+    lim: 15.2
+    penalties:
+      satFat: 3.2
+      freeSugar: 0.6
+      sodium: 11.3
+    coverage: 0.98
+    energySources:
+      - name: "walnuts"
+        pct: 36
+      - name: "spaghetti squash"
+        pct: 28
+      - name: "extra virgin olive oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 173
+    manganese: 106
+    vitB6: 83
+    pantothenicAcid: 82
+    niacin: 70
+    riboflavin: 67
+    selenium: 65
+    potassium: 44
+    magnesium: 41
+    thiamin: 38
+    zinc: 36
+    vitE: 35
+    iron: 34
+    phosphorus: 34
+    folate: 33
+    vitC: 29
+    vitK: 28
+    vitA: 24
+    choline: 20
+    calcium: 19
+  processing:
+    minimallyProcessedPct: 90
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the oven to 190°C. Halve the spaghetti squash lengthwise, scoop out the seeds and brush the cut sides with 1 tsp of the olive oil.
+2. Roast cut-side down on a lined tray for 35–40 minutes, until fork-tender but not collapsing. Cool slightly, then scrape into strands.
+3. Meanwhile put the mushrooms in a dry frying pan over medium-low heat and leave them for 3–4 minutes until they release their liquid, then stir until it has evaporated.
+4. Add the rest of the olive oil with the onion, carrot and celery and cook for 5–6 minutes, until soft but not browned.
+5. Add the garlic, garlic powder and Italian seasoning and stir for 30–60 seconds off the heat.
+6. Stir in the walnuts, tomato paste, tomato sauce, soy sauce and balsamic vinegar and simmer gently for 10–12 minutes, until thickened.
+7. Fold in the squash strands and warm through for 2–3 minutes. Rest for 5 minutes before serving.

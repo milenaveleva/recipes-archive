@@ -1,0 +1,256 @@
+---
+title: Whole Roasted Cauliflower + Sweet Potato Mash
+description: A whole cauliflower brushed with herbed olive oil and nutritional yeast and roasted with broth, served with cinnamon sweet potato mash and blanched green beans.
+image: ./images/whole-roasted-cauliflower-sweet-potato-mash.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1769353573/v3/user-recipes/66bfa532c18d476d6c1c3bf08da52284.jpg
+imageAlt: Whole Roasted Cauliflower + Sweet Potato Mash
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107019bf5b2d7fa79e6b1a1167321dfea27
+  kcalPerServing: 588
+servings: 2
+prepTime: PT20M
+cookTime: PT55M
+totalTime: PT1H15M
+cuisine: American
+course: Main Course
+ingredients:
+  - raw: 1 large head cauliflower
+    group: Roasted cauliflower
+    quantity: 1
+    unit: large
+    item: head cauliflower
+    grams: 840
+    fdcId: 169986
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Roasted cauliflower
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp garlic powder
+    group: Roasted cauliflower
+    quantity: 1
+    unit: tbsp
+    item: garlic powder
+    grams: 9.7
+    milliliters: 14.7868
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp onion powder
+    group: Roasted cauliflower
+    quantity: 1
+    unit: tbsp
+    item: onion powder
+    grams: 6.9
+    milliliters: 14.7868
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp smoked paprika
+    group: Roasted cauliflower
+    quantity: 1
+    unit: tbsp
+    item: smoked paprika
+    grams: 6.8
+    milliliters: 14.7868
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 1 tsp dried thyme
+    group: Roasted cauliflower
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp dried rosemary
+    group: Roasted cauliflower
+    quantity: 1
+    unit: tsp
+    item: dried rosemary
+    grams: 1.2
+    milliliters: 4.92892
+    fdcId: 171333
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp nutritional yeast
+    group: Roasted cauliflower
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 10
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 ml vegetable broth
+    group: Roasted cauliflower
+    quantity: 100
+    unit: ml
+    item: vegetable broth
+    grams: 93.4
+    milliliters: 100
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: baked
+  - raw: 800 g sweet potatoes
+    group: Sweet potato mash
+    quantity: 800
+    unit: g
+    item: sweet potatoes
+    grams: 800
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 30 ml almond milk, unsweetened
+    group: Sweet potato mash
+    quantity: 30
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 33.2
+    milliliters: 30
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp garlic powder
+    group: Sweet potato mash
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp ground cinnamon
+    group: Sweet potato mash
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 400 g green beans, trimmed
+    group: Green beans
+    quantity: 400
+    unit: g
+    item: green beans
+    note: trimmed
+    grams: 400
+    fdcId: 169961
+    matchConfidence: high
+    cooking: blanched
+nutrition:
+  perServing:
+    energyKcal: 701
+    energyKj: 2934
+    protein_g: 22.2
+    fat_g: 16.4
+    satFat_g: 2.8
+    carbs_g: 129.1
+    fiber_g: 30.4
+    sugar_g: 32.6
+    sodium_mg: 513
+    availableCarb_g: 98.7
+  glycemic:
+    gi: 40
+    gl: 39
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 70
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.37
+  balance:
+    score: 9
+    band: excellent
+    nrf: 122.1
+    nr: 127.3
+    lim: 5.2
+    penalties:
+      satFat: 2
+      freeSugar: 0
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "sweet potatoes"
+        pct: 49
+      - name: "extra virgin olive oil"
+        pct: 17
+      - name: "head cauliflower"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 285
+    vitC: 223
+    vitK: 142
+    pantothenicAcid: 120
+    vitB6: 120
+    manganese: 111
+    copper: 110
+    thiamin: 103
+    folate: 84
+    potassium: 67
+    riboflavin: 60
+    magnesium: 55
+    choline: 50
+    iron: 47
+    niacin: 43
+    phosphorus: 43
+    vitE: 36
+    zinc: 34
+    calcium: 26
+    selenium: 15
+  processing:
+    minimallyProcessedPct: 99.3
+    ultraProcessedPct: 0.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the oven to 190°C. Remove the cauliflower leaves and trim the stem so the head sits flat, keeping it whole.
+2. Whisk the olive oil with the garlic powder, onion powder, smoked paprika, thyme, rosemary and nutritional yeast and brush it generously over the cauliflower, working it into the crevices.
+3. Set the cauliflower on a lined tray and pour the broth onto the tray. Roast for 35–45 minutes, basting with the broth every 10–15 minutes, until tender when pierced and evenly coloured. Rest for 10 minutes before slicing.
+4. Meanwhile peel and cube the sweet potatoes and steam them for 15–18 minutes, until just tender. Drain well and mash with the almond milk, garlic powder and cinnamon. Cover to keep warm.
+5. Bring a pot of water to a gentle boil, blanch the green beans for 2–3 minutes until bright green and crisp-tender, then plunge them into iced water and drain well.
+6. Serve the cauliflower in slices with the mash and green beans.

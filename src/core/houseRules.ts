@@ -107,7 +107,7 @@ const PASTA_SHAPE =
   /\b(pasta|spaghetti(ni)?|penne|fusilli|linguine|tagliatelle|orecchiette|macaroni|lasagne|lasagna|farfalle|rigatoni|orzo|fettuccine|conchiglie|pappardelle|tortiglioni|paccheri|ditalini|bucatini|casarecce|gemelli|cavatappi|strozzapreti|trofie|tagliolini|capellini|vermicelli|ziti|mafaldine|lumache|pipe rigate|radiatori|maccheroni)\b/;
 const WHOLE = /\bwhole[- ]?(wheat|meal|grain|spelt)\b|\bwholemeal\b|\bwholegrain\b|\bwholewheat\b|\bbrown\b|\bwild\b|\bblack\b|\bred rice\b|\bspelt\b|\bbuckwheat\b|\bsoba\b|\brye\b|\blentil\b|\bchickpea\b|\bbean\b|\bpea\b|\bedamame\b|\bkonjac\b|\bshirataki\b|\bzucchini\b|\bcourgette\b|\bglass\b|\bcellophane\b|\bmung\b|\bsweet potato\b|\bkelp\b|\btofu\b|\bgluten[- ]free\b/;
 const NOT_GRAIN_RICE =
-  /\brice (paper|vinegar|wine|flour|milk|drink|cakes?|crackers?|syrup|bran|noodle soup)\b|\b(cauliflower|broccoli|puffed) rice\b|\briced\b|\brice[- ]based\b|\bpasta (cooking )?water\b|\bpasta sauce\b/g;
+  /\brice (paper|vinegar|wine|flour|milk|drink|cakes?|crackers?|syrup|bran|noodle soup)\b|\b(cauliflower|broccoli|puffed) rice\b|\briced\b|\brice[- ]based\b|\bpasta (cooking )?water\b|\bpasta sauce\b|\bspaghetti squash\b/g;
 const FLOUR_OK =
   /\b(whole[- ]?(wheat|meal|grain)|wholemeal|wholegrain|wholewheat|spelt|rye|buckwheat|chickpea|gram|besan|almond|coconut|oat|rice|corn|maize|potato|tapioca|cassava|arrowroot|chestnut|hazelnut|teff|quinoa|millet|sorghum|amaranth|barley|lentil|pea|banana|semolina|durum|cornflour|cornstarch|flaxseed|linseed|psyllium|soy|soya|tigernut|acorn|gluten[- ]free)\b/;
 const SWEETENER =
@@ -201,7 +201,7 @@ const GRAIN =
 const LEGUME =
   /\b(chickpeas?|garbanzos?|lentils?|(kidney|black|white|cannellini|borlotti|pinto|navy|haricot|butter|adzuki|aduki|mung|cranberry|black-eyed|flageolet|great northern|black turtle) beans?|split peas|black-eyed peas|dal|dhal)\b/;
 const NOT_STAPLE =
-  /\b(broad beans?|fava beans?|lima beans?|edamame|soy ?beans?|wax beans?|yellow beans?|rice (paper|vinegar|wine|flour|milk|drink|cakes?|crackers?|syrup|bran)|(cauliflower|broccoli|puffed) rice|riced|flour|pasta sauce|noodle soup|bean sprouts?|bean paste|baked beans|green beans|runner beans|french beans|string beans|vanilla|coffee|cocoa|jelly|sauce|hummus|crisps|chips|flakes|crackers|tortillas?|lentil pasta|chickpea pasta|bean pasta)\b/;
+  /\b(broad beans?|fava beans?|lima beans?|edamame|soy ?beans?|wax beans?|yellow beans?|rice (paper|vinegar|wine|flour|milk|drink|cakes?|crackers?|syrup|bran)|(cauliflower|broccoli|puffed) rice|riced|flour|pasta sauce|noodle soup|bean sprouts?|bean paste|baked beans|green beans|runner beans|french beans|string beans|vanilla|coffee|cocoa|jelly|sauce|hummus|crisps|chips|flakes|crackers|tortillas?|lentil pasta|chickpea pasta|bean pasta|spaghetti squash)\b/;
 
 /** Whether a line's item is a staple (grain, pasta, rice or dried pulse). */
 export function isStaple(item: string): boolean {

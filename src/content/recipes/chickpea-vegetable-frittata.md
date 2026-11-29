@@ -1,0 +1,243 @@
+---
+title: Chickpea Vegetable Frittata
+description: An egg-free frittata of chickpea-flour batter seasoned with garlic and cumin, baked over sautéed onion, mushrooms, red peppers, zucchini and tomato with parsley and chives.
+image: ./images/chickpea-vegetable-frittata.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1768068744/v3/user-recipes/88e952f2777b7409746cff82f32599c8.jpg
+imageAlt: Chickpea Vegetable Frittata
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107019ba91c58d670dd882efb98852fe57c
+  kcalPerServing: 633
+servings: 2
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Italian
+course: Main Course
+ingredients:
+  - raw: 240 g chickpea flour
+    group: Batter
+    quantity: 240
+    unit: g
+    item: chickpea flour
+    grams: 240
+    fdcId: 174288
+    matchConfidence: medium
+    cooking: baked
+  - raw: 360 ml water
+    group: Batter
+    quantity: 360
+    unit: ml
+    item: water
+    grams: 360.6
+    milliliters: 360
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 1 tbsp garlic powder
+    group: Batter
+    quantity: 1
+    unit: tbsp
+    item: garlic powder
+    grams: 9.7
+    milliliters: 14.7868
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp ground cumin
+    group: Batter
+    quantity: 1
+    unit: tbsp
+    item: ground cumin
+    grams: 6.3
+    milliliters: 14.7868
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ medium onion, finely chopped
+    group: Vegetables
+    quantity: 0.5
+    unit: medium
+    item: onion
+    note: finely chopped
+    grams: 55
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 red bell peppers, diced
+    group: Vegetables
+    quantity: 2
+    item: red bell peppers
+    note: diced
+    grams: 240
+    fdcId: 170108
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 medium zucchini, diced
+    group: Vegetables
+    quantity: 1
+    unit: medium
+    item: zucchini
+    note: diced
+    grams: 196
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 cloves garlic, minced
+    group: Vegetables
+    quantity: 2
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 Roma tomato, diced
+    group: Vegetables
+    quantity: 1
+    item: Roma tomato
+    note: diced
+    grams: 62
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: fried
+  - raw: 225 g white mushrooms, sliced
+    group: Vegetables
+    quantity: 225
+    unit: g
+    item: white mushrooms
+    note: sliced
+    grams: 225
+    fdcId: 169251
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp extra virgin olive oil
+    group: Vegetables
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g parsley, fresh, chopped
+    group: Vegetables
+    quantity: 40
+    unit: g
+    item: parsley
+    note: fresh, chopped
+    grams: 40
+    fdcId: 170416
+    matchConfidence: high
+    cooking: baked
+  - raw: 25 g chives
+    group: Vegetables
+    quantity: 25
+    unit: g
+    item: chives
+    grams: 25
+    fdcId: 169994
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 657
+    energyKj: 2747
+    protein_g: 35.9
+    fat_g: 16.9
+    satFat_g: 2.1
+    carbs_g: 94.8
+    fiber_g: 20.2
+    sugar_g: 25.3
+    sodium_mg: 118
+    availableCarb_g: 74.6
+  glycemic:
+    gi: 39
+    gl: 29
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.31
+  balance:
+    score: 9
+    band: excellent
+    nrf: 89
+    nr: 91.3
+    lim: 2.4
+    penalties:
+      satFat: 1.6
+      freeSugar: 0
+      sodium: 0.8
+    coverage: 1
+    energySources:
+      - name: "chickpea flour"
+        pct: 71
+      - name: "extra virgin olive oil"
+        pct: 9
+      - name: "red bell peppers"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 319
+    vitC: 203
+    copper: 185
+    folate: 160
+    manganese: 115
+    vitB6: 80
+    thiamin: 71
+    magnesium: 66
+    riboflavin: 63
+    iron: 63
+    pantothenicAcid: 60
+    niacin: 50
+    phosphorus: 50
+    potassium: 48
+    zinc: 48
+    selenium: 41
+    vitA: 32
+    vitE: 30
+    calcium: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the oven to 200°C.
+2. Whisk the chickpea flour, water, garlic powder and cumin until smooth and leave the batter to hydrate.
+3. Heat the olive oil in an ovenproof frying pan and cook the onion for 2 minutes, then the garlic for 30 seconds.
+4. Add the mushrooms and leave them for 2 minutes, then stir and cook 2 minutes more.
+5. Add the red peppers for 3 minutes, then the zucchini for 2 minutes and the tomato for 1 minute.
+6. Take the pan off the heat and stir in the chopped parsley and chives.
+7. Return the pan to medium-low heat, pour the batter evenly over the vegetables and cook for 5–6 minutes, until the edges set.
+8. Transfer to the oven and bake for 12–15 minutes, until the centre is just set. Rest for 5 minutes before slicing.
