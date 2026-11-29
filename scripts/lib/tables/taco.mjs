@@ -10,7 +10,8 @@
  * second); rows are matched by that number. Food 540 is named "L" in the first sheet and
  * "Feijoada" in the second; a one- or two-letter name is replaced by the fatty-acid sheet's.
  *
- * name is null (TACO is Portuguese only; English names are curated later); nameNative is the
+ * name is the hand-written English name from names/taco.json (TACO is Portuguese only; the foods
+ * named with less certainty are listed in names/taco-uncertain.json); nameNative is the
  * Portuguese description; fdcId = 93_000_000 + food number.
  *
  * kind: the group "Alimentos preparados" (prepared dishes, e.g. Feijoada, Vatapá, Yakisoba) and the
@@ -39,9 +40,12 @@
  *     takes its analysed retinol, its provitamin-A carotenoids being negligible in RAE;
  *   - vitamin E is not published.
  */
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import XLSX from 'xlsx';
 import { SOURCES } from './contract.mjs';
+
+const NAMES = JSON.parse(readFileSync(new URL('./names/taco.json', import.meta.url), 'utf8'));
 
 const { source: SOURCE, band: BAND } = SOURCES.taco;
 const FILE = 'Taco-4a-Edicao.xlsx';
@@ -152,7 +156,7 @@ export async function readTable({ root }) {
       source: SOURCE,
       code: String(n),
       fdcId: BAND + n,
-      name: null,
+      name: NAMES[String(n)] ?? null,
       nameNative,
       group,
       category: category(group, nameNative),

@@ -33,8 +33,9 @@
  * derives (no sample count: energy, carbohydrate by difference, fatty-acid class totals, total
  * sugars, and the computed RAE).
  *
- * Names: `name` is the first English name (null when there is none), `nameNative` the Chinese
- * name. `portions` holds the table's unit weight (每單位重) when it is non-zero. fdcId =
+ * Names: `name` is the first English name the table gives, else the hand-written name from
+ * names/taiwan.json (less certain ones listed in names/taiwan-uncertain.json); `nameNative` the
+ * Chinese name. `portions` holds the table's unit weight (每單位重) when it is non-zero. fdcId =
  * 88_000_000 + the code's slot from scripts/lib/tables/code-ids.mjs, kept in scripts/lib/tables/ids/taiwan.json (first assigned as the FNV-1a hash of 整合編號
  * modulo 1,000,000, unique by probing). Foods of 加工調理食品及其他類 (processed, prepared and
  * other foods) mix plain processed foods with composite ones and are kind "unknown".
@@ -43,6 +44,8 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { SOURCES } from './contract.mjs';
 import { codeIds } from './code-ids.mjs';
+
+const NAMES = JSON.parse(readFileSync(new URL('./names/taiwan.json', import.meta.url), 'utf8'));
 
 /** Parse RFC 4180 CSV text (quoted fields with "" escapes, CRLF or LF) into rows of strings. */
 function parseCsv(text) {
@@ -157,7 +160,7 @@ export async function readTable({ root }) {
       source,
       code,
       fdcId: ids.get(code),
-      name: english,
+      name: english ?? NAMES[code] ?? null,
       nameNative,
       group,
       category: category(group, nameNative),

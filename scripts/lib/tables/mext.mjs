@@ -42,16 +42,22 @@
  * That is an available-carbohydrate basis close to, but not identical with, Regulation (EU)
  * 1169/2011.
  *
- * Names: MEXT ships Japanese names only. `name` is the hand-curated English name (CURATED_EN)
- * when there is one, else the Hepburn romanisation of the kana (scripts/lib/romaji.mjs; kanji
- * pass through unchanged); `nameSource` says which ("curated" | "romaji"). `nameNative` is the
+ * Names: MEXT ships Japanese names only. `name` is the hand-written English name (CURATED_EN for
+ * the foods recipes use, else names/mext.json), or for a food in neither the Hepburn romanisation
+ * of the kana (scripts/lib/romaji.mjs; kanji pass through unchanged); `nameSource` says which
+ * ("curated" | "romaji"). `nameNative` is the
  * Japanese name. fdcId = 81_000_000 + food number.
  */
-import { readdirSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import XLSX from 'xlsx';
 import { kanaToRomaji } from '../romaji.mjs';
 import { SOURCES } from './contract.mjs';
+
+// English names for every MEXT food, written by hand from the Japanese name and food group
+// (names/mext.json; the foods named with less certainty are listed with a reason in
+// names/mext-uncertain.json). CURATED_EN takes precedence for the foods recipes use.
+const NAMES = JSON.parse(readFileSync(new URL('./names/mext.json', import.meta.url), 'utf8'));
 
 // Hand-verified English names for the foods recipes use (and close pantry staples), keyed by
 // MEXT food number. Kept in step with CURATED_EN in scripts/build-japan.mjs, which runs on import
@@ -187,7 +193,7 @@ export async function readTable({ root }) {
       if (parts.length) put('sugar_g', { v: parts.reduce((s, p) => s + p.v, 0), est: parts.some((p) => p.est && p.v > 0) });
     }
     const nameNative = String(r[3] ?? '').replace(/\s+/g, ' ').trim();
-    const curated = CURATED_EN[no];
+    const curated = CURATED_EN[no] ?? NAMES[no];
     foods.push({
       source,
       code: no,
