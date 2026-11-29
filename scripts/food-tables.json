@@ -1,0 +1,582 @@
+[
+  {
+    "id": "usda",
+    "name": "USDA FoodData Central — SR Legacy + Foundation Foods (CSV)",
+    "publisher": "USDA Agricultural Research Service, Beltsville Human Nutrition Research Center",
+    "version": "SR Legacy 2018-04 (final); Foundation Foods 2026-10-29",
+    "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip",
+    "page": "https://fdc.nal.usda.gov/download-datasets",
+    "licence": "CC0 1.0 Universal (public domain; source attribution requested)",
+    "licenceUrl": "https://fdc.nal.usda.gov/api-guide/",
+    "files": [
+      {
+        "path": "FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+        "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+        "sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+        "bytes": 6074592
+      },
+      {
+        "path": "FoodData_Central_foundation_food_csv_2026-10-29.zip",
+        "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip",
+        "sha256": "c3158a5d1b758f56ef20ec76d93603d2bf872e739d51f5f3079e3ef46181351a",
+        "bytes": 4209875
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "ciqual",
+    "name": "ANSES-Ciqual French food composition table",
+    "publisher": "ANSES (French Agency for Food, Environmental and Occupational Health & Safety)",
+    "version": "Ciqual 2025 (data 2025-11-03, published 2025-11-19)",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666249",
+    "page": "https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/RDMHWY",
+    "licence": "Licence Ouverte / Etalab 2.0",
+    "licenceUrl": "https://spdx.org/licenses/etalab-2.0.html",
+    "files": [
+      {
+        "path": "alim_2025_11_03.xml",
+        "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666252",
+        "sha256": "e0b1de25b3039028205e9d54a96892e403e1b313c2efeb41180fabe132627478",
+        "bytes": 1581031
+      },
+      {
+        "path": "alim_grp_2025_11_03.xml",
+        "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666250",
+        "sha256": "e216928be1001aed15ba1b120405b70a98145da2a1a76026d6e33542bd5e39dc",
+        "bytes": 80421
+      },
+      {
+        "path": "compo_2025_11_03.xml",
+        "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666249",
+        "sha256": "8c46a9032ece4eab4ffccc9dfcb0c490ec2f416aa664cc1ee013b241c6bdd4af",
+        "bytes": 69243149
+      },
+      {
+        "path": "const_2025_11_03.xml",
+        "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666246",
+        "sha256": "3a231ea3e9836e4ac0b6ff94511e010210b2523d1b8b486c6b29e211066ba3f3",
+        "bytes": 17955
+      },
+      {
+        "path": "sources_2025_11_03.xml",
+        "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666248",
+        "sha256": "73e6a0c573f88c23f23b4670a016c616edea806b3d92340942cdbdb9b4323137",
+        "bytes": 871783
+      },
+      {
+        "path": "Table Ciqual 2025_FR_2025_11_03.xlsx",
+        "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666260",
+        "sha256": "5555c572fa3735991298d832d0427788fa69a11b4fd20a5d580d58942369fbb0",
+        "bytes": 1541998
+      },
+      {
+        "path": "Table Ciqual 2025 doc FR_2025_11_19.pdf",
+        "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/666748",
+        "sha256": "b95704eb6bb775e73e6f5824eca8bebed1634bb3b3d9631dae1987828e5a95d5",
+        "bytes": 4236848
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "cofid",
+    "name": "McCance and Widdowson's Composition of Foods Integrated Dataset (CoFID)",
+    "publisher": "Public Health England / Office for Health Improvement and Disparities (UK)",
+    "version": "2021",
+    "url": "https://assets.publishing.service.gov.uk/media/60538b91e90e07527df82ae4/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx",
+    "page": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+    "licence": "Open Government Licence v3.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "files": [
+      {
+        "path": "McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx",
+        "url": "https://assets.publishing.service.gov.uk/media/60538b91e90e07527df82ae4/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx",
+        "sha256": "436e9445ef2adb2a75f3d7edd51302de3adad25385f9795fc94ba58bd030e97d",
+        "bytes": 4629542
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "afcd",
+    "name": "Australian Food Composition Database (AFCD)",
+    "publisher": "Food Standards Australia New Zealand (FSANZ)",
+    "version": "Release 3 (files dated 2025-12)",
+    "url": "https://www.foodstandards.gov.au/sites/default/files/2025-12/AFCD%20Release%203%20-%20Nutrient%20profiles.xlsx",
+    "page": "https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files",
+    "licence": "CC BY 4.0 (FSANZ website default licence)",
+    "licenceUrl": "https://www.foodstandards.gov.au/legal-policies/copyright",
+    "files": [
+      {
+        "path": "AFCD Release 3 - Food Details.xlsx",
+        "url": "https://www.foodstandards.gov.au/sites/default/files/2025-12/AFCD%20Release%203%20-%20Food%20Details.xlsx",
+        "sha256": "69aa096c45cb0699db60a9c544442312e9ff09af587b99c42dc78bc26f689629",
+        "bytes": 1137444
+      },
+      {
+        "path": "AFCD Release 3 - Food group information.xlsx",
+        "url": "https://www.foodstandards.gov.au/sites/default/files/2025-12/AFCD%20Release%203%20-%20Food%20group%20information.xlsx",
+        "sha256": "e2d0507394ce5c2abe1f186d36058affa6d532c0d50ea18cf98908e368e17e90",
+        "bytes": 904432
+      },
+      {
+        "path": "AFCD Release 3 - Nutrient details.xlsx",
+        "url": "https://www.foodstandards.gov.au/sites/default/files/2025-12/AFCD%20Release%203%20-%20Nutrient%20details.xlsx",
+        "sha256": "7c455129a90e65d29840ecd188fa223cca8bdf0729b21efebc286884d69fafaa",
+        "bytes": 107383
+      },
+      {
+        "path": "AFCD Release 3 - Nutrient profiles.xlsx",
+        "url": "https://www.foodstandards.gov.au/sites/default/files/2025-12/AFCD%20Release%203%20-%20Nutrient%20profiles.xlsx",
+        "sha256": "14cb3e73dbf58987b440e6299624c0fefd7a4e61591fc1f753995d9534e0efc9",
+        "bytes": 2107021
+      },
+      {
+        "path": "AFCD Release 3 - Recipes.xlsx",
+        "url": "https://www.foodstandards.gov.au/sites/default/files/2025-12/AFCD%20Release%203%20-%20Recipes.xlsx",
+        "sha256": "81925cd790b4d914e9016fe71e273e4b5823cbcea7d6aafc277ebbc160e762ef",
+        "bytes": 109100
+      },
+      {
+        "path": "AFCD Release 3 - Reference List.xlsx",
+        "url": "https://www.foodstandards.gov.au/sites/default/files/2025-12/AFCD%20Release%203%20-%20Reference%20List.xlsx",
+        "sha256": "970bd41a4a85f172ca152c61561027c7970c70ed179e757a7b3c541e02497160",
+        "bytes": 69194
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "swiss",
+    "name": "Swiss Food Composition Database",
+    "publisher": "Federal Food Safety and Veterinary Office (FSVO/BLV), Switzerland",
+    "version": "2026-07 release",
+    "url": "https://naehrwertdaten.ch/wp-content/uploads/2026/07/Swiss_food_composition_database.xlsx",
+    "page": "https://naehrwertdaten.ch/en/downloads/",
+    "licence": "opendata.swiss terms of use: open use, source must be provided (BY)",
+    "licenceUrl": "https://opendata.swiss/terms-of-use#terms_by",
+    "files": [
+      {
+        "path": "Swiss_food_composition_database.xlsx",
+        "url": "https://naehrwertdaten.ch/wp-content/uploads/2026/07/Swiss_food_composition_database.xlsx",
+        "sha256": "323bae2eecd639d2c3b3bf3797d30b1426ccb0253fb62810f522778b38089196",
+        "bytes": 1014249
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "mext",
+    "name": "Standard Tables of Food Composition in Japan (8th revised ed., 2023 supplement)",
+    "publisher": "MEXT (Ministry of Education, Culture, Sports, Science and Technology), Japan",
+    "version": "八訂 増補2023年 (files revised 2026-03-27, with errata 2026-03-27)",
+    "url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+    "page": "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html",
+    "licence": "MEXT website terms of use (Public Data License v1.0, compatible with CC BY 4.0)",
+    "licenceUrl": "https://www.mext.go.jp/b_menu/1351168.htm",
+    "files": [
+      {
+        "path": "20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "bytes": 1973402
+      },
+      {
+        "path": "20260327-mxt_kagsei-mext-000029402_09.xlsx",
+        "url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
+        "sha256": "435ab7125d3de26fba968de952b463b71d011c6b0f50e8966112293c521fd5fd",
+        "bytes": 1481333
+      },
+      {
+        "path": "20260327-mxt_kagsei-mext-000029402_13.xlsx",
+        "url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_13.xlsx",
+        "sha256": "099bdadb4a980df503e7a3dd057e49a69b68315b67012a3358b9a6d06984e137",
+        "bytes": 318912
+      },
+      {
+        "path": "20260327-mxt_kagsei-mext-000029402_16.xlsx",
+        "url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_16.xlsx",
+        "sha256": "fb61037c7f66af0db1fb0729977913a629bc17097bc3ff7bf75217f9110acabb",
+        "bytes": 68693
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "cnf",
+    "name": "Canadian Nutrient File (CNF)",
+    "publisher": "Health Canada",
+    "version": "2026",
+    "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/019f2a90-e3a9-489d-b6e1-f74f4ba1d006/download/cnf_fcen_all-files-data_2026.zip",
+    "page": "https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109",
+    "licence": "Open Government Licence – Canada",
+    "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+    "files": [
+      {
+        "path": "cnf_fcen_all-files-data_2026.zip",
+        "url": "https://open.canada.ca/data/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109/resource/019f2a90-e3a9-489d-b6e1-f74f4ba1d006/download/cnf_fcen_all-files-data_2026.zip",
+        "sha256": "f5faad8977ee6bbdd9d69c8649077cacd87d8658ad200509a4047db1e29edcdd",
+        "bytes": 26656195
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "taiwan",
+    "name": "Taiwan Food Nutrition Database (食品營養成分資料庫)",
+    "publisher": "Taiwan Food and Drug Administration (TFDA)",
+    "version": "open data export (current at fetch)",
+    "url": "https://data.fda.gov.tw/data/opendata/export/20/csv",
+    "page": "https://data.gov.tw/en/datasets/8543",
+    "licence": "Open Government Data License, version 1.0 (Taiwan)",
+    "licenceUrl": "https://data.gov.tw/license",
+    "files": [
+      {
+        "path": "20_2.csv.zip",
+        "url": "https://data.fda.gov.tw/data/opendata/export/20/csv",
+        "sha256": "9aeb0cdbefad3f82be9b4089f044c8d0bc087a6b7453ba96832d126ff6ea3aa1",
+        "bytes": 3128644
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "fineli",
+    "name": "Fineli — Finnish food composition database, basic package 2 (4,232 foods, 74 components)",
+    "publisher": "Finnish Institute for Health and Welfare (THL)",
+    "version": "Release 20.0",
+    "url": null,
+    "page": "https://fineli.fi/fineli/en/index",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "manual": "fineli.fi refuses automated clients: download \"Basic package 2\" from the site's Open data page by hand and unzip it into scripts/data-raw/tables/fineli/.",
+    "files": [
+      {
+        "path": "acqtype_EN.csv",
+        "sha256": "a58758756ca662b246b0e6b8aaf7553d19d352cd69870faf9e1af963fb79f3d1",
+        "bytes": 397
+      },
+      {
+        "path": "acqtype_FI.csv",
+        "sha256": "9d6768e81931ab7c49c796ba67080961389dc9ab77b2fa6e71a55586252ebf08",
+        "bytes": 379
+      },
+      {
+        "path": "acqtype_SV.csv",
+        "sha256": "df62f74b307676d3958a137efd7875cd6406fe8f53c7c78a59e294e55af4cbd6",
+        "bytes": 348
+      },
+      {
+        "path": "cmpclass_EN.csv",
+        "sha256": "612c59ca4198b34a4fba85a7080df7cf7250312831e8630d6d77716d06846f27",
+        "bytes": 1247
+      },
+      {
+        "path": "cmpclass_FI.csv",
+        "sha256": "4c988ebc2ea89d6377100a7d752913b1e21d67e6ab01cc6fff6c6eecf778c165",
+        "bytes": 1374
+      },
+      {
+        "path": "cmpclass_SV.csv",
+        "sha256": "84cf700035e070ec9470c1b03f60e352ce3892cb8ddbde9d6252ce0476cfeb06",
+        "bytes": 1254
+      },
+      {
+        "path": "component.csv",
+        "sha256": "bfbc511656edb7adac14f771c288bf5ebe232fad950513049392269c975d5fdd",
+        "bytes": 1795
+      },
+      {
+        "path": "component_value.csv",
+        "sha256": "3ff8d7c17ecbdb394c3c104c17bcc15115e8019f116c035a808164952181f4b5",
+        "bytes": 8762822
+      },
+      {
+        "path": "compunit_EN.csv",
+        "sha256": "dccf00ebce1e1980f5d8edc4ac32fc4bf9c5f9ac8d76e0ad6172e54c52c03357",
+        "bytes": 216
+      },
+      {
+        "path": "compunit_FI.csv",
+        "sha256": "1a12643a3507ed68f0ad7e04deab7dab646dfa762245e79b3e5c2f51aa42b902",
+        "bytes": 227
+      },
+      {
+        "path": "compunit_SV.csv",
+        "sha256": "646660f3cc0d664a51157c41239d57293182e2fd5f48c7d52ff0fac6dde4d90f",
+        "bytes": 221
+      },
+      {
+        "path": "contribfood.csv",
+        "sha256": "929bd80c198c3be80942df737dd36292abd6ef55e92511254961827db0fd0530",
+        "bytes": 359682
+      },
+      {
+        "path": "descript.txt",
+        "sha256": "ce25c186ca559c8d7150ce392779bc1ad83d9eb5850155bd211a777bbfa0c284",
+        "bytes": 12624
+      },
+      {
+        "path": "eufdname_EN.csv",
+        "sha256": "88f060a102495aba11727e2a34df0ae66e527e9e152a0989f07170934d7d0ebe",
+        "bytes": 11323
+      },
+      {
+        "path": "eufdname_FI.csv",
+        "sha256": "a96b6d33554078b6b6a9546abd22d574bd9790d7c39c77a436d4338650422f96",
+        "bytes": 10763
+      },
+      {
+        "path": "eufdname_SV.csv",
+        "sha256": "6aa5f2461d4e7583910e7a77936b8803acbf31663bd898b1fc0c518309ebbeda",
+        "bytes": 10103
+      },
+      {
+        "path": "food.csv",
+        "sha256": "bad4bc306dd8816d021a2df840cee8d6704aedf7725ac00bac86feeb9cee2dae",
+        "bytes": 383015
+      },
+      {
+        "path": "foodaddunit.csv",
+        "sha256": "ffd323a499c8c2c79b20a4baa4fe347d7cc8be42e1f06e83d368c18558f3c336",
+        "bytes": 369402
+      },
+      {
+        "path": "foodname_EN.csv",
+        "sha256": "9a5b2a21bc2a8a7c5a92589e682f603dd83eaa952e0937567162236d97617465",
+        "bytes": 199999
+      },
+      {
+        "path": "foodname_FI.csv",
+        "sha256": "587b8970c42f79c5797c9667a9f0fad2d418caa5d107f5b4389087fdf09cd72b",
+        "bytes": 209712
+      },
+      {
+        "path": "foodname_SV.csv",
+        "sha256": "85c3a4cc37f840aba602c4f3d04a485be2b1c7ee6022305f346a0a24de03862d",
+        "bytes": 193424
+      },
+      {
+        "path": "foodname_TX.csv",
+        "sha256": "dcb567d959a6f00525c6207fca5dc48769efa70f49473bf70c008232ff47159e",
+        "bytes": 11387
+      },
+      {
+        "path": "foodtype_EN.csv",
+        "sha256": "47d20e581e2ffec0f660caf6fb8922eee917c256b180e2e5eb5378773db0992c",
+        "bytes": 73
+      },
+      {
+        "path": "foodtype_FI.csv",
+        "sha256": "3d6598f633df3fc8eb334d695cd516d7a784d54db55ea79c875240c3fa99c073",
+        "bytes": 105
+      },
+      {
+        "path": "foodtype_SV.csv",
+        "sha256": "f23c929ee9110fe9b21dec9322663d9b9da77bf16d81a2f428230f7771754d0e",
+        "bytes": 83
+      },
+      {
+        "path": "foodunit_EN.csv",
+        "sha256": "8480b94e37132ab5a0f7093a8e4e133eaa6b235030e47aca9a3ec1ffb6efb155",
+        "bytes": 372
+      },
+      {
+        "path": "foodunit_FI.csv",
+        "sha256": "4aa468ffe7ed6b72f940c479c9bbc932af4eefa26b38097762edcefccef319e3",
+        "bytes": 412
+      },
+      {
+        "path": "foodunit_SV.csv",
+        "sha256": "a0c450ef804a7205fc222f4c577c579966a53e190e5e74af9076110ac7d0ae20",
+        "bytes": 370
+      },
+      {
+        "path": "fuclass_EN.csv",
+        "sha256": "f20bc19e4477beaad15372e07600d58734eee337b111c65bde37a1e9e9732d43",
+        "bytes": 5321
+      },
+      {
+        "path": "fuclass_FI.csv",
+        "sha256": "c61f73d1c0271c6ab7db3805c7a893fbcf938be3db097c6d5cc0536159dc89a9",
+        "bytes": 5713
+      },
+      {
+        "path": "fuclass_SV.csv",
+        "sha256": "63da5a7d0713766a19a96763adfe731f285ba801fd5551b90ca4570ff562aaff",
+        "bytes": 5286
+      },
+      {
+        "path": "igclass_EN.csv",
+        "sha256": "98bb7238630ffd8e6164e79d0a57c47e1d80a08d235b8dd327f80853a03a0bcc",
+        "bytes": 4492
+      },
+      {
+        "path": "igclass_FI.csv",
+        "sha256": "6b3615344be7a289dd1f9513efb0a3449f8fd785264270be222b140ddb680efb",
+        "bytes": 4639
+      },
+      {
+        "path": "igclass_SV.csv",
+        "sha256": "234dbbb8938a86e4b310bc05d579fe4c6a08ee61d64231aef9a608f0cc453d4a",
+        "bytes": 4267
+      },
+      {
+        "path": "methind_EN.csv",
+        "sha256": "dea0851f4934ac007de086a8c76da27b5e39ab0034d9b1400f84be30d5e73420",
+        "bytes": 7519
+      },
+      {
+        "path": "methind_FI.csv",
+        "sha256": "db84118c024839119afc8ed81199a28735ebda79143e6f101e2841f3570c688c",
+        "bytes": 7519
+      },
+      {
+        "path": "methind_SV.csv",
+        "sha256": "8021992b155e16597705ec4071d69abda4c4b52f8185f75dd60446da13eeab5e",
+        "bytes": 23
+      },
+      {
+        "path": "methtype_EN.csv",
+        "sha256": "32aa5c88b3b2b0cb76d5a18cc8ebe437b585bdafdd1a6acc3649084831bb642a",
+        "bytes": 685
+      },
+      {
+        "path": "methtype_FI.csv",
+        "sha256": "4b4d1ed3b3f76de57249db5d7fcb3fbec8d7584816503e1359c07009d44cb20b",
+        "bytes": 563
+      },
+      {
+        "path": "methtype_SV.csv",
+        "sha256": "2de4227ae7fa1840fb6fe8f36711b5c8028c5d1d9e129082057ec73fad4dd571",
+        "bytes": 560
+      },
+      {
+        "path": "process_EN.csv",
+        "sha256": "49675c3db5d6036735caf298b54f6bedf85412d2dda64c7be0cff7ce5469924b",
+        "bytes": 353
+      },
+      {
+        "path": "process_FI.csv",
+        "sha256": "dce5c741a65c3f2984916f4d6de0165ac30cdcf85fbb0005dd339683210bd238",
+        "bytes": 403
+      },
+      {
+        "path": "process_SV.csv",
+        "sha256": "7fc53099a21c457f28e28d44f922939038744f8205838e5d89f85a1ce75bba82",
+        "bytes": 345
+      },
+      {
+        "path": "publication.csv",
+        "sha256": "9c7f746a5a3465919b6fa03338f1e39e91a808f111f98591cb28cdc9da1edae5",
+        "bytes": 42813
+      },
+      {
+        "path": "specdiet.csv",
+        "sha256": "726c1fdf9c9eed854ca1826305e995e776e220a156756ec9b584d3841e81afdc",
+        "bytes": 413284
+      },
+      {
+        "path": "specdiet_EN.csv",
+        "sha256": "9877284c6222d12911eb6402235d14a971834a0df2d867ba809209594ce1c1f2",
+        "bytes": 3545
+      },
+      {
+        "path": "specdiet_FI.csv",
+        "sha256": "c7322674af559dc020f5946ddac9f22457d7c5753c8d7726732ea3988ad02739",
+        "bytes": 3844
+      },
+      {
+        "path": "specdiet_SV.csv",
+        "sha256": "b1033fa62c6adfd161bb7fadec6ed1bb6c95c37dfd1f165e87b705ac17d81a00",
+        "bytes": 3246
+      }
+    ],
+    "fetchedAt": "2026-11-29",
+    "licenceNote": "Stated in the package (descript.txt): \"Copyright 2015 National Institute for Health and Welfare (THL). Licence: Creative Commons Attribution 4.0 (CC-BY 4.0).\""
+  },
+  {
+    "id": "sweden",
+    "name": "Livsmedelsdatabasen — Swedish food composition database",
+    "publisher": "Livsmedelsverket (Swedish Food Agency)",
+    "version": "LivsmedelData.API 1.0.0 (snapshot of all foods with nutrient values)",
+    "url": "https://dataportal.livsmedelsverket.se/livsmedel/api/v1/livsmedel",
+    "page": "https://www.livsmedelsverket.se/om-oss/psidata/livsmedelsdatabasen",
+    "licence": "CC BY 4.0 (source: Livsmedelsverket)",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/legalcode.sv",
+    "api": {
+      "kind": "livsmedelsverket",
+      "base": "https://dataportal.livsmedelsverket.se/livsmedel/api/v1",
+      "sprak": 1,
+      "pageSize": 500,
+      "maxRequestsPerSecond": 2
+    },
+    "files": [
+      {
+        "path": "livsmedelsdatabasen.json",
+        "url": null,
+        "sha256": "e4de93b9aad71560596251061754fb80aa59a931f81e2fcdb95141c12c1c6246",
+        "bytes": 71133249
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "norway",
+    "name": "Matvaretabellen — Norwegian Food Composition Table",
+    "publisher": "Norwegian Food Safety Authority (Mattilsynet)",
+    "version": "2026",
+    "url": "https://mattilsynet-xp7prod.enonic.cloud/en/_/attachment/inline/9b62762f-ccf5-4194-bfd0-c375b9d2ddc8:33207f2fabe06b025f3b04110d4a8f20b077f23c/Norwegian%20Food%20Composition%20Table%202026.xlsx",
+    "page": "https://www.mattilsynet.no/en/food-and-beverages/matvaretabellen/download-the-norwegian-food-composition-table",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://www.mattilsynet.no/mat-og-drikke/matvaretabellen/opphavsrett",
+    "files": [
+      {
+        "path": "Norwegian Food Composition Table 2026.xlsx",
+        "url": "https://mattilsynet-xp7prod.enonic.cloud/en/_/attachment/inline/9b62762f-ccf5-4194-bfd0-c375b9d2ddc8:33207f2fabe06b025f3b04110d4a8f20b077f23c/Norwegian%20Food%20Composition%20Table%202026.xlsx",
+        "sha256": "91af92552975dcb259735e833639f8aacd7cf4674b5c7321e7271224000c247c",
+        "bytes": 1482737
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "taco",
+    "name": "TACO — Tabela Brasileira de Composição de Alimentos",
+    "publisher": "NEPA/UNICAMP (Núcleo de Estudos e Pesquisas em Alimentação)",
+    "version": "4th edition (revised and expanded, 2011), Excel",
+    "url": "https://nepa.unicamp.br/wp-content/uploads/sites/27/2023/10/Taco-4a-Edicao.xlsx",
+    "page": "https://nepa.unicamp.br/publicacoes/tabela-taco-excel/",
+    "licence": "No licence stated by NEPA (free public download; cite NEPA/UNICAMP)",
+    "licenceUrl": null,
+    "files": [
+      {
+        "path": "Taco-4a-Edicao.xlsx",
+        "url": "https://nepa.unicamp.br/wp-content/uploads/sites/27/2023/10/Taco-4a-Edicao.xlsx",
+        "sha256": "a66b8ec528daeabc63bc2b015fc9bd8c6d76b941c2fc0ed93a4311d449302d14",
+        "bytes": 322270
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "bls",
+    "name": "Bundeslebensmittelschlüssel (BLS) — German nutrient database",
+    "publisher": "Max Rubner-Institut (MRI), Karlsruhe",
+    "version": "4.0 (2025), DOI 10.25826/Data20251217-134202-0",
+    "url": "https://www.blsdb.de/assets/uploads/BLS_4_0_2025_DE.zip",
+    "page": "https://www.blsdb.de/download",
+    "licence": "CC BY 4.0 — cite: Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0 — Deutsche Nährstoffdatenbank. Karlsruhe. DOI: 10.25826/Data20251217-134202-0",
+    "licenceUrl": "https://www.blsdb.de/download",
+    "files": [
+      {
+        "path": "BLS_4_0_2025_DE.zip",
+        "url": "https://www.blsdb.de/assets/uploads/BLS_4_0_2025_DE.zip",
+        "sha256": "12b7a6ba62807ec9b301eb276f897dc85f99b2292311618dec3749a12d984c91",
+        "bytes": 14263306
+      }
+    ],
+    "fetchedAt": "2026-11-29"
+  }
+]
