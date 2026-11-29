@@ -1,0 +1,140 @@
+---
+title: Garlic Tahini Dressing
+description: A smooth blended dressing of raw tahini, garlic, olive oil and dates for salad greens.
+image: ./images/garlic-tahini-dressing.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1601241671/recipe/924c7f8b93804b2b1e59c83679107bfb.jpg
+imageAlt: Garlic Tahini Dressing
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/10725a66e1b1b9a47419e2b9ae8c8ecd4f9
+  kcalPerServing: 305
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Middle Eastern
+course: Sauce
+ingredients:
+  - raw: 60 g raw tahini
+    quantity: 60
+    unit: g
+    item: raw tahini
+    grams: 60
+    fdcId: 84009076
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 garlic cloves
+    quantity: 2
+    item: garlic cloves
+    grams: 6
+    fdcId: 169230
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 dates, pitted
+    quantity: 2
+    item: dates
+    note: pitted
+    grams: 16
+    fdcId: 171726
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml water
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 285
+    energyKj: 1192
+    protein_g: 6.5
+    fat_g: 25
+    satFat_g: 3.2
+    carbs_g: 11.3
+    fiber_g: 4.8
+    sugar_g: 5.3
+    sodium_mg: 25
+    availableCarb_g: 6.6
+  glycemic:
+    gi: 51
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 3
+    band: low
+    nrf: 22.9
+    nr: 28.9
+    lim: 6
+    penalties:
+      satFat: 5.6
+      freeSugar: 0
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "raw tahini"
+        pct: 70
+      - name: "extra virgin olive oil"
+        pct: 21
+      - name: "dates"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 56
+    thiamin: 25
+    magnesium: 24
+    phosphorus: 18
+    manganese: 17
+    zinc: 16
+    niacin: 13
+    selenium: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Put everything in a blender and blend until completely smooth, adding a little more water if you want it thinner.
+2. Pour over salad greens, or keep in a jar in the fridge for a few days.

@@ -1,0 +1,182 @@
+---
+title: Potato & Carrot Nacho Cheese Sauce
+description: A golden, cheese-free nacho sauce of steamed potato and carrot blended with turmeric, garlic, cayenne and lemon.
+image: ./images/potato-carrot-nacho-cheese-sauce.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1601242410/recipe/bf7c4d90dec08e57756f5f5e962d62a2.jpg
+imageAlt: Potato & Carrot Nacho Cheese Sauce
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107019beb6c0e9b7d348a326a77f4c587db
+  kcalPerServing: 138
+servings: 2
+prepTime: PT10M
+cookTime: PT30M
+totalTime: PT40M
+cuisine: Tex-Mex
+course: Sauce
+ingredients:
+  - raw: 1 large potato, diced
+    quantity: 1
+    unit: large
+    item: potato
+    note: diced
+    grams: 300
+    fdcId: 170026
+    matchConfidence: high
+    cooking: steamed
+  - raw: 1 carrot, diced
+    quantity: 1
+    item: carrot
+    note: diced
+    grams: 60
+    fdcId: 170393
+    matchConfidence: high
+    cooking: steamed
+  - raw: 1 tsp ground turmeric
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp garlic powder
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp cayenne pepper
+    quantity: 0.5
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp sea salt
+    quantity: 1
+    unit: tsp
+    item: sea salt
+    grams: 6.1
+    milliliters: 4.92892
+    fdcId: 173468
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp ground black pepper
+    quantity: 0.5
+    unit: tsp
+    item: ground black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml water from steaming
+    quantity: 60
+    unit: ml
+    item: water from steaming
+    grams: 60.1
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 140
+    energyKj: 584
+    protein_g: 3.8
+    fat_g: 0.4
+    satFat_g: 0.1
+    carbs_g: 31.9
+    fiber_g: 4.7
+    sugar_g: 3
+    sodium_mg: 1214
+    availableCarb_g: 27.2
+  glycemic:
+    gi: 73
+    gl: 20
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 7
+    band: high
+    nrf: 50.2
+    nr: 88.7
+    lim: 38.5
+    penalties:
+      satFat: 0.4
+      freeSugar: 0.3
+      sodium: 37.8
+    coverage: 1
+    energySources:
+      - name: "potato"
+        pct: 83
+      - name: "carrot"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 30
+    vitB6: 29
+    manganese: 28
+    vitA: 26
+    copper: 23
+    potassium: 16
+    niacin: 12
+    iron: 12
+    thiamin: 10
+    pantothenicAcid: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Bring a few centimetres of water to the boil under a steamer basket. Steam the potato and carrot, covered, for 25–30 minutes until very soft. Keep some of the steaming water.
+2. Blend the vegetables with the turmeric, garlic powder, cayenne, lemon juice, salt, pepper and 60 ml of the steaming water until completely smooth, adding a splash more water if it is too thick.
+3. Serve warm with fries, nachos or roasted vegetables.

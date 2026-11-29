@@ -1,0 +1,263 @@
+---
+title: Oaxacan Bowl
+description: Roasted chipotle sweet potato, baby bell peppers and red onion with black beans, honey-chipotle pecans and a lime and cilantro red cabbage slaw.
+image: ./images/oaxacan-bowl.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1761351294086/recipe/c21f580436bc5743b8f78918c1445c3a.jpg
+imageAlt: Oaxacan Bowl
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1013901817872bb2a3ceae5eec6a427bd0e885ff1a8
+  kcalPerServing: 738
+servings: 2
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Mexican
+course: Main Course
+ingredients:
+  - raw: 2 tsp ground cumin
+    group: Roasted vegetables
+    quantity: 2
+    unit: tsp
+    item: ground cumin
+    grams: 4.2
+    milliliters: 9.85784
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground chipotle
+    group: Roasted vegetables
+    quantity: 1
+    unit: tsp
+    item: ground chipotle
+    grams: 2.7
+    milliliters: 4.92892
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp kosher salt
+    group: Roasted vegetables
+    quantity: 0.5
+    unit: tsp
+    item: kosher salt
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 173468
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ red onion, cut into 1 cm wedges
+    group: Roasted vegetables
+    quantity: 0.5
+    item: red onion
+    note: cut into 1 cm wedges
+    grams: 75
+    fdcId: 790577
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 medium sweet potato, skin on, cut into 2 cm cubes
+    group: Roasted vegetables
+    quantity: 1
+    unit: medium
+    item: sweet potato
+    note: skin on, cut into 2 cm cubes
+    grams: 200
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g baby bell peppers, halved
+    group: Roasted vegetables
+    quantity: 200
+    unit: g
+    item: baby bell peppers
+    note: halved
+    grams: 200
+    fdcId: 2258591
+    matchConfidence: high
+    cooking: baked
+  - raw: 55 g pecans
+    group: Pecans
+    quantity: 55
+    unit: g
+    item: pecans
+    grams: 55
+    fdcId: 82015026
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp honey
+    group: Pecans
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 117 g black beans, dry
+    group: Beans
+    quantity: 117
+    unit: g
+    item: black beans
+    note: dry
+    grams: 117
+    fdcId: 175186
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ red cabbage, shredded
+    group: Slaw
+    quantity: 0.25
+    item: red cabbage
+    note: shredded
+    grams: 200
+    fdcId: 169977
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp extra virgin olive oil
+    group: Slaw
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 g cilantro, fresh, chopped
+    group: Slaw
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp ground coriander
+    group: Slaw
+    quantity: 1
+    unit: tsp
+    item: ground coriander
+    grams: 1.7
+    milliliters: 4.92892
+    fdcId: 170922
+    matchConfidence: medium
+    cooking: raw
+  - raw: ⅛ tsp kosher salt
+    group: Slaw
+    quantity: 0.125
+    unit: tsp
+    item: kosher salt
+    grams: 0.8
+    milliliters: 0.616115
+    fdcId: 173468
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lime juice
+    group: Slaw
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 658
+    energyKj: 2754
+    protein_g: 20
+    fat_g: 28.4
+    satFat_g: 3.1
+    carbs_g: 87.5
+    fiber_g: 19.3
+    sugar_g: 23.3
+    sodium_mg: 831
+    availableCarb_g: 68.2
+  glycemic:
+    gi: 38
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 34
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 8
+    band: high
+    nrf: 79.6
+    nr: 89.2
+    lim: 9.6
+    penalties:
+      satFat: 2.3
+      freeSugar: 1.8
+      sodium: 5.5
+    coverage: 1
+    energySources:
+      - name: "pecans"
+        pct: 31
+      - name: "black beans"
+        pct: 30
+      - name: "sweet potato"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 221
+    manganese: 112
+    copper: 109
+    vitA: 97
+    thiamin: 55
+    vitB6: 55
+    iron: 47
+    vitK: 46
+    magnesium: 41
+    folate: 39
+    potassium: 36
+    phosphorus: 33
+    zinc: 31
+    pantothenicAcid: 29
+    riboflavin: 28
+    niacin: 21
+    vitE: 20
+    calcium: 17
+    selenium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat the oven to 200 °C and line a large tray. Mix the cumin, chipotle and salt.
+3. Spread the onion, sweet potato and peppers on the tray, sprinkle with most of the spice mix and a splash of water, toss and roast for 20–25 minutes, turning once, until the sweet potato is tender and browned.
+4. Toss the pecans with the honey and the rest of the spice mix on a small tray and roast for the last 6–8 minutes, watching that they do not burn.
+5. Warm the black beans in a small pan with a splash of their liquid or water.
+6. Toss the cabbage with the olive oil, cilantro, coriander, salt and lime juice.
+7. Divide the vegetables, beans and slaw between two bowls and top with the pecans.

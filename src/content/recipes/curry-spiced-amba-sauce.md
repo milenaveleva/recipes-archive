@@ -1,0 +1,182 @@
+---
+title: Curry-Spiced Amba Sauce
+description: A pourable mango sauce simmered with garlic, turmeric, curry powder, fenugreek and cayenne in cider vinegar, then blended smooth.
+image: ./images/curry-spiced-amba-sauce.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1648848678/recipe/61154ba6cdf29935b4b6c5509d3ee9ba.jpg
+imageAlt: Curry-Spiced Amba Sauce
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107cb78bb2b44014472b044992cd4e1d72a
+servings: 8
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Middle Eastern
+course: Sauce
+ingredients:
+  - raw: 1 large mango, peeled and chopped
+    quantity: 1
+    unit: large
+    item: mango
+    note: peeled and chopped
+    grams: 300
+    fdcId: 169910
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 garlic cloves
+    quantity: 2
+    item: garlic cloves
+    grams: 6
+    fdcId: 169230
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ tsp ground turmeric
+    quantity: 0.5
+    unit: tsp
+    item: ground turmeric
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp cayenne pepper
+    quantity: 0.5
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp curry powder
+    quantity: 1
+    unit: tsp
+    item: curry powder
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 170924
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp ground fenugreek
+    quantity: 1
+    unit: tbsp
+    item: ground fenugreek
+    grams: 11.1
+    milliliters: 14.7868
+    fdcId: 171324
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tbsp salt
+    quantity: 0.5
+    unit: tbsp
+    item: salt
+    grams: 9.1
+    milliliters: 7.3934
+    fdcId: 173468
+    matchConfidence: high
+    cooking: boiled
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240.4
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 240 ml apple cider vinegar
+    quantity: 240
+    unit: ml
+    item: apple cider vinegar
+    grams: 243.5
+    milliliters: 240
+    fdcId: 173469
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 51
+    energyKj: 214
+    protein_g: 0.7
+    fat_g: 2
+    satFat_g: 0.3
+    carbs_g: 7.3
+    fiber_g: 1.2
+    sugar_g: 5.3
+    sodium_mg: 445
+    availableCarb_g: 6.1
+  glycemic:
+    gi: 48
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 82
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.13
+  balance:
+    score: 3
+    band: low
+    nrf: 23.5
+    nr: 64.2
+    lim: 40.7
+    penalties:
+      satFat: 2.9
+      freeSugar: 0
+      sodium: 37.8
+    coverage: 1
+    energySources:
+      - name: "mango"
+        pct: 44
+      - name: "extra virgin olive oil"
+        pct: 29
+      - name: "apple cider vinegar"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Put all the ingredients in a saucepan and bring to the boil.
+2. Simmer for 8–10 minutes, just until the mango is soft.
+3. Blend until smooth, then let it cool.
+4. Pour into a clean jar and keep it in the fridge. Serve with falafel, in wraps and sandwiches, or with roasted vegetables.

@@ -1,0 +1,164 @@
+---
+title: Matcha Latte Gummy Bears
+description: Bite-size gummies of oat milk and matcha set with agar and lightly sweetened with honey and vanilla.
+image: ./images/matcha-latte-gummy-bears.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1648164386/recipe/3b82d0ed031f655145b72434a6cca76e.jpg
+imageAlt: Matcha Latte Gummy Bears
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1070193a6198866711e8c8a5d37d20daf52
+  kcalPerServing: 121
+servings: 2
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: Japanese
+course: Dessert
+ingredients:
+  - raw: 240 ml oat milk, unsweetened
+    quantity: 240
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 247
+    milliliters: 240
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2½ tbsp agar powder
+    quantity: 2.5
+    unit: tbsp
+    item: agar powder
+    grams: 15
+    milliliters: 36.967
+    fdcId: 170090
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: pinch of salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 173468
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp matcha powder
+    quantity: 1
+    unit: tbsp
+    item: matcha powder
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 81016035
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml hot water
+    quantity: 60
+    unit: ml
+    item: hot water
+    grams: 60.1
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: ½ tsp vanilla extract
+    quantity: 0.5
+    unit: tsp
+    item: vanilla extract
+    grams: 2.1
+    milliliters: 2.46446
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 125
+    energyKj: 523
+    protein_g: 2.4
+    fat_g: 3.6
+    satFat_g: 0.4
+    carbs_g: 22.4
+    fiber_g: 1.8
+    sugar_g: 12
+    sodium_mg: 137
+    availableCarb_g: 20.7
+  glycemic:
+    gi: 66
+    gl: 14
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 73
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37.5
+    nr: 58
+    lim: 20.5
+    penalties:
+      satFat: 1.7
+      freeSugar: 14
+      sodium: 4.8
+    coverage: 1
+    energySources:
+      - name: "oat milk"
+        pct: 48
+      - name: "honey"
+        pct: 26
+      - name: "agar powder"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 74
+    manganese: 20
+    folate: 17
+    magnesium: 17
+    vitE: 13
+    iron: 13
+    copper: 12
+  processing:
+    minimallyProcessedPct: 52.3
+    ultraProcessedPct: 47.7
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Whisk the oat milk, agar, honey and salt in a small saucepan and bring to a low boil over medium heat, whisking all the time. Take off the heat.
+2. Sift the matcha into a cup and whisk it with the hot water until smooth. Whisk it into the milk with the vanilla.
+3. Fill gummy-bear moulds with a pipette or small spoon, tapping out any air bubbles. For two-tone gummies, add the matcha to only half of the milk.
+4. Chill for about 15 minutes until set, then pop the gummies out of the moulds.

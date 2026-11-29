@@ -1,0 +1,280 @@
+---
+title: Three-Veg Miso & Sesame Ramen
+description: Whole-wheat noodles in a ginger, garlic and star anise miso broth with pak choi, topped with roasted aubergine, zucchini and portobello, spinach, sesame and chilli.
+image: ./images/three-veg-miso-sesame-ramen.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1587306276/recipe/163b736da7685bc7f5810182c23d8114.jpg
+imageAlt: Three-Veg Miso & Sesame Ramen
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107018ccbd21c3872f5b8b57eaea519bd98
+  kcalPerServing: 378
+servings: 2
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Japanese
+course: Soup
+ingredients:
+  - raw: 1 aubergine, cut into large chunks
+    group: Roasted vegetables
+    quantity: 1
+    item: aubergine
+    note: cut into large chunks
+    grams: 250
+    fdcId: 169228
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g portobello mushrooms, sliced
+    group: Roasted vegetables
+    quantity: 150
+    unit: g
+    item: portobello mushrooms
+    note: sliced
+    grams: 150
+    fdcId: 169255
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 zucchini, sliced
+    group: Roasted vegetables
+    quantity: 1
+    item: zucchini
+    note: sliced
+    grams: 200
+    fdcId: 83130627
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil
+    group: Roasted vegetables
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g pak choi, halved, white bases and green tops separated
+    group: Broth
+    quantity: 200
+    unit: g
+    item: pak choi
+    note: halved, white bases and green tops separated
+    grams: 200
+    fdcId: 2685572
+    matchConfidence: medium
+    cooking: fried
+  - raw: 15 g fresh ginger, finely chopped
+    group: Broth
+    quantity: 15
+    unit: g
+    item: fresh ginger
+    note: finely chopped
+    grams: 15
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 garlic clove, finely chopped
+    group: Broth
+    quantity: 1
+    item: garlic clove
+    note: finely chopped
+    grams: 3
+    fdcId: 169230
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp white miso
+    group: Broth
+    quantity: 2
+    unit: tbsp
+    item: white miso
+    grams: 34
+    milliliters: 29.5736
+    fdcId: 81017044
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 ml coconut aminos
+    group: Broth
+    quantity: 15
+    unit: ml
+    item: coconut aminos
+    grams: 18.3
+    milliliters: 15
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp kelp powder
+    group: Broth
+    quantity: 1
+    unit: tbsp
+    item: kelp powder
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 82020990
+    matchConfidence: medium
+    cooking: boiled
+    proxyOk: true
+  - raw: 1 star anise
+    group: Broth
+    quantity: 1
+    item: star anise
+    grams: 1
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 800 ml water
+    group: Broth
+    quantity: 800
+    unit: ml
+    item: water
+    grams: 801.4
+    milliliters: 800
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 whole-wheat noodle nests, dry
+    group: Broth
+    quantity: 2
+    item: whole-wheat noodle nests
+    note: dry
+    grams: 120
+    fdcId: 82009870
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 30 g spinach
+    group: To serve
+    quantity: 30
+    unit: g
+    item: spinach
+    grams: 30
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 spring onion, thinly sliced
+    group: To serve
+    quantity: 1
+    item: spring onion
+    note: thinly sliced
+    grams: 15
+    fdcId: 170005
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 red chilli, deseeded and finely chopped
+    group: To serve
+    quantity: 1
+    item: red chilli
+    note: deseeded and finely chopped
+    grams: 15
+    fdcId: 170106
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g toasted sesame seeds
+    group: To serve
+    quantity: 10
+    unit: g
+    item: toasted sesame seeds
+    grams: 10
+    fdcId: 170151
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 458
+    energyKj: 1917
+    protein_g: 15.9
+    fat_g: 12.1
+    satFat_g: 1.8
+    carbs_g: 77.9
+    fiber_g: 13.7
+    sugar_g: 15.9
+    sodium_mg: 806
+    availableCarb_g: 64.3
+  glycemic:
+    gi: 46
+    gl: 29
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 63
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.33
+  balance:
+    score: 7
+    band: high
+    nrf: 59.1
+    nr: 69.4
+    lim: 10.2
+    penalties:
+      satFat: 1.9
+      freeSugar: 0.7
+      sodium: 7.7
+    coverage: 1
+    energySources:
+      - name: "whole-wheat noodle nests"
+        pct: 46
+      - name: "extra virgin olive oil"
+        pct: 13
+      - name: "white miso"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 90
+    vitK: 85
+    copper: 72
+    vitC: 55
+    folate: 46
+    selenium: 46
+    magnesium: 42
+    potassium: 38
+    vitA: 37
+    pantothenicAcid: 33
+    niacin: 32
+    iron: 29
+    vitB6: 28
+    phosphorus: 28
+    zinc: 27
+    thiamin: 24
+    riboflavin: 21
+    calcium: 19
+    vitE: 17
+  processing:
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
+    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the oven to 220°C. Spread the aubergine, mushrooms and zucchini on a baking tray, drizzle with half the olive oil, season with a pinch of salt and roast for 15–18 minutes, until lightly browned.
+2. Meanwhile, cut the white pak choi bases into bite-sized pieces. Warm the remaining oil in a wide pan with a lid over medium heat and cook the white pieces for 2–3 minutes, until tender. Lift them onto a plate.
+3. Add the ginger and garlic to the same pan and cook for about a minute, until sizzling.
+4. Whisk in the miso, coconut aminos, kelp powder and the water, add the star anise and bring to the boil.
+5. Add the noodle nests and the green pak choi tops, cover and cook for 5–7 minutes, until the noodles are tender. Remove the star anise.
+6. Put the white pak choi in deep bowls, ladle the noodles and broth over, then top with the roasted vegetables and the spinach.
+7. Finish with the sesame seeds, spring onion and as much chilli as you like.

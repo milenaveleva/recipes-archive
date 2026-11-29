@@ -1,0 +1,195 @@
+---
+title: Curried Mango & Chickpea Pot
+description: A packed-lunch salad of chickpeas tossed in a lemony korma-spiced coconut yogurt dressing with shredded red cabbage, spinach, carrot and diced mango, finished with nigella seeds and red chilli.
+image: ./images/curried-mango-chickpea-pot.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1624360458/recipe/b93b4ce5bb8ec3a4a07a9780a53cc617.jpg
+imageAlt: Curried Mango & Chickpea Pot
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107755b630547c243a2b64701a9badca8b3
+  kcalPerServing: 518
+servings: 1
+prepTime: PT15M
+cookTime: PT40M
+totalTime: PT55M
+cuisine: Indian
+course: Main Course
+ingredients:
+  - raw: 100 g chickpeas, dry
+    quantity: 100
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 100
+    fdcId: 2644282
+    matchConfidence: high
+    cooking: boiled
+  - raw: 70 g red cabbage, shredded
+    quantity: 70
+    unit: g
+    item: red cabbage
+    note: shredded
+    grams: 70
+    fdcId: 169977
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g baby spinach, shredded
+    quantity: 50
+    unit: g
+    item: baby spinach
+    note: shredded
+    grams: 50
+    fdcId: 168462
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ carrot, julienned
+    quantity: 0.5
+    item: carrot
+    note: julienned
+    grams: 30
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ mango, finely diced
+    quantity: 0.25
+    item: mango
+    note: finely diced
+    grams: 50
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp korma curry powder
+    quantity: 1
+    unit: tbsp
+    item: korma curry powder
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 170924
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp coconut yogurt
+    quantity: 2
+    unit: tbsp
+    item: coconut yogurt
+    grams: 30.6
+    milliliters: 29.5736
+    fdcId: 9000125
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp nigella seeds
+    quantity: 0.5
+    unit: tsp
+    item: nigella seeds
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 169414
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: ½ small red chilli, finely sliced
+    quantity: 0.5
+    unit: small
+    item: red chilli
+    note: finely sliced
+    grams: 5
+    fdcId: 170106
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 498
+    energyKj: 2082
+    protein_g: 25.7
+    fat_g: 9.4
+    satFat_g: 2.5
+    carbs_g: 85.3
+    fiber_g: 19.6
+    sugar_g: 23.1
+    sodium_mg: 98
+    availableCarb_g: 65.7
+  glycemic:
+    gi: 36
+    gl: 24
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 84.4
+    nr: 91.2
+    lim: 6.9
+    penalties:
+      satFat: 2.5
+      freeSugar: 3.5
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "chickpeas"
+        pct: 75
+      - name: "mango"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 234
+    manganese: 208
+    vitC: 106
+    copper: 84
+    vitA: 62
+    magnesium: 43
+    iron: 41
+    folate: 37
+    potassium: 32
+    zinc: 32
+    phosphorus: 31
+    vitE: 27
+    vitB6: 23
+    calcium: 20
+    riboflavin: 16
+    thiamin: 12
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 95.6
+    ultraProcessedPct: 4.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Soak the chickpeas overnight, then drain, cover with fresh water and simmer for 40–60 minutes until tender. Drain and leave to cool.
+2. Stir the coconut yogurt, lemon juice and korma curry powder together in a bowl, then fold in the chickpeas.
+3. Add the cabbage, spinach, carrot and mango and toss until everything is coated.
+4. Pack into a lunchbox and scatter over the nigella seeds and sliced chilli.

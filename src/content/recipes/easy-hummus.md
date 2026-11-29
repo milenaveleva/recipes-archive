@@ -1,0 +1,178 @@
+---
+title: Easy Hummus
+description: Smooth, light hummus of peeled chickpeas whipped with tahini, lemon, garlic and ice, finished with olive oil and sumac.
+image: ./images/easy-hummus.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1588961230/recipe/c0c0410c5ae0b18aed4e88d74fb36f6d.jpg
+imageAlt: Easy Hummus
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/10166d53cba1241adede8c366e03c6b2d40259b648d
+  kcalPerServing: 176
+servings: 8
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: Middle Eastern
+course: Sauce
+ingredients:
+  - raw: 200 g chickpeas, dry
+    quantity: 200
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 200
+    fdcId: 2644282
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 clove garlic, minced
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: minced
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 ice cubes
+    quantity: 3
+    item: ice cubes
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 79 g tahini
+    quantity: 79
+    unit: g
+    item: tahini
+    grams: 79
+    fdcId: 170189
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp kosher salt
+    quantity: 0.5
+    unit: tsp
+    item: kosher salt
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 173468
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: hot water, if needed
+    item: hot water
+    note: if needed
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 tbsp extra virgin olive oil, to serve
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    note: to serve
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: pinch of sumac, to serve
+    quantity: 1
+    unit: pinch
+    item: sumac
+    note: to serve
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 9000115
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 169
+    energyKj: 706
+    protein_g: 7.1
+    fat_g: 8.6
+    satFat_g: 1.1
+    carbs_g: 17.7
+    fiber_g: 4
+    sugar_g: 2.8
+    sodium_mg: 159
+    availableCarb_g: 13.8
+  glycemic:
+    gi: 36
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 4
+    band: low
+    nrf: 28
+    nr: 38
+    lim: 10
+    penalties:
+      satFat: 3.4
+      freeSugar: 2.6
+      sodium: 4.1
+    coverage: 1
+    energySources:
+      - name: "chickpeas"
+        pct: 55
+      - name: "tahini"
+        pct: 35
+      - name: "extra virgin olive oil"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 45
+    copper: 32
+    phosphorus: 12
+    iron: 11
+    thiamin: 10
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Soak the chickpeas overnight, then boil them in fresh water until very soft (1–1½ hours). Drain, and for the smoothest hummus rub off the skins.
+2. Blend the warm chickpeas with the garlic to a thick, powdery paste.
+3. Add the ice cubes, tahini, salt and lemon juice and blend for about 4 minutes, until pale and very smooth. Add a splash of hot water if it is too thick.
+4. Spread in a shallow bowl, drizzle with the olive oil and dust with sumac.

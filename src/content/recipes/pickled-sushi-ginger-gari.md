@@ -1,0 +1,138 @@
+---
+title: Pickled Sushi Ginger (Gari)
+description: Paper-thin slices of young ginger, salted and blanched, then steeped in a sweet rice-vinegar brine until they turn pale pink. A palate cleanser for sushi.
+image: ./images/pickled-sushi-ginger-gari.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1645758971/recipe/b67476f7b1e3d0c36ce7fbb90a724058.jpg
+imageAlt: Pickled Sushi Ginger (Gari)
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107018e2548c20b7242ac169175fb053afc
+servings: 12
+prepTime: PT15M
+cookTime: PT5M
+totalTime: PT20M
+cuisine: Japanese
+course: Condiment
+ingredients:
+  - raw: 227 g young ginger
+    quantity: 227
+    unit: g
+    item: young ginger
+    grams: 227
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: blanched
+  - raw: 2 tsp salt
+    quantity: 2
+    unit: tsp
+    item: salt
+    grams: 12.2
+    milliliters: 9.85784
+    fdcId: 173468
+    matchConfidence: high
+    cooking: raw
+  - raw: 240 ml rice vinegar, unseasoned
+    quantity: 240
+    unit: ml
+    item: rice vinegar
+    note: unseasoned
+    grams: 240
+    milliliters: 240
+    fdcId: 81017016
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 g honey
+    quantity: 100
+    unit: g
+    item: honey
+    grams: 100
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp salt
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6.1
+    milliliters: 4.92892
+    fdcId: 173468
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 50
+    energyKj: 208
+    protein_g: 0.4
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 11.7
+    fiber_g: 0.4
+    sugar_g: 7.3
+    sodium_mg: 597
+    availableCarb_g: 11.3
+  glycemic:
+    gi: 58
+    gl: 7
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 61
+  nutriScore:
+    grade: E
+    points: 20
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.8
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 1
+    band: poor
+    nrf: -63.2
+    nr: 17
+    lim: 80.2
+    penalties:
+      satFat: 0.4
+      freeSugar: 27.6
+      sodium: 52.2
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 51
+      - name: "young ginger"
+        pct: 30
+      - name: "rice vinegar"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Scrape the thin skin and any brown spots off the ginger with the edge of a spoon, then slice it as thinly as you can with a vegetable peeler or mandoline, finishing the last piece with a knife.
+2. Toss the slices with 2 tsp salt and leave for 5 minutes to draw out some moisture.
+3. Blanch the ginger in a pot of boiling water for 1–2 minutes (a little longer for mature ginger, to tame the heat), then drain and spread out to cool and dry slightly.
+4. Squeeze the cooled slices to remove excess liquid and pack them into a sterilised jar.
+5. Bring the rice vinegar, honey and 1 tsp salt to the boil in a small pan, stirring until dissolved, and let it bubble until the sharp vinegar smell softens.
+6. Let the brine cool for a minute, pour it over the ginger, stir, then seal and refrigerate once cool. It turns pink after a few hours and is best after a day; keep in the fridge and always use clean utensils.

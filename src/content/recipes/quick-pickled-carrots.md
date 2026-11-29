@@ -1,0 +1,128 @@
+---
+title: Quick Pickled Carrots
+description: Thin carrot rounds covered in a hot sweet-salty rice vinegar brine and left to cool.
+image: ./images/quick-pickled-carrots.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1761219177763/recipe/bab1033ee7c92823a071243206c347a8.jpg
+imageAlt: Quick Pickled Carrots
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107019d08f61ecf72b3ab95cd61e638148b
+  kcalPerServing: 20
+servings: 8
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: International
+course: Condiment
+ingredients:
+  - raw: 3 medium carrots, peeled
+    quantity: 3
+    unit: medium
+    item: carrots
+    note: peeled
+    grams: 180
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 240 ml rice vinegar
+    quantity: 240
+    unit: ml
+    item: rice vinegar
+    grams: 240
+    milliliters: 240
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp honey
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tsp kosher salt
+    quantity: 3
+    unit: tsp
+    item: kosher salt
+    grams: 18.3
+    milliliters: 14.78676
+    fdcId: 173468
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 39
+    energyKj: 164
+    protein_g: 0.3
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 8.7
+    fiber_g: 0.6
+    sugar_g: 5.7
+    sodium_mg: 907
+    availableCarb_g: 8.1
+  glycemic:
+    gi: 44
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 73
+  nutriScore:
+    grade: E
+    points: 20
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -45.4
+    nr: 77.7
+    lim: 123.1
+    penalties:
+      satFat: 0.1
+      freeSugar: 22.2
+      sodium: 100.7
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 41
+      - name: "rice vinegar"
+        pct: 35
+      - name: "carrots"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 21
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Slice the carrots into thin rounds and pack them into a clean 350–500 ml jar or other non-reactive container.
+2. Bring the vinegar, honey and salt to the boil in a small pan, then lower the heat and stir until the salt has dissolved.
+3. Pour the hot brine over the carrots so they are completely covered.
+4. Leave to cool to room temperature, about 30 minutes, then serve or keep in the fridge.

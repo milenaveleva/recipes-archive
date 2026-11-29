@@ -1,0 +1,201 @@
+---
+title: Quick Amba Sauce
+description: A tangy mango condiment cooked briefly with garlic, cumin, fenugreek and cayenne, sharpened with vinegar, lemon and a little mustard.
+image: ./images/quick-amba-sauce.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1666214829/v3/user-recipes/8593d88f6976bd99888273cb803d3b6f.jpg
+imageAlt: Quick Amba Sauce
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1070effbc4d285742a1a822eb67ff726fb4
+  kcalPerServing: 74
+servings: 4
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: Middle Eastern
+course: Sauce
+ingredients:
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 garlic cloves, minced
+    quantity: 2
+    item: garlic cloves
+    note: minced
+    grams: 6
+    fdcId: 169230
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 ripe mango, diced
+    quantity: 1
+    item: ripe mango
+    note: diced
+    grams: 200
+    fdcId: 169910
+    matchConfidence: high
+    cooking: boiled
+  - raw: ¼ tsp ground cumin
+    quantity: 0.25
+    unit: tsp
+    item: ground cumin
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ tsp sumac
+    quantity: 0.25
+    unit: tsp
+    item: sumac
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 9000115
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: ¼ tsp cayenne pepper
+    quantity: 0.25
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ tsp ground fenugreek
+    quantity: 0.25
+    unit: tsp
+    item: ground fenugreek
+    grams: 0.9
+    milliliters: 1.23223
+    fdcId: 171324
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ tsp salt
+    quantity: 0.25
+    unit: tsp
+    item: salt
+    grams: 1.5
+    milliliters: 1.23223
+    fdcId: 173468
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 ml white vinegar
+    quantity: 60
+    unit: ml
+    item: white vinegar
+    grams: 60.5
+    milliliters: 60
+    fdcId: 172237
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 22 ml lemon juice
+    quantity: 22
+    unit: ml
+    item: lemon juice
+    grams: 22.7
+    milliliters: 22
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 ml water
+    quantity: 60
+    unit: ml
+    item: water
+    grams: 60.1
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 tsp Dijon mustard
+    quantity: 1
+    unit: tsp
+    item: Dijon mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 69
+    energyKj: 291
+    protein_g: 0.7
+    fat_g: 3.8
+    satFat_g: 0.5
+    carbs_g: 8.7
+    fiber_g: 0.9
+    sugar_g: 7.1
+    sodium_mg: 170
+    availableCarb_g: 7.7
+  glycemic:
+    gi: 48
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 5
+    band: moderate
+    nrf: 38.9
+    nr: 53.8
+    lim: 14.9
+    penalties:
+      satFat: 3.8
+      freeSugar: 0.4
+      sodium: 10.7
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 43
+      - name: "ripe mango"
+        pct: 43
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 17
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Warm the olive oil in a saucepan over medium-low heat and cook the garlic gently for 2–3 minutes, until soft and fragrant but not browned.
+2. Add the mango with the cumin, sumac, cayenne, fenugreek and salt, and stir for about a minute, mashing the mango as it softens.
+3. Pour in the vinegar, lemon juice and water, stir in the mustard and simmer for 2–3 minutes, stirring now and then.
+4. Let it cool, then serve chunky or blend smooth. Keep it covered in the fridge for up to a week.

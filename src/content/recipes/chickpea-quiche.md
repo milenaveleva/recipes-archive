@@ -1,0 +1,192 @@
+---
+title: Chickpea Quiche
+description: An egg-free quiche of roasted broccoli, cherry tomatoes and red onion set in a savoury chickpea-flour batter blended with roasted garlic and lemon, baked until golden.
+image: ./images/chickpea-quiche.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1590688134/recipe/4eb85368341c113a3536664280080c88.jpg
+imageAlt: Chickpea Quiche
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107ea5dc653305748ae97e16f56653fcc88
+  kcalPerServing: 254
+servings: 6
+prepTime: PT25M
+cookTime: PT55M
+totalTime: PT1H20M
+cuisine: French
+course: Main Course
+ingredients:
+  - raw: 360 g small broccoli florets
+    quantity: 360
+    unit: g
+    item: small broccoli florets
+    grams: 360
+    fdcId: 170379
+    matchConfidence: medium
+    cooking: baked
+  - raw: 600 g cherry tomatoes, halved
+    quantity: 600
+    unit: g
+    item: cherry tomatoes
+    note: halved
+    grams: 600
+    fdcId: 83130519
+    matchConfidence: high
+    cooking: baked
+  - raw: 640 g red onion, diced
+    quantity: 640
+    unit: g
+    item: red onion
+    note: diced
+    grams: 640
+    fdcId: 790577
+    matchConfidence: high
+    cooking: baked
+  - raw: 8 cloves garlic, unpeeled
+    quantity: 8
+    unit: cloves
+    item: garlic
+    note: unpeeled
+    grams: 24
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 480 ml water
+    quantity: 480
+    unit: ml
+    item: water
+    grams: 480.8
+    milliliters: 480
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 270 g chickpea flour
+    quantity: 270
+    unit: g
+    item: chickpea flour
+    grams: 270
+    fdcId: 174288
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 ml lemon juice
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp poultry seasoning
+    quantity: 2
+    unit: tsp
+    item: poultry seasoning
+    grams: 3
+    milliliters: 9.85784
+    fdcId: 171331
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp sea salt
+    quantity: 2
+    unit: tsp
+    item: sea salt
+    grams: 12.2
+    milliliters: 9.85784
+    fdcId: 173468
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 277
+    energyKj: 1160
+    protein_g: 14.2
+    fat_g: 3.9
+    satFat_g: 0.7
+    carbs_g: 47.8
+    fiber_g: 10.2
+    sugar_g: 15.9
+    sodium_mg: 844
+    availableCarb_g: 37.6
+  glycemic:
+    gi: 41
+    gl: 15
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 8
+    band: high
+    nrf: 71.6
+    nr: 86.2
+    lim: 14.6
+    penalties:
+      satFat: 1.2
+      freeSugar: 0.2
+      sodium: 13.2
+    coverage: 1
+    energySources:
+      - name: "chickpea flour"
+        pct: 63
+      - name: "red onion"
+        pct: 17
+      - name: "cherry tomatoes"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 79
+    folate: 64
+    copper: 64
+    vitK: 60
+    manganese: 52
+    thiamin: 29
+    vitB6: 29
+    magnesium: 27
+    potassium: 23
+    phosphorus: 21
+    pantothenicAcid: 19
+    iron: 19
+    zinc: 18
+    vitE: 12
+    selenium: 12
+    riboflavin: 11
+    niacin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Heat the oven to 200 °C. Spread the broccoli, tomatoes, red onion and garlic cloves over two lined baking sheets and roast for 15–20 minutes until tender.
+2. Squeeze the roasted garlic out of its skins into a blender, add the water, chickpea flour, lemon juice, poultry seasoning and salt, and blend to a smooth batter.
+3. Pour the batter into a large bowl, stir in the roasted vegetables and spread the mixture in a quiche dish lined with baking paper (or divide between 12 lined muffin cups for mini quiches).
+4. Bake for 30–35 minutes, opening the oven door halfway through to let out the steam, until the top is browned and a skewer pushed into the centre comes out clean.
+5. Let it cool a little before slicing.

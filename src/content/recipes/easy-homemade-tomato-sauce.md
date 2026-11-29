@@ -1,0 +1,209 @@
+---
+title: Easy Homemade Tomato Sauce
+description: Fresh plum tomatoes steamed soft and blended with tomato paste, nutritional yeast, herbs, coconut aminos and balsamic.
+image: ./images/easy-homemade-tomato-sauce.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1767838478/v3/user-recipes/699eeb32a3b702cc56afd72bd55c230c.jpg
+imageAlt: Easy Homemade Tomato Sauce
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/107019b9b63bca5744facbd0d80559d170b
+  kcalPerServing: 97
+servings: 4
+prepTime: PT5M
+cookTime: PT25M
+totalTime: PT30M
+cuisine: Italian
+course: Sauce
+ingredients:
+  - raw: 1.1 kg plum tomatoes, halved
+    quantity: 1.1
+    unit: kg
+    item: plum tomatoes
+    note: halved
+    grams: 1100
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 60 ml vegetable broth
+    quantity: 60
+    unit: ml
+    item: vegetable broth
+    grams: 60.9
+    milliliters: 60
+    fdcId: 9000130
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp onion powder
+    quantity: 1
+    unit: tsp
+    item: onion powder
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp garlic powder
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp coconut aminos
+    quantity: 1
+    unit: tbsp
+    item: coconut aminos
+    grams: 18
+    milliliters: 14.7868
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp balsamic vinegar
+    quantity: 2
+    unit: tsp
+    item: balsamic vinegar
+    grams: 10.7
+    milliliters: 9.85784
+    fdcId: 172241
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp nutritional yeast
+    quantity: 3
+    unit: tbsp
+    item: nutritional yeast
+    grams: 15
+    milliliters: 44.3604
+    fdcId: 82011009
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1½ tsp Italian seasoning
+    quantity: 1.5
+    unit: tsp
+    item: Italian seasoning
+    grams: 1.7
+    milliliters: 7.39338
+    fdcId: 9000107
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp chilli flakes (optional)
+    quantity: 0.5
+    unit: tsp
+    item: chilli flakes
+    note: optional
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp tomato paste
+    quantity: 1
+    unit: tbsp
+    item: tomato paste
+    grams: 16
+    milliliters: 14.7868
+    fdcId: 2685580
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 89
+    energyKj: 374
+    protein_g: 4.4
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 18.6
+    fiber_g: 4.7
+    sugar_g: 11.4
+    sodium_mg: 171
+    availableCarb_g: 13.9
+  glycemic:
+    gi: 35
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 11
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.8
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 9
+    band: excellent
+    nrf: 132.4
+    nr: 146.8
+    lim: 14.4
+    penalties:
+      satFat: 0.7
+      freeSugar: 5.3
+      sodium: 8.3
+    coverage: 1
+    energySources:
+      - name: "plum tomatoes"
+        pct: 55
+      - name: "nutritional yeast"
+        pct: 14
+      - name: "coconut aminos"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    thiamin: 46
+    vitC: 41
+    copper: 22
+    vitB6: 19
+    vitK: 17
+    potassium: 17
+    manganese: 16
+    niacin: 15
+    folate: 14
+    vitA: 13
+    vitE: 12
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 85.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Pour the broth into a wide pan and lay the tomatoes in it cut side down. Cover and cook over medium heat for about 10 minutes, until the skins loosen and the tomatoes collapse.
+2. Lift off and discard the skins if you like, then blend the tomatoes and their juices with the tomato paste, onion and garlic powder, coconut aminos, balsamic vinegar, honey, nutritional yeast, herbs and chilli flakes.
+3. Return the sauce to the pan and simmer uncovered for 10–15 minutes, stirring now and then, until it thickens to your liking. Taste and adjust the seasoning.
+
+## Tips
+
+- Keeps for 5 days in the fridge or 3 months in the freezer.

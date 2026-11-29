@@ -1,0 +1,229 @@
+---
+title: Korean Marinated Eggs (Mayak Gyeran)
+description: Soft-boiled eggs steeped overnight in a sweet soy marinade with garlic, green chilli, spring onion and sesame.
+image: ./images/korean-marinated-eggs-mayak-gyeran.jpg
+imageUrl: https://art.whisk.com/image/upload/f_webp,h_600,w_800,c_fill/v1786446288/recipe/4114f62517527a383c8703a392d1715c.webp
+imageAlt: Korean Marinated Eggs (Mayak Gyeran)
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1018f66ed55c0afefc365fc1652c918016ae7aba81f
+  kcalPerServing: 131
+servings: 12
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: Korean
+course: Side Dish
+ingredients:
+  - raw: 12 eggs
+    group: Eggs
+    quantity: 12
+    item: eggs
+    grams: 600
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp salt, for the cooking water
+    group: Eggs
+    quantity: 2
+    unit: tsp
+    item: salt
+    note: for the cooking water
+    grams: 12.2
+    milliliters: 9.85784
+    fdcId: 173468
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp vinegar, for the cooking water
+    group: Eggs
+    quantity: 2
+    unit: tbsp
+    item: vinegar
+    note: for the cooking water
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 173469
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 6 cloves garlic, minced
+    group: Marinade
+    quantity: 6
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 18
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 Korean green chillies, chopped
+    group: Marinade
+    quantity: 2
+    item: Korean green chillies
+    note: chopped
+    grams: 30
+    fdcId: 170497
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 red chilli, chopped (optional)
+    group: Marinade
+    quantity: 1
+    item: red chilli, chopped
+    note: optional
+    grams: 15
+    fdcId: 84002901
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 green onions, chopped (optional)
+    group: Marinade
+    quantity: 3
+    item: green onions, chopped
+    note: optional
+    grams: 45
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp sesame seeds
+    group: Marinade
+    quantity: 1
+    unit: tbsp
+    item: sesame seeds
+    grams: 9
+    milliliters: 14.7868
+    fdcId: 170150
+    matchConfidence: high
+    cooking: raw
+  - raw: 240 ml low-sodium soy sauce
+    group: Marinade
+    quantity: 240
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 219.1
+    milliliters: 240
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 ml honey
+    group: Marinade
+    quantity: 120
+    unit: ml
+    item: honey
+    grams: 171.9
+    milliliters: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp sesame oil (optional)
+    group: Marinade
+    quantity: 1
+    unit: tbsp
+    item: sesame oil
+    note: optional
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml water
+    group: Marinade
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 145
+    energyKj: 606
+    protein_g: 8.4
+    fat_g: 6.3
+    satFat_g: 1.8
+    carbs_g: 14.5
+    fiber_g: 0.5
+    sugar_g: 12.3
+    sodium_mg: 730
+    availableCarb_g: 14
+  glycemic:
+    gi: 51
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 1
+    band: poor
+    nrf: -0.2
+    nr: 44.1
+    lim: 44.3
+    penalties:
+      satFat: 6.2
+      freeSugar: 16.2
+      sodium: 21.9
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 49
+      - name: "honey"
+        pct: 30
+      - name: "low-sodium soy sauce"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 29
+    choline: 23
+    riboflavin: 21
+    vitB12: 16
+    pantothenicAcid: 14
+    manganese: 12
+    vitC: 11
+    phosphorus: 11
+    copper: 10
+  processing:
+    minimallyProcessedPct: 92.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Bring a large pan of water to the boil with the salt and vinegar. Lower in the eggs and boil for 6½–7 minutes for jammy yolks.
+2. Move the eggs straight into iced water to cool, then peel them.
+3. Stir the soy sauce, honey and water together until the honey dissolves, then add the garlic, chillies, green onion, sesame seeds and sesame oil.
+4. Put the eggs in a container just large enough to hold them, pour over the marinade, cover and refrigerate for at least 4 hours, ideally overnight.
+5. Serve the eggs halved over rice with a spoonful of the marinade and its aromatics.
+
+## Tips
+
+- Keep the eggs in the marinade in the fridge for up to 3 days.

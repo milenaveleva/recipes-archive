@@ -1,0 +1,138 @@
+---
+title: Buckwheat Spinach Wraps
+description: Soft green flatbreads made from soaked raw buckwheat blended with baby spinach and cooked like pancakes, ready to fill with your favourite toppings.
+image: ./images/buckwheat-spinach-wraps.jpg
+imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1761751705003/recipe/d5d5dc2203bb2a5fafc30622d9b3c10c.jpg
+imageAlt: Buckwheat Spinach Wraps
+source:
+  name: samsungfood.com
+  url: https://app.samsungfood.com/recipes/1018f12b92a79d07ab9312c588724d1cc6d498438ab
+  kcalPerServing: 118
+servings: 5
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Side Dish
+ingredients:
+  - raw: 170 g raw hulled buckwheat groats
+    quantity: 170
+    unit: g
+    item: raw hulled buckwheat groats
+    grams: 170
+    fdcId: 86001240
+    matchConfidence: medium
+    cooking: fried
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240.4
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 30 g baby spinach
+    quantity: 30
+    unit: g
+    item: baby spinach
+    grams: 30
+    fdcId: 168462
+    matchConfidence: medium
+    cooking: fried
+  - raw: ¼ tsp sea salt flakes
+    quantity: 0.25
+    unit: tsp
+    item: sea salt flakes
+    grams: 1.5
+    milliliters: 1.23223
+    fdcId: 173468
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp extra virgin olive oil (optional)
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    note: optional
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 130
+    energyKj: 544
+    protein_g: 2.6
+    fat_g: 1.4
+    satFat_g: 0.2
+    carbs_g: 27.3
+    fiber_g: 0.9
+    sugar_g: 0.1
+    sodium_mg: 121
+    availableCarb_g: 26.4
+  glycemic:
+    gi: 59
+    gl: 16
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 18.7
+    nr: 23.6
+    lim: 5
+    penalties:
+      satFat: 0.9
+      freeSugar: 0
+      sodium: 4.1
+    coverage: 1
+    energySources:
+      - name: "raw hulled buckwheat groats"
+        pct: 93
+      - name: "extra virgin olive oil"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 25
+    selenium: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  computedAt: "2026-11-29"
+  dataSources:
+    - USDA FoodData Central
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+createdAt: "2026-11-29"
+---
+
+## Method
+
+1. Rinse the buckwheat, cover it with plenty of water and leave to soak in the fridge for 6 hours. Drain and rinse again.
+2. Blend the buckwheat with the spinach, 240 ml fresh water and the salt until completely smooth.
+3. Heat a non-stick pan over medium heat and brush it lightly with oil if you like. Pour in a fifth of the batter and spread it into a thin round with the back of a ladle.
+4. Cook for about 2 minutes, until the top looks dry and the wrap releases from the pan, then flip and cook for another 2 minutes until golden.
+5. Repeat with the rest of the batter and fill the wraps as you like.
