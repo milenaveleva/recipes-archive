@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { ingredientImages } from '../lib/ingredientImages';
+import { withBase } from '../lib/url';
+
+const credits = Object.values(ingredientImages).sort((a, b) => a.item.localeCompare(b.item));
+---
+
+<BaseLayout title="Ingredient photo credits">
+  <PageHeader
+    eyebrow="About"
+    title="Ingredient photo credits"
+    subtitle="Ingredient thumbnails are photos from Wikimedia Commons, shown cropped and resized, under the licences below."
+  />
+  <section class="mx-auto max-w-6xl px-5 sm:px-8 pb-8">
+    <ul class="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        credits.map((c) => (
+          <li class="flex items-center gap-3 font-ui text-xs text-ink-soft">
+            <img src={withBase(`/ingredients/${c.image}`)} alt="" width="40" height="40" loading="lazy" class="h-10 w-10 shrink-0 rounded-full object-cover ring-1 ring-line" />
+            <span>
+              <span class="font-semibold text-ink">{c.item}</span>:{' '}
+              <a href={c.source} class="underline">{c.file.replace(/^File:/, '')}</a> by {c.author},{' '}
+              {c.licenceUrl ? <a href={c.licenceUrl} class="underline">{c.licence}</a> : c.licence}
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</BaseLayout>

@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { formatIngredientAmount, showRawFallback, displayItemNote } from '../lib/recipe';
+import { ingredientImage } from '../lib/ingredientImages';
 
 type Ingredient = CollectionEntry<'recipes'>['data']['ingredients'][number];
 
@@ -30,8 +31,23 @@ for (const ing of ingredients) {
           {group.items.map((ing) => {
             const amt = formatIngredientAmount(ing);
             const shown = displayItemNote(ing.item, ing.note);
+            const pic = ingredientImage(ing);
             return (
-              <li class="flex items-baseline gap-3 border-b border-line/70 py-2.5 last:border-0">
+              <li class="flex items-center gap-3 border-b border-line/70 py-2 last:border-0">
+                {pic ? (
+                  <img
+                    src={pic.src}
+                    alt=""
+                    width="40"
+                    height="40"
+                    loading="lazy"
+                    decoding="async"
+                    title={`Photo: ${pic.credit.author}, ${pic.credit.licence}`}
+                    class="h-10 w-10 shrink-0 rounded-full bg-line/40 object-cover ring-1 ring-line"
+                  />
+                ) : (
+                  <span aria-hidden="true" class="h-10 w-10 shrink-0 rounded-full bg-line/40 ring-1 ring-line" />
+                )}
                 <span class="min-w-[4.5rem] shrink-0 font-ui text-sm font-semibold tabular-nums text-spice">
                   {amt ?? ''}
                 </span>

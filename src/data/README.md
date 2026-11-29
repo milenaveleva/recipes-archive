@@ -198,6 +198,11 @@ An ingredient's `prep: blended | juiced` marks fruit and vegetables whose struct
 
 The score is a reproducible, composition-derived estimate, not a biomarker-validated index: its weights are evidence grades, its zero point and limit units are published reference values, and its remaining constants (the medium-chain factor, the blended-fruit fraction, the dairy targets, the energy floor, the aromatic doses) are bounded judgments that the sensitivity analysis varies. Polyphenol retention falls back to a generic factor where Phenol-Explorer has no measurement for the food or too few foods for the subclass and method. It is deliberately *not* calibrated against measured inflammatory biomarkers, for two reasons. First, scope: biomarker calibration regresses a *per-person, whole-diet* intake on that person's blood markers (e.g. NHANES 24-hour recalls against hs-CRP, as the EDIP and Dietary Inflammation Score were built), so it needs an external paired diet-plus-biomarker cohort — a different artifact from this archive's per-food composition vectors. Second, ceiling: even a fully calibrated whole-diet inflammation index explains under ~2 % of the variance in inflammatory biomarkers (EPIC, n ≈ 17,600; Lécuyer 2023), because circulating CRP is dominated by adiposity, genetics and infection. The score therefore stays a coarse *relative* estimate by design: right in direction, graded by dose and transparent about its magnitudes.
 
+
+## `ingredient-images.json`
+
+Credits for the ingredient thumbnails in `public/ingredients/`: one 160 px square WebP per food record a recipe uses (keyed by fdcId), or per unmatched food line (keyed `item:<item name>`). Each entry names the Wikimedia Commons file, its author and its licence (CC0, public domain, CC BY or CC BY-SA only), and `/image-credits/` lists them all. `scripts/build-ingredient-images.mjs` fetches pictures for new keys: the lead photo of the English Wikipedia article named like the ingredient, else the best Commons search hit, never one file for two ingredients. Hand-picked files in `scripts/ingredient-images.json` override the automatic choice; check every new automatic pick, since searches often return the plant, a field or an unrelated photo.
+
 ## References
 
 Food-composition tables and compilation methods behind `usda-foods.json` and its gap fills (newest first):
