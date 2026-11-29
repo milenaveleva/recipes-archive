@@ -13,7 +13,7 @@ prepTime: PT5M
 cookTime: PT10M
 totalTime: PT15M
 cuisine: Indian
-course: Condiment
+course: Sauce
 ingredients:
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
