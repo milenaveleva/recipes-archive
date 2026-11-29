@@ -1,0 +1,142 @@
+{
+  "BR-TACO:161": {
+    "keep": true,
+    "reason": "raw tomato, not a dish"
+  },
+  "BR-TACO:167": {
+    "keep": false,
+    "reason": "sweetened: guaraná syrup and glucose"
+  },
+  "BR-TACO:198": {
+    "keep": false,
+    "reason": "dessert: fruit paste / preserve"
+  },
+  "BR-TACO:199": {
+    "keep": false,
+    "reason": "dessert: fruit paste / preserve"
+  },
+  "BR-TACO:27": {
+    "keep": true,
+    "reason": "wrongly matched 'creme de': rice flour powder"
+  },
+  "BR-TACO:309": {
+    "keep": false,
+    "reason": "dish: fish in escabeche"
+  },
+  "BR-TACO:36": {
+    "keep": false,
+    "reason": "sweetened malted cereal powder"
+  },
+  "BR-TACO:38": {
+    "keep": true,
+    "reason": "wrongly matched 'lasagna': raw pasta sheets"
+  },
+  "BR-TACO:447": {
+    "keep": true,
+    "reason": "wrongly matched 'creme de': table cream"
+  },
+  "BR-TACO:450": {
+    "keep": false,
+    "reason": "source marks every proximate (water, energy, protein, fat, carbohydrate) \"*\", analysis under re-evaluation"
+  },
+  "BR-TACO:457": {
+    "keep": false,
+    "reason": "source marks every proximate (water, energy, protein, fat, carbohydrate) \"*\", analysis under re-evaluation"
+  },
+  "BR-TACO:458": {
+    "keep": false,
+    "reason": "source marks every proximate (water, energy, protein, fat, carbohydrate) \"*\", analysis under re-evaluation"
+  },
+  "BR-TACO:46": {
+    "keep": false,
+    "reason": "instant porridge mix"
+  },
+  "BR-TACO:466": {
+    "keep": false,
+    "reason": "flavoured dessert: strawberry petit suisse"
+  },
+  "BR-TACO:47": {
+    "keep": false,
+    "reason": "dish: pamonha, precooked"
+  },
+  "BR-TACO:48": {
+    "keep": true,
+    "reason": "wrongly matched 'sandwich': sliced bread loaf"
+  },
+  "BR-TACO:495": {
+    "keep": false,
+    "reason": "sweets: milk chocolate"
+  },
+  "BR-TACO:496": {
+    "keep": false,
+    "reason": "sweets: milk chocolate"
+  },
+  "BR-TACO:497": {
+    "keep": false,
+    "reason": "sweets: milk chocolate"
+  },
+  "BR-TACO:50": {
+    "keep": true,
+    "reason": "wrongly matched 'sandwich': sliced bread loaf"
+  },
+  "BR-TACO:500": {
+    "keep": false,
+    "reason": "dessert: fruit paste / preserve"
+  },
+  "BR-TACO:501": {
+    "keep": false,
+    "reason": "dessert: doce de leite"
+  },
+  "BR-TACO:502": {
+    "keep": false,
+    "reason": "dessert: calf's foot jelly"
+  },
+  "BR-TACO:506": {
+    "keep": false,
+    "reason": "dessert: fruit paste / preserve"
+  },
+  "BR-TACO:509": {
+    "keep": false,
+    "reason": "dessert: quindim"
+  },
+  "BR-TACO:51": {
+    "keep": true,
+    "reason": "wrongly matched 'sandwich': sliced bread loaf"
+  },
+  "BR-TACO:52": {
+    "keep": true,
+    "reason": "wrongly matched 'sandwich': sliced bread loaf"
+  },
+  "BR-TACO:522": {
+    "keep": false,
+    "reason": "imitation: vegetable-fat whipped topping"
+  },
+  "BR-TACO:54": {
+    "keep": false,
+    "reason": "sweet roll"
+  },
+  "BR-TACO:552": {
+    "keep": true,
+    "reason": "bottled cassava broth condiment"
+  },
+  "BR-TACO:580": {
+    "keep": false,
+    "reason": "candy: peanut brittle"
+  },
+  "BR-TACO:59": {
+    "keep": true,
+    "reason": "bought ingredient: pastel dough sheets"
+  },
+  "BR-TACO:591": {
+    "keep": false,
+    "reason": "source marks every proximate (water, energy, protein, fat, carbohydrate) \"*\", analysis under re-evaluation"
+  },
+  "BR-TACO:61": {
+    "keep": false,
+    "reason": "cooked snack: popped popcorn"
+  },
+  "BR-TACO:62": {
+    "keep": false,
+    "reason": "cooked: precooked polenta"
+  }
+}

@@ -74,7 +74,7 @@ const GROUP_CATEGORY = {
   'Nozes e sementes': 'Nut and Seed Products', 'Bebidas (alcoólicas e não alcoólicas)': 'Beverages',
 };
 const ANIMAL_GROUPS = new Set(['Carnes e derivados', 'Pescados e frutos do mar', 'Leite e derivados', 'Ovos e derivados']);
-const DISH_NAME = /^(pastel|coxinha|croquete|empada|quibe|omelete|pão, de queijo|nhoque|mandioca, farofa|salada|tomate, salada|carne, bovina, almôndegas)/i;
+const DISH_NAME = /^(pastel|coxinha|croquete|empada|quibe|omelete|pão, de queijo|nhoque|mandioca, farofa|salada|carne, bovina, almôndegas)/i;
 
 /** Category by group, split by the Portuguese head word for the mixed groups. */
 function category(group, name) {

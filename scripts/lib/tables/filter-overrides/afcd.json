@@ -1,0 +1,234 @@
+{
+  "AU-AFCD:F000051": {
+    "keep": true,
+    "reason": "plain spirit"
+  },
+  "AU-AFCD:F000243": {
+    "keep": false,
+    "reason": "baked beans in sauce, a composite"
+  },
+  "AU-AFCD:F000244": {
+    "keep": false,
+    "reason": "baked beans in sauce, a composite"
+  },
+  "AU-AFCD:F000448": {
+    "keep": true,
+    "reason": "kidney beans"
+  },
+  "AU-AFCD:F000449": {
+    "keep": true,
+    "reason": "kidney beans"
+  },
+  "AU-AFCD:F000453": {
+    "keep": true,
+    "reason": "kidney beans"
+  },
+  "AU-AFCD:F001457": {
+    "keep": false,
+    "reason": "sweet enriched bread"
+  },
+  "AU-AFCD:F001484": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  },
+  "AU-AFCD:F001543": {
+    "keep": false,
+    "reason": "brand (Jackaroo), fortified"
+  },
+  "AU-AFCD:F001600": {
+    "keep": false,
+    "reason": "flavoured bread"
+  },
+  "AU-AFCD:F001940": {
+    "keep": false,
+    "reason": "sweet enriched bread"
+  },
+  "AU-AFCD:F002425": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  },
+  "AU-AFCD:F002462": {
+    "keep": true,
+    "reason": "goat cheese"
+  },
+  "AU-AFCD:F002463": {
+    "keep": true,
+    "reason": "goat cheese"
+  },
+  "AU-AFCD:F003003": {
+    "keep": false,
+    "reason": "smoked fish, steamed"
+  },
+  "AU-AFCD:F003128": {
+    "keep": false,
+    "reason": "cordial"
+  },
+  "AU-AFCD:F003130": {
+    "keep": false,
+    "reason": "cordial"
+  },
+  "AU-AFCD:F003135": {
+    "keep": false,
+    "reason": "cordial"
+  },
+  "AU-AFCD:F003423": {
+    "keep": true,
+    "reason": "custard apple, a fruit"
+  },
+  "AU-AFCD:F003539": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "AU-AFCD:F003753": {
+    "keep": false,
+    "reason": "roasted (cooked)"
+  },
+  "AU-AFCD:F003817": {
+    "keep": false,
+    "reason": "shortening"
+  },
+  "AU-AFCD:F003897": {
+    "keep": false,
+    "reason": "crumbed fish product"
+  },
+  "AU-AFCD:F004008": {
+    "keep": false,
+    "reason": "brand (Jackaroo), fortified"
+  },
+  "AU-AFCD:F004142": {
+    "keep": true,
+    "reason": "fruit canned in juice"
+  },
+  "AU-AFCD:F004663": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  },
+  "AU-AFCD:F005158": {
+    "keep": false,
+    "reason": "food additive"
+  },
+  "AU-AFCD:F005949": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  },
+  "AU-AFCD:F006131": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  },
+  "AU-AFCD:F006141": {
+    "keep": false,
+    "reason": "sweetened or flavoured oats"
+  },
+  "AU-AFCD:F006165": {
+    "keep": false,
+    "reason": "brand (Copha), hydrogenated fat"
+  },
+  "AU-AFCD:F006409": {
+    "keep": false,
+    "reason": "ready-made pasta dish or mix"
+  },
+  "AU-AFCD:F006469": {
+    "keep": true,
+    "reason": "curry paste"
+  },
+  "AU-AFCD:F006471": {
+    "keep": true,
+    "reason": "curry paste"
+  },
+  "AU-AFCD:F006577": {
+    "keep": false,
+    "reason": "sweetened nut butter"
+  },
+  "AU-AFCD:F006830": {
+    "keep": false,
+    "reason": "salted plum snack"
+  },
+  "AU-AFCD:F007632": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  },
+  "AU-AFCD:F007992": {
+    "keep": true,
+    "reason": "cooking sauce"
+  },
+  "AU-AFCD:F008062": {
+    "keep": true,
+    "reason": "cooking sauce"
+  },
+  "AU-AFCD:F008704": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  },
+  "AU-AFCD:F008719": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  },
+  "AU-AFCD:F008720": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  },
+  "AU-AFCD:F008737": {
+    "keep": false,
+    "reason": "ready-made pasta dish or mix"
+  },
+  "AU-AFCD:F008738": {
+    "keep": false,
+    "reason": "ready-made pasta dish or mix"
+  },
+  "AU-AFCD:F008794": {
+    "keep": false,
+    "reason": "deep-fried spring roll with meat"
+  },
+  "AU-AFCD:F009073": {
+    "keep": true,
+    "reason": "taco shell"
+  },
+  "AU-AFCD:F009792": {
+    "keep": false,
+    "reason": "sweet enriched bread"
+  },
+  "AU-AFCD:F009799": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "AU-AFCD:F009813": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  },
+  "AU-AFCD:F009814": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "AU-AFCD:F009822": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "AU-AFCD:F009825": {
+    "keep": false,
+    "reason": "sweetened plant drink"
+  },
+  "AU-AFCD:F009826": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  },
+  "AU-AFCD:F009827": {
+    "keep": false,
+    "reason": "sweetened plant drink"
+  },
+  "AU-AFCD:F009828": {
+    "keep": false,
+    "reason": "sweetened plant drink"
+  },
+  "AU-AFCD:F010407": {
+    "keep": false,
+    "reason": "sweet enriched bread"
+  },
+  "AU-AFCD:F010472": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "AU-AFCD:F011006": {
+    "keep": false,
+    "reason": "fortified (added vitamins or minerals)"
+  }
+}

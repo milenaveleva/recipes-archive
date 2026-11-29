@@ -34,7 +34,8 @@
  * carbs_g takes the worst of the sugars, fibre and default qualities; energy computed here is
  * "calculated".
  *
- * kind: "dish" for Recipe foods, foods in the Recipes workbook and the mixed-dish groups
+ * kind: "dish" for foods in the Recipes workbook and the mixed-dish groups (a food derived by
+ * Recipe alone is often a plain frozen or canned fruit or vegetable, so it stays "food")
  * (187, 189); else "food". group: the 3-digit AUSNUT sub-major group as AFCD names it
  * ("121 - Flours and other cereal grains and starches"); category from
  * scripts/national/afcd.json (`groups` by sub-major code, `foods` overrides by Public Food
@@ -200,7 +201,7 @@ export async function readTable({ root }) {
     if (!category) category = FILL[sub] ?? null;
     out.push({
       source, code, fdcId, name: nameEn || null, nameNative: null, group: groups.get(sub) ?? sub, category,
-      kind: derivation === 'Recipe' || recipes.has(code) || MIXED_DISHES.has(sub) ? 'dish' : 'food',
+      kind: recipes.has(code) || MIXED_DISHES.has(sub) ? 'dish' : 'food',
       per100g, quality, energyBasis: 'EU-1169', portions: [],
     });
   }

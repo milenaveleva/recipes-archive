@@ -1,0 +1,862 @@
+{
+  "JP-MEXT:01003": {
+    "keep": true,
+    "reason": "plain rice cake (mochi)"
+  },
+  "JP-MEXT:01015": {
+    "keep": true,
+    "reason": "plain flour (cake flour)"
+  },
+  "JP-MEXT:01016": {
+    "keep": true,
+    "reason": "plain flour (cake flour)"
+  },
+  "JP-MEXT:01036": {
+    "keep": true,
+    "reason": "bread"
+  },
+  "JP-MEXT:01065": {
+    "keep": true,
+    "reason": "plain wheat gluten (fu)"
+  },
+  "JP-MEXT:01066": {
+    "keep": true,
+    "reason": "plain wheat gluten (fu)"
+  },
+  "JP-MEXT:01067": {
+    "keep": true,
+    "reason": "plain wheat gluten (fu)"
+  },
+  "JP-MEXT:01068": {
+    "keep": true,
+    "reason": "plain wheat gluten (fu)"
+  },
+  "JP-MEXT:01090": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01091": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01092": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01093": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01094": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01095": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01096": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01097": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01098": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01099": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01100": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01101": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01111": {
+    "keep": false,
+    "reason": "dish: cooked rice dish"
+  },
+  "JP-MEXT:01117": {
+    "keep": true,
+    "reason": "plain rice cake (mochi)"
+  },
+  "JP-MEXT:01118": {
+    "keep": false,
+    "reason": "dish: cooked rice dish"
+  },
+  "JP-MEXT:01121": {
+    "keep": true,
+    "reason": "bought dried rice ingredient"
+  },
+  "JP-MEXT:01136": {
+    "keep": false,
+    "reason": "snack"
+  },
+  "JP-MEXT:01137": {
+    "keep": false,
+    "reason": "breakfast cereal"
+  },
+  "JP-MEXT:01177": {
+    "keep": true,
+    "reason": "plain wheat gluten (fu)"
+  },
+  "JP-MEXT:01180": {
+    "keep": false,
+    "reason": "cooked: deep-fried"
+  },
+  "JP-MEXT:01214": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:01215": {
+    "keep": false,
+    "reason": "cooked: rice porridge or gruel"
+  },
+  "JP-MEXT:02056": {
+    "keep": false,
+    "reason": "dish: prepared sesame tofu"
+  },
+  "JP-MEXT:03015": {
+    "keep": false,
+    "reason": "sweetener or industrial carbohydrate, not a home sugar"
+  },
+  "JP-MEXT:03031": {
+    "keep": false,
+    "reason": "sweetener or industrial carbohydrate, not a home sugar"
+  },
+  "JP-MEXT:03032": {
+    "keep": false,
+    "reason": "sweetener or industrial carbohydrate, not a home sugar"
+  },
+  "JP-MEXT:04015": {
+    "keep": false,
+    "reason": "snack"
+  },
+  "JP-MEXT:04038": {
+    "keep": true,
+    "reason": "tofu product"
+  },
+  "JP-MEXT:04085": {
+    "keep": false,
+    "reason": "cooked: boiled or grilled"
+  },
+  "JP-MEXT:04086": {
+    "keep": false,
+    "reason": "cooked: boiled or grilled"
+  },
+  "JP-MEXT:04095": {
+    "keep": false,
+    "reason": "cooked: sweet-simmered"
+  },
+  "JP-MEXT:04109": {
+    "keep": false,
+    "reason": "sweetened"
+  },
+  "JP-MEXT:04110": {
+    "keep": false,
+    "reason": "sweetened"
+  },
+  "JP-MEXT:04113": {
+    "keep": true,
+    "reason": "tofu product"
+  },
+  "JP-MEXT:06083": {
+    "keep": true,
+    "reason": "plant: ostrich fern"
+  },
+  "JP-MEXT:06101": {
+    "keep": true,
+    "reason": "bottled plain vegetable"
+  },
+  "JP-MEXT:07036": {
+    "keep": false,
+    "reason": "canned syrup only"
+  },
+  "JP-MEXT:07139": {
+    "keep": false,
+    "reason": "canned syrup only"
+  },
+  "JP-MEXT:07170": {
+    "keep": false,
+    "reason": "dessert: sweetened nata de coco"
+  },
+  "JP-MEXT:08003": {
+    "keep": false,
+    "reason": "cooked: simmered in soy (tsukudani type)"
+  },
+  "JP-MEXT:09005": {
+    "keep": false,
+    "reason": "flavoured: seasoned nori"
+  },
+  "JP-MEXT:09006": {
+    "keep": true,
+    "reason": "plain seaweed"
+  },
+  "JP-MEXT:09022": {
+    "keep": true,
+    "reason": "owner: kombu and bonito products stay"
+  },
+  "JP-MEXT:09023": {
+    "keep": true,
+    "reason": "owner: kombu and bonito products stay"
+  },
+  "JP-MEXT:09045": {
+    "keep": true,
+    "reason": "plain seaweed"
+  },
+  "JP-MEXT:09046": {
+    "keep": true,
+    "reason": "plain seaweed"
+  },
+  "JP-MEXT:09056": {
+    "keep": true,
+    "reason": "owner: kombu and bonito products stay"
+  },
+  "JP-MEXT:10034": {
+    "keep": true,
+    "reason": "dried fish or shellfish ingredient"
+  },
+  "JP-MEXT:10037": {
+    "keep": true,
+    "reason": "fish, not meat"
+  },
+  "JP-MEXT:10045": {
+    "keep": true,
+    "reason": "dried fish or shellfish ingredient"
+  },
+  "JP-MEXT:10058": {
+    "keep": false,
+    "reason": "sweetened: mirin-dried"
+  },
+  "JP-MEXT:10059": {
+    "keep": false,
+    "reason": "sweetened: mirin-dried"
+  },
+  "JP-MEXT:10061": {
+    "keep": false,
+    "reason": "cooked: canned, soy- or miso-simmered"
+  },
+  "JP-MEXT:10072": {
+    "keep": false,
+    "reason": "flavoured: seasoned and dried"
+  },
+  "JP-MEXT:10089": {
+    "keep": true,
+    "reason": "dried fish or shellfish ingredient"
+  },
+  "JP-MEXT:10093": {
+    "keep": true,
+    "reason": "owner: kombu and bonito products stay"
+  },
+  "JP-MEXT:10094": {
+    "keep": true,
+    "reason": "owner: kombu and bonito products stay"
+  },
+  "JP-MEXT:10096": {
+    "keep": true,
+    "reason": "owner: kombu and bonito products stay"
+  },
+  "JP-MEXT:10112": {
+    "keep": false,
+    "reason": "flavoured: seasoned and dried"
+  },
+  "JP-MEXT:10124": {
+    "keep": true,
+    "reason": "fish, not meat"
+  },
+  "JP-MEXT:10125": {
+    "keep": true,
+    "reason": "vinegar-cured fish"
+  },
+  "JP-MEXT:10165": {
+    "keep": false,
+    "reason": "cooked: canned, soy- or miso-simmered"
+  },
+  "JP-MEXT:10166": {
+    "keep": false,
+    "reason": "cooked: canned, soy- or miso-simmered"
+  },
+  "JP-MEXT:10176": {
+    "keep": false,
+    "reason": "sweetened: mirin-dried"
+  },
+  "JP-MEXT:10177": {
+    "keep": false,
+    "reason": "cooked: canned, soy- or miso-simmered"
+  },
+  "JP-MEXT:10210": {
+    "keep": false,
+    "reason": "sweetened fish floss"
+  },
+  "JP-MEXT:10262": {
+    "keep": false,
+    "reason": "cooked: canned, soy- or miso-simmered"
+  },
+  "JP-MEXT:10284": {
+    "keep": false,
+    "reason": "cooked: canned, soy- or miso-simmered"
+  },
+  "JP-MEXT:10291": {
+    "keep": false,
+    "reason": "land-animal: snail"
+  },
+  "JP-MEXT:10314": {
+    "keep": true,
+    "reason": "dried fish or shellfish ingredient"
+  },
+  "JP-MEXT:10318": {
+    "keep": false,
+    "reason": "cooked: canned, soy- or miso-simmered"
+  },
+  "JP-MEXT:10326": {
+    "keep": true,
+    "reason": "dried fish or shellfish ingredient"
+  },
+  "JP-MEXT:10354": {
+    "keep": false,
+    "reason": "snack"
+  },
+  "JP-MEXT:10357": {
+    "keep": false,
+    "reason": "snack"
+  },
+  "JP-MEXT:10359": {
+    "keep": false,
+    "reason": "cooked: canned, soy- or miso-simmered"
+  },
+  "JP-MEXT:10377": {
+    "keep": true,
+    "reason": "plain fish paste (kamaboko type)"
+  },
+  "JP-MEXT:10378": {
+    "keep": true,
+    "reason": "plain fish paste (kamaboko type)"
+  },
+  "JP-MEXT:10380": {
+    "keep": true,
+    "reason": "plain fish paste (kamaboko type)"
+  },
+  "JP-MEXT:10381": {
+    "keep": true,
+    "reason": "plain fish paste (kamaboko type)"
+  },
+  "JP-MEXT:10382": {
+    "keep": false,
+    "reason": "cooked: sweet omelette"
+  },
+  "JP-MEXT:10384": {
+    "keep": true,
+    "reason": "plain fish paste (kamaboko type)"
+  },
+  "JP-MEXT:10385": {
+    "keep": true,
+    "reason": "plain fish paste (kamaboko type)"
+  },
+  "JP-MEXT:10386": {
+    "keep": true,
+    "reason": "plain fish paste (kamaboko type)"
+  },
+  "JP-MEXT:10421": {
+    "keep": true,
+    "reason": "dried fish or shellfish ingredient"
+  },
+  "JP-MEXT:10422": {
+    "keep": true,
+    "reason": "dried fish or shellfish ingredient"
+  },
+  "JP-MEXT:10423": {
+    "keep": true,
+    "reason": "plain fish paste (kamaboko type)"
+  },
+  "JP-MEXT:10445": {
+    "keep": true,
+    "reason": "dried fish or shellfish ingredient"
+  },
+  "JP-MEXT:10448": {
+    "keep": false,
+    "reason": "sweetened fish floss"
+  },
+  "JP-MEXT:11198": {
+    "keep": true,
+    "reason": "gelatine"
+  },
+  "JP-MEXT:13015": {
+    "keep": false,
+    "reason": "imitation: vegetable-fat cream or coffee whitener"
+  },
+  "JP-MEXT:13016": {
+    "keep": false,
+    "reason": "imitation: vegetable-fat cream or coffee whitener"
+  },
+  "JP-MEXT:13020": {
+    "keep": false,
+    "reason": "imitation: vegetable-fat cream or coffee whitener"
+  },
+  "JP-MEXT:13021": {
+    "keep": false,
+    "reason": "imitation: vegetable-fat cream or coffee whitener"
+  },
+  "JP-MEXT:13022": {
+    "keep": false,
+    "reason": "imitation: vegetable-fat cream or coffee whitener"
+  },
+  "JP-MEXT:13023": {
+    "keep": false,
+    "reason": "imitation: vegetable-fat cream or coffee whitener"
+  },
+  "JP-MEXT:13024": {
+    "keep": false,
+    "reason": "imitation: vegetable-fat cream or coffee whitener"
+  },
+  "JP-MEXT:13044": {
+    "keep": false,
+    "reason": "dessert: frozen dessert"
+  },
+  "JP-MEXT:13045": {
+    "keep": false,
+    "reason": "dessert: frozen dessert"
+  },
+  "JP-MEXT:13046": {
+    "keep": false,
+    "reason": "dessert: frozen dessert"
+  },
+  "JP-MEXT:13048": {
+    "keep": false,
+    "reason": "industrial dairy protein, not a home ingredient"
+  },
+  "JP-MEXT:13050": {
+    "keep": false,
+    "reason": "industrial dairy protein, not a home ingredient"
+  },
+  "JP-MEXT:13057": {
+    "keep": true,
+    "reason": "cheese"
+  },
+  "JP-MEXT:15012": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15015": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15016": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15018": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15019": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15020": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15021": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15022": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15024": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15025": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15028": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15029": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15030": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15031": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15034": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15036": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15038": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15039": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15043": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15044": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15047": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15048": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15049": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15050": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15051": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15052": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15053": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15055": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15056": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15057": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15058": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15059": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15061": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15062": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15064": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15065": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15066": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15067": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15068": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15069": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15070": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15073": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15075": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15091": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15092": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15093": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15094": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15096": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15099": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15102": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15111": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15112": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15115": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15116": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15120": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15121": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15122": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15124": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15125": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15126": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15127": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15128": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15129": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15130": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15131": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15132": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15137": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15143": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15151": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15152": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15153": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15154": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15159": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15160": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15161": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15162": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15163": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15166": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15167": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15168": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15169": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15170": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:15181": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "JP-MEXT:16024": {
+    "keep": false,
+    "reason": "alcohol: sweetened sake or mirin-shochu drink"
+  },
+  "JP-MEXT:16026": {
+    "keep": false,
+    "reason": "alcohol: sweetened sake or mirin-shochu drink"
+  },
+  "JP-MEXT:16049": {
+    "keep": false,
+    "reason": "drink mix"
+  },
+  "JP-MEXT:16050": {
+    "keep": false,
+    "reason": "drink: sweet or soft drink"
+  },
+  "JP-MEXT:16053": {
+    "keep": false,
+    "reason": "drink: sweet or soft drink"
+  },
+  "JP-MEXT:16054": {
+    "keep": false,
+    "reason": "drink: sweet or soft drink"
+  },
+  "JP-MEXT:16056": {
+    "keep": false,
+    "reason": "supplement: green juice powder"
+  },
+  "JP-MEXT:17014": {
+    "keep": true,
+    "reason": "salt"
+  },
+  "JP-MEXT:17024": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "JP-MEXT:17028": {
+    "keep": true,
+    "reason": "owner: kombu and bonito products stay"
+  },
+  "JP-MEXT:17029": {
+    "keep": true,
+    "reason": "soy-based noodle sauce (condiment)"
+  },
+  "JP-MEXT:17030": {
+    "keep": true,
+    "reason": "soy-based noodle sauce (condiment)"
+  },
+  "JP-MEXT:17032": {
+    "keep": false,
+    "reason": "meal kit or meat sauce"
+  },
+  "JP-MEXT:17033": {
+    "keep": false,
+    "reason": "meal kit or meat sauce"
+  },
+  "JP-MEXT:17059": {
+    "keep": true,
+    "reason": "prepared mustard (condiment)"
+  },
+  "JP-MEXT:17089": {
+    "keep": true,
+    "reason": "salt"
+  },
+  "JP-MEXT:17095": {
+    "keep": false,
+    "reason": "meal kit or meat sauce"
+  },
+  "JP-MEXT:17099": {
+    "keep": true,
+    "reason": "vinegar seasoning"
+  },
+  "JP-MEXT:17100": {
+    "keep": true,
+    "reason": "vinegar seasoning"
+  },
+  "JP-MEXT:17125": {
+    "keep": false,
+    "reason": "processed: instant seasoning mix"
+  },
+  "JP-MEXT:17132": {
+    "keep": true,
+    "reason": "owner: kombu and bonito products stay"
+  },
+  "JP-MEXT:17141": {
+    "keep": true,
+    "reason": "soy-based noodle sauce (condiment)"
+  }
+}

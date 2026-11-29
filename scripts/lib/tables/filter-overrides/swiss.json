@@ -1,0 +1,174 @@
+{
+  "CH-SWISS:1036": {
+    "keep": false,
+    "reason": "roasted (cooked)"
+  },
+  "CH-SWISS:10457": {
+    "keep": false,
+    "reason": "fluoridated salt (fortified)"
+  },
+  "CH-SWISS:1131": {
+    "keep": false,
+    "reason": "diluted juice drink"
+  },
+  "CH-SWISS:1177": {
+    "keep": false,
+    "reason": "sweet dough"
+  },
+  "CH-SWISS:1185": {
+    "keep": false,
+    "reason": "coffee drink with cream or milk"
+  },
+  "CH-SWISS:1186": {
+    "keep": false,
+    "reason": "coffee drink with cream or milk"
+  },
+  "CH-SWISS:1187": {
+    "keep": false,
+    "reason": "coffee drink with cream or milk"
+  },
+  "CH-SWISS:1188": {
+    "keep": false,
+    "reason": "coffee drink with cream or milk"
+  },
+  "CH-SWISS:1189": {
+    "keep": false,
+    "reason": "coffee drink with cream or milk"
+  },
+  "CH-SWISS:1190": {
+    "keep": false,
+    "reason": "coffee drink with cream or milk"
+  },
+  "CH-SWISS:1202": {
+    "keep": false,
+    "reason": "dressing"
+  },
+  "CH-SWISS:13451": {
+    "keep": true,
+    "reason": "plain plant yogurt"
+  },
+  "CH-SWISS:13997": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "CH-SWISS:14003": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "CH-SWISS:14055": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "CH-SWISS:14148": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "CH-SWISS:14152": {
+    "keep": true,
+    "reason": "plant cheese"
+  },
+  "CH-SWISS:14167": {
+    "keep": false,
+    "reason": "roasted (cooked)"
+  },
+  "CH-SWISS:14168": {
+    "keep": false,
+    "reason": "roasted (cooked)"
+  },
+  "CH-SWISS:14170": {
+    "keep": true,
+    "reason": "plain plant yogurt"
+  },
+  "CH-SWISS:14171": {
+    "keep": true,
+    "reason": "plain plant yogurt"
+  },
+  "CH-SWISS:14191": {
+    "keep": false,
+    "reason": "cooked grain"
+  },
+  "CH-SWISS:14223": {
+    "keep": false,
+    "reason": "flavoured soy drink"
+  },
+  "CH-SWISS:14255": {
+    "keep": false,
+    "reason": "risotto, a dish"
+  },
+  "CH-SWISS:14292": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "CH-SWISS:1612": {
+    "keep": false,
+    "reason": "dressing"
+  },
+  "CH-SWISS:1683": {
+    "keep": true,
+    "reason": "cocktail sauce"
+  },
+  "CH-SWISS:372": {
+    "keep": true,
+    "reason": "lamb's lettuce is a vegetable"
+  },
+  "CH-SWISS:528": {
+    "keep": false,
+    "reason": "cow's or goat's milk"
+  },
+  "CH-SWISS:53": {
+    "keep": false,
+    "reason": "flavoured yogurt"
+  },
+  "CH-SWISS:54": {
+    "keep": false,
+    "reason": "flavoured yogurt"
+  },
+  "CH-SWISS:55": {
+    "keep": false,
+    "reason": "flavoured yogurt"
+  },
+  "CH-SWISS:56": {
+    "keep": false,
+    "reason": "flavoured yogurt"
+  },
+  "CH-SWISS:57": {
+    "keep": false,
+    "reason": "flavoured yogurt"
+  },
+  "CH-SWISS:593": {
+    "keep": false,
+    "reason": "supplement oil"
+  },
+  "CH-SWISS:64": {
+    "keep": false,
+    "reason": "cow's or goat's milk"
+  },
+  "CH-SWISS:653": {
+    "keep": false,
+    "reason": "sauce with meat"
+  },
+  "CH-SWISS:664": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "CH-SWISS:665": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "CH-SWISS:668": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "CH-SWISS:858": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "CH-SWISS:910": {
+    "keep": false,
+    "reason": "sweet dough"
+  },
+  "CH-SWISS:99": {
+    "keep": false,
+    "reason": "flavoured yogurt"
+  }
+}

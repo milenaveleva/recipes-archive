@@ -1,0 +1,738 @@
+{
+  "FR-CIQUAL:10002": {
+    "keep": false,
+    "reason": "battered fried fritter"
+  },
+  "FR-CIQUAL:10008": {
+    "keep": false,
+    "reason": "snail, land animal"
+  },
+  "FR-CIQUAL:10023": {
+    "keep": false,
+    "reason": "battered fried fritter"
+  },
+  "FR-CIQUAL:1010": {
+    "keep": false,
+    "reason": "diluted anise spirit, a drink"
+  },
+  "FR-CIQUAL:1011": {
+    "keep": false,
+    "reason": "alcohol-free pastis concentrate, a drink"
+  },
+  "FR-CIQUAL:1016": {
+    "keep": false,
+    "reason": "sweetened egg wine"
+  },
+  "FR-CIQUAL:11001": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "FR-CIQUAL:11096": {
+    "keep": false,
+    "reason": "fluoridated salt (fortified)"
+  },
+  "FR-CIQUAL:11097": {
+    "keep": false,
+    "reason": "sweet-and-sour (sweetened) pickle"
+  },
+  "FR-CIQUAL:11114": {
+    "keep": false,
+    "reason": "sauce with meat"
+  },
+  "FR-CIQUAL:11128": {
+    "keep": false,
+    "reason": "sauce with meat"
+  },
+  "FR-CIQUAL:11169": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "FR-CIQUAL:11171": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "FR-CIQUAL:11174": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "FR-CIQUAL:11175": {
+    "keep": false,
+    "reason": "aspic, a ready-made jelly"
+  },
+  "FR-CIQUAL:11176": {
+    "keep": false,
+    "reason": "aspic, a ready-made jelly"
+  },
+  "FR-CIQUAL:11196": {
+    "keep": true,
+    "reason": "cocktail (Marie Rose) sauce"
+  },
+  "FR-CIQUAL:11219": {
+    "keep": false,
+    "reason": "meat-analogue sauce"
+  },
+  "FR-CIQUAL:11222": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "FR-CIQUAL:11244": {
+    "keep": true,
+    "reason": "cocktail (Marie Rose) sauce"
+  },
+  "FR-CIQUAL:11299": {
+    "keep": false,
+    "reason": "sweet dessert sauce"
+  },
+  "FR-CIQUAL:11300": {
+    "keep": false,
+    "reason": "sweet dessert sauce"
+  },
+  "FR-CIQUAL:11303": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "FR-CIQUAL:11304": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "FR-CIQUAL:11510": {
+    "keep": false,
+    "reason": "confectionery decoration"
+  },
+  "FR-CIQUAL:12059": {
+    "keep": true,
+    "reason": "whey cheese"
+  },
+  "FR-CIQUAL:15013": {
+    "keep": false,
+    "reason": "sweetened chestnut cream"
+  },
+  "FR-CIQUAL:15017": {
+    "keep": false,
+    "reason": "snack nut and fruit mix"
+  },
+  "FR-CIQUAL:15018": {
+    "keep": false,
+    "reason": "snack nut and fruit mix"
+  },
+  "FR-CIQUAL:15048": {
+    "keep": false,
+    "reason": "snack nut and fruit mix"
+  },
+  "FR-CIQUAL:15049": {
+    "keep": false,
+    "reason": "snack nut and fruit mix"
+  },
+  "FR-CIQUAL:15062": {
+    "keep": false,
+    "reason": "smoked salted snack almonds"
+  },
+  "FR-CIQUAL:18004": {
+    "keep": true,
+    "reason": "plain brewed coffee (\"non instant\" matched instant)"
+  },
+  "FR-CIQUAL:18018": {
+    "keep": false,
+    "reason": "soft drink"
+  },
+  "FR-CIQUAL:18067": {
+    "keep": false,
+    "reason": "soft drink"
+  },
+  "FR-CIQUAL:18071": {
+    "keep": true,
+    "reason": "plain brewed coffee (\"non instant\" matched instant)"
+  },
+  "FR-CIQUAL:18906": {
+    "keep": true,
+    "reason": "plain chestnut plant drink"
+  },
+  "FR-CIQUAL:19026": {
+    "keep": false,
+    "reason": "cow's milk (condensed)"
+  },
+  "FR-CIQUAL:19201": {
+    "keep": false,
+    "reason": "animal milk"
+  },
+  "FR-CIQUAL:19202": {
+    "keep": false,
+    "reason": "animal milk"
+  },
+  "FR-CIQUAL:19225": {
+    "keep": false,
+    "reason": "animal milk"
+  },
+  "FR-CIQUAL:19250": {
+    "keep": false,
+    "reason": "animal milk"
+  },
+  "FR-CIQUAL:19420": {
+    "keep": false,
+    "reason": "sweetened aerosol cream"
+  },
+  "FR-CIQUAL:19434": {
+    "keep": false,
+    "reason": "flavoured cream preparation"
+  },
+  "FR-CIQUAL:19435": {
+    "keep": false,
+    "reason": "flavoured cream preparation"
+  },
+  "FR-CIQUAL:19863": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "FR-CIQUAL:19864": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "FR-CIQUAL:20257": {
+    "keep": false,
+    "reason": "cooked vegetable purée"
+  },
+  "FR-CIQUAL:20258": {
+    "keep": false,
+    "reason": "cooked vegetable purée"
+  },
+  "FR-CIQUAL:20259": {
+    "keep": false,
+    "reason": "cooked vegetable purée"
+  },
+  "FR-CIQUAL:20264": {
+    "keep": false,
+    "reason": "cooked vegetable purée"
+  },
+  "FR-CIQUAL:20278": {
+    "keep": false,
+    "reason": "cooked vegetable purée"
+  },
+  "FR-CIQUAL:20284": {
+    "keep": false,
+    "reason": "cooked vegetable purée"
+  },
+  "FR-CIQUAL:20298": {
+    "keep": false,
+    "reason": "cooked vegetable purée"
+  },
+  "FR-CIQUAL:20497": {
+    "keep": false,
+    "reason": "cooked vegetable mix"
+  },
+  "FR-CIQUAL:20510": {
+    "keep": false,
+    "reason": "seasoned canned lentil dish"
+  },
+  "FR-CIQUAL:22510": {
+    "keep": false,
+    "reason": "omelette, a dish"
+  },
+  "FR-CIQUAL:25433": {
+    "keep": false,
+    "reason": "battered fried fritter"
+  },
+  "FR-CIQUAL:25537": {
+    "keep": false,
+    "reason": "marinated fish dish"
+  },
+  "FR-CIQUAL:25620": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "FR-CIQUAL:25621": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "FR-CIQUAL:25624": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "FR-CIQUAL:25930": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "FR-CIQUAL:25947": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "FR-CIQUAL:25948": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "FR-CIQUAL:26113": {
+    "keep": true,
+    "reason": "horse mackerel is a fish"
+  },
+  "FR-CIQUAL:26142": {
+    "keep": true,
+    "reason": "canned fish liver, not land-animal offal"
+  },
+  "FR-CIQUAL:26235": {
+    "keep": true,
+    "reason": "horse mackerel is a fish"
+  },
+  "FR-CIQUAL:26236": {
+    "keep": true,
+    "reason": "horse mackerel is a fish"
+  },
+  "FR-CIQUAL:29209": {
+    "keep": false,
+    "reason": "juice-flavoured soy drink"
+  },
+  "FR-CIQUAL:31109": {
+    "keep": false,
+    "reason": "bee pollen, a supplement"
+  },
+  "FR-CIQUAL:31111": {
+    "keep": false,
+    "reason": "bee pollen, a supplement"
+  },
+  "FR-CIQUAL:4013": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "FR-CIQUAL:4016": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "FR-CIQUAL:4019": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "FR-CIQUAL:4020": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "FR-CIQUAL:4039": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "FR-CIQUAL:4042": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "FR-CIQUAL:4052": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "FR-CIQUAL:42200": {
+    "keep": false,
+    "reason": "food additive"
+  },
+  "FR-CIQUAL:7225": {
+    "keep": false,
+    "reason": "sweet enriched bread (brioche)"
+  },
+  "FR-CIQUAL:7348": {
+    "keep": false,
+    "reason": "cheese-flavoured cracker"
+  },
+  "FR-CIQUAL:7355": {
+    "keep": false,
+    "reason": "chocolate-covered"
+  },
+  "FR-CIQUAL:7356": {
+    "keep": false,
+    "reason": "chocolate-covered"
+  },
+  "FR-CIQUAL:7410": {
+    "keep": true,
+    "reason": "plain crispbread"
+  },
+  "FR-CIQUAL:7414": {
+    "keep": true,
+    "reason": "plain crispbread"
+  },
+  "FR-CIQUAL:7421": {
+    "keep": false,
+    "reason": "fruited sweet toast"
+  },
+  "FR-CIQUAL:76000": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76001": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76002": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76004": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76006": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76007": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76010": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76011": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76012": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76013": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76014": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76015": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76016": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76017": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76018": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76019": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76020": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76022": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76023": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76024": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76025": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76027": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76029": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76030": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76031": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76032": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76033": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76034": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76035": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76036": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76037": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76038": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76039": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76043": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76044": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76046": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76047": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76049": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76050": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76053": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76054": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76055": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76056": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76057": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76058": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76059": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76060": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76061": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76062": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76063": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76065": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76066": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76067": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76069": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76070": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76071": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76072": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76074": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76075": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76076": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76078": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76079": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76081": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76082": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76085": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76086": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76087": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76088": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76089": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76090": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76092": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76093": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76094": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76095": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76096": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:76097": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:7730": {
+    "keep": false,
+    "reason": "chocolate pastry"
+  },
+  "FR-CIQUAL:7733": {
+    "keep": false,
+    "reason": "chocolate pastry"
+  },
+  "FR-CIQUAL:7740": {
+    "keep": false,
+    "reason": "sweet enriched bread (brioche)"
+  },
+  "FR-CIQUAL:7742": {
+    "keep": false,
+    "reason": "sweet enriched bread (brioche)"
+  },
+  "FR-CIQUAL:7745": {
+    "keep": false,
+    "reason": "sweet enriched bread (brioche)"
+  },
+  "FR-CIQUAL:8059": {
+    "keep": false,
+    "reason": "fish rillettes, a composite spread"
+  },
+  "FR-CIQUAL:8080": {
+    "keep": false,
+    "reason": "fish rillettes, a composite spread"
+  },
+  "FR-CIQUAL:8081": {
+    "keep": false,
+    "reason": "fish rillettes, a composite spread"
+  },
+  "FR-CIQUAL:8082": {
+    "keep": false,
+    "reason": "fish rillettes, a composite spread"
+  },
+  "FR-CIQUAL:8083": {
+    "keep": false,
+    "reason": "fish rillettes, a composite spread"
+  },
+  "FR-CIQUAL:8290": {
+    "keep": false,
+    "reason": "taramasalata, a dip"
+  },
+  "FR-CIQUAL:8291": {
+    "keep": false,
+    "reason": "fish terrine, a dish"
+  },
+  "FR-CIQUAL:8292": {
+    "keep": false,
+    "reason": "fish terrine, a dish"
+  },
+  "FR-CIQUAL:8293": {
+    "keep": false,
+    "reason": "taramasalata, a dip"
+  },
+  "FR-CIQUAL:9080": {
+    "keep": true,
+    "reason": "dry pre-cooked grain bought as an ingredient"
+  },
+  "FR-CIQUAL:9440": {
+    "keep": true,
+    "reason": "plain flour"
+  },
+  "FR-CIQUAL:9614": {
+    "keep": true,
+    "reason": "dry pre-cooked grain bought as an ingredient"
+  },
+  "FR-CIQUAL:9683": {
+    "keep": false,
+    "reason": "cooked grain"
+  },
+  "FR-CIQUAL:9685": {
+    "keep": false,
+    "reason": "cooked grain"
+  },
+  "FR-CIQUAL:9686": {
+    "keep": false,
+    "reason": "cooked grain"
+  },
+  "FR-CIQUAL:9691": {
+    "keep": false,
+    "reason": "cooked grain"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "DE-BLS:E111100": {
+    "keep": true,
+    "reason": "raw egg, not meat"
+  },
+  "DE-BLS:H510900": {
+    "keep": true,
+    "reason": "pickled olives"
+  },
+  "DE-BLS:H511900": {
+    "keep": true,
+    "reason": "pickled olives"
+  },
+  "DE-BLS:H960000": {
+    "keep": false,
+    "reason": "dip"
+  },
+  "DE-BLS:K702400": {
+    "keep": true,
+    "reason": "truffle mushroom, not sweet"
+  },
+  "DE-BLS:N127000": {
+    "keep": true,
+    "reason": "plain mineral water"
+  },
+  "DE-BLS:P8A2000": {
+    "keep": false,
+    "reason": "cocktail"
+  },
+  "DE-BLS:P8A3000": {
+    "keep": false,
+    "reason": "cocktail"
+  },
+  "DE-BLS:S111100": {
+    "keep": true,
+    "reason": "sugar (keep-list)"
+  },
+  "DE-BLS:S154000": {
+    "keep": false,
+    "reason": "drink syrup"
+  },
+  "DE-BLS:S162000": {
+    "keep": false,
+    "reason": "sweetener"
+  },
+  "DE-BLS:S163000": {
+    "keep": false,
+    "reason": "sweetener"
+  },
+  "DE-BLS:S164000": {
+    "keep": false,
+    "reason": "sweetener"
+  },
+  "DE-BLS:T860000": {
+    "keep": false,
+    "reason": "roe spread"
+  },
+  "DE-BLS:X341040": {
+    "keep": true,
+    "reason": "mayonnaise (keep-list)"
+  },
+  "DE-BLS:X3A7000": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "DE-BLS:X3A7010": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "DE-BLS:X700062": {
+    "keep": true,
+    "reason": "plain fresh pasta, uncooked"
+  },
+  "DE-BLS:X700212": {
+    "keep": true,
+    "reason": "plain fresh pasta, uncooked"
+  },
+  "DE-BLS:X700242": {
+    "keep": true,
+    "reason": "plain fresh pasta, uncooked"
+  },
+  "DE-BLS:X701142": {
+    "keep": true,
+    "reason": "plain fresh pasta, uncooked"
+  },
+  "DE-BLS:X702042": {
+    "keep": true,
+    "reason": "plain fresh pasta, uncooked"
+  },
+  "DE-BLS:X711512": {
+    "keep": true,
+    "reason": "plain fresh pasta, uncooked"
+  },
+  "DE-BLS:X9A6020": {
+    "keep": true,
+    "reason": "pastry dough"
+  },
+  "DE-BLS:Y612110": {
+    "keep": true,
+    "reason": "pickled herring"
+  }
+}

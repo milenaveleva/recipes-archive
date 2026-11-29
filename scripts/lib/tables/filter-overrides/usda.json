@@ -1,0 +1,354 @@
+{
+  "US-FDC:167540": {
+    "keep": false,
+    "reason": "snack: fruit leather"
+  },
+  "US-FDC:167541": {
+    "keep": false,
+    "reason": "snack: fruit leather"
+  },
+  "US-FDC:167602": {
+    "keep": false,
+    "reason": "brand: EMI-TSUNOMATA"
+  },
+  "US-FDC:167603": {
+    "keep": false,
+    "reason": "brand: EMI-TSUNOMATA"
+  },
+  "US-FDC:167613": {
+    "keep": false,
+    "reason": "land animal: horned owl"
+  },
+  "US-FDC:167616": {
+    "keep": true,
+    "reason": "American Indian/Alaska Native fish ingredient"
+  },
+  "US-FDC:167626": {
+    "keep": true,
+    "reason": "American Indian/Alaska Native fish ingredient"
+  },
+  "US-FDC:167627": {
+    "keep": false,
+    "reason": "cooked dish: blue corn mush"
+  },
+  "US-FDC:167636": {
+    "keep": false,
+    "reason": "dish: tamales"
+  },
+  "US-FDC:167724": {
+    "keep": true,
+    "reason": "plain grain in breakfast-cereal category"
+  },
+  "US-FDC:167743": {
+    "keep": true,
+    "reason": "plain sweetener like molasses"
+  },
+  "US-FDC:167745": {
+    "keep": false,
+    "reason": "land/reptile animal: turtle"
+  },
+  "US-FDC:167800": {
+    "keep": false,
+    "reason": "fortified: added calcium"
+  },
+  "US-FDC:167807": {
+    "keep": true,
+    "reason": "wrongly matched 'tart': tart cherry juice"
+  },
+  "US-FDC:167953": {
+    "keep": false,
+    "reason": "dessert syrup: fruit syrup"
+  },
+  "US-FDC:168021": {
+    "keep": true,
+    "reason": "American Indian/Alaska Native fish ingredient"
+  },
+  "US-FDC:168198": {
+    "keep": false,
+    "reason": "fortified: added calcium"
+  },
+  "US-FDC:168207": {
+    "keep": false,
+    "reason": "fortified: added calcium"
+  },
+  "US-FDC:168560": {
+    "keep": true,
+    "reason": "wrongly matched 'hot dog': relish condiment"
+  },
+  "US-FDC:168816": {
+    "keep": false,
+    "reason": "dessert: fruit butter spread"
+  },
+  "US-FDC:169003": {
+    "keep": false,
+    "reason": "marine mammal: sea lion"
+  },
+  "US-FDC:169045": {
+    "keep": true,
+    "reason": "wrongly matched 'locust': locust bean gum"
+  },
+  "US-FDC:169114": {
+    "keep": false,
+    "reason": "flavoured: spiced peaches in heavy syrup"
+  },
+  "US-FDC:169411": {
+    "keep": false,
+    "reason": "imitation: formulated nuts"
+  },
+  "US-FDC:169660": {
+    "keep": true,
+    "reason": "plain sweetener like molasses"
+  },
+  "US-FDC:169662": {
+    "keep": true,
+    "reason": "plain sweetener like molasses"
+  },
+  "US-FDC:169758": {
+    "keep": true,
+    "reason": "raw parboiled rice, not cooked"
+  },
+  "US-FDC:169810": {
+    "keep": true,
+    "reason": "American Indian/Alaska Native fish ingredient"
+  },
+  "US-FDC:169824": {
+    "keep": false,
+    "reason": "marine mammal: sea lion"
+  },
+  "US-FDC:169825": {
+    "keep": false,
+    "reason": "marine mammal: sea lion"
+  },
+  "US-FDC:170908": {
+    "keep": false,
+    "reason": "dessert: frozen yogurt"
+  },
+  "US-FDC:171033": {
+    "keep": false,
+    "reason": "brand: Natreon"
+  },
+  "US-FDC:171168": {
+    "keep": false,
+    "reason": "gravy / gravy mix"
+  },
+  "US-FDC:171169": {
+    "keep": false,
+    "reason": "gravy / gravy mix"
+  },
+  "US-FDC:171170": {
+    "keep": false,
+    "reason": "gravy / gravy mix"
+  },
+  "US-FDC:171171": {
+    "keep": false,
+    "reason": "gravy / gravy mix"
+  },
+  "US-FDC:171172": {
+    "keep": false,
+    "reason": "gravy / gravy mix"
+  },
+  "US-FDC:171331": {
+    "keep": true,
+    "reason": "wrongly matched 'poultry': spice blend"
+  },
+  "US-FDC:171406": {
+    "keep": false,
+    "reason": "imitation mayonnaise"
+  },
+  "US-FDC:171407": {
+    "keep": false,
+    "reason": "imitation mayonnaise"
+  },
+  "US-FDC:171408": {
+    "keep": false,
+    "reason": "imitation mayonnaise"
+  },
+  "US-FDC:171565": {
+    "keep": false,
+    "reason": "gravy / gravy mix"
+  },
+  "US-FDC:171570": {
+    "keep": false,
+    "reason": "gravy / gravy mix"
+  },
+  "US-FDC:171667": {
+    "keep": true,
+    "reason": "plain grain in breakfast-cereal category"
+  },
+  "US-FDC:171670": {
+    "keep": true,
+    "reason": "plain grain in breakfast-cereal category"
+  },
+  "US-FDC:171725": {
+    "keep": true,
+    "reason": "wrongly matched 'heart' in bullock's-heart"
+  },
+  "US-FDC:171849": {
+    "keep": false,
+    "reason": "flavoured sweet bread: cinnamon"
+  },
+  "US-FDC:171856": {
+    "keep": true,
+    "reason": "wrongly matched 'biscuits': plain water crackers"
+  },
+  "US-FDC:172342": {
+    "keep": false,
+    "reason": "industrial: fully hydrogenated fish oil"
+  },
+  "US-FDC:172471": {
+    "keep": false,
+    "reason": "fortified: omega-3 peanut butter"
+  },
+  "US-FDC:172682": {
+    "keep": false,
+    "reason": "diet product: reduced-calorie bread"
+  },
+  "US-FDC:172683": {
+    "keep": false,
+    "reason": "diet product: reduced-calorie bread"
+  },
+  "US-FDC:172690": {
+    "keep": false,
+    "reason": "homemade from recipe, not bought"
+  },
+  "US-FDC:172691": {
+    "keep": false,
+    "reason": "homemade from recipe, not bought"
+  },
+  "US-FDC:172692": {
+    "keep": false,
+    "reason": "dish mix: stuffing"
+  },
+  "US-FDC:172693": {
+    "keep": false,
+    "reason": "dish mix: stuffing"
+  },
+  "US-FDC:172798": {
+    "keep": false,
+    "reason": "sweet roll / pastry"
+  },
+  "US-FDC:172799": {
+    "keep": false,
+    "reason": "sweet roll / pastry"
+  },
+  "US-FDC:172810": {
+    "keep": false,
+    "reason": "homemade from recipe, not bought"
+  },
+  "US-FDC:172880": {
+    "keep": true,
+    "reason": "wrongly matched 'pizza': tomato sauce"
+  },
+  "US-FDC:173422": {
+    "keep": false,
+    "reason": "sweetened: sugared egg yolk"
+  },
+  "US-FDC:173577": {
+    "keep": true,
+    "reason": "wrongly matched 'liver': cod liver oil"
+  },
+  "US-FDC:173896": {
+    "keep": true,
+    "reason": "plain grain in breakfast-cereal category"
+  },
+  "US-FDC:173904": {
+    "keep": true,
+    "reason": "plain grain in breakfast-cereal category"
+  },
+  "US-FDC:173916": {
+    "keep": true,
+    "reason": "plain grain in breakfast-cereal category"
+  },
+  "US-FDC:173932": {
+    "keep": false,
+    "reason": "cooked: heated"
+  },
+  "US-FDC:174089": {
+    "keep": true,
+    "reason": "wrongly matched 'hot dog': whole-wheat bun"
+  },
+  "US-FDC:174107": {
+    "keep": false,
+    "reason": "sweet roll / pastry"
+  },
+  "US-FDC:174820": {
+    "keep": false,
+    "reason": "flavoured: chocolate almond milk"
+  },
+  "US-FDC:174910": {
+    "keep": false,
+    "reason": "homemade from recipe, not bought"
+  },
+  "US-FDC:174912": {
+    "keep": false,
+    "reason": "homemade from recipe, not bought"
+  },
+  "US-FDC:174919": {
+    "keep": false,
+    "reason": "diet product: reduced-calorie bread"
+  },
+  "US-FDC:174920": {
+    "keep": false,
+    "reason": "diet product: reduced-calorie bread"
+  },
+  "US-FDC:174921": {
+    "keep": false,
+    "reason": "diet product: reduced-calorie bread"
+  },
+  "US-FDC:174922": {
+    "keep": false,
+    "reason": "diet product: reduced-calorie bread"
+  },
+  "US-FDC:174926": {
+    "keep": false,
+    "reason": "homemade from recipe, not bought"
+  },
+  "US-FDC:174927": {
+    "keep": false,
+    "reason": "homemade from recipe, not bought"
+  },
+  "US-FDC:174930": {
+    "keep": false,
+    "reason": "dish mix: stuffing"
+  },
+  "US-FDC:174931": {
+    "keep": false,
+    "reason": "dish mix: stuffing"
+  },
+  "US-FDC:175033": {
+    "keep": false,
+    "reason": "sweet roll / pastry"
+  },
+  "US-FDC:175034": {
+    "keep": false,
+    "reason": "sweet roll / pastry"
+  },
+  "US-FDC:175066": {
+    "keep": false,
+    "reason": "baking mix: popovers"
+  },
+  "US-FDC:2644291": {
+    "keep": false,
+    "reason": "sweetened: sugar added"
+  },
+  "US-FDC:2758984": {
+    "keep": false,
+    "reason": "cooked dish: refried beans"
+  },
+  "US-FDC:2758985": {
+    "keep": false,
+    "reason": "cooked dish: refried beans"
+  },
+  "US-FDC:321358": {
+    "keep": false,
+    "reason": "composite dip: hummus"
+  },
+  "US-FDC:330415": {
+    "keep": false,
+    "reason": "flavoured: strawberry yogurt"
+  },
+  "US-FDC:332791": {
+    "keep": true,
+    "reason": "wrongly matched 'stuffed': jarred olives"
+  }
+}

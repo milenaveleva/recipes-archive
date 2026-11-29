@@ -1,0 +1,402 @@
+{
+  "TW-FDA:B0520101": {
+    "keep": false,
+    "reason": "drink mix: flavoured taro powder"
+  },
+  "TW-FDA:C0110101": {
+    "keep": true,
+    "reason": "roasted nuts or beans"
+  },
+  "TW-FDA:C0110201": {
+    "keep": true,
+    "reason": "roasted nuts or beans"
+  },
+  "TW-FDA:C1700201": {
+    "keep": false,
+    "reason": "cooked: boiled peanuts"
+  },
+  "TW-FDA:D3600102": {
+    "keep": false,
+    "reason": "brand: Sunkist"
+  },
+  "TW-FDA:E1600101": {
+    "keep": true,
+    "reason": "bought vacuum-packed bamboo shoots"
+  },
+  "TW-FDA:H0610201": {
+    "keep": true,
+    "reason": "roasted nuts or beans"
+  },
+  "TW-FDA:H1700101": {
+    "keep": true,
+    "reason": "legume: pigeon pea"
+  },
+  "TW-FDA:J0402801": {
+    "keep": true,
+    "reason": "fish, not meat"
+  },
+  "TW-FDA:J0409101": {
+    "keep": true,
+    "reason": "fish, not meat"
+  },
+  "TW-FDA:J0415801": {
+    "keep": true,
+    "reason": "fish, not meat"
+  },
+  "TW-FDA:J0705101": {
+    "keep": true,
+    "reason": "fish liver (monkfish)"
+  },
+  "TW-FDA:J3501501": {
+    "keep": false,
+    "reason": "land-animal: snail"
+  },
+  "TW-FDA:J5100101": {
+    "keep": true,
+    "reason": "seafood: jellyfish"
+  },
+  "TW-FDA:K0110101": {
+    "keep": false,
+    "reason": "cooked egg dish"
+  },
+  "TW-FDA:K0121101": {
+    "keep": false,
+    "reason": "cooked egg dish"
+  },
+  "TW-FDA:K0123101": {
+    "keep": false,
+    "reason": "cooked egg dish"
+  },
+  "TW-FDA:K0123201": {
+    "keep": false,
+    "reason": "cooked egg dish"
+  },
+  "TW-FDA:K01503": {
+    "keep": false,
+    "reason": "cooked egg dish"
+  },
+  "TW-FDA:K0150301": {
+    "keep": false,
+    "reason": "cooked egg dish"
+  },
+  "TW-FDA:K0150302": {
+    "keep": false,
+    "reason": "cooked egg dish"
+  },
+  "TW-FDA:K0150303": {
+    "keep": false,
+    "reason": "cooked egg dish"
+  },
+  "TW-FDA:L0308101": {
+    "keep": false,
+    "reason": "drink: fermented or flavoured milk drink"
+  },
+  "TW-FDA:L0338101": {
+    "keep": false,
+    "reason": "drink: fermented or flavoured milk drink"
+  },
+  "TW-FDA:L1000101": {
+    "keep": false,
+    "reason": "drink: fermented or flavoured milk drink"
+  },
+  "TW-FDA:L1000201": {
+    "keep": false,
+    "reason": "drink: fermented or flavoured milk drink"
+  },
+  "TW-FDA:M2200201": {
+    "keep": true,
+    "reason": "oil (roasted seed)"
+  },
+  "TW-FDA:M9900301": {
+    "keep": false,
+    "reason": "supplement"
+  },
+  "TW-FDA:O0100201": {
+    "keep": false,
+    "reason": "drink: juice drink, not 100% juice"
+  },
+  "TW-FDA:O0100301": {
+    "keep": false,
+    "reason": "drink: juice drink, not 100% juice"
+  },
+  "TW-FDA:O0100701": {
+    "keep": false,
+    "reason": "drink: juice drink, not 100% juice"
+  },
+  "TW-FDA:O0100801": {
+    "keep": false,
+    "reason": "drink: juice drink, not 100% juice"
+  },
+  "TW-FDA:O0100901": {
+    "keep": false,
+    "reason": "drink: juice drink, not 100% juice"
+  },
+  "TW-FDA:O0101101": {
+    "keep": false,
+    "reason": "drink: juice drink, not 100% juice"
+  },
+  "TW-FDA:O0101201": {
+    "keep": false,
+    "reason": "drink: juice drink, not 100% juice"
+  },
+  "TW-FDA:O0200101": {
+    "keep": false,
+    "reason": "drink: juice drink, not 100% juice"
+  },
+  "TW-FDA:O0200601": {
+    "keep": false,
+    "reason": "drink: sweetened"
+  },
+  "TW-FDA:O0600401": {
+    "keep": false,
+    "reason": "drink: sweetened"
+  },
+  "TW-FDA:O0701001": {
+    "keep": false,
+    "reason": "drink: sweetened"
+  },
+  "TW-FDA:O0701101": {
+    "keep": false,
+    "reason": "drink: sweetened"
+  },
+  "TW-FDA:O0701201": {
+    "keep": false,
+    "reason": "drink: sweetened"
+  },
+  "TW-FDA:O0702701": {
+    "keep": false,
+    "reason": "brand: Yakult"
+  },
+  "TW-FDA:O0901801": {
+    "keep": false,
+    "reason": "supplement"
+  },
+  "TW-FDA:P0200601": {
+    "keep": true,
+    "reason": "bought crisp condiment"
+  },
+  "TW-FDA:P0200901": {
+    "keep": true,
+    "reason": "bought crisp condiment"
+  },
+  "TW-FDA:P0400301": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "TW-FDA:P0500101": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "TW-FDA:P0500201": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "TW-FDA:P0500301": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "TW-FDA:P1001401": {
+    "keep": true,
+    "reason": "sauce"
+  },
+  "TW-FDA:P1100102": {
+    "keep": true,
+    "reason": "mayonnaise"
+  },
+  "TW-FDA:P1100202": {
+    "keep": true,
+    "reason": "mayonnaise"
+  },
+  "TW-FDA:P1100301": {
+    "keep": false,
+    "reason": "dish: salad dressing"
+  },
+  "TW-FDA:P1100401": {
+    "keep": false,
+    "reason": "dish: salad dressing"
+  },
+  "TW-FDA:P1100501": {
+    "keep": false,
+    "reason": "dish: salad dressing"
+  },
+  "TW-FDA:P1300201": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:P1400101": {
+    "keep": false,
+    "reason": "imitation: non-dairy creamer"
+  },
+  "TW-FDA:P1400102": {
+    "keep": false,
+    "reason": "imitation: non-dairy creamer"
+  },
+  "TW-FDA:P1400201": {
+    "keep": false,
+    "reason": "imitation: non-dairy creamer"
+  },
+  "TW-FDA:P1400202": {
+    "keep": false,
+    "reason": "imitation: non-dairy creamer"
+  },
+  "TW-FDA:P1400301": {
+    "keep": false,
+    "reason": "imitation: non-dairy creamer"
+  },
+  "TW-FDA:Q0100101": {
+    "keep": true,
+    "reason": "plain rice cake"
+  },
+  "TW-FDA:Q0100201": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q0200101": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q0600801": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q0700201": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q0800201": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q1000301": {
+    "keep": false,
+    "reason": "sweet or filled bun"
+  },
+  "TW-FDA:Q1000401": {
+    "keep": false,
+    "reason": "sweet or filled bun"
+  },
+  "TW-FDA:Q1000501": {
+    "keep": false,
+    "reason": "meat: pork floss bun"
+  },
+  "TW-FDA:Q1000801": {
+    "keep": false,
+    "reason": "sweet or filled bun"
+  },
+  "TW-FDA:Q1000901": {
+    "keep": false,
+    "reason": "sweet or filled bun"
+  },
+  "TW-FDA:Q2100101": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q2100102": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q2100201": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q2100601": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q2104201": {
+    "keep": true,
+    "reason": "plain unsweetened tofu pudding"
+  },
+  "TW-FDA:Q2106101": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q2200301": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q4100101": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q4100401": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q4100501": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q4100701": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q4200101": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q4200301": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q4300101": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q6100101": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q6100201": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q6100301": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q6100401": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q6100501": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q6800101": {
+    "keep": false,
+    "reason": "supplement"
+  },
+  "TW-FDA:Q6800201": {
+    "keep": false,
+    "reason": "supplement"
+  },
+  "TW-FDA:Q6900201": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q6900301": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q6900401": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q9100101": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q9100202": {
+    "keep": false,
+    "reason": "dessert, confectionery or snack"
+  },
+  "TW-FDA:Q9900301": {
+    "keep": true,
+    "reason": "puff pastry sheet (ingredient)"
+  },
+  "TW-FDA:R4400801": {
+    "keep": false,
+    "reason": "source publishes no analysed values (water, protein, fat, ash and fibre blank, sample count 0); its 100 g carbohydrate and 400 kcal are by-difference artefacts"
+  }
+}

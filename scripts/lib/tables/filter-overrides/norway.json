@@ -1,0 +1,394 @@
+{
+  "NO-MVT:01.035": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.037": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.039": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.040": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.042": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.043": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.046": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.047": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.048": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.062": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.071": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.096": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.117": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.142": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.177": {
+    "keep": false,
+    "reason": "imitation product"
+  },
+  "NO-MVT:01.184": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.245": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.246": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.247": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.248": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.249": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.250": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.252": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.257": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.258": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.260": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.271": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.282": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.287": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.298": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.299": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:01.304": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:02.010": {
+    "keep": false,
+    "reason": "egg drink"
+  },
+  "NO-MVT:04.051": {
+    "keep": true,
+    "reason": "fish liver, not land-animal offal"
+  },
+  "NO-MVT:04.101": {
+    "keep": false,
+    "reason": "roe spread"
+  },
+  "NO-MVT:04.265": {
+    "keep": false,
+    "reason": "imitation product"
+  },
+  "NO-MVT:04.307": {
+    "keep": false,
+    "reason": "roe spread"
+  },
+  "NO-MVT:04.366": {
+    "keep": false,
+    "reason": "imitation product"
+  },
+  "NO-MVT:05.036": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.063": {
+    "keep": true,
+    "reason": "bread bun, not meat"
+  },
+  "NO-MVT:05.070": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.077": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.152": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.154": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.156": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.237": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.250": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.396": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.397": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.398": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.399": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.421": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.422": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.423": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.424": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.425": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.426": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.427": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.466": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.467": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.468": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.470": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.471": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.472": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.473": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.477": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.478": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.479": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.480": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.481": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.491": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.525": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.528": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.533": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.534": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.535": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.536": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.537": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.540": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:05.541": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:06.090": {
+    "keep": true,
+    "reason": "kidney beans, not offal"
+  },
+  "NO-MVT:06.133": {
+    "keep": true,
+    "reason": "kidney beans, not offal"
+  },
+  "NO-MVT:06.144": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "NO-MVT:06.176": {
+    "keep": true,
+    "reason": "pickled olives"
+  },
+  "NO-MVT:06.269": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "NO-MVT:08.008": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:08.030": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:08.113": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:08.114": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:08.247": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:08.264": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:08.265": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:09.128": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:10.136": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:12.004": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "NO-MVT:12.114": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:12.116": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "NO-MVT:12.117": {
+    "keep": false,
+    "reason": "branded product"
+  }
+}

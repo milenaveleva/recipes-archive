@@ -1,0 +1,222 @@
+{
+  "SE-SLV:113": {
+    "keep": false,
+    "reason": "animal milk"
+  },
+  "SE-SLV:115": {
+    "keep": false,
+    "reason": "animal milk"
+  },
+  "SE-SLV:116": {
+    "keep": false,
+    "reason": "animal milk"
+  },
+  "SE-SLV:1222": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "SE-SLV:1613": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:162": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:163": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:1641": {
+    "keep": true,
+    "reason": "pastry dough"
+  },
+  "SE-SLV:165": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:166": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:171": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:172": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:1725": {
+    "keep": false,
+    "reason": "imitation product"
+  },
+  "SE-SLV:173": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:175": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:1845": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:1852": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:1880": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:190": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:194": {
+    "keep": true,
+    "reason": "bread bun, not meat"
+  },
+  "SE-SLV:1947": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:1948": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:195": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:2011": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:2035": {
+    "keep": false,
+    "reason": "imitation product"
+  },
+  "SE-SLV:25": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "SE-SLV:3139": {
+    "keep": true,
+    "reason": "plain nuts"
+  },
+  "SE-SLV:3140": {
+    "keep": true,
+    "reason": "plain nuts"
+  },
+  "SE-SLV:3447": {
+    "keep": false,
+    "reason": "breakfast cereal"
+  },
+  "SE-SLV:3602": {
+    "keep": true,
+    "reason": "seed paste"
+  },
+  "SE-SLV:3798": {
+    "keep": true,
+    "reason": "bread bun, not meat"
+  },
+  "SE-SLV:392": {
+    "keep": true,
+    "reason": "plain vegetable or fruit"
+  },
+  "SE-SLV:461": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "SE-SLV:462": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "SE-SLV:4662": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:5007": {
+    "keep": true,
+    "reason": "plain vegetable or fruit"
+  },
+  "SE-SLV:544": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:5758": {
+    "keep": true,
+    "reason": "mayonnaise (keep-list)"
+  },
+  "SE-SLV:5963": {
+    "keep": false,
+    "reason": "flavoured plant drink"
+  },
+  "SE-SLV:597": {
+    "keep": true,
+    "reason": "plain vegetable or fruit"
+  },
+  "SE-SLV:6081": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:62": {
+    "keep": false,
+    "reason": "dressing"
+  },
+  "SE-SLV:6264": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:6265": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:6337": {
+    "keep": true,
+    "reason": "mayonnaise (keep-list)"
+  },
+  "SE-SLV:6384": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "SE-SLV:6438": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "SE-SLV:662": {
+    "keep": true,
+    "reason": "plain juice"
+  },
+  "SE-SLV:6849": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:6850": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:6852": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:7169": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:7170": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "SE-SLV:7244": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "SE-SLV:7245": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  }
+}

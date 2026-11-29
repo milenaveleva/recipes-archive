@@ -1,0 +1,422 @@
+{
+  "UK-COFID:11-1137": {
+    "keep": false,
+    "reason": "fried bread"
+  },
+  "UK-COFID:11-462": {
+    "keep": false,
+    "reason": "flavoured or fruited bread"
+  },
+  "UK-COFID:11-734": {
+    "keep": false,
+    "reason": "ready-made pasta dish or mix"
+  },
+  "UK-COFID:11-735": {
+    "keep": false,
+    "reason": "ready-made pasta dish or mix"
+  },
+  "UK-COFID:11-736": {
+    "keep": false,
+    "reason": "ready-made pasta dish or mix"
+  },
+  "UK-COFID:11-865": {
+    "keep": true,
+    "reason": "raw pudding rice"
+  },
+  "UK-COFID:11-902": {
+    "keep": false,
+    "reason": "cooked grain"
+  },
+  "UK-COFID:11-910": {
+    "keep": false,
+    "reason": "flavoured or fruited bread"
+  },
+  "UK-COFID:11-911": {
+    "keep": false,
+    "reason": "homemade dish"
+  },
+  "UK-COFID:11-912": {
+    "keep": false,
+    "reason": "homemade dish"
+  },
+  "UK-COFID:11-937": {
+    "keep": false,
+    "reason": "flavoured or fruited bread"
+  },
+  "UK-COFID:11-998": {
+    "keep": false,
+    "reason": "homemade dish"
+  },
+  "UK-COFID:12-339": {
+    "keep": false,
+    "reason": "aerosol cream"
+  },
+  "UK-COFID:12-372": {
+    "keep": false,
+    "reason": "fruit fromage frais (flavoured)"
+  },
+  "UK-COFID:12-375": {
+    "keep": false,
+    "reason": "flavoured or fruit yogurt"
+  },
+  "UK-COFID:12-377": {
+    "keep": false,
+    "reason": "flavoured or fruit yogurt"
+  },
+  "UK-COFID:12-501": {
+    "keep": false,
+    "reason": "shortening"
+  },
+  "UK-COFID:12-502": {
+    "keep": false,
+    "reason": "shortening"
+  },
+  "UK-COFID:12-515": {
+    "keep": false,
+    "reason": "flavoured or fruit yogurt"
+  },
+  "UK-COFID:12-531": {
+    "keep": false,
+    "reason": "flavoured or fruit yogurt"
+  },
+  "UK-COFID:12-546": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:12-904": {
+    "keep": false,
+    "reason": "flavoured or fruit yogurt"
+  },
+  "UK-COFID:13-102": {
+    "keep": true,
+    "reason": "pigeon peas are a pulse"
+  },
+  "UK-COFID:13-104": {
+    "keep": true,
+    "reason": "pigeon peas are a pulse"
+  },
+  "UK-COFID:13-109": {
+    "keep": true,
+    "reason": "kidney beans"
+  },
+  "UK-COFID:13-492": {
+    "keep": false,
+    "reason": "roasted in oil (cooked)"
+  },
+  "UK-COFID:13-532": {
+    "keep": false,
+    "reason": "baked beans in sauce, a composite"
+  },
+  "UK-COFID:13-534": {
+    "keep": false,
+    "reason": "roasted in oil (cooked)"
+  },
+  "UK-COFID:13-535": {
+    "keep": false,
+    "reason": "baked beans in sauce, a composite"
+  },
+  "UK-COFID:13-556": {
+    "keep": false,
+    "reason": "dip or fish paste"
+  },
+  "UK-COFID:13-578": {
+    "keep": false,
+    "reason": "baked beans in sauce, a composite"
+  },
+  "UK-COFID:13-599": {
+    "keep": false,
+    "reason": "roasted in oil (cooked)"
+  },
+  "UK-COFID:13-619": {
+    "keep": false,
+    "reason": "roasted in oil (cooked)"
+  },
+  "UK-COFID:13-626": {
+    "keep": false,
+    "reason": "roasted in oil (cooked)"
+  },
+  "UK-COFID:13-629": {
+    "keep": false,
+    "reason": "roasted in oil (cooked)"
+  },
+  "UK-COFID:13-632": {
+    "keep": false,
+    "reason": "roasted in oil (cooked)"
+  },
+  "UK-COFID:13-640": {
+    "keep": false,
+    "reason": "roasted in oil (cooked)"
+  },
+  "UK-COFID:13-660": {
+    "keep": true,
+    "reason": "kidney beans"
+  },
+  "UK-COFID:14-075": {
+    "keep": true,
+    "reason": "custard apple (bullock's heart), a fruit"
+  },
+  "UK-COFID:14-335": {
+    "keep": false,
+    "reason": "candied fruit"
+  },
+  "UK-COFID:14-336": {
+    "keep": true,
+    "reason": "fruit canned in juice"
+  },
+  "UK-COFID:14-338": {
+    "keep": false,
+    "reason": "candied fruit"
+  },
+  "UK-COFID:14-391": {
+    "keep": true,
+    "reason": "semi-dried fruit"
+  },
+  "UK-COFID:14-392": {
+    "keep": true,
+    "reason": "semi-dried fruit"
+  },
+  "UK-COFID:14-395": {
+    "keep": true,
+    "reason": "semi-dried fruit"
+  },
+  "UK-COFID:14-398": {
+    "keep": true,
+    "reason": "semi-dried fruit"
+  },
+  "UK-COFID:14-849": {
+    "keep": false,
+    "reason": "snack mix"
+  },
+  "UK-COFID:14-894": {
+    "keep": false,
+    "reason": "snack mix"
+  },
+  "UK-COFID:16-005": {
+    "keep": true,
+    "reason": "Bombay duck is a fish"
+  },
+  "UK-COFID:16-335": {
+    "keep": false,
+    "reason": "takeaway or composite dish"
+  },
+  "UK-COFID:16-361": {
+    "keep": false,
+    "reason": "takeaway or composite dish"
+  },
+  "UK-COFID:16-362": {
+    "keep": false,
+    "reason": "takeaway or composite dish"
+  },
+  "UK-COFID:16-367": {
+    "keep": false,
+    "reason": "takeaway or composite dish"
+  },
+  "UK-COFID:16-402": {
+    "keep": false,
+    "reason": "smoked fish cooked (poached or steamed)"
+  },
+  "UK-COFID:16-415": {
+    "keep": false,
+    "reason": "imitation crab (surimi)"
+  },
+  "UK-COFID:16-449": {
+    "keep": false,
+    "reason": "dip or fish paste"
+  },
+  "UK-COFID:16-450": {
+    "keep": false,
+    "reason": "dip or fish paste"
+  },
+  "UK-COFID:16-451": {
+    "keep": false,
+    "reason": "dip or fish paste"
+  },
+  "UK-COFID:16-453": {
+    "keep": false,
+    "reason": "takeaway or composite dish"
+  },
+  "UK-COFID:16-475": {
+    "keep": false,
+    "reason": "smoked fish cooked (poached or steamed)"
+  },
+  "UK-COFID:16-493": {
+    "keep": false,
+    "reason": "smoked fish cooked (poached or steamed)"
+  },
+  "UK-COFID:16-494": {
+    "keep": false,
+    "reason": "smoked fish cooked (poached or steamed)"
+  },
+  "UK-COFID:17-035": {
+    "keep": false,
+    "reason": "supplement oil"
+  },
+  "UK-COFID:17-048": {
+    "keep": false,
+    "reason": "supplement oil"
+  },
+  "UK-COFID:17-096": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-155": {
+    "keep": false,
+    "reason": "coffee or tea drink with milk"
+  },
+  "UK-COFID:17-156": {
+    "keep": false,
+    "reason": "coffee or tea drink with milk"
+  },
+  "UK-COFID:17-157": {
+    "keep": false,
+    "reason": "coffee or tea drink with milk"
+  },
+  "UK-COFID:17-163": {
+    "keep": false,
+    "reason": "sweetened drink powder"
+  },
+  "UK-COFID:17-168": {
+    "keep": false,
+    "reason": "coffee or tea drink with milk"
+  },
+  "UK-COFID:17-169": {
+    "keep": false,
+    "reason": "coffee or tea drink with milk"
+  },
+  "UK-COFID:17-175": {
+    "keep": false,
+    "reason": "soft drink"
+  },
+  "UK-COFID:17-200": {
+    "keep": false,
+    "reason": "squash drink"
+  },
+  "UK-COFID:17-201": {
+    "keep": false,
+    "reason": "squash drink"
+  },
+  "UK-COFID:17-212": {
+    "keep": false,
+    "reason": "soft drink"
+  },
+  "UK-COFID:17-234": {
+    "keep": false,
+    "reason": "fortified wine"
+  },
+  "UK-COFID:17-236": {
+    "keep": false,
+    "reason": "fortified wine"
+  },
+  "UK-COFID:17-239": {
+    "keep": false,
+    "reason": "fortified wine"
+  },
+  "UK-COFID:17-299": {
+    "keep": false,
+    "reason": "dip or fish paste"
+  },
+  "UK-COFID:17-336": {
+    "keep": false,
+    "reason": "takeaway or composite dish"
+  },
+  "UK-COFID:17-372": {
+    "keep": false,
+    "reason": "takeaway or composite dish"
+  },
+  "UK-COFID:17-498": {
+    "keep": false,
+    "reason": "sweetened drink powder"
+  },
+  "UK-COFID:17-499": {
+    "keep": false,
+    "reason": "sweetened drink powder"
+  },
+  "UK-COFID:17-514": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "UK-COFID:17-625": {
+    "keep": false,
+    "reason": "sauce with meat"
+  },
+  "UK-COFID:17-651": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-668": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-669": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-670": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-677": {
+    "keep": false,
+    "reason": "dip or fish paste"
+  },
+  "UK-COFID:17-681": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "UK-COFID:17-729": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-730": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-731": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-734": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-743": {
+    "keep": false,
+    "reason": "squash drink"
+  },
+  "UK-COFID:17-747": {
+    "keep": false,
+    "reason": "smoothie drink"
+  },
+  "UK-COFID:17-761": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-763": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-766": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-767": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-790": {
+    "keep": false,
+    "reason": "sweetened drink powder"
+  },
+  "UK-COFID:17-792": {
+    "keep": false,
+    "reason": "sweetened drink powder"
+  },
+  "UK-COFID:17-823": {
+    "keep": false,
+    "reason": "brand"
+  },
+  "UK-COFID:17-844": {
+    "keep": false,
+    "reason": "squash drink"
+  }
+}

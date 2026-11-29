@@ -1,0 +1,622 @@
+{
+  "FI-FINELI:11001": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:11002": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:11092": {
+    "keep": false,
+    "reason": "food-industry product"
+  },
+  "FI-FINELI:11132": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:11157": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:11158": {
+    "keep": true,
+    "reason": "plain frozen vegetable mix"
+  },
+  "FI-FINELI:11197": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:11558": {
+    "keep": false,
+    "reason": "fortified juice"
+  },
+  "FI-FINELI:11581": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:29": {
+    "keep": true,
+    "reason": "stock or broth"
+  },
+  "FI-FINELI:29026": {
+    "keep": true,
+    "reason": "stock or broth"
+  },
+  "FI-FINELI:29495": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:29819": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:30259": {
+    "keep": true,
+    "reason": "plain frozen vegetable mix"
+  },
+  "FI-FINELI:30315": {
+    "keep": true,
+    "reason": "stock or broth"
+  },
+  "FI-FINELI:30428": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:30606": {
+    "keep": false,
+    "reason": "fortified juice"
+  },
+  "FI-FINELI:30728": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "FI-FINELI:31230": {
+    "keep": true,
+    "reason": "mayonnaise (keep-list)"
+  },
+  "FI-FINELI:313": {
+    "keep": true,
+    "reason": "plain frozen vegetable mix"
+  },
+  "FI-FINELI:31525": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:31536": {
+    "keep": false,
+    "reason": "breaded fish product"
+  },
+  "FI-FINELI:31926": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:31966": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32008": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:3204": {
+    "keep": true,
+    "reason": "pickle"
+  },
+  "FI-FINELI:32101": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32136": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32142": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32153": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32158": {
+    "keep": true,
+    "reason": "plain frozen vegetable mix"
+  },
+  "FI-FINELI:32162": {
+    "keep": true,
+    "reason": "plain frozen vegetable mix"
+  },
+  "FI-FINELI:32163": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32165": {
+    "keep": true,
+    "reason": "plain frozen vegetable mix"
+  },
+  "FI-FINELI:32166": {
+    "keep": true,
+    "reason": "plain frozen vegetable mix"
+  },
+  "FI-FINELI:32171": {
+    "keep": true,
+    "reason": "plain frozen vegetable mix"
+  },
+  "FI-FINELI:32172": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32344": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32348": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32367": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:3237": {
+    "keep": true,
+    "reason": "pickle"
+  },
+  "FI-FINELI:32381": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32562": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32567": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32570": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32600": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32678": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32679": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32680": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32702": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32708": {
+    "keep": false,
+    "reason": "food-industry product"
+  },
+  "FI-FINELI:32733": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32734": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32735": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32758": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32774": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32783": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32787": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32790": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32885": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:32887": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33042": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33112": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "FI-FINELI:33117": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33122": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33124": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33125": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33132": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33133": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33134": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33135": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33136": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33137": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33138": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33139": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33160": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33161": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33163": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33168": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33169": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33207": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "FI-FINELI:3323": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "FI-FINELI:33245": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33295": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33395": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33396": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33397": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33452": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33525": {
+    "keep": false,
+    "reason": "food-industry product"
+  },
+  "FI-FINELI:33549": {
+    "keep": false,
+    "reason": "food-industry product"
+  },
+  "FI-FINELI:33550": {
+    "keep": false,
+    "reason": "food-industry product"
+  },
+  "FI-FINELI:33551": {
+    "keep": false,
+    "reason": "food-industry product"
+  },
+  "FI-FINELI:33554": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33555": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33556": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33565": {
+    "keep": true,
+    "reason": "plain frozen vegetable mix"
+  },
+  "FI-FINELI:33681": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33689": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33727": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33729": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33852": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33899": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33900": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33901": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33910": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33912": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:33924": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34079": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34110": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34606": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34608": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34618": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34630": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34634": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34643": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34647": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34667": {
+    "keep": true,
+    "reason": "nut butter"
+  },
+  "FI-FINELI:34786": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34790": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34794": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34839": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34841": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34865": {
+    "keep": true,
+    "reason": "fresh herbs"
+  },
+  "FI-FINELI:34876": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34893": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34902": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34909": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34970": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34971": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34974": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:34980": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:35177": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:35188": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:35190": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:35195": {
+    "keep": true,
+    "reason": "unsweetened plant milk; branded, no unbranded equivalent"
+  },
+  "FI-FINELI:35513": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:35565": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:35582": {
+    "keep": true,
+    "reason": "mushroom, not lamb"
+  },
+  "FI-FINELI:35594": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:35603": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:35628": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:35633": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:35634": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:4421": {
+    "keep": true,
+    "reason": "raw mashed berries, no sugar"
+  },
+  "FI-FINELI:5001": {
+    "keep": true,
+    "reason": "mayonnaise (keep-list)"
+  },
+  "FI-FINELI:5008": {
+    "keep": true,
+    "reason": "sauce or condiment"
+  },
+  "FI-FINELI:528": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:641": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:644": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:653": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:655": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:658": {
+    "keep": false,
+    "reason": "branded product"
+  },
+  "FI-FINELI:8001": {
+    "keep": true,
+    "reason": "cured fish"
+  },
+  "FI-FINELI:833": {
+    "keep": false,
+    "reason": "roe spread"
+  },
+  "FI-FINELI:930": {
+    "keep": true,
+    "reason": "plain coffee"
+  }
+}

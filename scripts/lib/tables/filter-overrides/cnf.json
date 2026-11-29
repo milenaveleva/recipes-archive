@@ -1,0 +1,130 @@
+{
+  "CA-CNF:100": {
+    "keep": false,
+    "reason": "dish: cheese fondue"
+  },
+  "CA-CNF:110": {
+    "keep": true,
+    "reason": "wrongly matched 'pizza': mozzarella"
+  },
+  "CA-CNF:3240": {
+    "keep": false,
+    "reason": "dish: fritter"
+  },
+  "CA-CNF:3900": {
+    "keep": true,
+    "reason": "wrongly matched 'muffin': English muffin bread"
+  },
+  "CA-CNF:3908": {
+    "keep": true,
+    "reason": "wrongly matched 'muffin': English muffin bread"
+  },
+  "CA-CNF:4041": {
+    "keep": false,
+    "reason": "brand: Ritz"
+  },
+  "CA-CNF:4072": {
+    "keep": false,
+    "reason": "brand: Ritz"
+  },
+  "CA-CNF:4326": {
+    "keep": true,
+    "reason": "maple syrup / sugar (keep-list)"
+  },
+  "CA-CNF:4446": {
+    "keep": true,
+    "reason": "wrongly matched 'cake': cake flour"
+  },
+  "CA-CNF:5270": {
+    "keep": false,
+    "reason": "dessert: chocolate syrup"
+  },
+  "CA-CNF:6": {
+    "keep": false,
+    "reason": "dish: fritter"
+  },
+  "CA-CNF:6175": {
+    "keep": true,
+    "reason": "maple syrup / sugar (keep-list)"
+  },
+  "CA-CNF:6176": {
+    "keep": true,
+    "reason": "maple syrup / sugar (keep-list)"
+  },
+  "CA-CNF:6298": {
+    "keep": true,
+    "reason": "plain vegetable, not a dish"
+  },
+  "CA-CNF:6616": {
+    "keep": true,
+    "reason": "plain vegetable, not a dish"
+  },
+  "CA-CNF:6618": {
+    "keep": true,
+    "reason": "plain vegetable, not a dish"
+  },
+  "CA-CNF:6883": {
+    "keep": false,
+    "reason": "dish: tourtiere"
+  },
+  "CA-CNF:6953": {
+    "keep": false,
+    "reason": "flavoured (misspelt 'flavoued')"
+  },
+  "CA-CNF:7110": {
+    "keep": true,
+    "reason": "plain yogurt; vitamin D is in the base milk"
+  },
+  "CA-CNF:7364": {
+    "keep": true,
+    "reason": "plain yogurt; vitamin D is in the base milk"
+  },
+  "CA-CNF:7733": {
+    "keep": false,
+    "reason": "brand: Boursin"
+  },
+  "CA-CNF:7747": {
+    "keep": false,
+    "reason": "fortified: added DHA"
+  },
+  "CA-CNF:7750": {
+    "keep": false,
+    "reason": "fortified: added DHA"
+  },
+  "CA-CNF:7769": {
+    "keep": true,
+    "reason": "wrongly matched 'pizza': mozzarella"
+  },
+  "CA-CNF:7805": {
+    "keep": false,
+    "reason": "flavoured: chocolate"
+  },
+  "CA-CNF:7874": {
+    "keep": false,
+    "reason": "snack: cracker mix / pretzel / animal shape / cheese cracker"
+  },
+  "CA-CNF:7876": {
+    "keep": false,
+    "reason": "snack: cracker mix / pretzel / animal shape / cheese cracker"
+  },
+  "CA-CNF:7885": {
+    "keep": false,
+    "reason": "snack: cracker mix / pretzel / animal shape / cheese cracker"
+  },
+  "CA-CNF:7890": {
+    "keep": false,
+    "reason": "snack: cracker mix / pretzel / animal shape / cheese cracker"
+  },
+  "CA-CNF:7899": {
+    "keep": false,
+    "reason": "sweetened: honey cracker"
+  },
+  "CA-CNF:7900": {
+    "keep": false,
+    "reason": "brand: Crispers"
+  },
+  "CA-CNF:7917": {
+    "keep": false,
+    "reason": "flavoured: apple cinnamon pita"
+  }
+}

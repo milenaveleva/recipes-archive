@@ -87,7 +87,7 @@ const ANALYTES = {
 
 const CATEGORY = {
   魚貝類: 'Finfish and Shellfish Products', 澱粉類: 'Vegetables and Vegetable Products',
-  加工調理食品及其他類: 'Meals, Entrees, and Side Dishes', 蛋類: 'Dairy and Egg Products',
+  加工調理食品及其他類: null, 蛋類: 'Dairy and Egg Products',
   乳品類: 'Dairy and Egg Products', 油脂類: 'Fats and Oils', 糖類: 'Sweets', 糕餅點心類: 'Baked Products',
   飲料類: 'Beverages', 堅果及種子類: 'Nut and Seed Products', 穀物類: 'Cereal Grains and Pasta',
   水果類: 'Fruits and Fruit Juices', 蔬菜類: 'Vegetables and Vegetable Products',
