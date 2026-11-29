@@ -13,7 +13,7 @@ prepTime: PT15M
 cookTime: PT35M
 totalTime: PT50M
 cuisine: Middle Eastern
-course: Snack
+course: Sauce
 ingredients:
   - raw: 2 large sweet potatoes, sliced 3 mm thick lengthwise
     group: Sweet potato chips
