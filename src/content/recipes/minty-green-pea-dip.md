@@ -11,7 +11,7 @@ servings: 5
 prepTime: PT20M
 totalTime: PT20M
 cuisine: Middle Eastern
-course: Snack
+course: Sauce
 ingredients:
   - raw: 450 g frozen green peas
     quantity: 450

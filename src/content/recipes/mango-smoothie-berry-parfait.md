@@ -12,7 +12,7 @@ servings: 2
 prepTime: PT5M
 totalTime: PT5M
 cuisine: International
-course: Snack
+course: Dessert
 ingredients:
   - raw: 330 g frozen mango, diced
     quantity: 330
