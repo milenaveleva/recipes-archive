@@ -13,7 +13,7 @@ prepTime: PT15M
 cookTime: PT15M
 totalTime: PT30M
 cuisine: International
-course: Side Dish
+course: Main Course
 ingredients:
   - raw: 3 tangerines, peeled and cut into pieces
     group: Salad
@@ -62,13 +62,13 @@ ingredients:
     fdcId: 170185
     matchConfidence: medium
     cooking: raw
-  - raw: 60 g quinoa, dry
+  - raw: 80 g quinoa, dry
     group: Salad
-    quantity: 60
+    quantity: 80
     unit: g
     item: quinoa
     note: dry
-    grams: 60
+    grams: 80
     fdcId: 168874
     matchConfidence: medium
     cooking: boiled
@@ -134,24 +134,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 972
-    energyKj: 4069
-    protein_g: 23.4
-    fat_g: 50.8
-    satFat_g: 7
-    carbs_g: 121.7
-    fiber_g: 28.8
-    sugar_g: 48.1
-    sodium_mg: 787
-    availableCarb_g: 92.9
+    energyKcal: 1046
+    energyKj: 4376
+    protein_g: 26.3
+    fat_g: 52
+    satFat_g: 7.1
+    carbs_g: 134.6
+    fiber_g: 30.2
+    sugar_g: 48.7
+    sodium_mg: 788
+    availableCarb_g: 104.4
   glycemic:
     gi: 52
-    gl: 48
+    gl: 54
     giBand: low
     glBand: high
-    glBasis: portion
+    glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: -1
@@ -166,46 +166,46 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.1
-    nr: 55.8
-    lim: 8.7
+    nrf: 46.7
+    nr: 54.9
+    lim: 8.2
     penalties:
-      satFat: 3.6
-      freeSugar: 1.6
-      sodium: 3.5
+      satFat: 3.4
+      freeSugar: 1.5
+      sodium: 3.3
     coverage: 1
     energySources:
-      - name: "avocado"
-        pct: 25
       - name: "quinoa"
+        pct: 28
+      - name: "avocado"
         pct: 23
       - name: "roasted pistachios"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 146
+    copper: 159
     vitC: 131
+    manganese: 128
     vitK: 126
-    manganese: 110
-    vitB6: 85
-    folate: 81
-    pantothenicAcid: 73
-    magnesium: 67
-    thiamin: 58
-    potassium: 57
-    vitE: 54
-    phosphorus: 53
-    riboflavin: 46
-    iron: 40
-    zinc: 40
-    niacin: 38
-    choline: 25
-    calcium: 24
-    selenium: 20
-    vitA: 19
+    vitB6: 90
+    folate: 87
+    pantothenicAcid: 76
+    magnesium: 76
+    thiamin: 63
+    phosphorus: 60
+    potassium: 59
+    vitE: 57
+    riboflavin: 51
+    zinc: 46
+    iron: 45
+    niacin: 40
+    choline: 28
+    calcium: 25
+    selenium: 23
+    vitA: 20
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
