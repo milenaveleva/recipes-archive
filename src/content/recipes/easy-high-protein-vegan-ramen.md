@@ -13,14 +13,14 @@ prepTime: PT5M
 cookTime: PT10M
 totalTime: PT15M
 cuisine: Japanese
-course: Main Course
+course: Soup
 ingredients:
-  - raw: 160 g whole-wheat ramen noodles, dry
-    quantity: 160
+  - raw: 70 g whole-wheat ramen noodles, dry
+    quantity: 70
     unit: g
     item: whole-wheat ramen noodles
     note: dry
-    grams: 160
+    grams: 70
     fdcId: 82009870
     matchConfidence: medium
     cooking: boiled
@@ -176,24 +176,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 512
-    energyKj: 2143
-    protein_g: 27.2
-    fat_g: 9.6
-    satFat_g: 1.4
-    carbs_g: 84.5
-    fiber_g: 13.7
-    sugar_g: 10.6
-    sodium_mg: 446
-    availableCarb_g: 70.9
+    energyKcal: 353
+    energyKj: 1478
+    protein_g: 21.9
+    fat_g: 8.6
+    satFat_g: 1.3
+    carbs_g: 51.3
+    fiber_g: 10.9
+    sugar_g: 9.8
+    sodium_mg: 445
+    availableCarb_g: 40.4
   glycemic:
-    gi: 44
-    gl: 31
+    gi: 38
+    gl: 15
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -2
@@ -201,53 +201,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    nr: 54.5
-    lim: 5.6
+    nrf: 60.6
+    nr: 68.5
+    lim: 7.9
     penalties:
-      satFat: 1.4
-      freeSugar: 0.4
-      sodium: 3.8
+      satFat: 1.8
+      freeSugar: 0.6
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "whole-wheat ramen noodles"
-        pct: 55
+        pct: 35
       - name: "silken tofu"
-        pct: 15
-      - name: "shiitake mushrooms"
-        pct: 8
+        pct: 22
+      - name: "frozen shelled edamame"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 120
+    manganese: 85
     copper: 76
-    thiamin: 72
-    folate: 55
-    magnesium: 54
-    pantothenicAcid: 49
+    thiamin: 66
+    folate: 53
     vitK: 46
-    zinc: 43
-    phosphorus: 38
-    niacin: 37
-    riboflavin: 36
-    vitB6: 36
-    iron: 31
-    potassium: 26
+    magnesium: 46
+    pantothenicAcid: 43
+    niacin: 36
+    zinc: 36
+    riboflavin: 34
+    vitB6: 33
+    phosphorus: 33
+    iron: 25
+    potassium: 25
     vitA: 22
-    selenium: 22
     vitC: 21
-    calcium: 13
-    vitE: 10
+    selenium: 17
+    calcium: 12
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 73.1
+    ultraProcessedPct: 2.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
