@@ -64,8 +64,8 @@ ingredients:
     item: sage leaves
     note: fresh
     grams: 3
-    fdcId: 170935
-    matchConfidence: medium
+    fdcId: 82011069
+    matchConfidence: high
     cooking: fried
   - raw: 1¼ tsp salt
     quantity: 1.25
@@ -78,16 +78,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1723
+    energyKcal: 410
+    energyKj: 1715
     protein_g: 17.1
-    fat_g: 8.7
+    fat_g: 8.6
     satFat_g: 2.1
-    carbs_g: 72.8
-    fiber_g: 10.2
-    sugar_g: 3.3
+    carbs_g: 72.4
+    fiber_g: 10
+    sugar_g: 3.2
     sodium_mg: 785
-    availableCarb_g: 62.6
+    availableCarb_g: 62.4
   glycemic:
     gi: 67
     gl: 42
@@ -95,31 +95,31 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 100
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 48
-    nr: 58.9
+    nrf: 47.3
+    nr: 58.2
     lim: 10.9
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 0
       sodium: 8.3
-    coverage: 0.55
+    coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 72
+        pct: 73
       - name: "butternut squash"
         pct: 10
       - name: "extra virgin olive oil"
@@ -127,33 +127,33 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 121
+    manganese: 120
     copper: 60
     vitA: 53
-    magnesium: 35
-    niacin: 34
+    magnesium: 34
+    niacin: 33
     phosphorus: 33
     zinc: 33
     thiamin: 25
-    iron: 25
     selenium: 25
-    vitB6: 21
+    iron: 24
+    vitB6: 20
     pantothenicAcid: 19
-    vitC: 18
+    vitC: 17
     vitE: 17
-    vitK: 16
-    riboflavin: 16
+    riboflavin: 15
     potassium: 14
-    folate: 13
-    calcium: 12
+    folate: 12
+    calcium: 11
   processing:
-    minimallyProcessedPct: 95
+    minimallyProcessedPct: 94.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

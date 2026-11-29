@@ -96,7 +96,7 @@ nutrition:
     satFat_g: 2.6
     carbs_g: 84.1
     fiber_g: 14.6
-    sugar_g: 18.5
+    sugar_g: 30.4
     sodium_mg: 31
     availableCarb_g: 69.5
   glycemic:
@@ -109,10 +109,10 @@ nutrition:
     measuredGiPct: 13
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
-    coverage: 0.36
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -120,14 +120,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.2
-    nr: 59.5
-    lim: 12.3
+    nrf: 53.8
+    nr: 60
+    lim: 6.2
     penalties:
       satFat: 2.5
-      freeSugar: 9.4
+      freeSugar: 3.4
       sodium: 0.3
-    coverage: 0.36
+    coverage: 1
     energySources:
       - name: "acorn squash"
         pct: 35
@@ -151,9 +151,9 @@ nutrition:
     magnesium: 45
     phosphorus: 38
     zinc: 32
+    vitE: 28
     folate: 28
     iron: 27
-    vitE: 26
     calcium: 18
     vitK: 13
     choline: 10

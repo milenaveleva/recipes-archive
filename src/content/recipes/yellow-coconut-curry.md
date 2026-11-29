@@ -151,7 +151,7 @@ nutrition:
     satFat_g: 9.5
     carbs_g: 72.1
     fiber_g: 11.5
-    sugar_g: 13.5
+    sugar_g: 14.6
     sodium_mg: 672
     availableCarb_g: 60.6
   glycemic:
@@ -167,7 +167,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -176,14 +176,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.9
+    nrf: 57.1
     nr: 76.4
-    lim: 19.5
+    lim: 19.3
     penalties:
       satFat: 11.3
-      freeSugar: 1.2
+      freeSugar: 1
       sodium: 7
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 42

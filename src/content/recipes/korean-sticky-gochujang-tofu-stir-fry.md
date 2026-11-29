@@ -51,7 +51,7 @@ ingredients:
     item: gochujang hot pepper paste
     grams: 40
     milliliters: 85.0241
-    fdcId: 171186
+    fdcId: 9000002
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp low-sodium soy sauce
@@ -142,77 +142,76 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 902
-    energyKj: 3773
-    protein_g: 44.2
-    fat_g: 43.5
+    energyKcal: 925
+    energyKj: 3872
+    protein_g: 44.9
+    fat_g: 43.7
     satFat_g: 5.8
-    carbs_g: 92.2
-    fiber_g: 9.6
-    sugar_g: 10.5
-    sodium_mg: 1039
-    availableCarb_g: 82.7
+    carbs_g: 97.4
+    fiber_g: 10
+    sugar_g: 14.3
+    sodium_mg: 1135
+    availableCarb_g: 87.4
   glycemic:
     gi: 62
-    gl: 51
+    gl: 54
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 47
-    lim: 10.2
+    nrf: 34.8
+    nr: 45.1
+    lim: 10.3
     penalties:
-      satFat: 3.3
-      freeSugar: 1.9
-      sodium: 5
-    coverage: 0.63
+      satFat: 3.2
+      freeSugar: 1.8
+      sodium: 5.3
+    coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 33
-      - name: "tofu"
         pct: 32
+      - name: "tofu"
+        pct: 31
       - name: "sunflower oil"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 221
-    copper: 141
+    manganese: 220
+    copper: 140
     calcium: 112
     selenium: 94
-    thiamin: 62
-    magnesium: 59
-    phosphorus: 56
-    zinc: 51
-    vitE: 50
-    vitB6: 46
-    iron: 45
-    vitK: 43
-    niacin: 43
-    riboflavin: 30
-    folate: 25
-    pantothenicAcid: 22
+    thiamin: 61
+    magnesium: 61
+    phosphorus: 55
+    zinc: 52
+    iron: 46
+    vitE: 44
+    vitK: 41
+    niacin: 41
+    vitB6: 41
+    riboflavin: 27
+    folate: 23
+    pantothenicAcid: 21
     potassium: 20
-    vitC: 11
   processing:
-    minimallyProcessedPct: 65
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 63.3
+    ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

@@ -138,23 +138,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 49
+    nrf: 38.2
+    nr: 49.7
     lim: 11.5
     penalties:
       satFat: 5.4
       freeSugar: 0
       sodium: 6.1
-    coverage: 0.49
+    coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
         pct: 46
@@ -184,7 +184,7 @@ nutrition:
     folate: 21
     potassium: 18
     vitB12: 15
-    vitA: 10
+    vitA: 14
   processing:
     minimallyProcessedPct: 56.6
     ultraProcessedPct: 15.8

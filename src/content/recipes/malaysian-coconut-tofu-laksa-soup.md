@@ -61,9 +61,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: curry paste
-    grams: 12
+    grams: 32
     milliliters: 29.5736
-    fdcId: 170924
+    fdcId: 84006469
     matchConfidence: high
     cooking: boiled
   - raw: 20 g ginger
@@ -150,16 +150,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 920
-    energyKj: 3849
-    protein_g: 45.6
-    fat_g: 47.9
-    satFat_g: 19.1
-    carbs_g: 94.2
-    fiber_g: 17
-    sugar_g: 5.9
-    sodium_mg: 1529
-    availableCarb_g: 77.2
+    energyKcal: 918
+    energyKj: 3842
+    protein_g: 45.1
+    fat_g: 48.4
+    satFat_g: 19.2
+    carbs_g: 92.4
+    fiber_g: 14.3
+    sugar_g: 10
+    sodium_mg: 1815
+    availableCarb_g: 78.1
   glycemic:
     gi: 45
     gl: 35
@@ -167,65 +167,66 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 5
-    band: moderate
-    nrf: 34.5
-    nr: 52.2
-    lim: 17.8
+    score: 4
+    band: low
+    nrf: 30.7
+    nr: 49.9
+    lim: 19.2
     penalties:
       satFat: 10.4
-      freeSugar: 0.2
-      sodium: 7.2
-    coverage: 0.58
+      freeSugar: 0.1
+      sodium: 8.6
+    coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
         pct: 38
       - name: "tofu"
-        pct: 23
+        pct: 24
       - name: "reduced-fat coconut milk"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 271
-    selenium: 195
-    copper: 154
-    calcium: 88
-    magnesium: 65
-    iron: 64
-    phosphorus: 59
-    zinc: 59
-    vitE: 55
-    thiamin: 53
-    niacin: 49
-    vitK: 48
+    manganese: 262
+    selenium: 191
+    copper: 146
+    calcium: 86
+    magnesium: 64
+    iron: 60
+    phosphorus: 57
+    zinc: 56
+    thiamin: 52
+    vitE: 50
+    niacin: 47
+    vitK: 43
     riboflavin: 36
-    vitB6: 35
-    folate: 33
-    pantothenicAcid: 30
-    vitC: 28
-    potassium: 22
+    vitB6: 34
+    folate: 32
+    vitC: 29
+    pantothenicAcid: 29
+    potassium: 21
   processing:
-    minimallyProcessedPct: 54.7
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 54.8
+    ultraProcessedPct: 1.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

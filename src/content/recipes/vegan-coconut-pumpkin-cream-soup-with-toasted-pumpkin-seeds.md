@@ -131,7 +131,7 @@ nutrition:
     satFat_g: 13.3
     carbs_g: 47.2
     fiber_g: 7.4
-    sugar_g: 13.1
+    sugar_g: 14.3
     sodium_mg: 368
     availableCarb_g: 39.8
   glycemic:
@@ -147,7 +147,7 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -156,14 +156,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.8
+    nrf: 68.3
     nr: 86.6
-    lim: 18.8
+    lim: 18.3
     penalties:
       satFat: 13.2
-      freeSugar: 2.4
+      freeSugar: 1.9
       sodium: 3.2
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "butternut squash"
         pct: 27

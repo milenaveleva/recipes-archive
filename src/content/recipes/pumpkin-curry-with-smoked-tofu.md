@@ -23,8 +23,8 @@ ingredients:
     unit: g
     item: Hokkaido pumpkin
     grams: 500
-    fdcId: 168448
-    matchConfidence: medium
+    fdcId: 86001744
+    matchConfidence: high
     cooking: baked
   - raw: 200 g onion
     quantity: 200
@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: curry paste
     grams: 5
-    fdcId: 170924
+    fdcId: 84006469
     matchConfidence: high
     cooking: boiled
   - raw: 5 ml low-sodium soy sauce
@@ -130,83 +130,85 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 558
-    energyKj: 2333
-    protein_g: 20.7
-    fat_g: 17
-    satFat_g: 5.2
-    carbs_g: 82
-    fiber_g: 5.8
-    sugar_g: 8.3
-    sodium_mg: 769
-    availableCarb_g: 76.2
+    energyKcal: 564
+    energyKj: 2361
+    protein_g: 20.8
+    fat_g: 17.1
+    satFat_g: 5.3
+    carbs_g: 83.6
+    fiber_g: 8.3
+    sugar_g: 9.3
+    sodium_mg: 790
+    availableCarb_g: 75.2
   glycemic:
-    gi: 64
-    gl: 49
+    gi: 60
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 51.2
-    lim: 10.8
+    nrf: 40.8
+    nr: 51.7
+    lim: 10.9
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 6
-    coverage: 0.86
+      sodium: 6.1
+    coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 53
+        pct: 52
       - name: "smoked tofu"
         pct: 22
       - name: "Hokkaido pumpkin"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 163
-    copper: 79
-    vitA: 58
-    magnesium: 57
-    niacin: 42
-    thiamin: 39
-    vitB6: 39
-    phosphorus: 39
-    zinc: 32
+    manganese: 155
+    vitA: 71
+    copper: 65
+    magnesium: 55
+    vitB6: 43
+    niacin: 40
+    phosphorus: 37
+    thiamin: 35
+    zinc: 31
     selenium: 30
-    iron: 27
-    vitC: 26
-    pantothenicAcid: 25
-    vitE: 24
-    vitK: 23
-    potassium: 22
-    riboflavin: 19
-    folate: 14
+    vitC: 23
+    pantothenicAcid: 23
+    iron: 23
+    vitK: 22
+    potassium: 21
+    vitE: 19
+    riboflavin: 15
+    folate: 15
   processing:
-    minimallyProcessedPct: 69.8
-    ultraProcessedPct: 0.7
-    band: moderately-processed
+    minimallyProcessedPct: 70.7
+    ultraProcessedPct: 0.2
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
+    - FSANZ Australian Food Composition Database Release 3
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -100,7 +100,7 @@ nutrition:
       satFat: 2.4
       freeSugar: 3.3
       sodium: 2.4
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "chia seeds"
         pct: 61

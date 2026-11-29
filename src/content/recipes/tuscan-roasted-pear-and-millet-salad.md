@@ -130,7 +130,7 @@ nutrition:
     satFat_g: 13
     carbs_g: 98.8
     fiber_g: 15.1
-    sugar_g: 27.1
+    sugar_g: 27.4
     sodium_mg: 377
     availableCarb_g: 79.7
   glycemic:
@@ -146,7 +146,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.63
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -155,14 +155,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.3
+    nrf: 23.1
     nr: 33.5
-    lim: 11.2
+    lim: 10.4
     penalties:
       satFat: 7.2
-      freeSugar: 2.2
+      freeSugar: 1.4
       sodium: 1.8
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "millet"
         pct: 33

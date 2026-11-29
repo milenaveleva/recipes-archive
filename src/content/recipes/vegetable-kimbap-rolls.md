@@ -30,7 +30,7 @@ ingredients:
     quantity: 2
     item: nori sheets
     grams: 5
-    fdcId: 168458
+    fdcId: 84008204
     matchConfidence: high
     cooking: raw
   - raw: 1 carrot
@@ -102,15 +102,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1875
-    protein_g: 10.8
-    fat_g: 8.4
+    energyKcal: 455
+    energyKj: 1903
+    protein_g: 11.8
+    fat_g: 8.5
     satFat_g: 1.4
-    carbs_g: 83.3
-    fiber_g: 5.7
+    carbs_g: 84.1
+    fiber_g: 6.5
     sugar_g: 3.6
-    sodium_mg: 722
+    sodium_mg: 732
     availableCarb_g: 77.6
   glycemic:
     gi: 68
@@ -131,10 +131,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.6
-    nr: 39.1
+    score: 5
+    band: moderate
+    nrf: 35
+    nr: 43.5
     lim: 8.6
     penalties:
       satFat: 1.6
@@ -143,35 +143,37 @@ nutrition:
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 81
+        pct: 80
       - name: "sesame oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 183
+    manganese: 186
     vitK: 72
-    copper: 50
-    magnesium: 45
+    copper: 52
+    magnesium: 47
+    vitA: 40
     vitB6: 38
-    vitA: 36
-    thiamin: 35
-    niacin: 32
+    thiamin: 34
+    niacin: 33
     pantothenicAcid: 31
-    phosphorus: 26
+    phosphorus: 28
+    folate: 24
     zinc: 24
-    folate: 16
-    iron: 16
-    potassium: 14
-    riboflavin: 13
+    iron: 19
+    vitC: 16
+    potassium: 15
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

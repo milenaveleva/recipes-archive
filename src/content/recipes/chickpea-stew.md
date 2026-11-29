@@ -151,16 +151,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 8
-    band: high
-    nrf: 85.6
-    nr: 89.8
+    score: 9
+    band: excellent
+    nrf: 86.2
+    nr: 90.3
     lim: 4.1
     penalties:
       satFat: 2.6
       freeSugar: 0.2
       sodium: 1.3
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 55
@@ -180,11 +180,11 @@ nutrition:
     pantothenicAcid: 58
     iron: 51
     choline: 41
-    vitE: 39
+    vitE: 40
     thiamin: 39
     potassium: 39
     riboflavin: 34
-    magnesium: 32
+    magnesium: 33
     zinc: 32
     phosphorus: 31
     niacin: 25

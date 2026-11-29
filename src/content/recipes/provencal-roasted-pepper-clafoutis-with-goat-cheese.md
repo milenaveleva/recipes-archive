@@ -108,7 +108,7 @@ nutrition:
     energyKj: 1515
     protein_g: 17.7
     fat_g: 21.9
-    satFat_g: 8.1
+    satFat_g: 8.3
     carbs_g: 24.4
     fiber_g: 3.2
     sugar_g: 5.6
@@ -127,7 +127,7 @@ nutrition:
     points: 6
     category: general
     version: "2023"
-    coverage: 0.75
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -136,14 +136,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 74.4
-    lim: 25.3
+    nrf: 53.2
+    nr: 75.1
+    lim: 21.8
     penalties:
-      satFat: 14.9
+      satFat: 11.5
       freeSugar: 0
       sodium: 10.4
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "goat cheese"
         pct: 27
@@ -162,9 +162,9 @@ nutrition:
     vitA: 36
     vitB6: 28
     phosphorus: 25
+    pantothenicAcid: 24
     choline: 24
-    pantothenicAcid: 23
-    vitE: 21
+    vitE: 23
     zinc: 17
     thiamin: 16
     folate: 16

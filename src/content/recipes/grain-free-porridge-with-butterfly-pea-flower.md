@@ -100,10 +100,10 @@ nutrition:
     energyKj: 1664
     protein_g: 15.9
     fat_g: 30.1
-    satFat_g: 1.6
+    satFat_g: 2.8
     carbs_g: 21.4
     fiber_g: 11.7
-    sugar_g: 4.4
+    sugar_g: 5.8
     sodium_mg: 112
     availableCarb_g: 9.7
   glycemic:
@@ -119,22 +119,22 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 64.8
-    nr: 68.2
-    lim: 3.4
+    nrf: 64.1
+    nr: 68.8
+    lim: 4.7
     penalties:
-      satFat: 2.2
+      satFat: 3.5
       freeSugar: 0
       sodium: 1.2
-    coverage: 0.19
+    coverage: 1
     energySources:
       - name: "almond flour"
         pct: 44
@@ -147,7 +147,7 @@ nutrition:
   micronutrients:
     manganese: 94
     copper: 78
-    magnesium: 53
+    magnesium: 54
     vitC: 49
     vitE: 49
     phosphorus: 38

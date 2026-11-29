@@ -46,8 +46,8 @@ ingredients:
     unit: g
     item: cremini mushrooms
     grams: 200
-    fdcId: 169403
-    matchConfidence: medium
+    fdcId: 168434
+    matchConfidence: high
     cooking: baked
   - raw: 1 onion
     quantity: 1
@@ -139,16 +139,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1997
-    protein_g: 14
+    energyKcal: 473
+    energyKj: 1979
+    protein_g: 14.3
     fat_g: 12.5
     satFat_g: 1.5
-    carbs_g: 83.3
-    fiber_g: 18.4
-    sugar_g: 8.1
-    sodium_mg: 986
-    availableCarb_g: 64.9
+    carbs_g: 82
+    fiber_g: 17.4
+    sugar_g: 7.9
+    sodium_mg: 989
+    availableCarb_g: 64.6
   glycemic:
     gi: 31
     gl: 20
@@ -171,17 +171,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.2
-    nr: 63.7
-    lim: 10.6
+    nrf: 54.4
+    nr: 65.1
+    lim: 10.7
     penalties:
       satFat: 1.6
       freeSugar: 0.1
-      sodium: 9
-    coverage: 0.94
+      sodium: 9.1
+    coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 59
+        pct: 60
       - name: "sunflower oil"
         pct: 19
       - name: "pumpkin"
@@ -190,27 +190,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 152
-    copper: 78
-    manganese: 71
-    vitD: 70
-    selenium: 60
+    copper: 92
+    selenium: 82
+    manganese: 72
     vitA: 52
-    niacin: 50
-    vitC: 40
+    vitC: 43
+    niacin: 41
     vitE: 38
-    vitB6: 30
-    riboflavin: 28
+    riboflavin: 37
+    vitB6: 32
+    pantothenicAcid: 28
     magnesium: 28
-    thiamin: 27
-    zinc: 27
-    phosphorus: 26
+    zinc: 28
+    phosphorus: 27
+    thiamin: 25
     folate: 25
-    iron: 23
-    potassium: 21
-    pantothenicAcid: 17
-    choline: 14
+    iron: 24
+    potassium: 23
+    choline: 11
   processing:
-    minimallyProcessedPct: 95.3
+    minimallyProcessedPct: 95.2
     ultraProcessedPct: 3.5
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -176,11 +176,11 @@ nutrition:
     satFat_g: 4.6
     carbs_g: 91.7
     fiber_g: 23.4
-    sugar_g: 17.7
+    sugar_g: 18.2
     sodium_mg: 803
     availableCarb_g: 68.3
   glycemic:
-    gi: 46
+    gi: 47
     gl: 32
     giBand: low
     glBand: medium
@@ -192,23 +192,23 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 49.6
+    nrf: 49.7
     nr: 58.1
     lim: 8.5
     penalties:
       satFat: 3.4
       freeSugar: 0
       sodium: 5.1
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
@@ -225,8 +225,8 @@ nutrition:
     vitB6: 54
     folate: 53
     vitC: 51
+    vitE: 45
     thiamin: 45
-    vitE: 44
     iron: 41
     magnesium: 40
     potassium: 39

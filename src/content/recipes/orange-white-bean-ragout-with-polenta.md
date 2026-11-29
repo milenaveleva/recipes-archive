@@ -170,7 +170,7 @@ nutrition:
     satFat_g: 2.3
     carbs_g: 99
     fiber_g: 15
-    sugar_g: 10.9
+    sugar_g: 12
     sodium_mg: 674
     availableCarb_g: 84
   glycemic:
@@ -188,7 +188,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
@@ -202,7 +202,7 @@ nutrition:
       satFat: 1.7
       freeSugar: 1.2
       sodium: 4.3
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "cornmeal"
         pct: 33

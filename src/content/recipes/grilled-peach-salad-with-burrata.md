@@ -29,8 +29,8 @@ ingredients:
     unit: g
     item: mixed tomatoes
     grams: 150
-    fdcId: 321360
-    matchConfidence: medium
+    fdcId: 170457
+    matchConfidence: high
     cooking: raw
   - raw: 1 burrata
     quantity: 1
@@ -103,24 +103,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2171
+    energyKcal: 512
+    energyKj: 2142
     protein_g: 21.2
-    fat_g: 29.4
+    fat_g: 29.1
     satFat_g: 10.8
-    carbs_g: 50.1
-    fiber_g: 9.4
-    sugar_g: 39.6
-    sodium_mg: 418
-    availableCarb_g: 40.6
+    carbs_g: 48.9
+    fiber_g: 8.8
+    sugar_g: 38
+    sodium_mg: 417
+    availableCarb_g: 40.1
   glycemic:
-    gi: 60
-    gl: 24
+    gi: 59
+    gl: 23
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 6
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: 0
@@ -135,14 +135,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 59.3
-    lim: 13.9
+    nrf: 41.6
+    nr: 55.7
+    lim: 14
     penalties:
-      satFat: 10.4
+      satFat: 10.5
       freeSugar: 0
       sodium: 3.5
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "burrata"
         pct: 36
@@ -155,27 +155,27 @@ nutrition:
   micronutrients:
     copper: 70
     vitB12: 59
-    vitC: 54
-    vitK: 52
+    vitK: 55
+    vitC: 43
     manganese: 37
-    potassium: 36
-    riboflavin: 35
-    vitE: 34
-    niacin: 32
+    potassium: 35
+    vitE: 32
+    riboflavin: 32
     phosphorus: 32
-    vitA: 30
+    niacin: 31
     calcium: 30
     zinc: 28
     magnesium: 25
+    vitA: 24
     pantothenicAcid: 24
-    vitB6: 23
-    thiamin: 22
+    vitB6: 24
     iron: 22
     selenium: 22
-    folate: 12
-    choline: 12
+    thiamin: 20
+    folate: 13
+    choline: 11
   processing:
-    minimallyProcessedPct: 64
+    minimallyProcessedPct: 63.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

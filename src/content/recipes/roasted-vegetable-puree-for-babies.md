@@ -30,7 +30,7 @@ ingredients:
     unit: small
     item: sweet potato
     grams: 150
-    fdcId: 169306
+    fdcId: 168482
     matchConfidence: high
     cooking: baked
   - raw: 80 g cherry tomatoes
@@ -83,73 +83,74 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1360
-    protein_g: 4.8
-    fat_g: 14.5
-    satFat_g: 2.3
-    carbs_g: 46.3
-    fiber_g: 5.8
-    sugar_g: 6.6
-    sodium_mg: 333
-    availableCarb_g: 40.5
+    energyKcal: 310
+    energyKj: 1297
+    protein_g: 4.6
+    fat_g: 14.3
+    satFat_g: 2.2
+    carbs_g: 43.1
+    fiber_g: 7.7
+    sugar_g: 12.9
+    sodium_mg: 407
+    availableCarb_g: 35.4
   glycemic:
-    gi: 43
-    gl: 17
+    gi: 42
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 84
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.64
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 8
     band: high
-    nrf: 75.2
-    nr: 83.2
-    lim: 8.1
+    nrf: 85.4
+    nr: 94.8
+    lim: 9.4
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0.1
-      sodium: 4.5
-    coverage: 0.64
+      sodium: 5.7
+    coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 44
+        pct: 42
       - name: "cooking oil"
-        pct: 37
+        pct: 39
       - name: "carrot"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 136
-    vitK: 58
-    manganese: 56
-    copper: 42
-    vitC: 37
-    vitB6: 26
-    potassium: 22
-    pantothenicAcid: 21
-    thiamin: 17
-    vitE: 15
-    folate: 15
-    magnesium: 13
-    riboflavin: 12
+    vitA: 165
+    vitK: 60
+    copper: 37
+    pantothenicAcid: 29
+    vitB6: 29
+    manganese: 29
+    vitC: 23
+    potassium: 21
+    vitE: 18
+    thiamin: 18
+    magnesium: 14
+    riboflavin: 13
     niacin: 12
+    folate: 11
+    iron: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

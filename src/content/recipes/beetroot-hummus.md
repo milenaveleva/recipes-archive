@@ -115,7 +115,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral

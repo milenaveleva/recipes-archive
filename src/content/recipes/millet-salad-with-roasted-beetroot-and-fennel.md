@@ -60,7 +60,7 @@ ingredients:
     quantity: 1
     item: avocado
     grams: 150
-    fdcId: 171707
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
   - raw: 87 g chickpeas, dry
@@ -91,18 +91,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2063
-    protein_g: 15.8
-    fat_g: 9.9
+    energyKcal: 508
+    energyKj: 2126
+    protein_g: 15.7
+    fat_g: 11.6
     satFat_g: 1.7
-    carbs_g: 87.4
-    fiber_g: 15.7
-    sugar_g: 7.9
-    sodium_mg: 1038
-    availableCarb_g: 71.7
+    carbs_g: 87.7
+    fiber_g: 16.1
+    sugar_g: 11.6
+    sodium_mg: 1040
+    availableCarb_g: 71.5
   glycemic:
-    gi: 68
+    gi: 69
     gl: 49
     giBand: medium
     glBand: high
@@ -114,7 +114,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.44
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
@@ -122,39 +122,39 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 44.9
-    lim: 10.9
+    nrf: 33
+    nr: 43.6
+    lim: 10.6
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 9.2
-    coverage: 0.92
+      sodium: 8.9
+    coverage: 1
     energySources:
       - name: "millet"
-        pct: 61
+        pct: 60
       - name: "chickpeas"
-        pct: 17
+        pct: 16
       - name: "avocado"
-        pct: 9
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 107
-    copper: 97
-    folate: 43
-    vitC: 41
-    thiamin: 32
-    magnesium: 32
-    niacin: 30
-    vitK: 29
-    vitB6: 28
-    pantothenicAcid: 27
-    phosphorus: 26
-    riboflavin: 24
+    manganese: 108
+    copper: 92
+    folate: 47
+    vitC: 38
+    vitK: 36
+    thiamin: 34
+    niacin: 33
+    magnesium: 33
+    vitB6: 32
+    pantothenicAcid: 30
+    phosphorus: 27
+    riboflavin: 26
     iron: 23
-    zinc: 21
-    potassium: 17
+    zinc: 22
+    potassium: 18
     vitE: 11
   processing:
     minimallyProcessedPct: 100

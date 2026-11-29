@@ -113,7 +113,7 @@ nutrition:
     carbs_g: 67.1
     fiber_g: 9.3
     sugar_g: 5.6
-    sodium_mg: 1111
+    sodium_mg: 1117
     availableCarb_g: 57.7
   glycemic:
     gi: 46
@@ -128,23 +128,23 @@ nutrition:
     points: 5
     category: general
     version: "2023"
-    coverage: 0.71
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
-    band: poor
-    nrf: 17.5
-    nr: 37.4
-    lim: 20
+    score: 3
+    band: low
+    nrf: 21.3
+    nr: 38.3
+    lim: 17
     penalties:
       satFat: 9.8
       freeSugar: 0
-      sodium: 10.2
-    coverage: 0.22
+      sodium: 7.3
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 42
@@ -167,12 +167,12 @@ nutrition:
     riboflavin: 27
     vitC: 26
     thiamin: 24
+    vitA: 22
     vitE: 20
     vitB6: 20
     vitK: 19
     pantothenicAcid: 17
     iron: 17
-    vitA: 16
     folate: 16
   processing:
     minimallyProcessedPct: 64.3

@@ -143,7 +143,7 @@ nutrition:
       satFat: 3.4
       freeSugar: 0.1
       sodium: 5.9
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 27

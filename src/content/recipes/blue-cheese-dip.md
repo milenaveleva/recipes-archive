@@ -104,14 +104,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.1
-    nr: 36.3
+    nrf: 1.3
+    nr: 37.4
     lim: 36.1
     penalties:
       satFat: 22
       freeSugar: 0.2
       sodium: 14
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "blue cheese"
         pct: 73

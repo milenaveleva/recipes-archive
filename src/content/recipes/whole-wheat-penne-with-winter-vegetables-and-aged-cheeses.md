@@ -166,23 +166,23 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 4
     band: low
-    nrf: 31.1
-    nr: 40.8
+    nrf: 31.6
+    nr: 41.3
     lim: 9.8
     penalties:
       satFat: 5
       freeSugar: 0
       sodium: 4.7
-    coverage: 0.47
+    coverage: 1
     energySources:
       - name: "whole-wheat penne (or rigatoni or garganelli)"
         pct: 39
@@ -210,7 +210,7 @@ nutrition:
     riboflavin: 22
     pantothenicAcid: 22
     calcium: 20
-    vitA: 13
+    vitA: 17
     potassium: 11
   processing:
     minimallyProcessedPct: 82

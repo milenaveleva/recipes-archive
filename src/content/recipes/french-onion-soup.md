@@ -49,10 +49,10 @@ ingredients:
     unit: tbsp
     item: coconut aminos
     note: optional
-    grams: 27
+    grams: 36
     milliliters: 29.5736
-    fdcId: 172473
-    matchConfidence: medium
+    fdcId: 9000122
+    matchConfidence: high
     cooking: boiled
     proxyOk: true
   - raw: 1 liter vegetable broth
@@ -195,30 +195,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1132
-    protein_g: 8
+    energyKcal: 284
+    energyKj: 1189
+    protein_g: 7.4
     fat_g: 10.6
     satFat_g: 1.6
-    carbs_g: 38.6
-    fiber_g: 4.4
-    sugar_g: 10
-    sodium_mg: 1473
-    availableCarb_g: 34.2
+    carbs_g: 42.2
+    fiber_g: 4.3
+    sugar_g: 13
+    sodium_mg: 1510
+    availableCarb_g: 37.8
   glycemic:
-    gi: 41
-    gl: 14
+    gi: 43
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 14
+    measuredGiPct: 12
   nutriScore:
     grade: C
     points: 4
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -227,37 +227,38 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.8
-    nr: 34.6
-    lim: 28.8
+    nrf: 4.7
+    nr: 33.7
+    lim: 29
     penalties:
-      satFat: 2.9
-      freeSugar: 2.2
-      sodium: 23.7
-    coverage: 0.92
+      satFat: 2.8
+      freeSugar: 3.1
+      sodium: 23.1
+    coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 36
+        pct: 34
       - name: "slices whole-grain gluten-free bread"
-        pct: 32
+        pct: 30
       - name: "white onions"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 55
-    manganese: 33
+    manganese: 30
     magnesium: 19
     thiamin: 18
-    vitB6: 18
-    riboflavin: 16
-    phosphorus: 15
+    vitB6: 17
+    riboflavin: 14
+    phosphorus: 14
     zinc: 14
-    iron: 12
+    selenium: 14
     vitC: 11
+    iron: 11
   processing:
-    minimallyProcessedPct: 62.3
-    ultraProcessedPct: 32
+    minimallyProcessedPct: 59.3
+    ultraProcessedPct: 30.4
     band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-26"

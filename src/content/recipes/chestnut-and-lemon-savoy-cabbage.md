@@ -72,12 +72,12 @@ nutrition:
     satFat_g: 2
     carbs_g: 22.5
     fiber_g: 6.2
-    sugar_g: 3.2
+    sugar_g: 6
     sodium_mg: 437
     availableCarb_g: 16.3
   glycemic:
-    gi: 20
-    gl: 3
+    gi: 27
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
@@ -88,7 +88,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.74
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -97,12 +97,12 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.3
+    nrf: 55.4
     nr: 68.8
-    lim: 13.5
+    lim: 13.4
     penalties:
       satFat: 4.5
-      freeSugar: 0.4
+      freeSugar: 0.3
       sodium: 8.6
     coverage: 1
     energySources:

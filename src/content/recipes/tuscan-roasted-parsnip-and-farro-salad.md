@@ -119,10 +119,10 @@ nutrition:
     energyKj: 2714
     protein_g: 19.9
     fat_g: 28.7
-    satFat_g: 5.9
+    satFat_g: 6.3
     carbs_g: 85.2
     fiber_g: 12.8
-    sugar_g: 8
+    sugar_g: 13.5
     sodium_mg: 898
     availableCarb_g: 72.4
   glycemic:
@@ -138,23 +138,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.42
+    coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.2
-    nr: 38.9
-    lim: 16.7
+    nrf: 28.9
+    nr: 39.7
+    lim: 10.9
     penalties:
-      satFat: 10.7
+      satFat: 4.8
       freeSugar: 0
       sodium: 6
-    coverage: 0.4
+    coverage: 1
     energySources:
       - name: "farro"
         pct: 42
@@ -167,22 +167,22 @@ nutrition:
   micronutrients:
     manganese: 167
     copper: 75
-    vitK: 50
+    vitK: 52
     zinc: 47
     phosphorus: 46
     magnesium: 42
+    vitE: 38
     niacin: 37
     thiamin: 33
-    vitE: 32
+    pantothenicAcid: 31
     vitB6: 29
+    folate: 28
+    selenium: 27
     calcium: 24
     iron: 24
-    folate: 22
     vitC: 21
+    riboflavin: 20
     potassium: 20
-    pantothenicAcid: 18
-    riboflavin: 13
-    selenium: 10
   processing:
     minimallyProcessedPct: 88.1
     ultraProcessedPct: 0

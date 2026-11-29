@@ -151,23 +151,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 35.4
+    nrf: 30.4
+    nr: 35.8
     lim: 5.4
     penalties:
       satFat: 3.9
       freeSugar: 0
       sodium: 1.5
-    coverage: 0.36
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 59

@@ -151,7 +151,7 @@ nutrition:
       satFat: 4.6
       freeSugar: 0.2
       sodium: 7.5
-    coverage: 0.47
+    coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
         pct: 51

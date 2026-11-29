@@ -281,7 +281,7 @@ nutrition:
     satFat_g: 4.5
     carbs_g: 58.3
     fiber_g: 17.5
-    sugar_g: 9.7
+    sugar_g: 11
     sodium_mg: 2986
     availableCarb_g: 40.7
   glycemic:
@@ -306,14 +306,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 73.1
+    nrf: 46.4
+    nr: 73.3
     lim: 26.9
     penalties:
       satFat: 4
       freeSugar: 0
       sodium: 22.9
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "bean-based meat substitute"
         pct: 25
@@ -329,7 +329,7 @@ nutrition:
     selenium: 81
     calcium: 66
     vitK: 61
-    vitC: 59
+    vitC: 60
     vitB6: 57
     iron: 56
     thiamin: 44

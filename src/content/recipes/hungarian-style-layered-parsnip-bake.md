@@ -182,14 +182,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    nr: 56.8
+    nrf: 40.6
+    nr: 57.8
     lim: 17.2
     penalties:
       satFat: 9.7
       freeSugar: 0
       sodium: 7.5
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "grated Trappist cheese"
         pct: 29
@@ -202,13 +202,13 @@ nutrition:
   micronutrients:
     vitK: 100
     manganese: 72
+    vitC: 65
     copper: 60
-    vitC: 58
     phosphorus: 49
     vitE: 44
+    selenium: 44
     pantothenicAcid: 42
     folate: 42
-    selenium: 42
     vitB6: 41
     riboflavin: 40
     calcium: 39

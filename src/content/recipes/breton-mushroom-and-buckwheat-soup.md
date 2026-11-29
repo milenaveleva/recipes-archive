@@ -141,7 +141,7 @@ nutrition:
     satFat_g: 2.1
     carbs_g: 40.5
     fiber_g: 6.8
-    sugar_g: 5.5
+    sugar_g: 5.8
     sodium_mg: 1507
     availableCarb_g: 33.3
   glycemic:
@@ -157,23 +157,23 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 2
     band: poor
-    nrf: 18.1
-    nr: 43.6
-    lim: 25.5
+    nrf: 18.3
+    nr: 43.7
+    lim: 25.4
     penalties:
       satFat: 3.4
       freeSugar: 0.2
       sodium: 21.8
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "buckwheat groats"
         pct: 43

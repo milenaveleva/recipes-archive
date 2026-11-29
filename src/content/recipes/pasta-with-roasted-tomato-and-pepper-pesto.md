@@ -147,14 +147,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.3
-    nr: 61.3
+    nrf: 59.4
+    nr: 61.4
     lim: 2
     penalties:
       satFat: 1.5
       freeSugar: 0
       sodium: 0.5
-    coverage: 0.46
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 64

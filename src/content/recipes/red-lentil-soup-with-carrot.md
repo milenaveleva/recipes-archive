@@ -149,7 +149,7 @@ nutrition:
       satFat: 1.9
       freeSugar: 0
       sodium: 6.2
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "red lentils"
         pct: 39

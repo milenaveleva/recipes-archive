@@ -86,12 +86,11 @@ ingredients:
     quantity: 1
     unit: tsp
     item: garam masala
-    grams: 2
+    grams: 2.8
     milliliters: 4.92892
-    fdcId: 170924
+    fdcId: 9000110
     matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 1 tsp ground turmeric
     group: Main ingredients
     quantity: 1
@@ -161,16 +160,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2654
-    protein_g: 19.5
+    energyKcal: 635
+    energyKj: 2657
+    protein_g: 19.4
     fat_g: 17.6
     satFat_g: 6.5
-    carbs_g: 105.6
+    carbs_g: 105.8
     fiber_g: 14
-    sugar_g: 12.3
+    sugar_g: 12.9
     sodium_mg: 822
-    availableCarb_g: 91.6
+    availableCarb_g: 91.9
   glycemic:
     gi: 55
     gl: 51
@@ -184,7 +183,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -200,7 +199,7 @@ nutrition:
       satFat: 5.1
       freeSugar: 0.1
       sodium: 5.6
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 46
@@ -211,7 +210,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 203
+    manganese: 206
     vitK: 157
     vitC: 95
     copper: 82
@@ -220,7 +219,7 @@ nutrition:
     niacin: 49
     folate: 42
     magnesium: 42
-    iron: 37
+    iron: 38
     phosphorus: 36
     zinc: 32
     pantothenicAcid: 31
@@ -228,7 +227,7 @@ nutrition:
     vitE: 28
     potassium: 25
     riboflavin: 22
-    choline: 17
+    choline: 16
     calcium: 10
   processing:
     minimallyProcessedPct: 87.2

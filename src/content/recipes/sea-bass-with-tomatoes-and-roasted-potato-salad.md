@@ -159,8 +159,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
@@ -173,7 +173,7 @@ nutrition:
       satFat: 4.2
       freeSugar: 0.1
       sodium: 7.3
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "sea bass fillets"
         pct: 28

@@ -152,7 +152,7 @@ nutrition:
       satFat: 11.1
       freeSugar: 0
       sodium: 3.6
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "pecans"
         pct: 22

@@ -185,7 +185,7 @@ nutrition:
       satFat: 3.3
       freeSugar: 0.2
       sodium: 10.6
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "brown arborio rice"
         pct: 52

@@ -124,7 +124,7 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -1.5
     band: anti-inflammatory
@@ -133,14 +133,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.8
-    nr: 87.1
+    nrf: 86
+    nr: 90.2
     lim: 4.3
     penalties:
       satFat: 2.7
       freeSugar: 0.4
       sodium: 1.2
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "slivered almonds"
         pct: 25
@@ -161,6 +161,7 @@ nutrition:
     potassium: 50
     iron: 46
     riboflavin: 41
+    vitA: 36
     phosphorus: 32
     pantothenicAcid: 31
     thiamin: 30
@@ -168,7 +169,6 @@ nutrition:
     zinc: 29
     vitB6: 25
     niacin: 20
-    vitA: 16
     choline: 16
     selenium: 16
   processing:

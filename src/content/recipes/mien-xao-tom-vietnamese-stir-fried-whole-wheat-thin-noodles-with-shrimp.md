@@ -167,21 +167,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 36.2
-    nr: 52
+    nrf: 37.9
+    nr: 53.7
     lim: 15.7
     penalties:
       satFat: 1.8
       freeSugar: 0
       sodium: 13.9
-    coverage: 0.35
+    coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
         pct: 45
@@ -196,11 +196,11 @@ nutrition:
     selenium: 145
     manganese: 132
     vitK: 71
+    vitE: 55
     phosphorus: 55
     niacin: 52
     zinc: 47
     magnesium: 45
-    vitE: 44
     riboflavin: 44
     pantothenicAcid: 38
     vitA: 29

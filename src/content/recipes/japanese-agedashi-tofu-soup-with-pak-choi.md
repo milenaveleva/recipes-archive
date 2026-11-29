@@ -118,7 +118,7 @@ nutrition:
     satFat_g: 6.1
     carbs_g: 39.7
     fiber_g: 7.1
-    sugar_g: 4.3
+    sugar_g: 6.8
     sodium_mg: 2258
     availableCarb_g: 32.6
   glycemic:
@@ -150,7 +150,7 @@ nutrition:
       satFat: 4.3
       freeSugar: 0.1
       sodium: 13.7
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "tofu"
         pct: 40

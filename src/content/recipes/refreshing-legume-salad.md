@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: tomatoes
     grams: 250
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: raw
   - raw: 80 g spring onions
@@ -138,24 +138,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1555
+    energyKcal: 368
+    energyKj: 1539
     protein_g: 15.5
-    fat_g: 15.4
+    fat_g: 15.2
     satFat_g: 2.1
-    carbs_g: 45.7
-    fiber_g: 10.3
-    sugar_g: 6.2
-    sodium_mg: 210
-    availableCarb_g: 35.4
+    carbs_g: 45
+    fiber_g: 9.9
+    sugar_g: 5.3
+    sodium_mg: 209
+    availableCarb_g: 35.1
   glycemic:
-    gi: 35
+    gi: 34
     gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -8
@@ -170,14 +170,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.4
-    nr: 51.9
+    nrf: 43.6
+    nr: 49
     lim: 5.5
     penalties:
-      satFat: 2.9
+      satFat: 2.8
       freeSugar: 0.1
       sodium: 2.5
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 32
@@ -188,22 +188,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    folate: 78
+    folate: 79
     manganese: 67
     copper: 61
-    vitK: 43
-    thiamin: 36
+    vitK: 45
+    thiamin: 34
     iron: 29
-    vitC: 24
-    magnesium: 21
-    vitB6: 20
+    vitB6: 21
+    magnesium: 20
     potassium: 20
     zinc: 20
-    vitE: 18
+    vitC: 18
     pantothenicAcid: 18
     phosphorus: 18
-    riboflavin: 13
-    choline: 11
+    vitE: 17
+    riboflavin: 12
+    choline: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

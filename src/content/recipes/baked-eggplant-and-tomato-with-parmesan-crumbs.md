@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: tomatoes
     grams: 300
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: baked
   - raw: 10 g fresh basil
@@ -102,27 +102,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1276
+    energyKcal: 296
+    energyKj: 1239
     protein_g: 14.8
-    fat_g: 21.1
-    satFat_g: 8.4
-    carbs_g: 16.1
-    fiber_g: 5.7
-    sugar_g: 8.8
-    sodium_mg: 414
-    availableCarb_g: 10.5
+    fat_g: 20.7
+    satFat_g: 8.3
+    carbs_g: 14.5
+    fiber_g: 4.8
+    sugar_g: 6.6
+    sodium_mg: 413
+    availableCarb_g: 9.8
   glycemic:
-    gi: 28
-    gl: 3
+    gi: 23
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 30
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -131,46 +131,45 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 38.2
-    nr: 58.1
-    lim: 19.9
+    score: 4
+    band: low
+    nrf: 29.7
+    nr: 50.1
+    lim: 20.3
     penalties:
-      satFat: 13.7
+      satFat: 14
       freeSugar: 0.2
-      sodium: 5.9
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
-        pct: 41
+        pct: 42
       - name: "olive oil"
-        pct: 26
-      - name: "tomatoes"
+        pct: 27
+      - name: "grated parmesan cheese"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 31
+    vitK: 27
     calcium: 25
     manganese: 25
-    vitK: 24
     vitB12: 24
-    vitA: 23
     selenium: 23
     copper: 23
-    phosphorus: 22
-    riboflavin: 20
-    vitE: 18
+    phosphorus: 21
     zinc: 18
-    thiamin: 12
-    niacin: 12
-    potassium: 12
+    vitC: 17
+    riboflavin: 17
+    vitA: 16
+    vitE: 15
+    vitB6: 11
     magnesium: 11
-    vitB6: 10
+    potassium: 11
+    niacin: 10
   processing:
-    minimallyProcessedPct: 43.4
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 41.7
+    ultraProcessedPct: 6.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

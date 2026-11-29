@@ -128,7 +128,7 @@ ingredients:
     unit: g
     item: agar-agar
     grams: 6
-    fdcId: 169280
+    fdcId: 170090
     matchConfidence: high
     cooking: boiled
   - raw: desiccated coconut, for topping
@@ -141,48 +141,48 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1078
+    energyKcal: 260
+    energyKj: 1086
     protein_g: 7.1
     fat_g: 15.5
     satFat_g: 3
-    carbs_g: 30.5
+    carbs_g: 31.1
     fiber_g: 9.7
-    sugar_g: 16.7
-    sodium_mg: 34
-    availableCarb_g: 20.9
+    sugar_g: 17
+    sodium_mg: 35
+    availableCarb_g: 21.4
   glycemic:
-    gi: 42
+    gi: 44
     gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.2
-    nr: 49.5
-    lim: 10.4
+    nrf: 41.2
+    nr: 50.3
+    lim: 9.1
     penalties:
-      satFat: 7
-      freeSugar: 2.8
+      satFat: 5.8
+      freeSugar: 2.7
       sodium: 0.6
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 32
+        pct: 31
       - name: "dates"
         pct: 23
       - name: "almonds"
@@ -191,18 +191,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 82
-    manganese: 62
-    magnesium: 26
+    manganese: 63
+    magnesium: 27
     phosphorus: 16
     vitE: 15
-    iron: 14
-    zinc: 14
+    iron: 15
+    zinc: 15
     riboflavin: 11
     potassium: 11
     vitB6: 10
   processing:
     minimallyProcessedPct: 93.5
-    ultraProcessedPct: 3.7
+    ultraProcessedPct: 3.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

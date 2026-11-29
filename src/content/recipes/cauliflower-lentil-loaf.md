@@ -162,16 +162,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 8
-    band: high
-    nrf: 79.2
-    nr: 86.8
+    score: 9
+    band: excellent
+    nrf: 87.7
+    nr: 95.3
     lim: 7.6
     penalties:
       satFat: 0.8
       freeSugar: 0.9
       sodium: 5.9
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "lentils"
         pct: 38
@@ -183,23 +183,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     thiamin: 351
+    vitC: 174
     copper: 158
-    vitC: 155
     pantothenicAcid: 147
     folate: 137
     riboflavin: 118
     manganese: 103
     niacin: 101
     vitB6: 88
+    potassium: 78
     phosphorus: 72
     zinc: 63
-    potassium: 60
     iron: 55
+    magnesium: 49
     choline: 45
     selenium: 45
     vitK: 43
-    magnesium: 40
     calcium: 17
+    vitA: 16
     vitE: 10
   processing:
     minimallyProcessedPct: 91.1

@@ -135,23 +135,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 7
     band: high
-    nrf: 61.1
-    nr: 74.1
+    nrf: 63.1
+    nr: 76.1
     lim: 13
     penalties:
       satFat: 4.9
       freeSugar: 0
       sodium: 8.1
-    coverage: 0.65
+    coverage: 1
     energySources:
       - name: "gnocchi"
         pct: 48
@@ -162,9 +162,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 118
+    vitA: 119
     manganese: 104
-    vitC: 45
+    vitC: 53
     copper: 42
     vitE: 37
     vitB6: 34

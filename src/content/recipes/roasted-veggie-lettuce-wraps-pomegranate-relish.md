@@ -163,7 +163,7 @@ nutrition:
     energyKj: 3441
     protein_g: 26.9
     fat_g: 32.4
-    satFat_g: 5.4
+    satFat_g: 5.5
     carbs_g: 126.9
     fiber_g: 31.7
     sugar_g: 42.5
@@ -182,7 +182,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
     score: -1.6
     band: anti-inflammatory
@@ -191,14 +191,14 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 93.8
-    nr: 99.7
-    lim: 5.9
+    nrf: 95.3
+    nr: 100.6
+    lim: 5.3
     penalties:
-      satFat: 3.9
+      satFat: 3.3
       freeSugar: 0.3
       sodium: 1.7
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "white sweet potato"
         pct: 27
@@ -220,9 +220,9 @@ nutrition:
     iron: 78
     vitB6: 76
     phosphorus: 67
-    vitA: 64
+    vitA: 65
+    vitE: 53
     zinc: 48
-    vitE: 46
     riboflavin: 45
     niacin: 40
     choline: 40

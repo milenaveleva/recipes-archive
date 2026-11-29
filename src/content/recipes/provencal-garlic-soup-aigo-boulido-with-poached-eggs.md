@@ -97,7 +97,7 @@ nutrition:
     satFat_g: 3.5
     carbs_g: 20.1
     fiber_g: 1.9
-    sugar_g: 0.3
+    sugar_g: 0.4
     sodium_mg: 771
     availableCarb_g: 18.2
   glycemic:
@@ -113,17 +113,17 @@ nutrition:
     points: 15
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 2
     band: poor
-    nrf: 11.4
-    nr: 29.2
+    nrf: 11.5
+    nr: 29.3
     lim: 17.8
     penalties:
       satFat: 6.1
@@ -143,9 +143,9 @@ nutrition:
     selenium: 48
     choline: 25
     riboflavin: 23
+    vitE: 18
     thiamin: 18
     vitB12: 18
-    vitE: 17
     folate: 15
     pantothenicAcid: 13
     vitB6: 13

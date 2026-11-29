@@ -139,7 +139,7 @@ nutrition:
     satFat_g: 7.1
     carbs_g: 69.2
     fiber_g: 5.7
-    sugar_g: 2.5
+    sugar_g: 3.7
     sodium_mg: 399
     availableCarb_g: 63.5
   glycemic:
@@ -155,7 +155,7 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -164,14 +164,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 37.9
+    nrf: 28.1
+    nr: 38.4
     lim: 10.3
     penalties:
       satFat: 6.9
       freeSugar: 0
       sodium: 3.4
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "brown basmati or jasmine rice"
         pct: 57
@@ -193,13 +193,13 @@ nutrition:
     vitB6: 31
     calcium: 30
     zinc: 28
-    iron: 22
+    iron: 23
     pantothenicAcid: 17
     folate: 17
+    vitE: 14
     riboflavin: 14
     vitA: 13
     potassium: 13
-    vitE: 12
   processing:
     minimallyProcessedPct: 66.2
     ultraProcessedPct: 1

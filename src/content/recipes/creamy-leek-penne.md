@@ -137,7 +137,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -146,14 +146,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.6
-    nr: 36.1
+    nrf: 25.1
+    nr: 36.5
     lim: 11.5
     penalties:
       satFat: 4.8
       freeSugar: 0.1
       sodium: 6.5
-    coverage: 0.31
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 48
@@ -181,7 +181,7 @@ nutrition:
     pantothenicAcid: 18
     riboflavin: 16
     vitC: 15
-    vitA: 10
+    vitA: 12
   processing:
     minimallyProcessedPct: 79.4
     ultraProcessedPct: 9.9

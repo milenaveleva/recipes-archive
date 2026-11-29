@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: finely grated sweet potato
     grams: 60
-    fdcId: 169306
+    fdcId: 168482
     matchConfidence: high
     cooking: baked
   - raw: 35 g sun-dried tomatoes, finely chopped
@@ -159,15 +159,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 92
-    energyKj: 387
-    protein_g: 3.5
-    fat_g: 3.5
-    satFat_g: 0.3
-    carbs_g: 12.9
-    fiber_g: 2.4
-    sugar_g: 1.5
-    sodium_mg: 302
-    availableCarb_g: 10.5
+    energyKj: 385
+    protein_g: 3.4
+    fat_g: 3.4
+    satFat_g: 0.4
+    carbs_g: 12.8
+    fiber_g: 2.5
+    sugar_g: 1.8
+    sodium_mg: 304
+    availableCarb_g: 10.3
   glycemic:
     gi: 56
     gl: 6
@@ -181,36 +181,36 @@ nutrition:
     points: 8
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.1
-    nr: 62.3
-    lim: 16.2
+    score: 7
+    band: high
+    nrf: 47.1
+    nr: 63.5
+    lim: 16.5
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0
-      sodium: 14.2
-    coverage: 0.5
+      sodium: 14.4
+    coverage: 1
     energySources:
       - name: "quinoa"
         pct: 25
       - name: "sunflower seeds"
-        pct: 18
+        pct: 19
       - name: "oat flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 25
+    manganese: 24
     copper: 23
-    vitK: 15
+    vitK: 16
     magnesium: 11
     selenium: 11
     thiamin: 10

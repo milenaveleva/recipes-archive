@@ -128,7 +128,7 @@ nutrition:
       satFat: 9.3
       freeSugar: 0
       sodium: 7.3
-    coverage: 0.44
+    coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 38

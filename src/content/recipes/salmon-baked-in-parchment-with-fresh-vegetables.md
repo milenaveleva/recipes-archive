@@ -81,7 +81,7 @@ ingredients:
     quantity: 1
     item: avocado
     grams: 150
-    fdcId: 171707
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
   - raw: 100 g tomatoes
@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: tomatoes
     grams: 100
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: raw
   - raw: 10 g sprouts
@@ -111,16 +111,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2529
-    protein_g: 36.5
-    fat_g: 37.5
-    satFat_g: 7.4
-    carbs_g: 32.3
-    fiber_g: 10.7
-    sugar_g: 10.8
-    sodium_mg: 1355
-    availableCarb_g: 21.6
+    energyKcal: 630
+    energyKj: 2636
+    protein_g: 36.4
+    fat_g: 40.7
+    satFat_g: 7.5
+    carbs_g: 32
+    fiber_g: 11.1
+    sugar_g: 8.4
+    sodium_mg: 1359
+    availableCarb_g: 20.9
   glycemic:
     gi: 27
     gl: 6
@@ -128,7 +128,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 1
@@ -142,45 +142,45 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.9
-    nr: 68.8
-    lim: 15.9
+    nrf: 48
+    nr: 63.4
+    lim: 15.3
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0
-      sodium: 9.7
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 52
+        pct: 50
       - name: "avocado"
-        pct: 15
+        pct: 19
       - name: "olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 172
-    vitA: 117
-    niacin: 96
-    vitK: 83
-    vitB6: 73
+    vitA: 113
+    niacin: 100
+    vitK: 98
+    vitB6: 81
+    pantothenicAcid: 74
     selenium: 68
-    pantothenicAcid: 67
     vitD: 66
-    copper: 60
-    vitE: 58
-    vitC: 54
-    thiamin: 44
+    vitE: 53
+    copper: 50
+    thiamin: 45
+    vitC: 40
     phosphorus: 40
-    riboflavin: 35
-    potassium: 31
-    folate: 29
-    manganese: 28
-    choline: 27
-    magnesium: 25
-    zinc: 16
-    iron: 13
+    riboflavin: 38
+    folate: 38
+    potassium: 33
+    choline: 29
+    manganese: 29
+    magnesium: 26
+    zinc: 17
+    iron: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

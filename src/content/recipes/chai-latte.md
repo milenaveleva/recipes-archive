@@ -87,7 +87,7 @@ nutrition:
     energyKj: 405
     protein_g: 1.1
     fat_g: 3.4
-    satFat_g: 0
+    satFat_g: 0.4
     carbs_g: 16.4
     fiber_g: 0.4
     sugar_g: 11.6
@@ -106,22 +106,22 @@ nutrition:
     points: 4
     category: beverage
     version: "2023"
-    coverage: 0.68
+    coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -6.2
-    nr: 14.6
-    lim: 20.7
+    nrf: -3.3
+    nr: 19.4
+    lim: 22.8
     penalties:
-      satFat: 0
+      satFat: 2.1
       freeSugar: 18
       sodium: 2.7
-    coverage: 0.68
+    coverage: 1
     energySources:
       - name: "oat milk"
         pct: 62

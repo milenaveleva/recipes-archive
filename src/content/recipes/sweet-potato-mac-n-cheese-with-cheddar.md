@@ -116,22 +116,22 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 49.8
+    nrf: 43.9
+    nr: 50.4
     lim: 6.5
     penalties:
       satFat: 4.5
       freeSugar: 0
       sodium: 2
-    coverage: 0.38
+    coverage: 1
     energySources:
       - name: "whole-wheat elbow macaroni"
         pct: 52
@@ -144,7 +144,7 @@ nutrition:
   micronutrients:
     selenium: 124
     manganese: 121
-    vitA: 91
+    vitA: 95
     copper: 67
     phosphorus: 33
     zinc: 33

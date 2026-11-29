@@ -32,13 +32,21 @@ ingredients:
     matchConfidence: none
     excludeFromNutrition: true
     cooking: fried
-  - raw: 1 kg butternut squash and zucchini
-    quantity: 1
-    unit: kg
-    item: butternut squash and zucchini
-    grams: 1000
-    fdcId: 168565
-    matchConfidence: medium
+  - raw: 500 g butternut squash
+    quantity: 500
+    unit: g
+    item: butternut squash
+    grams: 500
+    fdcId: 169295
+    matchConfidence: high
+    cooking: boiled
+  - raw: 500 g zucchini
+    quantity: 500
+    unit: g
+    item: zucchini
+    grams: 500
+    fdcId: 169291
+    matchConfidence: high
     cooking: boiled
   - raw: 100 g onion
     quantity: 100
@@ -61,7 +69,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 100
-    fdcId: 330137
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: fresh dill, a little
@@ -133,78 +141,79 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 600
-    energyKj: 2512
-    protein_g: 27.6
-    fat_g: 40.6
-    satFat_g: 6.4
-    carbs_g: 34.8
-    fiber_g: 4.2
-    sugar_g: 4.2
-    sodium_mg: 1446
-    availableCarb_g: 30.5
+    energyKcal: 634
+    energyKj: 2654
+    protein_g: 23.3
+    fat_g: 41.3
+    satFat_g: 6.9
+    carbs_g: 45.6
+    fiber_g: 5.2
+    sugar_g: 10.3
+    sodium_mg: 1453
+    availableCarb_g: 40.4
   glycemic:
-    gi: 36
-    gl: 11
+    gi: 45
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 30
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.69
+    coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 30.4
-    nr: 46.4
-    lim: 16
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 47.7
+    lim: 15.5
     penalties:
-      satFat: 5.3
-      freeSugar: 0.2
-      sodium: 10.5
-    coverage: 0.69
+      satFat: 5.4
+      freeSugar: 0.1
+      sodium: 10
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 32
       - name: "catfish fillet"
-        pct: 20
+        pct: 19
       - name: "cornmeal"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 97
-    vitC: 80
-    phosphorus: 39
-    copper: 38
-    vitB6: 35
-    vitE: 32
-    vitK: 32
-    potassium: 32
-    pantothenicAcid: 31
-    niacin: 28
-    magnesium: 27
-    zinc: 27
-    manganese: 27
-    riboflavin: 26
+    vitB12: 98
+    vitA: 73
+    vitC: 48
+    vitE: 45
+    vitK: 37
+    vitB6: 37
+    riboflavin: 29
+    niacin: 29
+    pantothenicAcid: 29
+    phosphorus: 29
+    copper: 28
     selenium: 26
-    thiamin: 18
-    iron: 16
-    folate: 14
-    choline: 13
-    vitA: 11
+    manganese: 26
+    potassium: 25
+    thiamin: 24
+    magnesium: 24
+    folate: 16
+    choline: 16
+    zinc: 14
+    iron: 13
+    calcium: 10
   processing:
-    minimallyProcessedPct: 97.1
+    minimallyProcessedPct: 97.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

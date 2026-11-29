@@ -126,23 +126,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 43.3
+    nrf: 37.7
+    nr: 43.6
     lim: 5.9
     penalties:
       satFat: 2.1
       freeSugar: 0
       sodium: 3.7
-    coverage: 0.5
+    coverage: 1
     energySources:
       - name: "whole-wheat linguine"
         pct: 52

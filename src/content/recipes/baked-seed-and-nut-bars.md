@@ -113,8 +113,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
@@ -126,7 +126,7 @@ nutrition:
       satFat: 4.2
       freeSugar: 8.9
       sodium: 0.2
-    coverage: 0.7
+    coverage: 1
     energySources:
       - name: "unsalted almonds"
         pct: 44

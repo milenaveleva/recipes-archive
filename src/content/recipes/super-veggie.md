@@ -145,7 +145,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
@@ -159,7 +159,7 @@ nutrition:
       satFat: 4.7
       freeSugar: 1
       sodium: 1.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "black lentils"
         pct: 28

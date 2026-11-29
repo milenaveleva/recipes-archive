@@ -155,8 +155,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
@@ -169,7 +169,7 @@ nutrition:
       satFat: 4.4
       freeSugar: 1.1
       sodium: 9.6
-    coverage: 0.67
+    coverage: 1
     energySources:
       - name: "smoked tofu"
         pct: 48
@@ -197,7 +197,7 @@ nutrition:
     vitE: 28
     calcium: 26
     potassium: 25
-    selenium: 17
+    selenium: 21
     thiamin: 15
   processing:
     minimallyProcessedPct: 50.1

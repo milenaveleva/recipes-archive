@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: tomatoes
     grams: 500
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -46,7 +46,7 @@ ingredients:
     quantity: 2
     item: avocados
     grams: 300
-    fdcId: 171707
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -121,24 +121,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1897
-    protein_g: 10.7
-    fat_g: 25.1
-    satFat_g: 3.9
-    carbs_g: 50.7
-    fiber_g: 11.6
-    sugar_g: 12.2
-    sodium_mg: 55
-    availableCarb_g: 39
+    energyKcal: 472
+    energyKj: 1976
+    protein_g: 10.6
+    fat_g: 28
+    satFat_g: 4
+    carbs_g: 49.2
+    fiber_g: 11.3
+    sugar_g: 8.2
+    sodium_mg: 58
+    availableCarb_g: 37.8
   glycemic:
-    gi: 48
-    gl: 19
+    gi: 47
+    gl: 18
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -1
@@ -146,49 +146,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 7
-    band: high
-    nrf: 55.2
-    nr: 60.1
-    lim: 4.9
+    score: 6
+    band: moderate
+    nrf: 44.6
+    nr: 49.4
+    lim: 4.8
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0.1
       sodium: 0.5
-    coverage: 0.66
+    coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 41
-      - name: "olive oil"
-        pct: 26
+        pct: 39
       - name: "avocados"
-        pct: 20
+        pct: 25
+      - name: "olive oil"
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 75
-    vitC: 67
-    vitK: 67
+    vitK: 84
+    copper: 65
     manganese: 60
-    vitE: 43
-    magnesium: 35
-    folate: 31
-    pantothenicAcid: 27
-    vitB6: 27
-    thiamin: 25
-    phosphorus: 25
+    vitC: 42
+    folate: 41
+    vitE: 37
+    vitB6: 36
+    magnesium: 36
+    pantothenicAcid: 34
+    phosphorus: 26
+    thiamin: 24
+    potassium: 24
     riboflavin: 23
-    potassium: 22
-    zinc: 21
-    vitA: 18
-    iron: 18
-    niacin: 15
-    choline: 10
+    zinc: 23
+    iron: 20
+    niacin: 18
+    choline: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

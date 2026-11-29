@@ -155,14 +155,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.9
-    nr: 74.2
+    nrf: 64.6
+    nr: 75
     lim: 10.3
     penalties:
       satFat: 1.2
       freeSugar: 0
       sodium: 9.1
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "pearl barley"
         pct: 63
@@ -173,10 +173,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 112
+    vitC: 115
     vitK: 107
     copper: 93
-    selenium: 67
+    selenium: 68
     manganese: 67
     niacin: 42
     vitB6: 36

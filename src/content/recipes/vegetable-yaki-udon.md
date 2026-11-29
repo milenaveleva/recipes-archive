@@ -130,7 +130,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -146,7 +146,7 @@ nutrition:
       satFat: 4.8
       freeSugar: 1.5
       sodium: 3.7
-    coverage: 0.53
+    coverage: 1
     energySources:
       - name: "vegetable oil"
         pct: 53

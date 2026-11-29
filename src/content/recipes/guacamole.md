@@ -43,8 +43,8 @@ ingredients:
     quantity: 0.5
     item: jalapeño pepper
     grams: 7
-    fdcId: 169395
-    matchConfidence: medium
+    fdcId: 168576
+    matchConfidence: high
     cooking: raw
   - raw: 1 shallot
     quantity: 1
@@ -57,7 +57,7 @@ ingredients:
     quantity: 1
     item: tomato
     grams: 120
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -80,24 +80,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 601
+    energyKcal: 141
+    energyKj: 590
     protein_g: 2.1
-    fat_g: 11.8
+    fat_g: 11.6
     satFat_g: 1.6
-    carbs_g: 10.7
-    fiber_g: 6.2
-    sugar_g: 2.6
+    carbs_g: 10.2
+    fiber_g: 5.9
+    sugar_g: 2
     sodium_mg: 48
-    availableCarb_g: 4.5
+    availableCarb_g: 4.3
   glycemic:
-    gi: 39
-    gl: 2
+    gi: 34
+    gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -5
@@ -105,15 +105,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 52.5
-    nr: 59.8
+    nrf: 48.3
+    nr: 55.7
     lim: 7.3
     penalties:
       satFat: 5.7
@@ -122,24 +122,21 @@ nutrition:
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 87
-      - name: "tomato"
-        pct: 6
+        pct: 89
       - name: "shallot"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     pantothenicAcid: 23
-    vitC: 20
     folate: 19
     copper: 18
+    vitC: 17
     vitB6: 17
-    vitK: 14
-    vitE: 12
-    niacin: 11
+    vitK: 16
+    vitE: 11
     potassium: 11
-    riboflavin: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

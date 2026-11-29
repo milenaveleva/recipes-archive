@@ -128,9 +128,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: Thai red curry paste
-    grams: 18.8
+    grams: 32
     milliliters: 29.5736
-    fdcId: 170106
+    fdcId: 84006469
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -179,16 +179,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1068
-    protein_g: 5.8
-    fat_g: 14.8
-    satFat_g: 10.6
-    carbs_g: 29
-    fiber_g: 5.8
-    sugar_g: 8.6
-    sodium_mg: 655
-    availableCarb_g: 22.9
+    energyKcal: 260
+    energyKj: 1088
+    protein_g: 5.9
+    fat_g: 15.2
+    satFat_g: 10.7
+    carbs_g: 29.2
+    fiber_g: 5.9
+    sugar_g: 9.9
+    sodium_mg: 751
+    availableCarb_g: 23
   glycemic:
     gi: 41
     gl: 9
@@ -202,7 +202,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.6
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -211,17 +211,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.6
-    nr: 86.1
-    lim: 34.5
+    nrf: 49.9
+    nr: 84.5
+    lim: 34.6
     penalties:
-      satFat: 20.7
-      freeSugar: 2.6
-      sodium: 11.1
-    coverage: 0.6
+      satFat: 20.5
+      freeSugar: 1.5
+      sodium: 12.6
+    coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 41
+        pct: 40
       - name: "sweet potatoes"
         pct: 14
       - name: "chickpeas"
@@ -230,29 +230,29 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 72
-    vitC: 67
-    manganese: 55
+    vitC: 63
+    manganese: 59
     vitA: 53
     copper: 34
-    vitB6: 20
+    vitB6: 19
     folate: 19
-    iron: 18
-    magnesium: 16
-    vitE: 15
+    iron: 19
+    magnesium: 17
+    vitE: 16
     pantothenicAcid: 13
     potassium: 13
     thiamin: 11
     riboflavin: 11
     phosphorus: 11
-    zinc: 10
   processing:
-    minimallyProcessedPct: 58.4
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 57.3
+    ultraProcessedPct: 2.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

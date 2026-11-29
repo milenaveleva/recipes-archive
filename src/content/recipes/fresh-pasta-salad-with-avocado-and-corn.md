@@ -56,7 +56,7 @@ ingredients:
     quantity: 1
     item: avocado
     grams: 150
-    fdcId: 171707
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1901
-    protein_g: 13.3
-    fat_g: 16.8
+    energyKcal: 469
+    energyKj: 1964
+    protein_g: 13.2
+    fat_g: 18.6
     satFat_g: 2.6
-    carbs_g: 69.9
-    fiber_g: 10.8
-    sugar_g: 6.7
-    sodium_mg: 85
-    availableCarb_g: 59
+    carbs_g: 70.1
+    fiber_g: 11.3
+    sugar_g: 6.1
+    sodium_mg: 87
+    availableCarb_g: 58.9
   glycemic:
     gi: 47
     gl: 28
@@ -137,49 +137,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 4
     band: low
-    nrf: 31.7
-    nr: 35.5
-    lim: 3.8
+    nrf: 30.5
+    nr: 34.2
+    lim: 3.7
     penalties:
       satFat: 2.8
       freeSugar: 0.1
       sodium: 0.8
-    coverage: 0.34
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 62
+        pct: 60
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
       - name: "avocado"
-        pct: 10
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 113
     manganese: 111
-    copper: 58
-    niacin: 32
+    copper: 53
+    niacin: 35
     magnesium: 26
-    zinc: 25
-    thiamin: 22
-    pantothenicAcid: 22
-    phosphorus: 22
-    vitC: 21
-    vitE: 21
-    folate: 19
-    vitK: 16
-    vitB6: 16
-    iron: 14
-    riboflavin: 13
+    zinc: 26
+    pantothenicAcid: 25
+    thiamin: 23
+    folate: 23
+    phosphorus: 23
+    vitK: 22
+    vitE: 20
+    vitB6: 20
+    vitC: 17
+    riboflavin: 16
+    iron: 15
+    potassium: 10
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

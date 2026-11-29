@@ -122,14 +122,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.2
-    nr: 33.4
+    nrf: 27.6
+    nr: 34.8
     lim: 7.2
     penalties:
       satFat: 4.3
       freeSugar: 0.2
       sodium: 2.7
-    coverage: 0.57
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 54
@@ -142,7 +142,7 @@ nutrition:
   micronutrients:
     vitK: 98
     copper: 90
-    vitE: 48
+    vitE: 58
     selenium: 48
     vitC: 40
     phosphorus: 38

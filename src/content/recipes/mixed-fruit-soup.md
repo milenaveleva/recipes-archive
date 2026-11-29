@@ -129,7 +129,7 @@ nutrition:
     satFat_g: 0.8
     carbs_g: 48.5
     fiber_g: 9.2
-    sugar_g: 31.9
+    sugar_g: 35.2
     sodium_mg: 45
     availableCarb_g: 39.3
   glycemic:
@@ -142,25 +142,25 @@ nutrition:
     measuredGiPct: 51
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
-    coverage: 0.58
+    coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 63.7
-    nr: 74.7
-    lim: 11.1
+    nrf: 66.7
+    nr: 76.2
+    lim: 9.4
     penalties:
-      satFat: 2.7
-      freeSugar: 7.6
+      satFat: 1.6
+      freeSugar: 7
       sodium: 0.8
-    coverage: 0.45
+    coverage: 1
     energySources:
       - name: "mixed berries"
         pct: 31

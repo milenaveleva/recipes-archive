@@ -136,14 +136,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 43.4
+    nrf: 33.8
+    nr: 43.5
     lim: 9.7
     penalties:
       satFat: 4.4
       freeSugar: 0
       sodium: 5.3
-    coverage: 0.46
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta (busiate or fusilli)"
         pct: 49

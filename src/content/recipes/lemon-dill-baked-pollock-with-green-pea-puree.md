@@ -49,7 +49,7 @@ ingredients:
     item: plant-based cooking cream
     note: to taste
     grams: 100
-    fdcId: 9000102
+    fdcId: 82011214
     matchConfidence: high
     cooking: raw
     proxyOk: true
@@ -115,16 +115,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1275
-    protein_g: 25.2
-    fat_g: 15.2
-    satFat_g: 2.2
-    carbs_g: 17.2
+    energyKcal: 334
+    energyKj: 1396
+    protein_g: 25.1
+    fat_g: 18.3
+    satFat_g: 2.6
+    carbs_g: 17.4
     fiber_g: 6
-    sugar_g: 6.3
-    sodium_mg: 809
-    availableCarb_g: 11.2
+    sugar_g: 6.5
+    sodium_mg: 806
+    availableCarb_g: 11.4
   glycemic:
     gi: 25
     gl: 3
@@ -132,7 +132,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: 0
@@ -147,49 +147,51 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.7
-    nr: 67.2
-    lim: 15.4
+    nrf: 49.7
+    nr: 64.2
+    lim: 14.6
     penalties:
-      satFat: 3.7
+      satFat: 3.9
       freeSugar: 0.2
-      sodium: 11.5
-    coverage: 0.91
+      sodium: 10.5
+    coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 39
+        pct: 36
       - name: "pollock fillets"
-        pct: 28
+        pct: 25
       - name: "green peas"
-        pct: 27
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 92
     vitC: 57
-    selenium: 49
-    vitK: 45
+    selenium: 48
+    vitK: 46
     phosphorus: 45
     copper: 31
-    thiamin: 28
-    manganese: 27
-    riboflavin: 22
-    vitE: 20
+    vitE: 28
+    thiamin: 27
+    manganese: 26
+    riboflavin: 20
     niacin: 20
-    vitB6: 20
     folate: 20
+    vitB6: 19
     zinc: 17
     magnesium: 16
     iron: 14
     potassium: 13
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 96.8
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 11.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

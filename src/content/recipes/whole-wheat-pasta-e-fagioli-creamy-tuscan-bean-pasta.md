@@ -173,14 +173,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.4
-    nr: 43.1
+    nrf: 29.5
+    nr: 43.2
     lim: 13.7
     penalties:
       satFat: 3.6
       freeSugar: 0.1
       sodium: 10
-    coverage: 0.61
+    coverage: 1
     energySources:
       - name: "whole-wheat short pasta"
         pct: 49

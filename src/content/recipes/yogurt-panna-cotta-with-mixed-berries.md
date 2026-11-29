@@ -80,7 +80,7 @@ nutrition:
     energyKj: 767
     protein_g: 4.5
     fat_g: 4.7
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 33.7
     fiber_g: 2.4
     sugar_g: 28
@@ -96,25 +96,25 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
-    coverage: 0.56
+    coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 15.6
-    nr: 46.2
-    lim: 30.7
+    score: 3
+    band: low
+    nrf: 20.4
+    nr: 47
+    lim: 26.6
     penalties:
-      satFat: 10.2
+      satFat: 6.1
       freeSugar: 19
       sodium: 1.5
-    coverage: 0.56
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 35

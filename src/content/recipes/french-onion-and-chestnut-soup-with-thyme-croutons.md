@@ -33,8 +33,8 @@ ingredients:
     item: chestnuts
     note: cooked, peeled
     grams: 250
-    fdcId: 170190
-    matchConfidence: medium
+    fdcId: 170168
+    matchConfidence: high
     cooking: boiled
   - raw: 750 ml vegetable broth
     group: Soup base
@@ -113,75 +113,73 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1854
-    protein_g: 7.3
-    fat_g: 18.4
-    satFat_g: 2.6
-    carbs_g: 62.7
-    fiber_g: 7.2
-    sugar_g: 15.4
-    sodium_mg: 682
-    availableCarb_g: 55.5
+    energyKcal: 372
+    energyKj: 1556
+    protein_g: 6.6
+    fat_g: 17.9
+    satFat_g: 2.5
+    carbs_g: 47
+    fiber_g: 6.9
+    sugar_g: 12.3
+    sodium_mg: 697
+    availableCarb_g: 40.1
   glycemic:
-    gi: 44
-    gl: 24
+    gi: 49
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 34
   nutriScore:
     grade: C
     points: 3
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.5
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21.8
-    nr: 31.6
-    lim: 9.7
+    nrf: 28.8
+    nr: 40.5
+    lim: 11.6
     penalties:
-      satFat: 2.9
+      satFat: 3.4
       freeSugar: 0.1
-      sodium: 6.7
-    coverage: 0.64
+      sodium: 8.2
+    coverage: 1
     energySources:
       - name: "chestnuts"
-        pct: 35
+        pct: 22
       - name: "whole-wheat baguette"
-        pct: 16
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 56
-    manganese: 42
-    thiamin: 32
-    vitC: 27
-    vitE: 27
-    vitB6: 27
-    folate: 25
-    selenium: 20
-    riboflavin: 17
-    niacin: 15
+    copper: 54
+    manganese: 33
+    vitE: 30
+    vitC: 28
+    thiamin: 27
+    folate: 20
+    selenium: 18
+    vitB6: 17
+    magnesium: 17
+    potassium: 17
     phosphorus: 15
-    potassium: 15
-    magnesium: 14
-    vitK: 13
-    pantothenicAcid: 12
-    zinc: 10
+    riboflavin: 13
+    niacin: 13
+    iron: 11
   processing:
-    minimallyProcessedPct: 68.8
-    ultraProcessedPct: 13
+    minimallyProcessedPct: 62.9
+    ultraProcessedPct: 15.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

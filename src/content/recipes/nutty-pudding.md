@@ -160,10 +160,10 @@ nutrition:
     energyKj: 3587
     protein_g: 54.8
     fat_g: 55.2
-    satFat_g: 9.2
+    satFat_g: 9.4
     carbs_g: 44.8
     fiber_g: 16.7
-    sugar_g: 20.5
+    sugar_g: 20.6
     sodium_mg: 422
     availableCarb_g: 28.1
   glycemic:
@@ -179,7 +179,7 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -187,14 +187,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.1
-    nr: 45.3
-    lim: 11.1
+    nrf: 36.1
+    nr: 46.1
+    lim: 10
     penalties:
-      satFat: 6.5
+      satFat: 5.5
       freeSugar: 2.4
       sodium: 2.1
-    coverage: 0.36
+    coverage: 1
     energySources:
       - name: "macadamia nuts"
         pct: 21
@@ -208,13 +208,13 @@ nutrition:
     manganese: 137
     copper: 89
     iron: 69
+    magnesium: 48
     thiamin: 44
-    magnesium: 43
     selenium: 42
     vitC: 41
     phosphorus: 37
     calcium: 28
-    vitE: 22
+    vitE: 24
     niacin: 22
     zinc: 21
     potassium: 16

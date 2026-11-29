@@ -132,21 +132,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 23
-    nr: 34.2
+    nrf: 25.3
+    nr: 36.6
     lim: 11.3
     penalties:
       satFat: 3.4
       freeSugar: 0
       sodium: 7.8
-    coverage: 0.31
+    coverage: 1
     energySources:
       - name: "potato gnocchi"
         pct: 62
@@ -159,7 +159,7 @@ nutrition:
   micronutrients:
     manganese: 186
     copper: 69
-    vitC: 43
+    vitC: 59
     thiamin: 39
     vitK: 37
     niacin: 37

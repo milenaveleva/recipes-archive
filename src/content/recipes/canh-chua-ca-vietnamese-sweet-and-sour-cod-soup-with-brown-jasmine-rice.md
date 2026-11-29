@@ -37,7 +37,7 @@ ingredients:
     quantity: 2
     item: tomatoes
     grams: 240
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: boiled
   - raw: 100 g mung bean sprouts
@@ -129,24 +129,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2783
+    energyKcal: 654
+    energyKj: 2738
     protein_g: 46.8
-    fat_g: 11.8
-    satFat_g: 1.6
-    carbs_g: 95.3
-    fiber_g: 8.1
-    sugar_g: 29.9
-    sodium_mg: 2273
-    availableCarb_g: 87.2
+    fat_g: 11.3
+    satFat_g: 1.5
+    carbs_g: 93.4
+    fiber_g: 7.1
+    sugar_g: 27.3
+    sodium_mg: 2272
+    availableCarb_g: 86.3
   glycemic:
-    gi: 60
-    gl: 52
+    gi: 59
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 3
@@ -159,19 +159,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 42
-    nr: 60.6
-    lim: 18.5
+    nrf: 37.5
+    nr: 56.3
+    lim: 18.8
     penalties:
       satFat: 1.2
       freeSugar: 2.5
-      sodium: 14.9
+      sodium: 15.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 41
+        pct: 42
       - name: "cod fillet"
         pct: 25
       - name: "sunflower oil"
@@ -179,28 +179,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 143
+    manganese: 142
     selenium: 139
-    vitC: 96
-    vitK: 70
+    vitC: 79
+    vitK: 74
+    vitB6: 70
     vitB12: 70
-    vitB6: 69
-    niacin: 68
+    niacin: 66
     copper: 64
     magnesium: 58
-    thiamin: 56
-    phosphorus: 55
-    vitE: 41
+    phosphorus: 54
+    thiamin: 52
+    vitE: 38
     potassium: 34
-    riboflavin: 33
     choline: 32
     zinc: 30
+    riboflavin: 28
     pantothenicAcid: 26
-    folate: 23
-    vitA: 22
+    folate: 24
     iron: 20
+    vitA: 13
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

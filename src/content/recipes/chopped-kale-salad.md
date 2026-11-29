@@ -89,7 +89,7 @@ ingredients:
     quantity: 1
     item: red chili pepper, finely chopped
     note: optional
-    grams: 45
+    grams: 15
     fdcId: 170106
     matchConfidence: high
     cooking: raw
@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 727
-    protein_g: 7.8
-    fat_g: 2.1
+    energyKcal: 168
+    energyKj: 701
+    protein_g: 7.5
+    fat_g: 2
     satFat_g: 0.3
-    carbs_g: 37.8
-    fiber_g: 9.9
-    sugar_g: 23.5
-    sodium_mg: 108
-    availableCarb_g: 27.8
+    carbs_g: 36.5
+    fiber_g: 9.7
+    sugar_g: 22.7
+    sodium_mg: 106
+    availableCarb_g: 26.8
   glycemic:
     gi: 34
     gl: 9
@@ -120,13 +120,13 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 49
   nutriScore:
     grade: A
     points: -4
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -2
     band: anti-inflammatory
@@ -135,42 +135,42 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 210.8
-    nr: 219
-    lim: 8.2
+    nrf: 206.4
+    nr: 214.8
+    lim: 8.4
     penalties:
       satFat: 0.9
-      freeSugar: 4.6
-      sodium: 2.7
-    coverage: 0.98
+      freeSugar: 4.7
+      sodium: 2.8
+    coverage: 1
     energySources:
       - name: "tomatoes"
-        pct: 19
+        pct: 20
       - name: "Medjool date, pitted and finely chopped"
-        pct: 19
+        pct: 20
       - name: "kale"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 354
-    vitC: 183
-    manganese: 56
-    copper: 49
-    folate: 42
-    riboflavin: 39
-    vitA: 36
-    vitB6: 35
-    potassium: 32
+    vitK: 353
+    vitC: 159
+    manganese: 55
+    copper: 47
+    folate: 41
+    riboflavin: 38
+    vitA: 35
+    vitB6: 31
+    potassium: 31
     thiamin: 30
-    pantothenicAcid: 28
-    magnesium: 24
+    pantothenicAcid: 27
     calcium: 23
-    iron: 23
-    niacin: 22
-    vitE: 17
-    phosphorus: 16
-    zinc: 14
+    magnesium: 23
+    iron: 22
+    niacin: 21
+    vitE: 16
+    phosphorus: 15
+    zinc: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

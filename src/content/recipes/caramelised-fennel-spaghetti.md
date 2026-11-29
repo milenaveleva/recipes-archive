@@ -161,7 +161,7 @@ nutrition:
       satFat: 5
       freeSugar: 0.1
       sodium: 6.4
-    coverage: 0.42
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 47

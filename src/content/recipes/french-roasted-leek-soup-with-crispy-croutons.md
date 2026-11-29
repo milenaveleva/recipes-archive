@@ -156,7 +156,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -165,14 +165,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.8
-    nr: 40.2
+    nrf: 25.3
+    nr: 40.7
     lim: 15.4
     penalties:
       satFat: 3
       freeSugar: 0.1
       sodium: 12.2
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
@@ -196,9 +196,9 @@ nutrition:
     niacin: 25
     magnesium: 24
     riboflavin: 21
+    vitA: 18
     phosphorus: 18
     potassium: 17
-    vitA: 16
     zinc: 13
     pantothenicAcid: 12
     calcium: 11

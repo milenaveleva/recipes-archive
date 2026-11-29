@@ -187,7 +187,7 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -203,7 +203,7 @@ nutrition:
       satFat: 5.1
       freeSugar: 0.4
       sodium: 4.1
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "mung beans"
         pct: 33

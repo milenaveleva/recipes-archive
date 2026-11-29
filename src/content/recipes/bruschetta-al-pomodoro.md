@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: tomatoes
     grams: 400
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: raw
   - raw: 10 g red onion
@@ -102,27 +102,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2054
-    protein_g: 13.8
-    fat_g: 34.5
-    satFat_g: 7
-    carbs_g: 34.1
-    fiber_g: 7.4
-    sugar_g: 12.2
-    sodium_mg: 573
-    availableCarb_g: 26.7
+    energyKcal: 473
+    energyKj: 1978
+    protein_g: 13.9
+    fat_g: 33.7
+    satFat_g: 6.8
+    carbs_g: 30.9
+    fiber_g: 5.6
+    sugar_g: 7.9
+    sodium_mg: 571
+    availableCarb_g: 25.3
   glycemic:
-    gi: 61
-    gl: 16
+    gi: 57
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 73
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -132,48 +132,48 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.3
-    nr: 53.2
-    lim: 12.9
+    score: 4
+    band: low
+    nrf: 29.2
+    nr: 42.5
+    lim: 13.3
     penalties:
-      satFat: 7.1
+      satFat: 7.2
       freeSugar: 0.8
-      sodium: 5.1
-    coverage: 0.98
+      sodium: 5.3
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 49
+        pct: 51
       - name: "slices whole-wheat bread"
-        pct: 26
+        pct: 27
       - name: "parmesan cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 62
-    manganese: 61
-    vitE: 49
-    thiamin: 31
-    vitK: 30
+    manganese: 60
+    vitE: 43
+    vitK: 36
+    vitC: 32
     selenium: 30
-    vitA: 29
     copper: 29
-    niacin: 25
+    thiamin: 24
     calcium: 23
-    riboflavin: 22
+    niacin: 22
     phosphorus: 22
+    vitB6: 19
     magnesium: 17
-    vitB6: 16
     zinc: 16
-    potassium: 15
-    iron: 13
+    vitA: 14
+    riboflavin: 14
+    potassium: 14
+    folate: 13
     pantothenicAcid: 12
-    folate: 11
+    iron: 12
   processing:
-    minimallyProcessedPct: 61.6
-    ultraProcessedPct: 25.7
+    minimallyProcessedPct: 60.2
+    ultraProcessedPct: 26.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

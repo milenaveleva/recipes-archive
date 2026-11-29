@@ -142,7 +142,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -151,14 +151,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.4
+    nrf: 21.5
     nr: 40.7
-    lim: 19.3
+    lim: 19.2
     penalties:
       satFat: 11.2
       freeSugar: 1.5
       sodium: 6.5
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "pistachios"
         pct: 26

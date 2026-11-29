@@ -20,14 +20,15 @@
  *                Frida 6.1, UK CoFID 2021, FSANZ AFCD Release 3 and the Swiss FCDB):
  *                'BORROWED:<SOURCE>:<code>'.
  *
- *   ESTIMATED  — vitamin E only, for a reviewed food with no exact match: the analysed
- *                value of a same-food relative of another variety, firmness or processing
- *                (scripts/nutrient-gap-estimates.json), scaled by fat (tocopherols sit
- *                in the lipid fraction): 'ESTIMATED:fat-scaled:<SOURCE>:<code>'.
+ *   ESTIMATED  — for a recipe food still missing a field after the passes above, the analysed
+ *                value of the closest related food named in a reviewed entry
+ *                (scripts/nutrient-gap-estimates.json: another variety, state or processing, or a
+ *                blend's main ingredient), scaled by fat for lipid-fraction fields and by solids
+ *                otherwise: 'ESTIMATED:<basis>:<SOURCE>:<code>'; or a reviewed trace or absent
+ *                amount: 'ZERO:reviewed' (see estimatePass).
  *
- * Nothing else is estimated from a similar food: a field with no such value stays
- * missing, so the engine can report the gap. Original values are never overwritten. The fills
- * are written to src/data/nutrient-gap-fills.json (fdcId → field → [value,
+ * Nothing is estimated without a reviewed entry: a field with neither stays missing, so the
+ * engine can report the gap. Original values are never overwritten. The fills are written to src/data/nutrient-gap-fills.json (fdcId → field → [value,
  * provenance]); serializeFoods (scripts/usda-brands.mjs) layers them onto each food and
  * stamps `gapFill: { field: provenance }`, so they survive every re-clean
  * (scripts/old/prune-branded.mjs) and a fresh re-ingest (scripts/old/build-usda.mjs).
@@ -165,6 +166,8 @@ export const ZERO_RULES = {
   fa10_0_g: [['fat-free', (f, n) => n.fat_g === 0]],
   fa12_0_g: [['fat-free', (f, n) => n.fat_g === 0]],
   ala_g: [['fat-free', (f, n) => n.fat_g === 0]],
+  // Tocopherols are lipid-soluble and travel with the fat fraction.
+  vitE_mg: [['fat-free', (f, n) => n.fat_g === 0]],
   // EPA and DHA are made by marine microalgae and reach food through the aquatic food
   // chain (or animal conversion); land plants lack the desaturases to form them.
   epa_g: [['fat-free', (f, n) => n.fat_g === 0], ['plant-food', (f) => isPlant(f) && !ALGAL_SOURCE.test(f.description)]],
@@ -234,6 +237,63 @@ function borrowFrom(n, fill, v, tag, exclude = []) {
   for (const k of PANEL) if (!has(n, k) && !fill[k] && has(v, k) && !exclude.includes(k)) fill[k] = [sig(v[k]), `BORROWED:${tag}`];
 }
 
+/** Listed estimate fields the named relative does not report (printed after the run). */
+const estimateMisses = [];
+
+/** Fields that sit in the lipid fraction, scaled by fat; every other field scales by solids. */
+const FAT_SCALED = new Set([...FAT_FRACTIONS, 'vitE_mg', 'ala_g', 'epa_g', 'dha_g', 'fa4_0_g', 'fa6_0_g', 'fa8_0_g', 'fa10_0_g', 'fa12_0_g']);
+
+/**
+ * One reviewed estimate (scripts/nutrient-gap-estimates.json), applied after every analysed,
+ * zero and borrowed fill, to a field still missing:
+ *   { zero: [fields], note }       — a reviewed trace or absent amount: 'ZERO:reviewed'.
+ *   { source, code, fields?, note } — the analysed value of the closest related food (another
+ *     variety, state or processing, or the main ingredient of a blend), for the listed fields
+ *     or, without `fields`, every still-missing field the relative reports. Lipid-fraction
+ *     fields scale by fat (target fat ÷ relative fat), every other field by solids
+ *     ((100 − target water) ÷ (100 − relative water)); with `scale: "none"`, or when either
+ *     basis is unknown, the value is taken as is; with `scale: "fat"` every field scales by fat
+ *     (a nut milk from its nut: the dilution follows the fat). Marked 'ESTIMATED:<basis>:<SOURCE>:<code>'.
+ */
+function estimatePass(f, n, fill, est, lookup, byId) {
+  const val = (k) => (has(n, k) ? n[k] : fill[k]?.[0]);
+  const missing = (k) => !has(n, k) && !fill[k];
+  if (est.zero) {
+    for (const k of est.zero) if (missing(k)) fill[k] = [0, 'ZERO:reviewed'];
+    return;
+  }
+  // A USDA relative may carry fields as fills of an earlier run (usda-foods.json stores `n`
+  // with the fills layered on), so a USDA relative reads its layered record as a fallback.
+  const v = lookup(est.source, est.code);
+  // A USDA relative's stored record has earlier fills layered on; an entry without a reviewed
+  // `fields` list reads only the relative's own values, never its fills.
+  const relFood = est.source.startsWith('USDA') ? byId.get(Number(est.code)) : undefined;
+  const layered = relFood && Object.fromEntries(Object.entries(relFood.n).filter(([k]) => est.fields || !relFood.gapFill?.[k]));
+  if (!v && !layered) throw new Error(`estimate ${f.fdcId}: source ${est.source}:${est.code} not found`);
+  const rel = { ...layered, ...v };
+  const fields = est.fields ?? PANEL.filter((k) => has(rel, k));
+  for (const k of fields) {
+    if (!missing(k)) continue;
+    if (!has(rel, k)) {
+      if (est.fields) estimateMisses.push(`${f.fdcId} ${k} (${est.source}:${est.code})`);
+      continue;
+    }
+    let factor = 1;
+    let basis = 'as-is';
+    if (est.scale === 'fat') {
+      if (rel.fat_g > 0 && val('fat_g') >= 0) { factor = val('fat_g') / rel.fat_g; basis = 'fat-scaled'; }
+    } else if (est.scale !== 'none') {
+      if (FAT_SCALED.has(k)) {
+        if (rel.fat_g > 0 && val('fat_g') >= 0) { factor = val('fat_g') / rel.fat_g; basis = 'fat-scaled'; }
+      } else if (has(rel, 'water_g') && rel.water_g < 100 && Number.isFinite(val('water_g'))) {
+        factor = (100 - val('water_g')) / (100 - rel.water_g);
+        basis = 'solids-scaled';
+      }
+    }
+    fill[k] = [sig(rel[k] * factor), `ESTIMATED:${basis}:${est.source}:${est.code}`];
+  }
+}
+
 // ---------------------------------------------------------------- main
 
 function main() {
@@ -299,17 +359,7 @@ function main() {
       borrowFrom(n, fill, v, `${e.source}:${e.code}`, e.exclude);
     }
     calcPass(n, fill); // a borrowed kJ/kcal can complete the pair
-    const est = estimates[String(f.fdcId)];
-    if (est && !has(n, est.field) && !fill[est.field]) {
-      // A USDA relative may carry the field as a fill of an earlier run (usda-foods.json
-      // stores `n` with the fills layered on); a relative without it stops the run loudly.
-      let v = lookup(est.source, est.code);
-      if (v && !has(v, est.field) && est.source.startsWith('USDA')) v = byId.get(Number(est.code))?.n;
-      if (!v) throw new Error(`estimate ${f.fdcId}: source ${est.source}:${est.code} not found`);
-      const fat = has(n, 'fat_g') ? n.fat_g : fill.fat_g?.[0];
-      if (!has(v, est.field) || !(v.fat_g > 0) || !(fat >= 0)) throw new Error(`estimate ${f.fdcId}: ${est.source}:${est.code} lacks ${est.field} or fat`);
-      fill[est.field] = [sig((v[est.field] * fat) / v.fat_g), `ESTIMATED:fat-scaled:${est.source}:${est.code}`];
-    }
+    for (const est of [].concat(estimates[String(f.fdcId)] ?? [])) estimatePass(f, n, fill, est, lookup, byId);
 
     const isUsed = used.has(f.fdcId);
     const miss = [];
@@ -332,6 +382,8 @@ function main() {
   for (const k of PANEL) {
     log(`  ${k.padEnd(20)} ${String(before[k].all).padStart(5)} → ${String(after[k].all).padStart(5)}        ${String(before[k].used).padStart(4)} → ${String(after[k].used).padStart(4)}`);
   }
+  const stillMissing = estimateMisses.filter((m) => { const [id, k] = m.split(' '); return !fills[id]?.[k]; });
+  if (stillMissing.length) log(`\n! estimate fields the relative lacks (still missing):\n  ${stillMissing.join('\n  ')}`);
   log('\nfilled values by method/source (all foods / recipe-used):');
   for (const [k, c] of Object.entries(bySource).sort()) log(`  ${k.padEnd(40)} ${String(c.all).padStart(6)} / ${c.used}`);
 

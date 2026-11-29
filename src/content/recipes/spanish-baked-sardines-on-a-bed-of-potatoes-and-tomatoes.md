@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: tomatoes
     grams: 300
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: baked
   - raw: 1 onion
@@ -117,24 +117,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1339
-    protein_g: 15.5
-    fat_g: 18
+    energyKcal: 313
+    energyKj: 1311
+    protein_g: 15.6
+    fat_g: 17.7
     satFat_g: 3.2
-    carbs_g: 26.4
-    fiber_g: 4.4
-    sugar_g: 6
+    carbs_g: 25.2
+    fiber_g: 3.7
+    sugar_g: 4.4
     sodium_mg: 423
-    availableCarb_g: 22.1
+    availableCarb_g: 21.5
   glycemic:
-    gi: 59
-    gl: 13
+    gi: 57
+    gl: 12
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: 0
@@ -142,52 +142,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 6
     band: moderate
-    nrf: 46.5
-    nr: 57.5
-    lim: 11
+    nrf: 40.7
+    nr: 51.8
+    lim: 11.1
     penalties:
       satFat: 5
       freeSugar: 0.2
-      sodium: 5.7
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "sardines"
-        pct: 32
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "potatoes"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 190
     selenium: 62
-    vitC: 52
     copper: 49
-    vitK: 45
-    niacin: 40
-    vitB6: 39
+    vitK: 47
+    vitC: 41
+    vitB6: 40
+    niacin: 39
     vitD: 35
     manganese: 24
-    potassium: 23
     phosphorus: 22
-    riboflavin: 19
-    vitE: 17
+    potassium: 22
+    riboflavin: 16
     pantothenicAcid: 16
-    thiamin: 14
-    iron: 14
+    vitE: 15
     magnesium: 14
     zinc: 14
-    vitA: 12
+    iron: 13
+    thiamin: 12
   processing:
-    minimallyProcessedPct: 67.9
+    minimallyProcessedPct: 67.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

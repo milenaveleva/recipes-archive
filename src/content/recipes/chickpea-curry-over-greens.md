@@ -152,42 +152,42 @@ nutrition:
     energyKj: 2964
     protein_g: 20.9
     fat_g: 22.8
-    satFat_g: 2.6
+    satFat_g: 3
     carbs_g: 115.1
-    fiber_g: 16.1
-    sugar_g: 18.2
+    fiber_g: 23.4
+    sugar_g: 24.6
     sodium_mg: 281
-    availableCarb_g: 99
+    availableCarb_g: 91.7
   glycemic:
-    gi: 53
-    gl: 52
+    gi: 54
+    gl: 49
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 32
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.59
+    coverage: 1
   inflammation:
-    score: -2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 8
     band: high
-    nrf: 72.6
-    nr: 77.8
-    lim: 5.2
+    nrf: 77.8
+    nr: 83.3
+    lim: 5.5
     penalties:
-      satFat: 3.1
-      freeSugar: 0.3
+      satFat: 2.1
+      freeSugar: 1.6
       sodium: 1.7
-    coverage: 0.33
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 32
@@ -198,14 +198,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 207
+    vitC: 209
     manganese: 188
     vitK: 150
     copper: 89
     vitA: 70
+    vitE: 51
     folate: 47
-    vitE: 43
-    magnesium: 40
+    magnesium: 41
     potassium: 40
     iron: 37
     vitB6: 31
@@ -213,7 +213,7 @@ nutrition:
     zinc: 27
     pantothenicAcid: 24
     riboflavin: 18
-    calcium: 16
+    calcium: 17
     thiamin: 14
     niacin: 13
   processing:

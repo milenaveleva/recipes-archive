@@ -56,7 +56,7 @@ nutrition:
     energyKj: 884
     protein_g: 3
     fat_g: 6.1
-    satFat_g: 0.1
+    satFat_g: 0.8
     carbs_g: 38.3
     fiber_g: 3.3
     sugar_g: 19.6
@@ -75,7 +75,7 @@ nutrition:
     points: 9
     category: beverage
     version: "2023"
-    coverage: 0.37
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
@@ -83,14 +83,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 27
-    lim: 6.1
+    nrf: 23.6
+    nr: 30.7
+    lim: 7.1
     penalties:
-      satFat: 0.8
+      satFat: 1.9
       freeSugar: 3.5
       sodium: 1.8
-    coverage: 0.37
+    coverage: 1
     energySources:
       - name: "ripe"
         pct: 51
@@ -105,6 +105,7 @@ nutrition:
     vitC: 12
     magnesium: 11
     thiamin: 10
+    pantothenicAcid: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 52.9

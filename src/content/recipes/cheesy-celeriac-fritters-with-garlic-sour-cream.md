@@ -171,14 +171,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.2
-    nr: 49
+    nrf: 28.4
+    nr: 50.2
     lim: 21.9
     penalties:
       satFat: 10.3
       freeSugar: 0.3
       sodium: 11.3
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "Trappista cheese"
         pct: 29
@@ -192,15 +192,15 @@ nutrition:
     vitK: 152
     manganese: 50
     vitE: 45
-    selenium: 43
+    selenium: 44
     phosphorus: 41
     copper: 36
     calcium: 30
     riboflavin: 29
     zinc: 28
+    vitC: 26
     vitB6: 22
     vitB12: 22
-    vitC: 20
     pantothenicAcid: 20
     magnesium: 20
     vitA: 18

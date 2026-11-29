@@ -143,7 +143,7 @@ nutrition:
     satFat_g: 5.8
     carbs_g: 97
     fiber_g: 13.7
-    sugar_g: 12.9
+    sugar_g: 15.3
     sodium_mg: 908
     availableCarb_g: 83.3
   glycemic:
@@ -159,7 +159,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -175,7 +175,7 @@ nutrition:
       satFat: 3.1
       freeSugar: 1.3
       sodium: 4.3
-    coverage: 0.69
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 32

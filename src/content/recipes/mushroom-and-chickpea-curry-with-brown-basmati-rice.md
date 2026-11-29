@@ -167,7 +167,7 @@ nutrition:
     satFat_g: 9.3
     carbs_g: 96.2
     fiber_g: 10.5
-    sugar_g: 9.1
+    sugar_g: 10.1
     sodium_mg: 710
     availableCarb_g: 85.4
   glycemic:
@@ -183,7 +183,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -192,14 +192,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.9
+    nrf: 20
     nr: 32.5
     lim: 12.5
     penalties:
       satFat: 7.5
       freeSugar: 0.1
       sodium: 5
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 47

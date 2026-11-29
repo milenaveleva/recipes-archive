@@ -146,13 +146,13 @@ nutrition:
     score: 5
     band: moderate
     nrf: 36.1
-    nr: 47.7
+    nr: 47.8
     lim: 11.6
     penalties:
       satFat: 4.5
       freeSugar: 0
       sodium: 7.1
-    coverage: 0.43
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 57

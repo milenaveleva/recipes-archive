@@ -87,7 +87,7 @@ nutrition:
     points: 7
     category: beverage
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -95,14 +95,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.7
-    nr: 76.7
-    lim: 13
+    nrf: 64
+    nr: 76.9
+    lim: 12.9
     penalties:
       satFat: 1.2
-      freeSugar: 6.8
+      freeSugar: 6.7
       sodium: 5
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "ripe banana"
         pct: 38

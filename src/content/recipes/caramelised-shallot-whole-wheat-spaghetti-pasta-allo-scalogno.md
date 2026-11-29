@@ -149,7 +149,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
@@ -163,7 +163,7 @@ nutrition:
       satFat: 4.5
       freeSugar: 0.2
       sodium: 5.9
-    coverage: 0.38
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 50

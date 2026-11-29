@@ -25,8 +25,8 @@ ingredients:
     item: tomato
     note: about 150 g
     grams: 123
-    fdcId: 170050
-    matchConfidence: medium
+    fdcId: 170457
+    matchConfidence: high
     cooking: boiled
   - raw: 1 small zucchini (about 150 g)
     group: Main ingredients
@@ -143,14 +143,14 @@ nutrition:
   perServing:
     energyKcal: 263
     energyKj: 1102
-    protein_g: 14
-    fat_g: 10.1
+    protein_g: 13.9
+    fat_g: 10.2
     satFat_g: 4
     carbs_g: 32.1
-    fiber_g: 4.3
+    fiber_g: 4.5
     sugar_g: 5.7
-    sodium_mg: 1147
-    availableCarb_g: 27.8
+    sodium_mg: 1145
+    availableCarb_g: 27.6
   glycemic:
     gi: 40
     gl: 11
@@ -158,7 +158,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 70
   nutriScore:
     grade: B
     points: 2
@@ -166,21 +166,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 4
     band: low
-    nrf: 29.2
-    nr: 56
+    nrf: 28.2
+    nr: 55
     lim: 26.8
     penalties:
       satFat: 7.6
       freeSugar: 0.3
       sodium: 18.9
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 40
@@ -191,13 +191,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 57
-    manganese: 53
+    vitK: 58
     selenium: 52
+    manganese: 52
     copper: 27
     calcium: 23
-    phosphorus: 23
-    vitC: 22
+    phosphorus: 22
+    vitC: 19
     riboflavin: 18
     zinc: 17
     vitA: 16
@@ -205,10 +205,10 @@ nutrition:
     vitB6: 16
     magnesium: 16
     niacin: 15
-    pantothenicAcid: 13
+    pantothenicAcid: 12
     folate: 12
     vitB12: 12
-    iron: 11
+    iron: 10
   processing:
     minimallyProcessedPct: 64.1
     ultraProcessedPct: 0

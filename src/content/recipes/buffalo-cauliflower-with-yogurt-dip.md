@@ -161,7 +161,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -170,11 +170,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
+    nrf: 45
     nr: 60.8
-    lim: 16.1
+    lim: 15.8
     penalties:
-      satFat: 4.5
+      satFat: 4.3
       freeSugar: 2.9
       sodium: 8.6
     coverage: 1

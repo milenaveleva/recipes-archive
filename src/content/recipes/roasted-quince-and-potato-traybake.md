@@ -146,14 +146,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 51.2
+    nrf: 43.5
+    nr: 52.3
     lim: 8.7
     penalties:
       satFat: 2.4
       freeSugar: 0
       sodium: 6.3
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 44
@@ -165,7 +165,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 82
-    vitC: 72
+    vitC: 77
     copper: 57
     vitB6: 51
     potassium: 31

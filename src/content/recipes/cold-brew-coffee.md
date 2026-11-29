@@ -82,22 +82,22 @@ nutrition:
     points: 0
     category: beverage
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 141.4
-    nr: 151.7
-    lim: 10.3
+    nrf: 144.5
+    nr: 157
+    lim: 12.5
     penalties:
-      satFat: 0
+      satFat: 2.2
       freeSugar: 0
       sodium: 10.3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "oat milk"
         pct: 67

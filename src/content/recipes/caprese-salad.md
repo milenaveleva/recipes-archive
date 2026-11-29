@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: tomatoes
     grams: 700
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: raw
   - raw: 6½ tbsp extra virgin olive oil
@@ -69,24 +69,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 625
-    energyKj: 2615
-    protein_g: 29.4
-    fat_g: 51.6
-    satFat_g: 20.7
-    carbs_g: 13.1
-    fiber_g: 3.9
-    sugar_g: 8.4
-    sodium_mg: 1104
-    availableCarb_g: 9.2
+    energyKcal: 609
+    energyKj: 2549
+    protein_g: 29.5
+    fat_g: 50.8
+    satFat_g: 20.6
+    carbs_g: 10.2
+    fiber_g: 2.3
+    sugar_g: 4.6
+    sodium_mg: 1102
+    availableCarb_g: 7.9
   glycemic:
-    gi: 21
-    gl: 2
+    gi: 11
+    gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 0
   nutriScore:
     grade: D
     points: 11
@@ -99,45 +99,43 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 3
-    band: low
-    nrf: 22.4
-    nr: 46.7
-    lim: 24.2
+    score: 2
+    band: poor
+    nrf: 14.5
+    nr: 39.3
+    lim: 24.8
     penalties:
-      satFat: 16.6
+      satFat: 16.9
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "buffalo mozzarella balls"
-        pct: 60
+        pct: 61
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "tomatoes"
-        pct: 8
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 119
-    vitC: 54
     calcium: 51
-    vitA: 48
-    phosphorus: 40
+    vitK: 39
+    phosphorus: 39
     selenium: 39
-    riboflavin: 37
-    zinc: 37
-    vitE: 35
-    vitK: 34
-    thiamin: 15
+    zinc: 36
+    vitA: 34
+    vitE: 30
+    riboflavin: 30
+    vitC: 27
     copper: 15
     manganese: 15
-    magnesium: 12
-    potassium: 12
-    niacin: 10
-    vitB6: 10
+    vitB6: 12
+    magnesium: 11
+    potassium: 11
   processing:
-    minimallyProcessedPct: 40.2
+    minimallyProcessedPct: 38.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

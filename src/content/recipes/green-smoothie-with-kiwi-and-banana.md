@@ -75,7 +75,7 @@ nutrition:
     energyKj: 1210
     protein_g: 5.3
     fat_g: 14.3
-    satFat_g: 0.7
+    satFat_g: 1.5
     carbs_g: 38.8
     fiber_g: 4
     sugar_g: 20
@@ -94,22 +94,22 @@ nutrition:
     points: 8
     category: beverage
     version: "2023"
-    coverage: 0.38
+    coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    nr: 46.9
-    lim: 7.5
+    nrf: 43.5
+    nr: 50.3
+    lim: 6.9
     penalties:
-      satFat: 3.2
+      satFat: 2.6
       freeSugar: 2.4
       sodium: 1.8
-    coverage: 0.38
+    coverage: 1
     energySources:
       - name: "oat milk"
         pct: 43
@@ -125,12 +125,13 @@ nutrition:
     copper: 44
     manganese: 41
     vitB6: 22
+    vitE: 19
     magnesium: 16
     thiamin: 15
     folate: 15
     potassium: 13
     phosphorus: 11
-    vitE: 10
+    pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 57
     ultraProcessedPct: 43

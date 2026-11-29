@@ -134,7 +134,7 @@ nutrition:
       satFat: 1.2
       freeSugar: 0
       sodium: 2.5
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 61

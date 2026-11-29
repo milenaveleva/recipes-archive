@@ -93,7 +93,7 @@ ingredients:
     unit: g
     item: Greek yoghurt
     grams: 35
-    fdcId: 330137
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -116,11 +116,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 494
-    energyKj: 2066
-    protein_g: 7.8
-    fat_g: 41.3
-    satFat_g: 4.4
+    energyKcal: 497
+    energyKj: 2079
+    protein_g: 7.7
+    fat_g: 41.7
+    satFat_g: 5.1
     carbs_g: 28.5
     fiber_g: 8.8
     sugar_g: 12.2
@@ -139,23 +139,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.69
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.3
-    nr: 32.8
-    lim: 7.5
+    nrf: 27.5
+    nr: 33.5
+    lim: 6
     penalties:
-      satFat: 6.5
+      satFat: 5.1
       freeSugar: 0
       sodium: 0.9
-    coverage: 0.69
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 45
@@ -168,23 +168,23 @@ nutrition:
   micronutrients:
     manganese: 87
     copper: 65
-    vitE: 48
+    vitE: 53
     vitK: 47
     vitB6: 24
     thiamin: 22
     magnesium: 18
-    pantothenicAcid: 16
+    pantothenicAcid: 17
     folate: 16
     potassium: 16
     vitC: 13
-    iron: 13
     phosphorus: 13
     niacin: 12
+    iron: 12
     riboflavin: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 87.4
-    ultraProcessedPct: 12.6
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 12.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

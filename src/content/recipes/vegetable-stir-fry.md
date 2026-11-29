@@ -165,13 +165,13 @@ nutrition:
     fat_g: 14.5
     satFat_g: 2.5
     carbs_g: 79.6
-    fiber_g: 19.4
-    sugar_g: 38.4
+    fiber_g: 21.3
+    sugar_g: 40.9
     sodium_mg: 686
-    availableCarb_g: 60.2
+    availableCarb_g: 58.3
   glycemic:
-    gi: 31
-    gl: 19
+    gi: 32
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
@@ -182,7 +182,7 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: -1.9
     band: anti-inflammatory
@@ -191,14 +191,14 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 128.8
-    nr: 140.1
-    lim: 11.3
+    nrf: 131
+    nr: 142
+    lim: 11
     penalties:
-      satFat: 2.8
-      freeSugar: 2.4
+      satFat: 2.6
+      freeSugar: 2.2
       sodium: 6.2
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "cauliflower rice"
         pct: 16
@@ -226,9 +226,9 @@ nutrition:
     zinc: 41
     choline: 34
     selenium: 31
+    vitE: 20
     calcium: 20
-    vitE: 18
-    vitA: 11
+    vitA: 12
   processing:
     minimallyProcessedPct: 84.2
     ultraProcessedPct: 0.5

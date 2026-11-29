@@ -135,7 +135,7 @@ nutrition:
       satFat: 11.9
       freeSugar: 0
       sodium: 7.1
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "grated Parmesan"
         pct: 25

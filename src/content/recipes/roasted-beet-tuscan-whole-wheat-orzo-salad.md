@@ -141,13 +141,13 @@ nutrition:
     score: 3
     band: low
     nrf: 25
-    nr: 35.4
+    nr: 35.5
     lim: 10.4
     penalties:
       satFat: 6.2
       freeSugar: 0
       sodium: 4.2
-    coverage: 0.44
+    coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
         pct: 50

@@ -125,7 +125,7 @@ nutrition:
     energyKj: 2899
     protein_g: 32.2
     fat_g: 17.4
-    satFat_g: 2.6
+    satFat_g: 2.7
     carbs_g: 108.6
     fiber_g: 20.6
     sugar_g: 20.1
@@ -155,12 +155,12 @@ nutrition:
     band: high
     nrf: 53.2
     nr: 69.7
-    lim: 16.5
+    lim: 16.6
     penalties:
       satFat: 1.9
       freeSugar: 0.4
       sodium: 14.3
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "red lentils"
         pct: 58

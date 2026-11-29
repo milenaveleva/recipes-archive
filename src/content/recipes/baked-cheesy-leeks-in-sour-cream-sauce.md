@@ -162,14 +162,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29
-    nr: 56.4
+    nrf: 30
+    nr: 57.5
     lim: 27.5
     penalties:
       satFat: 11.6
       freeSugar: 0.3
       sodium: 15.6
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "trappista cheese"
         pct: 38
@@ -188,9 +188,9 @@ nutrition:
     vitB6: 26
     phosphorus: 26
     folate: 25
+    vitC: 24
     iron: 24
-    selenium: 23
-    vitC: 20
+    selenium: 24
     zinc: 20
     riboflavin: 19
     magnesium: 19

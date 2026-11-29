@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: sweet potato
     grams: 400
-    fdcId: 169306
+    fdcId: 168482
     matchConfidence: high
     cooking: fried
   - raw: 120 g brown rice flour
@@ -159,74 +159,74 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 485
-    energyKj: 2030
-    protein_g: 21.7
-    fat_g: 15.5
-    satFat_g: 1.8
-    carbs_g: 67
-    fiber_g: 5.3
-    sugar_g: 8.1
-    sodium_mg: 2044
-    availableCarb_g: 61.7
+    energyKcal: 475
+    energyKj: 1988
+    protein_g: 21.5
+    fat_g: 15.3
+    satFat_g: 1.7
+    carbs_g: 64.9
+    fiber_g: 6.6
+    sugar_g: 12.3
+    sodium_mg: 2093
+    availableCarb_g: 58.3
   glycemic:
     gi: 55
-    gl: 34
+    gl: 32
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
-    coverage: 0.72
+    coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 63.2
-    lim: 23.8
+    nrf: 44.8
+    nr: 68.5
+    lim: 23.7
     penalties:
       satFat: 1.8
-      freeSugar: 3.7
-      sodium: 18.3
-    coverage: 0.55
+      freeSugar: 2.7
+      sodium: 19.2
+    coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
       - name: "brown rice flour"
-        pct: 22
+        pct: 23
       - name: "sweet potato"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 110
-    vitK: 99
-    vitA: 82
-    copper: 72
-    vitE: 42
-    vitB6: 34
-    vitC: 33
-    magnesium: 32
+    vitK: 101
+    vitA: 99
+    manganese: 92
+    copper: 68
+    vitE: 49
+    vitB6: 35
+    magnesium: 33
     phosphorus: 28
-    iron: 23
+    pantothenicAcid: 27
+    iron: 24
+    vitC: 23
     zinc: 22
-    pantothenicAcid: 21
-    potassium: 21
+    thiamin: 20
     niacin: 20
-    thiamin: 19
-    folate: 18
+    potassium: 20
+    folate: 16
     riboflavin: 14
-    calcium: 12
+    calcium: 11
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0

@@ -27,8 +27,8 @@ ingredients:
     unit: lb
     item: plum tomatoes
     grams: 453.6
-    fdcId: 321360
-    matchConfidence: medium
+    fdcId: 170457
+    matchConfidence: high
     cooking: baked
   - raw: 1 cup onion (diced)
     quantity: 1
@@ -62,9 +62,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: dried thyme
-    grams: 0.8
+    grams: 1
     milliliters: 4.92892
-    fdcId: 173470
+    fdcId: 170938
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp red pepper flakes
@@ -94,24 +94,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 351
-    protein_g: 2.7
-    fat_g: 1
-    satFat_g: 0.2
-    carbs_g: 18.9
-    fiber_g: 4.8
-    sugar_g: 12.2
-    sodium_mg: 27
-    availableCarb_g: 13
+    energyKcal: 74
+    energyKj: 310
+    protein_g: 2.8
+    fat_g: 0.5
+    satFat_g: 0.1
+    carbs_g: 17.2
+    fiber_g: 3.8
+    sugar_g: 9.7
+    sodium_mg: 26
+    availableCarb_g: 12.2
   glycemic:
-    gi: 25
-    gl: 3
+    gi: 18
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 30
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -1
@@ -122,42 +122,41 @@ nutrition:
     score: -2
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.31
+    aromaticAdjustment: -0.33
   balance:
     score: 10
     band: excellent
-    nrf: 229.9
-    nr: 232.6
-    lim: 2.7
+    nrf: 228
+    nr: 230.5
+    lim: 2.5
     penalties:
-      satFat: 1.3
+      satFat: 0.9
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "red bell peppers"
-        pct: 36
+        pct: 41
       - name: "plum tomatoes"
-        pct: 36
+        pct: 28
       - name: "onion"
-        pct: 19
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 189
-    vitA: 34
-    vitB6: 28
-    vitE: 20
+    vitC: 172
+    vitB6: 29
+    vitA: 25
+    vitK: 24
     copper: 20
-    riboflavin: 19
     manganese: 18
-    vitK: 17
-    folate: 16
-    thiamin: 14
-    potassium: 14
-    niacin: 13
+    vitE: 17
+    folate: 17
+    riboflavin: 15
+    potassium: 13
+    niacin: 12
+    thiamin: 11
     pantothenicAcid: 10
-    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

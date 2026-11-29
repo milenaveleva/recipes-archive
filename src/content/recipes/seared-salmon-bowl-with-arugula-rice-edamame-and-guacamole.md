@@ -36,9 +36,9 @@ ingredients:
     quantity: 1
     unit: cup
     item: shelled edamame
-    grams: 155
+    grams: 118
     milliliters: 236.588
-    fdcId: 168411
+    fdcId: 168410
     matchConfidence: high
     cooking: raw
   - raw: guacamole
@@ -82,24 +82,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 845
-    energyKj: 3536
-    protein_g: 47.4
-    fat_g: 41
-    satFat_g: 7.7
-    carbs_g: 73
-    fiber_g: 10.6
-    sugar_g: 3
-    sodium_mg: 494
-    availableCarb_g: 62.4
+    energyKcal: 816
+    energyKj: 3413
+    protein_g: 44.8
+    fat_g: 39.7
+    satFat_g: 7.5
+    carbs_g: 70.6
+    fiber_g: 9.4
+    sugar_g: 2.7
+    sodium_mg: 493
+    availableCarb_g: 61.2
   glycemic:
-    gi: 58
-    gl: 36
+    gi: 60
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: 0
@@ -107,52 +107,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 4
     band: low
-    nrf: 30.8
-    nr: 37.8
-    lim: 7.1
+    nrf: 29.8
+    nr: 37
+    lim: 7.2
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 37
+        pct: 38
       - name: "brown rice"
-        pct: 35
-      - name: "shelled edamame"
-        pct: 11
+        pct: 36
+      - name: "guacamole"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 151
-    manganese: 141
-    niacin: 124
-    selenium: 92
-    folate: 87
-    vitB6: 85
-    copper: 77
+    manganese: 133
+    niacin: 123
+    selenium: 91
+    vitB6: 86
     pantothenicAcid: 72
-    thiamin: 68
+    folate: 72
+    copper: 67
     vitD: 66
-    phosphorus: 61
-    vitK: 56
-    magnesium: 49
+    thiamin: 62
+    phosphorus: 58
+    vitK: 54
     vitE: 46
-    riboflavin: 40
-    choline: 34
-    zinc: 34
-    potassium: 30
-    iron: 21
-    vitC: 19
-    vitA: 13
+    magnesium: 46
+    riboflavin: 43
+    choline: 32
+    zinc: 31
+    potassium: 28
+    vitC: 20
+    iron: 19
+    vitA: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

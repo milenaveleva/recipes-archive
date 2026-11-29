@@ -214,10 +214,10 @@ nutrition:
     fat_g: 11.3
     satFat_g: 1.6
     carbs_g: 65.4
-    fiber_g: 9.2
-    sugar_g: 7.7
+    fiber_g: 9.4
+    sugar_g: 7.9
     sodium_mg: 781
-    availableCarb_g: 56.2
+    availableCarb_g: 56.1
   glycemic:
     gi: 64
     gl: 36
@@ -231,7 +231,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -240,14 +240,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 50.2
-    lim: 10.6
+    nrf: 41.2
+    nr: 51.7
+    lim: 10.5
     penalties:
       satFat: 1.6
-      freeSugar: 2.1
+      freeSugar: 2
       sodium: 6.9
-    coverage: 0.66
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 56
@@ -264,10 +264,10 @@ nutrition:
     magnesium: 39
     zinc: 38
     selenium: 36
+    vitE: 33
     vitK: 32
     thiamin: 29
     niacin: 27
-    vitE: 26
     iron: 25
     vitB6: 20
     vitA: 17

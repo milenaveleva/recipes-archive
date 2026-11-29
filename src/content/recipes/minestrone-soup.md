@@ -196,14 +196,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 63.5
+    nrf: 46.3
+    nr: 64.3
     lim: 17.9
     penalties:
       satFat: 3.7
       freeSugar: 0.1
       sodium: 14.1
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 20
@@ -219,7 +219,7 @@ nutrition:
     copper: 71
     vitB6: 41
     vitC: 38
-    vitA: 35
+    vitA: 37
     folate: 35
     thiamin: 32
     iron: 32

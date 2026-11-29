@@ -135,14 +135,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
+    nrf: 35.5
     nr: 43.6
     lim: 8.2
     penalties:
       satFat: 2
       freeSugar: 0
       sodium: 6.2
-    coverage: 0.39
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta (preferably cavatelli or fusilli)"
         pct: 56

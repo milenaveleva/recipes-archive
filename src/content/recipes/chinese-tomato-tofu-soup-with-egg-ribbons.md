@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: tomatoes
     grams: 400
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: boiled
   - raw: 2 eggs
@@ -137,24 +137,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1046
-    protein_g: 18.3
-    fat_g: 14.6
-    satFat_g: 2.6
-    carbs_g: 15.5
-    fiber_g: 4.4
-    sugar_g: 6.3
-    sodium_mg: 1287
-    availableCarb_g: 11.1
+    energyKcal: 241
+    energyKj: 1008
+    protein_g: 18.4
+    fat_g: 14.1
+    satFat_g: 2.5
+    carbs_g: 13.9
+    fiber_g: 3.5
+    sugar_g: 5
+    sodium_mg: 1286
+    availableCarb_g: 10.4
   glycemic:
-    gi: 29
+    gi: 25
     gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 0
   nutriScore:
     grade: B
     points: 1
@@ -167,47 +167,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 7
-    band: high
-    nrf: 53.8
-    nr: 81.6
-    lim: 27.8
+    score: 6
+    band: moderate
+    nrf: 44
+    nr: 72.6
+    lim: 28.7
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0.2
-      sodium: 22.4
-    coverage: 0.82
+      sodium: 23.2
+    coverage: 1
     energySources:
       - name: "tofu"
-        pct: 43
+        pct: 45
       - name: "eggs"
-        pct: 14
-      - name: "tomatoes"
-        pct: 11
+        pct: 15
+      - name: "vegetable oil"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 52
+    manganese: 51
     copper: 46
     calcium: 43
     selenium: 38
-    vitC: 32
-    vitK: 29
-    riboflavin: 24
-    thiamin: 21
-    vitA: 19
+    vitK: 31
+    riboflavin: 20
     phosphorus: 19
+    vitC: 18
+    thiamin: 18
     iron: 18
     zinc: 17
     magnesium: 16
-    vitB6: 13
+    vitB6: 14
     choline: 13
+    vitA: 12
     pantothenicAcid: 12
+    folate: 12
     potassium: 12
-    vitE: 11
-    folate: 11
   processing:
-    minimallyProcessedPct: 51.8
+    minimallyProcessedPct: 50
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

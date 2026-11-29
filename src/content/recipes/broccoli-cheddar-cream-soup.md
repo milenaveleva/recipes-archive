@@ -126,7 +126,7 @@ nutrition:
     energyKj: 1305
     protein_g: 12.4
     fat_g: 20.7
-    satFat_g: 6
+    satFat_g: 6.3
     carbs_g: 21.1
     fiber_g: 3.7
     sugar_g: 5.6
@@ -145,23 +145,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.79
+    coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 7
     band: high
-    nrf: 46.6
-    nr: 68.2
-    lim: 21.6
+    nrf: 50.6
+    nr: 70.1
+    lim: 19.5
     penalties:
-      satFat: 12.2
+      satFat: 10.1
       freeSugar: 0.1
       sodium: 9.3
-    coverage: 0.67
+    coverage: 1
     energySources:
       - name: "cheddar cheese"
         pct: 32
@@ -175,9 +175,9 @@ nutrition:
     vitK: 136
     vitC: 71
     manganese: 37
-    vitE: 26
+    vitE: 29
+    vitA: 25
     copper: 23
-    vitA: 22
     riboflavin: 21
     phosphorus: 21
     selenium: 21

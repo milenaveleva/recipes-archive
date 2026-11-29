@@ -62,9 +62,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: dried basil
-    grams: 0.9
+    grams: 0.7
     milliliters: 4.92892
-    fdcId: 172232
+    fdcId: 171317
     matchConfidence: high
     cooking: baked
   - raw: 250 g potato gnocchi
@@ -93,14 +93,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 613
-    energyKj: 2566
-    protein_g: 28.6
+    energyKcal: 614
+    energyKj: 2569
+    protein_g: 28.7
     fat_g: 28
-    satFat_g: 12.3
-    carbs_g: 64.5
-    fiber_g: 6.2
-    sugar_g: 12.4
+    satFat_g: 12.4
+    carbs_g: 64.7
+    fiber_g: 6.4
+    sugar_g: 12.5
     sodium_mg: 1068
     availableCarb_g: 58.3
   glycemic:
@@ -118,21 +118,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 56.9
+    nrf: 41.1
+    nr: 58.8
     lim: 17.6
     penalties:
       satFat: 10.1
       freeSugar: 0
       sodium: 7.6
-    coverage: 0.62
+    coverage: 1
     energySources:
       - name: "potato gnocchi"
         pct: 36
@@ -143,13 +143,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 123
-    manganese: 94
+    vitC: 131
+    manganese: 96
     vitB12: 45
     calcium: 42
     selenium: 39
+    copper: 38
     phosphorus: 37
-    copper: 37
     vitE: 33
     vitB6: 32
     zinc: 32
@@ -158,13 +158,13 @@ nutrition:
     niacin: 21
     thiamin: 20
     folate: 20
-    potassium: 19
+    potassium: 20
     magnesium: 18
     pantothenicAcid: 17
-    iron: 12
-    vitK: 11
+    vitK: 14
+    iron: 14
   processing:
-    minimallyProcessedPct: 23.3
+    minimallyProcessedPct: 23.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

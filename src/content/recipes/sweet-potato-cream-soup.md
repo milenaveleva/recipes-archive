@@ -105,7 +105,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -114,14 +114,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.2
-    nr: 71.9
+    nrf: 55.8
+    nr: 72.5
     lim: 16.7
     penalties:
       satFat: 10.2
       freeSugar: 0
       sodium: 6.5
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "sweet potatoes"
         pct: 42
@@ -132,7 +132,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 186
+    vitA: 189
     copper: 50
     vitB6: 36
     pantothenicAcid: 34

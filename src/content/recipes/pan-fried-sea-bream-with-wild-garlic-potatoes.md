@@ -45,9 +45,10 @@ ingredients:
     quantity: 1
     item: wild garlic bunch
     grams: 100
-    fdcId: 169246
-    matchConfidence: medium
+    fdcId: 169994
+    matchConfidence: high
     cooking: fried
+    proxyOk: true
   - raw: 50 g spinach
     quantity: 50
     unit: g
@@ -111,24 +112,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2378
-    protein_g: 35.5
-    fat_g: 26.8
-    satFat_g: 5.3
-    carbs_g: 49
-    fiber_g: 6.3
-    sugar_g: 3.4
-    sodium_mg: 711
-    availableCarb_g: 42.7
+    energyKcal: 561
+    energyKj: 2345
+    protein_g: 36
+    fat_g: 26.9
+    satFat_g: 5.4
+    carbs_g: 46.5
+    fiber_g: 6.4
+    sugar_g: 2.9
+    sodium_mg: 707
+    availableCarb_g: 40.1
   glycemic:
-    gi: 66
-    gl: 28
+    gi: 65
+    gl: 26
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: 0
@@ -136,20 +137,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 49.8
-    lim: 10.2
+    nrf: 43
+    nr: 53.4
+    lim: 10.3
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0.1
-      sodium: 5.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "new potatoes"
@@ -157,29 +158,29 @@ nutrition:
       - name: "sea bream fillets"
         pct: 33
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitK: 148
     selenium: 131
-    vitK: 113
     vitB12: 94
-    vitB6: 82
-    vitC: 58
-    phosphorus: 54
-    niacin: 48
-    copper: 36
+    vitB6: 81
+    vitC: 69
+    phosphorus: 55
+    niacin: 49
+    copper: 37
     potassium: 35
     thiamin: 32
-    vitE: 30
-    magnesium: 29
-    manganese: 28
-    riboflavin: 24
-    pantothenicAcid: 22
-    iron: 21
-    folate: 16
-    zinc: 16
-    vitA: 10
+    magnesium: 30
+    vitE: 28
+    manganese: 27
+    riboflavin: 25
+    pantothenicAcid: 23
+    iron: 20
+    folate: 18
+    zinc: 17
+    vitA: 13
   processing:
     minimallyProcessedPct: 99.8
     ultraProcessedPct: 0

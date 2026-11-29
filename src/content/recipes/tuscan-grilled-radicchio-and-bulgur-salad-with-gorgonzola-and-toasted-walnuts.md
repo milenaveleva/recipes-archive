@@ -158,7 +158,7 @@ nutrition:
       satFat: 6.8
       freeSugar: 1
       sodium: 6.3
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "bulgur"
         pct: 46

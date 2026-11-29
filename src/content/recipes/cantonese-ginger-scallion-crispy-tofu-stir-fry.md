@@ -109,7 +109,7 @@ nutrition:
     satFat_g: 5.8
     carbs_g: 89.6
     fiber_g: 9.6
-    sugar_g: 1.7
+    sugar_g: 4.1
     sodium_mg: 906
     availableCarb_g: 80
   glycemic:
@@ -141,7 +141,7 @@ nutrition:
       satFat: 3.2
       freeSugar: 0
       sodium: 4.4
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 33

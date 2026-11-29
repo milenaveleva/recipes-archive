@@ -226,7 +226,7 @@ nutrition:
       satFat: 2.6
       freeSugar: 1.8
       sodium: 7
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "black lentils"
         pct: 36

@@ -83,7 +83,7 @@ nutrition:
     energyKj: 1808
     protein_g: 12.9
     fat_g: 23.8
-    satFat_g: 5.6
+    satFat_g: 5.9
     carbs_g: 46.2
     fiber_g: 11
     sugar_g: 7.9
@@ -102,22 +102,22 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.59
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38
-    nr: 49.4
-    lim: 11.4
+    nrf: 43
+    nr: 50.3
+    lim: 7.3
     penalties:
-      satFat: 10.9
+      satFat: 6.8
       freeSugar: 0
       sodium: 0.5
-    coverage: 0.56
+    coverage: 1
     energySources:
       - name: "fine rolled oats"
         pct: 36
@@ -136,9 +136,9 @@ nutrition:
     magnesium: 38
     phosphorus: 33
     zinc: 27
+    vitE: 23
     iron: 22
-    vitE: 19
-    pantothenicAcid: 18
+    pantothenicAcid: 19
     folate: 15
     riboflavin: 12
     niacin: 12

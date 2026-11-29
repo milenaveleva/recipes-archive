@@ -202,14 +202,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 44.3
+    nrf: 28.4
+    nr: 45.1
     lim: 16.7
     penalties:
       satFat: 2.7
       freeSugar: 2.7
       sodium: 11.4
-    coverage: 0.45
+    coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
         pct: 43
@@ -236,8 +236,8 @@ nutrition:
     riboflavin: 24
     iron: 24
     vitC: 21
+    vitE: 21
     potassium: 18
-    vitE: 16
     calcium: 11
   processing:
     minimallyProcessedPct: 97.4

@@ -30,9 +30,10 @@ ingredients:
     item: wild garlic leaf
     note: ramsons
     grams: 5
-    fdcId: 169246
-    matchConfidence: medium
+    fdcId: 169994
+    matchConfidence: high
     cooking: raw
+    proxyOk: true
   - raw: 100 g green asparagus
     quantity: 100
     unit: g
@@ -45,8 +46,8 @@ ingredients:
     quantity: 1
     item: zucchini
     grams: 200
-    fdcId: 168565
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: blanched
   - raw: 200 g green peas
     quantity: 200
@@ -104,7 +105,7 @@ ingredients:
     item: lime
     note: juiced
     grams: 30
-    fdcId: 168155
+    fdcId: 168156
     matchConfidence: high
     cooking: boiled
   - raw: ¾ tsp salt
@@ -127,30 +128,30 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1271
-    protein_g: 5.3
+    energyKcal: 301
+    energyKj: 1259
+    protein_g: 4.6
     fat_g: 26.9
     satFat_g: 3.7
-    carbs_g: 13.2
-    fiber_g: 5
-    sugar_g: 4.3
-    sodium_mg: 587
+    carbs_g: 12.9
+    fiber_g: 4.8
+    sugar_g: 5.5
+    sodium_mg: 589
     availableCarb_g: 8.1
   glycemic:
-    gi: 29
+    gi: 28
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 56
   nutriScore:
     grade: C
     points: 3
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -159,37 +160,37 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 52.2
-    lim: 14.6
+    nrf: 33.2
+    nr: 48
+    lim: 14.8
     penalties:
       satFat: 6.2
-      freeSugar: 0
-      sodium: 8.4
-    coverage: 0.78
+      freeSugar: 0.1
+      sodium: 8.5
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 76
+        pct: 77
       - name: "green peas"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 116
-    vitC: 49
+    vitK: 120
+    vitC: 43
     vitE: 30
-    copper: 23
+    copper: 21
     manganese: 21
-    folate: 17
-    thiamin: 14
-    riboflavin: 13
-    vitB6: 13
-    magnesium: 13
-    potassium: 12
-    zinc: 12
-    vitA: 11
-    niacin: 11
-    iron: 11
+    folate: 18
+    thiamin: 15
+    riboflavin: 15
+    vitB6: 14
+    magnesium: 11
+    vitA: 10
+    niacin: 10
+    iron: 10
+    potassium: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 99.6
     ultraProcessedPct: 0

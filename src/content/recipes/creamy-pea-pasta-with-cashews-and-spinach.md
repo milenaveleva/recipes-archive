@@ -111,7 +111,7 @@ nutrition:
     energyKj: 2024
     protein_g: 17.2
     fat_g: 16.6
-    satFat_g: 1.9
+    satFat_g: 2.1
     carbs_g: 73
     fiber_g: 10.5
     sugar_g: 6.4
@@ -130,23 +130,23 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 37
-    lim: 3.1
+    nrf: 34.6
+    nr: 37.5
+    lim: 2.9
     penalties:
-      satFat: 2.4
+      satFat: 2.1
       freeSugar: 0
       sodium: 0.8
-    coverage: 0.18
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 58
@@ -169,10 +169,10 @@ nutrition:
     iron: 23
     vitB6: 22
     folate: 22
+    pantothenicAcid: 19
     riboflavin: 18
-    pantothenicAcid: 18
+    vitE: 16
     vitC: 15
-    vitE: 13
   processing:
     minimallyProcessedPct: 93.6
     ultraProcessedPct: 6.4

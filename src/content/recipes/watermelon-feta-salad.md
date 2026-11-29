@@ -112,7 +112,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -120,14 +120,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14
-    nr: 36.4
-    lim: 22.5
+    nrf: 14.1
+    nr: 36.5
+    lim: 22.4
     penalties:
       satFat: 13
       freeSugar: 2.2
       sodium: 7.2
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 43
@@ -146,7 +146,7 @@ nutrition:
     pantothenicAcid: 16
     vitB6: 16
     copper: 16
-    vitE: 14
+    vitE: 15
     zinc: 14
     phosphorus: 13
     vitA: 12

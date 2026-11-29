@@ -128,10 +128,10 @@ ingredients:
     unit: tbsp
     item: coconut aminos
     note: optional
-    grams: 13.5
+    grams: 18
     milliliters: 14.7868
-    fdcId: 172473
-    matchConfidence: medium
+    fdcId: 9000122
+    matchConfidence: high
     cooking: boiled
     proxyOk: true
   - raw: sea salt, to taste
@@ -162,19 +162,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1432
-    protein_g: 21.5
-    fat_g: 2
+    energyKcal: 351
+    energyKj: 1470
+    protein_g: 21.1
+    fat_g: 1.9
     satFat_g: 0.3
-    carbs_g: 65.8
+    carbs_g: 68.2
     fiber_g: 23.6
-    sugar_g: 13.1
-    sodium_mg: 696
-    availableCarb_g: 42.2
+    sugar_g: 15.1
+    sodium_mg: 721
+    availableCarb_g: 44.6
   glycemic:
-    gi: 37
-    gl: 15
+    gi: 38
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -182,7 +182,7 @@ nutrition:
     measuredGiPct: 2
   nutriScore:
     grade: A
-    points: -7
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -194,45 +194,45 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 95.4
-    nr: 105.3
-    lim: 9.8
+    nrf: 91.9
+    nr: 102.3
+    lim: 10.5
     penalties:
       satFat: 0.4
-      freeSugar: 0.6
-      sodium: 8.8
+      freeSugar: 1.1
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "kidney beans"
-        pct: 68
+        pct: 66
       - name: "crushed tomatoes"
-        pct: 8
+        pct: 7
       - name: "tomato paste"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 87
-    manganese: 56
+    manganese: 54
     vitC: 53
-    iron: 48
+    iron: 47
     folate: 40
     vitB6: 38
-    potassium: 32
+    potassium: 33
     thiamin: 31
     magnesium: 30
     vitE: 29
     vitK: 28
-    phosphorus: 28
     vitA: 27
-    niacin: 24
-    riboflavin: 23
+    phosphorus: 27
+    niacin: 23
     zinc: 23
-    pantothenicAcid: 16
+    riboflavin: 22
+    pantothenicAcid: 15
     calcium: 14
     selenium: 10
   processing:
-    minimallyProcessedPct: 84.9
+    minimallyProcessedPct: 82.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -96,7 +96,7 @@ nutrition:
     satFat_g: 4.2
     carbs_g: 15.4
     fiber_g: 3.2
-    sugar_g: 6.8
+    sugar_g: 7.2
     sodium_mg: 508
     availableCarb_g: 12.2
   glycemic:
@@ -112,7 +112,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -121,14 +121,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.5
+    nrf: 49.6
     nr: 76.9
     lim: 27.3
     penalties:
       satFat: 13.1
       freeSugar: 0.2
       sodium: 14
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 38

@@ -136,7 +136,7 @@ nutrition:
       satFat: 5.7
       freeSugar: 0
       sodium: 3.7
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 68

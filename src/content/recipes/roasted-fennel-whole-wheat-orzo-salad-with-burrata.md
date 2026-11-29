@@ -117,7 +117,7 @@ nutrition:
     satFat_g: 22.4
     carbs_g: 95.1
     fiber_g: 19
-    sugar_g: 11.6
+    sugar_g: 22.9
     sodium_mg: 1914
     availableCarb_g: 76
   glycemic:
@@ -133,7 +133,7 @@ nutrition:
     points: 5
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -142,14 +142,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.7
-    nr: 48
+    nrf: 31
+    nr: 48.2
     lim: 17.3
     penalties:
       satFat: 9.9
       freeSugar: 0
       sodium: 7.4
-    coverage: 0.69
+    coverage: 1
     energySources:
       - name: "burrata cheeses"
         pct: 33
@@ -170,8 +170,8 @@ nutrition:
     zinc: 71
     calcium: 69
     magnesium: 53
+    vitE: 51
     riboflavin: 51
-    vitE: 48
     niacin: 44
     vitA: 43
     folate: 43

@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: fresh tomato
     grams: 100
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: fried
   - raw: 250 g canned tuna in its own juice, drained
@@ -136,16 +136,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2050
+    energyKcal: 488
+    energyKj: 2041
     protein_g: 32.9
-    fat_g: 12.1
+    fat_g: 11.9
     satFat_g: 4.4
-    carbs_g: 68.7
-    fiber_g: 9.6
-    sugar_g: 7.4
+    carbs_g: 68.3
+    fiber_g: 9.4
+    sugar_g: 6.8
     sodium_mg: 550
-    availableCarb_g: 59.1
+    availableCarb_g: 59
   glycemic:
     gi: 45
     gl: 27
@@ -153,7 +153,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: 0
@@ -168,17 +168,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.5
-    nr: 47.9
+    nrf: 37.3
+    nr: 46.7
     lim: 9.4
     penalties:
       satFat: 4.5
       freeSugar: 0
       sodium: 4.9
-    coverage: 0.49
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 57
+        pct: 58
       - name: "light mozzarella"
         pct: 13
       - name: "canned tuna in its own juice"
@@ -195,19 +195,18 @@ nutrition:
     zinc: 36
     vitB6: 34
     magnesium: 31
-    thiamin: 27
-    riboflavin: 26
+    thiamin: 26
+    riboflavin: 25
     calcium: 25
     iron: 24
     pantothenicAcid: 20
-    vitC: 18
+    vitC: 15
     folate: 15
     vitE: 14
     vitK: 12
     potassium: 11
-    vitA: 10
   processing:
-    minimallyProcessedPct: 67.9
+    minimallyProcessedPct: 67.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

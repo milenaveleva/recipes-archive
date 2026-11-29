@@ -57,7 +57,7 @@ ingredients:
     note: 3.5% fat
     grams: 45.9
     milliliters: 44.3604
-    fdcId: 170886
+    fdcId: 171284
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -89,24 +89,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 998
-    protein_g: 9.3
-    fat_g: 14.4
-    satFat_g: 5.3
-    carbs_g: 18.5
+    energyKcal: 238
+    energyKj: 997
+    protein_g: 9.1
+    fat_g: 14.6
+    satFat_g: 5.4
+    carbs_g: 18.2
     fiber_g: 2
-    sugar_g: 2.4
-    sodium_mg: 261
-    availableCarb_g: 16.5
+    sugar_g: 2.1
+    sodium_mg: 258
+    availableCarb_g: 16.2
   glycemic:
-    gi: 54
-    gl: 9
+    gi: 52
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 72
   nutriScore:
     grade: C
     points: 5
@@ -120,11 +120,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.1
-    nr: 38.9
-    lim: 16.8
+    nrf: 21.4
+    nr: 38.5
+    lim: 17
     penalties:
-      satFat: 11.1
+      satFat: 11.3
       freeSugar: 1
       sodium: 4.7
     coverage: 1
@@ -140,13 +140,13 @@ nutrition:
   micronutrients:
     vitK: 41
     manganese: 31
-    vitB12: 25
-    riboflavin: 22
+    vitB12: 24
+    riboflavin: 21
     selenium: 21
-    calcium: 16
+    calcium: 15
     phosphorus: 14
     vitE: 13
-    vitA: 11
+    vitA: 12
     thiamin: 11
     pantothenicAcid: 11
     magnesium: 11

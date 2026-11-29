@@ -158,7 +158,7 @@ nutrition:
       satFat: 2.4
       freeSugar: 1.5
       sodium: 10.8
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 24

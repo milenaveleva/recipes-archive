@@ -99,10 +99,10 @@ nutrition:
     fat_g: 18.9
     satFat_g: 13.2
     carbs_g: 52.8
-    fiber_g: 7.8
-    sugar_g: 5.9
+    fiber_g: 8.1
+    sugar_g: 7.4
     sodium_mg: 10
-    availableCarb_g: 45
+    availableCarb_g: 44.7
   glycemic:
     gi: 55
     gl: 25
@@ -110,13 +110,13 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 5
     category: general
     version: "2023"
-    coverage: 0.4
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
@@ -124,14 +124,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.7
-    nr: 31.7
-    lim: 19
+    nrf: 14.6
+    nr: 32
+    lim: 17.3
     penalties:
       satFat: 16.1
-      freeSugar: 2.8
+      freeSugar: 1.1
       sodium: 0.1
-    coverage: 0.4
+    coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 56

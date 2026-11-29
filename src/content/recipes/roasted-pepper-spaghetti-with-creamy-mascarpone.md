@@ -72,8 +72,8 @@ ingredients:
     item: oregano
     note: fresh
     grams: 10
-    fdcId: 171328
-    matchConfidence: medium
+    fdcId: 9000119
+    matchConfidence: high
     cooking: raw
   - raw: 1 tsp black pepper
     group: For the sauce
@@ -123,78 +123,78 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 630
-    energyKj: 2635
-    protein_g: 23.9
-    fat_g: 21.2
+    energyKcal: 618
+    energyKj: 2587
+    protein_g: 23.5
+    fat_g: 21
     satFat_g: 11.8
-    carbs_g: 95
-    fiber_g: 16.2
-    sugar_g: 14.1
-    sodium_mg: 1490
-    availableCarb_g: 78.8
+    carbs_g: 92
+    fiber_g: 14.5
+    sugar_g: 13.9
+    sodium_mg: 1489
+    availableCarb_g: 77.6
   glycemic:
     gi: 50
-    gl: 39
+    gl: 38
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 8
     band: high
-    nrf: 77.3
-    nr: 97
-    lim: 19.7
+    nrf: 74.6
+    nr: 94.5
+    lim: 20
     penalties:
-      satFat: 9.4
+      satFat: 9.5
       freeSugar: 0
-      sodium: 10.3
-    coverage: 0.59
+      sodium: 10.5
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 45
+        pct: 46
       - name: "mascarpone"
         pct: 21
-      - name: "red bell peppers"
-        pct: 9
+      - name: "Parmesan"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 286
-    manganese: 155
+    vitC: 289
+    manganese: 147
     selenium: 132
-    vitB6: 67
-    copper: 64
+    vitB6: 65
+    copper: 61
     vitA: 56
-    niacin: 50
-    riboflavin: 43
-    thiamin: 42
-    folate: 41
-    phosphorus: 40
-    vitK: 39
-    iron: 39
-    magnesium: 38
-    zinc: 38
-    vitE: 36
+    niacin: 49
+    riboflavin: 42
+    thiamin: 41
+    folate: 39
+    phosphorus: 39
+    zinc: 37
+    magnesium: 35
     pantothenicAcid: 33
-    calcium: 33
-    potassium: 18
+    vitE: 31
+    iron: 31
+    calcium: 28
+    potassium: 17
+    vitK: 13
     vitB12: 13
   processing:
-    minimallyProcessedPct: 62.1
+    minimallyProcessedPct: 61.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

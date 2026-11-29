@@ -153,7 +153,7 @@ nutrition:
       satFat: 7.7
       freeSugar: 0
       sodium: 5.6
-    coverage: 0.51
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 51
@@ -182,7 +182,7 @@ nutrition:
     vitE: 20
     iron: 20
     vitB12: 19
-    vitA: 13
+    vitA: 14
     potassium: 13
   processing:
     minimallyProcessedPct: 74.4

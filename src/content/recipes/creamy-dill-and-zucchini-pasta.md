@@ -23,8 +23,8 @@ ingredients:
     unit: g
     item: zucchini
     grams: 400
-    fdcId: 168565
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: fried
   - raw: 160 g whole-wheat penne, dry
     group: Main ingredients
@@ -106,46 +106,46 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 705
-    energyKj: 2950
-    protein_g: 29.3
-    fat_g: 37.7
+    energyKcal: 697
+    energyKj: 2917
+    protein_g: 26.3
+    fat_g: 37.6
     satFat_g: 7.7
     carbs_g: 69.8
-    fiber_g: 9.9
-    sugar_g: 4
-    sodium_mg: 1519
-    availableCarb_g: 60
+    fiber_g: 9.7
+    sugar_g: 9
+    sodium_mg: 1529
+    availableCarb_g: 60.2
   glycemic:
     gi: 46
-    gl: 27
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 3
     category: general
     version: "2023"
-    coverage: 0.71
+    coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 37.4
-    nr: 52.2
-    lim: 14.8
+    score: 4
+    band: low
+    nrf: 30.2
+    nr: 45.2
+    lim: 15.1
     penalties:
       satFat: 5.5
       freeSugar: 0
-      sodium: 9.4
-    coverage: 0.4
+      sodium: 9.5
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 40
@@ -156,29 +156,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 138
-    selenium: 126
-    copper: 78
-    vitC: 75
-    phosphorus: 53
-    vitE: 52
-    zinc: 48
-    magnesium: 45
-    niacin: 38
-    vitB6: 33
-    pantothenicAcid: 32
-    calcium: 31
-    iron: 29
-    thiamin: 27
-    potassium: 27
-    riboflavin: 25
-    folate: 25
-    vitA: 15
-    vitK: 13
+    manganese: 136
+    selenium: 125
+    copper: 67
+    vitE: 54
+    phosphorus: 45
+    vitC: 44
+    magnesium: 38
+    zinc: 38
+    vitB6: 36
+    niacin: 35
+    riboflavin: 32
+    calcium: 30
+    thiamin: 28
+    pantothenicAcid: 26
+    folate: 26
+    iron: 24
+    vitK: 21
+    vitA: 19
+    potassium: 19
     vitB12: 13
   processing:
-    minimallyProcessedPct: 64.3
-    ultraProcessedPct: 21.8
+    minimallyProcessedPct: 63.9
+    ultraProcessedPct: 22.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

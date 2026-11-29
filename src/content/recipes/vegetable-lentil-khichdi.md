@@ -134,12 +134,11 @@ ingredients:
     quantity: 1
     unit: tsp
     item: garam masala
-    grams: 2
+    grams: 2.8
     milliliters: 4.92892
-    fdcId: 170924
+    fdcId: 9000110
     matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 1 tsp fine salt
     group: Spices and fat
     quantity: 1
@@ -181,16 +180,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2323
+    energyKcal: 556
+    energyKj: 2327
     protein_g: 19
     fat_g: 9.6
     satFat_g: 1.5
-    carbs_g: 100.8
-    fiber_g: 12
+    carbs_g: 101
+    fiber_g: 11.9
     sugar_g: 6.7
-    sodium_mg: 653
-    availableCarb_g: 88.8
+    sodium_mg: 654
+    availableCarb_g: 89.1
   glycemic:
     gi: 57
     gl: 51
@@ -231,24 +230,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 155
-    vitK: 84
+    manganese: 157
+    vitK: 85
     copper: 78
     thiamin: 50
     vitB6: 44
     niacin: 43
+    vitA: 41
     vitC: 41
-    vitA: 40
     magnesium: 36
     phosphorus: 33
     zinc: 33
-    iron: 29
+    iron: 30
     selenium: 28
     folate: 27
     pantothenicAcid: 22
     riboflavin: 18
     potassium: 18
-    vitE: 15
+    vitE: 14
     choline: 10
   processing:
     minimallyProcessedPct: 100

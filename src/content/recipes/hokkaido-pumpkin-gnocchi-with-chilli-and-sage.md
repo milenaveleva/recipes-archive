@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: Hokkaido pumpkin
     grams: 1000
-    fdcId: 168448
+    fdcId: 86001744
     matchConfidence: high
     cooking: baked
   - raw: 750 g whole-wheat flour
@@ -116,30 +116,30 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 962
-    energyKj: 4024
-    protein_g: 40.8
-    fat_g: 21.3
-    satFat_g: 6
-    carbs_g: 155.1
-    fiber_g: 22.2
-    sugar_g: 8.1
-    sodium_mg: 898
-    availableCarb_g: 132.9
+    energyKcal: 981
+    energyKj: 4104
+    protein_g: 41.2
+    fat_g: 21.6
+    satFat_g: 6.2
+    carbs_g: 159.4
+    fiber_g: 28.6
+    sugar_g: 9.2
+    sodium_mg: 895
+    availableCarb_g: 130.8
   glycemic:
-    gi: 68
-    gl: 91
+    gi: 64
+    gl: 84
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -148,47 +148,47 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.2
-    nr: 57.4
-    lim: 7.2
+    nrf: 51.8
+    nr: 58.9
+    lim: 7.1
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0
-      sodium: 4.1
-    coverage: 0.99
+      sodium: 4
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 72
+        pct: 71
       - name: "Parmesan"
         pct: 10
-      - name: "extra virgin olive oil"
+      - name: "Hokkaido pumpkin"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 318
-    copper: 137
-    vitA: 119
-    selenium: 94
-    phosphorus: 77
-    thiamin: 75
-    magnesium: 73
-    zinc: 70
-    niacin: 69
-    iron: 58
-    riboflavin: 45
-    vitB6: 44
-    pantothenicAcid: 38
-    vitE: 37
+    manganese: 309
+    vitA: 145
+    copper: 111
+    selenium: 93
+    phosphorus: 73
+    magnesium: 71
+    zinc: 68
+    thiamin: 66
+    niacin: 66
+    vitB6: 52
+    iron: 50
+    riboflavin: 37
     calcium: 35
-    potassium: 35
-    vitC: 34
-    folate: 25
-    choline: 15
+    pantothenicAcid: 34
+    potassium: 34
+    vitE: 30
+    vitC: 29
+    folate: 27
+    choline: 16
     vitK: 13
     vitB12: 13
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -196,6 +196,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

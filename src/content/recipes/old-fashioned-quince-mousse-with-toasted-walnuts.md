@@ -110,22 +110,22 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.7
-    nr: 35.5
+    nrf: 24.8
+    nr: 36.7
     lim: 11.8
     penalties:
       satFat: 2.8
       freeSugar: 8.8
       sodium: 0.3
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "quince"
         pct: 32

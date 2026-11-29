@@ -71,8 +71,8 @@ ingredients:
     quantity: 1
     item: zucchini
     grams: 200
-    fdcId: 168565
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: boiled
   - raw: 1 lemon, juiced
     quantity: 1
@@ -143,19 +143,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 723
-    energyKj: 3024
-    protein_g: 37.8
-    fat_g: 38.2
+    energyKcal: 721
+    energyKj: 3016
+    protein_g: 37
+    fat_g: 38.1
     satFat_g: 8.2
     carbs_g: 62
-    fiber_g: 8
-    sugar_g: 2.7
-    sodium_mg: 636
-    availableCarb_g: 54
+    fiber_g: 7.9
+    sugar_g: 4
+    sodium_mg: 638
+    availableCarb_g: 54.1
   glycemic:
-    gi: 45
-    gl: 24
+    gi: 46
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -166,23 +166,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.2
-    nr: 35.8
+    nrf: 24.3
+    nr: 33.9
     lim: 9.6
     penalties:
       satFat: 5.7
       freeSugar: 0.1
-      sodium: 3.8
-    coverage: 0.48
+      sodium: 3.9
+    coverage: 1
     energySources:
       - name: "whole-wheat garganelli or penne pasta"
         pct: 39
@@ -196,27 +196,27 @@ nutrition:
     selenium: 162
     manganese: 109
     vitB12: 108
-    niacin: 85
-    copper: 52
+    niacin: 84
     vitB6: 50
-    phosphorus: 49
+    copper: 50
+    phosphorus: 47
     vitD: 44
-    pantothenicAcid: 42
+    pantothenicAcid: 41
     vitE: 40
-    thiamin: 35
-    magnesium: 33
-    zinc: 32
-    riboflavin: 28
-    vitC: 24
+    thiamin: 36
+    magnesium: 31
+    riboflavin: 30
+    zinc: 30
     folate: 18
-    iron: 18
-    choline: 15
+    vitC: 17
+    choline: 16
+    iron: 16
     calcium: 15
-    potassium: 15
-    vitK: 11
+    vitK: 13
+    potassium: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 92.7
+    minimallyProcessedPct: 92.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -32,7 +32,7 @@ ingredients:
     item: dried wakame seaweed
     grams: 5.1
     milliliters: 15
-    fdcId: 170496
+    fdcId: 82020984
     matchConfidence: high
     cooking: boiled
   - raw: 30 ml low-sodium soy sauce
@@ -89,15 +89,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1025
-    protein_g: 23.8
+    energyKcal: 248
+    energyKj: 1039
+    protein_g: 24.1
     fat_g: 12.9
     satFat_g: 1.9
-    carbs_g: 13.7
-    fiber_g: 5
-    sugar_g: 2.3
-    sodium_mg: 1734
+    carbs_g: 14.7
+    fiber_g: 6.1
+    sugar_g: 3.5
+    sodium_mg: 1838
     availableCarb_g: 8.7
   glycemic:
     gi: 25
@@ -112,53 +112,55 @@ nutrition:
     points: 9
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.9
-    nr: 77.5
-    lim: 34.7
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 83.5
+    lim: 36
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 0
-      sodium: 30.8
-    coverage: 0.41
+      sodium: 32.2
+    coverage: 0.99
     energySources:
       - name: "tofu"
-        pct: 59
+        pct: 58
       - name: "miso paste"
         pct: 24
       - name: "sesame seeds"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 80
-    manganese: 77
-    calcium: 59
-    selenium: 39
-    vitK: 37
-    zinc: 26
-    iron: 25
-    magnesium: 25
+    manganese: 76
+    calcium: 60
+    vitK: 51
+    selenium: 42
+    magnesium: 31
+    iron: 27
+    zinc: 27
     phosphorus: 24
-    thiamin: 20
-    riboflavin: 18
-    folate: 14
+    thiamin: 21
+    riboflavin: 19
+    folate: 15
     vitB6: 13
+    potassium: 12
   processing:
-    minimallyProcessedPct: 13.2
+    minimallyProcessedPct: 14.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

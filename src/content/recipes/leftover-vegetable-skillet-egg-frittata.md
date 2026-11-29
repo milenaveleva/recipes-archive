@@ -141,14 +141,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
-    nr: 54.6
+    nrf: 33.1
+    nr: 55.3
     lim: 22.2
     penalties:
       satFat: 12.1
       freeSugar: 0
       sodium: 10.1
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "Trappist cheese"
         pct: 33
@@ -177,6 +177,8 @@ nutrition:
     thiamin: 13
     vitB6: 13
     magnesium: 13
+    vitC: 12
+    vitD: 11
     potassium: 10
   processing:
     minimallyProcessedPct: 63

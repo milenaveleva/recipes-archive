@@ -151,14 +151,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49
-    nr: 67.7
+    nrf: 50.4
+    nr: 69.1
     lim: 18.7
     penalties:
       satFat: 2
       freeSugar: 0.2
       sodium: 16.6
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "parsnips"
         pct: 55
@@ -171,7 +171,7 @@ nutrition:
   micronutrients:
     vitK: 130
     manganese: 68
-    vitC: 40
+    vitC: 44
     copper: 40
     folate: 30
     vitE: 27
@@ -185,7 +185,7 @@ nutrition:
     iron: 13
     riboflavin: 12
     niacin: 12
-    selenium: 10
+    selenium: 11
   processing:
     minimallyProcessedPct: 89.3
     ultraProcessedPct: 8.1

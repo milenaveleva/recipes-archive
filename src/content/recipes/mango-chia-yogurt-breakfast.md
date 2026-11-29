@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 400
-    fdcId: 330137
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 40 g chia seeds
@@ -65,27 +65,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1618
-    protein_g: 26
-    fat_g: 10.5
-    satFat_g: 1.2
-    carbs_g: 51.5
+    energyKcal: 459
+    energyKj: 1919
+    protein_g: 23.4
+    fat_g: 19.8
+    satFat_g: 5.8
+    carbs_g: 52.2
     fiber_g: 9.9
-    sugar_g: 40
-    sodium_mg: 78
-    availableCarb_g: 41.6
+    sugar_g: 41.4
+    sodium_mg: 76
+    availableCarb_g: 42.3
   glycemic:
-    gi: 40
+    gi: 41
     gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -94,36 +94,36 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 57.2
-    nr: 66.1
-    lim: 8.9
+    score: 6
+    band: moderate
+    nrf: 41.7
+    nr: 54.1
+    lim: 12.4
     penalties:
-      satFat: 1.6
-      freeSugar: 6.4
-      sodium: 0.9
-    coverage: 0.95
+      satFat: 6.4
+      freeSugar: 5.4
+      sodium: 0.7
+    coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 32
+        pct: 42
       - name: "chia seeds"
-        pct: 25
+        pct: 21
       - name: "ripe mango"
-        pct: 23
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitB12: 63
     vitC: 62
-    vitB12: 58
-    selenium: 58
+    selenium: 57
     copper: 54
     riboflavin: 51
     manganese: 43
     phosphorus: 38
-    calcium: 29
+    calcium: 27
     magnesium: 27
-    folate: 24
+    folate: 23
     pantothenicAcid: 22
     vitB6: 22
     niacin: 21
@@ -131,7 +131,8 @@ nutrition:
     thiamin: 20
     vitE: 15
     potassium: 14
-    iron: 13
+    iron: 12
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

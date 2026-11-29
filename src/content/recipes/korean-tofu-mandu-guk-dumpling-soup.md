@@ -109,11 +109,11 @@ nutrition:
     satFat_g: 1.5
     carbs_g: 37.2
     fiber_g: 3.3
-    sugar_g: 2.5
+    sugar_g: 4.3
     sodium_mg: 1418
     availableCarb_g: 33.9
   glycemic:
-    gi: 46
+    gi: 47
     gl: 16
     giBand: low
     glBand: low
@@ -125,23 +125,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.3
-    nr: 49.6
-    lim: 23.3
+    nrf: 25.9
+    nr: 49.7
+    lim: 23.8
     penalties:
       satFat: 2.5
-      freeSugar: 0.2
+      freeSugar: 0.7
       sodium: 20.5
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "wonton wrappers"
         pct: 48

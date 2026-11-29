@@ -99,23 +99,23 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 51.8
+    nrf: 45.1
+    nr: 57.3
     lim: 12.2
     penalties:
       satFat: 4.1
       freeSugar: 0.4
       sodium: 7.7
-    coverage: 0.19
+    coverage: 1
     energySources:
       - name: "whole trout"
         pct: 72
@@ -130,6 +130,7 @@ nutrition:
     selenium: 17
     phosphorus: 16
     pantothenicAcid: 12
+    vitE: 10
     copper: 10
   processing:
     minimallyProcessedPct: 100

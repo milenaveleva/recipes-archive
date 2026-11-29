@@ -117,10 +117,10 @@ nutrition:
     energyKj: 2966
     protein_g: 27.2
     fat_g: 28.3
-    satFat_g: 5.2
+    satFat_g: 5.6
     carbs_g: 96.8
     fiber_g: 13.8
-    sugar_g: 14.2
+    sugar_g: 19.7
     sodium_mg: 296
     availableCarb_g: 83
   glycemic:
@@ -132,27 +132,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.44
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
-    band: low
-    nrf: 30.8
-    nr: 41.2
-    lim: 10.4
+    score: 5
+    band: moderate
+    nrf: 36.1
+    nr: 41.9
+    lim: 5.8
     penalties:
-      satFat: 8.4
-      freeSugar: 0.2
+      satFat: 3.9
+      freeSugar: 0.1
       sodium: 1.8
-    coverage: 0.44
+    coverage: 1
     energySources:
       - name: "farro"
         pct: 39
@@ -169,16 +169,17 @@ nutrition:
     phosphorus: 49
     niacin: 48
     magnesium: 48
-    vitK: 45
+    vitK: 47
     thiamin: 43
+    folate: 39
     iron: 39
-    folate: 33
+    pantothenicAcid: 34
     potassium: 32
+    riboflavin: 27
+    vitE: 26
     vitB6: 26
+    selenium: 24
     vitC: 22
-    vitE: 21
-    riboflavin: 21
-    pantothenicAcid: 21
     calcium: 21
     choline: 13
   processing:

@@ -109,7 +109,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -125,7 +125,7 @@ nutrition:
       satFat: 1.1
       freeSugar: 0.8
       sodium: 4.4
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "Japanese short-grain brown rice"
         pct: 83

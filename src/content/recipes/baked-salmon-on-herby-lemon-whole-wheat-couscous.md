@@ -105,7 +105,7 @@ nutrition:
     satFat_g: 5.1
     carbs_g: 64.5
     fiber_g: 4.6
-    sugar_g: 0.8
+    sugar_g: 3
     sodium_mg: 364
     availableCarb_g: 59.9
   glycemic:
@@ -121,23 +121,23 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.42
+    coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 33.3
-    lim: 6.6
+    nrf: 27.2
+    nr: 33.6
+    lim: 6.4
     penalties:
       satFat: 3.9
-      freeSugar: 0.3
+      freeSugar: 0.1
       sodium: 2.4
-    coverage: 0.42
+    coverage: 1
     energySources:
       - name: "salmon fillet"
         pct: 47
@@ -156,7 +156,7 @@ nutrition:
     vitK: 54
     pantothenicAcid: 54
     phosphorus: 41
-    vitE: 37
+    vitE: 38
     copper: 36
     manganese: 36
     thiamin: 34
@@ -167,8 +167,8 @@ nutrition:
     potassium: 16
     folate: 15
     zinc: 13
+    vitA: 12
     iron: 12
-    vitA: 11
   processing:
     minimallyProcessedPct: 94.5
     ultraProcessedPct: 5.5

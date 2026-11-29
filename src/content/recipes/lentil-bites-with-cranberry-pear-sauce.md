@@ -203,10 +203,10 @@ nutrition:
     energyKj: 1110
     protein_g: 8.3
     fat_g: 13.9
-    satFat_g: 1.3
+    satFat_g: 1.4
     carbs_g: 31.6
     fiber_g: 6.5
-    sugar_g: 12.1
+    sugar_g: 12.2
     sodium_mg: 109
     availableCarb_g: 24.8
   glycemic:
@@ -222,7 +222,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -231,14 +231,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.6
+    nrf: 31.9
     nr: 42
-    lim: 10.4
+    lim: 10.1
     penalties:
       satFat: 2.6
-      freeSugar: 6
+      freeSugar: 5.7
       sodium: 1.8
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "walnuts"
         pct: 44

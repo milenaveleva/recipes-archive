@@ -101,7 +101,7 @@ nutrition:
     energyKj: 1359
     protein_g: 21
     fat_g: 22.7
-    satFat_g: 8.6
+    satFat_g: 8.8
     carbs_g: 9.8
     fiber_g: 2
     sugar_g: 4.1
@@ -120,22 +120,22 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.9
-    nr: 61.3
-    lim: 22.4
+    nrf: 42.4
+    nr: 61.9
+    lim: 19.5
     penalties:
-      satFat: 16.5
+      satFat: 13.5
       freeSugar: 0
       sodium: 5.9
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 46
@@ -152,15 +152,15 @@ nutrition:
     riboflavin: 51
     vitB12: 42
     choline: 41
-    pantothenicAcid: 33
+    pantothenicAcid: 34
     phosphorus: 31
     vitA: 30
     folate: 27
     zinc: 23
     calcium: 21
     vitB6: 19
+    vitE: 15
     iron: 15
-    vitE: 13
     thiamin: 12
     vitD: 11
     manganese: 11

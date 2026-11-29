@@ -65,8 +65,8 @@ ingredients:
     unit: g
     item: coconut chips
     grams: 15
-    fdcId: 170579
-    matchConfidence: medium
+    fdcId: 170170
+    matchConfidence: high
     cooking: raw
   - raw: 60 ml unsweetened oat milk, as needed
     quantity: 60
@@ -80,30 +80,30 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1477
+    energyKcal: 356
+    energyKj: 1488
     protein_g: 7.5
-    fat_g: 20.3
-    satFat_g: 10
-    carbs_g: 38.7
-    fiber_g: 3.4
-    sugar_g: 3.4
+    fat_g: 20.9
+    satFat_g: 10.6
+    carbs_g: 37.9
+    fiber_g: 4.1
+    sugar_g: 4.6
     sodium_mg: 15
-    availableCarb_g: 35.2
+    availableCarb_g: 33.8
   glycemic:
-    gi: 63
+    gi: 65
     gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.6
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -111,14 +111,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.4
-    nr: 32.6
-    lim: 15.2
+    nrf: 18
+    nr: 33.2
+    lim: 15.1
     penalties:
-      satFat: 15.1
+      satFat: 15
       freeSugar: 0
       sodium: 0.2
-    coverage: 0.6
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 38
@@ -132,7 +132,7 @@ nutrition:
     manganese: 99
     copper: 44
     magnesium: 29
-    vitE: 20
+    vitE: 21
     phosphorus: 18
     niacin: 17
     iron: 16
@@ -143,8 +143,8 @@ nutrition:
     pantothenicAcid: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 48.3
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 48.7
+    ultraProcessedPct: 2
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

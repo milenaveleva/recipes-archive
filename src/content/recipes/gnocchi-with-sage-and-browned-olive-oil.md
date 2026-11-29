@@ -111,14 +111,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.1
-    nr: 22
+    nrf: 11.6
+    nr: 24.5
     lim: 12.9
     penalties:
       satFat: 4.3
       freeSugar: 0
       sodium: 8.6
-    coverage: 0.12
+    coverage: 1
     energySources:
       - name: "gnocchi"
         pct: 65
@@ -138,6 +138,7 @@ nutrition:
     vitB6: 20
     thiamin: 19
     folate: 18
+    vitC: 17
     calcium: 17
     phosphorus: 17
     zinc: 16

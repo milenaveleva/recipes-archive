@@ -125,14 +125,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.6
-    nr: 26.2
+    nrf: 9.2
+    nr: 26.7
     lim: 17.6
     penalties:
       satFat: 14
       freeSugar: 0
       sodium: 3.6
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "puff pastry"
         pct: 56
@@ -144,7 +144,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 82
-    selenium: 34
+    selenium: 35
     riboflavin: 23
     vitA: 22
     folate: 22

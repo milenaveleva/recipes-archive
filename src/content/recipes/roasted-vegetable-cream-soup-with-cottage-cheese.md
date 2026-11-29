@@ -23,8 +23,8 @@ ingredients:
     unit: g
     item: zucchini
     grams: 200
-    fdcId: 168565
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: baked
   - raw: 2 red bell peppers
     quantity: 2
@@ -61,7 +61,7 @@ ingredients:
     item: dried thyme
     grams: 1
     milliliters: 4.92892
-    fdcId: 173470
+    fdcId: 170938
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp olive oil
@@ -140,16 +140,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1348
-    protein_g: 16.9
-    fat_g: 18.9
+    energyKcal: 320
+    energyKj: 1340
+    protein_g: 15.9
+    fat_g: 18.8
     satFat_g: 2.3
-    carbs_g: 26.5
+    carbs_g: 26.6
     fiber_g: 7.2
-    sugar_g: 13.6
-    sodium_mg: 1108
-    availableCarb_g: 18.3
+    sugar_g: 15.3
+    sodium_mg: 1112
+    availableCarb_g: 18.4
   glycemic:
     gi: 21
     gl: 4
@@ -163,26 +163,26 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
     score: -1.6
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.17
+    aromaticAdjustment: -0.19
   balance:
     score: 9
     band: excellent
-    nrf: 109.5
-    nr: 128.1
-    lim: 18.7
+    nrf: 104.7
+    nr: 123.5
+    lim: 18.8
     penalties:
       satFat: 3.6
       freeSugar: 0.1
-      sodium: 15
-    coverage: 0.88
+      sodium: 15.1
+    coverage: 1
     energySources:
       - name: "hazelnuts"
-        pct: 19
+        pct: 20
       - name: "almonds"
         pct: 18
       - name: "cottage cheese"
@@ -190,28 +190,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 170
+    vitC: 159
     manganese: 66
-    copper: 61
-    vitA: 59
-    vitE: 46
-    vitB6: 36
-    riboflavin: 32
-    magnesium: 26
-    phosphorus: 26
+    vitA: 58
+    copper: 57
+    vitE: 47
+    vitB6: 37
+    riboflavin: 35
+    vitK: 27
+    thiamin: 24
     folate: 24
-    potassium: 24
-    thiamin: 23
-    pantothenicAcid: 22
-    vitK: 20
-    zinc: 19
-    niacin: 18
+    magnesium: 24
+    phosphorus: 23
+    potassium: 21
+    pantothenicAcid: 20
     vitB12: 18
+    niacin: 17
+    zinc: 16
     iron: 15
     calcium: 14
-    selenium: 14
+    selenium: 13
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 82.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

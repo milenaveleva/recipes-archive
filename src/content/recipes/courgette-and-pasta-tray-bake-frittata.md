@@ -91,7 +91,7 @@ ingredients:
     unit: g
     item: tomatoes
     grams: 300
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: baked
   - raw: 1 sheet baking parchment
@@ -134,24 +134,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1681
+    energyKcal: 398
+    energyKj: 1665
     protein_g: 23.7
-    fat_g: 13.5
+    fat_g: 13.3
     satFat_g: 4
-    carbs_g: 49.7
-    fiber_g: 7.3
-    sugar_g: 6.6
+    carbs_g: 49.1
+    fiber_g: 6.9
+    sugar_g: 5.6
     sodium_mg: 203
-    availableCarb_g: 42.5
+    availableCarb_g: 42.2
   glycemic:
-    gi: 45
+    gi: 44
     gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: 0
@@ -159,24 +159,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 51.9
+    nrf: 42.2
+    nr: 49.4
     lim: 7.2
     penalties:
       satFat: 5
       freeSugar: 0
       sodium: 2.2
-    coverage: 0.59
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta (elbow macaroni)"
-        pct: 50
+        pct: 51
       - name: "eggs"
         pct: 41
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,23 +184,23 @@ nutrition:
   micronutrients:
     selenium: 145
     manganese: 84
-    riboflavin: 53
+    riboflavin: 52
     choline: 51
     copper: 47
-    vitK: 45
+    vitK: 46
     pantothenicAcid: 41
     phosphorus: 35
     vitB12: 34
     zinc: 32
-    vitA: 29
-    vitB6: 27
-    vitC: 26
-    niacin: 24
+    vitB6: 28
+    vitA: 26
+    niacin: 23
     iron: 23
     magnesium: 23
     folate: 21
-    thiamin: 20
-    vitE: 15
+    vitC: 20
+    thiamin: 18
+    vitE: 14
     potassium: 11
     vitD: 10
   processing:

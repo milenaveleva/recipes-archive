@@ -32,8 +32,8 @@ ingredients:
     unit: g
     item: zucchini
     grams: 400
-    fdcId: 168565
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
     quantity: 2
@@ -56,9 +56,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: dried thyme
-    grams: 0.8
+    grams: 1
     milliliters: 4.92892
-    fdcId: 173470
+    fdcId: 170938
     matchConfidence: high
     cooking: baked
   - raw: 125 g mozzarella cheese
@@ -105,19 +105,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1346
-    protein_g: 15.4
+    energyKcal: 318
+    energyKj: 1332
+    protein_g: 13.9
     fat_g: 20.3
     satFat_g: 6.6
-    carbs_g: 21
-    fiber_g: 3.6
-    sugar_g: 1.6
-    sodium_mg: 249
-    availableCarb_g: 17.5
+    carbs_g: 21.1
+    fiber_g: 3.5
+    sugar_g: 4.1
+    sodium_mg: 254
+    availableCarb_g: 17.6
   glycemic:
-    gi: 52
-    gl: 9
+    gi: 55
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
@@ -128,56 +128,56 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.64
+    coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.15
+    aromaticAdjustment: -0.17
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 42.5
-    nr: 56.1
-    lim: 13.6
+    nrf: 34.6
+    nr: 48.5
+    lim: 13.8
     penalties:
-      satFat: 10.3
+      satFat: 10.4
       freeSugar: 0
-      sodium: 3.4
-    coverage: 0.64
+      sodium: 3.5
+    coverage: 1
     energySources:
       - name: "mozzarella cheese"
         pct: 29
       - name: "potatoes"
-        pct: 21
+        pct: 22
       - name: "olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 41
-    copper: 29
-    phosphorus: 26
+    vitC: 26
     vitB12: 25
     selenium: 25
-    vitB6: 23
-    zinc: 22
-    potassium: 21
-    riboflavin: 20
-    pantothenicAcid: 19
+    vitB6: 24
+    riboflavin: 23
+    copper: 23
+    phosphorus: 22
     manganese: 19
-    vitE: 17
+    vitE: 18
+    zinc: 18
+    choline: 17
+    pantothenicAcid: 16
     calcium: 16
-    magnesium: 16
-    choline: 15
+    potassium: 16
     vitA: 14
-    folate: 12
-    iron: 12
+    vitK: 14
+    folate: 13
+    magnesium: 13
     thiamin: 11
-    niacin: 11
+    iron: 11
   processing:
-    minimallyProcessedPct: 59
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 58.6
+    ultraProcessedPct: 12.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

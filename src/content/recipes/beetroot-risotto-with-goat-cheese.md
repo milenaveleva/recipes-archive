@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: mascarpone
     grams: 100
-    fdcId: 173418
+    fdcId: 82019584
     matchConfidence: high
     cooking: boiled
   - raw: 50 g parmesan cheese
@@ -152,16 +152,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 863
-    energyKj: 3610
-    protein_g: 20.9
-    fat_g: 50.3
-    satFat_g: 15.7
-    carbs_g: 84.7
+    energyKcal: 872
+    energyKj: 3646
+    protein_g: 20.5
+    fat_g: 51.4
+    satFat_g: 17.1
+    carbs_g: 84.4
     fiber_g: 7.2
-    sugar_g: 14.4
-    sodium_mg: 2515
-    availableCarb_g: 77.6
+    sugar_g: 14.5
+    sodium_mg: 2444
+    availableCarb_g: 77.2
   glycemic:
     gi: 63
     gl: 49
@@ -184,17 +184,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.9
-    nr: 28.9
-    lim: 22
+    nrf: 6.6
+    nr: 28.8
+    lim: 22.2
     penalties:
-      satFat: 9.1
+      satFat: 9.8
       freeSugar: 0.2
-      sodium: 12.7
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 19
       - name: "olive oil"
@@ -204,31 +204,32 @@ nutrition:
   micronutrients:
     manganese: 160
     copper: 66
-    vitB6: 41
+    vitB6: 40
     magnesium: 40
     thiamin: 37
     phosphorus: 37
-    pantothenicAcid: 36
-    folate: 34
+    pantothenicAcid: 35
     vitE: 33
-    riboflavin: 31
+    folate: 33
+    vitA: 29
+    riboflavin: 29
     niacin: 29
-    vitA: 28
     zinc: 28
     vitK: 26
-    calcium: 23
+    calcium: 24
     iron: 22
     vitC: 19
     potassium: 18
-    selenium: 13
+    selenium: 10
   processing:
-    minimallyProcessedPct: 73.2
+    minimallyProcessedPct: 72.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

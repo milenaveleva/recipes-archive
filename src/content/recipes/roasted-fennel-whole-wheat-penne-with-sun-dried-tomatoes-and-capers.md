@@ -127,21 +127,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 6
     band: moderate
-    nrf: 40
+    nrf: 40.1
     nr: 48.1
     lim: 8.1
     penalties:
       satFat: 4
       freeSugar: 0
       sodium: 4.1
-    coverage: 0.38
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 56

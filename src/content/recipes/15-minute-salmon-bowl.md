@@ -83,7 +83,7 @@ ingredients:
     item: avocado
     note: sliced
     grams: 150
-    fdcId: 171707
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
   - raw: 1 carrot, grated
@@ -118,7 +118,7 @@ ingredients:
     unit: g
     item: edamame
     grams: 125
-    fdcId: 168411
+    fdcId: 168410
     matchConfidence: high
     cooking: raw
   - raw: 25 g Greek yogurt
@@ -175,18 +175,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2389
-    protein_g: 25.3
-    fat_g: 18.8
-    satFat_g: 3.7
-    carbs_g: 76.9
-    fiber_g: 8.5
-    sugar_g: 8.4
-    sodium_mg: 930
-    availableCarb_g: 68.4
+    energyKcal: 582
+    energyKj: 2436
+    protein_g: 25
+    fat_g: 20.3
+    satFat_g: 3.8
+    carbs_g: 76.7
+    fiber_g: 8.8
+    sugar_g: 7.8
+    sodium_mg: 932
+    availableCarb_g: 68
   glycemic:
-    gi: 64
+    gi: 65
     gl: 44
     giBand: medium
     glBand: high
@@ -200,52 +200,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 4
     band: low
-    nrf: 31.1
-    nr: 41.4
-    lim: 10.3
+    nrf: 30.3
+    nr: 40.5
+    lim: 10.2
     penalties:
-      satFat: 3.3
+      satFat: 3.2
       freeSugar: 0
-      sodium: 7.1
-    coverage: 0.98
+      sodium: 7
+    coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 51
+        pct: 50
       - name: "salmon"
         pct: 20
       - name: "avocado"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 129
-    copper: 72
-    niacin: 71
+    niacin: 73
+    copper: 66
     vitB12: 59
+    vitB6: 57
     selenium: 53
-    vitB6: 52
     thiamin: 48
-    folate: 43
-    pantothenicAcid: 42
+    pantothenicAcid: 46
+    folate: 46
     phosphorus: 41
     magnesium: 40
-    vitC: 28
-    vitE: 27
-    zinc: 27
+    riboflavin: 30
+    vitK: 29
+    zinc: 28
+    vitC: 26
+    vitE: 26
     vitD: 25
-    riboflavin: 25
-    vitK: 21
+    potassium: 21
     vitA: 20
-    potassium: 19
-    choline: 17
-    iron: 15
+    choline: 18
+    iron: 16
   processing:
     minimallyProcessedPct: 98.4
     ultraProcessedPct: 0

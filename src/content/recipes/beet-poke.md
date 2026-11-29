@@ -147,14 +147,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68
-    nr: 78.1
+    nrf: 75.5
+    nr: 85.6
     lim: 10.1
     penalties:
       satFat: 3.5
       freeSugar: 1
       sodium: 5.6
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "beets"
         pct: 33
@@ -170,8 +170,9 @@ nutrition:
     vitC: 98
     manganese: 85
     copper: 84
+    vitA: 61
     potassium: 51
-    magnesium: 48
+    magnesium: 49
     vitB6: 41
     pantothenicAcid: 40
     vitE: 38
@@ -181,7 +182,6 @@ nutrition:
     thiamin: 24
     niacin: 24
     phosphorus: 23
-    vitA: 22
     calcium: 18
   processing:
     minimallyProcessedPct: 96.7

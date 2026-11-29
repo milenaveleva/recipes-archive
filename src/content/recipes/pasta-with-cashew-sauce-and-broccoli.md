@@ -145,7 +145,7 @@ nutrition:
       satFat: 2.5
       freeSugar: 0
       sodium: 3
-    coverage: 0.58
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 54

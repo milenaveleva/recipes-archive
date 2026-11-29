@@ -64,7 +64,7 @@ ingredients:
     item: Greek yogurt
     grams: 200
     milliliters: 200
-    fdcId: 330137
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 1 bunch chives
@@ -85,16 +85,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 944
-    protein_g: 17.2
-    fat_g: 14.9
-    satFat_g: 2.2
-    carbs_g: 6.1
+    energyKcal: 244
+    energyKj: 1019
+    protein_g: 16.6
+    fat_g: 17.2
+    satFat_g: 3.4
+    carbs_g: 6.2
     fiber_g: 1.4
-    sugar_g: 2.7
+    sugar_g: 3
     sodium_mg: 487
-    availableCarb_g: 4.7
+    availableCarb_g: 4.9
   glycemic:
     gi: 10
     gl: 0
@@ -104,8 +104,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -114,45 +114,45 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.6
-    nr: 54.1
-    lim: 14.5
+    nrf: 35.5
+    nr: 51.3
+    lim: 15.8
     penalties:
-      satFat: 5
+      satFat: 6.9
       freeSugar: 0.2
-      sodium: 9.4
-    coverage: 0.78
+      sodium: 8.7
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 41
       - name: "smoked salmon"
-        pct: 26
+        pct: 24
       - name: "Greek yogurt"
-        pct: 14
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 83
+    vitB12: 84
     vitK: 70
-    vitD: 43
-    selenium: 39
+    vitD: 45
+    selenium: 40
     copper: 24
     vitA: 23
     riboflavin: 19
+    vitC: 17
     vitE: 17
     niacin: 17
     phosphorus: 15
     pantothenicAcid: 14
     vitB6: 13
-    vitC: 12
     manganese: 12
     choline: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 63.4
-    ultraProcessedPct: 10.2
+    minimallyProcessedPct: 66.1
+    ultraProcessedPct: 9.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

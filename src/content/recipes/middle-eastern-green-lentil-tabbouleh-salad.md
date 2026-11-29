@@ -180,7 +180,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -189,14 +189,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37
+    nrf: 37.1
     nr: 51.1
     lim: 14.1
     penalties:
       satFat: 5.4
       freeSugar: 0.6
       sodium: 8.1
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "green lentils"
         pct: 32
@@ -221,7 +221,7 @@ nutrition:
     pantothenicAcid: 42
     vitB6: 41
     magnesium: 39
-    vitE: 27
+    vitE: 28
     niacin: 27
     vitB12: 26
     calcium: 24

@@ -29,7 +29,7 @@ ingredients:
     item: limes
     note: juiced
     grams: 120
-    fdcId: 168155
+    fdcId: 168156
     matchConfidence: high
     cooking: raw
   - raw: 1 lemon (juiced)
@@ -44,7 +44,7 @@ ingredients:
     quantity: 1
     item: tomato
     grams: 120
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -58,7 +58,7 @@ ingredients:
     quantity: 1
     item: avocado
     grams: 150
-    fdcId: 171707
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
   - raw: ½ red onion
@@ -72,8 +72,8 @@ ingredients:
     quantity: 1
     item: jalapeño pepper
     grams: 15
-    fdcId: 169395
-    matchConfidence: medium
+    fdcId: 168576
+    matchConfidence: high
     cooking: raw
   - raw: ½ bunch fresh cilantro
     quantity: 0.5
@@ -95,24 +95,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 257
-    energyKj: 1074
-    protein_g: 26
-    fat_g: 9.2
-    satFat_g: 1.8
-    carbs_g: 22.4
-    fiber_g: 8.9
-    sugar_g: 9.4
-    sodium_mg: 158
-    availableCarb_g: 13.5
+    energyKcal: 278
+    energyKj: 1164
+    protein_g: 25.7
+    fat_g: 12.3
+    satFat_g: 1.9
+    carbs_g: 20.7
+    fiber_g: 7.7
+    sugar_g: 6.8
+    sodium_mg: 161
+    availableCarb_g: 13
   glycemic:
-    gi: 17
+    gi: 14
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -4
@@ -120,50 +120,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 9
-    band: excellent
-    nrf: 95.1
-    nr: 101.8
-    lim: 6.7
+    score: 8
+    band: high
+    nrf: 79.7
+    nr: 86.8
+    lim: 7.1
     penalties:
-      satFat: 3.6
-      freeSugar: 0.4
-      sodium: 2.7
-    coverage: 0.95
+      satFat: 3.4
+      freeSugar: 1.1
+      sodium: 2.5
+    coverage: 1
     energySources:
-      - name: "white sea fish fillet"
-        pct: 40
       - name: "avocado"
-        pct: 35
+        pct: 43
+      - name: "white sea fish fillet"
+        pct: 37
       - name: "limes"
-        pct: 7
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 76
-    vitC: 75
-    copper: 52
+    selenium: 77
+    vitC: 67
     vitB12: 47
-    vitB6: 33
-    vitK: 29
-    pantothenicAcid: 29
+    vitK: 44
+    vitB6: 41
+    copper: 38
+    pantothenicAcid: 35
+    niacin: 29
+    potassium: 29
+    folate: 28
     phosphorus: 28
-    potassium: 27
-    vitE: 26
-    niacin: 25
-    magnesium: 21
-    thiamin: 19
-    riboflavin: 18
-    folate: 18
-    choline: 18
-    vitA: 14
-    manganese: 14
-    zinc: 12
+    vitE: 22
+    magnesium: 22
+    thiamin: 20
+    riboflavin: 20
+    choline: 20
+    manganese: 15
+    zinc: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -128,7 +128,7 @@ nutrition:
       satFat: 15.3
       freeSugar: 0
       sodium: 8
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "halloumi cheese"
         pct: 46

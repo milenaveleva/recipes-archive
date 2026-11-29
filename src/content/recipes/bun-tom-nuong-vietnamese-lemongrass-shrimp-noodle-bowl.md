@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: roasted peanuts
     grams: 40
-    fdcId: 174263
+    fdcId: 173806
     matchConfidence: high
     cooking: raw
   - raw: 300 g shrimp
@@ -133,7 +133,7 @@ ingredients:
     item: limes
     note: juiced
     grams: 60
-    fdcId: 168155
+    fdcId: 168156
     matchConfidence: high
     cooking: raw
   - raw: 3 cloves garlic
@@ -155,46 +155,46 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 758
-    energyKj: 3172
-    protein_g: 50.7
-    fat_g: 27.4
-    satFat_g: 3.5
-    carbs_g: 88.8
-    fiber_g: 13.6
-    sugar_g: 17.2
-    sodium_mg: 2372
-    availableCarb_g: 75.1
+    energyKcal: 760
+    energyKj: 3180
+    protein_g: 50.3
+    fat_g: 27.3
+    satFat_g: 3.6
+    carbs_g: 89.2
+    fiber_g: 12.9
+    sugar_g: 18.4
+    sodium_mg: 2369
+    availableCarb_g: 76.3
   glycemic:
-    gi: 46
-    gl: 35
+    gi: 47
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: B
     points: 2
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 55.7
+    nrf: 37.1
+    nr: 55.3
     lim: 18.2
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 2.3
       sodium: 13.6
-    coverage: 0.46
+    coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
         pct: 37
@@ -205,25 +205,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 167
-    copper: 151
+    manganese: 160
+    copper: 140
     selenium: 123
     magnesium: 63
-    niacin: 57
+    vitE: 62
     phosphorus: 57
-    vitE: 56
-    zinc: 51
-    vitB6: 40
+    niacin: 55
+    zinc: 53
+    vitB6: 41
     vitK: 38
-    thiamin: 38
-    folate: 38
-    iron: 38
+    vitC: 36
     vitA: 35
-    vitC: 35
-    pantothenicAcid: 32
+    iron: 35
+    folate: 31
+    thiamin: 29
+    pantothenicAcid: 28
     potassium: 27
-    riboflavin: 23
-    calcium: 18
+    riboflavin: 24
+    calcium: 17
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0

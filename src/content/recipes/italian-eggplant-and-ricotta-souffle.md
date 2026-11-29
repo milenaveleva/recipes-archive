@@ -162,7 +162,7 @@ nutrition:
     points: 5
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -171,14 +171,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.4
-    nr: 43.2
+    nrf: 20.8
+    nr: 43.5
     lim: 22.7
     penalties:
       satFat: 12.5
       freeSugar: 0.2
       sodium: 10.1
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "ricotta cheese"
         pct: 22
@@ -199,7 +199,7 @@ nutrition:
     copper: 27
     vitE: 26
     pantothenicAcid: 25
-    vitA: 23
+    vitA: 24
     choline: 23
     zinc: 18
     vitB6: 15

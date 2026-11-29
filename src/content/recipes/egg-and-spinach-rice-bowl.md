@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: rapeseed oil
     grams: 10
-    fdcId: 171028
+    fdcId: 172336
     matchConfidence: high
     cooking: fried
   - raw: 30 g baby spinach
@@ -106,7 +106,7 @@ nutrition:
     energyKj: 2103
     protein_g: 16.1
     fat_g: 18
-    satFat_g: 3.2
+    satFat_g: 2.9
     carbs_g: 69.6
     fiber_g: 5.4
     sugar_g: 3.9
@@ -134,14 +134,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.8
-    nr: 41.9
-    lim: 10.1
+    nrf: 30.5
+    nr: 40.4
+    lim: 9.9
     penalties:
-      satFat: 3.1
+      satFat: 2.9
       freeSugar: 0
       sodium: 7
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "long-grain brown rice"
         pct: 58
@@ -152,7 +152,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 147
+    vitK: 153
     manganese: 118
     selenium: 60
     copper: 40
@@ -164,10 +164,10 @@ nutrition:
     pantothenicAcid: 35
     vitB6: 33
     phosphorus: 33
-    vitE: 32
     choline: 32
     folate: 26
     zinc: 26
+    vitE: 24
     vitA: 19
     vitB12: 18
     iron: 15

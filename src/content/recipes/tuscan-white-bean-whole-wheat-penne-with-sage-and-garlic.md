@@ -40,9 +40,9 @@ ingredients:
     unit: g
     item: sage
     note: fresh
-    grams: 4
-    fdcId: 170935
-    matchConfidence: medium
+    grams: 15
+    fdcId: 82011069
+    matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
     quantity: 3
@@ -106,16 +106,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2399
-    protein_g: 25
-    fat_g: 19.2
-    satFat_g: 4.8
-    carbs_g: 81.3
-    fiber_g: 13
+    energyKcal: 572
+    energyKj: 2392
+    protein_g: 25.1
+    fat_g: 19.1
+    satFat_g: 4.7
+    carbs_g: 81
+    fiber_g: 12.8
     sugar_g: 3.1
     sodium_mg: 855
-    availableCarb_g: 68.3
+    availableCarb_g: 68.2
   glycemic:
     gi: 46
     gl: 31
@@ -138,14 +138,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.9
-    nr: 38.6
+    nrf: 27.7
+    nr: 38.4
     lim: 10.7
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 0
       sodium: 6.5
-    coverage: 0.36
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 49
@@ -156,23 +156,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 134
+    manganese: 136
     selenium: 128
     copper: 68
     zinc: 37
-    magnesium: 36
+    magnesium: 35
     phosphorus: 35
-    iron: 32
-    niacin: 30
+    iron: 31
+    niacin: 29
     thiamin: 27
     folate: 25
-    vitK: 23
     calcium: 23
-    vitB6: 19
+    pantothenicAcid: 18
+    vitB6: 18
     riboflavin: 17
-    pantothenicAcid: 17
-    vitE: 16
+    vitE: 15
     potassium: 13
+    vitK: 10
   processing:
     minimallyProcessedPct: 89.1
     ultraProcessedPct: 0
@@ -181,6 +181,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

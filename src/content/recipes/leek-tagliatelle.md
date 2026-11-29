@@ -128,14 +128,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.4
+    nrf: 28.5
     nr: 36.4
     lim: 7.9
     penalties:
       satFat: 4.8
       freeSugar: 0
       sodium: 3.2
-    coverage: 0.36
+    coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 54

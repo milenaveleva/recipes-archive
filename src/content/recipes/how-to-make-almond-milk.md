@@ -73,7 +73,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -81,14 +81,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.9
+    nrf: 49
     nr: 59
     lim: 10.1
     penalties:
-      satFat: 2.9
+      satFat: 2.8
       freeSugar: 6.3
       sodium: 0.9
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "raw almonds"
         pct: 87

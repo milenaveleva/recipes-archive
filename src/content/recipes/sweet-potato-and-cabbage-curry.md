@@ -146,26 +146,26 @@ nutrition:
     energyKj: 2519
     protein_g: 13.1
     fat_g: 30.2
-    satFat_g: 4.5
+    satFat_g: 4.6
     carbs_g: 80.1
-    fiber_g: 16.7
-    sugar_g: 19.3
+    fiber_g: 20.6
+    sugar_g: 24.3
     sodium_mg: 2590
-    availableCarb_g: 63.4
+    availableCarb_g: 59.5
   glycemic:
-    gi: 32
+    gi: 33
     gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 52
   nutriScore:
     grade: B
     points: 2
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
     score: -1.4
     band: anti-inflammatory
@@ -174,14 +174,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.2
-    nr: 100.5
-    lim: 23.3
+    nrf: 81
+    nr: 103.6
+    lim: 22.6
     penalties:
-      satFat: 4.5
+      satFat: 3.8
       freeSugar: 0.1
       sodium: 18.7
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 40
@@ -199,9 +199,9 @@ nutrition:
     vitB6: 78
     copper: 61
     pantothenicAcid: 59
+    vitE: 48
     folate: 47
     potassium: 47
-    vitE: 44
     iron: 37
     magnesium: 36
     choline: 31

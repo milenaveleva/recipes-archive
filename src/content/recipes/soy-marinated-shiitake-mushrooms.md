@@ -92,7 +92,7 @@ nutrition:
     points: 5
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory
@@ -101,14 +101,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -25.4
+    nrf: -22.5
     nr: 43.5
-    lim: 68.9
+    lim: 66
     penalties:
       satFat: 0.3
-      freeSugar: 23.9
+      freeSugar: 20.9
       sodium: 44.8
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 39

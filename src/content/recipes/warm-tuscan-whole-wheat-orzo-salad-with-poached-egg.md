@@ -30,8 +30,8 @@ ingredients:
     quantity: 2
     item: eggs
     grams: 100
-    fdcId: 172186
-    matchConfidence: medium
+    fdcId: 171287
+    matchConfidence: high
     cooking: boiled
   - raw: 100 g baby spinach
     quantity: 100
@@ -112,12 +112,12 @@ nutrition:
     energyKcal: 770
     energyKj: 3223
     protein_g: 33.6
-    fat_g: 38.1
-    satFat_g: 8.2
+    fat_g: 38.2
+    satFat_g: 8.3
     carbs_g: 84.9
     fiber_g: 13.4
     sugar_g: 17.9
-    sodium_mg: 660
+    sodium_mg: 582
     availableCarb_g: 71.5
   glycemic:
     gi: 49
@@ -141,14 +141,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 53.2
-    lim: 9.2
+    nrf: 44.5
+    nr: 53.3
+    lim: 8.8
     penalties:
       satFat: 5.4
       freeSugar: 0.1
-      sodium: 3.7
-    coverage: 0.54
+      sodium: 3.3
+    coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
         pct: 37
@@ -165,21 +165,21 @@ nutrition:
     copper: 123
     magnesium: 61
     phosphorus: 56
-    riboflavin: 53
-    niacin: 52
+    riboflavin: 54
+    niacin: 53
     zinc: 51
     vitC: 49
     folate: 48
-    pantothenicAcid: 46
     thiamin: 43
+    pantothenicAcid: 43
     iron: 43
     vitE: 40
     potassium: 39
     vitA: 34
-    vitB6: 31
-    choline: 30
+    vitB6: 32
+    choline: 31
     calcium: 29
-    vitB12: 26
+    vitB12: 27
   processing:
     minimallyProcessedPct: 89.2
     ultraProcessedPct: 0

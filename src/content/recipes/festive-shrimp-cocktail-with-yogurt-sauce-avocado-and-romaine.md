@@ -64,9 +64,9 @@ ingredients:
     quantity: 0.25
     unit: tsp
     item: Tabasco sauce
-    grams: 1.6
+    grams: 1.2
     milliliters: 1.23223
-    fdcId: 171186
+    fdcId: 171604
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp Dijon mustard
@@ -137,15 +137,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 420
-    energyKj: 1758
+    energyKj: 1757
     protein_g: 57.5
     fat_g: 17.3
     satFat_g: 2.7
-    carbs_g: 12.6
+    carbs_g: 12.5
     fiber_g: 6.3
     sugar_g: 3.5
-    sodium_mg: 625
-    availableCarb_g: 6.3
+    sodium_mg: 617
+    availableCarb_g: 6.2
   glycemic:
     gi: 25
     gl: 2
@@ -161,21 +161,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 7
     band: high
-    nrf: 56.6
-    nr: 67.2
-    lim: 10.6
+    nrf: 61.1
+    nr: 71.6
+    lim: 10.5
     penalties:
       satFat: 3.2
-      freeSugar: 0.9
-      sodium: 6.5
-    coverage: 0.43
+      freeSugar: 0.8
+      sodium: 6.4
+    coverage: 1
     energySources:
       - name: "king prawns (or shrimp)"
         pct: 54
@@ -191,6 +191,7 @@ nutrition:
     phosphorus: 52
     zinc: 39
     folate: 35
+    vitE: 33
     magnesium: 30
     potassium: 27
     vitA: 26
@@ -199,13 +200,12 @@ nutrition:
     calcium: 17
     vitC: 16
     riboflavin: 16
-    vitE: 15
     iron: 14
     manganese: 14
     niacin: 11
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 97.9
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

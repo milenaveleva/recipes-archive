@@ -111,7 +111,7 @@ ingredients:
     item: yoghurt
     note: optional; a plant-based alternative works too
     grams: 60
-    fdcId: 2647437
+    fdcId: 171284
     matchConfidence: high
     cooking: raw
   - raw: chilli flakes (optional)
@@ -138,24 +138,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1409
-    protein_g: 16.1
-    fat_g: 6.6
-    satFat_g: 1
-    carbs_g: 56.3
+    energyKcal: 338
+    energyKj: 1416
+    protein_g: 15.9
+    fat_g: 7.1
+    satFat_g: 1.3
+    carbs_g: 55.8
     fiber_g: 8.6
-    sugar_g: 7.5
-    sodium_mg: 1011
-    availableCarb_g: 47.7
+    sugar_g: 7
+    sodium_mg: 1010
+    availableCarb_g: 47.2
   glycemic:
-    gi: 45
+    gi: 44
     gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 1
@@ -170,13 +170,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 49.3
-    lim: 15.1
+    nrf: 33.4
+    nr: 48.9
+    lim: 15.5
     penalties:
-      satFat: 1.6
+      satFat: 2
       freeSugar: 0.5
-      sodium: 13.1
+      sodium: 13
     coverage: 1
     energySources:
       - name: "red lentils (rinsed)"
@@ -196,16 +196,16 @@ nutrition:
     thiamin: 24
     vitC: 23
     zinc: 19
-    phosphorus: 18
     potassium: 18
+    phosphorus: 17
     folate: 16
-    riboflavin: 14
     magnesium: 14
+    riboflavin: 13
     niacin: 13
     vitE: 11
-    pantothenicAcid: 11
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 92
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

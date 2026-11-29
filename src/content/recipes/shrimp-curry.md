@@ -64,9 +64,9 @@ ingredients:
     quantity2: 2
     unit: tbsp
     item: curry paste
-    grams: 9
+    grams: 16
     milliliters: 22.1802
-    fdcId: 170924
+    fdcId: 84006469
     matchConfidence: high
     cooking: boiled
   - raw: 1 can coconut cream
@@ -104,18 +104,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 894
-    energyKj: 3739
-    protein_g: 31.7
+    energyKcal: 888
+    energyKj: 3715
+    protein_g: 31.3
     fat_g: 52.1
-    satFat_g: 33.4
-    carbs_g: 82
-    fiber_g: 9.5
-    sugar_g: 5.4
-    sodium_mg: 134
-    availableCarb_g: 72.5
+    satFat_g: 33.5
+    carbs_g: 80.2
+    fiber_g: 7.3
+    sugar_g: 10.3
+    sodium_mg: 276
+    availableCarb_g: 72.9
   glycemic:
-    gi: 64
+    gi: 63
     gl: 46
     giBand: medium
     glBand: high
@@ -127,7 +127,7 @@ nutrition:
     points: 6
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -136,14 +136,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.9
-    nr: 27.4
-    lim: 19.4
+    nrf: 5.8
+    nr: 26
+    lim: 20.3
     penalties:
-      satFat: 18.7
+      satFat: 18.8
       freeSugar: 0.1
-      sodium: 0.7
-    coverage: 0.71
+      sodium: 1.4
+    coverage: 1
     energySources:
       - name: "coconut cream"
         pct: 37
@@ -154,31 +154,31 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 183
-    copper: 127
-    phosphorus: 51
-    magnesium: 43
-    zinc: 41
-    niacin: 40
-    thiamin: 35
+    manganese: 173
+    copper: 121
+    phosphorus: 50
+    magnesium: 41
+    niacin: 39
+    zinc: 39
+    thiamin: 34
     vitB6: 32
-    selenium: 31
-    iron: 28
-    vitE: 27
-    potassium: 23
-    pantothenicAcid: 22
-    vitK: 18
-    vitC: 15
-    folate: 11
-    calcium: 10
+    vitE: 29
+    selenium: 27
+    iron: 25
+    potassium: 22
+    pantothenicAcid: 21
+    vitC: 16
+    vitK: 14
+    folate: 10
   processing:
-    minimallyProcessedPct: 61.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 61.8
+    ultraProcessedPct: 1
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

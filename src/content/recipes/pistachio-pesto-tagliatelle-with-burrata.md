@@ -138,13 +138,13 @@ nutrition:
     score: 2
     band: poor
     nrf: 15.4
-    nr: 32.2
+    nr: 32.3
     lim: 16.8
     penalties:
       satFat: 9.7
       freeSugar: 0
       sodium: 7.1
-    coverage: 0.45
+    coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 28

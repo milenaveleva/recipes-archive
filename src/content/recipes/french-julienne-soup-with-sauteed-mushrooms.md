@@ -23,8 +23,8 @@ ingredients:
     unit: g
     item: cremini mushrooms
     grams: 400
-    fdcId: 169403
-    matchConfidence: medium
+    fdcId: 168434
+    matchConfidence: high
     cooking: fried
   - raw: 1 leek
     group: Main ingredients
@@ -141,24 +141,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 697
-    protein_g: 3.9
-    fat_g: 9.6
+    energyKcal: 158
+    energyKj: 660
+    protein_g: 4.5
+    fat_g: 9.5
     satFat_g: 1.4
-    carbs_g: 19.4
-    fiber_g: 4.9
-    sugar_g: 6.7
-    sodium_mg: 1400
-    availableCarb_g: 14.5
+    carbs_g: 16.7
+    fiber_g: 2.8
+    sugar_g: 6.4
+    sodium_mg: 1405
+    availableCarb_g: 13.9
   glycemic:
-    gi: 38
-    gl: 6
+    gi: 39
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 14
+    measuredGiPct: 15
   nutriScore:
     grade: C
     points: 3
@@ -166,50 +166,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
-    nr: 75.6
-    lim: 41
+    nrf: 36.7
+    nr: 80.2
+    lim: 43.4
     penalties:
-      satFat: 4.2
-      freeSugar: 0.3
-      sodium: 36.5
+      satFat: 4.3
+      freeSugar: 0.4
+      sodium: 38.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
-      - name: "cremini mushrooms"
-        pct: 19
+        pct: 50
       - name: "leek"
+        pct: 15
+      - name: "cremini mushrooms"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitD: 141
     vitK: 131
-    niacin: 43
-    copper: 40
+    copper: 68
+    selenium: 49
+    riboflavin: 44
     vitA: 36
-    riboflavin: 25
-    thiamin: 19
+    pantothenicAcid: 33
+    niacin: 27
+    manganese: 19
     vitC: 18
-    manganese: 15
-    vitB6: 14
+    vitB6: 17
+    thiamin: 16
+    potassium: 16
+    folate: 14
     vitE: 13
-    folate: 13
-    pantothenicAcid: 11
+    phosphorus: 13
+    zinc: 13
     iron: 11
-    potassium: 11
-    choline: 10
-    zinc: 10
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

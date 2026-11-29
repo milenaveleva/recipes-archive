@@ -120,23 +120,23 @@ nutrition:
     points: 7
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
-    nr: 51.8
+    nrf: 32.7
+    nr: 52.1
     lim: 19.4
     penalties:
       satFat: 4.4
       freeSugar: 0
       sodium: 15
-    coverage: 0.4
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 49
@@ -149,7 +149,7 @@ nutrition:
   micronutrients:
     manganese: 124
     selenium: 121
-    vitA: 70
+    vitA: 72
     copper: 55
     vitE: 38
     niacin: 37

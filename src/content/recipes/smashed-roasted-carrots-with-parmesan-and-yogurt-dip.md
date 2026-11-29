@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: plain creamy or Greek yogurt
     grams: 140
-    fdcId: 330137
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -86,16 +86,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1195
-    protein_g: 18.8
-    fat_g: 14.3
-    satFat_g: 5.4
-    carbs_g: 21.8
+    energyKcal: 311
+    energyKj: 1301
+    protein_g: 17.8
+    fat_g: 17.6
+    satFat_g: 7
+    carbs_g: 22
     fiber_g: 5.3
-    sugar_g: 10.9
-    sodium_mg: 964
-    availableCarb_g: 16.5
+    sugar_g: 11.4
+    sodium_mg: 963
+    availableCarb_g: 16.8
   glycemic:
     gi: 28
     gl: 5
@@ -103,52 +103,52 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 9
-    band: excellent
-    nrf: 90.1
-    nr: 114.3
-    lim: 24.2
+    score: 8
+    band: high
+    nrf: 79.4
+    nr: 104.2
+    lim: 24.8
     penalties:
-      satFat: 9.5
+      satFat: 11.3
       freeSugar: 0
-      sodium: 14.7
+      sodium: 13.5
     coverage: 1
     energySources:
       - name: "Parmesan or Grana Padano cheese"
-        pct: 36
+        pct: 33
       - name: "carrots"
-        pct: 25
-      - name: "olive oil"
-        pct: 21
+        pct: 23
+      - name: "plain creamy or Greek yogurt"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 164
     vitK: 126
-    calcium: 36
+    calcium: 35
     riboflavin: 30
-    vitB12: 28
+    vitB12: 30
     phosphorus: 28
-    selenium: 25
+    selenium: 24
     vitC: 21
     vitB6: 20
     pantothenicAcid: 16
     potassium: 16
-    zinc: 16
     vitE: 15
+    zinc: 15
     copper: 15
     manganese: 15
     thiamin: 12
@@ -156,7 +156,7 @@ nutrition:
     folate: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 63.7
+    minimallyProcessedPct: 66.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

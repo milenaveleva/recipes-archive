@@ -24,9 +24,10 @@ ingredients:
     unit: bunch
     item: wild garlic
     grams: 100
-    fdcId: 169246
-    matchConfidence: medium
+    fdcId: 169994
+    matchConfidence: high
     cooking: boiled
+    proxyOk: true
   - raw: 100 g pine nuts
     group: For the pesto
     quantity: 100
@@ -145,30 +146,30 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1027
-    energyKj: 4295
-    protein_g: 35.9
-    fat_g: 69.8
-    satFat_g: 14.7
-    carbs_g: 72.5
-    fiber_g: 9.7
-    sugar_g: 7.4
-    sodium_mg: 1130
-    availableCarb_g: 62.8
+    energyKcal: 1019
+    energyKj: 4263
+    protein_g: 36.4
+    fat_g: 69.9
+    satFat_g: 14.8
+    carbs_g: 70
+    fiber_g: 9.8
+    sugar_g: 6.8
+    sodium_mg: 1126
+    availableCarb_g: 60.2
   glycemic:
-    gi: 46
-    gl: 29
+    gi: 45
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 5
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -177,47 +178,47 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.2
-    nr: 34.2
-    lim: 12
+    nrf: 24.4
+    nr: 36.5
+    lim: 12.1
     penalties:
-      satFat: 7.2
+      satFat: 7.3
       freeSugar: 0
       sodium: 4.8
-    coverage: 0.3
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 27
+        pct: 28
       - name: "olive oil"
         pct: 20
       - name: "pine nuts"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 214
+    manganese: 213
+    vitK: 162
     selenium: 135
-    vitK: 132
-    copper: 95
-    vitE: 73
+    copper: 96
+    vitE: 71
     phosphorus: 64
-    zinc: 54
-    calcium: 51
-    magnesium: 48
+    zinc: 55
+    calcium: 52
+    magnesium: 49
     niacin: 37
-    iron: 31
+    riboflavin: 30
+    iron: 30
     thiamin: 29
-    riboflavin: 28
-    pantothenicAcid: 22
-    vitB6: 22
-    folate: 21
-    vitA: 17
+    vitA: 26
+    vitC: 24
+    pantothenicAcid: 23
+    folate: 22
+    vitB6: 20
     vitB12: 15
-    vitC: 13
-    potassium: 11
+    potassium: 12
   processing:
-    minimallyProcessedPct: 69.6
-    ultraProcessedPct: 11.2
+    minimallyProcessedPct: 69.3
+    ultraProcessedPct: 11.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

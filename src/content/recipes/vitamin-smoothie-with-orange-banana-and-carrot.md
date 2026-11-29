@@ -68,7 +68,7 @@ nutrition:
     satFat_g: 0.3
     carbs_g: 56.1
     fiber_g: 11.4
-    sugar_g: 17.6
+    sugar_g: 33.9
     sodium_mg: 46
     availableCarb_g: 44.8
   glycemic:
@@ -80,11 +80,11 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 3
+    grade: D
+    points: 8
     category: beverage
     version: "2023"
-    coverage: 0.59
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -93,14 +93,14 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 119.6
-    nr: 127.8
-    lim: 8.1
+    nrf: 120.5
+    nr: 129.5
+    lim: 9
     penalties:
       satFat: 0.7
-      freeSugar: 6.6
+      freeSugar: 7.5
       sodium: 0.9
-    coverage: 0.59
+    coverage: 1
     energySources:
       - name: "banana"
         pct: 47

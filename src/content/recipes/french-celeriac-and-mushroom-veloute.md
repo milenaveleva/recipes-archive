@@ -161,23 +161,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 2
     band: poor
-    nrf: 19.1
-    nr: 38
+    nrf: 19.7
+    nr: 38.6
     lim: 18.9
     penalties:
       satFat: 3.2
       freeSugar: 0.1
       sodium: 15.6
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "whole-wheat baguette"
         pct: 34

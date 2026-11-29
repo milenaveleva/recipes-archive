@@ -21,8 +21,8 @@ ingredients:
     quantity: 1
     item: zucchini
     grams: 200
-    fdcId: 168565
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: baked
   - raw: 1 carrot
     quantity: 1
@@ -84,14 +84,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 145
-    energyKj: 608
-    protein_g: 5.9
+    energyKj: 605
+    protein_g: 5.6
     fat_g: 6.8
     satFat_g: 1.6
     carbs_g: 15.6
     fiber_g: 2.5
-    sugar_g: 0.4
-    sodium_mg: 74
+    sugar_g: 0.9
+    sodium_mg: 75
     availableCarb_g: 13.1
   glycemic:
     gi: 67
@@ -103,25 +103,25 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
-    coverage: 0.69
+    coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 42.2
-    nr: 49.9
+    nrf: 38.3
+    nr: 46
     lim: 7.7
     penalties:
       satFat: 5.5
       freeSugar: 0
-      sodium: 2.2
-    coverage: 0.69
+      sodium: 2.3
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 51
@@ -134,12 +134,11 @@ nutrition:
   micronutrients:
     manganese: 33
     selenium: 15
-    copper: 14
     vitE: 13
-    phosphorus: 11
-    zinc: 10
+    copper: 12
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -32,8 +32,8 @@ ingredients:
     note: plus extra for dusting
     grams: 120
     milliliters: 177.441
-    fdcId: 174099
-    matchConfidence: medium
+    fdcId: 82004090
+    matchConfidence: high
     cooking: baked
   - raw: ¼ cup finely chopped onion
     group: Filling
@@ -136,27 +136,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 465
-    protein_g: 2.4
-    fat_g: 1.7
-    satFat_g: 0.1
-    carbs_g: 22
-    fiber_g: 2.5
-    sugar_g: 2.5
-    sodium_mg: 166
-    availableCarb_g: 19.6
+    energyKcal: 115
+    energyKj: 483
+    protein_g: 1.9
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 27.1
+    fiber_g: 2
+    sugar_g: 1.2
+    sodium_mg: 87
+    availableCarb_g: 25.1
   glycemic:
-    gi: 69
-    gl: 13
+    gi: 66
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 45
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -168,35 +168,36 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32
-    nr: 41.1
-    lim: 9.1
+    nrf: 33.7
+    nr: 37.2
+    lim: 3.6
     penalties:
-      satFat: 0.4
-      freeSugar: 2.2
-      sodium: 6.5
+      satFat: 0.2
+      freeSugar: 0.1
+      sodium: 3.3
     coverage: 0.88
     energySources:
       - name: "potato starch"
-        pct: 43
+        pct: 45
       - name: "potatoes"
-        pct: 39
+        pct: 38
       - name: "finely chopped potato"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 14
     vitB6: 13
-    copper: 11
+    copper: 12
   processing:
-    minimallyProcessedPct: 55.6
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

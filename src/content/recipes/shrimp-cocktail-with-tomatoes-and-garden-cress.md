@@ -46,9 +46,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: garden cress
-    grams: 4.3
+    grams: 6.3
     milliliters: 29.5736
-    fdcId: 170068
+    fdcId: 168407
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp chopped spring onion
@@ -88,13 +88,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 136
-    energyKj: 568
+    energyKj: 570
     protein_g: 22.9
-    fat_g: 3.1
+    fat_g: 3.2
     satFat_g: 1.3
-    carbs_g: 4.5
+    carbs_g: 4.6
     fiber_g: 0.5
-    sugar_g: 3.4
+    sugar_g: 3.5
     sodium_mg: 165
     availableCarb_g: 4
   glycemic:
@@ -112,20 +112,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 58.6
-    nr: 69.1
-    lim: 10.6
+    nrf: 64
+    nr: 74.5
+    lim: 10.5
     penalties:
       satFat: 4.9
       freeSugar: 0.4
       sodium: 5.3
-    coverage: 0.52
+    coverage: 1
     energySources:
       - name: "cocktail shrimp"
         pct: 56
@@ -139,10 +139,10 @@ nutrition:
     copper: 42
     phosphorus: 22
     vitB12: 16
+    vitK: 15
     zinc: 14
+    vitC: 12
     riboflavin: 12
-    vitC: 11
-    vitK: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 100

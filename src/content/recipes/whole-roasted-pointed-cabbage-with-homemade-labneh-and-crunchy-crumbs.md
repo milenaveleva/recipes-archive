@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 400
-    fdcId: 330137
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 400 ml plant-based sour cream
@@ -67,7 +67,7 @@ ingredients:
     note: cashews, hazelnuts, macadamia, etc.
     grams: 16.1
     milliliters: 29.5736
-    fdcId: 170572
+    fdcId: 170162
     matchConfidence: high
     cooking: fried
   - raw: 100 g low-sodium soy sauce
@@ -109,16 +109,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 558
-    energyKj: 2334
-    protein_g: 21.3
-    fat_g: 42.2
-    satFat_g: 6
-    carbs_g: 27.8
+    energyKcal: 593
+    energyKj: 2480
+    protein_g: 20.1
+    fat_g: 46.7
+    satFat_g: 8.2
+    carbs_g: 28.2
     fiber_g: 8.8
-    sugar_g: 14.1
-    sodium_mg: 1328
-    availableCarb_g: 19
+    sugar_g: 14.8
+    sodium_mg: 1327
+    availableCarb_g: 19.3
   glycemic:
     gi: 15
     gl: 3
@@ -126,7 +126,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 4
+    measuredGiPct: 10
   nutriScore:
     grade: B
     points: 2
@@ -141,46 +141,46 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
-    nr: 50.8
-    lim: 15.8
+    nrf: 32.1
+    nr: 48.8
+    lim: 16.7
     penalties:
-      satFat: 5.4
+      satFat: 6.9
       freeSugar: 0.1
-      sodium: 10.4
-    coverage: 0.82
+      sodium: 9.7
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 59
+        pct: 56
+      - name: "Greek yogurt"
+        pct: 16
       - name: "heads pointed cabbage"
         pct: 13
-      - name: "Greek yogurt"
-        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 232
-    vitC: 88
+    vitC: 98
     manganese: 48
     vitE: 42
     riboflavin: 36
-    folate: 35
-    copper: 31
-    vitB12: 29
+    folate: 34
+    copper: 32
+    vitB12: 31
     vitB6: 27
-    phosphorus: 27
-    selenium: 23
+    phosphorus: 26
+    selenium: 25
+    magnesium: 23
     pantothenicAcid: 22
-    magnesium: 22
-    calcium: 20
+    calcium: 19
     potassium: 19
     thiamin: 18
     zinc: 17
-    iron: 16
-    choline: 11
+    iron: 15
+    choline: 10
   processing:
-    minimallyProcessedPct: 84
-    ultraProcessedPct: 9.2
+    minimallyProcessedPct: 88.9
+    ultraProcessedPct: 8.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

@@ -92,7 +92,7 @@ nutrition:
     satFat_g: 2.2
     carbs_g: 67.6
     fiber_g: 10.1
-    sugar_g: 2.3
+    sugar_g: 3.6
     sodium_mg: 356
     availableCarb_g: 57.3
   glycemic:
@@ -108,23 +108,23 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.43
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 28.3
+    nrf: 23.5
+    nr: 29.3
     lim: 5.8
     penalties:
       satFat: 2.4
       freeSugar: 0
       sodium: 3.4
-    coverage: 0.43
+    coverage: 1
     energySources:
       - name: "gluten-free pasta"
         pct: 62

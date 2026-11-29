@@ -171,9 +171,9 @@ ingredients:
     unit: cups
     item: shelled frozen edamame
     note: thawed
-    grams: 232.5
+    grams: 177
     milliliters: 354.882
-    fdcId: 168411
+    fdcId: 168410
     matchConfidence: high
     cooking: raw
   - raw: 1 medium cucumbers (diced)
@@ -213,78 +213,77 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 886
-    energyKj: 3705
-    protein_g: 32.8
-    fat_g: 36.5
-    satFat_g: 5.3
-    carbs_g: 119.7
-    fiber_g: 22.8
-    sugar_g: 24.4
-    sodium_mg: 692
-    availableCarb_g: 96.9
+    energyKcal: 841
+    energyKj: 3520
+    protein_g: 28.9
+    fat_g: 34.6
+    satFat_g: 5.1
+    carbs_g: 116.1
+    fiber_g: 21
+    sugar_g: 24
+    sodium_mg: 690
+    availableCarb_g: 95
   glycemic:
     gi: 56
-    gl: 54
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.6
-    nr: 41.6
-    lim: 9
+    score: 4
+    band: low
+    nrf: 31.5
+    nr: 40.8
+    lim: 9.3
     penalties:
-      satFat: 3.1
-      freeSugar: 2.5
-      sodium: 3.4
-    coverage: 0.96
+      satFat: 3
+      freeSugar: 2.6
+      sodium: 3.6
+    coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 33
-      - name: "shelled frozen edamame"
-        pct: 16
+        pct: 35
       - name: "avocado"
         pct: 14
+      - name: "shelled frozen edamame"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 191
-    niacin: 138
-    folate: 135
-    copper: 118
-    pantothenicAcid: 94
-    thiamin: 70
-    vitK: 69
-    riboflavin: 69
-    magnesium: 66
+    manganese: 178
+    niacin: 136
+    folate: 111
+    copper: 105
+    pantothenicAcid: 95
+    riboflavin: 73
+    vitK: 66
+    thiamin: 62
     vitB6: 62
-    phosphorus: 62
-    zinc: 54
-    potassium: 47
-    selenium: 39
-    iron: 36
-    vitC: 29
+    magnesium: 61
+    phosphorus: 58
+    zinc: 50
+    potassium: 45
+    selenium: 37
+    iron: 32
+    vitC: 30
     vitE: 27
-    choline: 21
-    calcium: 11
+    choline: 18
   processing:
-    minimallyProcessedPct: 87.8
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 87.2
+    ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-06-30"

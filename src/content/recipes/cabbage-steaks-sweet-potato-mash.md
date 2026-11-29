@@ -137,7 +137,7 @@ nutrition:
     energyKj: 2243
     protein_g: 11.4
     fat_g: 31.1
-    satFat_g: 3.9
+    satFat_g: 4.1
     carbs_g: 61.9
     fiber_g: 17.2
     sugar_g: 23.4
@@ -156,23 +156,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.65
+    coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 7
-    band: high
-    nrf: 65.2
-    nr: 72.5
-    lim: 7.3
+    score: 9
+    band: excellent
+    nrf: 94.4
+    nr: 100
+    lim: 5.6
     penalties:
-      satFat: 5.6
+      satFat: 3.8
       freeSugar: 0.4
       sodium: 1.3
-    coverage: 0.65
+    coverage: 1
     energySources:
       - name: "orange sweet potato"
         pct: 29
@@ -185,15 +185,15 @@ nutrition:
   micronutrients:
     vitK: 210
     vitC: 149
+    vitA: 142
     manganese: 105
     copper: 93
+    vitE: 50
     vitB6: 48
     potassium: 35
     magnesium: 33
     iron: 27
-    vitE: 24
     thiamin: 24
-    vitA: 21
     zinc: 21
     phosphorus: 20
     riboflavin: 18

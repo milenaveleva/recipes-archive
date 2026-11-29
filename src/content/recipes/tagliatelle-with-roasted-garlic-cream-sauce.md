@@ -126,7 +126,7 @@ nutrition:
     energyKj: 2297
     protein_g: 16.6
     fat_g: 24.2
-    satFat_g: 4
+    satFat_g: 4.1
     carbs_g: 72.5
     fiber_g: 8.5
     sugar_g: 4.6
@@ -145,7 +145,7 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -154,14 +154,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 31.5
-    lim: 6.7
+    nrf: 25.5
+    nr: 32.1
+    lim: 6.5
     penalties:
-      satFat: 3.9
+      satFat: 3.7
       freeSugar: 0
       sodium: 2.8
-    coverage: 0.2
+    coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 51
@@ -177,8 +177,8 @@ nutrition:
     vitK: 62
     copper: 56
     vitB6: 31
+    vitE: 30
     niacin: 30
-    vitE: 29
     phosphorus: 29
     zinc: 29
     magnesium: 26

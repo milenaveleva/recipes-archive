@@ -113,12 +113,12 @@ nutrition:
     satFat_g: 7.1
     carbs_g: 74
     fiber_g: 10.8
-    sugar_g: 4.9
+    sugar_g: 11
     sodium_mg: 428
     availableCarb_g: 63.2
   glycemic:
-    gi: 52
-    gl: 33
+    gi: 51
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -129,7 +129,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -138,14 +138,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 41.2
+    nrf: 33.8
+    nr: 41.8
     lim: 8
     penalties:
       satFat: 5.3
       freeSugar: 0
       sodium: 2.8
-    coverage: 0.37
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 42
@@ -167,10 +167,10 @@ nutrition:
     vitC: 38
     riboflavin: 30
     calcium: 30
+    vitE: 29
     thiamin: 29
     vitB6: 26
     iron: 26
-    vitE: 25
     pantothenicAcid: 22
     folate: 18
     potassium: 18

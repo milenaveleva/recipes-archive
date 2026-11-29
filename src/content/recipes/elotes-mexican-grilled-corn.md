@@ -142,14 +142,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32
-    nr: 41.8
+    nrf: 33
+    nr: 42.9
     lim: 9.8
     penalties:
       satFat: 7.1
       freeSugar: 0.1
       sodium: 2.6
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "sweetcorn"
         pct: 52
@@ -166,13 +166,13 @@ nutrition:
     riboflavin: 17
     niacin: 17
     magnesium: 17
+    vitC: 16
     folate: 16
     manganese: 16
     vitB12: 14
+    selenium: 14
     copper: 14
-    vitC: 13
     zinc: 13
-    selenium: 13
     vitB6: 12
     potassium: 11
   processing:

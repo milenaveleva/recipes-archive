@@ -182,14 +182,14 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 106.2
-    nr: 129.8
+    nrf: 107.3
+    nr: 131
     lim: 23.7
     penalties:
       satFat: 3.4
       freeSugar: 0.2
       sodium: 20
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "carrots"
         pct: 34
@@ -204,7 +204,7 @@ nutrition:
     vitK: 113
     manganese: 45
     copper: 34
-    vitC: 23
+    vitC: 26
     vitB6: 22
     magnesium: 22
     thiamin: 18

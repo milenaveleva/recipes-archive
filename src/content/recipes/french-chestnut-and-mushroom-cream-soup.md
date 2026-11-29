@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: cooked chestnuts
     grams: 250
-    fdcId: 170573
+    fdcId: 170168
     matchConfidence: high
     cooking: boiled
   - raw: 3 shallots
@@ -130,75 +130,75 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 510
-    energyKj: 2132
-    protein_g: 14.3
-    fat_g: 18.4
+    energyKcal: 442
+    energyKj: 1850
+    protein_g: 12.7
+    fat_g: 18.5
     satFat_g: 2.4
-    carbs_g: 74.6
-    fiber_g: 10
+    carbs_g: 59.3
+    fiber_g: 7.5
     sugar_g: 9.6
-    sodium_mg: 1469
-    availableCarb_g: 64.6
+    sodium_mg: 1483
+    availableCarb_g: 51.8
   glycemic:
-    gi: 47
-    gl: 31
+    gi: 53
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 54
   nutriScore:
     grade: C
     points: 3
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 37.8
-    lim: 14.9
+    nrf: 23
+    nr: 40.4
+    lim: 17.4
     penalties:
-      satFat: 2.3
+      satFat: 2.7
       freeSugar: 0.1
-      sodium: 12.5
-    coverage: 0.93
+      sodium: 14.6
+    coverage: 1
     energySources:
-      - name: "cooked chestnuts"
-        pct: 29
       - name: "crusty whole-wheat baguette"
-        pct: 29
+        pct: 34
       - name: "extra virgin olive oil"
+        pct: 22
+      - name: "cooked chestnuts"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 92
+    copper: 98
     riboflavin: 57
-    selenium: 57
-    manganese: 57
-    niacin: 48
+    selenium: 55
     thiamin: 47
-    pantothenicAcid: 38
-    folate: 38
-    vitB6: 37
-    vitC: 33
-    magnesium: 27
-    vitE: 26
+    niacin: 45
+    pantothenicAcid: 35
+    manganese: 34
+    folate: 33
+    vitE: 29
+    vitB6: 29
+    vitC: 24
     phosphorus: 24
-    potassium: 20
-    zinc: 20
-    iron: 15
+    potassium: 23
+    magnesium: 22
+    iron: 16
+    zinc: 16
   processing:
-    minimallyProcessedPct: 57.3
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 50.8
+    ultraProcessedPct: 13
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

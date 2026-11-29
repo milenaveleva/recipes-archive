@@ -168,16 +168,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
-    nr: 41.4
+    score: 5
+    band: moderate
+    nrf: 33
+    nr: 42.9
     lim: 9.9
     penalties:
       satFat: 2.2
       freeSugar: 1.2
       sodium: 6.5
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "brown jasmine rice"
         pct: 33
@@ -192,9 +192,9 @@ nutrition:
     copper: 167
     selenium: 89
     phosphorus: 74
+    vitE: 68
     magnesium: 57
     zinc: 56
-    vitE: 55
     niacin: 55
     thiamin: 53
     vitB6: 40

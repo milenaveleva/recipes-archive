@@ -179,7 +179,7 @@ nutrition:
       satFat: 3.2
       freeSugar: 0.2
       sodium: 16.2
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 37

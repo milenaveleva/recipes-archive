@@ -77,8 +77,8 @@ ingredients:
     item: oregano
     note: fresh
     grams: 2
-    fdcId: 171328
-    matchConfidence: medium
+    fdcId: 9000119
+    matchConfidence: high
     cooking: baked
   - raw: 1 pinch black pepper
     quantity: 1
@@ -106,16 +106,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1084
-    protein_g: 4.4
-    fat_g: 20.6
+    energyKcal: 257
+    energyKj: 1074
+    protein_g: 4.3
+    fat_g: 20.5
     satFat_g: 2.9
-    carbs_g: 17.5
-    fiber_g: 7.3
-    sugar_g: 3.7
-    sodium_mg: 196
-    availableCarb_g: 10.1
+    carbs_g: 16.9
+    fiber_g: 7
+    sugar_g: 3.6
+    sodium_mg: 195
+    availableCarb_g: 9.9
   glycemic:
     gi: 34
     gl: 3
@@ -129,26 +129,26 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.27
+    aromaticAdjustment: -0.25
   balance:
     score: 5
     band: moderate
-    nrf: 38.9
-    nr: 47.8
+    nrf: 37.4
+    nr: 46.3
     lim: 8.9
     penalties:
       satFat: 5.6
       freeSugar: 0
       sodium: 3.3
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 69
+        pct: 70
       - name: "artichokes"
         pct: 22
       - name: "balsamic glaze"
@@ -156,17 +156,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 34
-    vitK: 30
+    copper: 33
     vitB6: 27
+    vitK: 25
     vitE: 22
-    manganese: 20
-    folate: 19
     magnesium: 19
-    vitC: 16
-    iron: 13
-    potassium: 11
-    phosphorus: 10
+    manganese: 19
+    folate: 18
+    vitC: 17
+    iron: 12
+    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

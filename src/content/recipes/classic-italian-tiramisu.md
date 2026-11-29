@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: mascarpone
     grams: 500
-    fdcId: 173418
+    fdcId: 82019584
     matchConfidence: high
     cooking: raw
   - raw: 3 eggs
@@ -96,24 +96,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2110
-    protein_g: 16.5
-    fat_g: 35.6
-    satFat_g: 19.1
-    carbs_g: 31.7
+    energyKcal: 533
+    energyKj: 2230
+    protein_g: 15
+    fat_g: 39.4
+    satFat_g: 23.6
+    carbs_g: 30.4
     fiber_g: 2.1
-    sugar_g: 17.5
-    sodium_mg: 384
-    availableCarb_g: 29.5
+    sugar_g: 17.7
+    sodium_mg: 150
+    availableCarb_g: 28.3
   glycemic:
-    gi: 52
+    gi: 55
     gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 85
   nutriScore:
     grade: D
     points: 11
@@ -127,50 +127,50 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.8
-    nr: 25.9
-    lim: 27.8
+    nrf: -3
+    nr: 25.6
+    lim: 28.7
     penalties:
-      satFat: 18.9
-      freeSugar: 5.6
-      sodium: 3.3
+      satFat: 22.2
+      freeSugar: 5.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "mascarpone"
-        pct: 58
+        pct: 60
       - name: "eggs"
-        pct: 19
+        pct: 18
       - name: "whole-wheat flour"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 58
-    vitA: 40
-    riboflavin: 40
-    choline: 38
-    vitB12: 31
+    vitA: 46
+    selenium: 45
+    vitB12: 40
+    riboflavin: 35
+    choline: 34
     manganese: 30
-    pantothenicAcid: 29
+    pantothenicAcid: 26
     phosphorus: 23
-    copper: 21
+    copper: 19
     zinc: 18
-    vitB6: 12
+    calcium: 12
     iron: 12
-    magnesium: 11
-    vitE: 10
-    thiamin: 10
-    niacin: 10
-    folate: 10
-    calcium: 10
+    magnesium: 12
+    vitE: 11
+    thiamin: 11
+    niacin: 11
+    vitB6: 11
   processing:
-    minimallyProcessedPct: 42.2
+    minimallyProcessedPct: 39.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

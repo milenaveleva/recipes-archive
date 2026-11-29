@@ -128,10 +128,10 @@ nutrition:
     fat_g: 20.4
     satFat_g: 2.9
     carbs_g: 76.5
-    fiber_g: 3.6
-    sugar_g: 8.6
+    fiber_g: 3.8
+    sugar_g: 8.8
     sodium_mg: 2345
-    availableCarb_g: 72.9
+    availableCarb_g: 72.7
   glycemic:
     gi: 61
     gl: 44
@@ -145,7 +145,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -154,14 +154,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 45
+    nrf: 25.9
+    nr: 45.2
     lim: 19.3
     penalties:
       satFat: 2.2
-      freeSugar: 2
+      freeSugar: 1.9
       sodium: 15.2
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "brown jasmine rice"
         pct: 44

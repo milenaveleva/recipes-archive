@@ -188,8 +188,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 122.1
-    nr: 127.3
+    nrf: 122.2
+    nr: 127.4
     lim: 5.2
     penalties:
       satFat: 2

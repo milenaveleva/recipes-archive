@@ -137,13 +137,13 @@ nutrition:
     score: 5
     band: moderate
     nrf: 32.8
-    nr: 43.3
+    nr: 43.4
     lim: 10.5
     penalties:
       satFat: 3.5
       freeSugar: 0
       sodium: 7
-    coverage: 0.3
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 59

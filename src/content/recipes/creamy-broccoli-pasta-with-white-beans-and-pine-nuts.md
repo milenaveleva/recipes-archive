@@ -167,7 +167,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
@@ -181,7 +181,7 @@ nutrition:
       satFat: 2.4
       freeSugar: 0.1
       sodium: 1.5
-    coverage: 0.55
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta (e.g. shells or fusilli)"
         pct: 43

@@ -22,7 +22,7 @@ ingredients:
     unit: kg
     item: pickling cucumbers
     grams: 1200
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 1 bunch fresh dill
@@ -69,19 +69,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 650
-    protein_g: 9.1
-    fat_g: 2.3
-    satFat_g: 1
-    carbs_g: 33
-    fiber_g: 9.3
-    sugar_g: 17.1
+    energyKcal: 215
+    energyKj: 901
+    protein_g: 9.8
+    fat_g: 1.7
+    satFat_g: 0.5
+    carbs_g: 50.6
+    fiber_g: 6.9
+    sugar_g: 20.5
     sodium_mg: 14207
-    availableCarb_g: 23.6
+    availableCarb_g: 43.7
   glycemic:
-    gi: 26
-    gl: 6
+    gi: 21
+    gl: 9
     giBand: low
     glBand: low
     glBasis: portion
@@ -94,48 +94,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 1
     band: poor
-    nrf: -220.7
-    nr: 180.3
-    lim: 401.1
+    nrf: -157.9
+    nr: 130.3
+    lim: 288.2
     penalties:
-      satFat: 3.2
+      satFat: 1.2
       freeSugar: 0
-      sodium: 397.9
+      sodium: 287
     coverage: 1
     energySources:
       - name: "pickling cucumbers"
-        pct: 77
+        pct: 84
       - name: "garlic"
-        pct: 14
+        pct: 10
       - name: "dill"
-        pct: 8
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 105
-    vitC: 76
-    vitK: 72
-    manganese: 65
-    pantothenicAcid: 62
-    folate: 53
-    vitB6: 50
-    potassium: 41
-    magnesium: 39
+    vitK: 164
+    vitC: 71
+    manganese: 71
+    pantothenicAcid: 67
+    copper: 65
+    potassium: 44
+    vitB6: 43
+    magnesium: 42
     riboflavin: 36
     thiamin: 34
-    iron: 28
-    phosphorus: 24
-    zinc: 23
-    calcium: 20
-    vitA: 18
-    choline: 13
+    folate: 32
+    iron: 32
+    phosphorus: 26
+    zinc: 26
+    calcium: 22
+    vitA: 20
+    choline: 14
+    selenium: 12
+    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

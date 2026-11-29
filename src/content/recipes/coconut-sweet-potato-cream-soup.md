@@ -117,7 +117,7 @@ nutrition:
     satFat_g: 8.2
     carbs_g: 37.1
     fiber_g: 6.1
-    sugar_g: 8.2
+    sugar_g: 9.1
     sodium_mg: 722
     availableCarb_g: 30.9
   glycemic:
@@ -133,7 +133,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
@@ -142,14 +142,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.6
-    nr: 74.1
+    nrf: 46.7
+    nr: 74.2
     lim: 27.5
     penalties:
       satFat: 15.5
       freeSugar: 0.1
       sodium: 11.9
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "sweet potatoes"
         pct: 49

@@ -38,8 +38,8 @@ ingredients:
     unit: g
     item: zucchini
     grams: 50
-    fdcId: 168565
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: fried
   - raw: 25 g red bell pepper
     quantity: 25
@@ -70,7 +70,7 @@ ingredients:
     quantity: 3
     item: tomatoes
     grams: 360
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: boiled
   - raw: 2 cloves garlic
@@ -134,30 +134,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2044
-    protein_g: 20.2
-    fat_g: 10.8
-    satFat_g: 1.6
-    carbs_g: 86.7
-    fiber_g: 15
-    sugar_g: 12.4
-    sodium_mg: 339
-    availableCarb_g: 71.6
+    energyKcal: 480
+    energyKj: 2008
+    protein_g: 20.1
+    fat_g: 10.4
+    satFat_g: 1.5
+    carbs_g: 85.2
+    fiber_g: 14.2
+    sugar_g: 10.8
+    sodium_mg: 338
+    availableCarb_g: 71
   glycemic:
-    gi: 48
+    gi: 47
     gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -2
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -166,19 +166,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.9
-    nr: 56.8
+    nrf: 46.7
+    nr: 51.7
     lim: 5
     penalties:
       satFat: 1.6
       freeSugar: 0.4
-      sodium: 3
-    coverage: 0.49
+      sodium: 3.1
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 58
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
       - name: "red lentils"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,24 +186,24 @@ nutrition:
   micronutrients:
     manganese: 134
     selenium: 117
-    thiamin: 103
-    copper: 77
-    niacin: 50
-    vitC: 47
-    zinc: 36
-    magnesium: 34
+    thiamin: 100
+    copper: 76
+    niacin: 48
+    zinc: 35
     phosphorus: 34
+    magnesium: 33
+    vitC: 32
+    vitB6: 31
     folate: 31
-    vitB6: 29
-    riboflavin: 27
     iron: 27
-    vitE: 25
     pantothenicAcid: 25
-    vitA: 23
-    potassium: 21
-    vitK: 18
+    riboflavin: 24
+    vitE: 23
+    vitK: 21
+    potassium: 20
+    vitA: 16
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

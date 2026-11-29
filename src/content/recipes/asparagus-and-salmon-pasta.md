@@ -103,23 +103,23 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 42.9
+    nrf: 38.2
+    nr: 43.8
     lim: 5.6
     penalties:
       satFat: 4.3
       freeSugar: 0.2
       sodium: 1.1
-    coverage: 0.45
+    coverage: 1
     energySources:
       - name: "salmon fillet"
         pct: 40
@@ -150,7 +150,7 @@ nutrition:
     choline: 25
     vitC: 23
     potassium: 21
-    vitA: 12
+    vitA: 19
   processing:
     minimallyProcessedPct: 80.1
     ultraProcessedPct: 19.9

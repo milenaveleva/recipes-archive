@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: shiitake mushrooms
     grams: 160
-    fdcId: 170097
+    fdcId: 169242
     matchConfidence: high
     cooking: fried
   - raw: 3 large shallots
@@ -113,24 +113,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 645
-    energyKj: 2699
-    protein_g: 34.8
-    fat_g: 24.1
+    energyKcal: 636
+    energyKj: 2662
+    protein_g: 35.1
+    fat_g: 24.2
     satFat_g: 10.2
-    carbs_g: 80.3
-    fiber_g: 11.4
-    sugar_g: 8.8
-    sodium_mg: 1421
-    availableCarb_g: 68.9
+    carbs_g: 77.2
+    fiber_g: 11.5
+    sugar_g: 8.2
+    sodium_mg: 1329
+    availableCarb_g: 65.7
   glycemic:
-    gi: 50
-    gl: 34
+    gi: 47
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 3
@@ -145,45 +145,44 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.2
-    nr: 41.8
-    lim: 17.5
+    nrf: 25.7
+    nr: 42.9
+    lim: 17.1
     penalties:
-      satFat: 7.9
+      satFat: 8
       freeSugar: 0
-      sodium: 9.6
-    coverage: 0.61
+      sodium: 9.1
+    coverage: 1
     energySources:
       - name: "whole-wheat orzo"
         pct: 44
       - name: "Parmesan cheese"
-        pct: 32
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 158
-    manganese: 121
-    copper: 110
-    pantothenicAcid: 68
-    phosphorus: 59
-    niacin: 56
+    selenium: 144
+    manganese: 122
+    copper: 76
+    phosphorus: 62
+    niacin: 61
+    riboflavin: 53
     calcium: 52
-    riboflavin: 51
-    zinc: 49
-    magnesium: 34
-    vitB6: 33
-    thiamin: 32
+    pantothenicAcid: 50
+    zinc: 48
+    vitB6: 35
+    magnesium: 35
+    thiamin: 31
     iron: 26
-    folate: 20
+    folate: 19
     vitB12: 16
+    potassium: 16
     vitA: 15
-    potassium: 15
-    choline: 14
     vitE: 11
   processing:
-    minimallyProcessedPct: 66.7
+    minimallyProcessedPct: 66.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

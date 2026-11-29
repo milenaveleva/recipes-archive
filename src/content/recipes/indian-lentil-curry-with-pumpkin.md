@@ -104,12 +104,11 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: garam masala
-    grams: 6
+    grams: 8.4
     milliliters: 14.7868
-    fdcId: 170924
+    fdcId: 9000110
     matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 1 tsp ground cumin
     group: Spices and bases
     quantity: 1
@@ -160,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 670
-    energyKj: 2803
+    energyKcal: 672
+    energyKj: 2812
     protein_g: 21.3
     fat_g: 19.2
     satFat_g: 9.2
-    carbs_g: 109.1
-    fiber_g: 11.7
-    sugar_g: 10.2
-    sodium_mg: 822
-    availableCarb_g: 97.4
+    carbs_g: 109.6
+    fiber_g: 11.5
+    sugar_g: 11.1
+    sodium_mg: 823
+    availableCarb_g: 98.1
   glycemic:
     gi: 55
     gl: 54
@@ -183,7 +182,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -194,12 +193,12 @@ nutrition:
     band: moderate
     nrf: 36.7
     nr: 48.9
-    lim: 12.3
+    lim: 12.2
     penalties:
-      satFat: 6.9
+      satFat: 6.8
       freeSugar: 0.1
       sodium: 5.3
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 44
@@ -210,26 +209,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 165
-    vitK: 119
+    manganese: 172
+    vitK: 120
     copper: 100
-    thiamin: 61
+    thiamin: 62
     vitA: 52
     niacin: 51
     vitB6: 50
+    iron: 46
     magnesium: 46
     folate: 43
-    iron: 43
     phosphorus: 38
+    pantothenicAcid: 36
     zinc: 36
-    pantothenicAcid: 35
-    vitE: 34
-    vitC: 31
-    selenium: 29
+    vitC: 32
+    vitE: 32
     potassium: 28
+    selenium: 28
     riboflavin: 27
     choline: 17
-    calcium: 10
   processing:
     minimallyProcessedPct: 83.5
     ultraProcessedPct: 0

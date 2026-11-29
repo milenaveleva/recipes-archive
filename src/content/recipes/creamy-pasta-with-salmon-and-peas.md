@@ -128,7 +128,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -137,14 +137,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 41.4
+    nrf: 33.8
+    nr: 42
     lim: 8.2
     penalties:
       satFat: 6.3
       freeSugar: 0
       sodium: 1.8
-    coverage: 0.47
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 32
@@ -173,9 +173,9 @@ nutrition:
     zinc: 41
     folate: 34
     iron: 26
+    vitA: 25
     choline: 24
     potassium: 21
-    vitA: 20
   processing:
     minimallyProcessedPct: 77
     ultraProcessedPct: 13.1

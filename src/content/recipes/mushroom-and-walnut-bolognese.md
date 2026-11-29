@@ -148,7 +148,7 @@ nutrition:
     satFat_g: 3.5
     carbs_g: 67.4
     fiber_g: 15.6
-    sugar_g: 28.2
+    sugar_g: 28.3
     sodium_mg: 1427
     availableCarb_g: 51.8
   glycemic:
@@ -173,14 +173,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 57.3
+    nrf: 42.8
+    nr: 57.9
     lim: 15.1
     penalties:
       satFat: 3.2
       freeSugar: 0.6
       sodium: 11.3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "walnuts"
         pct: 36
@@ -198,13 +198,13 @@ nutrition:
     niacin: 69
     riboflavin: 66
     selenium: 65
-    potassium: 43
-    magnesium: 40
+    potassium: 44
+    magnesium: 41
     thiamin: 38
     iron: 37
     zinc: 36
+    vitE: 35
     phosphorus: 34
-    vitE: 33
     folate: 32
     vitC: 30
     vitA: 24

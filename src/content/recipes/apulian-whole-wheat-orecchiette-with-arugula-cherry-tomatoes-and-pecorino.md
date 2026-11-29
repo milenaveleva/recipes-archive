@@ -116,14 +116,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.4
+    nrf: 29.5
     nr: 41.1
     lim: 11.6
     penalties:
       satFat: 4.7
       freeSugar: 0
       sodium: 6.9
-    coverage: 0.34
+    coverage: 1
     energySources:
       - name: "whole-wheat orecchiette pasta"
         pct: 63

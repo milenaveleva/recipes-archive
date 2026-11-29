@@ -142,7 +142,7 @@ nutrition:
       satFat: 4.2
       freeSugar: 0
       sodium: 7.8
-    coverage: 0.64
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 50

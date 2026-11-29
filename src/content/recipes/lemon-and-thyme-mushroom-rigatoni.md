@@ -126,7 +126,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -135,14 +135,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.4
+    nrf: 26.5
     nr: 33.7
     lim: 7.2
     penalties:
       satFat: 4.7
       freeSugar: 0.1
       sodium: 2.4
-    coverage: 0.34
+    coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
         pct: 55

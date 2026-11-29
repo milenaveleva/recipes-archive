@@ -54,7 +54,7 @@ ingredients:
     quantity: 4
     item: tomatoes
     grams: 400
-    fdcId: 321360
+    fdcId: 170457
     matchConfidence: high
     cooking: boiled
   - raw: 1 bunch fresh thyme
@@ -138,24 +138,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 514
-    energyKj: 2152
-    protein_g: 71.9
-    fat_g: 13.8
-    satFat_g: 2.4
-    carbs_g: 23.1
-    fiber_g: 4.2
-    sugar_g: 8.6
-    sodium_mg: 2343
-    availableCarb_g: 19
+    energyKcal: 505
+    energyKj: 2114
+    protein_g: 72
+    fat_g: 13.4
+    satFat_g: 2.3
+    carbs_g: 21.5
+    fiber_g: 3.3
+    sugar_g: 6.4
+    sodium_mg: 2342
+    availableCarb_g: 18.3
   glycemic:
-    gi: 33
+    gi: 31
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 18
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: 0
@@ -170,19 +170,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.3
-    nr: 79.5
-    lim: 22.2
+    nrf: 52.7
+    nr: 75.2
+    lim: 22.5
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 19.8
+      sodium: 20.1
     coverage: 1
     energySources:
       - name: "mixed sea fish"
-        pct: 40
+        pct: 41
       - name: "mixed seafood"
-        pct: 20
+        pct: 21
       - name: "fish stock"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,27 +191,27 @@ nutrition:
     vitB12: 247
     selenium: 224
     copper: 130
-    manganese: 103
-    niacin: 79
-    vitK: 68
+    manganese: 102
+    niacin: 77
+    vitK: 71
     phosphorus: 66
-    choline: 55
-    vitB6: 53
-    vitC: 51
-    riboflavin: 45
-    vitE: 41
-    potassium: 40
-    iron: 35
+    vitB6: 54
+    choline: 54
+    riboflavin: 42
+    potassium: 39
+    vitE: 38
+    vitC: 37
     magnesium: 35
+    iron: 34
     zinc: 33
-    thiamin: 31
-    vitA: 28
-    folate: 23
+    thiamin: 27
+    folate: 24
     calcium: 21
+    vitA: 20
     pantothenicAcid: 17
     vitD: 10
   processing:
-    minimallyProcessedPct: 87.5
+    minimallyProcessedPct: 87.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

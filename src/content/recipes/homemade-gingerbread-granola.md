@@ -40,8 +40,8 @@ ingredients:
     unit: g
     item: desiccated coconut
     grams: 20
-    fdcId: 170579
-    matchConfidence: medium
+    fdcId: 170170
+    matchConfidence: high
     cooking: baked
   - raw: 40 g honey
     quantity: 40
@@ -82,30 +82,30 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1858
+    energyKcal: 448
+    energyKj: 1872
     protein_g: 9.5
-    fat_g: 23.3
-    satFat_g: 4.8
-    carbs_g: 54
-    fiber_g: 6.5
-    sugar_g: 17.3
+    fat_g: 24.2
+    satFat_g: 5.6
+    carbs_g: 53
+    fiber_g: 7.3
+    sugar_g: 17.7
     sodium_mg: 6
-    availableCarb_g: 47.5
+    availableCarb_g: 45.6
   glycemic:
-    gi: 55
+    gi: 57
     gl: 26
-    giBand: low
+    giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 10
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
@@ -113,27 +113,27 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13
-    nr: 22.3
-    lim: 9.4
+    nrf: 12.9
+    nr: 22.9
+    lim: 9.9
     penalties:
-      satFat: 5.4
-      freeSugar: 3.9
+      satFat: 6.2
+      freeSugar: 3.7
       sodium: 0.1
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 38
       - name: "walnuts"
         pct: 26
       - name: "cold-pressed oil"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 100
     copper: 60
-    selenium: 23
+    selenium: 24
     magnesium: 22
     phosphorus: 19
     thiamin: 18

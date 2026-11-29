@@ -7,7 +7,7 @@ import national from './national-foods.json';
 // Data contract for the bundled food table and its gap fills (scripts/fill-nutrient-gaps.mjs):
 // every value is a finite non-negative number, every non-original value carries
 // provenance from an allowed method, and nothing is imputed from a similar food except the
-// reviewed fat-scaled vitamin E estimates (scripts/nutrient-gap-estimates.json). A
+// reviewed estimates (scripts/nutrient-gap-estimates.json), each from the relative its entry names. A
 // national-table record may also carry a value lent by its twin in another table
 // (national-foods.json `twinFill`, scripts/build-national-foods.mjs).
 
@@ -26,13 +26,15 @@ const PANEL = [
 const TWIN_FILLS = Object.fromEntries(
   (national as unknown as { fdcId: number; twinFill?: Record<string, [number, string]> }[]).map((f) => [f.fdcId, f.twinFill ?? {}]),
 );
-const ESTIMATES = estimates as unknown as Record<string, { field: string; source: string; code: string | number }>;
-/** A fat-scaled estimate is allowed only for the field and relative its reviewed entry names. */
-const isReviewedEstimate = (id: string | number, k: string, prov: string) => {
-  const e = ESTIMATES[String(id)];
-  return !!e && typeof e === 'object' && e.field === k && prov === `ESTIMATED:fat-scaled:${e.source}:${e.code}`;
-};
-const PROVENANCE = /^(ANALYSED:USDA-FDC:\d+#[\d.+]+|CALCULATED:(kcal×4\.184|kJ÷4\.184)|ZERO:[a-z-]+|BORROWED:(USDA-SR|USDA-FOUNDATION|FR-CIQUAL|JP-MEXT|DK-FRIDA|UK-COFID|AU-AFCD|CH-SWISS):[\w-]+)$/;
+type Estimate = { fields?: string[]; source?: string; code?: string | number; zero?: string[] };
+const ESTIMATES = estimates as unknown as Record<string, Estimate | Estimate[]>;
+/** An estimate is allowed only from a relative (or a reviewed zero) that the food's own entry names, for a field it covers. */
+const isReviewedEstimate = (id: string | number, k: string, prov: string) =>
+  ([] as Estimate[]).concat(ESTIMATES[String(id)] ?? []).some((e) =>
+    e.zero
+      ? e.zero.includes(k) && prov === 'ZERO:reviewed'
+      : (!e.fields || e.fields.includes(k)) && new RegExp(`^ESTIMATED:(fat-scaled|solids-scaled|as-is):${e.source}:${e.code}$`).test(prov));
+const PROVENANCE = /^(ANALYSED:USDA-FDC:\d+#[\d.+]+|CALCULATED:(kcal×4\.184|kJ÷4\.184)|ZERO:(?!reviewed$)[a-z-]+|BORROWED:(USDA-SR|USDA-FOUNDATION|FR-CIQUAL|JP-MEXT|DK-FRIDA|UK-COFID|AU-AFCD|CH-SWISS):[\w-]+)$/;
 
 describe('usda-foods.json nutrient data', () => {
   it('stores every nutrient as a finite, non-negative number', () => {

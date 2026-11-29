@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: pumpkin purée
     grams: 50
-    fdcId: 170527
+    fdcId: 168450
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -58,11 +58,11 @@ nutrition:
     energyKj: 388
     protein_g: 1.8
     fat_g: 4.4
-    satFat_g: 0.1
+    satFat_g: 0.6
     carbs_g: 12
     fiber_g: 1.5
     sugar_g: 5.2
-    sodium_mg: 186
+    sodium_mg: 68
     availableCarb_g: 10.5
   glycemic:
     gi: 67
@@ -77,22 +77,22 @@ nutrition:
     points: 5
     category: beverage
     version: "2023"
-    coverage: 0.34
+    coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 68.5
-    nr: 79.7
-    lim: 11.2
+    nrf: 78.7
+    nr: 86.1
+    lim: 7.3
     penalties:
-      satFat: 1.6
+      satFat: 3.2
       freeSugar: 0.9
-      sodium: 8.7
-    coverage: 0.34
+      sodium: 3.2
+    coverage: 1
     energySources:
       - name: "oat milk"
         pct: 81

@@ -143,7 +143,7 @@ nutrition:
       satFat: 14.5
       freeSugar: 3.3
       sodium: 20.7
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "vegan cheese"
         pct: 31

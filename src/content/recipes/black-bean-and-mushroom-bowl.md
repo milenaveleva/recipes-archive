@@ -165,21 +165,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 60.9
+    nrf: 60.2
+    nr: 64.4
     lim: 4.2
     penalties:
       satFat: 1.1
       freeSugar: 0
       sodium: 3.1
-    coverage: 0.73
+    coverage: 1
     energySources:
       - name: "rice-shaped chickpea pasta"
         pct: 37
@@ -197,16 +197,16 @@ nutrition:
     iron: 30
     vitA: 28
     thiamin: 27
-    potassium: 20
-    vitC: 19
+    magnesium: 25
+    potassium: 22
+    vitC: 21
     phosphorus: 19
-    magnesium: 18
     riboflavin: 17
     pantothenicAcid: 16
     vitB6: 16
     niacin: 15
+    vitE: 13
     zinc: 12
-    vitE: 11
   processing:
     minimallyProcessedPct: 61.9
     ultraProcessedPct: 37.1

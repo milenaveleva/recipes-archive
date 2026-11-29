@@ -122,13 +122,13 @@ nutrition:
     score: 3
     band: low
     nrf: 22.2
-    nr: 33.6
+    nr: 33.7
     lim: 11.5
     penalties:
       satFat: 9
       freeSugar: 0
       sodium: 2.5
-    coverage: 0.38
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 46

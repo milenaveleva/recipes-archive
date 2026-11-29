@@ -38,8 +38,8 @@ ingredients:
     unit: g
     item: desiccated coconut
     grams: 50
-    fdcId: 170579
-    matchConfidence: medium
+    fdcId: 170170
+    matchConfidence: high
     cooking: raw
   - raw: 50 g almonds
     quantity: 50
@@ -79,50 +79,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 55
-    energyKj: 229
-    protein_g: 1.4
-    fat_g: 2.1
-    satFat_g: 0.8
-    carbs_g: 8.2
-    fiber_g: 1.2
-    sugar_g: 2.2
+    energyKcal: 56
+    energyKj: 233
+    protein_g: 1.5
+    fat_g: 2.4
+    satFat_g: 1.1
+    carbs_g: 7.8
+    fiber_g: 1.5
+    sugar_g: 2.3
     sodium_mg: 10
-    availableCarb_g: 7
+    availableCarb_g: 6.3
   glycemic:
-    gi: 50
+    gi: 54
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 6
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
-    nr: 44.7
-    lim: 11.6
+    nrf: 33.4
+    nr: 45.6
+    lim: 12.2
     penalties:
-      satFat: 9.1
-      freeSugar: 1.8
+      satFat: 9.9
+      freeSugar: 1.6
       sodium: 0.8
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 46
+        pct: 45
       - name: "desiccated coconut"
-        pct: 18
+        pct: 20
       - name: "almonds"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)

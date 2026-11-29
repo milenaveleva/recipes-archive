@@ -174,7 +174,7 @@ nutrition:
     satFat_g: 8
     carbs_g: 62.8
     fiber_g: 10.1
-    sugar_g: 9.7
+    sugar_g: 9.8
     sodium_mg: 742
     availableCarb_g: 52.7
   glycemic:
@@ -190,7 +190,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -206,7 +206,7 @@ nutrition:
       satFat: 6.7
       freeSugar: 0.6
       sodium: 5.4
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "whole-wheat pita breads"
         pct: 27

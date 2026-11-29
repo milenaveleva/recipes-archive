@@ -128,7 +128,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
@@ -142,7 +142,7 @@ nutrition:
       satFat: 4.4
       freeSugar: 0
       sodium: 7
-    coverage: 0.39
+    coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 51

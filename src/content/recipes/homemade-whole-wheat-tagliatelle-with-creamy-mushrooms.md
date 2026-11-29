@@ -156,23 +156,23 @@ nutrition:
     points: 5
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
-    nr: 40.9
+    nrf: 27.7
+    nr: 43
     lim: 15.3
     penalties:
       satFat: 6.1
       freeSugar: 0
       sodium: 9.2
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 48
@@ -193,17 +193,17 @@ nutrition:
     phosphorus: 49
     thiamin: 47
     zinc: 45
-    vitE: 41
-    magnesium: 41
-    iron: 36
+    magnesium: 43
+    vitE: 42
+    iron: 37
     choline: 34
     calcium: 31
     vitB6: 30
-    potassium: 22
+    vitA: 25
+    potassium: 23
     folate: 21
     vitB12: 20
     vitC: 15
-    vitA: 14
   processing:
     minimallyProcessedPct: 73.9
     ultraProcessedPct: 12.9

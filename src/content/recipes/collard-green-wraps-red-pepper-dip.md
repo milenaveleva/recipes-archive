@@ -151,14 +151,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83
-    nr: 90.2
+    nrf: 83.2
+    nr: 90.5
     lim: 7.3
     penalties:
       satFat: 6.7
       freeSugar: 0
       sodium: 0.5
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "macadamia nuts"
         pct: 55
@@ -172,7 +172,7 @@ nutrition:
     vitK: 998
     vitC: 253
     manganese: 213
-    vitA: 140
+    vitA: 142
     copper: 101
     thiamin: 92
     folate: 90

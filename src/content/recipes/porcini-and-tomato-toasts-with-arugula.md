@@ -31,8 +31,8 @@ ingredients:
     item: mixed tomatoes
     note: preferably colourful
     grams: 500
-    fdcId: 321360
-    matchConfidence: medium
+    fdcId: 170457
+    matchConfidence: high
     cooking: raw
   - raw: 500 g porcini mushrooms
     quantity: 500
@@ -136,79 +136,79 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 741
-    energyKj: 3102
+    energyKcal: 730
+    energyKj: 3055
     protein_g: 14.5
-    fat_g: 51.3
-    satFat_g: 6.8
-    carbs_g: 60.3
-    fiber_g: 9.8
-    sugar_g: 11.6
-    sodium_mg: 722
-    availableCarb_g: 50
+    fat_g: 50.7
+    satFat_g: 6.7
+    carbs_g: 58.3
+    fiber_g: 8.6
+    sugar_g: 8.8
+    sodium_mg: 721
+    availableCarb_g: 49.1
   glycemic:
-    gi: 58
-    gl: 29
+    gi: 56
+    gl: 28
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 28.1
-    nr: 37
-    lim: 8.8
+    nrf: 23.9
+    nr: 32.8
+    lim: 8.9
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 4.2
-    coverage: 0.68
+      sodium: 4.3
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 50
       - name: "slices whole-wheat sourdough bread"
         pct: 26
       - name: "plant-based cooking cream"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 68
     copper: 67
-    thiamin: 65
-    vitK: 61
-    niacin: 58
-    riboflavin: 54
+    vitE: 65
+    vitK: 65
+    thiamin: 61
+    niacin: 56
     pantothenicAcid: 53
-    vitC: 50
-    folate: 47
+    riboflavin: 49
+    folate: 48
     selenium: 47
-    vitB6: 32
+    vitB6: 33
+    vitC: 31
     phosphorus: 29
     manganese: 27
-    magnesium: 23
-    potassium: 23
+    magnesium: 22
+    potassium: 22
     vitD: 19
-    zinc: 19
-    vitA: 18
     iron: 18
+    zinc: 18
+    vitA: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 63.8
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 63.3
+    ultraProcessedPct: 10.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

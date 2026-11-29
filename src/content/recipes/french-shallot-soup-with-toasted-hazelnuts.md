@@ -119,7 +119,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -128,14 +128,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.2
-    nr: 38.7
+    nrf: 20
+    nr: 39.5
     lim: 19.5
     penalties:
       satFat: 4
       freeSugar: 0.1
       sodium: 15.4
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "shallots"
         pct: 28

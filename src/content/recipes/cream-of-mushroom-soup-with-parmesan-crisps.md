@@ -124,7 +124,7 @@ nutrition:
     points: 5
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
@@ -133,14 +133,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7
-    nr: 31.5
+    nrf: 8
+    nr: 32.5
     lim: 24.5
     penalties:
       satFat: 8.6
       freeSugar: 0.2
       sodium: 15.8
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 50
@@ -160,6 +160,7 @@ nutrition:
     phosphorus: 16
     vitK: 14
     calcium: 14
+    vitA: 10
     thiamin: 10
     zinc: 10
   processing:

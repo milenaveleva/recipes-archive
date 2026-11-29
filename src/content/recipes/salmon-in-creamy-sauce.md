@@ -148,7 +148,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: -1.5
     band: anti-inflammatory
@@ -157,14 +157,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
-    nr: 43.9
+    nrf: 32.9
+    nr: 44.4
     lim: 11.5
     penalties:
       satFat: 6.3
       freeSugar: 0.1
       sodium: 5.1
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "salmon fillet"
         pct: 64
@@ -188,8 +188,8 @@ nutrition:
     riboflavin: 32
     copper: 31
     choline: 30
+    vitA: 27
     potassium: 25
-    vitA: 24
     vitC: 24
     manganese: 23
     folate: 22

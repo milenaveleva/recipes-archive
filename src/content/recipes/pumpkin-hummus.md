@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: pumpkin purée
     grams: 120
-    fdcId: 170527
+    fdcId: 168450
     matchConfidence: high
     cooking: raw
   - raw: 82 g chickpeas, dry, keep 120 ml of the cooking liquid
@@ -104,12 +104,12 @@ nutrition:
     satFat_g: 4.5
     carbs_g: 39.2
     fiber_g: 9.3
-    sugar_g: 6.7
-    sodium_mg: 1146
+    sugar_g: 6.8
+    sodium_mg: 1005
     availableCarb_g: 30
   glycemic:
-    gi: 38
-    gl: 11
+    gi: 39
+    gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
@@ -117,10 +117,10 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
@@ -129,13 +129,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.7
+    nrf: 31
     nr: 44.7
-    lim: 15
+    lim: 13.8
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 10.3
+      sodium: 9
     coverage: 1
     energySources:
       - name: "olive oil"

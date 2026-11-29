@@ -231,7 +231,7 @@ nutrition:
       satFat: 2.8
       freeSugar: 0
       sodium: 4.4
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "black beans"
         pct: 35

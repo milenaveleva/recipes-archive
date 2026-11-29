@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: beetroot
     grams: 250
-    fdcId: 169146
+    fdcId: 169145
     matchConfidence: high
     cooking: baked
   - raw: 1 whole garlic bulb
@@ -88,24 +88,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 661
-    energyKj: 2765
+    energyKcal: 660
+    energyKj: 2760
     protein_g: 23.9
     fat_g: 30.2
     satFat_g: 10
-    carbs_g: 80.8
-    fiber_g: 10.5
-    sugar_g: 12.4
-    sodium_mg: 925
-    availableCarb_g: 70.3
+    carbs_g: 80.3
+    fiber_g: 11.5
+    sugar_g: 10.9
+    sodium_mg: 926
+    availableCarb_g: 68.8
   glycemic:
     gi: 53
-    gl: 37
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 75
   nutriScore:
     grade: C
     points: 3
@@ -120,14 +120,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 36.6
+    nrf: 23.6
+    nr: 37.3
     lim: 13.7
     penalties:
       satFat: 7.6
       freeSugar: 0
       sodium: 6.1
-    coverage: 0.52
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 43
@@ -141,17 +141,17 @@ nutrition:
     manganese: 138
     selenium: 137
     vitK: 113
-    copper: 60
+    copper: 61
     riboflavin: 58
     vitB6: 46
     vitB12: 46
+    folate: 45
     zinc: 45
-    folate: 43
     phosphorus: 43
     niacin: 36
-    thiamin: 33
     magnesium: 33
-    pantothenicAcid: 31
+    thiamin: 32
+    pantothenicAcid: 32
     calcium: 31
     iron: 24
     vitC: 21

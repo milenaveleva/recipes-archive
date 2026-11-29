@@ -146,14 +146,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.4
+    nrf: 30.5
     nr: 41.8
     lim: 11.3
     penalties:
       satFat: 4.4
       freeSugar: 0
       sodium: 7
-    coverage: 0.42
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 58
@@ -181,7 +181,7 @@ nutrition:
     pantothenicAcid: 19
     calcium: 19
     folate: 18
-    vitA: 10
+    vitA: 11
     potassium: 10
   processing:
     minimallyProcessedPct: 87.9

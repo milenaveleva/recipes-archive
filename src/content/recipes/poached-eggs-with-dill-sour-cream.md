@@ -22,8 +22,8 @@ ingredients:
     quantity: 4
     item: eggs
     grams: 200
-    fdcId: 172186
-    matchConfidence: medium
+    fdcId: 171287
+    matchConfidence: high
     cooking: boiled
   - raw: 250 g plant-based sour cream
     group: Main ingredients
@@ -106,13 +106,13 @@ nutrition:
   perServing:
     energyKcal: 531
     energyKj: 2223
-    protein_g: 24.2
+    protein_g: 24.3
     fat_g: 27.9
     satFat_g: 5.5
     carbs_g: 44.7
     fiber_g: 4.9
     sugar_g: 1.5
-    sodium_mg: 722
+    sodium_mg: 567
     availableCarb_g: 39.8
   glycemic:
     gi: 62
@@ -124,26 +124,26 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 33.7
-    lim: 11.1
+    nrf: 26.1
+    nr: 35.9
+    lim: 9.8
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 5.9
-    coverage: 0.63
+      sodium: 4.6
+    coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
         pct: 36
@@ -154,25 +154,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 102
-    riboflavin: 48
+    selenium: 104
+    riboflavin: 51
     choline: 44
     folate: 43
     copper: 39
     thiamin: 38
-    pantothenicAcid: 33
+    vitB12: 32
     phosphorus: 31
-    vitB12: 30
     vitE: 28
+    pantothenicAcid: 27
     zinc: 24
     vitA: 23
     niacin: 21
     iron: 20
+    vitB6: 19
     magnesium: 19
     manganese: 19
-    vitB6: 18
+    vitC: 16
+    vitD: 14
     vitK: 14
-    vitD: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 53.5
@@ -183,6 +184,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

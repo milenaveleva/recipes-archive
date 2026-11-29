@@ -149,7 +149,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
@@ -163,7 +163,7 @@ nutrition:
       satFat: 4.9
       freeSugar: 0.3
       sodium: 7
-    coverage: 0.46
+    coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
         pct: 48

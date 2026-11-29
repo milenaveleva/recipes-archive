@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: Greek yogurt or skyr
     grams: 100
-    fdcId: 330137
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 80 g fresh mango
@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1229
-    protein_g: 11
-    fat_g: 6.5
-    satFat_g: 2.4
-    carbs_g: 51.8
+    energyKcal: 312
+    energyKj: 1304
+    protein_g: 10.3
+    fat_g: 8.8
+    satFat_g: 3.6
+    carbs_g: 52
     fiber_g: 7.8
-    sugar_g: 30.5
+    sugar_g: 30.9
     sodium_mg: 65
-    availableCarb_g: 44
+    availableCarb_g: 44.2
   glycemic:
     gi: 51
     gl: 22
@@ -115,7 +115,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -124,23 +124,23 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 49.8
-    nr: 62.4
-    lim: 12.5
+    score: 6
+    band: moderate
+    nrf: 44.5
+    nr: 58.2
+    lim: 13.7
     penalties:
-      satFat: 4.1
-      freeSugar: 7.4
-      sodium: 1
-    coverage: 0.98
+      satFat: 5.7
+      freeSugar: 7
+      sodium: 0.9
+    coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 29
+        pct: 27
       - name: "freeze-dried mango"
-        pct: 22
+        pct: 21
       - name: "Greek yogurt or skyr"
-        pct: 10
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,16 +155,15 @@ nutrition:
     pantothenicAcid: 17
     thiamin: 16
     vitB6: 16
-    vitB12: 15
+    vitB12: 16
     vitE: 13
     zinc: 13
     niacin: 12
     iron: 11
-    calcium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 96.9
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 97.1
+    ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

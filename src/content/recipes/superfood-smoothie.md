@@ -102,26 +102,26 @@ nutrition:
     energyKj: 1540
     protein_g: 7.4
     fat_g: 18.2
-    satFat_g: 2.4
+    satFat_g: 2.5
     carbs_g: 52.5
-    fiber_g: 10.7
+    fiber_g: 13
     sugar_g: 35.1
     sodium_mg: 198
-    availableCarb_g: 41.7
+    availableCarb_g: 39.4
   glycemic:
     gi: 54
-    gl: 22
+    gl: 21
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 35
   nutriScore:
     grade: C
     points: 6
     category: beverage
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -129,14 +129,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.6
-    nr: 58.3
-    lim: 10.7
+    nrf: 50.8
+    nr: 60.8
+    lim: 10.1
     penalties:
-      satFat: 4
+      satFat: 3.3
       freeSugar: 4.4
       sodium: 2.3
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "macadamia nuts"
         pct: 25
@@ -150,19 +150,19 @@ nutrition:
     vitC: 78
     manganese: 74
     copper: 64
-    thiamin: 32
+    thiamin: 34
     magnesium: 28
-    vitK: 19
+    vitK: 21
     iron: 17
     phosphorus: 17
-    vitE: 15
+    vitE: 16
+    pantothenicAcid: 16
     potassium: 15
     vitB6: 14
-    folate: 13
+    folate: 14
+    riboflavin: 13
+    niacin: 13
     zinc: 13
-    niacin: 12
-    pantothenicAcid: 11
-    riboflavin: 10
     selenium: 10
   processing:
     minimallyProcessedPct: 89.2

@@ -151,10 +151,10 @@ nutrition:
     energyKj: 2950
     protein_g: 37
     fat_g: 26
-    satFat_g: 2.6
+    satFat_g: 3
     carbs_g: 89.5
     fiber_g: 23.9
-    sugar_g: 17.1
+    sugar_g: 18.9
     sodium_mg: 1181
     availableCarb_g: 65.6
   glycemic:
@@ -167,10 +167,10 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -178,14 +178,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.3
-    nr: 67.6
-    lim: 10.4
+    nrf: 57.5
+    nr: 67.8
+    lim: 10.3
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.9
       sodium: 7.3
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 23
@@ -202,7 +202,7 @@ nutrition:
     folate: 107
     magnesium: 56
     vitC: 55
-    vitA: 53
+    vitA: 54
     iron: 53
     riboflavin: 51
     zinc: 48

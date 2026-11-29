@@ -82,22 +82,22 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 46.8
-    nr: 61.4
+    nrf: 47.7
+    nr: 62.2
     lim: 14.5
     penalties:
       satFat: 5.8
       freeSugar: 0
       sodium: 8.7
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 58
@@ -120,6 +120,7 @@ nutrition:
     niacin: 12
     vitB6: 12
     zinc: 11
+    vitA: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 80.6

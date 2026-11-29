@@ -137,14 +137,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 35.3
+    nrf: 27.4
+    nr: 35.4
     lim: 8
     penalties:
       satFat: 3.4
       freeSugar: 0.2
       sodium: 4.5
-    coverage: 0.47
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 42
@@ -168,7 +168,7 @@ nutrition:
     iron: 28
     pantothenicAcid: 25
     riboflavin: 23
-    vitE: 21
+    vitE: 22
     calcium: 19
     vitK: 13
     potassium: 13

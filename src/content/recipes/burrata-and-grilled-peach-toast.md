@@ -111,7 +111,7 @@ nutrition:
       satFat: 11.5
       freeSugar: 0
       sodium: 4.9
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "burrata cheese"
         pct: 44

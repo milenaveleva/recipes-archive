@@ -149,7 +149,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
@@ -163,7 +163,7 @@ nutrition:
       satFat: 4.2
       freeSugar: 0
       sodium: 2.3
-    coverage: 0.37
+    coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
         pct: 56

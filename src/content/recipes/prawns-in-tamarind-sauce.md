@@ -124,21 +124,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 2
     band: poor
-    nrf: 13.5
-    nr: 36.9
+    nrf: 15.8
+    nr: 39.2
     lim: 23.4
     penalties:
       satFat: 1.5
       freeSugar: 4.4
       sodium: 17.5
-    coverage: 0.61
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 50
@@ -158,6 +158,7 @@ nutrition:
     thiamin: 30
     vitB6: 30
     selenium: 30
+    vitE: 21
     potassium: 18
     pantothenicAcid: 14
     iron: 13

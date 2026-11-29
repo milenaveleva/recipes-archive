@@ -39,9 +39,9 @@ ingredients:
     unit: g
     item: sage
     note: fresh
-    grams: 4
-    fdcId: 170935
-    matchConfidence: medium
+    grams: 15
+    fdcId: 82011069
+    matchConfidence: high
     cooking: fried
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
@@ -88,16 +88,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2276
+    energyKcal: 542
+    energyKj: 2268
     protein_g: 18.6
-    fat_g: 21
+    fat_g: 20.9
     satFat_g: 5
-    carbs_g: 78.1
-    fiber_g: 10.8
+    carbs_g: 77.8
+    fiber_g: 10.7
     sugar_g: 5.7
     sodium_mg: 856
-    availableCarb_g: 67.3
+    availableCarb_g: 67.2
   glycemic:
     gi: 50
     gl: 34
@@ -108,26 +108,26 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 57.3
-    lim: 11.5
+    nrf: 45.6
+    nr: 57.1
+    lim: 11.4
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 6.8
-    coverage: 0.41
+      sodium: 6.9
+    coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
         pct: 52
@@ -138,33 +138,34 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 122
     selenium: 121
-    manganese: 120
     vitA: 80
     copper: 54
     niacin: 39
-    magnesium: 36
+    magnesium: 35
     phosphorus: 32
     vitC: 31
     vitE: 31
     thiamin: 30
-    zinc: 29
-    vitB6: 27
-    pantothenicAcid: 25
-    vitK: 24
+    zinc: 28
+    pantothenicAcid: 26
+    vitB6: 25
     calcium: 23
-    iron: 21
+    iron: 20
     folate: 18
     riboflavin: 17
     potassium: 14
+    vitK: 11
   processing:
-    minimallyProcessedPct: 88.6
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

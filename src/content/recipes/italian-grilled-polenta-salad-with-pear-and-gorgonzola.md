@@ -161,7 +161,7 @@ nutrition:
       satFat: 6.8
       freeSugar: 0.5
       sodium: 6.3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "cornmeal or polenta"
         pct: 37

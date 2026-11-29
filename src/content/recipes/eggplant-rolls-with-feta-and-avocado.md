@@ -37,7 +37,7 @@ ingredients:
     quantity: 1
     item: avocado
     grams: 150
-    fdcId: 171707
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
   - raw: 50 g pitted green olives
@@ -95,16 +95,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1622
-    protein_g: 13.1
-    fat_g: 31.3
-    satFat_g: 11.8
-    carbs_g: 17.4
-    fiber_g: 8.6
-    sugar_g: 7.1
-    sodium_mg: 1116
-    availableCarb_g: 8.8
+    energyKcal: 408
+    energyKj: 1706
+    protein_g: 13
+    fat_g: 33.6
+    satFat_g: 11.9
+    carbs_g: 17.8
+    fiber_g: 9.1
+    sugar_g: 6.3
+    sodium_mg: 1119
+    availableCarb_g: 8.6
   glycemic:
     gi: 10
     gl: 1
@@ -126,45 +126,45 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.7
-    nr: 45.5
-    lim: 27.8
+    nrf: 16.4
+    nr: 42.9
+    lim: 26.5
     penalties:
-      satFat: 15.2
+      satFat: 14.6
       freeSugar: 0
-      sodium: 12.5
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 46
-      - name: "olive oil"
-        pct: 21
+        pct: 43
       - name: "avocado"
-        pct: 15
+        pct: 20
+      - name: "olive oil"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 58
-    riboflavin: 51
+    vitK: 67
+    riboflavin: 54
     vitB12: 48
-    copper: 37
-    pantothenicAcid: 31
+    pantothenicAcid: 36
+    vitB6: 31
     calcium: 30
-    vitE: 26
-    vitB6: 26
+    copper: 30
+    vitE: 24
     phosphorus: 24
-    zinc: 23
+    zinc: 24
+    folate: 23
     manganese: 21
     selenium: 20
-    vitC: 18
-    folate: 17
-    thiamin: 15
-    niacin: 13
+    thiamin: 17
+    niacin: 16
+    potassium: 15
+    vitC: 14
     magnesium: 13
-    potassium: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 47.1
+    minimallyProcessedPct: 49.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

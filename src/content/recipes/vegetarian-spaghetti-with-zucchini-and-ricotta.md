@@ -39,8 +39,8 @@ ingredients:
     quantity: 2
     item: zucchini
     grams: 400
-    fdcId: 168565
-    matchConfidence: medium
+    fdcId: 169291
+    matchConfidence: high
     cooking: fried
   - raw: 100 g green beans
     quantity: 100
@@ -109,16 +109,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2601
-    protein_g: 26
-    fat_g: 23.1
+    energyKcal: 614
+    energyKj: 2568
+    protein_g: 23
+    fat_g: 23
     satFat_g: 5.8
     carbs_g: 87.3
-    fiber_g: 13.8
-    sugar_g: 5.6
-    sodium_mg: 290
-    availableCarb_g: 73.5
+    fiber_g: 13.6
+    sugar_g: 10.6
+    sodium_mg: 300
+    availableCarb_g: 73.7
   glycemic:
     gi: 48
     gl: 35
@@ -129,29 +129,29 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
-    coverage: 0.71
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 7
-    band: high
-    nrf: 54.4
-    nr: 61.6
-    lim: 7.2
+    score: 6
+    band: moderate
+    nrf: 45.5
+    nr: 52.8
+    lim: 7.3
     penalties:
-      satFat: 4.7
-      freeSugar: 0.5
-      sodium: 2
-    coverage: 0.6
+      satFat: 4.8
+      freeSugar: 0.4
+      sodium: 2.1
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 45
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 19
       - name: "ricotta cheese"
@@ -159,29 +159,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 274
-    manganese: 163
+    vitK: 282
+    manganese: 161
     selenium: 134
-    vitC: 96
-    copper: 84
-    magnesium: 51
-    niacin: 49
-    phosphorus: 48
-    zinc: 48
-    vitB6: 39
-    thiamin: 38
-    pantothenicAcid: 38
-    riboflavin: 37
-    iron: 36
-    potassium: 31
-    folate: 29
-    vitE: 24
-    vitA: 23
-    calcium: 22
+    copper: 72
+    vitC: 65
+    niacin: 46
+    riboflavin: 45
+    magnesium: 44
+    vitB6: 42
+    thiamin: 40
+    phosphorus: 39
+    zinc: 38
+    pantothenicAcid: 32
+    folate: 31
+    iron: 31
+    vitE: 26
+    potassium: 22
+    calcium: 21
+    vitA: 20
     vitB12: 18
   processing:
-    minimallyProcessedPct: 75.8
-    ultraProcessedPct: 12.2
+    minimallyProcessedPct: 75.5
+    ultraProcessedPct: 12.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

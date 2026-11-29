@@ -64,7 +64,7 @@ ingredients:
     item: dried wakame seaweed
     grams: 5
     milliliters: 14.7868
-    fdcId: 170496
+    fdcId: 82020984
     matchConfidence: high
     cooking: boiled
   - raw: 1 green onion/scallion
@@ -76,18 +76,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 275
-    protein_g: 5.8
+    energyKcal: 67
+    energyKj: 282
+    protein_g: 6
     fat_g: 2.9
     satFat_g: 0.4
-    carbs_g: 5.3
-    fiber_g: 1.1
+    carbs_g: 5.8
+    fiber_g: 1.6
     sugar_g: 1.5
-    sodium_mg: 654
-    availableCarb_g: 4.2
+    sodium_mg: 705
+    availableCarb_g: 4.1
   glycemic:
-    gi: 33
+    gi: 32
     gl: 1
     giBand: low
     glBand: low
@@ -101,40 +101,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 13
-    nr: 59.7
-    lim: 46.6
+    score: 3
+    band: low
+    nrf: 22.3
+    nr: 71
+    lim: 48.7
     penalties:
       satFat: 3.3
       freeSugar: 0
-      sodium: 43.3
+      sodium: 45.5
     coverage: 1
     energySources:
       - name: "miso"
-        pct: 51
+        pct: 50
       - name: "soft/silken tofu"
-        pct: 46
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 20
-    manganese: 16
-    vitK: 11
-    selenium: 10
+    vitK: 18
+    manganese: 15
+    selenium: 12
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 2.7
+    minimallyProcessedPct: 5.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-06-28"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -17,8 +17,8 @@ ingredients:
     unit: g
     item: cremini mushrooms
     grams: 500
-    fdcId: 169403
-    matchConfidence: medium
+    fdcId: 168434
+    matchConfidence: high
     cooking: boiled
   - raw: 3 shallots
     group: For the soup
@@ -123,16 +123,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1671
-    protein_g: 10
-    fat_g: 20.8
+    energyKcal: 388
+    energyKj: 1624
+    protein_g: 10.7
+    fat_g: 20.7
     satFat_g: 2.7
-    carbs_g: 46.1
-    fiber_g: 6.7
-    sugar_g: 5.8
-    sodium_mg: 1462
-    availableCarb_g: 39.3
+    carbs_g: 42.7
+    fiber_g: 4.1
+    sugar_g: 5.4
+    sodium_mg: 1467
+    availableCarb_g: 38.6
   glycemic:
     gi: 59
     gl: 23
@@ -140,13 +140,13 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 5
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
@@ -155,44 +155,43 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.6
-    nr: 29
-    lim: 19.4
+    nrf: 10.4
+    nr: 30.4
+    lim: 20
     penalties:
       satFat: 3.4
       freeSugar: 0.1
-      sodium: 15.9
-    coverage: 0.92
+      sodium: 16.4
+    coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 37
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 17
-      - name: "truffle oil or truffle paste"
+      - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitD: 176
-    niacin: 63
-    copper: 56
-    thiamin: 46
-    selenium: 41
-    riboflavin: 38
+    selenium: 90
+    copper: 89
+    riboflavin: 61
+    niacin: 44
+    thiamin: 41
+    pantothenicAcid: 31
+    folate: 29
     vitE: 28
-    folate: 28
-    phosphorus: 18
-    vitB6: 17
-    zinc: 17
+    phosphorus: 22
+    vitB6: 21
+    zinc: 21
+    potassium: 16
+    manganese: 15
     magnesium: 14
-    choline: 13
     vitK: 11
-    manganese: 11
-    potassium: 10
   processing:
-    minimallyProcessedPct: 30.6
-    ultraProcessedPct: 29.4
-    band: moderately-processed
+    minimallyProcessedPct: 28.6
+    ultraProcessedPct: 30.2
+    band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:

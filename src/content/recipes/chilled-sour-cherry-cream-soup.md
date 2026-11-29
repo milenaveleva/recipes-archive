@@ -74,7 +74,7 @@ nutrition:
     satFat_g: 8.1
     carbs_g: 28.4
     fiber_g: 3.2
-    sugar_g: 20.8
+    sugar_g: 21.6
     sodium_mg: 21
     availableCarb_g: 25.2
   glycemic:
@@ -90,22 +90,22 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.62
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 21
-    nr: 37.6
-    lim: 16.6
+    nrf: 23.2
+    nr: 38.8
+    lim: 15.6
     penalties:
-      satFat: 16.2
+      satFat: 15.3
       freeSugar: 0
       sodium: 0.3
-    coverage: 0.62
+    coverage: 1
     energySources:
       - name: "plant-based whipping cream"
         pct: 29
@@ -120,6 +120,7 @@ nutrition:
     manganese: 26
     vitE: 19
     vitC: 14
+    vitA: 12
     iron: 12
     magnesium: 12
     vitB6: 10

@@ -178,7 +178,7 @@ nutrition:
       satFat: 5.2
       freeSugar: 0
       sodium: 5.7
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "whole-grain sourdough bread"
         pct: 28

@@ -158,14 +158,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 59.6
+    nrf: 39.8
+    nr: 59.8
     lim: 20
     penalties:
       satFat: 8.3
       freeSugar: 0.7
       sodium: 10.9
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "vegetable oil"
         pct: 28
@@ -181,7 +181,7 @@ nutrition:
     copper: 60
     riboflavin: 55
     manganese: 48
-    vitC: 39
+    vitC: 40
     folate: 39
     phosphorus: 36
     choline: 34

@@ -31,7 +31,7 @@ ingredients:
     quantity: 2
     item: ripe medium avocados
     grams: 300
-    fdcId: 171707
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -96,68 +96,74 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1600
-    protein_g: 5.3
-    fat_g: 23.2
-    satFat_g: 8.5
-    carbs_g: 42.8
-    fiber_g: 9.8
-    sugar_g: 27.9
-    sodium_mg: 27
-    availableCarb_g: 33.1
+    energyKcal: 412
+    energyKj: 1726
+    protein_g: 5.1
+    fat_g: 26.6
+    satFat_g: 8.8
+    carbs_g: 43.4
+    fiber_g: 10.6
+    sugar_g: 26.6
+    sodium_mg: 30
+    availableCarb_g: 32.8
   glycemic:
-    gi: 50
+    gi: 51
     gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
-    coverage: 0.74
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.8
-    nr: 42.8
-    lim: 24
+    score: 3
+    band: low
+    nrf: 20.9
+    nr: 39.7
+    lim: 18.8
     penalties:
-      satFat: 15.1
-      freeSugar: 8.6
+      satFat: 10.6
+      freeSugar: 7.8
       sodium: 0.3
-    coverage: 0.67
+    coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 39
+        pct: 36
       - name: "ripe medium avocados"
-        pct: 24
+        pct: 29
       - name: "pitted dates"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 98
-    manganese: 46
-    vitC: 34
-    magnesium: 24
-    iron: 22
-    pantothenicAcid: 20
-    vitE: 19
-    potassium: 14
-    zinc: 14
-    phosphorus: 12
+    copper: 88
+    manganese: 48
+    vitC: 28
+    pantothenicAcid: 28
+    magnesium: 25
+    iron: 24
+    vitE: 18
+    folate: 18
+    vitK: 17
+    vitB6: 17
+    potassium: 16
+    zinc: 15
+    niacin: 13
+    phosphorus: 13
+    riboflavin: 12
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 50.5
-    ultraProcessedPct: 49.5
+    minimallyProcessedPct: 54.1
+    ultraProcessedPct: 45.9
     band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

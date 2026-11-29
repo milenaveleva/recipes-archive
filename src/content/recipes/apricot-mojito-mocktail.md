@@ -102,7 +102,7 @@ nutrition:
     points: 3
     category: beverage
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -110,14 +110,14 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 88.6
-    nr: 106.3
-    lim: 17.6
+    nrf: 89.2
+    nr: 106.6
+    lim: 17.4
     penalties:
       satFat: 0.3
-      freeSugar: 16.8
+      freeSugar: 16.6
       sodium: 0.6
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "apricots"
         pct: 73

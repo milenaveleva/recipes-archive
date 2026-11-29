@@ -28,7 +28,7 @@ ingredients:
     quantity: 1
     item: ripe avocado
     grams: 150
-    fdcId: 171707
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
   - raw: 100 g frozen green peas
@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 494
-    energyKj: 2065
-    protein_g: 22.9
-    fat_g: 15.1
-    satFat_g: 4.9
-    carbs_g: 73.3
-    fiber_g: 12.8
-    sugar_g: 7.4
-    sodium_mg: 442
-    availableCarb_g: 60.5
+    energyKcal: 514
+    energyKj: 2149
+    protein_g: 22.8
+    fat_g: 17.4
+    satFat_g: 5.2
+    carbs_g: 73.6
+    fiber_g: 13.3
+    sugar_g: 6.5
+    sodium_mg: 444
+    availableCarb_g: 60.3
   glycemic:
     gi: 49
     gl: 30
@@ -135,55 +135,55 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 52.1
-    lim: 9.9
+    nrf: 41.5
+    nr: 50.3
+    lim: 8.8
     penalties:
-      satFat: 5.9
+      satFat: 5
       freeSugar: 0.1
-      sodium: 3.9
-    coverage: 0.32
+      sodium: 3.8
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 57
-      - name: "Parmesan cheese"
-        pct: 17
+        pct: 55
       - name: "ripe avocado"
-        pct: 12
+        pct: 16
+      - name: "Parmesan cheese"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 144
+    vitK: 153
+    manganese: 124
     selenium: 123
-    manganese: 123
-    copper: 71
-    vitC: 40
-    niacin: 37
-    phosphorus: 37
-    zinc: 35
+    copper: 64
+    niacin: 40
+    phosphorus: 38
+    vitC: 36
+    folate: 36
+    zinc: 36
     magnesium: 34
-    thiamin: 31
-    folate: 30
-    pantothenicAcid: 25
-    riboflavin: 24
+    thiamin: 33
+    pantothenicAcid: 31
+    riboflavin: 28
+    vitB6: 26
     calcium: 24
-    iron: 22
-    vitB6: 21
-    vitA: 19
+    iron: 23
+    vitA: 20
     vitE: 16
+    potassium: 13
     vitB12: 12
-    potassium: 11
   processing:
-    minimallyProcessedPct: 76.5
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 77.4
+    ultraProcessedPct: 6.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

@@ -164,14 +164,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.2
+    nrf: 22.3
     nr: 35.6
     lim: 13.4
     penalties:
       satFat: 9.8
       freeSugar: 0
       sodium: 3.6
-    coverage: 0.68
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 39

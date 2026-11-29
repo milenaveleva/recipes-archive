@@ -160,7 +160,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -176,7 +176,7 @@ nutrition:
       satFat: 5.9
       freeSugar: 0.1
       sodium: 7.3
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "brown lentils"
         pct: 38

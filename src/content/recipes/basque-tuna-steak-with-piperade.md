@@ -165,7 +165,7 @@ nutrition:
       satFat: 3.3
       freeSugar: 0
       sodium: 12.5
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "fresh tuna steak"
         pct: 43

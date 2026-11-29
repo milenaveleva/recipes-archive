@@ -137,10 +137,10 @@ nutrition:
     energyKj: 3345
     protein_g: 36.6
     fat_g: 25.9
-    satFat_g: 3.1
+    satFat_g: 3.2
     carbs_g: 116.8
     fiber_g: 27.6
-    sugar_g: 32.9
+    sugar_g: 33
     sodium_mg: 602
     availableCarb_g: 89.2
   glycemic:
@@ -158,15 +158,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 64.2
-    nr: 69.6
+    nrf: 65.1
+    nr: 70.5
     lim: 5.4
     penalties:
       satFat: 2
@@ -189,15 +189,15 @@ nutrition:
     folate: 143
     iron: 80
     vitC: 76
-    magnesium: 66
+    magnesium: 68
     thiamin: 61
     vitB6: 59
-    potassium: 53
+    potassium: 54
     vitA: 51
     zinc: 48
     pantothenicAcid: 43
     phosphorus: 42
-    vitE: 37
+    vitE: 41
     riboflavin: 36
     choline: 28
     niacin: 24

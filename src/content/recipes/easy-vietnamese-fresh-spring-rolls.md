@@ -29,14 +29,14 @@ ingredients:
     quantity: 2
     item: eggs
     grams: 100
-    fdcId: 172185
-    matchConfidence: medium
+    fdcId: 171287
+    matchConfidence: high
     cooking: fried
   - raw: ½ ripe avocado
     quantity: 0.5
     item: ripe avocado
     grams: 75
-    fdcId: 171707
+    fdcId: 171705
     matchConfidence: high
     cooking: raw
   - raw: ½ cucumber
@@ -62,16 +62,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 70
-    energyKj: 292
-    protein_g: 2.7
-    fat_g: 3.3
+    energyKcal: 73
+    energyKj: 305
+    protein_g: 3
+    fat_g: 3.5
     satFat_g: 0.8
-    carbs_g: 7.5
-    fiber_g: 1.3
-    sugar_g: 1.1
-    sodium_mg: 42
-    availableCarb_g: 6.2
+    carbs_g: 7.6
+    fiber_g: 1.5
+    sugar_g: 0.9
+    sodium_mg: 40
+    availableCarb_g: 6.1
   glycemic:
     gi: 44
     gl: 3
@@ -93,27 +93,27 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.3
-    nr: 64.8
-    lim: 8.5
+    nrf: 54.4
+    nr: 62.3
+    lim: 8
     penalties:
-      satFat: 5.9
+      satFat: 5.6
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 37
+        pct: 33
       - name: "rice paper sheets"
-        pct: 31
+        pct: 30
       - name: "ripe avocado"
-        pct: 21
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 17
-    vitK: 13
-    selenium: 10
+    vitK: 15
+    selenium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

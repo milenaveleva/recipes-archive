@@ -77,7 +77,7 @@ ingredients:
     unit: medium
     item: sweet potato
     grams: 200
-    fdcId: 169306
+    fdcId: 168482
     matchConfidence: high
     cooking: baked
   - raw: 15–20 Brussels sprouts
@@ -128,7 +128,7 @@ ingredients:
     item: cashews
     note: a few
     grams: 10
-    fdcId: 170572
+    fdcId: 170162
     matchConfidence: high
     cooking: raw
   - raw: salt, a few pinches
@@ -147,16 +147,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1330
+    energyKcal: 312
+    energyKj: 1306
     protein_g: 11.5
-    fat_g: 11.2
+    fat_g: 11.1
     satFat_g: 1.6
-    carbs_g: 46.1
-    fiber_g: 11.3
-    sugar_g: 10.1
-    sodium_mg: 762
-    availableCarb_g: 34.9
+    carbs_g: 45.1
+    fiber_g: 11.9
+    sugar_g: 12.2
+    sodium_mg: 786
+    availableCarb_g: 33.2
   glycemic:
     gi: 47
     gl: 16
@@ -164,13 +164,13 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -179,43 +179,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.7
-    nr: 89.8
-    lim: 13
+    nrf: 80.4
+    nr: 94
+    lim: 13.6
     penalties:
       satFat: 2.5
       freeSugar: 0.1
-      sodium: 10.4
-    coverage: 0.88
+      sodium: 10.9
+    coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 25
+        pct: 26
       - name: "olive oil"
         pct: 19
       - name: "sweet potato"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 117
-    vitC: 103
-    copper: 56
-    manganese: 51
+    vitK: 118
+    vitC: 98
+    copper: 54
+    vitA: 44
+    manganese: 42
     thiamin: 37
-    vitB6: 36
-    vitA: 34
-    folate: 25
-    niacin: 22
+    vitB6: 37
+    folate: 24
+    magnesium: 22
     riboflavin: 21
-    magnesium: 21
-    potassium: 21
+    niacin: 21
     iron: 20
     phosphorus: 20
+    potassium: 20
     zinc: 19
-    vitE: 16
-    pantothenicAcid: 15
+    vitE: 17
+    pantothenicAcid: 17
+    choline: 10
   processing:
-    minimallyProcessedPct: 93.6
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -64,9 +64,10 @@ ingredients:
     item: wild garlic
     note: ramsons
     grams: 100
-    fdcId: 169246
-    matchConfidence: medium
+    fdcId: 169994
+    matchConfidence: high
     cooking: baked
+    proxyOk: true
   - raw: 100 g grated light cheese
     quantity: 100
     unit: g
@@ -86,24 +87,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 935
-    protein_g: 14.2
+    energyKcal: 221
+    energyKj: 924
+    protein_g: 14.3
     fat_g: 3.9
-    satFat_g: 1.5
-    carbs_g: 32.7
+    satFat_g: 1.6
+    carbs_g: 31.9
     fiber_g: 4.6
-    sugar_g: 1.9
-    sodium_mg: 486
-    availableCarb_g: 28.1
+    sugar_g: 1.8
+    sodium_mg: 484
+    availableCarb_g: 27.3
   glycemic:
-    gi: 66
-    gl: 19
+    gi: 65
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 1
@@ -115,19 +116,19 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 29.4
-    nr: 42.3
-    lim: 12.9
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 45.3
+    lim: 13
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 9.4
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 69
+        pct: 70
       - name: "grated light cheese"
         pct: 11
       - name: "plain cottage cheese"
@@ -135,19 +136,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 67
+    manganese: 66
     selenium: 34
     copper: 24
-    phosphorus: 21
+    phosphorus: 22
     zinc: 18
-    riboflavin: 16
+    riboflavin: 17
+    vitK: 16
     magnesium: 16
     thiamin: 15
     niacin: 14
     vitB12: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 82.3
+    minimallyProcessedPct: 82.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

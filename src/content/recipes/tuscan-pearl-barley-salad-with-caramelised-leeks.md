@@ -155,7 +155,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
@@ -169,7 +169,7 @@ nutrition:
       satFat: 4.3
       freeSugar: 0
       sodium: 8.2
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "pearl barley"
         pct: 45

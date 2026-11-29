@@ -18,13 +18,44 @@ course: Main Course
 lists:
   - Kifli favourites
 ingredients:
-  - raw: 1 kg mixed vegetables, e.g. zucchini, squash, broccoli, kohlrabi, spinach, chard, peas, butternut squash, radish, spring onions
-    quantity: 1
-    unit: kg
-    item: mixed vegetables
-    note: e.g. zucchini, squash, broccoli, kohlrabi, spinach, chard, peas, butternut squash, radish, spring onions
-    grams: 1000
-    fdcId: 170472
+  - raw: 200 g zucchini
+    quantity: 200
+    unit: g
+    item: zucchini
+    grams: 200
+    fdcId: 169291
+    matchConfidence: high
+    cooking: blanched
+  - raw: 200 g butternut squash
+    quantity: 200
+    unit: g
+    item: butternut squash
+    grams: 200
+    fdcId: 169295
+    matchConfidence: high
+    cooking: blanched
+  - raw: 200 g broccoli
+    quantity: 200
+    unit: g
+    item: broccoli
+    grams: 200
+    fdcId: 170379
+    matchConfidence: high
+    cooking: blanched
+  - raw: 200 g kohlrabi
+    quantity: 200
+    unit: g
+    item: kohlrabi
+    grams: 200
+    fdcId: 168424
+    matchConfidence: high
+    cooking: blanched
+  - raw: 200 g spinach
+    quantity: 200
+    unit: g
+    item: spinach
+    grams: 200
+    fdcId: 168462
     matchConfidence: high
     cooking: blanched
   - raw: 8 eggs, boiled for 6 minutes and peeled
@@ -82,78 +113,78 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2364
-    protein_g: 20.7
-    fat_g: 38.6
-    satFat_g: 7.3
-    carbs_g: 33.9
-    fiber_g: 11.1
-    sugar_g: 8.3
-    sodium_mg: 601
-    availableCarb_g: 22.8
+    energyKcal: 476
+    energyKj: 1990
+    protein_g: 18.4
+    fat_g: 38.8
+    satFat_g: 7.4
+    carbs_g: 16.8
+    fiber_g: 5.8
+    sugar_g: 5.2
+    sodium_mg: 582
+    availableCarb_g: 11
   glycemic:
-    gi: 14
-    gl: 3
+    gi: 21
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 44
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
-    band: moderate
-    nrf: 37.4
-    nr: 48.4
-    lim: 11.1
+    score: 7
+    band: high
+    nrf: 61.7
+    nr: 74.8
+    lim: 13.1
     penalties:
-      satFat: 6.5
+      satFat: 7.7
       freeSugar: 0
-      sodium: 4.6
-    coverage: 0.99
+      sodium: 5.3
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
-      - name: "mixed vegetables"
-        pct: 29
+        pct: 52
       - name: "eggs"
-        pct: 27
+        pct: 32
+      - name: "butternut squash"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 81
-    vitA: 79
-    selenium: 61
-    riboflavin: 59
-    choline: 57
-    manganese: 44
-    vitE: 41
-    pantothenicAcid: 34
+    vitK: 273
+    vitC: 92
+    vitA: 73
+    selenium: 64
+    riboflavin: 52
+    vitE: 51
+    choline: 51
+    folate: 37
+    pantothenicAcid: 36
     vitB12: 34
-    copper: 31
-    phosphorus: 27
-    zinc: 24
-    iron: 23
-    folate: 22
-    vitB6: 21
-    thiamin: 18
-    magnesium: 16
-    niacin: 14
-    potassium: 12
-    vitC: 11
+    manganese: 34
+    vitB6: 33
+    copper: 32
+    iron: 25
+    phosphorus: 25
+    magnesium: 23
+    potassium: 21
+    zinc: 19
+    thiamin: 16
+    calcium: 13
     vitD: 10
-    calcium: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 99.8
     ultraProcessedPct: 0

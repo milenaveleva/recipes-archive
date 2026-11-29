@@ -126,21 +126,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 3
     band: low
-    nrf: 21.1
-    nr: 38
+    nrf: 21.2
+    nr: 38.1
     lim: 16.9
     penalties:
       satFat: 8.5
       freeSugar: 0.1
       sodium: 8.2
-    coverage: 0.52
+    coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 37

@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: plain or Greek yoghurt
     grams: 130
-    fdcId: 330137
+    fdcId: 171304
     matchConfidence: high
     cooking: baked
   - raw: 1 small head cauliflower
@@ -75,16 +75,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1201
-    protein_g: 13.7
-    fat_g: 10.9
-    satFat_g: 1.4
-    carbs_g: 35.5
+    energyKcal: 299
+    energyKj: 1250
+    protein_g: 13.3
+    fat_g: 12.4
+    satFat_g: 2.2
+    carbs_g: 35.6
     fiber_g: 7.4
-    sugar_g: 5.1
+    sugar_g: 5.3
     sodium_mg: 74
-    availableCarb_g: 28.1
+    availableCarb_g: 28.3
   glycemic:
     gi: 56
     gl: 16
@@ -98,27 +98,27 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 68.5
-    nr: 72.1
-    lim: 3.6
+    nrf: 65.5
+    nr: 70.2
+    lim: 4.7
     penalties:
-      satFat: 2.5
+      satFat: 3.6
       freeSugar: 0
       sodium: 1.1
-    coverage: 0.77
+    coverage: 1
     energySources:
       - name: "whole-wheat self-raising flour"
-        pct: 45
+        pct: 43
       - name: "curry sauce"
-        pct: 20
+        pct: 19
       - name: "head cauliflower"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,8 +143,8 @@ nutrition:
     potassium: 15
     iron: 14
   processing:
-    minimallyProcessedPct: 66.5
-    ultraProcessedPct: 33.5
+    minimallyProcessedPct: 67.8
+    ultraProcessedPct: 32.2
     band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
