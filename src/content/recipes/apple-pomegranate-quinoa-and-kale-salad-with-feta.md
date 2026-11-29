@@ -13,25 +13,25 @@ prepTime: PT5M
 cookTime: PT20M
 totalTime: PT25M
 cuisine: American
-course: Side Dish
+course: Main Course
 ingredients:
-  - raw: 57 g quinoa, dry
+  - raw: 320 g quinoa, dry
     group: Salad
-    quantity: 57
+    quantity: 320
     unit: g
     item: quinoa
     note: dry
-    grams: 57
+    grams: 320
     fdcId: 168874
     matchConfidence: medium
     cooking: boiled
-  - raw: 120 ml water
+  - raw: 640 ml water
     group: Salad
-    quantity: 120
+    quantity: 640
     unit: ml
     item: water
-    grams: 120.2
-    milliliters: 120
+    grams: 641.1
+    milliliters: 640
     fdcId: 174158
     matchConfidence: high
     excludeFromNutrition: true
@@ -164,27 +164,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1096
-    protein_g: 5.9
-    fat_g: 15.5
-    satFat_g: 2.8
-    carbs_g: 26.7
-    fiber_g: 4.6
-    sugar_g: 12.6
-    sodium_mg: 272
-    availableCarb_g: 22.1
+    energyKcal: 504
+    energyKj: 2108
+    protein_g: 15.2
+    fat_g: 19.5
+    satFat_g: 3.3
+    carbs_g: 68.9
+    fiber_g: 9.2
+    sugar_g: 14.6
+    sodium_mg: 275
+    availableCarb_g: 59.7
   glycemic:
-    gi: 49
-    gl: 11
+    gi: 52
+    gl: 31
     giBand: low
     glBand: medium
-    glBasis: portion
+    glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -196,40 +196,46 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.7
-    nr: 50
-    lim: 13.2
+    nrf: 38.9
+    nr: 46.3
+    lim: 7.4
     penalties:
-      satFat: 5.4
-      freeSugar: 3.3
-      sodium: 4.5
+      satFat: 3.3
+      freeSugar: 1.7
+      sodium: 2.4
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 23
       - name: "quinoa"
-        pct: 20
+        pct: 58
+      - name: "extra virgin olive oil"
+        pct: 12
       - name: "walnuts"
-        pct: 20
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 111
-    manganese: 39
+    manganese: 97
+    copper: 65
+    magnesium: 45
     vitC: 38
-    copper: 24
-    riboflavin: 21
-    magnesium: 14
-    folate: 13
-    vitE: 12
-    vitB6: 12
-    calcium: 12
-    phosphorus: 12
-    thiamin: 11
+    riboflavin: 35
+    folate: 35
+    phosphorus: 35
+    vitB6: 30
+    zinc: 29
+    thiamin: 27
+    iron: 25
+    vitE: 23
+    pantothenicAcid: 16
+    selenium: 16
+    calcium: 14
+    potassium: 14
+    niacin: 12
+    choline: 11
     vitA: 10
-    zinc: 10
   processing:
-    minimallyProcessedPct: 90.4
+    minimallyProcessedPct: 95
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
