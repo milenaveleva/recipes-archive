@@ -13,7 +13,7 @@ prepTime: PT20M
 cookTime: PT30M
 totalTime: PT50M
 cuisine: Indian
-course: Side Dish
+course: Appetizer
 ingredients:
   - raw: 1 medium cauliflower, cut into florets
     group: Cauliflower

@@ -10,7 +10,7 @@ source:
   kcalPerServing: 749
 servings: 2
 cuisine: Korean
-course: Side Dish
+course: Appetizer
 ingredients:
   - raw: 450 g extra firm tofu, pressed and cut into 1 cm cubes
     group: Tofu
