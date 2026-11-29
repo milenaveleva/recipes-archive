@@ -13,7 +13,7 @@ prepTime: PT5M
 cookTime: PT15M
 totalTime: PT20M
 cuisine: Japanese
-course: Sauce
+course: Condiment
 ingredients:
   - raw: 10 g kombu (dried kelp)
     quantity: 10
