@@ -19,8 +19,8 @@ ingredients:
     quantity: 1
     item: white sweet potato
     grams: 200
-    fdcId: 168482
-    matchConfidence: medium
+    fdcId: 84009039
+    matchConfidence: high
     cooking: baked
   - raw: 1 small head cauliflower
     quantity: 1
@@ -116,22 +116,20 @@ ingredients:
     unit: tbsp
     item: oregano
     note: fresh
-    grams: 1.5
+    grams: 4.8
     milliliters: 44.3604
-    fdcId: 171328
-    matchConfidence: medium
+    fdcId: 9000119
+    matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: 1 tbsp smoked paprika
     quantity: 1
     unit: tbsp
     item: smoked paprika
     grams: 6.8
     milliliters: 14.7868
-    fdcId: 171329
-    matchConfidence: medium
+    fdcId: 9000108
+    matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -161,76 +159,76 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 775
-    energyKj: 3242
-    protein_g: 27.3
-    fat_g: 32.1
+    energyKcal: 823
+    energyKj: 3441
+    protein_g: 26.9
+    fat_g: 32.4
     satFat_g: 5.4
-    carbs_g: 112.8
-    fiber_g: 31.5
-    sugar_g: 41.7
-    sodium_mg: 371
-    availableCarb_g: 81.3
+    carbs_g: 126.9
+    fiber_g: 31.7
+    sugar_g: 42.5
+    sodium_mg: 323
+    availableCarb_g: 95.2
   glycemic:
-    gi: 39
-    gl: 31
+    gi: 53
+    gl: 49
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 0.84
   inflammation:
     score: -1.7
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.49
+    aromaticAdjustment: -0.44
   balance:
     score: 9
     band: excellent
-    nrf: 115.4
-    nr: 121.2
+    nrf: 93.8
+    nr: 99.7
     lim: 5.9
     penalties:
-      satFat: 3.5
+      satFat: 3.9
       freeSugar: 0.3
-      sodium: 2.1
-    coverage: 0.99
+      sodium: 1.7
+    coverage: 0.82
     energySources:
       - name: "white sweet potato"
-        pct: 22
+        pct: 27
       - name: "pumpkin seeds"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 331
-    vitC: 226
-    vitA: 206
-    manganese: 167
-    copper: 146
-    folate: 108
-    vitB6: 100
-    pantothenicAcid: 97
+    vitK: 320
+    vitC: 258
+    manganese: 193
+    copper: 144
+    folate: 103
     magnesium: 91
-    potassium: 83
-    iron: 81
-    phosphorus: 68
-    riboflavin: 54
-    vitE: 51
-    zinc: 50
-    thiamin: 47
-    niacin: 47
-    choline: 44
-    calcium: 35
-    selenium: 19
+    potassium: 84
+    pantothenicAcid: 82
+    iron: 78
+    vitB6: 76
+    phosphorus: 67
+    vitA: 64
+    zinc: 48
+    vitE: 46
+    riboflavin: 45
+    niacin: 40
+    choline: 40
+    thiamin: 35
+    calcium: 32
+    selenium: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -239,6 +237,7 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

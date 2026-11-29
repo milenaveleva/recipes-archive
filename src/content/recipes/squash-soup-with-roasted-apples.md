@@ -63,12 +63,11 @@ ingredients:
     quantity: 1
     unit: tsp
     item: garam masala
-    grams: 2
+    grams: 2.8
     milliliters: 4.92892
-    fdcId: 170924
-    matchConfidence: medium
+    fdcId: 9000110
+    matchConfidence: high
     cooking: fried
-    proxyOk: true
   - raw: ½ tsp ground ginger
     quantity: 0.5
     unit: tsp
@@ -149,23 +148,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 539
-    energyKj: 2254
+    energyKj: 2257
     protein_g: 9.7
     fat_g: 36.8
     satFat_g: 9.2
-    carbs_g: 51.4
+    carbs_g: 51.6
     fiber_g: 9.3
     sugar_g: 18.7
-    sodium_mg: 1197
-    availableCarb_g: 42.1
+    sodium_mg: 1198
+    availableCarb_g: 42.3
   glycemic:
     gi: 48
-    gl: 20
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 57
   nutriScore:
     grade: B
     points: 2
@@ -180,8 +179,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.6
-    nr: 74.9
+    nrf: 55.4
+    nr: 74.7
     lim: 19.3
     penalties:
       satFat: 9.5
@@ -200,9 +199,9 @@ nutrition:
   micronutrients:
     vitA: 161
     thiamin: 74
-    manganese: 63
+    manganese: 61
     vitC: 50
-    copper: 46
+    copper: 45
     vitE: 39
     magnesium: 38
     vitB6: 32
@@ -211,10 +210,10 @@ nutrition:
     potassium: 28
     folate: 27
     phosphorus: 24
-    iron: 22
+    iron: 23
     riboflavin: 20
-    zinc: 17
     vitK: 16
+    zinc: 16
     calcium: 12
   processing:
     minimallyProcessedPct: 87.6

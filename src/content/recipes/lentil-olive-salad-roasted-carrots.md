@@ -61,10 +61,9 @@ ingredients:
     item: smoked paprika
     grams: 2.3
     milliliters: 4.92892
-    fdcId: 171329
-    matchConfidence: medium
+    fdcId: 9000108
+    matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: 1 tsp ground cumin
     group: Roasted carrots
     quantity: 1
@@ -135,6 +134,7 @@ ingredients:
     fdcId: 171724
     matchConfidence: medium
     cooking: raw
+    proxyOk: true
   - raw: 70 g Castelvetrano olives, pitted and chopped
     group: Lentil salad
     quantity: 70

@@ -19,8 +19,8 @@ ingredients:
     quantity: 1
     item: orange sweet potato
     grams: 200
-    fdcId: 168482
-    matchConfidence: medium
+    fdcId: 2346404
+    matchConfidence: high
     cooking: baked
   - raw: 2 oyster mushrooms
     quantity: 2
@@ -74,10 +74,9 @@ ingredients:
     quantity: 1
     item: zest of orange
     grams: 2
-    fdcId: 169097
-    matchConfidence: medium
+    fdcId: 169103
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: ½ tbsp sesame seeds, toasted
     quantity: 0.5
     unit: tbsp
@@ -94,20 +93,18 @@ ingredients:
     item: smoked paprika
     grams: 2.3
     milliliters: 4.92892
-    fdcId: 171329
-    matchConfidence: medium
+    fdcId: 9000108
+    matchConfidence: high
     cooking: fried
-    proxyOk: true
   - raw: ½ tbsp coconut aminos
     quantity: 0.5
     unit: tbsp
     item: coconut aminos
-    grams: 6.8
+    grams: 9
     milliliters: 7.3934
-    fdcId: 172473
-    matchConfidence: medium
+    fdcId: 9000122
+    matchConfidence: high
     cooking: fried
-    proxyOk: true
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -128,49 +125,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2111
-    protein_g: 11.9
-    fat_g: 27
+    energyKcal: 502
+    energyKj: 2100
+    protein_g: 11.3
+    fat_g: 27.7
     satFat_g: 3.8
-    carbs_g: 62.3
-    fiber_g: 16.5
-    sugar_g: 12.5
-    sodium_mg: 401
-    availableCarb_g: 45.8
+    carbs_g: 60.6
+    fiber_g: 19.5
+    sugar_g: 19.1
+    sodium_mg: 326
+    availableCarb_g: 41.1
   glycemic:
-    gi: 40
-    gl: 18
-    giBand: low
-    glBand: low
+    gi: 56
+    gl: 22
+    giBand: medium
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.59
   inflammation:
     score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 75.3
-    nr: 82.7
-    lim: 7.5
+    nrf: 50.8
+    nr: 60.8
+    lim: 10
     penalties:
-      satFat: 3.8
-      freeSugar: 0.2
-      sodium: 3.5
-    coverage: 1
+      satFat: 6.4
+      freeSugar: 0.8
+      sodium: 2.8
+    coverage: 0.57
     energySources:
       - name: "orange sweet potato"
-        pct: 34
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 24
       - name: "avocado"
@@ -178,28 +175,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 154
-    copper: 92
-    pantothenicAcid: 85
-    vitK: 60
-    vitB6: 53
-    manganese: 52
-    riboflavin: 51
-    niacin: 51
-    folate: 44
-    potassium: 39
-    vitC: 36
-    magnesium: 34
-    vitE: 33
-    thiamin: 31
-    phosphorus: 29
-    iron: 27
+    copper: 101
+    manganese: 63
+    vitC: 60
+    vitK: 57
+    pantothenicAcid: 55
+    niacin: 49
+    potassium: 45
+    vitB6: 43
+    riboflavin: 41
+    folate: 38
+    magnesium: 30
+    vitE: 29
+    phosphorus: 27
     zinc: 27
-    choline: 15
-    selenium: 15
+    thiamin: 26
+    iron: 24
     calcium: 13
+    selenium: 13
+    vitA: 12
+    choline: 10
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

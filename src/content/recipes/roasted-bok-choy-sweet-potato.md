@@ -19,8 +19,8 @@ ingredients:
     quantity: 1
     item: Japanese sweet potato
     grams: 250
-    fdcId: 168482
-    matchConfidence: medium
+    fdcId: 81002045
+    matchConfidence: high
     cooking: baked
   - raw: 4 baby bok choy
     quantity: 4
@@ -81,20 +81,18 @@ ingredients:
     item: smoked paprika
     grams: 2.3
     milliliters: 4.92892
-    fdcId: 171329
-    matchConfidence: medium
+    fdcId: 9000108
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 1 tsp chipotle powder
     quantity: 1
     unit: tsp
     item: chipotle powder
     grams: 2.7
     milliliters: 4.92892
-    fdcId: 171319
-    matchConfidence: medium
+    fdcId: 9000109
+    matchConfidence: high
     cooking: fried
-    proxyOk: true
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -125,27 +123,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1953
-    protein_g: 10.7
-    fat_g: 19.4
+    energyKcal: 570
+    energyKj: 2386
+    protein_g: 8.9
+    fat_g: 20.3
     satFat_g: 2.7
-    carbs_g: 69.6
-    fiber_g: 13.6
-    sugar_g: 19.3
-    sodium_mg: 389
-    availableCarb_g: 56
+    carbs_g: 102.6
+    fiber_g: 12.9
+    sugar_g: 20.5
+    sodium_mg: 234
+    availableCarb_g: 89.7
   glycemic:
-    gi: 42
-    gl: 23
+    gi: 50
+    gl: 45
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 5
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -154,46 +152,44 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 126.5
-    nr: 135
-    lim: 8.5
+    score: 8
+    band: high
+    nrf: 85
+    nr: 90.8
+    lim: 5.8
     penalties:
-      satFat: 2.9
-      freeSugar: 2
-      sodium: 3.6
+      satFat: 2.4
+      freeSugar: 1.6
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "Japanese sweet potato"
-        pct: 46
+        pct: 56
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 21
       - name: "baby bok choy"
-        pct: 7
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 250
-    vitK: 183
-    vitC: 141
-    copper: 73
-    vitB6: 66
-    manganese: 60
-    folate: 49
-    pantothenicAcid: 47
-    potassium: 39
-    vitE: 34
-    thiamin: 34
-    riboflavin: 34
-    magnesium: 34
-    iron: 32
-    calcium: 31
+    vitC: 206
+    vitK: 179
+    folate: 74
+    vitA: 73
+    manganese: 71
+    vitB6: 65
+    copper: 65
+    potassium: 42
+    vitE: 40
+    thiamin: 40
+    pantothenicAcid: 35
+    magnesium: 33
+    calcium: 32
+    iron: 29
+    riboflavin: 28
     niacin: 24
     phosphorus: 23
-    zinc: 18
-    choline: 11
-    selenium: 10
+    zinc: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -202,6 +198,7 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

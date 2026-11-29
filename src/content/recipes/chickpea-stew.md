@@ -78,12 +78,11 @@ ingredients:
     quantity: 2
     unit: tsp
     item: za'atar
-    grams: 2
+    grams: 6
     milliliters: 9.85784
-    fdcId: 170938
-    matchConfidence: medium
+    fdcId: 9000115
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
     unit: tbsp
@@ -122,16 +121,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 600
-    energyKj: 2509
-    protein_g: 27.1
-    fat_g: 21.4
-    satFat_g: 3
+    energyKcal: 611
+    energyKj: 2554
+    protein_g: 27.4
+    fat_g: 22.5
+    satFat_g: 3.2
     carbs_g: 84.8
-    fiber_g: 21.1
+    fiber_g: 21.2
     sugar_g: 20.4
-    sodium_mg: 131
-    availableCarb_g: 63.7
+    sodium_mg: 189
+    availableCarb_g: 63.6
   glycemic:
     gi: 37
     gl: 23
@@ -139,7 +138,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -6
@@ -147,52 +146,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.26
+    aromaticAdjustment: -0.21
   balance:
-    score: 9
-    band: excellent
-    nrf: 88
-    nr: 91.7
-    lim: 3.6
+    score: 8
+    band: high
+    nrf: 85.6
+    nr: 89.8
+    lim: 4.1
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0.2
-      sodium: 1
-    coverage: 1
+      sodium: 1.3
+    coverage: 0.99
     energySources:
       - name: "chickpeas"
-        pct: 56
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 20
       - name: "cauliflower rice"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 219
-    manganese: 204
-    folate: 94
-    vitK: 73
+    manganese: 200
+    folate: 93
     copper: 73
-    vitB6: 71
+    vitB6: 70
+    vitK: 59
     pantothenicAcid: 58
-    iron: 52
+    iron: 51
     choline: 41
     vitE: 39
     thiamin: 39
     potassium: 39
-    riboflavin: 35
-    zinc: 33
+    riboflavin: 34
     magnesium: 32
-    phosphorus: 32
+    zinc: 32
+    phosphorus: 31
     niacin: 25
-    vitA: 23
-    calcium: 15
+    vitA: 24
+    calcium: 14
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

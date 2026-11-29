@@ -57,10 +57,9 @@ ingredients:
     unit: g
     item: mixed microgreens
     grams: 15
-    fdcId: 170095
-    matchConfidence: medium
+    fdcId: 9000113
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: ½ avocado
     group: Wraps
     quantity: 0.5
@@ -121,18 +120,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 876
-    energyKj: 3665
-    protein_g: 17.7
-    fat_g: 77.1
-    satFat_g: 11.8
-    carbs_g: 47.2
-    fiber_g: 26
+    energyKcal: 874
+    energyKj: 3655
+    protein_g: 17.5
+    fat_g: 76.8
+    satFat_g: 11.7
+    carbs_g: 47.3
+    fiber_g: 26.3
     sugar_g: 14.9
-    sodium_mg: 108
-    availableCarb_g: 21.2
+    sodium_mg: 110
+    availableCarb_g: 21
   glycemic:
-    gi: 16
+    gi: 17
     gl: 3
     giBand: low
     glBand: low
@@ -144,7 +143,7 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
@@ -152,11 +151,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.4
-    nr: 88.7
+    nrf: 83
+    nr: 90.2
     lim: 7.3
     penalties:
-      satFat: 6.8
+      satFat: 6.7
       freeSugar: 0
       sodium: 0.5
     coverage: 0.98
@@ -170,26 +169,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 988
-    vitC: 257
-    manganese: 208
-    vitA: 141
-    copper: 98
-    thiamin: 93
-    folate: 91
+    vitK: 998
+    vitC: 253
+    manganese: 213
+    vitA: 140
+    copper: 101
+    thiamin: 92
+    folate: 90
     vitE: 80
-    vitB6: 79
-    pantothenicAcid: 56
-    riboflavin: 55
+    vitB6: 78
+    riboflavin: 56
+    pantothenicAcid: 54
     calcium: 53
-    magnesium: 51
-    niacin: 43
-    potassium: 37
-    iron: 31
+    magnesium: 52
+    iron: 43
+    niacin: 42
+    potassium: 38
     phosphorus: 25
-    zinc: 23
+    zinc: 24
     choline: 17
-    selenium: 12
+    selenium: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

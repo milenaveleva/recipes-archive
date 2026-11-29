@@ -82,12 +82,11 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Italian seasoning
-    grams: 3
+    grams: 3.3
     milliliters: 14.7868
-    fdcId: 171328
-    matchConfidence: medium
+    fdcId: 9000107
+    matchConfidence: high
     cooking: fried
-    proxyOk: true
   - raw: 1 tbsp tomato paste
     quantity: 1
     unit: tbsp
@@ -142,14 +141,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2294
-    protein_g: 15.9
-    fat_g: 30.1
+    energyKcal: 550
+    energyKj: 2300
+    protein_g: 16
+    fat_g: 30.2
     satFat_g: 3.5
     carbs_g: 67.4
     fiber_g: 15.6
-    sugar_g: 28.3
+    sugar_g: 28.2
     sodium_mg: 1427
     availableCarb_g: 51.8
   glycemic:
@@ -167,16 +166,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.33
+    aromaticAdjustment: -0.28
   balance:
     score: 6
     band: moderate
     nrf: 42.1
-    nr: 57.2
-    lim: 15.2
+    nr: 57.3
+    lim: 15.1
     penalties:
       satFat: 3.2
       freeSugar: 0.6
@@ -192,24 +191,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 173
-    manganese: 106
-    vitB6: 83
+    copper: 172
+    manganese: 103
     pantothenicAcid: 82
-    niacin: 70
-    riboflavin: 67
+    vitB6: 82
+    niacin: 69
+    riboflavin: 66
     selenium: 65
-    potassium: 44
-    magnesium: 41
+    potassium: 43
+    magnesium: 40
     thiamin: 38
+    iron: 37
     zinc: 36
-    vitE: 35
-    iron: 34
     phosphorus: 34
-    folate: 33
-    vitC: 29
-    vitK: 28
+    vitE: 33
+    folate: 32
+    vitC: 30
     vitA: 24
+    vitK: 20
     choline: 20
     calcium: 19
   processing:

@@ -10678,6 +10678,52 @@
    "fs": 0,
    "fsRule": "plant-milk-unsweetened"
   },
+  "9000108": {
+   "fs": 0,
+   "fsRule": "intact-plant"
+  },
+  "9000109": {
+   "fs": 0,
+   "fsRule": "intact-plant"
+  },
+  "9000110": {
+   "fs": 0,
+   "fsRule": "intact-plant"
+  },
+  "9000113": {
+   "fv": true,
+   "age": "produce"
+  },
+  "9000114": {
+   "fv": true,
+   "age": "produce"
+  },
+  "9000117": {
+   "age": "starch"
+  },
+  "9000119": {
+   "fs": 0,
+   "fsRule": "intact-plant"
+  },
+  "9000120": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true,
+   "age": "produce"
+  },
+  "9000121": {
+   "fs": 0.5,
+   "fsRule": "last-resort"
+  },
+  "9000122": {
+   "fs": 0.5,
+   "fsRule": "last-resort"
+  },
+  "9000123": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "age": "starch"
+  },
   "81001001": {
    "fs": 0.42,
    "fsRule": "step5:grain",

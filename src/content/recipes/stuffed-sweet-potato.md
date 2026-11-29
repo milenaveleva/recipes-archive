@@ -84,11 +84,10 @@ ingredients:
     quantity: 1
     item: lime
     note: cut into wedges
-    grams: 30
-    fdcId: 168156
-    matchConfidence: medium
+    grams: 67
+    fdcId: 168155
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 45 ml lemon juice
     quantity: 45
     unit: ml
@@ -137,24 +136,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 676
-    energyKj: 2827
-    protein_g: 12.9
-    fat_g: 26.5
+    energyKcal: 688
+    energyKj: 2880
+    protein_g: 13.2
+    fat_g: 26.6
     satFat_g: 3.8
-    carbs_g: 106.2
-    fiber_g: 22.2
-    sugar_g: 26.9
-    sodium_mg: 302
-    availableCarb_g: 84
+    carbs_g: 110.7
+    fiber_g: 24
+    sugar_g: 27.6
+    sodium_mg: 303
+    availableCarb_g: 86.8
   glycemic:
-    gi: 42
-    gl: 34
+    gi: 41
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: 0
@@ -168,43 +167,43 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 93.8
-    nr: 99.1
-    lim: 5.4
+    nrf: 95.6
+    nr: 100.8
+    lim: 5.1
     penalties:
-      satFat: 2.8
-      freeSugar: 0.6
+      satFat: 2.7
+      freeSugar: 0.5
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 18
-      - name: "avocado"
         pct: 17
+      - name: "avocado"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 270
-    vitC: 119
-    copper: 100
+    vitC: 131
+    copper: 104
     manganese: 86
-    pantothenicAcid: 82
-    vitB6: 72
+    pantothenicAcid: 84
+    vitB6: 73
     vitK: 65
-    vitE: 50
+    vitE: 51
     folate: 48
     potassium: 48
-    thiamin: 39
+    thiamin: 40
+    magnesium: 38
     riboflavin: 37
-    magnesium: 37
-    niacin: 30
-    iron: 25
+    niacin: 31
+    iron: 27
     phosphorus: 25
     zinc: 23
     choline: 17
-    calcium: 15
+    calcium: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

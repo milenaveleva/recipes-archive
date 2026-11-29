@@ -70,6 +70,7 @@ const CATEGORY = {
 // kana; extend this as recipes need more foods.
 const CURATED_EN = {
   '16025': 'Mirin, hon-mirin (sweet rice seasoning)',
+  '02045': 'Sweet potato, Japanese (satsumaimo), with skin, raw',
   '08016': 'Shimeji, buna-shimeji mushroom, raw',
   '08017': 'Shimeji, buna-shimeji mushroom, boiled',
   '08015': 'Shimeji, hatake-shimeji mushroom, raw',

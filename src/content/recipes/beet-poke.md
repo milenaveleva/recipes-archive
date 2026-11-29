@@ -35,10 +35,9 @@ ingredients:
     item: mixed greens
     grams: 72
     milliliters: 473.176
-    fdcId: 169249
-    matchConfidence: medium
+    fdcId: 84009788
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 30 g green onions
     quantity: 30
     unit: g
@@ -52,8 +51,8 @@ ingredients:
     unit: g
     item: radish microgreens
     grams: 15
-    fdcId: 170095
-    matchConfidence: medium
+    fdcId: 9000114
+    matchConfidence: high
     cooking: raw
   - raw: ½ avocado
     quantity: 0.5
@@ -101,12 +100,11 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: coconut aminos
-    grams: 6.8
+    grams: 9
     milliliters: 7.3934
-    fdcId: 172473
-    matchConfidence: medium
+    fdcId: 9000122
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -118,30 +116,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2177
-    protein_g: 13
-    fat_g: 26.9
-    satFat_g: 3.9
-    carbs_g: 68.1
-    fiber_g: 21.1
-    sugar_g: 40.1
-    sodium_mg: 609
-    availableCarb_g: 47
+    energyKcal: 532
+    energyKj: 2224
+    protein_g: 13.4
+    fat_g: 26.4
+    satFat_g: 3.7
+    carbs_g: 71.6
+    fiber_g: 21.6
+    sugar_g: 42.6
+    sodium_mg: 688
+    availableCarb_g: 50.1
   glycemic:
-    gi: 52
-    gl: 24
+    gi: 53
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 18
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -149,52 +147,51 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 73.4
-    nr: 82.6
-    lim: 9.2
+    nrf: 68
+    nr: 78.1
+    lim: 10.1
     penalties:
-      satFat: 3.7
-      freeSugar: 0.4
-      sodium: 5.1
-    coverage: 0.98
+      satFat: 3.5
+      freeSugar: 1
+      sodium: 5.6
+    coverage: 0.9
     energySources:
       - name: "beets"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 23
-      - name: "avocado"
         pct: 22
+      - name: "avocado"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 253
-    folate: 125
-    vitC: 104
-    manganese: 84
-    copper: 83
-    vitA: 52
-    potassium: 48
-    vitB6: 45
-    pantothenicAcid: 42
-    magnesium: 40
+    vitK: 178
+    folate: 122
+    vitC: 98
+    manganese: 85
+    copper: 84
+    potassium: 51
+    magnesium: 48
+    vitB6: 41
+    pantothenicAcid: 40
     vitE: 38
-    riboflavin: 37
-    iron: 33
-    niacin: 29
-    thiamin: 28
-    zinc: 26
-    phosphorus: 24
-    calcium: 14
-    choline: 12
-    selenium: 10
+    riboflavin: 35
+    iron: 35
+    zinc: 27
+    thiamin: 24
+    niacin: 24
+    phosphorus: 23
+    vitA: 22
+    calcium: 18
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 96.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

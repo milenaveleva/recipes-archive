@@ -19,12 +19,11 @@ ingredients:
     unit: ml
     item: macadamia nut milk
     note: unsweetened
-    grams: 276.9
+    grams: 250
     milliliters: 250
-    fdcId: 9000101
-    matchConfidence: medium
+    fdcId: 9000106
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 30 g almond flour
     quantity: 30
     unit: g
@@ -92,54 +91,53 @@ ingredients:
     unit: g
     item: fresh berries
     grams: 50
-    fdcId: 171711
-    matchConfidence: medium
+    fdcId: 82013997
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1676
-    protein_g: 15.8
-    fat_g: 29.1
-    satFat_g: 1.3
-    carbs_g: 24.7
-    fiber_g: 10.8
-    sugar_g: 8
-    sodium_mg: 205
-    availableCarb_g: 13.9
+    energyKcal: 398
+    energyKj: 1664
+    protein_g: 15.9
+    fat_g: 30.1
+    satFat_g: 1.6
+    carbs_g: 21.4
+    fiber_g: 11.7
+    sugar_g: 4.4
+    sodium_mg: 112
+    availableCarb_g: 9.7
   glycemic:
-    gi: 25
-    gl: 3
+    gi: 26
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 0.92
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 55.1
-    nr: 59.1
-    lim: 4
+    nrf: 64.8
+    nr: 68.2
+    lim: 3.4
     penalties:
-      satFat: 1.8
+      satFat: 2.2
       freeSugar: 0
-      sodium: 2.2
-    coverage: 0.89
+      sodium: 1.2
+    coverage: 0.19
     energySources:
       - name: "almond flour"
-        pct: 43
+        pct: 44
       - name: "chia seeds"
         pct: 15
       - name: "hemp seeds"
@@ -147,29 +145,31 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 97
-    copper: 83
-    vitE: 57
-    magnesium: 55
-    phosphorus: 39
+    manganese: 94
+    copper: 78
+    magnesium: 53
+    vitC: 49
+    vitE: 49
+    phosphorus: 38
     selenium: 30
-    zinc: 27
-    riboflavin: 26
-    thiamin: 25
-    niacin: 24
-    iron: 23
-    calcium: 14
-    potassium: 11
+    zinc: 26
+    riboflavin: 25
+    thiamin: 24
+    niacin: 23
+    iron: 21
+    calcium: 15
+    folate: 13
+    potassium: 12
     vitB6: 10
-    folate: 10
   processing:
-    minimallyProcessedPct: 89.6
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 89.3
+    ultraProcessedPct: 10.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

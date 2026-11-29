@@ -31,5 +31,15 @@
   "9000102": { "nova": 4, "reason": "soy drink, unsweetened, unfortified — formulated plant-milk substitute (ultra-processed), as USDA 1999630" },
   "9000103": { "nova": 4, "reason": "oat drink, unsweetened, unfortified — formulated plant-milk substitute (ultra-processed), as USDA 2257046" },
   "9000104": { "nova": 3, "reason": "reduced-fat canned coconut milk — canned coconut milk with more water, as USDA 170173" },
-  "9000105": { "nova": 4, "reason": "collagen peptides — an industrial protein hydrolysate, which NOVA lists among ultra-processed food substances (Monteiro 2019)" }
+  "9000105": { "nova": 4, "reason": "collagen peptides — an industrial protein hydrolysate, which NOVA lists among ultra-processed food substances (Monteiro 2019)" },
+  "9000106": { "nova": 4, "reason": "macadamia drink, unsweetened, unfortified — formulated plant-milk substitute (pea protein, gums, natural flavours), as 9000101" },
+  "9000108": { "nova": 1, "reason": "smoked paprika — ground, smoke-dried spice pepper; the 'smoked' name reads as smoked-food processing to the rules" },
+  "9000111": { "nova": 4, "reason": "liquid smoke — industrial wood-smoke condensate used as a flavouring, a substance NOVA lists among ultra-processed food ingredients (Monteiro 2019)" },
+  "9000112": { "nova": 4, "reason": "umami seasoning — salt blend with yeast extract and natural flavour, flavour-enhancer markers of ultra-processing" },
+  "9000116": { "nova": 4, "reason": "creatine monohydrate — industrially synthesised isolated substance, not a food (Monteiro 2019)" },
+  "9000117": { "nova": 4, "reason": "pea protein isolate — an industrial protein isolate, which NOVA lists among ultra-processed food substances (Monteiro 2019)" },
+  "9000118": { "nova": 4, "reason": "sunflower lecithin — an industrially extracted emulsifier (E322), a cosmetic-additive class NOVA ties to ultra-processing" },
+  "9000121": { "nova": 3, "reason": "unsweetened ketchup — tomato concentrate with vinegar, salt and spices, no sugar, sweetener or cosmetic additive (processed); the 'ketchup' name reads as the sweetened condiment to the rules" },
+  "9000122": { "nova": 3, "reason": "coconut aminos — coconut-blossom sap aged with sea salt, a processed condiment like soy sauce, with no cosmetic additive" },
+  "9000123": { "nova": 4, "reason": "chickpea rice — chickpeas extruded with potato starch and xanthan gum (a thickener, cosmetic-additive marker)" }
 }

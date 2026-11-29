@@ -12,7 +12,7 @@ servings: 1
 prepTime: PT10M
 totalTime: PT10M
 cuisine: American
-course: Dessert
+course: Main Course
 ingredients:
   - raw: 70 g mixed berries
     quantity: 70
@@ -96,21 +96,19 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: sunflower lecithin
-    grams: 6.8
+    grams: 3.75
     milliliters: 7.3934
-    fdcId: 171426
-    matchConfidence: medium
+    fdcId: 9000118
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 30 g pea protein
     quantity: 30
     unit: g
     item: pea protein
     grams: 30
-    fdcId: 174275
-    matchConfidence: medium
+    fdcId: 9000117
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 25 g collagen peptides
     quantity: 25
     unit: g
@@ -124,8 +122,8 @@ ingredients:
     unit: g
     item: creatine
     grams: 2.5
-    matchConfidence: none
-    excludeFromNutrition: true
+    fdcId: 9000116
+    matchConfidence: high
     cooking: raw
   - raw: 60 ml pomegranate juice
     quantity: 60
@@ -142,12 +140,11 @@ ingredients:
     unit: ml
     item: macadamia nut milk
     note: unsweetened
-    grams: 110.7
+    grams: 100
     milliliters: 100
-    fdcId: 9000101
-    matchConfidence: medium
+    fdcId: 9000106
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -159,77 +156,77 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 877
-    energyKj: 3671
-    protein_g: 46.9
-    fat_g: 58.3
-    satFat_g: 9.8
-    carbs_g: 54.2
-    fiber_g: 22.2
-    sugar_g: 26.4
-    sodium_mg: 175
-    availableCarb_g: 32.1
+    energyKcal: 857
+    energyKj: 3587
+    protein_g: 54.8
+    fat_g: 55.2
+    satFat_g: 9.2
+    carbs_g: 44.8
+    fiber_g: 16.7
+    sugar_g: 20.5
+    sodium_mg: 422
+    availableCarb_g: 28.1
   glycemic:
-    gi: 33
-    gl: 10
+    gi: 31
+    gl: 8
     giBand: low
     glBand: low
-    glBasis: portion
+    glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 57
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 0.82
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 47.3
-    lim: 10
+    nrf: 34.1
+    nr: 45.3
+    lim: 11.1
     penalties:
-      satFat: 6.7
+      satFat: 6.5
       freeSugar: 2.4
-      sodium: 0.9
-    coverage: 0.71
+      sodium: 2.1
+    coverage: 0.36
     energySources:
       - name: "macadamia nuts"
         pct: 21
+      - name: "chia seeds"
+        pct: 14
       - name: "extra virgin olive oil"
         pct: 14
-      - name: "chia seeds"
-        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 227
-    manganese: 178
-    magnesium: 65
-    thiamin: 61
-    iron: 47
-    phosphorus: 45
-    selenium: 43
+    manganese: 137
+    copper: 89
+    iron: 69
+    thiamin: 44
+    magnesium: 43
+    selenium: 42
     vitC: 41
-    folate: 38
-    vitE: 30
-    calcium: 30
-    potassium: 29
-    pantothenicAcid: 28
-    zinc: 28
-    vitK: 27
-    niacin: 27
-    vitB6: 23
-    riboflavin: 18
+    phosphorus: 37
+    calcium: 28
+    vitE: 22
+    niacin: 22
+    zinc: 21
+    potassium: 16
+    vitK: 15
+    pantothenicAcid: 15
+    folate: 15
+    vitB6: 13
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 18.6
-    band: minimally-processed
+    minimallyProcessedPct: 65.8
+    ultraProcessedPct: 34.2
+    band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:

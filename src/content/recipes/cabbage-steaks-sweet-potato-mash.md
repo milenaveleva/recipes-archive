@@ -19,8 +19,8 @@ ingredients:
     quantity: 1
     item: orange sweet potato
     grams: 200
-    fdcId: 168482
-    matchConfidence: medium
+    fdcId: 2346404
+    matchConfidence: high
     cooking: boiled
   - raw: ¼ head purple cabbage
     quantity: 0.25
@@ -82,10 +82,9 @@ ingredients:
     item: chipotle powder
     grams: 1.3
     milliliters: 2.46446
-    fdcId: 171319
-    matchConfidence: medium
+    fdcId: 9000109
+    matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: ½ tsp paprika
     quantity: 0.5
     unit: tsp
@@ -134,49 +133,49 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 553
-    energyKj: 2313
+    energyKcal: 536
+    energyKj: 2243
     protein_g: 11.4
-    fat_g: 30.5
+    fat_g: 31.1
     satFat_g: 3.9
-    carbs_g: 67.3
-    fiber_g: 14.4
-    sugar_g: 19.2
-    sodium_mg: 299
-    availableCarb_g: 52.9
+    carbs_g: 61.9
+    fiber_g: 17.2
+    sugar_g: 23.4
+    sodium_mg: 158
+    availableCarb_g: 44.8
   glycemic:
-    gi: 36
-    gl: 19
+    gi: 48
+    gl: 21
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.65
   inflammation:
     score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 84.1
-    nr: 90.4
-    lim: 6.3
+    nrf: 65.2
+    nr: 72.5
+    lim: 7.3
     penalties:
-      satFat: 3.5
+      satFat: 5.6
       freeSugar: 0.4
-      sodium: 2.4
-    coverage: 1
+      sodium: 1.3
+    coverage: 0.65
     energySources:
       - name: "orange sweet potato"
-        pct: 31
+        pct: 29
       - name: "walnuts"
         pct: 24
       - name: "extra virgin olive oil"
@@ -184,28 +183,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 213
-    vitA: 156
-    vitC: 128
-    manganese: 93
-    copper: 86
-    vitB6: 59
-    magnesium: 36
-    pantothenicAcid: 34
-    vitE: 30
-    iron: 30
-    potassium: 30
-    thiamin: 28
-    riboflavin: 26
-    folate: 22
-    phosphorus: 22
-    zinc: 20
-    niacin: 17
-    calcium: 17
-    choline: 14
+    vitK: 210
+    vitC: 149
+    manganese: 105
+    copper: 93
+    vitB6: 48
+    potassium: 35
+    magnesium: 33
+    iron: 27
+    vitE: 24
+    thiamin: 24
+    vitA: 21
+    zinc: 21
+    phosphorus: 20
+    riboflavin: 18
+    folate: 18
+    niacin: 16
+    calcium: 15
+    pantothenicAcid: 11
+    choline: 10
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 96.3
+    ultraProcessedPct: 3.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"

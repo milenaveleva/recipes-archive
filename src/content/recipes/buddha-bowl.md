@@ -19,8 +19,8 @@ ingredients:
     quantity: 1
     item: Japanese sweet potato
     grams: 250
-    fdcId: 168482
-    matchConfidence: medium
+    fdcId: 81002045
+    matchConfidence: high
     cooking: baked
   - raw: 200 g asparagus
     quantity: 200
@@ -134,75 +134,75 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 681
-    energyKj: 2847
-    protein_g: 26.8
-    fat_g: 18.4
-    satFat_g: 2.1
-    carbs_g: 114.2
-    fiber_g: 29.8
-    sugar_g: 29.3
-    sodium_mg: 296
-    availableCarb_g: 84.4
+    energyKcal: 783
+    energyKj: 3276
+    protein_g: 25.2
+    fat_g: 19.5
+    satFat_g: 2.2
+    carbs_g: 146.7
+    fiber_g: 29.3
+    sugar_g: 29.6
+    sodium_mg: 216
+    availableCarb_g: 117.4
   glycemic:
-    gi: 37
-    gl: 31
+    gi: 45
+    gl: 52
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 23
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 156.2
-    nr: 160
-    lim: 3.7
+    nrf: 123
+    nr: 125.9
+    lim: 2.9
     penalties:
-      satFat: 1.5
+      satFat: 1.4
       freeSugar: 0.3
-      sodium: 1.9
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "Japanese sweet potato"
-        pct: 32
+        pct: 41
       - name: "white beans"
-        pct: 20
+        pct: 17
       - name: "walnuts"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 425
-    vitA: 347
-    vitC: 290
-    copper: 168
-    manganese: 160
+    vitK: 421
+    vitC: 354
+    manganese: 172
+    vitA: 171
+    copper: 163
+    folate: 112
     vitB6: 91
-    folate: 88
-    riboflavin: 78
-    iron: 76
-    pantothenicAcid: 72
-    thiamin: 70
-    potassium: 64
-    magnesium: 61
-    vitE: 49
-    niacin: 45
-    zinc: 44
-    phosphorus: 42
-    calcium: 41
-    selenium: 24
-    choline: 22
+    thiamin: 77
+    iron: 75
+    riboflavin: 71
+    potassium: 66
+    vitE: 61
+    pantothenicAcid: 60
+    magnesium: 60
+    niacin: 46
+    calcium: 43
+    zinc: 42
+    phosphorus: 41
+    selenium: 22
+    choline: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -211,6 +211,7 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

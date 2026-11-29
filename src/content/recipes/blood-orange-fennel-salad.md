@@ -34,10 +34,9 @@ ingredients:
     item: mixed greens
     grams: 36
     milliliters: 236.588
-    fdcId: 169249
-    matchConfidence: medium
+    fdcId: 84009788
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 40 g white beans, dry
     quantity: 40
     unit: g
@@ -102,24 +101,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2606
-    protein_g: 21.4
+    energyKcal: 622
+    energyKj: 2603
+    protein_g: 21.7
     fat_g: 28.7
     satFat_g: 3.4
-    carbs_g: 81
-    fiber_g: 24.1
-    sugar_g: 33.9
-    sodium_mg: 143
-    availableCarb_g: 57
+    carbs_g: 80.7
+    fiber_g: 24.3
+    sugar_g: 33.7
+    sodium_mg: 166
+    availableCarb_g: 56.4
   glycemic:
-    gi: 35
+    gi: 36
     gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -5
@@ -127,21 +126,21 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 8
     band: high
-    nrf: 83.8
-    nr: 87.9
-    lim: 4.1
+    nrf: 82.8
+    nr: 87.1
+    lim: 4.3
     penalties:
       satFat: 2.7
       freeSugar: 0.4
-      sodium: 1
-    coverage: 0.92
+      sodium: 1.2
+    coverage: 0.87
     energySources:
       - name: "slivered almonds"
         pct: 25
@@ -152,26 +151,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 175
-    vitC: 143
-    copper: 101
-    manganese: 92
-    vitE: 73
-    folate: 59
-    magnesium: 50
-    potassium: 49
-    iron: 45
+    vitC: 140
+    vitK: 137
+    copper: 103
+    manganese: 95
+    vitE: 74
+    folate: 60
+    magnesium: 55
+    potassium: 50
+    iron: 46
     riboflavin: 41
-    thiamin: 32
     phosphorus: 32
-    vitA: 31
     pantothenicAcid: 31
-    calcium: 28
-    zinc: 28
-    vitB6: 26
-    niacin: 21
-    choline: 17
-    selenium: 17
+    thiamin: 30
+    calcium: 30
+    zinc: 29
+    vitB6: 25
+    niacin: 20
+    vitA: 16
+    choline: 16
+    selenium: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -180,6 +179,7 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

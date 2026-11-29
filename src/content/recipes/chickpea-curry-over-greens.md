@@ -19,8 +19,8 @@ ingredients:
     quantity: 1
     item: white sweet potato
     grams: 200
-    fdcId: 168482
-    matchConfidence: medium
+    fdcId: 84009039
+    matchConfidence: high
     cooking: boiled
   - raw: 1 red bell pepper
     quantity: 1
@@ -122,23 +122,21 @@ ingredients:
     unit: cup
     item: macadamia nut milk
     note: unsweetened
-    grams: 262
+    grams: 236.6
     milliliters: 236.588
-    fdcId: 9000101
-    matchConfidence: medium
+    fdcId: 9000106
+    matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: ½ tsp coconut aminos (optional)
     quantity: 0.5
     unit: tsp
     item: coconut aminos
     note: optional
-    grams: 2.3
+    grams: 3
     milliliters: 2.46446
-    fdcId: 172473
-    matchConfidence: medium
+    fdcId: 9000122
+    matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -150,83 +148,83 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 653
-    energyKj: 2733
-    protein_g: 21.5
-    fat_g: 21.6
-    satFat_g: 2.4
-    carbs_g: 101.7
-    fiber_g: 16.3
-    sugar_g: 18.5
-    sodium_mg: 406
-    availableCarb_g: 85.5
+    energyKcal: 708
+    energyKj: 2964
+    protein_g: 20.9
+    fat_g: 22.8
+    satFat_g: 2.6
+    carbs_g: 115.1
+    fiber_g: 16.1
+    sugar_g: 18.2
+    sodium_mg: 281
+    availableCarb_g: 99
   glycemic:
-    gi: 39
-    gl: 33
+    gi: 53
+    gl: 52
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 37
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 0.59
   inflammation:
     score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 9
-    band: excellent
-    nrf: 99.4
-    nr: 104.5
-    lim: 5
+    score: 8
+    band: high
+    nrf: 72.6
+    nr: 77.8
+    lim: 5.2
     penalties:
-      satFat: 2.1
-      freeSugar: 0.2
-      sodium: 2.7
-    coverage: 0.84
+      satFat: 3.1
+      freeSugar: 0.3
+      sodium: 1.7
+    coverage: 0.33
     energySources:
       - name: "chickpeas"
-        pct: 34
+        pct: 32
       - name: "white sweet potato"
-        pct: 26
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 204
-    vitC: 179
-    manganese: 169
-    vitK: 153
-    copper: 97
-    vitE: 55
-    vitB6: 55
-    folate: 52
-    magnesium: 43
-    iron: 42
-    potassium: 39
-    pantothenicAcid: 36
-    phosphorus: 32
-    zinc: 30
-    riboflavin: 29
-    thiamin: 24
-    niacin: 21
-    calcium: 19
-    choline: 11
+    vitC: 207
+    manganese: 188
+    vitK: 150
+    copper: 89
+    vitA: 70
+    folate: 47
+    vitE: 43
+    magnesium: 40
+    potassium: 40
+    iron: 37
+    vitB6: 31
+    phosphorus: 28
+    zinc: 27
+    pantothenicAcid: 24
+    riboflavin: 18
+    calcium: 16
+    thiamin: 14
+    niacin: 13
   processing:
-    minimallyProcessedPct: 93.8
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 93.5
+    ultraProcessedPct: 5.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -62,12 +62,11 @@ ingredients:
     unit: tbsp
     item: dried cranberries
     note: unsweetened
-    grams: 36
+    grams: 6
     milliliters: 59.1472
-    fdcId: 171724
-    matchConfidence: medium
+    fdcId: 9000120
+    matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: 1 tbsp honey
     group: Filling
     quantity: 1
@@ -90,30 +89,30 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2107
-    protein_g: 11.5
-    fat_g: 20.8
+    energyKcal: 464
+    energyKj: 1940
+    protein_g: 10.9
+    fat_g: 20.7
     satFat_g: 2.6
-    carbs_g: 82
-    fiber_g: 10.6
-    sugar_g: 24.1
-    sodium_mg: 36
-    availableCarb_g: 71.4
+    carbs_g: 71.2
+    fiber_g: 10.3
+    sugar_g: 14.4
+    sodium_mg: 28
+    availableCarb_g: 60.8
   glycemic:
-    gi: 30
-    gl: 21
+    gi: 24
+    gl: 14
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 14
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
-    coverage: 0.36
+    coverage: 0.34
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -121,40 +120,40 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 55.7
-    lim: 12.6
+    nrf: 44.3
+    nr: 58.3
+    lim: 14
     penalties:
-      satFat: 2.6
-      freeSugar: 9.7
+      satFat: 2.8
+      freeSugar: 10.9
       sodium: 0.3
-    coverage: 0.36
+    coverage: 0.34
     energySources:
       - name: "acorn squash"
-        pct: 36
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
       - name: "walnuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 184
+    copper: 179
     selenium: 112
     pantothenicAcid: 95
-    riboflavin: 87
-    manganese: 80
-    niacin: 69
-    thiamin: 68
-    potassium: 59
-    vitB6: 57
+    riboflavin: 85
+    manganese: 77
+    niacin: 68
+    thiamin: 66
+    potassium: 56
+    vitB6: 54
     vitC: 48
-    magnesium: 45
-    phosphorus: 38
-    zinc: 32
+    magnesium: 43
+    phosphorus: 37
+    zinc: 31
     folate: 28
-    iron: 28
-    calcium: 18
+    iron: 26
+    calcium: 17
     vitE: 14
   processing:
     minimallyProcessedPct: 100

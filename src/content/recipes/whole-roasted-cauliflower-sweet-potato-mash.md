@@ -61,10 +61,9 @@ ingredients:
     item: smoked paprika
     grams: 6.8
     milliliters: 14.7868
-    fdcId: 171329
-    matchConfidence: medium
+    fdcId: 9000108
+    matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: 1 tsp dried thyme
     group: Roasted cauliflower
     quantity: 1

@@ -55,12 +55,11 @@ ingredients:
     quantity: 1
     unit: tsp
     item: umami seasoning
-    grams: 3
+    grams: 2.4
     milliliters: 4.92892
-    fdcId: 168436
-    matchConfidence: medium
+    fdcId: 9000112
+    matchConfidence: high
     cooking: fried
-    proxyOk: true
   - raw: ½ tsp ground cumin
     quantity: 0.5
     unit: tsp
@@ -136,84 +135,82 @@ ingredients:
     item: rice-shaped chickpea pasta
     note: dry
     grams: 120
-    fdcId: 173756
-    matchConfidence: medium
+    fdcId: 9000123
+    matchConfidence: high
     cooking: boiled
-    proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1610
-    protein_g: 19.5
+    energyKcal: 367
+    energyKj: 1534
+    protein_g: 20
     fat_g: 7.9
-    satFat_g: 1.1
-    carbs_g: 62.7
-    fiber_g: 14.5
-    sugar_g: 10.6
-    sodium_mg: 112
-    availableCarb_g: 48.2
+    satFat_g: 0.8
+    carbs_g: 60.8
+    fiber_g: 13.5
+    sugar_g: 7.1
+    sodium_mg: 258
+    availableCarb_g: 47.3
   glycemic:
-    gi: 35
-    gl: 17
+    gi: 40
+    gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 3
   nutriScore:
     grade: A
-    points: -7
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 59.9
-    nr: 62.6
-    lim: 2.6
+    nrf: 56.7
+    nr: 60.9
+    lim: 4.2
     penalties:
-      satFat: 1.4
+      satFat: 1.1
       freeSugar: 0
-      sodium: 1.3
-    coverage: 0.96
+      sodium: 3.1
+    coverage: 0.73
     energySources:
       - name: "rice-shaped chickpea pasta"
-        pct: 39
+        pct: 37
       - name: "black beans"
-        pct: 34
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 104
-    copper: 71
-    vitK: 63
-    folate: 59
-    thiamin: 36
-    iron: 31
+    vitK: 61
+    copper: 47
+    folate: 34
+    manganese: 31
+    iron: 30
     vitA: 28
-    pantothenicAcid: 27
-    phosphorus: 26
-    potassium: 25
-    vitB6: 24
-    magnesium: 24
-    riboflavin: 22
-    zinc: 21
-    vitC: 20
-    niacin: 19
-    vitE: 13
-    choline: 11
+    thiamin: 27
+    potassium: 20
+    vitC: 19
+    phosphorus: 19
+    magnesium: 18
+    riboflavin: 17
+    pantothenicAcid: 16
+    vitB6: 16
+    niacin: 15
+    zinc: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 99
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 61.9
+    ultraProcessedPct: 37.1
+    band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-29"
   dataSources:

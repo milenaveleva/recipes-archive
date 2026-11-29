@@ -100,20 +100,18 @@ ingredients:
     item: chipotle powder
     grams: 2
     milliliters: 3.69669
-    fdcId: 171319
-    matchConfidence: medium
+    fdcId: 9000109
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 1 tbsp Italian seasoning
     quantity: 1
     unit: tbsp
     item: Italian seasoning
-    grams: 3
+    grams: 3.3
     milliliters: 14.7868
-    fdcId: 171328
-    matchConfidence: medium
+    fdcId: 9000107
+    matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -135,16 +133,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 796
-    energyKj: 3330
+    energyKcal: 799
+    energyKj: 3345
     protein_g: 36.6
-    fat_g: 25.8
-    satFat_g: 3.2
-    carbs_g: 116.4
+    fat_g: 25.9
+    satFat_g: 3.1
+    carbs_g: 116.8
     fiber_g: 27.6
-    sugar_g: 32.3
-    sodium_mg: 658
-    availableCarb_g: 88.8
+    sugar_g: 32.9
+    sodium_mg: 602
+    availableCarb_g: 89.2
   glycemic:
     gi: 43
     gl: 38
@@ -155,7 +153,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -163,17 +161,17 @@ nutrition:
     score: -1.4
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.47
+    aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 64.8
-    nr: 70.5
-    lim: 5.8
+    nrf: 64.2
+    nr: 69.6
+    lim: 5.4
     penalties:
       satFat: 2
       freeSugar: 0.1
-      sodium: 3.6
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "green lentils"
@@ -185,26 +183,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 1062
-    manganese: 185
-    copper: 156
-    folate: 145
-    iron: 75
-    vitC: 74
-    magnesium: 69
-    vitB6: 63
-    thiamin: 62
-    potassium: 54
-    vitA: 52
-    zinc: 49
-    vitE: 45
-    pantothenicAcid: 44
+    vitK: 1046
+    manganese: 178
+    copper: 152
+    folate: 143
+    iron: 80
+    vitC: 76
+    magnesium: 66
+    thiamin: 61
+    vitB6: 59
+    potassium: 53
+    vitA: 51
+    zinc: 48
+    pantothenicAcid: 43
     phosphorus: 42
-    riboflavin: 37
+    vitE: 37
+    riboflavin: 36
     choline: 28
-    niacin: 25
+    niacin: 24
     calcium: 21
-    selenium: 11
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

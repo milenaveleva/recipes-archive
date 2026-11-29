@@ -81,10 +81,9 @@ ingredients:
     item: smoked paprika
     grams: 2.5
     milliliters: 4.92892
-    fdcId: 171329
-    matchConfidence: medium
+    fdcId: 9000108
+    matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -109,75 +108,73 @@ ingredients:
     item: chipotle powder
     grams: 1.5
     milliliters: 2.46446
-    fdcId: 171319
-    matchConfidence: medium
+    fdcId: 9000109
+    matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: 80 ml ketchup, unsweetened
     quantity: 80
     unit: ml
     item: ketchup
     note: unsweetened
-    grams: 85
+    grams: 81.2
     milliliters: 80
-    fdcId: 170459
-    matchConfidence: medium
+    fdcId: 9000121
+    matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: 1 tsp liquid smoke
     quantity: 1
     unit: tsp
     item: liquid smoke
     grams: 5
     milliliters: 4.92892
-    matchConfidence: none
-    excludeFromNutrition: true
+    fdcId: 9000111
+    matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 626
-    energyKj: 2620
-    protein_g: 48.2
-    fat_g: 5.9
-    satFat_g: 1.1
-    carbs_g: 113.5
-    fiber_g: 30.2
-    sugar_g: 29.6
-    sodium_mg: 346
-    availableCarb_g: 83.2
+    energyKcal: 612
+    energyKj: 2559
+    protein_g: 44.5
+    fat_g: 5.4
+    satFat_g: 1
+    carbs_g: 108.5
+    fiber_g: 26.7
+    sugar_g: 25.1
+    sodium_mg: 823
+    availableCarb_g: 81.9
   glycemic:
-    gi: 35
-    gl: 29
+    gi: 33
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 43
   nutriScore:
     grade: A
-    points: -8
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 9
-    band: excellent
-    nrf: 99.8
-    nr: 104
-    lim: 4.2
+    score: 8
+    band: high
+    nrf: 79.2
+    nr: 86.8
+    lim: 7.6
     penalties:
-      satFat: 0.9
-      freeSugar: 0.8
-      sodium: 2.4
-    coverage: 0.97
+      satFat: 0.8
+      freeSugar: 0.9
+      sodium: 5.9
+    coverage: 0.87
     energySources:
       - name: "lentils"
-        pct: 37
+        pct: 38
       - name: "nutritional yeast"
         pct: 16
       - name: "riced cauliflower"
@@ -185,28 +182,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    thiamin: 356
-    copper: 194
-    vitC: 175
-    pantothenicAcid: 150
-    folate: 139
-    riboflavin: 127
-    niacin: 118
-    manganese: 115
-    vitB6: 100
-    potassium: 79
-    phosphorus: 77
-    iron: 70
-    zinc: 68
-    selenium: 54
-    vitK: 51
-    choline: 50
-    magnesium: 49
-    vitE: 38
-    calcium: 19
-    vitA: 17
+    thiamin: 351
+    copper: 158
+    vitC: 155
+    pantothenicAcid: 147
+    folate: 137
+    riboflavin: 118
+    manganese: 103
+    niacin: 101
+    vitB6: 88
+    phosphorus: 72
+    zinc: 63
+    potassium: 60
+    iron: 55
+    choline: 45
+    selenium: 45
+    vitK: 43
+    magnesium: 40
+    calcium: 17
+    vitE: 10
   processing:
-    minimallyProcessedPct: 88.9
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
