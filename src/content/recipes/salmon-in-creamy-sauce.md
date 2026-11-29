@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 170050
+    fdcId: 83130519
     matchConfidence: medium
     cooking: fried
   - raw: 30 g baby spinach
@@ -125,16 +125,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2709
+    energyKcal: 651
+    energyKj: 2725
     protein_g: 44.9
-    fat_g: 46.3
+    fat_g: 46.5
     satFat_g: 8.2
-    carbs_g: 12
-    fiber_g: 1.9
-    sugar_g: 5.4
-    sodium_mg: 764
-    availableCarb_g: 10.1
+    carbs_g: 12.4
+    fiber_g: 2.2
+    sugar_g: 5.9
+    sodium_mg: 760
+    availableCarb_g: 10.2
   glycemic:
     gi: 22
     gl: 2
@@ -144,22 +144,22 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.89
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 5
     band: moderate
-    nrf: 33
-    nr: 44.5
-    lim: 11.6
+    nrf: 32.4
+    nr: 43.9
+    lim: 11.5
     penalties:
       satFat: 6.3
       freeSugar: 0.1
@@ -176,35 +176,36 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 202
-    niacin: 114
-    selenium: 91
+    niacin: 113
+    selenium: 90
     vitD: 88
     vitK: 82
-    vitB6: 82
+    vitB6: 81
     vitE: 75
     pantothenicAcid: 56
     phosphorus: 45
     thiamin: 38
-    copper: 33
     riboflavin: 32
-    choline: 31
-    vitC: 29
+    copper: 31
+    choline: 30
     potassium: 25
-    vitA: 23
+    vitA: 24
+    vitC: 24
     manganese: 23
     folate: 22
     magnesium: 22
-    iron: 13
+    iron: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 85.9
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 86
+    ultraProcessedPct: 11.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

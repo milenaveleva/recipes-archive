@@ -32,10 +32,9 @@ ingredients:
     unit: g
     item: sardines
     grams: 250
-    fdcId: 175116
+    fdcId: 82026065
     matchConfidence: high
     cooking: baked
-    proxyOk: true
   - raw: 300 g tomatoes
     group: Main ingredients
     quantity: 300
@@ -118,18 +117,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1326
-    protein_g: 14.6
-    fat_g: 17.7
-    satFat_g: 3
+    energyKcal: 320
+    energyKj: 1339
+    protein_g: 15.5
+    fat_g: 18
+    satFat_g: 3.2
     carbs_g: 26.4
     fiber_g: 4.4
     sugar_g: 6
-    sodium_mg: 416
+    sodium_mg: 423
     availableCarb_g: 22.1
   glycemic:
-    gi: 60
+    gi: 59
     gl: 13
     giBand: medium
     glBand: low
@@ -143,59 +142,59 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 56
-    lim: 10.6
+    nrf: 46.5
+    nr: 57.5
+    lim: 11
     penalties:
-      satFat: 4.7
+      satFat: 5
       freeSugar: 0.2
       sodium: 5.7
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 32
       - name: "sardines"
+        pct: 32
+      - name: "extra virgin olive oil"
         pct: 31
       - name: "potatoes"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 303
-    vitC: 51
+    vitB12: 190
+    selenium: 62
+    vitC: 52
+    copper: 49
     vitK: 45
-    selenium: 43
-    vitB6: 34
-    copper: 27
-    niacin: 23
-    vitE: 20
+    niacin: 40
+    vitB6: 39
+    vitD: 35
+    manganese: 24
+    potassium: 23
+    phosphorus: 22
     riboflavin: 19
-    phosphorus: 19
-    potassium: 19
-    thiamin: 17
-    manganese: 16
-    pantothenicAcid: 15
+    vitE: 17
+    pantothenicAcid: 16
+    thiamin: 14
+    iron: 14
     magnesium: 14
+    zinc: 14
     vitA: 12
-    iron: 12
-    vitD: 11
-    choline: 11
-    zinc: 11
   processing:
-    minimallyProcessedPct: 99.7
+    minimallyProcessedPct: 67.9
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

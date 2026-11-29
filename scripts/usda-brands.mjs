@@ -482,6 +482,7 @@ function normalizeFood(f) {
   const out = { fdcId: f.fdcId, description, n };
   if (f.category) out.category = f.category;
   if (f.source) out.source = f.source; // provenance for a non-USDA (national-table) record
+  if (f.secondary) out.secondary = true; // a supplementary national record (national-foods.json)
   // Burnt-in NOVA processing group (1–4): a curated override, else the rule-based
   // estimate from the (possibly renamed) name + category. Always present so the
   // recipe processing score can energy-weight every matched food.
@@ -515,7 +516,9 @@ function applyGapFills(f) {
   const n = { ...f.n };
   for (const k of Object.keys(f.gapFill ?? {})) delete n[k];
   const gapFill = {};
-  for (const [k, [v, prov]] of Object.entries(GAP_FILLS[f.fdcId] ?? {})) {
+  // A national food's values borrowed from its twins in other tables (twinFill, written by
+  // build-national-foods.mjs) come after the reviewed fills.
+  for (const [k, [v, prov]] of [...Object.entries(GAP_FILLS[f.fdcId] ?? {}), ...Object.entries(f.twinFill ?? {})]) {
     if (n[k] != null) continue;
     n[k] = v;
     gapFill[k] = prov;
@@ -538,20 +541,29 @@ const CUSTOM_FOODS = JSON.parse(readFileSync(CUSTOM_PATH, 'utf8'));
 const NOVA_OVERRIDE_PATH = fileURLToPath(new URL('../src/data/food-nova-overrides.json', import.meta.url));
 const NOVA_OVERRIDES = JSON.parse(readFileSync(NOVA_OVERRIDE_PATH, 'utf8'));
 
-// Curated national-table foods merged into the bundled matcher dataset so the
-// authoring picker can match regional ingredients (mirin, shimeji, katsuobushi,
-// nutritional yeast, potato gnocchi…) against real national-composition data
-// instead of a wrong USDA proxy: the Japanese MEXT table (japan-foods.json) and the
-// French Ciqual table (france-foods.json). Only the `enCurated` subset — foods with
-// a hand-curated English name — is merged; MEXT's romanised siblings carry no
-// reliable English identity and would only add noise (a short romaji name that
-// happens to collide with an English word would even out-rank the clean USDA
-// generic). Like custom foods, they live outside the USDA bulk archives, so
-// serializeFoods re-injects them on every write.
-const NATIONAL_TABLES = ['japan-foods.json', 'france-foods.json'];
-const REGIONAL_FOODS = NATIONAL_TABLES.flatMap((f) =>
-  JSON.parse(readFileSync(fileURLToPath(new URL(`../src/data/${f}`, import.meta.url)), 'utf8')).filter((x) => x.enCurated),
-);
+// National-table foods merged into the bundled matcher dataset so the authoring
+// picker can match ingredients USDA lacks or proxies badly (mirin, shimeji,
+// mascarpone, halloumi, wild garlic, nutritional yeast…) against real national
+// composition data:
+//   - the `enCurated` subsets of the Japanese MEXT table (japan-foods.json) and the
+//     French Ciqual table (france-foods.json), the foods with a hand-curated English
+//     name; MEXT's romanised siblings carry no reliable English identity and stay out
+//     (a short romaji name that collides with an English word would out-rank the
+//     clean USDA generic);
+//   - every food of national-foods.json (scripts/build-national-foods.mjs): the
+//     reviewed plain ingredients of Ciqual, CoFID, AFCD, the Swiss FCDB and Frida,
+//     twins of an existing food already left out.
+// They live outside the USDA bulk archives, so serializeFoods drops every
+// national-table record it is handed and re-injects these on every write: a food
+// removed from a source file leaves the dataset on the next write.
+const CURATED_TABLES = ['japan-foods.json', 'france-foods.json'];
+const readData = (f) => JSON.parse(readFileSync(fileURLToPath(new URL(`../src/data/${f}`, import.meta.url)), 'utf8'));
+const NATIONAL_PATH = fileURLToPath(new URL('../src/data/national-foods.json', import.meta.url));
+const REGIONAL_FOODS = [
+  // `secondary` marks them for the matcher's supplementary-record penalty (src/core/match.ts).
+  ...(existsSync(NATIONAL_PATH) ? readData('national-foods.json').map((f) => ({ ...f, secondary: true })) : []),
+  ...CURATED_TABLES.flatMap((f) => readData(f).filter((x) => x.enCurated)),
+];
 
 /**
  * Collapse exact-duplicate descriptions to a single record. USDA's newer
@@ -620,9 +632,9 @@ export function dropEnergyless(foods) {
  * prune-branded.mjs) so they produce identical output.
  */
 export function serializeFoods(foods) {
-  const byId = new Map(foods.map((f) => [f.fdcId, f]));
+  const byId = new Map(foods.filter((f) => !f.source).map((f) => [f.fdcId, f]));
   for (const c of CUSTOM_FOODS) byId.set(c.fdcId, c);
-  for (const r of REGIONAL_FOODS) byId.set(r.fdcId, r); // curated national-table foods
+  for (const r of REGIONAL_FOODS) byId.set(r.fdcId, r); // national-table foods
 
   const normalized = [...byId.values()]
     .map(normalizeFood)
@@ -630,9 +642,12 @@ export function serializeFoods(foods) {
   return `[\n${normalized.map((f) => `  ${JSON.stringify(f)}`).join(',\n')}\n]\n`;
 }
 
-/** Throw if the filtered set would orphan any curated/scored entry. */
+/** The custom and national-table foods serializeFoods injects on every write. */
+export const injectedFoods = () => [...CUSTOM_FOODS, ...REGIONAL_FOODS];
+
+/** Throw if the filtered set, plus the foods serializeFoods injects, would orphan any curated/scored entry. */
 export function assertCuratedPresent(foods) {
-  const have = new Set(foods.map((f) => f.fdcId));
+  const have = new Set([...foods, ...injectedFoods()].map((f) => f.fdcId));
   const missing = [...curatedIds()].filter((id) => !have.has(id));
   if (missing.length) {
     throw new Error(

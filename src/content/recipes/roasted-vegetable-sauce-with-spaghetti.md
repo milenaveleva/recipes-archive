@@ -24,7 +24,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 170050
+    fdcId: 83130519
     matchConfidence: medium
     cooking: baked
   - raw: 2 red bell peppers
@@ -131,16 +131,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 1999
-    protein_g: 19.4
-    fat_g: 12
+    energyKcal: 484
+    energyKj: 2024
+    protein_g: 19.6
+    fat_g: 12.2
     satFat_g: 4.1
-    carbs_g: 81.3
-    fiber_g: 11.5
-    sugar_g: 12.3
-    sodium_mg: 680
-    availableCarb_g: 69.8
+    carbs_g: 82
+    fiber_g: 12
+    sugar_g: 13.2
+    sodium_mg: 675
+    availableCarb_g: 70
   glycemic:
     gi: 47
     gl: 33
@@ -148,7 +148,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: 0
@@ -163,17 +163,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.9
-    nr: 69.3
-    lim: 10.5
+    nrf: 57.5
+    nr: 67.9
+    lim: 10.3
     penalties:
       satFat: 4.3
       freeSugar: 0
-      sodium: 6.2
+      sodium: 6.1
     coverage: 0.52
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 59
+        pct: 58
       - name: "ricotta"
         pct: 9
       - name: "extra virgin olive oil"
@@ -183,32 +183,33 @@ nutrition:
   micronutrients:
     manganese: 132
     selenium: 125
-    vitC: 119
-    copper: 72
-    niacin: 42
-    vitB6: 39
+    vitC: 112
+    copper: 69
+    niacin: 41
+    vitB6: 38
+    magnesium: 34
     phosphorus: 34
-    magnesium: 33
-    zinc: 32
+    zinc: 33
     thiamin: 31
     riboflavin: 31
-    pantothenicAcid: 28
-    iron: 24
-    folate: 23
-    vitA: 22
+    pantothenicAcid: 29
+    folate: 24
+    vitA: 23
+    iron: 23
     vitK: 21
-    potassium: 20
-    vitE: 18
+    potassium: 21
+    vitE: 19
     calcium: 16
     vitB12: 15
   processing:
-    minimallyProcessedPct: 84
+    minimallyProcessedPct: 84.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

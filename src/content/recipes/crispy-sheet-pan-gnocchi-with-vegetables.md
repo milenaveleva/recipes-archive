@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: baked
   - raw: 1 yellow bell pepper
@@ -93,24 +93,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2572
-    protein_g: 28.3
-    fat_g: 28.2
+    energyKcal: 613
+    energyKj: 2566
+    protein_g: 28.6
+    fat_g: 28
     satFat_g: 12.3
-    carbs_g: 65.3
-    fiber_g: 7.2
-    sugar_g: 13.9
-    sodium_mg: 1070
-    availableCarb_g: 58.1
+    carbs_g: 64.5
+    fiber_g: 6.2
+    sugar_g: 12.4
+    sodium_mg: 1068
+    availableCarb_g: 58.3
   glycemic:
-    gi: 51
-    gl: 30
+    gi: 50
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 7
+    measuredGiPct: 0
   nutriScore:
     grade: B
     points: 2
@@ -123,13 +123,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 44
-    nr: 61.6
+    nrf: 39.3
+    nr: 56.9
     lim: 17.6
     penalties:
-      satFat: 10
+      satFat: 10.1
       freeSugar: 0
       sodium: 7.6
     coverage: 0.62
@@ -143,28 +143,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 139
+    vitC: 123
     manganese: 94
     vitB12: 45
     calcium: 42
     selenium: 39
-    copper: 39
     phosphorus: 37
-    vitE: 34
-    vitA: 32
+    copper: 37
+    vitE: 33
     vitB6: 32
     zinc: 32
-    riboflavin: 30
-    niacin: 24
-    thiamin: 23
+    riboflavin: 25
+    vitA: 22
+    niacin: 21
+    thiamin: 20
+    folate: 20
     potassium: 19
     magnesium: 18
-    folate: 17
-    pantothenicAcid: 15
-    vitK: 12
+    pantothenicAcid: 17
     iron: 12
+    vitK: 11
   processing:
-    minimallyProcessedPct: 23.5
+    minimallyProcessedPct: 23.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -172,6 +172,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

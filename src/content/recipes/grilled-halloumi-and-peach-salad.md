@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: halloumi cheese
     grams: 150
-    fdcId: 170846
+    fdcId: 84002466
     matchConfidence: medium
     cooking: grilled
   - raw: 2 peaches
@@ -89,18 +89,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2130
-    protein_g: 21.5
+    energyKcal: 501
+    energyKj: 2097
+    protein_g: 20.7
     fat_g: 39.1
-    satFat_g: 14.2
-    carbs_g: 21.9
+    satFat_g: 15.4
+    carbs_g: 20.8
     fiber_g: 4.2
     sugar_g: 15.9
-    sodium_mg: 627
-    availableCarb_g: 17.7
+    sodium_mg: 919
+    availableCarb_g: 16.6
   glycemic:
-    gi: 40
+    gi: 42
     gl: 7
     giBand: low
     glBand: low
@@ -109,7 +109,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -119,54 +119,55 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.8
-    nr: 47.1
-    lim: 19.3
+    nrf: 25.5
+    nr: 48.8
+    lim: 23.3
     penalties:
-      satFat: 13.9
+      satFat: 15.3
       freeSugar: 0
-      sodium: 5.4
+      sodium: 8
     coverage: 0.97
     energySources:
       - name: "halloumi cheese"
-        pct: 47
+        pct: 46
       - name: "olive oil"
-        pct: 23
+        pct: 24
       - name: "mixed seeds"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 57
-    vitE: 52
-    copper: 42
-    calcium: 41
-    phosphorus: 36
-    selenium: 35
-    zinc: 27
-    riboflavin: 26
+    vitK: 56
+    vitE: 51
+    calcium: 48
+    phosphorus: 44
+    copper: 43
+    selenium: 41
+    zinc: 28
     vitA: 25
-    vitB6: 24
+    magnesium: 24
+    riboflavin: 23
+    vitB6: 23
     manganese: 23
-    magnesium: 22
-    folate: 21
-    thiamin: 20
+    folate: 20
+    thiamin: 19
     vitC: 17
-    niacin: 15
+    niacin: 14
+    vitB12: 14
     pantothenicAcid: 13
-    vitB12: 13
-    potassium: 13
+    potassium: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 53.1
+    minimallyProcessedPct: 54
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

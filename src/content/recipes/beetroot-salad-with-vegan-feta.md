@@ -103,7 +103,7 @@ ingredients:
     item: Dijon mustard
     grams: 5.2
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: A pinch of salt
@@ -114,15 +114,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1303
-    protein_g: 4.1
-    fat_g: 25.9
-    satFat_g: 6.9
+    energyKcal: 313
+    energyKj: 1308
+    protein_g: 4.2
+    fat_g: 26
+    satFat_g: 7
     carbs_g: 19.7
     fiber_g: 5.2
     sugar_g: 10.1
-    sodium_mg: 247
+    sodium_mg: 257
     availableCarb_g: 13.5
   glycemic:
     gi: 45
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.2
-    nr: 26.9
-    lim: 14.6
+    nrf: 12
+    nr: 26.8
+    lim: 14.7
     penalties:
-      satFat: 11.2
+      satFat: 11.1
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.6
     coverage: 0.85
     energySources:
       - name: "pecans"
@@ -173,13 +173,14 @@ nutrition:
     vitE: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 81.1
+    minimallyProcessedPct: 81.4
     ultraProcessedPct: 18.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-06-28"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

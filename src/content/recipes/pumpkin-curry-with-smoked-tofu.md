@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: smoked tofu
     grams: 300
-    fdcId: 172475
+    fdcId: 82020912
     matchConfidence: high
     cooking: boiled
   - raw: 40 g tomato paste
@@ -130,83 +130,83 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2270
-    protein_g: 22.5
-    fat_g: 16.4
-    satFat_g: 5
-    carbs_g: 81.9
-    fiber_g: 7.5
-    sugar_g: 7.7
-    sodium_mg: 558
-    availableCarb_g: 74.4
+    energyKcal: 558
+    energyKj: 2333
+    protein_g: 20.7
+    fat_g: 17
+    satFat_g: 5.2
+    carbs_g: 82
+    fiber_g: 5.8
+    sugar_g: 8.3
+    sodium_mg: 769
+    availableCarb_g: 76.2
   glycemic:
-    gi: 65
+    gi: 64
     gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 86
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.92
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 7
-    band: high
-    nrf: 49.2
-    nr: 58.4
-    lim: 9.2
+    score: 6
+    band: moderate
+    nrf: 40.4
+    nr: 51.2
+    lim: 10.8
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0.1
-      sodium: 4.5
+      sodium: 6
     coverage: 0.86
     energySources:
       - name: "brown rice"
-        pct: 54
+        pct: 53
       - name: "smoked tofu"
-        pct: 20
+        pct: 22
       - name: "Hokkaido pumpkin"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 165
-    copper: 90
+    manganese: 163
+    copper: 79
     vitA: 58
-    selenium: 53
-    thiamin: 48
-    calcium: 45
-    niacin: 43
-    magnesium: 42
-    vitB6: 41
+    magnesium: 57
+    niacin: 42
+    thiamin: 39
+    vitB6: 39
     phosphorus: 39
-    zinc: 33
-    iron: 30
+    zinc: 32
+    selenium: 30
+    iron: 27
     vitC: 26
-    riboflavin: 25
-    pantothenicAcid: 24
-    potassium: 23
-    vitE: 21
-    folate: 16
-    vitK: 15
+    pantothenicAcid: 25
+    vitE: 24
+    vitK: 23
+    potassium: 22
+    riboflavin: 19
+    folate: 14
   processing:
-    minimallyProcessedPct: 71.8
+    minimallyProcessedPct: 69.8
     ultraProcessedPct: 0.7
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

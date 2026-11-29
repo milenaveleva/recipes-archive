@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: porcini mushrooms
     grams: 500
-    fdcId: 169251
+    fdcId: 82020160
     matchConfidence: high
     cooking: boiled
   - raw: 2 onions
@@ -136,16 +136,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 729
-    energyKj: 3052
-    protein_g: 14.4
-    fat_g: 51.2
+    energyKcal: 741
+    energyKj: 3102
+    protein_g: 14.5
+    fat_g: 51.3
     satFat_g: 6.8
-    carbs_g: 58.2
-    fiber_g: 8.6
-    sugar_g: 11.9
+    carbs_g: 60.3
+    fiber_g: 9.8
+    sugar_g: 11.6
     sodium_mg: 722
-    availableCarb_g: 49.6
+    availableCarb_g: 50
   glycemic:
     gi: 58
     gl: 29
@@ -168,45 +168,47 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.9
-    nr: 35.9
-    lim: 9
+    nrf: 28.1
+    nr: 37
+    lim: 8.8
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 0
-      sodium: 4.3
-    coverage: 0.9
+      sodium: 4.2
+    coverage: 0.68
     energySources:
       - name: "extra virgin olive oil"
         pct: 50
       - name: "slices whole-wheat sourdough bread"
         pct: 26
       - name: "plant-based cooking cream"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 79
     vitE: 68
-    selenium: 66
+    copper: 67
+    thiamin: 65
     vitK: 61
-    riboflavin: 61
-    thiamin: 54
-    niacin: 52
-    vitC: 49
-    folate: 41
-    pantothenicAcid: 32
-    vitB6: 27
-    phosphorus: 25
-    magnesium: 22
-    potassium: 22
-    manganese: 21
-    zinc: 20
+    niacin: 58
+    riboflavin: 54
+    pantothenicAcid: 53
+    vitC: 50
+    folate: 47
+    selenium: 47
+    vitB6: 32
+    phosphorus: 29
+    manganese: 27
+    magnesium: 23
+    potassium: 23
+    vitD: 19
+    zinc: 19
     vitA: 18
-    iron: 15
+    iron: 18
+    calcium: 10
   processing:
-    minimallyProcessedPct: 63.2
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 63.8
+    ultraProcessedPct: 10.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

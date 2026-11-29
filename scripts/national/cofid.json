@@ -1,0 +1,1081 @@
+{
+  "_doc": "Review of the UK Composition of Foods Integrated Dataset 2021 (CoFID, reader scripts/lib/cofid.mjs) for primary food records in the combined food database. Only foods whose documented provenance is UK analyses of that food (the reader's `analysed` flag) can become records; of those, plain ingredients a home cook buys and adds to a recipe are kept, in the spirit of the USDA lean curation: no meat, poultry, game or offal, no composite or ready-made dishes, no sweets, desserts, snacks, sweetened, flavoured or fortified versions, no foods cooked in added fat (a recipe adds its own), no supplements, no beer, cider, spirits or fortified wine, and no margarine-type spreads or mayonnaise (the USDA curation drops them too). `groups` maps every CoFID food-group code (the workbook's Group column) to the USDA category its foods take and a default keep; `foods` holds per-food overrides keyed by CoFID food code: a keep that differs from the group default with its reason, a cleaned head-first English `name` (USDA style, state word kept), and/or a `category`. Every analytically sourced food of every group was reviewed by name, description and macros; CoFID code 13-669 names two foods, and its entry applies to the watercress row (the other, aubergine roasted in oil, is never kept).",
+  "groups": {
+    "A": {
+      "category": "Cereal Grains and Pasta",
+      "keep": false,
+      "note": "Mixed cereal entries (pizza, porridge made up with milk); plain porridge oats kept by override"
+    },
+    "AA": {
+      "category": "Cereal Grains and Pasta",
+      "keep": true,
+      "note": "Flours, grains, bran, starches"
+    },
+    "AB": {
+      "category": null,
+      "keep": false,
+      "note": "Sandwiches"
+    },
+    "AC": {
+      "category": "Cereal Grains and Pasta",
+      "keep": true,
+      "note": "Rice, raw and boiled"
+    },
+    "AD": {
+      "category": "Cereal Grains and Pasta",
+      "keep": true,
+      "note": "Pasta and noodles; filled, flavoured and sauce-mix pastas dropped"
+    },
+    "AE": {
+      "category": null,
+      "keep": false,
+      "note": "Pizzas and pizza bases"
+    },
+    "AF": {
+      "category": "Baked Products",
+      "keep": true,
+      "note": "Breads; plain loaves and rolls kept, flavoured, fruited, filled, homemade and takeaway breads dropped"
+    },
+    "AG": {
+      "category": "Baked Products",
+      "keep": true,
+      "note": "Bread rolls"
+    },
+    "AI": {
+      "category": "Cereal Grains and Pasta",
+      "keep": false,
+      "note": "Breakfast cereals; only the no-added-sugar muesli base kept"
+    },
+    "AK": {
+      "category": "Baked Products",
+      "keep": false,
+      "note": "Rusks"
+    },
+    "AM": {
+      "category": "Baked Products",
+      "keep": false,
+      "note": "Biscuits, crackers, cereal bars; plain crackers, crispbread and breadsticks kept"
+    },
+    "AN": {
+      "category": "Baked Products",
+      "keep": false,
+      "note": "Cakes, buns, muffins, scones"
+    },
+    "AO": {
+      "category": "Baked Products",
+      "keep": true,
+      "note": "Ready-made pastry dough, a baking ingredient (USDA keeps puff pastry)"
+    },
+    "AP": {
+      "category": "Baked Products",
+      "keep": false,
+      "note": "Pastries, doughnuts, pancakes"
+    },
+    "AS": {
+      "category": "Baked Products",
+      "keep": false,
+      "note": "Pies, tarts, crumbles, puddings"
+    },
+    "AT": {
+      "category": "Cereal Grains and Pasta",
+      "keep": true,
+      "note": "Other cereal products (couscous, polenta); takeaway pancakes and stuffing mix dropped"
+    },
+    "BA": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Milk, 1% fat"
+    },
+    "BAB": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Channel Islands milk"
+    },
+    "BAE": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Skimmed milk"
+    },
+    "BAH": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Semi-skimmed milk"
+    },
+    "BAK": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Whole milk"
+    },
+    "BAR": {
+      "category": "Dairy and Egg Products",
+      "keep": false,
+      "note": "Processed milks and milk drinks; light evaporated milk kept, sweetened condensed milk and milkshake dropped"
+    },
+    "BC": {
+      "category": "Dairy substitutes",
+      "keep": false,
+      "note": "Plant milks; the only analysed one is fortified"
+    },
+    "BH": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Milk-based drink powders; plain cocoa powder kept"
+    },
+    "BJC": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Fresh dairy creams and crème fraîche"
+    },
+    "BJP": {
+      "category": "Dairy and Egg Products",
+      "keep": false,
+      "note": "Aerosol spray creams"
+    },
+    "BJS": {
+      "category": "Dairy and Egg Products",
+      "keep": false,
+      "note": "Cream substitutes (dairy/vegetable-fat blends)"
+    },
+    "BL": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Cheeses"
+    },
+    "BN": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Yogurts; plain kept, fruit, sweetened and fortified dropped"
+    },
+    "BNE": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Whole milk plain yogurt"
+    },
+    "BNH": {
+      "category": "Dairy and Egg Products",
+      "keep": false,
+      "note": "Flavoured yogurts"
+    },
+    "BNS": {
+      "category": "Dairy and Egg Products",
+      "keep": false,
+      "note": "Children's fortified fromage frais"
+    },
+    "BP": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Ice creams, lollies, sorbets"
+    },
+    "BR": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Dairy desserts and puddings"
+    },
+    "BTM": {
+      "category": "Fats and Oils",
+      "keep": false,
+      "note": "Margarine-type baking and cooking fats (the curated USDA list carries no margarine or shortening)"
+    },
+    "BV": {
+      "category": null,
+      "keep": false,
+      "note": "Cheese dishes"
+    },
+    "CA": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Chicken eggs; fried in oil dropped"
+    },
+    "CD": {
+      "category": null,
+      "keep": false,
+      "note": "Egg dishes"
+    },
+    "CDE": {
+      "category": null,
+      "keep": false,
+      "note": "Egg dishes"
+    },
+    "CDH": {
+      "category": null,
+      "keep": false,
+      "note": "Egg-based homemade sweets"
+    },
+    "D": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": false,
+      "note": "Onions fried in butter (cooked in added fat)"
+    },
+    "DA": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": false,
+      "note": "Potato products and roast potatoes in oil"
+    },
+    "DAE": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "New potatoes; frozen roast potatoes dropped"
+    },
+    "DAM": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Old (main-crop) potatoes"
+    },
+    "DAP": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": false,
+      "note": "Chips (French fries), ready-made"
+    },
+    "DAR": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": false,
+      "note": "Potato products (croquettes, wedges)"
+    },
+    "DB": {
+      "category": "Legumes and Legume Products",
+      "keep": true,
+      "note": "Beans, lentils, tofu; fresh bean pods are vegetables; baked beans and dahl dropped"
+    },
+    "DF": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Peas"
+    },
+    "DG": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Vegetables; vegetables cooked in added oil dropped"
+    },
+    "DI": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Dried vegetables"
+    },
+    "DR": {
+      "category": null,
+      "keep": false,
+      "note": "Vegetable dishes; laverbread and sauerkraut kept"
+    },
+    "F": {
+      "category": "Fruits and Fruit Juices",
+      "keep": true,
+      "note": "Fruit"
+    },
+    "FA": {
+      "category": "Fruits and Fruit Juices",
+      "keep": true,
+      "note": "Fruit, raw, dried, stewed without sugar, canned in juice; canned in syrup dropped"
+    },
+    "FC": {
+      "category": "Fruits and Fruit Juices",
+      "keep": true,
+      "note": "Plain 100 % fruit juices"
+    },
+    "G": {
+      "category": "Nut and Seed Products",
+      "keep": true,
+      "note": "Nuts"
+    },
+    "GA": {
+      "category": "Nut and Seed Products",
+      "keep": true,
+      "note": "Nuts and seeds; marzipan dropped; peanuts are legumes"
+    },
+    "H": {
+      "category": "Spices and Herbs",
+      "keep": true,
+      "note": "Herbs and spices (none has analytical provenance in CoFID 2021)"
+    },
+    "J": {
+      "category": "Finfish and Shellfish Products",
+      "keep": true,
+      "note": "Salmon"
+    },
+    "JA": {
+      "category": "Finfish and Shellfish Products",
+      "keep": true,
+      "note": "White fish; battered, breadcrumbed, flour-fried and fishcake products dropped"
+    },
+    "JC": {
+      "category": "Finfish and Shellfish Products",
+      "keep": true,
+      "note": "Oily fish, smoked and canned; canned in sauce and cooked with butter dropped"
+    },
+    "JK": {
+      "category": "Finfish and Shellfish Products",
+      "keep": true,
+      "note": "Crustaceans"
+    },
+    "JM": {
+      "category": "Finfish and Shellfish Products",
+      "keep": true,
+      "note": "Molluscs; battered and in-sauce dropped"
+    },
+    "JR": {
+      "category": "Finfish and Shellfish Products",
+      "keep": false,
+      "note": "Fish products and dishes; plain raw roes kept"
+    },
+    "MAA": {
+      "category": null,
+      "keep": false,
+      "note": "Bacon and ham (meat)"
+    },
+    "MAC": {
+      "category": null,
+      "keep": false,
+      "note": "Beef (meat)"
+    },
+    "MAE": {
+      "category": null,
+      "keep": false,
+      "note": "Lamb (meat)"
+    },
+    "MAG": {
+      "category": null,
+      "keep": false,
+      "note": "Pork (meat)"
+    },
+    "MAI": {
+      "category": null,
+      "keep": false,
+      "note": "Veal (meat)"
+    },
+    "MBG": {
+      "category": null,
+      "keep": false,
+      "note": "Burgers (meat)"
+    },
+    "MCA": {
+      "category": null,
+      "keep": false,
+      "note": "Chicken (poultry)"
+    },
+    "MCC": {
+      "category": null,
+      "keep": false,
+      "note": "Duck (poultry)"
+    },
+    "MCE": {
+      "category": null,
+      "keep": false,
+      "note": "Goose (poultry)"
+    },
+    "MCG": {
+      "category": null,
+      "keep": false,
+      "note": "Grouse (game)"
+    },
+    "MCI": {
+      "category": null,
+      "keep": false,
+      "note": "Partridge (game)"
+    },
+    "MCK": {
+      "category": null,
+      "keep": false,
+      "note": "Pheasant (game)"
+    },
+    "MCM": {
+      "category": null,
+      "keep": false,
+      "note": "Pigeon (game)"
+    },
+    "MCO": {
+      "category": null,
+      "keep": false,
+      "note": "Turkey (poultry)"
+    },
+    "MEA": {
+      "category": null,
+      "keep": false,
+      "note": "Hare (game)"
+    },
+    "MEC": {
+      "category": null,
+      "keep": false,
+      "note": "Rabbit (game)"
+    },
+    "MEE": {
+      "category": null,
+      "keep": false,
+      "note": "Venison (game)"
+    },
+    "MG": {
+      "category": null,
+      "keep": false,
+      "note": "Offal"
+    },
+    "MI": {
+      "category": null,
+      "keep": false,
+      "note": "Meat products (puddings, pies, sausages)"
+    },
+    "MIG": {
+      "category": null,
+      "keep": false,
+      "note": "Meat ready meals"
+    },
+    "MR": {
+      "category": null,
+      "keep": false,
+      "note": "Meat dishes"
+    },
+    "OA": {
+      "category": "Fats and Oils",
+      "keep": false,
+      "note": "Fat spreads and spreadable butter blends (the curated USDA list carries no margarine-type spreads)"
+    },
+    "OB": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Butteroil"
+    },
+    "OC": {
+      "category": "Fats and Oils",
+      "keep": true,
+      "note": "Vegetable and fish oils; supplement oils dropped"
+    },
+    "OE": {
+      "category": "Fats and Oils",
+      "keep": true,
+      "note": "Cocoa butter"
+    },
+    "OF": {
+      "category": "Fats and Oils",
+      "keep": false,
+      "note": "Animal cooking fats (dripping, lard, suet are meat fats); butter ghee kept"
+    },
+    "P": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Coffee drinks"
+    },
+    "PA": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Coffee and chicory essence"
+    },
+    "PAA": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Beverage powders; instant coffee kept"
+    },
+    "PAC": {
+      "category": "Beverages",
+      "keep": true,
+      "note": "Tea and coffee infusions"
+    },
+    "PCA": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Carbonated soft drinks"
+    },
+    "PCC": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Squashes and cordials"
+    },
+    "PE": {
+      "category": "Fruits and Fruit Juices",
+      "keep": true,
+      "note": "Unsweetened fruit and vegetable juices"
+    },
+    "Q": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Pre-mixed spirit drinks"
+    },
+    "QA": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Beers and lagers"
+    },
+    "QC": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Ciders"
+    },
+    "QE": {
+      "category": "Beverages",
+      "keep": true,
+      "note": "Wines (plain cooking alcohol)"
+    },
+    "QF": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Fortified wines"
+    },
+    "QG": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Vermouths"
+    },
+    "QI": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Liqueurs"
+    },
+    "QK": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Spirits"
+    },
+    "S": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Homemade icings and curds"
+    },
+    "SC": {
+      "category": "Sweets",
+      "keep": true,
+      "note": "Sugars, syrups, honey, jams (USDA keeps jams and preserves); chocolate spread and mincemeat dropped"
+    },
+    "SEA": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Chocolate confectionery; plain dark, milk and white chocolate kept as baking ingredients"
+    },
+    "SEC": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Sugar confectionery"
+    },
+    "SN": {
+      "category": null,
+      "keep": false,
+      "note": "Savoury snacks"
+    },
+    "SNA": {
+      "category": null,
+      "keep": false,
+      "note": "Potato crisps"
+    },
+    "SNC": {
+      "category": null,
+      "keep": false,
+      "note": "Homemade savoury snacks"
+    },
+    "WA": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": false,
+      "note": "Chilled soups"
+    },
+    "WAA": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": false,
+      "note": "Homemade soups"
+    },
+    "WAC": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": false,
+      "note": "Canned soups"
+    },
+    "WAE": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": false,
+      "note": "Dried soups"
+    },
+    "WC": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": false,
+      "note": "Ready-made sauces and sauce mixes"
+    },
+    "WCD": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": false,
+      "note": "Homemade sauces"
+    },
+    "WCG": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": false,
+      "note": "Chutneys, dips, mayonnaise (USDA curation drops mayonnaise)"
+    },
+    "WCN": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": false,
+      "note": "Relishes and table sauces"
+    },
+    "WE": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": false,
+      "note": "Sweet chutneys"
+    },
+    "WY": {
+      "category": "Spices and Herbs",
+      "keep": true,
+      "note": "Miscellaneous condiments and baking ingredients; meat extract and stock cubes dropped"
+    }
+  },
+  "foods": {
+    "11-788": {
+      "keep": true,
+      "reason": "plain unfortified porridge oats",
+      "name": "Oats, rolled (porridge oats), dry, unfortified"
+    },
+    "11-001": {
+      "name": "Arrowroot, flour (starch)"
+    },
+    "11-1045": {
+      "name": "Cornflour (cornstarch)"
+    },
+    "11-899": {
+      "name": "Flour, cassava (gari)"
+    },
+    "11-896": {
+      "name": "Flour, gram (chickpea)",
+      "category": "Legumes and Legume Products"
+    },
+    "11-898": {
+      "category": "Legumes and Legume Products"
+    },
+    "11-885": {
+      "keep": false,
+      "reason": "ready meal (egg fried rice)"
+    },
+    "11-444": {
+      "keep": false,
+      "reason": "takeaway dish"
+    },
+    "11-880": {
+      "keep": false,
+      "reason": "flavoured rice mix with meat"
+    },
+    "11-884": {
+      "name": "Rice, white, ready-cooked, plain, reheated"
+    },
+    "11-877": {
+      "name": "Rice, red, boiled in unsalted water"
+    },
+    "11-865": {
+      "name": "Rice, white, short grain (pudding rice), raw"
+    },
+    "11-879": {
+      "name": "Rice, white, Italian Arborio risotto, boiled in unsalted water"
+    },
+    "11-734": {
+      "keep": false,
+      "reason": "pasta and sauce mix"
+    },
+    "11-717": {
+      "keep": false,
+      "reason": "flavoured pasta"
+    },
+    "11-729": {
+      "keep": false,
+      "reason": "filled pasta (composite)"
+    },
+    "11-728": {
+      "keep": false,
+      "reason": "filled pasta (composite)"
+    },
+    "11-731": {
+      "keep": false,
+      "reason": "filled pasta (composite)"
+    },
+    "11-732": {
+      "keep": false,
+      "reason": "filled pasta with meat (composite)"
+    },
+    "11-730": {
+      "keep": false,
+      "reason": "filled pasta (composite)"
+    },
+    "11-937": {
+      "keep": false,
+      "reason": "flavoured bread (garlic and herb)"
+    },
+    "11-462": {
+      "keep": false,
+      "reason": "fruited, sweetened bread"
+    },
+    "11-910": {
+      "keep": false,
+      "reason": "sweet filled naan, takeaway"
+    },
+    "11-912": {
+      "keep": false,
+      "reason": "homemade filled flatbread"
+    },
+    "11-998": {
+      "keep": false,
+      "reason": "takeaway item"
+    },
+    "11-911": {
+      "keep": false,
+      "reason": "homemade fried bread (recipe)"
+    },
+    "11-781": {
+      "keep": true,
+      "reason": "muesli base with no added sugar or salt",
+      "category": "Cereal Grains and Pasta"
+    },
+    "11-820": {
+      "keep": true,
+      "reason": "plain cracker",
+      "name": "Crackers, cream"
+    },
+    "11-822": {
+      "keep": true,
+      "reason": "plain crispbread",
+      "name": "Crackers, crispbread, rye"
+    },
+    "11-826": {
+      "keep": true,
+      "reason": "plain breadsticks"
+    },
+    "11-852": {
+      "name": "Pastry, puff or flaky, retail, uncooked"
+    },
+    "11-922": {
+      "keep": false,
+      "reason": "takeaway item"
+    },
+    "17-371": {
+      "keep": false,
+      "reason": "seasoned stuffing mix"
+    },
+    "12-324": {
+      "keep": true,
+      "reason": "plain unsweetened evaporated milk"
+    },
+    "12-545": {
+      "keep": true,
+      "reason": "plain cocoa powder, a baking ingredient",
+      "name": "Cocoa, dry powder",
+      "category": "Sweets"
+    },
+    "12-491": {
+      "keep": false,
+      "reason": "rind only, not an eaten portion; no carbohydrate figure"
+    },
+    "12-373": {
+      "keep": false,
+      "reason": "sweetened"
+    },
+    "12-609": {
+      "keep": false,
+      "reason": "fruit-flavoured and fortified"
+    },
+    "12-532": {
+      "keep": false,
+      "reason": "fruit-flavoured"
+    },
+    "12-375": {
+      "keep": false,
+      "reason": "fruit-flavoured"
+    },
+    "12-533": {
+      "name": "Yogurt, virtually fat free, plain"
+    },
+    "12-944": {
+      "keep": false,
+      "reason": "cooked in added oil; a recipe adds its own fat"
+    },
+    "13-619": {
+      "keep": false,
+      "reason": "frozen roast potatoes cooked in oil (processed)"
+    },
+    "13-532": {
+      "keep": false,
+      "reason": "baked beans in sweetened tomato sauce (ready-made)"
+    },
+    "13-579": {
+      "keep": false,
+      "reason": "contains sausages (meat)"
+    },
+    "13-484": {
+      "keep": false,
+      "reason": "homemade dish"
+    },
+    "13-049": {
+      "name": "Beans, balor (hyacinth bean pods), ends trimmed, raw",
+      "category": "Vegetables and Vegetable Products"
+    },
+    "13-080": {
+      "name": "Beans, cluster (guar), raw",
+      "category": "Vegetables and Vegetable Products"
+    },
+    "13-100": {
+      "name": "Beans, papri (flat bean pods), raw",
+      "category": "Vegetables and Vegetable Products"
+    },
+    "13-514": {
+      "category": "Vegetables and Vegetable Products"
+    },
+    "13-648": {
+      "category": "Vegetables and Vegetable Products"
+    },
+    "13-654": {
+      "category": "Vegetables and Vegetable Products"
+    },
+    "13-667": {
+      "name": "Edamame, frozen, boiled in unsalted water",
+      "category": "Vegetables and Vegetable Products"
+    },
+    "13-670": {
+      "name": "Chickpeas, canned, re-heated, drained"
+    },
+    "13-662": {
+      "name": "Chickpeas, Kabuli, whole, dried, boiled in unsalted water"
+    },
+    "13-570": {
+      "name": "Tofu, steamed"
+    },
+    "13-629": {
+      "keep": false,
+      "reason": "cooked in added oil; a recipe adds its own fat"
+    },
+    "13-569": {
+      "keep": false,
+      "reason": "fried in oil"
+    },
+    "13-647": {
+      "keep": false,
+      "reason": "cooked in added oil; a recipe adds its own fat"
+    },
+    "13-604": {
+      "keep": false,
+      "reason": "fried in oil"
+    },
+    "13-329": {
+      "name": "Radicchio, raw"
+    },
+    "13-250": {
+      "name": "Gourd, spiny (kantola), raw"
+    },
+    "13-252": {
+      "name": "Gourd, bitter (karela), raw"
+    },
+    "13-277": {
+      "name": "Gourd, pointed (parwal), raw"
+    },
+    "13-279": {
+      "name": "Banana, green, cooking (matoki), raw"
+    },
+    "13-315": {
+      "name": "Patra leaves (colocasia), raw"
+    },
+    "13-531": {
+      "name": "Tomato puree (paste), double concentrate"
+    },
+    "13-508": {
+      "name": "Sweetcorn, kernels, boiled on the cob in unsalted water"
+    },
+    "15-190": {
+      "keep": true,
+      "reason": "plain cooked laver seaweed",
+      "name": "Seaweed, laver, cooked (laverbread)",
+      "category": "Vegetables and Vegetable Products"
+    },
+    "13-336": {
+      "keep": true,
+      "reason": "plain fermented cabbage",
+      "name": "Sauerkraut, drained",
+      "category": "Vegetables and Vegetable Products"
+    },
+    "14-189": {
+      "keep": false,
+      "reason": "canned in syrup (sweetened)"
+    },
+    "14-212": {
+      "keep": false,
+      "reason": "canned in syrup (sweetened)"
+    },
+    "14-325": {
+      "name": "Blueberries, raw"
+    },
+    "14-318": {
+      "name": "Bananas, flesh only, raw"
+    },
+    "14-326": {
+      "name": "Mandarins and clementines (easy peelers), flesh only, raw"
+    },
+    "14-074": {
+      "name": "Currants, dried"
+    },
+    "14-263": {
+      "name": "Sultanas, dried"
+    },
+    "14-322": {
+      "name": "Grapes, green, raw"
+    },
+    "14-323": {
+      "name": "Grapes, red, raw"
+    },
+    "14-339": {
+      "name": "Melon, cantaloupe-type, flesh only, raw"
+    },
+    "14-159": {
+      "name": "Melon, Galia, flesh only, raw"
+    },
+    "14-328": {
+      "name": "Melon, yellow flesh, flesh only, raw"
+    },
+    "14-327": {
+      "name": "Oranges, flesh only, raw"
+    },
+    "14-259": {
+      "name": "Persimmon (sharon fruit), flesh only, raw"
+    },
+    "14-386": {
+      "name": "Avocado, Hass, flesh only, raw"
+    },
+    "14-875": {
+      "keep": false,
+      "reason": "confectionery (marzipan)"
+    },
+    "14-877": {
+      "category": "Legumes and Legume Products"
+    },
+    "16-369": {
+      "keep": false,
+      "reason": "battered"
+    },
+    "16-368": {
+      "keep": false,
+      "reason": "battered, takeaway"
+    },
+    "16-370": {
+      "keep": false,
+      "reason": "breadcrumbed"
+    },
+    "16-407": {
+      "keep": false,
+      "reason": "fishcake (composite)"
+    },
+    "16-063": {
+      "keep": false,
+      "reason": "crumb-coated, fried"
+    },
+    "16-062": {
+      "keep": false,
+      "reason": "crumb-coated product"
+    },
+    "16-058": {
+      "keep": false,
+      "reason": "flour-coated, fried in dripping"
+    },
+    "16-060": {
+      "keep": false,
+      "reason": "flour-coated, fried in oil"
+    },
+    "16-403": {
+      "keep": false,
+      "reason": "breadcrumbed"
+    },
+    "16-398": {
+      "keep": false,
+      "reason": "cooked with butter (composite)"
+    },
+    "16-422": {
+      "keep": false,
+      "reason": "canned in tomato sauce"
+    },
+    "16-404": {
+      "keep": false,
+      "reason": "battered"
+    },
+    "16-411": {
+      "keep": false,
+      "reason": "in white wine sauce (composite)"
+    },
+    "16-299": {
+      "keep": true,
+      "reason": "plain raw roe"
+    },
+    "16-302": {
+      "keep": true,
+      "reason": "plain raw roe"
+    },
+    "17-488": {
+      "keep": false,
+      "reason": "supplement oil"
+    },
+    "17-035": {
+      "keep": false,
+      "reason": "supplement oil"
+    },
+    "17-048": {
+      "keep": false,
+      "reason": "supplement oil"
+    },
+    "17-640": {
+      "keep": true,
+      "reason": "clarified butter",
+      "name": "Butter, clarified (ghee)",
+      "category": "Dairy and Egg Products"
+    },
+    "17-158": {
+      "keep": true,
+      "reason": "instant coffee, used as a baking/dessert ingredient",
+      "name": "Coffee, instant, powder"
+    },
+    "14-272": {
+      "name": "Apple juice concentrate, unsweetened"
+    },
+    "13-382": {
+      "category": "Vegetables and Vegetable Products"
+    },
+    "17-233": {
+      "name": "Wine, white, sweet"
+    },
+    "17-659": {
+      "keep": false,
+      "reason": "sweet spread (chocolate)"
+    },
+    "17-765": {
+      "keep": false,
+      "reason": "sweet composite (mincemeat with suet)"
+    },
+    "17-049": {
+      "name": "Glucose syrup (liquid glucose)"
+    },
+    "17-051": {
+      "name": "Honey, with comb"
+    },
+    "17-491": {
+      "keep": true,
+      "reason": "plain chocolate, a baking ingredient",
+      "name": "Chocolate, dark (plain)"
+    },
+    "17-648": {
+      "keep": true,
+      "reason": "plain chocolate, a baking ingredient"
+    },
+    "17-091": {
+      "keep": true,
+      "reason": "plain chocolate, a baking ingredient"
+    },
+    "17-514": {
+      "keep": false,
+      "reason": "meat extract"
+    },
+    "17-515": {
+      "keep": false,
+      "reason": "beef stock cubes (meat); no carbohydrate or energy figure"
+    },
+    "17-355": {
+      "category": "Baked Products"
+    },
+    "17-517": {
+      "name": "Yeast extract (spread)",
+      "category": "Soups, Sauces, and Gravies"
+    },
+    "17-362": {
+      "name": "Mustard, powder (dry)"
+    },
+    "17-364": {
+      "name": "Mustard, prepared, smooth"
+    },
+    "17-365": {
+      "name": "Mustard, prepared, wholegrain"
+    },
+    "17-339": {
+      "name": "Vinegar (malt, cider and wine, average)"
+    },
+    "17-367": {
+      "name": "Salt, table"
+    }
+  }
+}

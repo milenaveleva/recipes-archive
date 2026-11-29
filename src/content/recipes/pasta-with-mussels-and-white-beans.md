@@ -47,7 +47,7 @@ ingredients:
     quantity: 8
     item: cherry tomatoes
     grams: 120
-    fdcId: 170457
+    fdcId: 83130519
     matchConfidence: medium
     cooking: fried
   - raw: 1 bunch fresh parsley
@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2084
+    energyKcal: 501
+    energyKj: 2094
     protein_g: 22.1
-    fat_g: 13.7
+    fat_g: 13.8
     satFat_g: 2
-    carbs_g: 77.6
-    fiber_g: 11.8
-    sugar_g: 3.7
+    carbs_g: 77.9
+    fiber_g: 11.9
+    sugar_g: 3.9
     sodium_mg: 711
-    availableCarb_g: 65.7
+    availableCarb_g: 66
   glycemic:
     gi: 46
     gl: 30
@@ -128,15 +128,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
-    nr: 43.5
+    nrf: 35.4
+    nr: 43.6
     lim: 8.2
     penalties:
       satFat: 2
@@ -145,7 +145,7 @@ nutrition:
     coverage: 0.39
     energySources:
       - name: "whole-wheat pasta (preferably cavatelli or fusilli)"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 18
       - name: "white beans"
@@ -156,20 +156,20 @@ nutrition:
     manganese: 183
     vitB12: 159
     selenium: 150
-    vitK: 112
-    copper: 66
+    vitK: 110
+    copper: 65
     iron: 36
     zinc: 36
     niacin: 34
     magnesium: 34
     phosphorus: 31
     thiamin: 29
-    folate: 26
+    folate: 27
     riboflavin: 19
     pantothenicAcid: 19
-    vitB6: 18
     vitC: 17
-    vitE: 15
+    vitB6: 17
+    vitE: 16
     potassium: 14
   processing:
     minimallyProcessedPct: 100
@@ -179,6 +179,7 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

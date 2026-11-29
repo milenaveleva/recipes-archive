@@ -139,9 +139,14 @@ export function buildRow(raw: string): IngredientRow {
   // Pass the note as a refinement: searchFoods uses it only when item+note has an
   // all-token match (a descriptive "flour (all-purpose)"), else falls back to the
   // item alone — so a free-text note ("cream (for topping)") never mis-steers.
-  const candidates = parsed.isGroupHeader
-    ? []
-    : searchFoods(parsed.item, FOODS, 6, CURATED_IDS, parsed.note);
+  const found = parsed.isGroupHeader ? [] : searchFoods(parsed.item, FOODS, 6, CURATED_IDS, parsed.note);
+  // A volume amount needs a food it can weigh: when the best match is a national-table record
+  // with no density and a weighable candidate is no weak guess, that one goes first.
+  const weighable = (m: FoodMatch) => !!m.food.per100g;
+  const alt = est.dimension === 'volume' && found[0] && !weighable(found[0]) && found[0].food.secondary
+    ? found.find((m) => weighable(m) && m.confidence !== 'low')
+    : undefined;
+  const candidates = alt ? [alt, ...found.filter((m) => m !== alt)] : found;
   const top = candidates[0];
   const selectedFdcId = top && top.confidence !== 'low' ? top.food.fdcId ?? null : null;
   const selectedFood = selectedFdcId != null ? FOOD_BY_ID.get(selectedFdcId) ?? null : null;

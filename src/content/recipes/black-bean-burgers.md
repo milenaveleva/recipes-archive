@@ -91,10 +91,9 @@ ingredients:
     item: sage leaves
     note: fresh
     grams: 1
-    fdcId: 170935
+    fdcId: 82011069
     matchConfidence: medium
     cooking: baked
-    proxyOk: true
   - raw: 1/2 tbsp poultry seasoning
     quantity: 0.5
     unit: tbsp
@@ -193,16 +192,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 680
-    energyKj: 2844
+    energyKcal: 678
+    energyKj: 2838
     protein_g: 27.6
     fat_g: 32.3
-    satFat_g: 3.9
-    carbs_g: 79.6
-    fiber_g: 27.3
+    satFat_g: 3.8
+    carbs_g: 79.3
+    fiber_g: 27.1
     sugar_g: 11.2
     sodium_mg: 686
-    availableCarb_g: 52.3
+    availableCarb_g: 52.2
   glycemic:
     gi: 35
     gl: 18
@@ -225,8 +224,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.5
-    nr: 58.7
+    nrf: 51.2
+    nr: 58.4
     lim: 7.2
     penalties:
       satFat: 2.8
@@ -243,13 +242,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 156
+    vitK: 149
     copper: 141
     manganese: 128
     folate: 64
     magnesium: 63
     thiamin: 61
-    zinc: 47
+    zinc: 46
     vitB6: 45
     phosphorus: 45
     vitC: 44
@@ -259,10 +258,10 @@ nutrition:
     pantothenicAcid: 31
     niacin: 29
     riboflavin: 27
-    calcium: 25
+    calcium: 24
     vitA: 17
-    vitE: 16
     choline: 16
+    vitE: 15
   processing:
     minimallyProcessedPct: 94.3
     ultraProcessedPct: 0
@@ -271,6 +270,7 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -71,7 +71,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 125
-    fdcId: 170050
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
   - raw: 100 g canned sweetcorn, drained
@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1891
-    protein_g: 13.2
-    fat_g: 16.7
+    energyKcal: 454
+    energyKj: 1901
+    protein_g: 13.3
+    fat_g: 16.8
     satFat_g: 2.6
-    carbs_g: 69.6
-    fiber_g: 10.7
-    sugar_g: 6.4
-    sodium_mg: 88
-    availableCarb_g: 58.9
+    carbs_g: 69.9
+    fiber_g: 10.8
+    sugar_g: 6.7
+    sodium_mg: 85
+    availableCarb_g: 59
   glycemic:
     gi: 47
     gl: 28
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -142,10 +142,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.1
-    nr: 35.9
+    score: 4
+    band: low
+    nrf: 31.7
+    nr: 35.5
     lim: 3.8
     penalties:
       satFat: 2.8
@@ -163,20 +163,20 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 113
-    manganese: 110
-    copper: 59
+    manganese: 111
+    copper: 58
     niacin: 32
-    magnesium: 25
+    magnesium: 26
     zinc: 25
-    vitC: 23
+    thiamin: 22
+    pantothenicAcid: 22
     phosphorus: 22
-    thiamin: 21
-    pantothenicAcid: 21
-    vitE: 20
-    folate: 18
+    vitC: 21
+    vitE: 21
+    folate: 19
     vitK: 16
     vitB6: 16
-    iron: 15
+    iron: 14
     riboflavin: 13
   processing:
     minimallyProcessedPct: 96.5
@@ -186,6 +186,7 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

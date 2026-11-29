@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
   - raw: 1 red onion
@@ -168,23 +168,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 593
-    energyKj: 2483
-    protein_g: 20.6
-    fat_g: 31.9
+    energyKj: 2480
+    protein_g: 20.8
+    fat_g: 31.8
     satFat_g: 8
-    carbs_g: 63.1
-    fiber_g: 10.6
-    sugar_g: 10.5
-    sodium_mg: 743
-    availableCarb_g: 52.6
+    carbs_g: 62.8
+    fiber_g: 10.1
+    sugar_g: 9.7
+    sodium_mg: 742
+    availableCarb_g: 52.7
   glycemic:
-    gi: 47
+    gi: 46
     gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 79
   nutriScore:
     grade: B
     points: 1
@@ -199,8 +199,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 42.9
+    nrf: 27.6
+    nr: 40.3
     lim: 12.7
     penalties:
       satFat: 6.7
@@ -209,7 +209,7 @@ nutrition:
     coverage: 0.92
     energySources:
       - name: "whole-wheat pita breads"
-        pct: 26
+        pct: 27
       - name: "feta cheese"
         pct: 17
       - name: "chickpeas"
@@ -218,34 +218,35 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 134
-    copper: 83
+    copper: 82
     vitK: 69
     selenium: 59
-    thiamin: 53
-    folate: 52
-    riboflavin: 44
-    vitC: 38
+    folate: 54
+    thiamin: 51
+    riboflavin: 41
     phosphorus: 37
     zinc: 37
+    pantothenicAcid: 34
     vitB6: 34
-    pantothenicAcid: 33
+    vitC: 30
     magnesium: 29
     iron: 28
-    niacin: 26
     vitB12: 26
-    vitE: 25
+    vitE: 24
+    niacin: 24
     calcium: 23
-    vitA: 16
-    potassium: 16
-    choline: 11
+    potassium: 17
+    vitA: 11
+    choline: 10
   processing:
-    minimallyProcessedPct: 56.8
+    minimallyProcessedPct: 56.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

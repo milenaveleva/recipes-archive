@@ -145,7 +145,7 @@ ingredients:
     item: Grana Padano cheese
     note: for serving
     grams: 30
-    fdcId: 173431
+    fdcId: 82012123
     matchConfidence: high
     cooking: raw
   - raw: salt, to taste
@@ -164,24 +164,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1924
-    protein_g: 19.3
-    fat_g: 15
-    satFat_g: 3.2
-    carbs_g: 67.5
+    energyKcal: 458
+    energyKj: 1918
+    protein_g: 19
+    fat_g: 15.2
+    satFat_g: 3.4
+    carbs_g: 67.2
     fiber_g: 13
     sugar_g: 13.8
-    sodium_mg: 1571
-    availableCarb_g: 54.5
+    sodium_mg: 1489
+    availableCarb_g: 54.2
   glycemic:
-    gi: 43
+    gi: 44
     gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: 0
@@ -196,17 +196,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 64.3
-    lim: 18.5
+    nrf: 45.5
+    nr: 63.5
+    lim: 17.9
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0.1
-      sodium: 14.8
-    coverage: 0.92
+      sodium: 14.1
+    coverage: 0.91
     energySources:
       - name: "olive oil"
-        pct: 19
+        pct: 20
       - name: "chickpeas"
         pct: 17
       - name: "cannellini beans"
@@ -215,33 +215,34 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 140
-    manganese: 99
+    manganese: 98
     copper: 71
     vitB6: 41
     vitC: 38
-    vitA: 37
+    vitA: 35
     folate: 35
-    iron: 33
     thiamin: 32
+    iron: 32
     potassium: 29
-    selenium: 29
     magnesium: 28
-    riboflavin: 26
     niacin: 25
-    phosphorus: 25
+    selenium: 25
     vitE: 24
+    riboflavin: 24
     pantothenicAcid: 24
-    zinc: 24
     calcium: 22
+    phosphorus: 21
+    zinc: 21
     choline: 12
   processing:
-    minimallyProcessedPct: 83
+    minimallyProcessedPct: 83.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -104,7 +104,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch salt
@@ -127,15 +127,15 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 1090
-    energyKj: 4561
+    energyKcal: 1092
+    energyKj: 4570
     protein_g: 59.1
-    fat_g: 59.3
+    fat_g: 59.5
     satFat_g: 10.6
     carbs_g: 77.4
-    fiber_g: 8
+    fiber_g: 7.9
     sugar_g: 7.7
-    sodium_mg: 651
+    sodium_mg: 670
     availableCarb_g: 69.4
   glycemic:
     gi: 55
@@ -152,20 +152,20 @@ nutrition:
     version: "2023"
     coverage: 0.85
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 4
     band: low
-    nrf: 29.4
+    nrf: 29.3
     nr: 36.9
-    lim: 7.5
+    lim: 7.6
     penalties:
       satFat: 4.9
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 0.85
     energySources:
       - name: "salmon fillets"
@@ -180,7 +180,7 @@ nutrition:
     vitB12: 222
     niacin: 162
     manganese: 126
-    selenium: 125
+    selenium: 124
     vitB6: 108
     vitD: 97
     vitE: 93
@@ -199,7 +199,7 @@ nutrition:
     iron: 21
     vitA: 17
   processing:
-    minimallyProcessedPct: 85.3
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 14.1
     band: minimally-processed
     method: NOVA (energy-weighted)

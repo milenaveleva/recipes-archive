@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 170050
+    fdcId: 83130519
     matchConfidence: medium
     cooking: fried
   - raw: 3 cloves garlic
@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2016
-    protein_g: 18.8
-    fat_g: 17.8
+    energyKcal: 487
+    energyKj: 2036
+    protein_g: 18.9
+    fat_g: 18
     satFat_g: 4.2
-    carbs_g: 68.1
-    fiber_g: 10
-    sugar_g: 6.3
-    sodium_mg: 783
-    availableCarb_g: 58.1
+    carbs_g: 68.7
+    fiber_g: 10.4
+    sugar_g: 7
+    sodium_mg: 779
+    availableCarb_g: 58.3
   glycemic:
     gi: 47
     gl: 27
@@ -146,14 +146,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.3
-    nr: 42.7
-    lim: 11.4
+    nrf: 30.4
+    nr: 41.8
+    lim: 11.3
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 7.1
-    coverage: 0.45
+      sodium: 7
+    coverage: 0.42
     energySources:
       - name: "whole-wheat penne"
         pct: 58
@@ -166,30 +166,32 @@ nutrition:
   micronutrients:
     selenium: 121
     manganese: 119
-    copper: 55
     vitK: 54
+    copper: 53
     niacin: 34
     phosphorus: 31
     magnesium: 29
-    zinc: 28
-    vitC: 26
-    thiamin: 25
-    vitB6: 23
+    zinc: 29
+    thiamin: 26
+    vitB6: 22
     riboflavin: 21
-    iron: 21
+    vitC: 20
+    iron: 20
+    vitE: 19
     pantothenicAcid: 19
     calcium: 19
-    vitE: 18
-    folate: 17
+    folate: 18
     vitA: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

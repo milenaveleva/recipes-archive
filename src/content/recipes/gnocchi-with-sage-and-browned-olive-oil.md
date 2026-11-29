@@ -48,10 +48,9 @@ ingredients:
     item: sage
     note: fresh
     grams: 10
-    fdcId: 170935
-    matchConfidence: low
+    fdcId: 82011069
+    matchConfidence: high
     cooking: fried
-    proxyOk: true
   - raw: 1 clove garlic
     quantity: 1
     unit: clove
@@ -80,19 +79,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2894
-    protein_g: 18.9
-    fat_g: 28.9
-    satFat_g: 6.2
-    carbs_g: 93.2
-    fiber_g: 7.1
-    sugar_g: 3
+    energyKcal: 678
+    energyKj: 2835
+    protein_g: 18.5
+    fat_g: 28.2
+    satFat_g: 5.9
+    carbs_g: 90.6
+    fiber_g: 5.4
+    sugar_g: 2.9
     sodium_mg: 1339
-    availableCarb_g: 86.2
+    availableCarb_g: 85.2
   glycemic:
     gi: 59
-    gl: 51
+    gl: 50
     giBand: medium
     glBand: high
     glBasis: meal
@@ -105,50 +104,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 2
     band: poor
-    nrf: 12.8
-    nr: 25.7
+    nrf: 9.1
+    nr: 22
     lim: 12.9
     penalties:
-      satFat: 4.5
+      satFat: 4.3
       freeSugar: 0
-      sodium: 8.4
-    coverage: 0.14
+      sodium: 8.6
+    coverage: 0.12
     energySources:
       - name: "gnocchi"
-        pct: 64
+        pct: 65
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "Parmesan cheese"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 161
-    vitK: 81
-    copper: 45
-    vitE: 36
+    manganese: 158
+    copper: 41
+    vitE: 34
     selenium: 30
-    vitB6: 28
-    niacin: 27
+    niacin: 25
     vitB12: 24
-    calcium: 22
-    thiamin: 21
-    folate: 21
-    iron: 19
-    magnesium: 18
-    zinc: 18
+    vitB6: 20
+    thiamin: 19
+    folate: 18
+    calcium: 17
     phosphorus: 17
-    pantothenicAcid: 14
+    zinc: 16
+    pantothenicAcid: 15
+    magnesium: 14
+    iron: 13
+    vitK: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 27
+    minimallyProcessedPct: 25.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

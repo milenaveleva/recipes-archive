@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: baked
   - raw: 200 g broccoli florets
@@ -98,23 +98,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 325
-    energyKj: 1361
-    protein_g: 20.9
-    fat_g: 22.8
+    energyKj: 1359
+    protein_g: 21
+    fat_g: 22.7
     satFat_g: 8.6
-    carbs_g: 10.1
-    fiber_g: 2.4
-    sugar_g: 4.7
-    sodium_mg: 444
-    availableCarb_g: 7.7
+    carbs_g: 9.8
+    fiber_g: 2
+    sugar_g: 4.1
+    sodium_mg: 443
+    availableCarb_g: 7.8
   glycemic:
-    gi: 27
+    gi: 23
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 34
   nutriScore:
     grade: C
     points: 3
@@ -122,14 +122,14 @@ nutrition:
     version: "2023"
     coverage: 0.8
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 42.4
-    nr: 64.9
+    nrf: 38.9
+    nr: 61.3
     lim: 22.4
     penalties:
       satFat: 16.5
@@ -147,32 +147,33 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 77
-    vitC: 58
-    riboflavin: 53
+    vitC: 52
     vitK: 51
+    riboflavin: 51
     vitB12: 42
-    choline: 42
-    vitA: 34
-    pantothenicAcid: 32
+    choline: 41
+    pantothenicAcid: 33
     phosphorus: 31
-    folate: 25
+    vitA: 30
+    folate: 27
     zinc: 23
     calcium: 21
     vitB6: 19
-    vitE: 14
-    iron: 14
-    thiamin: 13
+    iron: 15
+    vitE: 13
+    thiamin: 12
     vitD: 11
     manganese: 11
     potassium: 10
   processing:
     minimallyProcessedPct: 64.9
-    ultraProcessedPct: 7.6
+    ultraProcessedPct: 7.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

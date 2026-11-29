@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
   - raw: 1 clove garlic
@@ -98,44 +98,44 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 176
-    energyKj: 738
-    protein_g: 2.2
-    fat_g: 14.3
+    energyKj: 735
+    protein_g: 2.4
+    fat_g: 14.2
     satFat_g: 2
-    carbs_g: 12.3
-    fiber_g: 5.5
-    sugar_g: 8.1
-    sodium_mg: 153
-    availableCarb_g: 6.8
+    carbs_g: 11.8
+    fiber_g: 4.9
+    sugar_g: 7.2
+    sodium_mg: 151
+    availableCarb_g: 6.9
   glycemic:
-    gi: 28
-    gl: 2
+    gi: 19
+    gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 7
-    band: high
-    nrf: 52.2
-    nr: 61.6
+    score: 6
+    band: moderate
+    nrf: 41.9
+    nr: 51.3
     lim: 9.4
     penalties:
-      satFat: 5.6
+      satFat: 5.7
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.7
     coverage: 0.97
     energySources:
       - name: "olive oil"
@@ -147,13 +147,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 31
-    vitC: 27
-    vitE: 21
+    vitK: 30
     manganese: 21
-    copper: 20
-    vitA: 11
+    vitE: 20
+    copper: 19
+    vitC: 17
+    folate: 11
     potassium: 11
+    pantothenicAcid: 10
     vitB6: 10
   processing:
     minimallyProcessedPct: 99.6
@@ -163,6 +164,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

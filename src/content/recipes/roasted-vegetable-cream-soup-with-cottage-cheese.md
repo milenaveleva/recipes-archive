@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: baked
   - raw: 1 red onion
@@ -140,24 +140,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1351
-    protein_g: 16.8
+    energyKcal: 322
+    energyKj: 1348
+    protein_g: 16.9
     fat_g: 18.9
     satFat_g: 2.3
-    carbs_g: 26.8
-    fiber_g: 7.6
-    sugar_g: 14.2
-    sodium_mg: 1109
-    availableCarb_g: 18.2
+    carbs_g: 26.5
+    fiber_g: 7.2
+    sugar_g: 13.6
+    sodium_mg: 1108
+    availableCarb_g: 18.3
   glycemic:
-    gi: 22
+    gi: 21
     gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 15
   nutriScore:
     grade: A
     points: 0
@@ -165,20 +165,20 @@ nutrition:
     version: "2023"
     coverage: 0.87
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 9
     band: excellent
-    nrf: 113
-    nr: 131.6
-    lim: 18.6
+    nrf: 109.5
+    nr: 128.1
+    lim: 18.7
     penalties:
       satFat: 3.6
       freeSugar: 0.1
-      sodium: 14.9
+      sodium: 15
     coverage: 0.88
     energySources:
       - name: "hazelnuts"
@@ -190,34 +190,35 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 177
+    vitC: 170
     manganese: 66
-    vitA: 63
     copper: 61
-    vitE: 47
+    vitA: 59
+    vitE: 46
     vitB6: 36
-    riboflavin: 34
+    riboflavin: 32
     magnesium: 26
     phosphorus: 26
-    thiamin: 25
-    potassium: 23
-    folate: 22
-    vitK: 21
-    pantothenicAcid: 21
-    niacin: 19
+    folate: 24
+    potassium: 24
+    thiamin: 23
+    pantothenicAcid: 22
+    vitK: 20
     zinc: 19
+    niacin: 18
     vitB12: 18
     iron: 15
     calcium: 14
     selenium: 14
   processing:
-    minimallyProcessedPct: 83
+    minimallyProcessedPct: 82.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

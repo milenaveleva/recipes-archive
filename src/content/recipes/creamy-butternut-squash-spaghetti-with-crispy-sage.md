@@ -40,10 +40,9 @@ ingredients:
     item: sage
     note: fresh
     grams: 15
-    fdcId: 170935
+    fdcId: 82011069
     matchConfidence: medium
     cooking: fried
-    proxyOk: true
   - raw: 3 cloves garlic
     quantity: 3
     unit: cloves
@@ -98,16 +97,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2425
-    protein_g: 19.2
-    fat_g: 24.8
-    satFat_g: 5.3
-    carbs_g: 78
-    fiber_g: 11.6
-    sugar_g: 5.5
+    energyKcal: 569
+    energyKj: 2382
+    protein_g: 19
+    fat_g: 24.3
+    satFat_g: 5
+    carbs_g: 76
+    fiber_g: 10.3
+    sugar_g: 5.4
     sodium_mg: 1967
-    availableCarb_g: 66.4
+    availableCarb_g: 65.7
   glycemic:
     gi: 50
     gl: 33
@@ -115,29 +114,29 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 0.94
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
-    nr: 54.6
-    lim: 19.3
+    nrf: 32.4
+    nr: 51.8
+    lim: 19.4
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 0
-      sodium: 14.8
-    coverage: 0.41
+      sodium: 15
+    coverage: 0.4
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 49
@@ -148,28 +147,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 126
+    manganese: 124
     selenium: 121
-    vitA: 71
-    vitK: 65
-    copper: 58
-    vitE: 39
-    niacin: 38
-    magnesium: 37
+    vitA: 70
+    copper: 55
+    vitE: 38
+    niacin: 37
+    magnesium: 34
     phosphorus: 32
-    thiamin: 30
-    vitB6: 30
-    zinc: 30
-    vitC: 25
-    calcium: 25
-    iron: 25
-    pantothenicAcid: 22
-    folate: 19
-    riboflavin: 17
-    potassium: 13
+    thiamin: 28
+    zinc: 28
+    vitC: 24
+    vitB6: 24
+    pantothenicAcid: 23
+    calcium: 21
+    iron: 20
+    folate: 18
+    riboflavin: 16
+    vitK: 13
+    potassium: 12
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 6.6
+    minimallyProcessedPct: 82.9
+    ultraProcessedPct: 6.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"

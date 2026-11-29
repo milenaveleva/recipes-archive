@@ -109,10 +109,9 @@ ingredients:
     item: basil pesto
     grams: 8
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 86001958
     matchConfidence: medium
     cooking: raw
-    proxyOk: true
   - raw: 1 pinch salt
     group: Pantry staples
     quantity: 1
@@ -135,16 +134,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1704
+    energyKcal: 402
+    energyKj: 1681
     protein_g: 23.7
-    fat_g: 14.2
-    satFat_g: 4.1
-    carbs_g: 49.6
+    fat_g: 13.5
+    satFat_g: 4
+    carbs_g: 49.7
     fiber_g: 7.3
-    sugar_g: 6.5
-    sodium_mg: 192
-    availableCarb_g: 42.4
+    sugar_g: 6.6
+    sodium_mg: 203
+    availableCarb_g: 42.5
   glycemic:
     gi: 45
     gl: 19
@@ -160,26 +159,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 50.9
-    lim: 7.1
+    nrf: 44.8
+    nr: 51.9
+    lim: 7.2
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 2
+      sodium: 2.2
     coverage: 0.59
     energySources:
       - name: "whole-wheat pasta (elbow macaroni)"
-        pct: 49
+        pct: 50
       - name: "eggs"
-        pct: 40
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -187,7 +186,7 @@ nutrition:
     manganese: 84
     riboflavin: 53
     choline: 51
-    copper: 46
+    copper: 47
     vitK: 45
     pantothenicAcid: 41
     phosphorus: 35
@@ -196,22 +195,23 @@ nutrition:
     vitA: 29
     vitB6: 27
     vitC: 26
-    niacin: 23
+    niacin: 24
     iron: 23
-    magnesium: 22
+    magnesium: 23
     folate: 21
     thiamin: 20
     vitE: 15
     potassium: 11
     vitD: 10
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

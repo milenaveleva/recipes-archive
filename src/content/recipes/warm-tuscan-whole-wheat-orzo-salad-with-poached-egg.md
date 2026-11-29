@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: fried
   - raw: 30 g pine nuts
@@ -109,27 +109,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 771
-    energyKj: 3227
-    protein_g: 33.4
-    fat_g: 38.2
+    energyKcal: 770
+    energyKj: 3223
+    protein_g: 33.6
+    fat_g: 38.1
     satFat_g: 8.2
-    carbs_g: 85.4
-    fiber_g: 14
-    sugar_g: 18.8
-    sodium_mg: 661
-    availableCarb_g: 71.3
+    carbs_g: 84.9
+    fiber_g: 13.4
+    sugar_g: 17.9
+    sodium_mg: 660
+    availableCarb_g: 71.5
   glycemic:
-    gi: 50
-    gl: 36
+    gi: 49
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 72
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -141,11 +141,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 55.4
+    nrf: 44
+    nr: 53.2
     lim: 9.2
     penalties:
-      satFat: 5.3
+      satFat: 5.4
       freeSugar: 0.1
       sodium: 3.7
     coverage: 0.54
@@ -159,25 +159,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 230
+    vitK: 229
     manganese: 201
     selenium: 153
-    copper: 124
+    copper: 123
     magnesium: 61
-    vitC: 58
     phosphorus: 56
-    riboflavin: 55
-    niacin: 54
+    riboflavin: 53
+    niacin: 52
     zinc: 51
-    folate: 46
-    thiamin: 45
-    pantothenicAcid: 44
+    vitC: 49
+    folate: 48
+    pantothenicAcid: 46
+    thiamin: 43
     iron: 43
-    vitE: 41
-    vitA: 40
+    vitE: 40
     potassium: 39
-    choline: 32
+    vitA: 34
     vitB6: 31
+    choline: 30
     calcium: 29
     vitB12: 26
   processing:
@@ -188,6 +188,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

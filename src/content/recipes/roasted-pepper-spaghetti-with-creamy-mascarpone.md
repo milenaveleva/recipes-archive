@@ -52,10 +52,9 @@ ingredients:
     unit: g
     item: mascarpone
     grams: 60
-    fdcId: 173418
+    fdcId: 83120490
     matchConfidence: medium
     cooking: boiled
-    proxyOk: true
   - raw: 1 bunch fresh thyme
     group: For the sauce
     quantity: 1
@@ -124,16 +123,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2528
-    protein_g: 24.4
-    fat_g: 18.2
-    satFat_g: 9
-    carbs_g: 95.4
+    energyKcal: 630
+    energyKj: 2635
+    protein_g: 23.9
+    fat_g: 21.2
+    satFat_g: 11.8
+    carbs_g: 95
     fiber_g: 16.2
-    sugar_g: 14
-    sodium_mg: 1563
-    availableCarb_g: 79.3
+    sugar_g: 14.1
+    sodium_mg: 1490
+    availableCarb_g: 78.8
   glycemic:
     gi: 50
     gl: 39
@@ -141,10 +140,10 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 0.99
@@ -156,52 +155,53 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.7
-    nr: 100.4
-    lim: 18.7
+    nrf: 77.3
+    nr: 97
+    lim: 19.7
     penalties:
-      satFat: 7.5
+      satFat: 9.4
       freeSugar: 0
-      sodium: 11.2
+      sodium: 10.3
     coverage: 0.59
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 47
+        pct: 45
       - name: "mascarpone"
-        pct: 17
+        pct: 21
       - name: "red bell peppers"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 286
     manganese: 155
-    selenium: 136
-    vitB6: 68
-    copper: 65
-    vitA: 53
+    selenium: 132
+    vitB6: 67
+    copper: 64
+    vitA: 56
     niacin: 50
-    riboflavin: 44
-    thiamin: 41
+    riboflavin: 43
+    thiamin: 42
     folate: 41
+    phosphorus: 40
     vitK: 39
     iron: 39
-    phosphorus: 39
+    magnesium: 38
     zinc: 38
-    magnesium: 37
-    vitE: 35
-    pantothenicAcid: 35
-    calcium: 31
+    vitE: 36
+    pantothenicAcid: 33
+    calcium: 33
     potassium: 18
-    vitB12: 11
+    vitB12: 13
   processing:
-    minimallyProcessedPct: 64.7
+    minimallyProcessedPct: 62.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

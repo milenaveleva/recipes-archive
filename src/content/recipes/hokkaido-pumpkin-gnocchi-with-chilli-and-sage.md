@@ -82,10 +82,9 @@ ingredients:
     item: sage leaves
     note: fresh
     grams: 20
-    fdcId: 170935
+    fdcId: 82011069
     matchConfidence: medium
     cooking: fried
-    proxyOk: true
   - raw: 8 sprigs fresh thyme
     group: For serving and frying
     quantity: 8
@@ -117,16 +116,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 976
-    energyKj: 4083
-    protein_g: 41.1
-    fat_g: 22
-    satFat_g: 6.4
-    carbs_g: 157.7
-    fiber_g: 23.9
+    energyKcal: 962
+    energyKj: 4024
+    protein_g: 40.8
+    fat_g: 21.3
+    satFat_g: 6
+    carbs_g: 155.1
+    fiber_g: 22.2
     sugar_g: 8.1
     sodium_mg: 898
-    availableCarb_g: 133.8
+    availableCarb_g: 132.9
   glycemic:
     gi: 68
     gl: 91
@@ -134,7 +133,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: A
     points: -1
@@ -149,17 +148,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.2
-    nr: 59.5
-    lim: 7.3
+    nrf: 50.2
+    nr: 57.4
+    lim: 7.2
     penalties:
-      satFat: 3.3
+      satFat: 3.1
       freeSugar: 0
-      sodium: 4
-    coverage: 1
+      sodium: 4.1
+    coverage: 0.99
     energySources:
       - name: "whole-wheat flour"
-        pct: 71
+        pct: 72
       - name: "Parmesan"
         pct: 10
       - name: "extra virgin olive oil"
@@ -167,35 +166,36 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 321
-    copper: 141
-    vitA: 121
-    selenium: 95
-    vitK: 82
-    thiamin: 77
-    magnesium: 77
+    manganese: 318
+    copper: 137
+    vitA: 119
+    selenium: 94
     phosphorus: 77
-    zinc: 72
-    niacin: 71
-    iron: 64
-    vitB6: 52
-    riboflavin: 46
-    calcium: 41
-    vitE: 39
-    pantothenicAcid: 37
-    vitC: 36
-    potassium: 36
-    folate: 27
+    thiamin: 75
+    magnesium: 73
+    zinc: 70
+    niacin: 69
+    iron: 58
+    riboflavin: 45
+    vitB6: 44
+    pantothenicAcid: 38
+    vitE: 37
+    calcium: 35
+    potassium: 35
+    vitC: 34
+    folate: 25
     choline: 15
+    vitK: 13
     vitB12: 13
   processing:
-    minimallyProcessedPct: 90
+    minimallyProcessedPct: 89.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -98,7 +98,7 @@ ingredients:
     unit: g
     item: Grana Padano cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 82012123
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp salt
@@ -133,16 +133,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 782
-    energyKj: 3271
-    protein_g: 37.7
-    fat_g: 34.7
-    satFat_g: 8.9
-    carbs_g: 81.8
+    energyKcal: 777
+    energyKj: 3251
+    protein_g: 36.8
+    fat_g: 35.2
+    satFat_g: 9.5
+    carbs_g: 80.9
     fiber_g: 12.5
-    sugar_g: 4.8
-    sodium_mg: 1910
-    availableCarb_g: 69.2
+    sugar_g: 4.6
+    sodium_mg: 1638
+    availableCarb_g: 68.4
   glycemic:
     gi: 47
     gl: 32
@@ -150,10 +150,10 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 0.85
@@ -163,19 +163,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.2
-    nr: 42.6
-    lim: 16.4
+    nrf: 25.6
+    nr: 40.9
+    lim: 15.3
     penalties:
-      satFat: 5.7
+      satFat: 6.1
       freeSugar: 0
-      sodium: 10.6
-    coverage: 0.85
+      sodium: 9.2
+    coverage: 0.79
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 48
       - name: "plant-based cooking cream"
         pct: 13
       - name: "Grana Padano cheese"
@@ -184,29 +184,29 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 172
-    copper: 111
-    selenium: 106
+    copper: 110
+    selenium: 95
     vitK: 80
-    riboflavin: 72
-    pantothenicAcid: 65
-    phosphorus: 64
+    riboflavin: 65
+    pantothenicAcid: 62
     niacin: 59
-    zinc: 52
-    thiamin: 48
-    magnesium: 44
-    vitE: 42
-    iron: 37
-    vitB12: 35
-    choline: 35
-    vitB6: 32
-    calcium: 32
+    phosphorus: 49
+    thiamin: 47
+    zinc: 45
+    vitE: 41
+    magnesium: 41
+    iron: 36
+    choline: 34
+    calcium: 31
+    vitB6: 30
     potassium: 22
     folate: 21
-    vitA: 20
+    vitB12: 20
     vitC: 15
+    vitA: 14
   processing:
-    minimallyProcessedPct: 73.5
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 73.9
+    ultraProcessedPct: 12.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"

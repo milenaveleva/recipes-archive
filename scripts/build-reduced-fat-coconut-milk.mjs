@@ -3,8 +3,10 @@
  * Build the reduced-fat coconut milk record. The house coconut milk is the reduced-fat
  * ("light") canned kind, which is standard canned coconut milk made with more water. USDA
  * carries no reduced-fat record, so this one is USDA 170173 (canned coconut milk) diluted
- * with water to 40 % of its solids: every nutrient × 0.4, which puts its fat at the typical
- * label value of reduced-fat canned coconut milk (≈ 8.5 g per 100 g against 21.3 g).
+ * with water to 40 % of its solids: every nutrient × 0.4 and water 100 − 0.4 × the solids,
+ * which puts its fat at the typical label value of reduced-fat canned coconut milk (≈ 8.5 g
+ * per 100 g against 21.3 g) and its water near the analysed reduced-fat milk of AFCD R3
+ * (F002990, 89.7 g).
  *
  * Writes the record into src/data/custom-foods.json (the curated-foods file that
  * scripts/usda-brands.mjs re-injects on every food-database rebuild; it carries its `nova`
@@ -36,6 +38,8 @@ const usdaText = readFileSync(path('usda-foods.json'), 'utf8');
 const base = JSON.parse(usdaText).find((f) => f.fdcId === BASE);
 if (!base) throw new Error(`missing USDA ${BASE}`);
 const n = Object.fromEntries(Object.entries(base.n).map(([k, v]) => [k, typeof v === 'number' ? r(v * SHARE, 3) : v]));
+// The added water dilutes the solids, so water is the rest of the 100 g, not water × SHARE.
+if (base.n.water_g != null) n.water_g = r(100 - (100 - base.n.water_g) * SHARE, 3);
 log(`  ${DESCRIPTION}: ${SHARE * 100} % canned coconut milk; fat ${base.n.fat_g}→${n.fat_g} g, energy ${base.n.energyKcal}→${n.energyKcal} kcal per 100 g`);
 // Water dilution brings the density close to water's: one cup ≈ 240 g.
 const custom = {

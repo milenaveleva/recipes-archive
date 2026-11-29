@@ -21,6 +21,16 @@ export interface FoodRecord {
    * national record from displacing a USDA generic on an exact score tie.
    */
   source?: string;
+  /**
+   * A supplementary national-table record (scripts/build-national-foods.mjs: the plain
+   * ingredients of Ciqual, CoFID, AFCD, the Swiss table and Frida). These carry short,
+   * clean names that out-score the longer USDA descriptions on wording alone, while the
+   * USDA, custom and curated records carry the volume densities and the reviewed GI and
+   * polyphenol data, so `searchFoods` ranks a supplementary record SECONDARY_PENALTY lower:
+   * it wins when nothing established matches as well (mascarpone, halloumi) or when it
+   * matches clearly better.
+   */
+  secondary?: boolean;
   /** Per-100g nutrients. */
   n: NutrientVector;
   /** Named portion weights (e.g. "1 large" egg → 50 g) for count units. */
@@ -177,6 +187,12 @@ function scoreMatch(queryTokens: string[], food: FoodRecord, requireAll: boolean
   return matched === 0 ? Math.min(raw, 0.5) : raw;
 }
 
+/** National-table source tags (a custom food's free-text `source` is not one). */
+export const NATIONAL_SOURCES = new Set(['JP-MEXT', 'FR-CIQUAL', 'UK-COFID', 'AU-AFCD', 'CH-SWISS', 'DK-FRIDA']);
+
+/** Rank-only penalty on a supplementary national record (see `FoodRecord.secondary`). */
+export const SECONDARY_PENALTY = 0.2;
+
 function confidenceFor(score: number): MatchConfidence {
   if (score >= 0.85) return 'high';
   if (score >= 0.55) return 'medium';
@@ -225,7 +241,8 @@ export function searchFoods(
         // a better one to the top (where it would block auto-selection); `score`/
         // confidence stay the textual match.
         const boosted = preferIds && food.fdcId != null && preferIds.has(food.fdcId) && score >= 0.55;
-        return { food, score, raw, ranked: boosted ? score + 0.05 : score };
+        const ranked = (boosted ? score + 0.05 : score) - (food.secondary ? SECONDARY_PENALTY : 0);
+        return { food, score, raw, ranked };
       })
       .filter((m) => m.score > 0)
       // Tie-break deterministically so selection never depends on the dataset's
@@ -243,7 +260,7 @@ export function searchFoods(
           b.ranked - a.ranked ||
           (b.food.per100g ? 1 : 0) - (a.food.per100g ? 1 : 0) ||
           b.raw - a.raw ||
-          (b.food.source ? 0 : 1) - (a.food.source ? 0 : 1) ||
+          (NATIONAL_SOURCES.has(b.food.source ?? '') ? 0 : 1) - (NATIONAL_SOURCES.has(a.food.source ?? '') ? 0 : 1) ||
           (b.food.fdcId ?? 0) - (a.food.fdcId ?? 0),
       );
   // Note tokens go BEFORE item tokens so the item's last word stays the overall

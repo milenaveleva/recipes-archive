@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
   - raw: 100 g arugula
@@ -105,23 +105,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 269
-    energyKj: 1126
-    protein_g: 3.8
+    energyKj: 1124
+    protein_g: 4
     fat_g: 23.7
     satFat_g: 3.3
-    carbs_g: 12.8
-    fiber_g: 4.9
-    sugar_g: 6.5
-    sodium_mg: 288
-    availableCarb_g: 7.9
+    carbs_g: 12.5
+    fiber_g: 4.5
+    sugar_g: 5.9
+    sodium_mg: 287
+    availableCarb_g: 8
   glycemic:
-    gi: 32
-    gl: 3
+    gi: 27
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -2
@@ -129,20 +129,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 62.6
-    nr: 73.4
+    nrf: 58.2
+    nr: 68.9
     lim: 10.7
     penalties:
       satFat: 6.1
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4.6
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
@@ -155,17 +155,16 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 123
-    vitA: 65
-    vitC: 40
-    vitE: 29
+    vitA: 61
+    vitC: 34
+    vitE: 28
+    folate: 22
     manganese: 21
-    folate: 20
-    thiamin: 16
-    copper: 16
-    riboflavin: 13
+    thiamin: 15
+    copper: 15
     vitB6: 12
+    riboflavin: 11
     potassium: 11
-    niacin: 10
     iron: 10
     magnesium: 10
   processing:
@@ -176,6 +175,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

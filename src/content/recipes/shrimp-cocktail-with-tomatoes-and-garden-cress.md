@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 120
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
   - raw: 200 g Greek yogurt
@@ -88,23 +88,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 136
-    energyKj: 570
-    protein_g: 22.8
-    fat_g: 3.2
+    energyKj: 568
+    protein_g: 22.9
+    fat_g: 3.1
     satFat_g: 1.3
-    carbs_g: 4.7
-    fiber_g: 0.8
-    sugar_g: 3.8
+    carbs_g: 4.5
+    fiber_g: 0.5
+    sugar_g: 3.4
     sodium_mg: 165
-    availableCarb_g: 3.9
+    availableCarb_g: 4
   glycemic:
-    gi: 15
-    gl: 1
+    gi: 10
+    gl: 0
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -4
@@ -112,14 +112,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 63.9
-    nr: 74.4
+    nrf: 58.6
+    nr: 69.1
     lim: 10.6
     penalties:
       satFat: 4.9
@@ -136,12 +136,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 43
+    copper: 42
     phosphorus: 22
     vitB12: 16
-    vitC: 15
     zinc: 14
-    riboflavin: 13
+    riboflavin: 12
+    vitC: 11
     vitK: 10
     magnesium: 10
   processing:
@@ -152,6 +152,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

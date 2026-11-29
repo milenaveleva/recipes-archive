@@ -47,7 +47,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 150
-    fdcId: 170457
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
   - raw: 100 g marinated tofu
@@ -106,16 +106,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 513
-    energyKj: 2146
-    protein_g: 26.2
-    fat_g: 14.1
-    satFat_g: 2.5
-    carbs_g: 81.4
-    fiber_g: 14.4
-    sugar_g: 8.3
-    sodium_mg: 362
-    availableCarb_g: 67
+    energyKcal: 519
+    energyKj: 2171
+    protein_g: 26.4
+    fat_g: 14.3
+    satFat_g: 2.6
+    carbs_g: 82.1
+    fiber_g: 14.5
+    sugar_g: 9.1
+    sodium_mg: 361
+    availableCarb_g: 67.6
   glycemic:
     gi: 43
     gl: 29
@@ -123,7 +123,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -2
@@ -138,44 +138,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.8
-    nr: 75.3
+    nrf: 69.7
+    nr: 75.2
     lim: 5.5
     penalties:
       satFat: 2.5
       freeSugar: 0
-      sodium: 3.1
+      sodium: 3
     coverage: 0.58
     energySources:
       - name: "whole-wheat pasta"
-        pct: 55
+        pct: 54
       - name: "cashews"
-        pct: 22
+        pct: 21
       - name: "broccoli"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 151
-    vitC: 138
+    vitC: 139
     selenium: 136
-    vitK: 127
-    copper: 116
-    thiamin: 86
-    magnesium: 50
+    vitK: 124
+    copper: 115
+    thiamin: 87
+    magnesium: 51
+    folate: 47
     phosphorus: 47
-    zinc: 46
-    folate: 45
-    niacin: 44
-    pantothenicAcid: 38
-    vitB6: 38
+    zinc: 47
+    niacin: 43
+    pantothenicAcid: 40
+    vitB6: 37
+    iron: 33
     riboflavin: 32
-    iron: 32
-    potassium: 22
+    potassium: 23
     calcium: 17
-    vitE: 14
+    vitE: 16
   processing:
-    minimallyProcessedPct: 92.4
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,6 +183,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

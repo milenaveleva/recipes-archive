@@ -92,7 +92,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 170050
+    fdcId: 83130519
     matchConfidence: medium
     cooking: boiled
   - raw: 10 g Parmesan
@@ -132,24 +132,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1164
-    energyKj: 4872
-    protein_g: 41.4
-    fat_g: 79.1
-    satFat_g: 22.9
-    carbs_g: 81
-    fiber_g: 11.5
-    sugar_g: 11.6
-    sodium_mg: 967
-    availableCarb_g: 69.5
+    energyKcal: 1172
+    energyKj: 4905
+    protein_g: 41.6
+    fat_g: 79.5
+    satFat_g: 23
+    carbs_g: 81.9
+    fiber_g: 12.1
+    sugar_g: 12.7
+    sodium_mg: 960
+    availableCarb_g: 69.8
   glycemic:
-    gi: 42
+    gi: 41
     gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: C
     points: 4
@@ -157,16 +157,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 36.2
-    lim: 13.5
+    nrf: 22.2
+    nr: 35.6
+    lim: 13.4
     penalties:
       satFat: 9.8
       freeSugar: 0
@@ -182,34 +182,35 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 153
+    selenium: 152
     manganese: 138
     vitK: 114
     vitB12: 100
-    copper: 85
-    vitE: 67
+    copper: 82
+    vitE: 69
     phosphorus: 61
     calcium: 59
     zinc: 58
-    vitC: 46
     riboflavin: 43
-    niacin: 42
-    magnesium: 39
-    vitB6: 38
-    thiamin: 34
-    vitA: 33
-    iron: 33
+    niacin: 41
+    magnesium: 40
+    vitC: 37
+    vitB6: 37
+    vitA: 35
+    thiamin: 35
+    iron: 31
     pantothenicAcid: 28
-    folate: 26
-    potassium: 19
+    folate: 27
+    potassium: 20
   processing:
-    minimallyProcessedPct: 68.2
+    minimallyProcessedPct: 68.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

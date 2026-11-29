@@ -75,7 +75,7 @@ ingredients:
     item: Dijon mustard
     grams: 1.3
     milliliters: 1.23223
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp Worcestershire sauce
@@ -137,14 +137,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 420
-    energyKj: 1757
+    energyKj: 1758
     protein_g: 57.5
-    fat_g: 17.2
+    fat_g: 17.3
     satFat_g: 2.7
     carbs_g: 12.6
     fiber_g: 6.3
     sugar_g: 3.5
-    sodium_mg: 623
+    sodium_mg: 625
     availableCarb_g: 6.3
   glycemic:
     gi: 25
@@ -168,13 +168,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 67.3
-    lim: 10.5
+    nrf: 56.6
+    nr: 67.2
+    lim: 10.6
     penalties:
       satFat: 3.2
       freeSugar: 0.9
-      sodium: 6.4
+      sodium: 6.5
     coverage: 0.43
     energySources:
       - name: "king prawns (or shrimp)"
@@ -211,6 +211,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

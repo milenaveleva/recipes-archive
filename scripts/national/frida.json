@@ -1,0 +1,2779 @@
+{
+  "_doc": "Review of the DTU Danish Food Composition Database (Frida, FCDB 6.1, reader scripts/lib/frida.mjs) for primary food records in the combined food database. Keep rule: plain ingredients a home cook buys and adds to a recipe, in the spirit of the USDA lean curation; no meat, poultry, game or offal, no composite or ready-made dishes, takeaway or fast food, no sweets, desserts, snacks, sweetened, flavoured or fortified versions, no foods cooked in added fat (a recipe adds its own), no supplements or additive sweeteners, no beer, cider, spirits, liqueurs or fortified wine, and no margarine-type spreads or mayonnaise (the USDA curation carries none). `groups` maps every Frida food group (the English FoodGroup column) to the USDA category its foods take and a default keep; `foods` holds per-food overrides keyed by Frida FoodID: a keep that differs from the group default with its reason, a cleaned head-first English `name` (USDA style, state word kept), and/or a `category` where USDA files the food elsewhere (garlic and fresh coriander under vegetables, dill and mustard under spices, ketchup under vegetables, soy sauce, miso, soy drink and peanuts under legumes, rhubarb under fruit, cocoa powder and gelatin under sweets). Every food of every group was reviewed by name. Core rule (measured primary records): many Frida foods carry protein, fat and water copied from other tables (EuroFIR types B, F, WW; often USDA itself) or estimated (type E), so a kept food becomes a record only when its protein, fat and water are each its own: every cited source analytical (the panel rule of loadFrida), or source 1003 (calculated from analyses) when protein is calculated from analysed nitrogen or water from analysed dry matter. The one relaxation: a component of at most 0.5 g/100 g may carry any source (it moves energy by at most 4.5 kcal), which admits the zero protein and water of oils and the zero fat of sugar. Fibre, sugars, polyols and alcohol are then read as Frida publishes them whatever their source; available carbohydrate is Fridas own (total carbohydrate by difference from the analysed proximates, minus fibre), carbs_g is available carbohydrate + fibre (USDAs by-difference convention), and energy is recomputed with the Regulation (EU) 1169/2011 factors. A kept food whose protein, fat or water is borrowed, estimated or unsourced is dropped by the loader, so many review keeps (most spices, wines, oils and some fruit) yield no record.",
+  "groups": {
+    "Soft fruit": {
+      "category": "Fruits and Fruit Juices",
+      "keep": true,
+      "note": "Fresh berries."
+    },
+    "Pome fruit": {
+      "category": "Fruits and Fruit Juices",
+      "keep": true,
+      "note": "Fresh apples, pears, quinces, grapes."
+    },
+    "Tropical or subtropical fruit": {
+      "category": "Fruits and Fruit Juices",
+      "keep": true,
+      "note": "Fresh fruit, plus fresh lemon juice and lemon peel."
+    },
+    "Stone fruit": {
+      "category": "Fruits and Fruit Juices",
+      "keep": true,
+      "note": "Fresh stone fruit and avocado."
+    },
+    "Frozen fruits and berries": {
+      "category": "Fruits and Fruit Juices",
+      "keep": true,
+      "note": "Plain frozen fruit; the sweetened pack is dropped."
+    },
+    "Dried fruit and berry products": {
+      "category": "Fruits and Fruit Juices",
+      "keep": true,
+      "note": "Plain dried fruit; fruit spreads are dropped."
+    },
+    "Canned fruit products": {
+      "category": "Fruits and Fruit Juices",
+      "keep": true,
+      "note": "Canned fruit and olives; syrup-packed, sugared and jam items are dropped."
+    },
+    "Fruit juice and smoothies": {
+      "category": "Fruits and Fruit Juices",
+      "keep": false,
+      "note": "Mostly smoothies, cordials and nectars; plain 100 % juices kept by override."
+    },
+    "Berry juices": {
+      "category": "Fruits and Fruit Juices",
+      "keep": false,
+      "note": "Danish concentrated berry saft (cordial bases) and syrups; plain grape juice kept by override."
+    },
+    "Marmelade, jelly etc.": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Jams and jellies (sweetened spreads)."
+    },
+    "Root and tuber vegetables": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Plain roots and tubers, raw, frozen or boiled."
+    },
+    "Leaf and stem vegetables": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Plain leaf, stem and brassica vegetables."
+    },
+    "Fruit -Vegetables": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Tomatoes, peppers, squash, cucumbers, sweetcorn, aubergine."
+    },
+    "Herbs": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Fresh herbs and garlic; USDA files parsley, chives, cress, coriander leaves and garlic under vegetables, dill under spices."
+    },
+    "Fresh legumes": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Green beans, peas and sprouts (USDA files them under vegetables)."
+    },
+    "Frozen vegetables": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Plain frozen vegetables and vegetable mixes; fried or formed potato products are dropped."
+    },
+    "Frozen legumes": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Frozen peas, beans and edamame (USDA files them under vegetables)."
+    },
+    "Canned vegetable products": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Canned and pickled vegetables, tomato paste and purée; versions with added sugar are dropped."
+    },
+    "Other vegetable products": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": false,
+      "note": "Fried onions and instant mashed-potato powders (processed products)."
+    },
+    "Vegetable juices": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Plain carrot and tomato juice; the mixed juice is dropped."
+    },
+    "Mushrooms": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Fresh mushrooms."
+    },
+    "Seaweed and seaweed products": {
+      "category": "Vegetables and Vegetable Products",
+      "keep": true,
+      "note": "Dried seaweeds; the takeaway seaweed salad is dropped."
+    },
+    "Nuts": {
+      "category": "Nut and Seed Products",
+      "keep": true,
+      "note": "Plain nuts, raw, dried or dry-roasted; oil-roasted nuts are dropped (cooked in added fat)."
+    },
+    "Nut products": {
+      "category": "Nut and Seed Products",
+      "keep": false,
+      "note": "Marzipan, nougat and chocolate nut spread; desiccated coconut and peanut butter kept by override."
+    },
+    "High-fat seeds": {
+      "category": "Nut and Seed Products",
+      "keep": true,
+      "note": "Plain oilseeds."
+    },
+    "High-fat seeds products": {
+      "category": "Nut and Seed Products",
+      "keep": true,
+      "note": "Tahini."
+    },
+    "Dried pulses": {
+      "category": "Legumes and Legume Products",
+      "keep": true,
+      "note": "Dried beans, peas and lentils."
+    },
+    "Canned legumes": {
+      "category": "Legumes and Legume Products",
+      "keep": true,
+      "note": "Plain canned pulses; beans in sauce are dropped, canned green beans and peas go to vegetables."
+    },
+    "Prepared legumes": {
+      "category": "Legumes and Legume Products",
+      "keep": true,
+      "note": "Plain cooked pulses."
+    },
+    "Other legume products": {
+      "category": "Legumes and Legume Products",
+      "keep": true,
+      "note": "Tofu and soy flour."
+    },
+    "Plant-based alternatives to meat": {
+      "category": "Legumes and Legume Products",
+      "keep": false,
+      "note": "Formulated meat analogues (mince, sausages, cold cuts); plain seitan kept by override."
+    },
+    "Plant-based alternatives to dairy products": {
+      "category": "Beverages",
+      "keep": true,
+      "note": "Unfortified plant drinks; the calcium- and vitamin-fortified versions are dropped. Soy drink takes USDA's legume category."
+    },
+    "Grain and groats": {
+      "category": "Cereal Grains and Pasta",
+      "keep": true,
+      "note": "Plain grains, groats, flakes and rice."
+    },
+    "Flour and bran": {
+      "category": "Cereal Grains and Pasta",
+      "keep": true,
+      "note": "Flours, brans and whole kernels."
+    },
+    "Starch products": {
+      "category": "Cereal Grains and Pasta",
+      "keep": true,
+      "note": "Plain starches (USDA files cornstarch under cereal grains)."
+    },
+    "Pasta": {
+      "category": "Cereal Grains and Pasta",
+      "keep": true,
+      "note": "Plain pasta."
+    },
+    "Breakfast products": {
+      "category": "Cereal Grains and Pasta",
+      "keep": false,
+      "note": "Breakfast cereals and sweetened crumbs; plain unsweetened muesli kept by override."
+    },
+    "Bread": {
+      "category": "Baked Products",
+      "keep": true,
+      "note": "Plain loaves, rolls, crispbreads, pita and breadcrumbs; pastries, sweet buns and rusks are dropped."
+    },
+    "Biscuits and cookies": {
+      "category": "Baked Products",
+      "keep": false,
+      "note": "Sweet biscuits and cookies; plain crackers and rice cakes kept by override."
+    },
+    "Cakes": {
+      "category": "Baked Products",
+      "keep": false,
+      "note": "Cakes and pastries."
+    },
+    "Yeast and baking powder": {
+      "category": "Baked Products",
+      "keep": true,
+      "note": "Leavening agents (USDA files them under baked products)."
+    },
+    "Unfermented milk products": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Plain milk and cream; flavoured milks and milkshake are dropped."
+    },
+    "Fermented milk products": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Plain yogurt, cultured milk and soured cream; fruit yogurts and flavoured items are dropped."
+    },
+    "Preserved milk and other milk products": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Milk powders; whey protein powder (supplement) is dropped."
+    },
+    "Semi-firm rennet cheese": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Plain cheese."
+    },
+    "Firm rennet cheese": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Plain cheese."
+    },
+    "Soft rennet cheese": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Plain cheese."
+    },
+    "Soft sour milk cheese": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Quark, cottage cheese and Danish smoked fresh cheese; quark with fruit is dropped."
+    },
+    "Whey cheese": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Plain whey cheese."
+    },
+    "Processed cheese": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Plain processed cheese and grated mozzarella; the ham- and shrimp-flavoured spreads are dropped."
+    },
+    "Butter": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Butter; the butter-oil blended spreads are dropped (margarine-type spreads)."
+    },
+    "Whey and lactose": {
+      "category": "Dairy and Egg Products",
+      "keep": false,
+      "note": "Whey and lactose (industry ingredients, not home-cook foods)."
+    },
+    "Fresh eggs": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Plain eggs."
+    },
+    "Liquid egg": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Pasteurised eggs; the salted and sugared yolks are dropped."
+    },
+    "Dried egg": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Dried eggs."
+    },
+    "Egg products": {
+      "category": "Dairy and Egg Products",
+      "keep": true,
+      "note": "Boiled eggs; industrial long eggs and scrambled-egg products are dropped."
+    },
+    "Dairy ice cream": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Ice cream."
+    },
+    "Plant-based ice cream": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Ice cream."
+    },
+    "Sorbet and ice lolly": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Frozen desserts."
+    },
+    "Desserts": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Pudding powder."
+    },
+    "Lean fish": {
+      "category": "Finfish and Shellfish Products",
+      "keep": true,
+      "note": "Plain fish."
+    },
+    "Somewhat oily fish": {
+      "category": "Finfish and Shellfish Products",
+      "keep": true,
+      "note": "Plain fish."
+    },
+    "Oily fish": {
+      "category": "Finfish and Shellfish Products",
+      "keep": true,
+      "note": "Plain fish, raw or salted."
+    },
+    "Fish products": {
+      "category": "Finfish and Shellfish Products",
+      "keep": true,
+      "note": "Smoked, cured, pickled, salted and plainly canned fish; breaded, fried, sauced and formed fish products are dropped."
+    },
+    "Shellfish and their products": {
+      "category": "Finfish and Shellfish Products",
+      "keep": true,
+      "note": "Plain shellfish, raw, boiled or canned."
+    },
+    "Mollusks and their products": {
+      "category": "Finfish and Shellfish Products",
+      "keep": true,
+      "note": "Plain molluscs."
+    },
+    "Offal and fish eggs": {
+      "category": "Finfish and Shellfish Products",
+      "keep": false,
+      "note": "Cod liver (fish offal); the plain roes are kept by override."
+    },
+    "Other aquatic animal products": {
+      "category": null,
+      "keep": false,
+      "note": "Frog legs (meat)."
+    },
+    "Vegetable fats": {
+      "category": "Fats and Oils",
+      "keep": true,
+      "note": "Plant oils and cocoa butter."
+    },
+    "Animal fats": {
+      "category": "Fats and Oils",
+      "keep": true,
+      "note": "Rendered cooking fats; fish oils (supplements, hydrogenated) and raw back fat (meat) are dropped."
+    },
+    "Margarines": {
+      "category": "Fats and Oils",
+      "keep": false,
+      "note": "Margarine-type spreads (the USDA lean curation carries none)."
+    },
+    "Mayonnaises,  remoulade etc": {
+      "category": "Fats and Oils",
+      "keep": false,
+      "note": "Mayonnaise and remoulade (the USDA lean curation carries none)."
+    },
+    "Plant-based mayonnaise, remoulade and sauces": {
+      "category": "Fats and Oils",
+      "keep": false,
+      "note": "Vegan mayonnaise (mayonnaise-type, as above)."
+    },
+    "Dressings": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": false,
+      "note": "Ready-made salad dressings."
+    },
+    "Condiments": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": true,
+      "note": "Mustards, ketchup and pestos; the gravlax sauce and aioli are dropped (composite sauces). USDA files mustard under spices and ketchup under vegetables."
+    },
+    "Sauce and powdered sauce": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": true,
+      "note": "Barbecue sauce."
+    },
+    "Bouillon, extracts and the like": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": true,
+      "note": "Stocks, stock cubes, extracts, soy sauce, miso and gelatin, each in its USDA category."
+    },
+    "Spices": {
+      "category": "Spices and Herbs",
+      "keep": true,
+      "note": "Dried spices."
+    },
+    "Salt": {
+      "category": "Spices and Herbs",
+      "keep": true,
+      "note": "Salt (USDA files salt under spices and herbs)."
+    },
+    "Vinegar": {
+      "category": "Spices and Herbs",
+      "keep": true,
+      "note": "Vinegar (USDA files vinegars under spices and herbs)."
+    },
+    "Sugar": {
+      "category": "Sweets",
+      "keep": true,
+      "note": "Sugars."
+    },
+    "Honey": {
+      "category": "Sweets",
+      "keep": true,
+      "note": "Honey."
+    },
+    "Other sweet products": {
+      "category": "Sweets",
+      "keep": true,
+      "note": "Fructose and syrup; saccharin and sorbitol (additives) are dropped."
+    },
+    "Candy": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Confectionery."
+    },
+    "Chocolate etc.": {
+      "category": "Sweets",
+      "keep": false,
+      "note": "Chocolate bars and confectionery; plain dark cooking chocolate kept by override."
+    },
+    "Coffee, tea and cocoa": {
+      "category": "Beverages",
+      "keep": true,
+      "note": "Coffee, tea and unsweetened cocoa powder; instant cocoa drink powders are dropped."
+    },
+    "Wines": {
+      "category": "Beverages",
+      "keep": true,
+      "note": "Wine (cooking alcohol); non-alcoholic wines are dropped."
+    },
+    "Liqueur wines": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Fortified wines and aperitifs (cooking alcohol is limited to plain wine)."
+    },
+    "Water and carbonated drinks": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Soft drinks; plain mineral water kept by override."
+    },
+    "Drinking water": {
+      "category": "Beverages",
+      "keep": true,
+      "note": "Tap water."
+    },
+    "Spirits": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Spirits."
+    },
+    "Liqueurs": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Liqueurs."
+    },
+    "Beer and other malt beverages": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Beer."
+    },
+    "Cider": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Sweetened cider."
+    },
+    "Other beverages": {
+      "category": "Beverages",
+      "keep": false,
+      "note": "Soft drinks, iced teas, energy drinks."
+    },
+    "Potato chip and snacks": {
+      "category": null,
+      "keep": false,
+      "note": "Snack products."
+    },
+    "Mayonnaise-Based Salad Spreads": {
+      "category": null,
+      "keep": false,
+      "note": "Composite mayonnaise salads."
+    },
+    "Ready meals": {
+      "category": null,
+      "keep": false,
+      "note": "Ready meals and takeaway dishes."
+    },
+    "Other composite foods": {
+      "category": null,
+      "keep": false,
+      "note": "Fast food and composite dishes."
+    },
+    "Pizza": {
+      "category": null,
+      "keep": false,
+      "note": "Pizza."
+    },
+    "Sandwich, burger, hotdog etc.": {
+      "category": null,
+      "keep": false,
+      "note": "Sandwiches and fast food."
+    },
+    "Soup and soup products": {
+      "category": "Soups, Sauces, and Gravies",
+      "keep": false,
+      "note": "Ready-made soups, meatballs and dumplings."
+    },
+    "Infant food": {
+      "category": null,
+      "keep": false,
+      "note": "Infant formula."
+    },
+    "Breast milk and  infant formula": {
+      "category": null,
+      "keep": false,
+      "note": "Human milk."
+    },
+    "Sheep and lamb": {
+      "category": null,
+      "keep": false,
+      "note": "Meat."
+    },
+    "Pork": {
+      "category": null,
+      "keep": false,
+      "note": "Meat."
+    },
+    "Beef": {
+      "category": null,
+      "keep": false,
+      "note": "Meat."
+    },
+    "Veal": {
+      "category": null,
+      "keep": false,
+      "note": "Meat."
+    },
+    "Chicken": {
+      "category": null,
+      "keep": false,
+      "note": "Poultry and poultry products."
+    },
+    "Turkey": {
+      "category": null,
+      "keep": false,
+      "note": "Poultry and poultry products."
+    },
+    "Duck and goose": {
+      "category": null,
+      "keep": false,
+      "note": "Poultry and poultry offal."
+    },
+    "Game": {
+      "category": null,
+      "keep": false,
+      "note": "Game."
+    },
+    "Game birds": {
+      "category": null,
+      "keep": false,
+      "note": "Game."
+    },
+    "Marine mammals": {
+      "category": null,
+      "keep": false,
+      "note": "Meat."
+    },
+    "Other meat and fresh meat products": {
+      "category": null,
+      "keep": false,
+      "note": "Meat."
+    },
+    "Offal and other organs": {
+      "category": null,
+      "keep": false,
+      "note": "Offal."
+    },
+    "Cold cuts": {
+      "category": null,
+      "keep": false,
+      "note": "Processed meat."
+    },
+    "Boiled, smoked, cured or dried meat": {
+      "category": null,
+      "keep": false,
+      "note": "Processed meat."
+    }
+  },
+  "foods": {
+    "1": {
+      "name": "Strawberries, raw"
+    },
+    "2": {
+      "name": "Apples, raw, all varieties"
+    },
+    "3": {
+      "name": "Bananas, raw"
+    },
+    "4": {
+      "name": "Potatoes, raw"
+    },
+    "6": {
+      "name": "Milk, whole, 3.5 % fat, conventional"
+    },
+    "8": {
+      "name": "Parsley, raw"
+    },
+    "9": {
+      "name": "Pears, raw"
+    },
+    "10": {
+      "name": "Rhubarb, raw",
+      "category": "Fruits and Fruit Juices"
+    },
+    "11": {
+      "name": "Currants, black, raw"
+    },
+    "12": {
+      "name": "Yogurt, plain, whole milk"
+    },
+    "14": {
+      "name": "Cauliflower, raw"
+    },
+    "21": {
+      "name": "Lemons, raw"
+    },
+    "22": {
+      "name": "Dill weed, fresh",
+      "category": "Spices and Herbs"
+    },
+    "24": {
+      "name": "Carrots, raw"
+    },
+    "25": {
+      "name": "Garfish, raw"
+    },
+    "27": {
+      "name": "Rose hips, raw"
+    },
+    "28": {
+      "name": "Elderberries, raw"
+    },
+    "31": {
+      "name": "Corn, sweet, on the cob, raw"
+    },
+    "32": {
+      "name": "Buttermilk, cultured"
+    },
+    "33": {
+      "name": "Milk, partly skimmed, 1.5 % fat, conventional"
+    },
+    "35": {
+      "name": "Almonds, raw"
+    },
+    "37": {
+      "name": "Peppers, sweet, green, raw"
+    },
+    "38": {
+      "name": "Peppers, sweet, red, raw"
+    },
+    "39": {
+      "name": "Radishes, raw"
+    },
+    "40": {
+      "name": "Currants, red, raw"
+    },
+    "41": {
+      "name": "Brussels sprouts, raw"
+    },
+    "43": {
+      "name": "Beets, red, raw"
+    },
+    "46": {
+      "name": "Celeriac, raw"
+    },
+    "47": {
+      "name": "Herring, pickled"
+    },
+    "51": {
+      "name": "Gooseberries, raw"
+    },
+    "52": {
+      "name": "Tomatoes, raw"
+    },
+    "54": {
+      "name": "Grapes, raw"
+    },
+    "56": {
+      "name": "Squash, zucchini (courgette), raw"
+    },
+    "57": {
+      "name": "Artichokes, globe, raw"
+    },
+    "58": {
+      "name": "Mung beans, dried, raw"
+    },
+    "59": {
+      "name": "Oats, rolled"
+    },
+    "61": {
+      "name": "Wheat flour, wholemeal"
+    },
+    "65": {
+      "name": "Fennel, bulb, raw"
+    },
+    "66": {
+      "name": "Saithe (coley), raw"
+    },
+    "69": {
+      "name": "Eggplant (aubergine), raw"
+    },
+    "70": {
+      "name": "Oranges, raw"
+    },
+    "73": {
+      "name": "Cheese, feta, 40 % fidm"
+    },
+    "76": {
+      "name": "Rice, brown, short-grain (pudding rice), raw"
+    },
+    "77": {
+      "name": "Sugar, white"
+    },
+    "78": {
+      "name": "Lard, refined"
+    },
+    "79": {
+      "name": "Lard"
+    },
+    "81": {
+      "keep": true,
+      "reason": "plain mineral water",
+      "name": "Water, bottled, carbonated (mineral water)"
+    },
+    "85": {
+      "keep": false,
+      "reason": "fish oil (supplement or hydrogenated industrial fat)"
+    },
+    "88": {
+      "name": "Coconut, meat, raw"
+    },
+    "92": {
+      "name": "Soy sauce",
+      "category": "Legumes and Legume Products"
+    },
+    "94": {
+      "name": "Cheese, firm, 40 % fidm, all varieties"
+    },
+    "95": {
+      "name": "Milk, cultured, ymer, low fat, plain"
+    },
+    "97": {
+      "name": "Cheese, mozzarella, 45 % fidm"
+    },
+    "98": {
+      "name": "Cheese, processed, 45 % fidm"
+    },
+    "102": {
+      "name": "Flour, rye and wheat blend, sifted"
+    },
+    "108": {
+      "name": "Cheese, Havarti, 30 % fidm"
+    },
+    "109": {
+      "name": "Cheese, Danbo, 45 % fidm"
+    },
+    "115": {
+      "name": "Tea, brewed"
+    },
+    "116": {
+      "name": "Chestnuts, raw"
+    },
+    "117": {
+      "name": "Coffee, instant, prepared with water"
+    },
+    "118": {
+      "name": "Cheese, Esrom, 45 % fidm"
+    },
+    "131": {
+      "name": "Cheese, Elbo, 40 % fidm"
+    },
+    "136": {
+      "name": "Cheese, Roquefort-style, Danish, 50 % fidm"
+    },
+    "137": {
+      "name": "Coffee, instant, decaffeinated, prepared with water"
+    },
+    "138": {
+      "name": "Cheese, Danish Blue, 50 % fidm"
+    },
+    "139": {
+      "name": "Cheese, Brie, 60 % fidm"
+    },
+    "142": {
+      "name": "Coffee, brewed"
+    },
+    "143": {
+      "name": "Rye, kernels, whole or cracked"
+    },
+    "146": {
+      "name": "Cream, sour, crème fraîche, 50 % fat"
+    },
+    "148": {
+      "name": "Cheese, firm, 45 % fidm, all varieties"
+    },
+    "149": {
+      "name": "Seeds, flaxseed (linseed), raw"
+    },
+    "150": {
+      "name": "Peanuts, dried",
+      "category": "Legumes and Legume Products"
+    },
+    "152": {
+      "name": "Cream, double, 50 % fat"
+    },
+    "153": {
+      "name": "Spices, pepper, white"
+    },
+    "154": {
+      "name": "Soy flour, full-fat"
+    },
+    "156": {
+      "name": "Rice, brown, raw"
+    },
+    "158": {
+      "name": "Milk, dry, skimmed, powder"
+    },
+    "161": {
+      "name": "Cheese, Havarti, 45 % fidm"
+    },
+    "162": {
+      "name": "Rose hips, dried, powder"
+    },
+    "163": {
+      "name": "Oysters, raw"
+    },
+    "165": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "169": {
+      "name": "Tomatoes, sun-dried"
+    },
+    "170": {
+      "name": "Milk, cultured, ymer, plain"
+    },
+    "171": {
+      "keep": false,
+      "reason": "non-alcoholic wine"
+    },
+    "175": {
+      "keep": false,
+      "reason": "non-alcoholic wine"
+    },
+    "176": {
+      "name": "Barley, groats, raw"
+    },
+    "179": {
+      "name": "Rice starch"
+    },
+    "183": {
+      "name": "Cheese, Danish Blue, 60 % fidm"
+    },
+    "184": {
+      "name": "Cheese, Fynbo, 45 % fidm"
+    },
+    "187": {
+      "name": "Egg, white, pasteurized"
+    },
+    "188": {
+      "name": "Lumpfish, smoked"
+    },
+    "189": {
+      "name": "Wheat, kernels, whole or cracked"
+    },
+    "192": {
+      "name": "Bread crumbs, dry"
+    },
+    "194": {
+      "keep": true,
+      "reason": "plain 100 % juice",
+      "name": "Apple juice, bottled"
+    },
+    "199": {
+      "name": "Sago pearls (potato starch)"
+    },
+    "203": {
+      "name": "Cheese, Maribo, 45 % fidm"
+    },
+    "204": {
+      "name": "Mustard, brown, prepared",
+      "category": "Spices and Herbs"
+    },
+    "205": {
+      "name": "Garlic, raw"
+    },
+    "209": {
+      "name": "Cheese, Samsø, 45 % fidm"
+    },
+    "214": {
+      "name": "Cheese, Cheshire, 50 % fidm"
+    },
+    "215": {
+      "name": "Egg, white, raw"
+    },
+    "221": {
+      "name": "Prunes, dried"
+    },
+    "222": {
+      "name": "Tamarinds, raw"
+    },
+    "223": {
+      "keep": false,
+      "reason": "pastry"
+    },
+    "225": {
+      "name": "Egg, white, dried"
+    },
+    "226": {
+      "name": "Vinegar"
+    },
+    "230": {
+      "keep": false,
+      "reason": "pastry"
+    },
+    "231": {
+      "name": "Cheese, blue and white mould, 70 % fidm"
+    },
+    "236": {
+      "name": "Spices, pepper, black"
+    },
+    "248": {
+      "name": "Cheese, Svenbo, 45 % fidm"
+    },
+    "251": {
+      "name": "Olives, black, pitted, in brine"
+    },
+    "261": {
+      "name": "Cheese, Emmental, 45 % fidm"
+    },
+    "268": {
+      "name": "Lemon juice, raw"
+    },
+    "270": {
+      "name": "Cheese, Esrom, 60 % fidm"
+    },
+    "271": {
+      "keep": false,
+      "reason": "fruit yogurt (sweetened)"
+    },
+    "272": {
+      "name": "Tofu"
+    },
+    "277": {
+      "name": "Stock, chicken, prepared"
+    },
+    "285": {
+      "name": "Lentils, sprouted, raw"
+    },
+    "291": {
+      "name": "Cheese, Havarti, 60 % fidm"
+    },
+    "300": {
+      "name": "Cream, sour, 9 % fat"
+    },
+    "302": {
+      "name": "Hazelnuts, dried"
+    },
+    "305": {
+      "name": "Pasta, raw"
+    },
+    "307": {
+      "name": "Cheese, quark, 5 % fidm"
+    },
+    "308": {
+      "name": "Cheese, Grana, 32 % fidm"
+    },
+    "309": {
+      "name": "Cheese, Parmesan, 32 % fidm"
+    },
+    "317": {
+      "name": "Pickles, cucumber, no sugar added"
+    },
+    "319": {
+      "name": "Yeast, baker's, compressed"
+    },
+    "321": {
+      "name": "Cheese, Cheddar, Danish, 50 % fidm"
+    },
+    "324": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "331": {
+      "name": "Millet, flakes"
+    },
+    "333": {
+      "name": "Cheese, fresh, smoked, 1 % fat"
+    },
+    "340": {
+      "name": "Cheese, brown whey (mysost), 33 % fidm"
+    },
+    "341": {
+      "name": "Cheese, Gruyère, 45 % fidm"
+    },
+    "342": {
+      "name": "Cabbage, red, canned, no sugar added"
+    },
+    "348": {
+      "name": "Figs, dried"
+    },
+    "350": {
+      "name": "Cranberries, raw"
+    },
+    "364": {
+      "name": "Quinces, raw"
+    },
+    "366": {
+      "name": "Pumpkin, raw"
+    },
+    "368": {
+      "name": "Radishes, daikon, raw"
+    },
+    "370": {
+      "name": "Seeds, sesame, whole"
+    },
+    "371": {
+      "name": "Olives, green, marinated, canned"
+    },
+    "375": {
+      "name": "Crispbread, rye, coarse"
+    },
+    "377": {
+      "name": "Pasta, wholemeal (macaroni, spaghetti), raw"
+    },
+    "380": {
+      "name": "Pears, canned"
+    },
+    "381": {
+      "name": "Turnips, raw"
+    },
+    "384": {
+      "name": "Adzuki beans, sprouted, raw"
+    },
+    "385": {
+      "name": "Millet, whole grain, raw"
+    },
+    "387": {
+      "name": "Mussels, raw"
+    },
+    "388": {
+      "name": "Cucumbers, raw"
+    },
+    "389": {
+      "name": "Loquats, raw"
+    },
+    "390": {
+      "keep": false,
+      "reason": "roasted in oil (added fat)"
+    },
+    "403": {
+      "keep": false,
+      "reason": "syrup-packed (sweetened)"
+    },
+    "404": {
+      "keep": false,
+      "reason": "pickled with added sugar"
+    },
+    "407": {
+      "keep": true,
+      "reason": "plain 100 % juice",
+      "name": "Grape juice"
+    },
+    "409": {
+      "name": "Cornstarch"
+    },
+    "410": {
+      "name": "Carrots, canned"
+    },
+    "417": {
+      "name": "Salt, table, iodized"
+    },
+    "418": {
+      "name": "Bread, pumpernickel"
+    },
+    "421": {
+      "name": "Apricots, canned, no sugar added"
+    },
+    "423": {
+      "name": "Pineapple, canned"
+    },
+    "426": {
+      "keep": false,
+      "reason": "sweet rusk"
+    },
+    "427": {
+      "keep": false,
+      "reason": "sweet rusk"
+    },
+    "428": {
+      "name": "Chayote, raw"
+    },
+    "432": {
+      "name": "Crispbread, rye, fine"
+    },
+    "433": {
+      "name": "Mustard, prepared, yellow",
+      "category": "Spices and Herbs"
+    },
+    "434": {
+      "name": "Peaches, canned"
+    },
+    "438": {
+      "name": "Seeds, sunflower, hulled, dried"
+    },
+    "439": {
+      "keep": false,
+      "reason": "composite sauce"
+    },
+    "444": {
+      "keep": false,
+      "reason": "fortified"
+    },
+    "447": {
+      "name": "Melons, muskmelon, raw"
+    },
+    "451": {
+      "name": "Tomatoes, Danish, raw"
+    },
+    "452": {
+      "name": "Mandarin oranges, canned"
+    },
+    "454": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "458": {
+      "name": "Apricots, dried"
+    },
+    "459": {
+      "name": "Sauce, barbecue"
+    },
+    "461": {
+      "keep": true,
+      "reason": "plain unsweetened muesli base",
+      "name": "Muesli, no sugar added"
+    },
+    "462": {
+      "name": "Rye bread, light, with wheat flour, industrially produced"
+    },
+    "464": {
+      "name": "Limes, raw"
+    },
+    "465": {
+      "name": "Crab apples, raw"
+    },
+    "470": {
+      "name": "Peppers, hot chili, canned"
+    },
+    "471": {
+      "name": "Seeds, sesame, hulled"
+    },
+    "479": {
+      "name": "Lettuce, iceberg, raw"
+    },
+    "480": {
+      "name": "Oats, rolled, not enriched"
+    },
+    "482": {
+      "keep": false,
+      "reason": "sweetened"
+    },
+    "486": {
+      "keep": false,
+      "reason": "additive sweetener"
+    },
+    "491": {
+      "name": "Melons, cantaloupe, raw"
+    },
+    "492": {
+      "name": "Beets, red, canned, no sugar added"
+    },
+    "495": {
+      "name": "Octopus, raw"
+    },
+    "496": {
+      "name": "Horseradish, raw"
+    },
+    "497": {
+      "keep": false,
+      "reason": "syrup-packed (sweetened)"
+    },
+    "501": {
+      "name": "Snails, raw"
+    },
+    "502": {
+      "name": "Carrots, frozen"
+    },
+    "503": {
+      "name": "Peppers, sweet, canned"
+    },
+    "508": {
+      "name": "Grapes, green, raw"
+    },
+    "511": {
+      "name": "Milk, dry, whole, powder"
+    },
+    "514": {
+      "keep": false,
+      "reason": "jam (sweetened)"
+    },
+    "515": {
+      "name": "Pecans, dried"
+    },
+    "517": {
+      "name": "Cheese, cottage, 20 % fidm"
+    },
+    "518": {
+      "name": "Shrimp, deep-water, boiled, peeled, frozen"
+    },
+    "519": {
+      "name": "Rutabagas (swede), raw"
+    },
+    "520": {
+      "keep": false,
+      "reason": "quark with fruit (sweetened)"
+    },
+    "525": {
+      "keep": true,
+      "reason": "plain roe",
+      "name": "Cod roe, canned"
+    },
+    "527": {
+      "name": "Shrimp, deep-water, canned"
+    },
+    "533": {
+      "name": "Dates, dried"
+    },
+    "534": {
+      "name": "Stock, beef, from cube, prepared"
+    },
+    "537": {
+      "name": "Tea, leaves, dry"
+    },
+    "538": {
+      "name": "Rhubarb, frozen",
+      "category": "Fruits and Fruit Juices"
+    },
+    "540": {
+      "name": "Cucumbers, gherkin, raw"
+    },
+    "542": {
+      "keep": false,
+      "reason": "pickled with added sugar"
+    },
+    "544": {
+      "name": "Chicory, witloof (Belgian endive), raw"
+    },
+    "548": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "556": {
+      "name": "Salt, sea, not iodized"
+    },
+    "559": {
+      "name": "Carrots, Danish, raw"
+    },
+    "560": {
+      "name": "Mandarin oranges, raw"
+    },
+    "562": {
+      "name": "Cod, fillet, boiled"
+    },
+    "564": {
+      "name": "Wolffish, raw"
+    },
+    "570": {
+      "name": "Tusk, raw"
+    },
+    "571": {
+      "name": "Cod, fillet, smoked, with skin"
+    },
+    "572": {
+      "name": "Prickly pears, raw"
+    },
+    "573": {
+      "name": "Cabbage, Chinese (napa), raw"
+    },
+    "575": {
+      "name": "Norway pout, raw"
+    },
+    "578": {
+      "name": "Figs, raw"
+    },
+    "579": {
+      "name": "Carambola (starfruit), raw"
+    },
+    "585": {
+      "name": "Endive, escarole, raw"
+    },
+    "589": {
+      "keep": true,
+      "reason": "plain roe",
+      "name": "Lumpfish roe (Danish caviar)"
+    },
+    "591": {
+      "name": "Lettuce, oak leaf, raw"
+    },
+    "592": {
+      "name": "Peas, split, yellow, dried, raw"
+    },
+    "593": {
+      "name": "Persimmons, Japanese (kaki), raw"
+    },
+    "596": {
+      "name": "Tomatoes, peeled, canned"
+    },
+    "598": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "599": {
+      "name": "Endive, frisée, raw"
+    },
+    "600": {
+      "name": "Lettuce, cos or romaine, raw"
+    },
+    "606": {
+      "name": "Carrots, imported, raw"
+    },
+    "610": {
+      "name": "Nectarines, raw"
+    },
+    "616": {
+      "name": "Avocados, raw"
+    },
+    "621": {
+      "keep": false,
+      "reason": "pickled with added sugar"
+    },
+    "624": {
+      "name": "Tomatoes, imported, raw"
+    },
+    "627": {
+      "name": "Lettuce, butterhead, raw"
+    },
+    "629": {
+      "keep": false,
+      "reason": "pickled with added sugar"
+    },
+    "630": {
+      "name": "Lychees, raw"
+    },
+    "632": {
+      "name": "Pomegranates, raw"
+    },
+    "633": {
+      "name": "Guava, raw"
+    },
+    "634": {
+      "name": "Wolffish, spotted, fillet, raw"
+    },
+    "635": {
+      "name": "Mussels, canned in water"
+    },
+    "636": {
+      "name": "Groundcherries (cape gooseberries), raw"
+    },
+    "637": {
+      "name": "Cheese, fresh, smoked, 10 % fat"
+    },
+    "647": {
+      "name": "Walnuts, dried"
+    },
+    "650": {
+      "name": "Garlic, dried, powder",
+      "category": "Spices and Herbs"
+    },
+    "652": {
+      "name": "Radicchio, raw"
+    },
+    "653": {
+      "name": "Egg, whole, dried"
+    },
+    "655": {
+      "name": "Lobster, Norway (langoustine), raw"
+    },
+    "656": {
+      "name": "Crispbread, wheat, wholemeal"
+    },
+    "657": {
+      "name": "Spices, curry powder"
+    },
+    "658": {
+      "name": "Redfish, Norway haddock, fillet, raw"
+    },
+    "661": {
+      "name": "Saithe (pollock), fillet, frozen"
+    },
+    "663": {
+      "category": "Vegetables and Vegetable Products",
+      "name": "Beans, wax, canned"
+    },
+    "667": {
+      "name": "Bread, sourdough, rye and wheat, with caraway"
+    },
+    "668": {
+      "keep": false,
+      "reason": "industrial formed egg product"
+    },
+    "669": {
+      "keep": false,
+      "reason": "jam (sweetened)"
+    },
+    "671": {
+      "name": "Cream, sour, crème fraîche, 18 % fat"
+    },
+    "672": {
+      "name": "Bread, wholemeal"
+    },
+    "676": {
+      "name": "Bread, white, sifted flour"
+    },
+    "677": {
+      "name": "Wheat bread, Italian type, industrially produced"
+    },
+    "679": {
+      "name": "Miso",
+      "category": "Legumes and Legume Products"
+    },
+    "680": {
+      "category": "Vegetables and Vegetable Products",
+      "name": "Beans, green, canned"
+    },
+    "681": {
+      "name": "Lentils, dried, raw"
+    },
+    "687": {
+      "name": "Egg, yolk, dried"
+    },
+    "691": {
+      "name": "Potatoes, canned"
+    },
+    "692": {
+      "name": "Brazil nuts, dried"
+    },
+    "696": {
+      "name": "Egg, whole, pasteurized"
+    },
+    "700": {
+      "name": "Halibut, Atlantic, smoked"
+    },
+    "702": {
+      "keep": false,
+      "reason": "raw back fat (meat)"
+    },
+    "703": {
+      "name": "Blackberries, frozen, unsweetened"
+    },
+    "704": {
+      "keep": true,
+      "reason": "plain nut product",
+      "name": "Coconut, desiccated"
+    },
+    "711": {
+      "name": "Halibut, Atlantic, raw"
+    },
+    "715": {
+      "name": "Chard, Swiss, raw"
+    },
+    "716": {
+      "name": "Onions, raw"
+    },
+    "718": {
+      "keep": false,
+      "reason": "jam (sweetened)"
+    },
+    "720": {
+      "name": "Coffee, instant, powder"
+    },
+    "721": {
+      "name": "Cheese, Parmesan, grated"
+    },
+    "726": {
+      "keep": false,
+      "reason": "syrup-packed (sweetened)"
+    },
+    "727": {
+      "keep": false,
+      "reason": "cooked in added fat"
+    },
+    "737": {
+      "name": "Lumpfish, raw"
+    },
+    "740": {
+      "name": "Onions, spring, raw"
+    },
+    "751": {
+      "keep": false,
+      "reason": "fish in sauce (composite)"
+    },
+    "753": {
+      "name": "Asparagus, raw"
+    },
+    "757": {
+      "name": "Pistachio nuts, dry-roasted, salted"
+    },
+    "765": {
+      "name": "Dill weed, dried",
+      "category": "Spices and Herbs"
+    },
+    "766": {
+      "name": "Rolls, hot dog"
+    },
+    "767": {
+      "name": "Celeriac, leaves, raw"
+    },
+    "769": {
+      "name": "Lingonberries, raw"
+    },
+    "772": {
+      "name": "Crispbread, wheat, fine"
+    },
+    "775": {
+      "name": "Spices, coriander seed"
+    },
+    "778": {
+      "keep": true,
+      "reason": "plain roe",
+      "name": "Cod roe, raw"
+    },
+    "783": {
+      "name": "Crab, claw meat, raw"
+    },
+    "784": {
+      "name": "Crab, claw meat, canned"
+    },
+    "790": {
+      "name": "Wheat bread, white, with chestnuts"
+    },
+    "793": {
+      "name": "Spices, fennel seed"
+    },
+    "799": {
+      "name": "Cauliflower, Danish, raw"
+    },
+    "801": {
+      "name": "Potatoes, boiled"
+    },
+    "806": {
+      "name": "Pine nuts, dried"
+    },
+    "808": {
+      "name": "Peppers, hot chili, raw"
+    },
+    "815": {
+      "name": "Cashew nuts, dry-roasted"
+    },
+    "816": {
+      "name": "Rolls, Italian type, industrially produced"
+    },
+    "821": {
+      "keep": true,
+      "reason": "plain roe",
+      "name": "Capelin roe (imitation caviar)"
+    },
+    "825": {
+      "name": "Tuna, canned in water"
+    },
+    "833": {
+      "keep": false,
+      "reason": "fruit spread (composite)"
+    },
+    "835": {
+      "name": "Spices, coriander leaf, dried"
+    },
+    "843": {
+      "name": "Spinach, chopped, frozen"
+    },
+    "845": {
+      "name": "Yams, raw"
+    },
+    "846": {
+      "name": "Potatoes, new (May to September), raw"
+    },
+    "848": {
+      "name": "Egg, duck, whole, raw"
+    },
+    "859": {
+      "keep": false,
+      "reason": "fruit spread (composite)"
+    },
+    "861": {
+      "name": "Bread, white"
+    },
+    "864": {
+      "keep": false,
+      "reason": "roasted in oil (added fat)"
+    },
+    "866": {
+      "name": "Sprats, raw"
+    },
+    "867": {
+      "name": "Coriander (cilantro) leaves, raw"
+    },
+    "872": {
+      "name": "Sorrel (dock), raw"
+    },
+    "874": {
+      "name": "Cheese, quark, 45 % fidm"
+    },
+    "875": {
+      "name": "Egg, goose, whole, raw"
+    },
+    "876": {
+      "name": "Sugar, brown, soft"
+    },
+    "877": {
+      "name": "Coffee, instant, decaffeinated, powder"
+    },
+    "878": {
+      "name": "Asparagus, white, raw"
+    },
+    "880": {
+      "name": "Raisins, seedless"
+    },
+    "881": {
+      "keep": false,
+      "reason": "jam (sweetened)"
+    },
+    "889": {
+      "name": "Chervil, chopped, frozen",
+      "category": "Spices and Herbs"
+    },
+    "892": {
+      "name": "Plantains, raw"
+    },
+    "896": {
+      "name": "Halibut, Greenland, gravlax-cured"
+    },
+    "897": {
+      "name": "Halibut, Greenland, raw"
+    },
+    "898": {
+      "name": "Flatbread, crisp, wheat"
+    },
+    "902": {
+      "name": "Dogfish, spiny, raw"
+    },
+    "914": {
+      "name": "Broccoli, boiled"
+    },
+    "917": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "921": {
+      "name": "Salmon, Atlantic, wild, canned"
+    },
+    "922": {
+      "name": "Catsup, hot",
+      "category": "Vegetables and Vegetable Products"
+    },
+    "924": {
+      "keep": false,
+      "reason": "fish in sauce (composite)"
+    },
+    "927": {
+      "name": "Mushrooms, canned"
+    },
+    "937": {
+      "name": "Parsnips, raw"
+    },
+    "938": {
+      "name": "Potatoes, autumn (October to January), raw"
+    },
+    "939": {
+      "name": "Cassava, raw"
+    },
+    "946": {
+      "name": "Potatoes, old (February to June), raw"
+    },
+    "948": {
+      "name": "Cod, salted and dried (bacalao), raw"
+    },
+    "950": {
+      "name": "Jerusalem artichokes, raw"
+    },
+    "960": {
+      "keep": false,
+      "reason": "fish in sauce (composite)"
+    },
+    "961": {
+      "name": "Mushrooms, white, raw"
+    },
+    "970": {
+      "name": "Mung beans, sprouted, raw"
+    },
+    "975": {
+      "name": "Herring, pickled, spiced, tidbits"
+    },
+    "978": {
+      "name": "Bean sprouts, raw"
+    },
+    "981": {
+      "keep": true,
+      "reason": "plain roe",
+      "name": "Cod roe, smoked"
+    },
+    "986": {
+      "keep": false,
+      "reason": "butter-oil blended spread (margarine-type)"
+    },
+    "993": {
+      "keep": false,
+      "reason": "fish in sauce (composite)"
+    },
+    "998": {
+      "name": "Salmon, Atlantic, wild, cold-smoked"
+    },
+    "1002": {
+      "name": "Halibut, Greenland, smoked"
+    },
+    "1005": {
+      "name": "Cauliflower, imported, raw"
+    },
+    "1007": {
+      "name": "Salt, rock"
+    },
+    "1015": {
+      "name": "Butter, without salt"
+    },
+    "1016": {
+      "name": "Fat, goose"
+    },
+    "1024": {
+      "name": "Herring, pickled, spiced"
+    },
+    "1026": {
+      "name": "Herring, smoked"
+    },
+    "1031": {
+      "name": "Salmon, Atlantic, wild, gravlax-cured"
+    },
+    "1034": {
+      "name": "Anchovies, pickled, canned"
+    },
+    "1035": {
+      "name": "Sprats, pickled, canned"
+    },
+    "1048": {
+      "name": "Milk, skimmed, organic"
+    },
+    "1052": {
+      "name": "Butter, salted"
+    },
+    "1054": {
+      "keep": false,
+      "reason": "fish in sauce (composite)"
+    },
+    "1055": {
+      "name": "Passion fruit, raw"
+    },
+    "1061": {
+      "name": "Peas, snow (mangetout), raw"
+    },
+    "1063": {
+      "name": "Rolls, Danish"
+    },
+    "1068": {
+      "keep": false,
+      "reason": "flavoured"
+    },
+    "1075": {
+      "name": "Coffee, roasted, ground"
+    },
+    "1078": {
+      "keep": false,
+      "reason": "fish in sauce (composite)"
+    },
+    "1079": {
+      "keep": false,
+      "reason": "flavoured instant cocoa drink powder"
+    },
+    "1080": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "1084": {
+      "name": "Wheat germ, raw"
+    },
+    "1087": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "1088": {
+      "name": "Tuna, canned in oil"
+    },
+    "1089": {
+      "name": "Salsify, black (scorzonera), raw"
+    },
+    "1092": {
+      "keep": true,
+      "reason": "plain cooking chocolate",
+      "name": "Chocolate, dark, cooking (couverture)"
+    },
+    "1095": {
+      "name": "Dandelion greens, raw"
+    },
+    "1096": {
+      "name": "Spices, cinnamon, stick"
+    },
+    "1098": {
+      "name": "Syrup, golden (light sugar syrup)"
+    },
+    "1100": {
+      "name": "Mushrooms, chanterelle, raw"
+    },
+    "1105": {
+      "name": "Mackerel, fillet, canned in own juice"
+    },
+    "1107": {
+      "keep": false,
+      "reason": "flavoured milk"
+    },
+    "1108": {
+      "keep": false,
+      "reason": "flavoured milk"
+    },
+    "1110": {
+      "name": "Cheese, Camembert, 30 % fidm"
+    },
+    "1111": {
+      "name": "Alfalfa sprouts, raw"
+    },
+    "1120": {
+      "name": "Sprats, canned in oil"
+    },
+    "1121": {
+      "name": "Sardines, canned in oil"
+    },
+    "1122": {
+      "keep": true,
+      "reason": "plain cracker",
+      "name": "Crackers, cream"
+    },
+    "1142": {
+      "name": "Alfalfa seeds, dried"
+    },
+    "1148": {
+      "name": "Rye flour, sifted (70 % extraction)"
+    },
+    "1150": {
+      "name": "Herring, kippered, canned in oil"
+    },
+    "1152": {
+      "name": "Herring, salt-cured, matured"
+    },
+    "1153": {
+      "name": "Kefir, 1.5 % fat"
+    },
+    "1154": {
+      "name": "Milk, partly skimmed, 1.5 % fat, organic"
+    },
+    "1157": {
+      "name": "Spices, nutmeg, whole"
+    },
+    "1159": {
+      "name": "Brussels sprouts, winter (January to April), raw"
+    },
+    "1160": {
+      "name": "Chervil, fresh",
+      "category": "Spices and Herbs"
+    },
+    "1162": {
+      "keep": true,
+      "reason": "plain nut butter",
+      "name": "Peanut butter",
+      "category": "Legumes and Legume Products"
+    },
+    "1164": {
+      "name": "Corn, sweet, kernels, canned"
+    },
+    "1166": {
+      "name": "Apples, dried"
+    },
+    "1169": {
+      "keep": false,
+      "reason": "fruit yogurt (sweetened)"
+    },
+    "1174": {
+      "name": "Cream, whipping, 38 % fat"
+    },
+    "1178": {
+      "keep": true,
+      "reason": "plain unfortified soy drink",
+      "name": "Soymilk, unfortified",
+      "category": "Legumes and Legume Products"
+    },
+    "1181": {
+      "name": "Cream, sour, crème fraîche, 38 % fat"
+    },
+    "1182": {
+      "name": "Salmon, Atlantic, wild, salted"
+    },
+    "1187": {
+      "keep": false,
+      "reason": "salted"
+    },
+    "1188": {
+      "name": "Charr, fillet, smoked"
+    },
+    "1189": {
+      "keep": false,
+      "reason": "flavoured milk"
+    },
+    "1190": {
+      "name": "Gelatin, dry powder",
+      "category": "Sweets"
+    },
+    "1193": {
+      "keep": false,
+      "reason": "roasted in oil (added fat)"
+    },
+    "1194": {
+      "name": "Pecans, dry-roasted"
+    },
+    "1196": {
+      "name": "Brussels sprouts, autumn (October to December), raw"
+    },
+    "1199": {
+      "name": "Yeast, baker's, dried"
+    },
+    "1202": {
+      "name": "Cheese, processed, 20 % fidm"
+    },
+    "1203": {
+      "name": "Cheese, Danbo, 20 % fidm"
+    },
+    "1204": {
+      "name": "Seaweed, kombu, dried"
+    },
+    "1205": {
+      "keep": false,
+      "reason": "flavoured milk"
+    },
+    "1206": {
+      "keep": false,
+      "reason": "flavoured instant cocoa drink powder"
+    },
+    "1207": {
+      "name": "Yeast extract spread"
+    },
+    "1210": {
+      "keep": false,
+      "reason": "sugar added"
+    },
+    "1211": {
+      "name": "Cheese, firm, 20 % fidm, all varieties"
+    },
+    "1215": {
+      "name": "Cheese, cream, 60 % fidm"
+    },
+    "1216": {
+      "name": "Tomato paste, concentrated"
+    },
+    "1217": {
+      "name": "Soybeans, dried, raw"
+    },
+    "1218": {
+      "name": "Meat extract, cube"
+    },
+    "1220": {
+      "name": "Mackerel, smoked"
+    },
+    "1225": {
+      "name": "Rice, white, short-grain (pudding rice), raw"
+    },
+    "1227": {
+      "name": "Cheese, processed, 30 % fidm"
+    },
+    "1228": {
+      "name": "Cheese, Brie, 45 % fidm"
+    },
+    "1230": {
+      "name": "Egg, yolk, raw"
+    },
+    "1235": {
+      "name": "Cheese, Camembert, 45 % fidm"
+    },
+    "1238": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "1240": {
+      "name": "Buckwheat groats, raw"
+    },
+    "1243": {
+      "name": "Cheese, feta, 50 % fidm"
+    },
+    "1244": {
+      "name": "Cheese, firm, skimmed milk, max. 5 % fidm"
+    },
+    "1246": {
+      "name": "Tomato purée"
+    },
+    "1252": {
+      "name": "Rice, white, polished, raw"
+    },
+    "1253": {
+      "name": "Stock cube, beef, concentrated"
+    },
+    "1256": {
+      "name": "Cocoa, dry powder, unsweetened",
+      "category": "Sweets"
+    },
+    "1257": {
+      "name": "Olives, black, salt-cured, in oil"
+    },
+    "1258": {
+      "name": "Rye flour, medium (85 % extraction)"
+    },
+    "1259": {
+      "name": "Cheese, Danbo, 30 % fidm"
+    },
+    "1262": {
+      "name": "Catsup",
+      "category": "Vegetables and Vegetable Products"
+    },
+    "1265": {
+      "name": "Milk, whole, 3.5 % fat, UHT"
+    },
+    "1266": {
+      "name": "Milk, whole, 3.5 % fat, organic"
+    },
+    "1270": {
+      "keep": false,
+      "reason": "fruit yogurt (sweetened)"
+    },
+    "1271": {
+      "name": "Rice, white, parboiled, raw"
+    },
+    "1272": {
+      "name": "Potato starch"
+    },
+    "1273": {
+      "keep": false,
+      "reason": "fruit yogurt (sweetened)"
+    },
+    "1274": {
+      "name": "Cheese, firm, 30 % fidm, all varieties"
+    },
+    "1276": {
+      "name": "Peaches, dried"
+    },
+    "1277": {
+      "name": "Cheese, Camembert, 50 % fidm"
+    },
+    "1284": {
+      "keep": false,
+      "reason": "fruit yogurt (sweetened)"
+    },
+    "1286": {
+      "keep": false,
+      "reason": "fruit yogurt (sweetened)"
+    },
+    "1288": {
+      "name": "Cheese, Maribo, 30 % fidm"
+    },
+    "1289": {
+      "keep": false,
+      "reason": "fruit yogurt (sweetened)"
+    },
+    "1290": {
+      "keep": false,
+      "reason": "fruit yogurt (sweetened)"
+    },
+    "1291": {
+      "name": "Milk, cultured, acidophilus, whole, 3.5 % fat"
+    },
+    "1292": {
+      "name": "Seeds, poppy"
+    },
+    "1294": {
+      "name": "Barley flour"
+    },
+    "1296": {
+      "name": "Pasta, boiled"
+    },
+    "1297": {
+      "name": "Corn flour (maize meal)"
+    },
+    "1299": {
+      "name": "Cheese, mozzarella, 30 % fidm"
+    },
+    "1301": {
+      "name": "Wheat flour, white"
+    },
+    "1302": {
+      "name": "Eel, smoked"
+    },
+    "1304": {
+      "name": "Cheese, cream, 70 % fidm"
+    },
+    "1305": {
+      "keep": false,
+      "reason": "fruit yogurt (sweetened)"
+    },
+    "1308": {
+      "name": "Wheat flour, bread (75 % extraction)"
+    },
+    "1311": {
+      "name": "Semolina, wheat"
+    },
+    "1312": {
+      "name": "Baking powder"
+    },
+    "1313": {
+      "name": "Cheese, Brie, 50 % fidm"
+    },
+    "1314": {
+      "category": "Vegetables and Vegetable Products",
+      "name": "Peas, green, canned"
+    },
+    "1317": {
+      "name": "Soybeans, sprouted, raw"
+    },
+    "1318": {
+      "name": "Cheese, Samsø, 30 % fidm"
+    },
+    "1320": {
+      "name": "Milk, goat"
+    },
+    "1323": {
+      "name": "Oil, safflower"
+    },
+    "1333": {
+      "name": "Oil, corn germ"
+    },
+    "1334": {
+      "keep": false,
+      "reason": "sweet bun"
+    },
+    "1335": {
+      "name": "Oil, wheat germ"
+    },
+    "1345": {
+      "name": "Oil, cottonseed"
+    },
+    "1351": {
+      "keep": false,
+      "reason": "additive sweetener"
+    },
+    "1355": {
+      "name": "Oil, palm"
+    },
+    "1364": {
+      "name": "Cocoa butter"
+    },
+    "1369": {
+      "name": "Mustard, powder",
+      "category": "Spices and Herbs"
+    },
+    "1377": {
+      "name": "Oil, palm kernel"
+    },
+    "1380": {
+      "name": "Oil, peanut"
+    },
+    "1382": {
+      "name": "Oil, sunflower"
+    },
+    "1384": {
+      "name": "Oil, walnut"
+    },
+    "1390": {
+      "name": "Beets, red, Danish, raw"
+    },
+    "1391": {
+      "name": "Kale, Danish, raw"
+    },
+    "1394": {
+      "name": "Lettuce, iceberg, Danish, raw"
+    },
+    "1396": {
+      "keep": false,
+      "reason": "fish oil (supplement or hydrogenated industrial fat)"
+    },
+    "1412": {
+      "name": "Oil, sesame"
+    },
+    "1413": {
+      "name": "Lettuce, iceberg, imported, raw"
+    },
+    "1414": {
+      "name": "Sugar, cane, brown"
+    },
+    "1415": {
+      "name": "Oil, corn"
+    },
+    "1418": {
+      "name": "Oil, linseed (flaxseed)"
+    },
+    "1427": {
+      "name": "Wheat bread, Italian type, retail bakery"
+    },
+    "1429": {
+      "name": "Oil, grapeseed"
+    },
+    "1440": {
+      "name": "Oil, coconut"
+    },
+    "1454": {
+      "keep": false,
+      "reason": "fish oil (supplement or hydrogenated industrial fat)"
+    },
+    "1455": {
+      "name": "Fat, beef tallow"
+    },
+    "1461": {
+      "name": "Oil, soybean, refined"
+    },
+    "1465": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "1467": {
+      "name": "Oil, olive"
+    },
+    "1483": {
+      "name": "Oil, rapeseed (canola)"
+    },
+    "1485": {
+      "name": "Celeriac, Danish, raw"
+    },
+    "1492": {
+      "name": "Arugula (rocket), raw"
+    },
+    "1507": {
+      "name": "Seeds, pumpkin, dried"
+    },
+    "1548": {
+      "name": "Prawns, tiger, farmed, raw, frozen"
+    },
+    "1549": {
+      "name": "Prawns, tiger, farmed, boiled, frozen"
+    },
+    "1552": {
+      "name": "Salmon, Atlantic, farmed, cold-smoked"
+    },
+    "1553": {
+      "name": "Salmon, Atlantic, farmed, hot-smoked"
+    },
+    "1570": {
+      "keep": false,
+      "reason": "flour mix for baking (not a plain flour)"
+    },
+    "1584": {
+      "name": "Corn, sweet, baby, raw"
+    },
+    "1585": {
+      "name": "Pomelo, raw"
+    },
+    "1586": {
+      "keep": true,
+      "reason": "plain cracker",
+      "name": "Crackers, rye"
+    },
+    "1597": {
+      "name": "Yogurt, plain, low fat, 1.5 % fat"
+    },
+    "1598": {
+      "name": "Yogurt, plain, nonfat, 0.1 % fat"
+    },
+    "1607": {
+      "name": "Bread, white wheat, wholegrain, retail bakery"
+    },
+    "1608": {
+      "name": "Rolls, white wheat, wholegrain, industrially produced"
+    },
+    "1609": {
+      "name": "Bread, white wheat, wholegrain, industrially produced"
+    },
+    "1610": {
+      "name": "Herring, Baltic, raw"
+    },
+    "1652": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "1653": {
+      "name": "Tuna, yellowfin, raw"
+    },
+    "1654": {
+      "name": "Shrimp, deep-water, boiled, in brine"
+    },
+    "1655": {
+      "name": "Salmon, Atlantic, farmed, gravlax-cured"
+    },
+    "1656": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "1657": {
+      "keep": false,
+      "reason": "formed or breaded fish product"
+    },
+    "1658": {
+      "name": "Salmon, Atlantic, farmed, raw"
+    },
+    "1659": {
+      "name": "Salmon, Pacific, wild, raw"
+    },
+    "1660": {
+      "name": "Catfish, striped (pangasius), raw, frozen"
+    },
+    "1661": {
+      "name": "Mussels, blue, boiled"
+    },
+    "1662": {
+      "name": "Egg, whole, raw, caged hens"
+    },
+    "1663": {
+      "name": "Egg, whole, raw, free-range hens"
+    },
+    "1664": {
+      "name": "Egg, whole, raw, barn hens"
+    },
+    "1665": {
+      "name": "Egg, whole, raw, organic"
+    },
+    "1666": {
+      "name": "Egg, whole, hard-boiled, frozen"
+    },
+    "1667": {
+      "name": "Egg, yolk, pasteurized"
+    },
+    "1668": {
+      "keep": false,
+      "reason": "industrial formed egg product"
+    },
+    "1669": {
+      "keep": false,
+      "reason": "industrial formed egg product"
+    },
+    "1677": {
+      "keep": false,
+      "reason": "fruit yogurt (sweetened)"
+    },
+    "1678": {
+      "name": "Cheese, cottage, 10 % fidm"
+    },
+    "1679": {
+      "name": "Cheese, cottage, 5 % fidm"
+    },
+    "1681": {
+      "keep": false,
+      "reason": "fruit yogurt (sweetened)"
+    },
+    "1682": {
+      "keep": false,
+      "reason": "buttermilk dessert (sweetened)"
+    },
+    "1683": {
+      "keep": false,
+      "reason": "milkshake (flavoured)"
+    },
+    "1684": {
+      "keep": false,
+      "reason": "butter-oil blended spread (margarine-type)"
+    },
+    "1685": {
+      "keep": false,
+      "reason": "butter-oil blended spread (margarine-type)"
+    },
+    "1690": {
+      "name": "Oat drink (oat milk), unfortified"
+    },
+    "1691": {
+      "name": "Rice drink (rice milk), unfortified"
+    },
+    "1692": {
+      "name": "Almond drink (almond milk), unfortified"
+    },
+    "1693": {
+      "name": "Skyr, plain, 0.2 % fat"
+    },
+    "1694": {
+      "name": "Melons, galia, raw"
+    },
+    "1697": {
+      "name": "Spices, caraway seed"
+    },
+    "1698": {
+      "name": "Spices, cumin seed"
+    },
+    "1699": {
+      "name": "Tahini, light"
+    },
+    "1700": {
+      "keep": false,
+      "reason": "fortified"
+    },
+    "1701": {
+      "keep": false,
+      "reason": "fortified"
+    },
+    "1702": {
+      "keep": false,
+      "reason": "fortified"
+    },
+    "1703": {
+      "name": "Rolls, Italian type, retail bakery"
+    },
+    "1704": {
+      "name": "Bread, pita, white"
+    },
+    "1705": {
+      "name": "Bread, pita, wholemeal"
+    },
+    "1708": {
+      "name": "Sea buckthorn berries, raw"
+    },
+    "1721": {
+      "name": "Peppers, sweet, yellow, raw"
+    },
+    "1722": {
+      "name": "Spelt flour, sifted"
+    },
+    "1723": {
+      "name": "Spelt flour, wholemeal"
+    },
+    "1728": {
+      "name": "Seeds, chia"
+    },
+    "1729": {
+      "name": "Spelt, pearled, raw"
+    },
+    "1730": {
+      "name": "Barley, pearled, raw"
+    },
+    "1741": {
+      "name": "Spinach, baby, raw"
+    },
+    "1743": {
+      "name": "Lettuce, romaine hearts, raw"
+    },
+    "1744": {
+      "name": "Squash, red kuri (Hokkaido), Danish, raw"
+    },
+    "1745": {
+      "name": "Squash, butternut, raw"
+    },
+    "1747": {
+      "keep": false,
+      "reason": "supplement"
+    },
+    "1748": {
+      "keep": true,
+      "reason": "plain cracker",
+      "name": "Rice cakes, puffed brown rice, plain"
+    },
+    "1750": {
+      "name": "Cabbage, red, Danish, raw"
+    },
+    "1751": {
+      "name": "Cabbage, pointed, Danish, raw"
+    },
+    "1752": {
+      "name": "Parsnips, Danish, raw"
+    },
+    "1760": {
+      "name": "Carrots, imported, peeled, raw"
+    },
+    "1761": {
+      "name": "Carrots, Danish, peeled, raw"
+    },
+    "1762": {
+      "name": "Parsnips, imported, raw"
+    },
+    "1763": {
+      "name": "Celeriac, imported, raw"
+    },
+    "1764": {
+      "name": "Yogurt, Greek style, plain, 10 % fat"
+    },
+    "1765": {
+      "name": "Yogurt, Greek style, plain, 2 % fat"
+    },
+    "1766": {
+      "name": "Milk, cultured, acidophilus, partly skimmed, 1.5 % fat"
+    },
+    "1767": {
+      "name": "Milk, cultured, acidophilus, skimmed, 0.5 % fat"
+    },
+    "1768": {
+      "name": "Cheese, mozzarella, grated (pizza topping)"
+    },
+    "1769": {
+      "keep": false,
+      "reason": "flavoured processed-cheese spread"
+    },
+    "1770": {
+      "keep": false,
+      "reason": "flavoured processed-cheese spread"
+    },
+    "1771": {
+      "name": "Cheese, feta-style (salad cheese), 5 % fat"
+    },
+    "1772": {
+      "name": "Cheese, cream, 30-40 % fidm"
+    },
+    "1773": {
+      "name": "Cheese, cream, 45-55 % fidm"
+    },
+    "1774": {
+      "name": "Cheese, Brie, 11 % fat"
+    },
+    "1775": {
+      "name": "Cheese, goat, soft, 45-55 % fidm"
+    },
+    "1776": {
+      "name": "Cheese, goat, in brine, 20-25 % fat"
+    },
+    "1777": {
+      "name": "Cheese, goat, hard, 45 % fidm"
+    },
+    "1778": {
+      "name": "Cheese, firm, 6-10 % fidm"
+    },
+    "1779": {
+      "name": "Cheese, firm, Danish, 45 % fidm"
+    },
+    "1780": {
+      "name": "Cheese, firm, Danish, 50 % fidm"
+    },
+    "1784": {
+      "keep": true,
+      "reason": "plain wheat-gluten ingredient",
+      "name": "Seitan"
+    },
+    "1796": {
+      "name": "Chokeberries (aronia), raw"
+    },
+    "1797": {
+      "keep": false,
+      "reason": "fortified"
+    },
+    "1798": {
+      "keep": false,
+      "reason": "fortified"
+    },
+    "1801": {
+      "name": "Beans, white, dried, raw"
+    },
+    "1802": {
+      "name": "Beans, kidney, red, dried, raw"
+    },
+    "1803": {
+      "name": "Chickpeas, dried, raw"
+    },
+    "1804": {
+      "name": "Lentils, Puy (French green), dried, raw"
+    },
+    "1806": {
+      "name": "Edamame (green soybeans), shelled, frozen"
+    },
+    "1808": {
+      "keep": false,
+      "reason": "beans in sauce (composite)"
+    },
+    "1809": {
+      "keep": false,
+      "reason": "beans in sauce (composite)"
+    },
+    "1810": {
+      "name": "Beans, kidney, red, boiled, canned"
+    },
+    "1811": {
+      "name": "Beans, kidney, red, cooked, ready to eat"
+    },
+    "1812": {
+      "name": "Chickpeas, boiled, canned"
+    },
+    "1813": {
+      "name": "Chickpeas, steamed, ready to eat"
+    },
+    "1814": {
+      "name": "Beans, black, boiled, canned"
+    },
+    "1815": {
+      "name": "Beans, white, boiled"
+    },
+    "1816": {
+      "name": "Beans, kidney, red, boiled"
+    },
+    "1820": {
+      "name": "Corn, sweet, kernels, frozen"
+    },
+    "1821": {
+      "name": "Peas, green, frozen"
+    },
+    "1822": {
+      "name": "Beans, green (haricots verts), frozen"
+    },
+    "1825": {
+      "name": "Brussels sprouts, frozen"
+    },
+    "1826": {
+      "name": "Vegetables, soup mix, frozen"
+    },
+    "1827": {
+      "name": "Vegetables, root mix, frozen"
+    },
+    "1829": {
+      "name": "Pomegranate seeds (arils), frozen"
+    },
+    "1831": {
+      "name": "Berries, mixed, frozen"
+    },
+    "1832": {
+      "name": "Carrots, baby, frozen"
+    },
+    "1834": {
+      "name": "Avocados, frozen"
+    },
+    "1835": {
+      "name": "Vegetables, stir-fry mix, organic, frozen"
+    },
+    "1836": {
+      "name": "Vegetables, stir-fry mix, frozen"
+    },
+    "1837": {
+      "name": "Onions, pearl, frozen"
+    },
+    "1838": {
+      "name": "Beans, mixed, frozen"
+    },
+    "1839": {
+      "keep": false,
+      "reason": "fried or formed potato/vegetable product"
+    },
+    "1840": {
+      "keep": false,
+      "reason": "fried or formed potato/vegetable product"
+    },
+    "1841": {
+      "keep": false,
+      "reason": "fried or formed potato/vegetable product"
+    },
+    "1842": {
+      "keep": false,
+      "reason": "frozen potato product, preparation not stated (likely pre-fried)"
+    },
+    "1843": {
+      "keep": false,
+      "reason": "fried or formed potato/vegetable product"
+    },
+    "1844": {
+      "keep": false,
+      "reason": "fried or formed potato/vegetable product"
+    },
+    "1845": {
+      "keep": false,
+      "reason": "fried or formed potato/vegetable product"
+    },
+    "1846": {
+      "keep": false,
+      "reason": "fried or formed potato/vegetable product"
+    },
+    "1847": {
+      "keep": false,
+      "reason": "fried or formed potato/vegetable product"
+    },
+    "1849": {
+      "name": "Blackberries, raw"
+    },
+    "1850": {
+      "name": "Raspberries, raw"
+    },
+    "1851": {
+      "name": "Apricots, raw"
+    },
+    "1852": {
+      "name": "Plums, raw"
+    },
+    "1853": {
+      "name": "Peaches, raw"
+    },
+    "1854": {
+      "name": "Cherries, raw"
+    },
+    "1855": {
+      "name": "Pineapple, raw"
+    },
+    "1856": {
+      "name": "Grapefruit, raw"
+    },
+    "1857": {
+      "name": "Melons, honeydew, raw"
+    },
+    "1858": {
+      "name": "Kiwifruit, raw"
+    },
+    "1859": {
+      "name": "Mangos, raw"
+    },
+    "1860": {
+      "name": "Water, tap"
+    },
+    "1861": {
+      "name": "Peas, Lolland (beige-brown), dried"
+    },
+    "1862": {
+      "keep": true,
+      "reason": "plain 100 % juice",
+      "name": "Pineapple juice"
+    },
+    "1863": {
+      "keep": true,
+      "reason": "plain 100 % juice",
+      "name": "Orange juice"
+    },
+    "1864": {
+      "keep": true,
+      "reason": "plain 100 % juice",
+      "name": "Grapefruit juice"
+    },
+    "1865": {
+      "keep": true,
+      "reason": "plain 100 % juice",
+      "name": "Prune juice"
+    },
+    "1866": {
+      "keep": true,
+      "reason": "plain 100 % juice",
+      "name": "Apple juice"
+    },
+    "1868": {
+      "keep": true,
+      "reason": "plain vegetable juice",
+      "name": "Carrot juice"
+    },
+    "1869": {
+      "name": "Tomato juice"
+    },
+    "1870": {
+      "keep": false,
+      "reason": "mixed juice"
+    },
+    "1956": {
+      "name": "Pesto, red pepper"
+    },
+    "1957": {
+      "keep": false,
+      "reason": "composite sauce"
+    },
+    "1958": {
+      "name": "Pesto, basil (alla genovese)"
+    },
+    "1959": {
+      "name": "Pesto, tomato (rosso)"
+    },
+    "1973": {
+      "name": "Rice, boiled"
+    },
+    "1976": {
+      "keep": false,
+      "reason": "takeaway dish"
+    }
+  }
+}

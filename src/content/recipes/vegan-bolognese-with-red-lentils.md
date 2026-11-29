@@ -23,10 +23,9 @@ ingredients:
     unit: g
     item: vegan plant-based mince
     grams: 200
-    fdcId: 174291
+    fdcId: 82030181
     matchConfidence: medium
     cooking: fried
-    proxyOk: true
   - raw: 40 g red lentils, dry
     quantity: 40
     unit: g
@@ -150,45 +149,45 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2321
-    protein_g: 24.2
-    fat_g: 15.1
-    satFat_g: 2.2
-    carbs_g: 91.2
-    fiber_g: 14.5
-    sugar_g: 14.3
-    sodium_mg: 347
-    availableCarb_g: 76.7
+    energyKcal: 554
+    energyKj: 2316
+    protein_g: 23.6
+    fat_g: 13
+    satFat_g: 1.8
+    carbs_g: 95.1
+    fiber_g: 16.8
+    sugar_g: 16.4
+    sodium_mg: 502
+    availableCarb_g: 78.3
   glycemic:
-    gi: 42
+    gi: 41
     gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 52.9
-    nr: 58.5
-    lim: 5.5
+    nrf: 53.7
+    nr: 60.1
+    lim: 6.3
     penalties:
-      satFat: 1.9
-      freeSugar: 0.9
-      sodium: 2.7
+      satFat: 1.6
+      freeSugar: 0.8
+      sodium: 3.9
     coverage: 0.58
     energySources:
       - name: "whole-wheat spaghetti"
@@ -200,33 +199,34 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 154
-    selenium: 132
-    copper: 101
-    niacin: 52
-    magnesium: 40
-    iron: 39
-    phosphorus: 38
-    zinc: 38
-    vitE: 37
-    vitB6: 35
-    pantothenicAcid: 34
+    manganese: 149
+    selenium: 117
+    copper: 106
+    niacin: 54
+    vitE: 44
+    magnesium: 42
+    iron: 38
+    pantothenicAcid: 37
+    vitB6: 37
+    zinc: 36
+    phosphorus: 35
     vitA: 32
+    potassium: 32
+    vitK: 31
     thiamin: 31
-    riboflavin: 30
+    riboflavin: 29
     vitC: 28
-    vitK: 28
-    potassium: 27
-    folate: 24
-    calcium: 21
+    folate: 25
+    calcium: 10
   processing:
-    minimallyProcessedPct: 73.7
+    minimallyProcessedPct: 86.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

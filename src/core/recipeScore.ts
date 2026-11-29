@@ -221,6 +221,10 @@ export function scoreRecipe(
 export const NATIONAL_TABLE_CREDITS: Record<string, string> = {
   'JP-MEXT': 'MEXT Standard Tables of Food Composition in Japan 2020',
   'FR-CIQUAL': 'ANSES Ciqual French food composition table 2020',
+  'UK-COFID': 'McCance and Widdowson\'s Composition of Foods Integrated Dataset 2021 (CoFID)',
+  'AU-AFCD': 'FSANZ Australian Food Composition Database Release 3',
+  'CH-SWISS': 'Swiss Food Composition Database V 7.1 (FSVO)',
+  'DK-FRIDA': 'Frida Danish Food Composition Database 6.1 (DTU Food Institute)',
 };
 
 /** Credit line for the inflammation score (inflammatory-potential estimate). */

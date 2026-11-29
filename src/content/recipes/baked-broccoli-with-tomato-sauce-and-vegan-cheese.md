@@ -37,7 +37,7 @@ ingredients:
     quantity: 16
     item: cherry tomatoes
     grams: 270
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: baked
   - raw: 2-3 spring onions
@@ -104,24 +104,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 992
-    protein_g: 5.3
-    fat_g: 14.5
+    energyKcal: 236
+    energyKj: 989
+    protein_g: 5.5
+    fat_g: 14.4
     satFat_g: 6.9
-    carbs_g: 25.1
-    fiber_g: 5.8
-    sugar_g: 12.3
-    sodium_mg: 1124
-    availableCarb_g: 19.3
+    carbs_g: 24.7
+    fiber_g: 5.3
+    sugar_g: 11.5
+    sodium_mg: 1123
+    availableCarb_g: 19.4
   glycemic:
-    gi: 42
+    gi: 39
     gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 0
   nutriScore:
     grade: C
     points: 7
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.3
-    nr: 100.6
-    lim: 38.3
+    nrf: 55.7
+    nr: 94.1
+    lim: 38.4
     penalties:
       satFat: 14.5
-      freeSugar: 3.2
-      sodium: 20.6
+      freeSugar: 3.3
+      sodium: 20.7
     coverage: 0.89
     energySources:
       - name: "vegan cheese"
@@ -154,30 +154,31 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 124
-    vitC: 109
+    vitK: 123
+    vitC: 100
     vitE: 35
-    folate: 22
-    copper: 20
-    vitA: 17
+    folate: 24
+    copper: 19
     vitB6: 17
+    potassium: 17
     manganese: 17
-    riboflavin: 16
-    potassium: 16
-    thiamin: 14
-    niacin: 12
-    pantothenicAcid: 12
+    riboflavin: 14
+    pantothenicAcid: 14
+    vitA: 12
+    thiamin: 12
+    niacin: 11
     magnesium: 11
     iron: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 50
-    ultraProcessedPct: 50
+    minimallyProcessedPct: 49.9
+    ultraProcessedPct: 50.1
     band: highly-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -171,21 +171,21 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 170457
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 839
-    protein_g: 8.2
-    fat_g: 5.1
+    energyKcal: 204
+    energyKj: 853
+    protein_g: 8.3
+    fat_g: 5.2
     satFat_g: 0.8
-    carbs_g: 34.8
-    fiber_g: 10
-    sugar_g: 9.4
-    sodium_mg: 177
-    availableCarb_g: 24.8
+    carbs_g: 35.2
+    fiber_g: 10.1
+    sugar_g: 9.8
+    sodium_mg: 176
+    availableCarb_g: 25.2
   glycemic:
     gi: 30
     gl: 7
@@ -208,11 +208,11 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 167
-    nr: 173.1
-    lim: 6.1
+    nrf: 165.2
+    nr: 171.3
+    lim: 6
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0.3
       sodium: 3.8
     coverage: 1
@@ -226,21 +226,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 145
+    vitC: 146
     vitA: 66
     copper: 41
-    vitK: 36
-    folate: 33
-    vitB6: 28
+    vitK: 35
+    folate: 34
+    vitB6: 27
     manganese: 27
     pantothenicAcid: 24
     thiamin: 23
     potassium: 23
-    vitE: 19
-    magnesium: 17
+    vitE: 20
+    magnesium: 18
+    iron: 17
     riboflavin: 16
-    niacin: 16
-    iron: 16
+    niacin: 15
     phosphorus: 15
     zinc: 11
   processing:
@@ -251,6 +251,7 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

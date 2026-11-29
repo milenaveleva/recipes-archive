@@ -170,9 +170,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
+    nrf: 44.7
     nr: 60.8
-    lim: 16
+    lim: 16.1
     penalties:
       satFat: 4.5
       freeSugar: 2.9

@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: frozen mixed berries
     grams: 200
-    fdcId: 173950
+    fdcId: 86001831
     matchConfidence: high
     cooking: boiled
   - raw: 6 g agar powder (divided)
@@ -76,45 +76,45 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 762
-    protein_g: 4.2
-    fat_g: 4.6
+    energyKcal: 183
+    energyKj: 767
+    protein_g: 4.5
+    fat_g: 4.7
     satFat_g: 2.1
-    carbs_g: 33.6
-    fiber_g: 2
-    sugar_g: 28.6
-    sodium_mg: 64
-    availableCarb_g: 31.6
+    carbs_g: 33.7
+    fiber_g: 2.4
+    sugar_g: 28
+    sodium_mg: 63
+    availableCarb_g: 31.3
   glycemic:
-    gi: 57
+    gi: 56
     gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: C
     points: 4
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 0.56
   inflammation:
-    score: -0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 0.5
-    nr: 28.1
-    lim: 27.6
+    nrf: 15.6
+    nr: 46.2
+    lim: 30.7
     penalties:
-      satFat: 7
-      freeSugar: 19.1
+      satFat: 10.2
+      freeSugar: 19
       sodium: 1.5
-    coverage: 0.84
+    coverage: 0.56
     energySources:
       - name: "honey"
         pct: 35
@@ -125,12 +125,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 14
+    manganese: 29
+    vitC: 26
+    riboflavin: 12
     vitB12: 12
-    calcium: 11
-    vitK: 10
-    pantothenicAcid: 10
-    manganese: 10
+    calcium: 12
+    pantothenicAcid: 11
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 90.9
     ultraProcessedPct: 9.1
@@ -139,6 +140,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

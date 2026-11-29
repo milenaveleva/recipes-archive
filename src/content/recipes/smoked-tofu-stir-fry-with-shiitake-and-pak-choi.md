@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: smoked tofu
     grams: 300
-    fdcId: 172475
+    fdcId: 82020912
     matchConfidence: medium
     cooking: fried
   - raw: 200 g shiitake mushrooms
@@ -130,83 +130,84 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2014
-    protein_g: 33.7
-    fat_g: 30.3
-    satFat_g: 4
-    carbs_g: 28.8
-    fiber_g: 9.1
-    sugar_g: 7.9
-    sodium_mg: 710
-    availableCarb_g: 19.7
+    energyKcal: 511
+    energyKj: 2139
+    protein_g: 30.1
+    fat_g: 31.5
+    satFat_g: 4.5
+    carbs_g: 29
+    fiber_g: 5.6
+    sugar_g: 9.1
+    sodium_mg: 1132
+    availableCarb_g: 23.3
   glycemic:
-    gi: 28
+    gi: 27
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 13
   nutriScore:
     grade: A
-    points: -6
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 77.6
-    nr: 89.4
-    lim: 11.8
+    nrf: 56.7
+    nr: 71.8
+    lim: 15.1
     penalties:
-      satFat: 4.2
-      freeSugar: 1.2
-      sodium: 6.4
+      satFat: 4.4
+      freeSugar: 1.1
+      sodium: 9.6
     coverage: 0.67
     energySources:
       - name: "smoked tofu"
-        pct: 45
+        pct: 48
       - name: "sunflower oil"
-        pct: 13
+        pct: 12
       - name: "sesame oil"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 117
-    copper: 112
-    vitK: 97
-    calcium: 97
-    vitC: 70
-    selenium: 65
-    vitB6: 49
+    vitK: 113
+    manganese: 111
+    copper: 90
+    magnesium: 71
+    vitC: 69
+    vitB6: 45
     phosphorus: 43
-    riboflavin: 41
-    magnesium: 41
-    folate: 40
-    zinc: 40
-    iron: 39
-    pantothenicAcid: 36
+    pantothenicAcid: 38
+    zinc: 37
     vitA: 35
-    niacin: 34
-    thiamin: 32
-    potassium: 26
-    vitE: 22
+    folate: 35
+    iron: 34
+    niacin: 31
+    riboflavin: 30
+    vitE: 28
+    calcium: 26
+    potassium: 25
+    selenium: 17
+    thiamin: 15
   processing:
-    minimallyProcessedPct: 53.2
+    minimallyProcessedPct: 50.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -2,11 +2,14 @@ import { describe, expect, it } from 'vitest';
 import foods from './usda-foods.json';
 import fills from './nutrient-gap-fills.json';
 import estimates from '../../scripts/nutrient-gap-estimates.json';
+import national from './national-foods.json';
 
 // Data contract for the bundled food table and its gap fills (scripts/fill-nutrient-gaps.mjs):
 // every value is a finite non-negative number, every non-original value carries
 // provenance from an allowed method, and nothing is imputed from a similar food except the
-// reviewed fat-scaled vitamin E estimates (scripts/nutrient-gap-estimates.json).
+// reviewed fat-scaled vitamin E estimates (scripts/nutrient-gap-estimates.json). A
+// national-table record may also carry a value lent by its twin in another table
+// (national-foods.json `twinFill`, scripts/build-national-foods.mjs).
 
 type Food = { fdcId: number; description: string; n: Record<string, number>; gapFill?: Record<string, string> };
 const FOODS = foods as Food[];
@@ -20,6 +23,9 @@ const PANEL = [
   'vitD_ug', 'vitE_mg', 'vitK_ug', 'thiamin_mg', 'riboflavin_mg', 'niacin_mg', 'vitB6_mg',
   'folate_ug', 'vitB12_ug', 'pantothenicAcid_mg', 'choline_mg',
 ];
+const TWIN_FILLS = Object.fromEntries(
+  (national as unknown as { fdcId: number; twinFill?: Record<string, [number, string]> }[]).map((f) => [f.fdcId, f.twinFill ?? {}]),
+);
 const ESTIMATES = estimates as unknown as Record<string, { field: string; source: string; code: string | number }>;
 /** A fat-scaled estimate is allowed only for the field and relative its reviewed entry names. */
 const isReviewedEstimate = (id: string | number, k: string, prov: string) => {
@@ -41,8 +47,8 @@ describe('usda-foods.json nutrient data', () => {
       for (const [k, prov] of Object.entries(f.gapFill ?? {})) {
         if (f.n[k] == null) bad.push(`${f.fdcId} ${k}: provenance without a value`);
         if ((!PROVENANCE.test(prov) && !isReviewedEstimate(f.fdcId, k, prov)) || /IMPUTED/i.test(prov)) bad.push(`${f.fdcId} ${k}: ${prov}`);
-        const src = FILLS[f.fdcId]?.[k];
-        if (!src || src[0] !== f.n[k] || src[1] !== prov) bad.push(`${f.fdcId} ${k}: not from nutrient-gap-fills.json`);
+        const src = FILLS[f.fdcId]?.[k] ?? TWIN_FILLS[f.fdcId]?.[k];
+        if (!src || src[0] !== f.n[k] || src[1] !== prov) bad.push(`${f.fdcId} ${k}: not from nutrient-gap-fills.json or a national twin`);
       }
     }
     expect(bad).toEqual([]);

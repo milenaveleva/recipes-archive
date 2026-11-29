@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch salt
@@ -95,24 +95,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1978
-    protein_g: 19.3
+    energyKcal: 472
+    energyKj: 1975
+    protein_g: 19.5
     fat_g: 4.9
     satFat_g: 1.1
-    carbs_g: 88.8
-    fiber_g: 8.9
-    sugar_g: 11.1
-    sodium_mg: 274
-    availableCarb_g: 79.9
+    carbs_g: 88.4
+    fiber_g: 8.3
+    sugar_g: 10.3
+    sodium_mg: 273
+    availableCarb_g: 80
   glycemic:
-    gi: 61
-    gl: 49
+    gi: 60
+    gl: 48
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -1
@@ -120,15 +120,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.6
-    nr: 43.3
+    nrf: 36.2
+    nr: 39.8
     lim: 3.7
     penalties:
       satFat: 1.2
@@ -146,22 +146,20 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 191
-    copper: 53
+    copper: 52
     magnesium: 38
-    thiamin: 37
     vitB6: 37
-    vitC: 33
-    pantothenicAcid: 31
+    thiamin: 35
+    pantothenicAcid: 32
+    folate: 31
     phosphorus: 31
-    folate: 29
-    niacin: 28
+    niacin: 27
     zinc: 26
-    riboflavin: 19
+    vitC: 24
     iron: 19
     potassium: 17
+    riboflavin: 16
     vitB12: 13
-    vitA: 12
-    vitK: 10
   processing:
     minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
@@ -170,6 +168,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

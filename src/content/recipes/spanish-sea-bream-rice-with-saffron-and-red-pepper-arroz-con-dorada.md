@@ -22,10 +22,9 @@ ingredients:
     unit: g
     item: sea bream fillet
     grams: 400
-    fdcId: 175141
+    fdcId: 84001884
     matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 320 g brown arborio rice, dry
     quantity: 320
     unit: g
@@ -147,15 +146,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2236
-    protein_g: 27.3
-    fat_g: 14.6
-    satFat_g: 2.5
+    energyKcal: 554
+    energyKj: 2316
+    protein_g: 28
+    fat_g: 17
+    satFat_g: 3.6
     carbs_g: 74
     fiber_g: 5.4
     sugar_g: 7.2
-    sodium_mg: 1314
+    sodium_mg: 1352
     availableCarb_g: 68.3
   glycemic:
     gi: 63
@@ -179,52 +178,51 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.9
-    nr: 47.1
-    lim: 13.2
+    nrf: 32.1
+    nr: 46.1
+    lim: 14.1
     penalties:
-      satFat: 2.4
+      satFat: 3.3
       freeSugar: 0.2
-      sodium: 10.7
+      sodium: 10.6
     coverage: 0.96
     energySources:
       - name: "brown arborio rice"
-        pct: 54
+        pct: 52
       - name: "sea bream fillet"
-        pct: 20
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 145
+    manganese: 144
+    selenium: 78
+    vitB12: 71
     vitK: 63
-    selenium: 61
-    vitC: 55
-    niacin: 52
-    vitB6: 52
-    vitB12: 50
-    copper: 48
-    thiamin: 39
-    magnesium: 38
-    pantothenicAcid: 37
-    phosphorus: 33
-    vitE: 23
-    zinc: 23
-    riboflavin: 20
+    vitC: 58
+    vitB6: 58
+    niacin: 48
+    phosphorus: 45
+    copper: 43
+    thiamin: 42
+    magnesium: 40
+    pantothenicAcid: 33
+    vitE: 25
+    zinc: 24
+    riboflavin: 22
     iron: 19
-    potassium: 17
-    vitA: 16
-    choline: 14
-    folate: 12
+    potassium: 18
+    vitA: 14
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 95
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

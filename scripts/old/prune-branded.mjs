@@ -32,8 +32,11 @@ const log = (msg) => process.stderr.write(`${msg}\n`);
 const dryRun = process.argv.includes('--dry-run');
 
 async function main() {
-  const foods = JSON.parse(await readFile(OUT, 'utf8'));
-  log(`Loaded ${foods.length} foods from ${path.relative(process.cwd(), OUT)}`);
+  // Custom and national-table records (they carry a `source`) are re-injected by serializeFoods
+  // from their own files, so the USDA filters below run on the USDA records only.
+  const loaded = JSON.parse(await readFile(OUT, 'utf8'));
+  const foods = loaded.filter((f) => !f.source);
+  log(`Loaded ${loaded.length} foods from ${path.relative(process.cwd(), OUT)} (${foods.length} USDA)`);
 
   const kept = foods.filter((f) => !shouldDrop(f));
   const dropped = foods.filter((f) => shouldDrop(f));

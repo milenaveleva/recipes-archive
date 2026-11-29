@@ -30,5 +30,6 @@
   "9000101": { "nova": 4, "reason": "almond drink, unsweetened, unfortified — formulated plant-milk substitute (ultra-processed), as USDA 174832" },
   "9000102": { "nova": 4, "reason": "soy drink, unsweetened, unfortified — formulated plant-milk substitute (ultra-processed), as USDA 1999630" },
   "9000103": { "nova": 4, "reason": "oat drink, unsweetened, unfortified — formulated plant-milk substitute (ultra-processed), as USDA 2257046" },
-  "9000104": { "nova": 3, "reason": "reduced-fat canned coconut milk — canned coconut milk with more water, as USDA 170173" }
+  "9000104": { "nova": 3, "reason": "reduced-fat canned coconut milk — canned coconut milk with more water, as USDA 170173" },
+  "9000105": { "nova": 4, "reason": "collagen peptides — an industrial protein hydrolysate, which NOVA lists among ultra-processed food substances (Monteiro 2019)" }
 }

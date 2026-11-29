@@ -22,10 +22,9 @@ ingredients:
     quantity: 4
     item: sea bream fillets
     grams: 600
-    fdcId: 175141
+    fdcId: 84001884
     matchConfidence: high
     cooking: fried
-    proxyOk: true
   - raw: 1000 g new potatoes
     quantity: 1000
     unit: g
@@ -112,18 +111,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2257
-    protein_g: 34.5
-    fat_g: 23.3
-    satFat_g: 3.7
+    energyKcal: 568
+    energyKj: 2378
+    protein_g: 35.5
+    fat_g: 26.8
+    satFat_g: 5.3
     carbs_g: 49
     fiber_g: 6.3
     sugar_g: 3.4
-    sodium_mg: 648
+    sodium_mg: 711
     availableCarb_g: 42.7
   glycemic:
-    gi: 67
+    gi: 66
     gl: 28
     giBand: medium
     glBand: medium
@@ -132,7 +131,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -144,45 +143,43 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 51.2
-    lim: 8.7
+    nrf: 39.6
+    nr: 49.8
+    lim: 10.2
     penalties:
-      satFat: 3.4
+      satFat: 4.7
       freeSugar: 0.1
-      sodium: 5.2
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "new potatoes"
-        pct: 36
-      - name: "extra virgin olive oil"
-        pct: 31
+        pct: 34
       - name: "sea bream fillets"
+        pct: 33
+      - name: "extra virgin olive oil"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    selenium: 131
     vitK: 113
-    selenium: 102
-    vitB12: 79
-    vitB6: 71
-    niacin: 56
-    vitC: 54
-    copper: 45
-    phosphorus: 35
-    potassium: 33
-    manganese: 31
-    pantothenicAcid: 30
-    thiamin: 28
-    vitE: 27
-    magnesium: 26
-    choline: 24
-    iron: 22
-    folate: 21
-    riboflavin: 20
-    zinc: 14
-    vitA: 13
-    calcium: 10
+    vitB12: 94
+    vitB6: 82
+    vitC: 58
+    phosphorus: 54
+    niacin: 48
+    copper: 36
+    potassium: 35
+    thiamin: 32
+    vitE: 30
+    magnesium: 29
+    manganese: 28
+    riboflavin: 24
+    pantothenicAcid: 22
+    iron: 21
+    folate: 16
+    zinc: 16
+    vitA: 10
   processing:
     minimallyProcessedPct: 99.8
     ultraProcessedPct: 0
@@ -191,6 +188,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

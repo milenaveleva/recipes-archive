@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 80
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: fried
   - raw: 10 g fresh basil
@@ -135,23 +135,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 513
-    energyKj: 2147
-    protein_g: 32.1
-    fat_g: 28.2
+    energyKj: 2146
+    protein_g: 32.2
+    fat_g: 28.1
     satFat_g: 4.3
-    carbs_g: 34
-    fiber_g: 4.8
-    sugar_g: 7
-    sodium_mg: 857
-    availableCarb_g: 29.1
+    carbs_g: 33.7
+    fiber_g: 4.5
+    sugar_g: 6.5
+    sodium_mg: 856
+    availableCarb_g: 29.2
   glycemic:
-    gi: 54
-    gl: 16
+    gi: 53
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 1
@@ -166,8 +166,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36
-    nr: 47.6
+    nrf: 34.3
+    nr: 45.8
     lim: 11.6
     penalties:
       satFat: 4.2
@@ -184,27 +184,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 104
+    vitK: 103
     selenium: 102
     vitB6: 55
-    vitC: 38
     vitD: 38
-    vitE: 36
+    vitE: 35
     copper: 35
     phosphorus: 34
-    niacin: 29
-    pantothenicAcid: 28
+    vitC: 33
+    pantothenicAcid: 29
+    niacin: 28
     magnesium: 27
     potassium: 27
     thiamin: 25
-    choline: 23
+    choline: 22
     manganese: 22
-    riboflavin: 21
+    riboflavin: 19
     vitB12: 17
-    vitA: 15
     iron: 14
+    vitA: 13
+    folate: 13
     zinc: 13
-    folate: 12
   processing:
     minimallyProcessedPct: 99.5
     ultraProcessedPct: 0
@@ -213,6 +213,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

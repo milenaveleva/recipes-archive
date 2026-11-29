@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: halloumi cheese
     grams: 200
-    fdcId: 170846
+    fdcId: 84002466
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp olive oil
@@ -41,7 +41,7 @@ ingredients:
     quantity: 7
     item: cherry tomatoes
     grams: 120
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
   - raw: ½ long cucumber
@@ -113,84 +113,86 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3014
-    protein_g: 25.8
-    fat_g: 59.4
-    satFat_g: 20.5
-    carbs_g: 25
-    fiber_g: 5.4
-    sugar_g: 6.4
-    sodium_mg: 1318
-    availableCarb_g: 19.6
+    energyKcal: 709
+    energyKj: 2968
+    protein_g: 24.9
+    fat_g: 59.3
+    satFat_g: 22
+    carbs_g: 23.2
+    fiber_g: 4.9
+    sugar_g: 5.7
+    sodium_mg: 1707
+    availableCarb_g: 18.2
   glycemic:
-    gi: 34
-    gl: 7
+    gi: 33
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 10
+    measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 3
-    band: low
-    nrf: 22.9
-    nr: 45.2
-    lim: 22.3
+    score: 2
+    band: poor
+    nrf: 18.5
+    nr: 44.6
+    lim: 26.1
     penalties:
-      satFat: 14.2
+      satFat: 15.5
       freeSugar: 0.1
-      sodium: 8
+      sodium: 10.5
     coverage: 0.96
     energySources:
       - name: "halloumi cheese"
-        pct: 44
+        pct: 43
       - name: "olive oil"
-        pct: 41
+        pct: 42
       - name: "bulgur"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 436
-    vitC: 71
-    calcium: 50
-    vitA: 44
-    phosphorus: 42
-    vitE: 40
-    manganese: 33
-    zinc: 31
-    riboflavin: 30
-    selenium: 30
-    copper: 25
-    magnesium: 20
+    vitK: 433
+    vitC: 63
+    calcium: 59
+    phosphorus: 52
+    selenium: 39
+    vitA: 38
+    vitE: 38
+    manganese: 34
+    zinc: 32
+    copper: 26
+    riboflavin: 24
+    magnesium: 22
     folate: 19
-    vitB12: 17
+    vitB12: 18
     iron: 17
-    thiamin: 13
-    vitB6: 13
+    pantothenicAcid: 13
     potassium: 13
-    niacin: 12
-    pantothenicAcid: 12
+    vitB6: 11
+    thiamin: 10
+    niacin: 10
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 56.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

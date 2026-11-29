@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: vine tomatoes
     grams: 500
-    fdcId: 170050
+    fdcId: 82020584
     matchConfidence: medium
     cooking: raw
   - raw: 250 g mozzarella cheese
@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2786
-    protein_g: 31.1
-    fat_g: 33.2
+    energyKcal: 668
+    energyKj: 2797
+    protein_g: 30.6
+    fat_g: 33.1
     satFat_g: 13.1
-    carbs_g: 66.4
-    fiber_g: 8.3
-    sugar_g: 5.4
-    sodium_mg: 1125
-    availableCarb_g: 58.1
+    carbs_g: 67.1
+    fiber_g: 9.3
+    sugar_g: 5.6
+    sodium_mg: 1111
+    availableCarb_g: 57.7
   glycemic:
     gi: 46
     gl: 26
@@ -122,29 +122,29 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.71
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 3
-    band: low
-    nrf: 22.4
-    nr: 39.6
-    lim: 17.2
+    score: 2
+    band: poor
+    nrf: 17.5
+    nr: 37.4
+    lim: 20
     penalties:
       satFat: 9.8
       freeSugar: 0
-      sodium: 7.3
-    coverage: 0.51
+      sodium: 10.2
+    coverage: 0.22
     energySources:
       - name: "whole-wheat penne"
         pct: 42
@@ -155,34 +155,34 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 139
-    manganese: 113
+    selenium: 138
+    manganese: 114
     vitB12: 67
-    copper: 54
-    phosphorus: 47
-    zinc: 44
-    calcium: 40
-    vitC: 33
+    phosphorus: 46
+    copper: 46
+    zinc: 43
+    calcium: 39
     niacin: 33
-    riboflavin: 29
     magnesium: 28
+    riboflavin: 27
+    vitC: 26
     thiamin: 24
-    vitE: 21
-    vitK: 21
-    vitA: 20
+    vitE: 20
     vitB6: 20
-    iron: 20
-    pantothenicAcid: 19
+    vitK: 19
+    pantothenicAcid: 17
+    iron: 17
+    vitA: 16
     folate: 16
-    potassium: 10
   processing:
-    minimallyProcessedPct: 64.1
+    minimallyProcessedPct: 64.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2020
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

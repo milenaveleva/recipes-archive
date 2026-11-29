@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: fried
   - raw: 125 g arugula
@@ -84,24 +84,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1887
-    protein_g: 17.5
+    energyKcal: 450
+    energyKj: 1884
+    protein_g: 17.6
     fat_g: 16.1
     satFat_g: 4.3
-    carbs_g: 65.2
-    fiber_g: 9.3
-    sugar_g: 6.2
-    sodium_mg: 715
-    availableCarb_g: 55.9
+    carbs_g: 64.8
+    fiber_g: 8.8
+    sugar_g: 5.4
+    sodium_mg: 714
+    availableCarb_g: 56
   glycemic:
-    gi: 49
+    gi: 48
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 2
@@ -109,15 +109,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.6
-    nr: 44.2
+    score: 4
+    band: low
+    nrf: 29.4
+    nr: 41.1
     lim: 11.6
     penalties:
       satFat: 4.7
@@ -126,7 +126,7 @@ nutrition:
     coverage: 0.34
     energySources:
       - name: "whole-wheat orecchiette pasta"
-        pct: 62
+        pct: 63
       - name: "extra virgin olive oil"
         pct: 18
       - name: "aged pecorino"
@@ -136,22 +136,21 @@ nutrition:
   micronutrients:
     selenium: 118
     manganese: 114
-    copper: 49
-    vitK: 37
-    niacin: 32
+    copper: 48
+    vitK: 36
+    niacin: 31
     phosphorus: 31
-    vitC: 29
     magnesium: 28
     zinc: 28
-    thiamin: 24
-    riboflavin: 20
-    folate: 19
+    thiamin: 22
+    vitC: 21
+    folate: 20
+    pantothenicAcid: 19
     calcium: 19
-    pantothenicAcid: 18
+    riboflavin: 18
     vitB6: 18
-    vitE: 17
     iron: 17
-    vitA: 13
+    vitE: 16
   processing:
     minimallyProcessedPct: 87.1
     ultraProcessedPct: 0
@@ -160,6 +159,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

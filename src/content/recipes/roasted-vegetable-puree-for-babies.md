@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 80
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: baked
   - raw: 1 thin spring onion
@@ -83,24 +83,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1364
-    protein_g: 4.6
-    fat_g: 14.6
+    energyKcal: 325
+    energyKj: 1360
+    protein_g: 4.8
+    fat_g: 14.5
     satFat_g: 2.3
-    carbs_g: 46.8
-    fiber_g: 6.4
-    sugar_g: 7.6
-    sodium_mg: 335
-    availableCarb_g: 40.4
+    carbs_g: 46.3
+    fiber_g: 5.8
+    sugar_g: 6.6
+    sodium_mg: 333
+    availableCarb_g: 40.5
   glycemic:
-    gi: 44
-    gl: 18
+    gi: 43
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -115,9 +115,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.8
-    nr: 88.9
-    lim: 8
+    nrf: 75.2
+    nr: 83.2
+    lim: 8.1
     penalties:
       satFat: 3.5
       freeSugar: 0.1
@@ -133,20 +133,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 142
+    vitA: 136
     vitK: 58
     manganese: 56
-    vitC: 48
-    copper: 43
+    copper: 42
+    vitC: 37
     vitB6: 26
     potassium: 22
-    pantothenicAcid: 20
-    thiamin: 18
-    vitE: 16
-    riboflavin: 15
-    niacin: 14
-    folate: 13
+    pantothenicAcid: 21
+    thiamin: 17
+    vitE: 15
+    folate: 15
     magnesium: 13
+    riboflavin: 12
+    niacin: 12
     phosphorus: 10
   processing:
     minimallyProcessedPct: 98.6
@@ -156,6 +156,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

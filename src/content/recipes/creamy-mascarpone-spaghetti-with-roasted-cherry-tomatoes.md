@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 500
-    fdcId: 170050
+    fdcId: 83130519
     matchConfidence: medium
     cooking: fried
   - raw: 200 g mascarpone
@@ -48,10 +48,9 @@ ingredients:
     unit: g
     item: mascarpone
     grams: 200
-    fdcId: 173418
+    fdcId: 83120490
     matchConfidence: high
     cooking: boiled
-    proxyOk: true
   - raw: 1½ tbsp extra virgin olive oil
     group: Main ingredients
     quantity: 1.5
@@ -122,16 +121,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2708
-    protein_g: 17.9
-    fat_g: 34
-    satFat_g: 13.6
-    carbs_g: 71.3
-    fiber_g: 6.5
-    sugar_g: 8.1
-    sodium_mg: 332
-    availableCarb_g: 64.8
+    energyKcal: 700
+    energyKj: 2927
+    protein_g: 17.3
+    fat_g: 39.6
+    satFat_g: 18.4
+    carbs_g: 71.7
+    fiber_g: 7.2
+    sugar_g: 9.6
+    sodium_mg: 201
+    availableCarb_g: 64.5
   glycemic:
     gi: 45
     gl: 29
@@ -139,59 +138,60 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 31.5
-    lim: 12.8
+    nrf: 15
+    nr: 29.4
+    lim: 14.4
     penalties:
-      satFat: 10.5
+      satFat: 13.1
       freeSugar: 0
-      sodium: 2.2
-    coverage: 0.53
+      sodium: 1.3
+    coverage: 0.49
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 44
+        pct: 40
       - name: "mascarpone"
-        pct: 27
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 74
-    vitC: 35
-    vitA: 23
+    vitA: 30
+    vitE: 25
+    vitC: 23
     phosphorus: 23
-    vitE: 22
-    selenium: 22
-    zinc: 21
-    magnesium: 20
-    vitK: 19
-    pantothenicAcid: 19
-    thiamin: 18
-    riboflavin: 18
-    iron: 18
-    vitB6: 17
-    calcium: 17
-    copper: 16
-    potassium: 11
-    folate: 10
+    zinc: 23
+    magnesium: 21
+    thiamin: 19
+    calcium: 19
+    vitK: 18
+    pantothenicAcid: 18
+    riboflavin: 17
+    vitB6: 15
+    iron: 15
+    selenium: 15
+    vitB12: 12
+    potassium: 12
+    folate: 11
+    copper: 11
   processing:
-    minimallyProcessedPct: 66.9
+    minimallyProcessedPct: 63.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -199,6 +199,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

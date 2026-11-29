@@ -173,7 +173,7 @@ nutrition:
     band: low
     nrf: 20.4
     nr: 43.2
-    lim: 22.8
+    lim: 22.7
     penalties:
       satFat: 12.5
       freeSugar: 0.2

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 400
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: fried
   - raw: 250 g ricotta cheese
@@ -101,24 +101,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 549
-    energyKj: 2296
-    protein_g: 21.7
-    fat_g: 22.9
+    energyKcal: 548
+    energyKj: 2292
+    protein_g: 21.9
+    fat_g: 22.8
     satFat_g: 8
-    carbs_g: 70.3
-    fiber_g: 9.6
-    sugar_g: 7.3
-    sodium_mg: 882
-    availableCarb_g: 60.7
+    carbs_g: 69.7
+    fiber_g: 8.8
+    sugar_g: 6.1
+    sodium_mg: 880
+    availableCarb_g: 60.9
   glycemic:
-    gi: 47
+    gi: 45
     gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 3
@@ -126,15 +126,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.9
-    nr: 42.3
+    nrf: 23.7
+    nr: 38.1
     lim: 14.3
     penalties:
       satFat: 7.3
@@ -153,32 +153,33 @@ nutrition:
   micronutrients:
     selenium: 126
     manganese: 113
-    copper: 51
-    phosphorus: 36
-    niacin: 34
-    riboflavin: 33
+    copper: 50
+    phosphorus: 37
+    niacin: 32
     zinc: 31
-    vitC: 30
+    riboflavin: 30
     magnesium: 29
-    thiamin: 25
     calcium: 25
-    vitA: 24
-    vitE: 20
-    pantothenicAcid: 20
+    thiamin: 23
+    pantothenicAcid: 22
     vitB6: 20
-    vitK: 19
     vitB12: 19
+    vitE: 18
+    vitK: 18
+    vitC: 17
+    vitA: 16
     iron: 16
-    folate: 13
-    potassium: 11
+    folate: 15
+    potassium: 12
   processing:
-    minimallyProcessedPct: 73.5
+    minimallyProcessedPct: 73.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

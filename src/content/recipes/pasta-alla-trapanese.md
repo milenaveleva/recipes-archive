@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 500
-    fdcId: 170457
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
   - raw: 60 g almonds
@@ -104,24 +104,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2388
-    protein_g: 20.6
-    fat_g: 27.4
-    satFat_g: 5
-    carbs_g: 68.2
-    fiber_g: 10.8
-    sugar_g: 6.3
-    sodium_mg: 707
-    availableCarb_g: 57.4
+    energyKcal: 581
+    energyKj: 2429
+    protein_g: 20.9
+    fat_g: 27.8
+    satFat_g: 5.1
+    carbs_g: 69.5
+    fiber_g: 10.9
+    sugar_g: 7.5
+    sodium_mg: 706
+    availableCarb_g: 58.6
   glycemic:
-    gi: 47
+    gi: 46
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 2
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 43
-    lim: 9.8
+    nrf: 33.7
+    nr: 43.4
+    lim: 9.7
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.3
     coverage: 0.46
     energySources:
       - name: "whole-wheat pasta (busiate or fusilli)"
@@ -156,31 +156,32 @@ nutrition:
   micronutrients:
     manganese: 132
     selenium: 120
-    copper: 69
-    vitE: 46
-    vitK: 43
-    niacin: 37
+    copper: 67
+    vitE: 49
+    vitK: 38
     magnesium: 36
-    phosphorus: 34
+    niacin: 35
+    phosphorus: 35
     zinc: 32
     riboflavin: 29
-    thiamin: 25
-    vitC: 21
-    vitB6: 20
+    thiamin: 26
+    vitC: 23
+    pantothenicAcid: 21
+    folate: 20
     iron: 20
+    vitB6: 19
     calcium: 19
-    pantothenicAcid: 18
-    folate: 17
-    potassium: 12
+    potassium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 90.9
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

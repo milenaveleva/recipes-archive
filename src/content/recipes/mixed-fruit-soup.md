@@ -86,7 +86,7 @@ ingredients:
     unit: g
     item: mixed berries
     grams: 750
-    fdcId: 171711
+    fdcId: 86001831
     matchConfidence: high
     cooking: boiled
   - raw: 2 apples
@@ -122,69 +122,72 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1088
-    protein_g: 3.5
-    fat_g: 6.8
+    energyKcal: 253
+    energyKj: 1060
+    protein_g: 3.7
+    fat_g: 7.4
     satFat_g: 0.8
-    carbs_g: 51.7
-    fiber_g: 7.7
-    sugar_g: 35.5
-    sodium_mg: 46
-    availableCarb_g: 44
+    carbs_g: 48.5
+    fiber_g: 9.2
+    sugar_g: 31.9
+    sodium_mg: 45
+    availableCarb_g: 39.3
   glycemic:
-    gi: 51
-    gl: 22
+    gi: 52
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 51
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 0.58
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 38.1
-    nr: 47.9
-    lim: 9.8
+    score: 7
+    band: high
+    nrf: 63.7
+    nr: 74.7
+    lim: 11.1
     penalties:
-      satFat: 1.6
-      freeSugar: 7.4
+      satFat: 2.7
+      freeSugar: 7.6
       sodium: 0.8
-    coverage: 0.88
+    coverage: 0.45
     energySources:
       - name: "mixed berries"
-        pct: 33
+        pct: 31
       - name: "plant-based whipping cream"
         pct: 24
       - name: "apples"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 41
-    vitC: 40
-    vitK: 29
-    copper: 23
-    vitE: 21
+    vitC: 86
+    manganese: 71
+    vitE: 27
+    copper: 22
+    potassium: 11
+    pantothenicAcid: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 76.3
-    ultraProcessedPct: 23.7
+    minimallyProcessedPct: 75.7
+    ultraProcessedPct: 24.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2020
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

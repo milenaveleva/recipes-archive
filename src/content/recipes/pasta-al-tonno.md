@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 170050
+    fdcId: 83130519
     matchConfidence: medium
     cooking: fried
   - raw: 240 g whole-wheat pasta, dry
@@ -118,16 +118,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1880
-    protein_g: 24.2
-    fat_g: 12.8
+    energyKcal: 456
+    energyKj: 1908
+    protein_g: 24.3
+    fat_g: 13.1
     satFat_g: 1.6
-    carbs_g: 65.7
-    fiber_g: 8.5
-    sugar_g: 4.7
-    sodium_mg: 486
-    availableCarb_g: 57.2
+    carbs_g: 66.4
+    fiber_g: 9
+    sugar_g: 5.6
+    sodium_mg: 481
+    availableCarb_g: 57.5
   glycemic:
     gi: 49
     gl: 28
@@ -150,50 +150,51 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 49.1
-    lim: 6.6
+    nrf: 41.2
+    nr: 47.7
+    lim: 6.5
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.1
-      sodium: 4.7
-    coverage: 0.45
+      sodium: 4.6
+    coverage: 0.42
     energySources:
       - name: "whole-wheat pasta"
-        pct: 63
+        pct: 62
       - name: "sunflower oil"
         pct: 18
       - name: "canned tuna in its own juice"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 187
+    selenium: 186
     manganese: 120
     niacin: 71
-    copper: 60
+    copper: 57
     vitB12: 55
     vitK: 39
-    vitE: 35
-    vitB6: 31
-    vitC: 30
+    vitE: 36
+    vitB6: 30
     magnesium: 29
     phosphorus: 29
     zinc: 29
     thiamin: 24
-    iron: 24
+    iron: 23
+    vitC: 22
     pantothenicAcid: 19
     riboflavin: 18
-    folate: 15
-    potassium: 10
+    folate: 16
+    potassium: 11
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 87.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

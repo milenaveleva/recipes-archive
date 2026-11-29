@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
   - raw: 1 long cucumber
@@ -157,24 +157,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 694
-    energyKj: 2902
-    protein_g: 29.7
-    fat_g: 29.5
+    energyKcal: 693
+    energyKj: 2899
+    protein_g: 29.9
+    fat_g: 29.4
     satFat_g: 7.5
-    carbs_g: 85.7
-    fiber_g: 14.3
-    sugar_g: 8.5
-    sodium_mg: 1295
-    availableCarb_g: 71.4
+    carbs_g: 85.3
+    fiber_g: 13.8
+    sugar_g: 7.8
+    sodium_mg: 1294
+    availableCarb_g: 71.5
   glycemic:
-    gi: 34
+    gi: 33
     gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -182,15 +182,15 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 5
     band: moderate
-    nrf: 39.2
-    nr: 53.3
+    nrf: 37
+    nr: 51.1
     lim: 14.1
     penalties:
       satFat: 5.4
@@ -207,27 +207,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 320
+    vitK: 319
     manganese: 141
-    copper: 92
-    vitC: 68
-    thiamin: 61
-    folate: 60
+    copper: 91
+    folate: 62
+    thiamin: 60
+    vitC: 59
     selenium: 59
     iron: 52
     zinc: 49
-    riboflavin: 46
+    riboflavin: 44
     phosphorus: 43
+    pantothenicAcid: 42
     vitB6: 41
-    pantothenicAcid: 40
     magnesium: 39
-    vitE: 28
-    niacin: 28
+    vitE: 27
+    niacin: 27
     vitB12: 26
-    vitA: 25
     calcium: 24
     potassium: 23
-    choline: 19
+    vitA: 20
+    choline: 18
   processing:
     minimallyProcessedPct: 63
     ultraProcessedPct: 0
@@ -236,6 +236,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

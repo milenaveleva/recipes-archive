@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 170050
+    fdcId: 83130519
     matchConfidence: medium
     cooking: baked
   - raw: 200 g feta cheese
@@ -114,16 +114,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2275
-    protein_g: 20.1
-    fat_g: 23.5
+    energyKcal: 550
+    energyKj: 2299
+    protein_g: 20.2
+    fat_g: 23.8
     satFat_g: 8.5
-    carbs_g: 69.6
-    fiber_g: 9.7
-    sugar_g: 6.9
-    sodium_mg: 709
-    availableCarb_g: 59.8
+    carbs_g: 70.2
+    fiber_g: 10.2
+    sugar_g: 7.8
+    sodium_mg: 703
+    availableCarb_g: 60.1
   glycemic:
     gi: 45
     gl: 27
@@ -146,17 +146,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 40.6
-    lim: 13.4
+    nrf: 26.3
+    nr: 39.6
+    lim: 13.3
     penalties:
-      satFat: 7.8
+      satFat: 7.7
       freeSugar: 0
-      sodium: 5.7
-    coverage: 0.52
+      sodium: 5.6
+    coverage: 0.51
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 52
+        pct: 51
       - name: "feta cheese"
         pct: 24
       - name: "extra virgin olive oil"
@@ -164,34 +164,35 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 128
+    selenium: 127
     manganese: 115
     vitK: 65
-    copper: 58
+    copper: 56
     riboflavin: 48
     zinc: 38
-    niacin: 37
+    niacin: 36
     phosphorus: 36
-    vitB6: 30
-    vitC: 29
     thiamin: 29
-    magnesium: 28
-    pantothenicAcid: 26
-    calcium: 25
-    folate: 22
-    iron: 21
-    vitE: 19
+    vitB6: 29
+    magnesium: 29
+    pantothenicAcid: 27
+    calcium: 24
+    folate: 23
+    vitC: 21
+    vitE: 20
+    iron: 20
     vitB12: 19
-    vitA: 12
-    potassium: 12
+    vitA: 13
+    potassium: 13
   processing:
-    minimallyProcessedPct: 74.2
+    minimallyProcessedPct: 74.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

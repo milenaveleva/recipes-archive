@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: raw
   - raw: 1 long cucumber
@@ -165,23 +165,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 784
-    energyKj: 3282
-    protein_g: 33.9
+    energyKj: 3279
+    protein_g: 34
     fat_g: 31.3
     satFat_g: 8
-    carbs_g: 100.9
-    fiber_g: 21.4
-    sugar_g: 17.6
-    sodium_mg: 744
-    availableCarb_g: 79.5
+    carbs_g: 100.5
+    fiber_g: 21
+    sugar_g: 17
+    sodium_mg: 743
+    availableCarb_g: 79.6
   glycemic:
-    gi: 47
+    gi: 46
     gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -2
@@ -196,8 +196,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39.3
-    nr: 48.9
+    nrf: 37.8
+    nr: 47.4
     lim: 9.6
     penalties:
       satFat: 5.1
@@ -214,27 +214,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 126
+    vitK: 125
     copper: 120
     manganese: 116
-    folate: 77
+    folate: 79
     selenium: 72
-    thiamin: 59
+    thiamin: 57
     magnesium: 51
     iron: 50
-    riboflavin: 47
-    phosphorus: 46
-    vitC: 45
-    pantothenicAcid: 44
+    phosphorus: 47
+    riboflavin: 45
+    pantothenicAcid: 45
     zinc: 44
     vitB6: 43
+    vitC: 38
     potassium: 28
     calcium: 27
-    niacin: 26
     vitB12: 26
-    vitE: 22
-    choline: 21
-    vitA: 17
+    niacin: 25
+    vitE: 21
+    choline: 20
+    vitA: 13
   processing:
     minimallyProcessedPct: 67.3
     ultraProcessedPct: 0
@@ -243,6 +243,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

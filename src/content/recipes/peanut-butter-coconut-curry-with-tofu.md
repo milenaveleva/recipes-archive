@@ -66,7 +66,7 @@ ingredients:
     item: red curry paste
     grams: 18.8
     milliliters: 29.5736
-    fdcId: 170106
+    fdcId: 84006469
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -132,19 +132,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 513
-    energyKj: 2146
+    energyKcal: 516
+    energyKj: 2161
     protein_g: 18.3
-    fat_g: 19.8
+    fat_g: 20.1
     satFat_g: 7.1
     carbs_g: 69.2
-    fiber_g: 5.6
-    sugar_g: 2.6
-    sodium_mg: 315
-    availableCarb_g: 63.6
+    fiber_g: 5.7
+    sugar_g: 2.5
+    sodium_mg: 399
+    availableCarb_g: 63.5
   glycemic:
     gi: 67
-    gl: 43
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
@@ -152,7 +152,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 0.85
@@ -164,13 +164,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.7
-    nr: 39.3
-    lim: 9.6
+    nrf: 27.6
+    nr: 37.9
+    lim: 10.3
     penalties:
       satFat: 6.9
       freeSugar: 0
-      sodium: 2.7
+      sodium: 3.4
     coverage: 0.84
     energySources:
       - name: "brown basmati or jasmine rice"
@@ -182,33 +182,33 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 151
-    vitK: 107
-    copper: 64
-    niacin: 45
+    manganese: 154
+    vitK: 106
+    copper: 63
     selenium: 45
+    niacin: 44
     magnesium: 41
     thiamin: 39
     phosphorus: 33
-    vitB6: 32
+    vitB6: 31
     calcium: 30
     zinc: 28
-    iron: 23
-    pantothenicAcid: 18
+    iron: 22
+    pantothenicAcid: 17
     folate: 17
     riboflavin: 14
     vitA: 13
-    vitC: 13
     potassium: 13
     vitE: 12
   processing:
-    minimallyProcessedPct: 66.6
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 66.2
+    ultraProcessedPct: 1
     band: moderately-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

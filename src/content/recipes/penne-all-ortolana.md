@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 170050
+    fdcId: 83130519
     matchConfidence: medium
     cooking: fried
   - raw: 3 cloves fresh garlic
@@ -113,24 +113,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2061
-    protein_g: 18.7
-    fat_g: 19.5
-    satFat_g: 4.4
-    carbs_g: 67.7
-    fiber_g: 9.1
-    sugar_g: 6.5
-    sodium_mg: 820
-    availableCarb_g: 58.6
+    energyKcal: 498
+    energyKj: 2082
+    protein_g: 18.8
+    fat_g: 19.8
+    satFat_g: 4.5
+    carbs_g: 68.2
+    fiber_g: 9.4
+    sugar_g: 7.2
+    sodium_mg: 815
+    availableCarb_g: 58.8
   glycemic:
-    gi: 47
+    gi: 46
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 2
@@ -138,35 +138,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 37
-    nr: 48.7
-    lim: 11.7
+    nrf: 36.1
+    nr: 47.7
+    lim: 11.6
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 7.2
-    coverage: 0.45
+      sodium: 7.1
+    coverage: 0.43
     energySources:
       - name: "whole-wheat penne"
         pct: 57
       - name: "extra virgin olive oil"
         pct: 24
       - name: "Parmesan cheese"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 149
     manganese: 116
-    copper: 84
-    vitC: 62
+    copper: 82
+    vitC: 57
     niacin: 46
     riboflavin: 40
     pantothenicAcid: 35
@@ -174,23 +174,24 @@ nutrition:
     zinc: 34
     thiamin: 27
     magnesium: 27
-    vitB6: 26
-    vitE: 22
+    vitB6: 25
+    vitE: 23
     vitK: 20
-    iron: 19
-    folate: 18
+    folate: 19
+    iron: 17
     calcium: 16
-    potassium: 13
-    vitA: 11
+    potassium: 14
+    vitA: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

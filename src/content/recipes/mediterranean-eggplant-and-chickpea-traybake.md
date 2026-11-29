@@ -62,7 +62,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 321360
+    fdcId: 83130519
     matchConfidence: medium
     cooking: baked
   - raw: 4 tbsp extra virgin olive oil
@@ -128,26 +128,26 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 304
-    energyKj: 1274
-    protein_g: 8.7
+    energyKj: 1271
+    protein_g: 8.8
     fat_g: 15.9
     satFat_g: 2.2
-    carbs_g: 36.4
-    fiber_g: 10.6
-    sugar_g: 15.4
-    sodium_mg: 792
-    availableCarb_g: 25.9
+    carbs_g: 36.1
+    fiber_g: 10.2
+    sugar_g: 14.8
+    sodium_mg: 791
+    availableCarb_g: 26
   glycemic:
-    gi: 32
+    gi: 31
     gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 46
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -157,10 +157,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 7
-    band: high
-    nrf: 47
-    nr: 61.9
+    score: 6
+    band: moderate
+    nrf: 43.2
+    nr: 58.1
     lim: 14.9
     penalties:
       satFat: 3.6
@@ -179,18 +179,18 @@ nutrition:
   micronutrients:
     manganese: 73
     vitK: 54
-    copper: 51
-    vitC: 34
-    vitE: 29
-    folate: 26
+    copper: 50
+    vitC: 28
+    vitE: 28
+    folate: 28
     vitB6: 24
-    thiamin: 21
     potassium: 20
+    thiamin: 19
+    pantothenicAcid: 19
     iron: 19
-    pantothenicAcid: 18
-    niacin: 17
+    niacin: 16
     magnesium: 16
-    riboflavin: 13
+    riboflavin: 12
     phosphorus: 12
     zinc: 12
   processing:
@@ -201,6 +201,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

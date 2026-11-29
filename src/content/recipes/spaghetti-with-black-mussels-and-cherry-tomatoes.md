@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 180
-    fdcId: 170050
+    fdcId: 83130519
     matchConfidence: medium
     cooking: fried
   - raw: 1 clove garlic
@@ -78,16 +78,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1944
-    protein_g: 18.1
-    fat_g: 17.1
-    satFat_g: 2.4
-    carbs_g: 65.3
-    fiber_g: 8.4
-    sugar_g: 4.6
-    sodium_mg: 234
-    availableCarb_g: 57
+    energyKcal: 472
+    energyKj: 1973
+    protein_g: 18.2
+    fat_g: 17.4
+    satFat_g: 2.5
+    carbs_g: 66.1
+    fiber_g: 8.9
+    sugar_g: 5.6
+    sodium_mg: 227
+    availableCarb_g: 57.2
   glycemic:
     gi: 47
     gl: 27
@@ -110,19 +110,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36
-    nr: 40.8
+    nrf: 34.6
+    nr: 39.4
     lim: 4.8
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0
-      sodium: 2.2
-    coverage: 0.42
+      sodium: 2.1
+    coverage: 0.38
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 61
+        pct: 60
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "black mussels"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -130,22 +130,22 @@ nutrition:
   micronutrients:
     vitB12: 225
     manganese: 176
-    selenium: 151
-    copper: 53
-    niacin: 36
-    vitC: 31
-    zinc: 30
+    selenium: 150
+    copper: 50
+    niacin: 35
+    zinc: 31
     thiamin: 28
-    magnesium: 27
+    magnesium: 28
     phosphorus: 27
-    iron: 26
-    vitE: 21
-    riboflavin: 20
-    pantothenicAcid: 19
-    vitB6: 18
+    iron: 24
+    vitC: 23
+    vitE: 22
+    pantothenicAcid: 20
+    riboflavin: 19
+    vitB6: 17
     folate: 17
+    potassium: 11
     vitK: 10
-    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -154,6 +154,7 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
