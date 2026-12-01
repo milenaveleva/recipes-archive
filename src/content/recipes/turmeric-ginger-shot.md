@@ -24,15 +24,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: juiced
-  - raw: 2 tbsp honey
-    quantity: 2
-    unit: tbsp
-    item: honey
-    grams: 42.4
-    milliliters: 29.5736
-    fdcId: 169640
-    matchConfidence: high
-    cooking: raw
   - raw: 500 ml water
     quantity: 500
     unit: ml
@@ -63,53 +54,53 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 32
-    energyKj: 134
-    protein_g: 0.3
+    energyKcal: 10
+    energyKj: 44
+    protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 8.4
+    carbs_g: 2.5
     fiber_g: 0.3
-    sugar_g: 6.2
+    sugar_g: 0.4
     sodium_mg: 3
-    availableCarb_g: 8
+    availableCarb_g: 2.2
   glycemic:
-    gi: 59
-    gl: 5
-    giBand: medium
+    gi: 52
+    gl: 1
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 6
+    grade: B
+    points: 1
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 1
-    band: poor
-    nrf: 0.5
-    nr: 40.2
-    lim: 39.7
+    score: 9
+    band: excellent
+    nrf: 108
+    nr: 118.3
+    lim: 10.3
     penalties:
-      satFat: 0.5
-      freeSugar: 38.8
-      sodium: 0.4
+      satFat: 1.4
+      freeSugar: 7.7
+      sodium: 1.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 67
-      - name: "fresh ginger"
-        pct: 21
-      - name: "lemon juice"
-        pct: 7
+      - name: fresh ginger
+        pct: 64
+      - name: lemon juice
+        pct: 22
+      - name: ground turmeric
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -117,7 +108,7 @@ nutrition:
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
-  computedAt: "2026-11-29"
+  computedAt: "2026-12-01"
   dataSources:
     - USDA FoodData Central
     - Atkinson 2021 GI tables
@@ -127,12 +118,13 @@ nutrition:
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
 createdAt: "2026-11-29"
+updatedAt: "2026-12-01"
 ---
 
 ## Method
 
 1. Roughly chop the ginger.
-2. Blend the ginger with the lemon juice, honey, turmeric and water until smooth.
+2. Blend the ginger with the lemon juice, turmeric and water until smooth.
 3. Strain through a fine sieve, pressing on the pulp, and drink straight away or keep in a sealed jar in the fridge for up to a week.
 
 ## Tips
