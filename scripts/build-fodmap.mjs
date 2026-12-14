@@ -57,6 +57,9 @@ const PLANT_ONLY = ['fructan_g', 'gos_g', 'sorbitol_g', 'mannitol_g'];
 const PARTIAL_FRUCTAN = /^(AU-AFCD|CA-CNF|JP-MEXT):/;
 const sourceOf = (f, field) => f.sources?.[field] ?? `${f.source}:${f.code}`;
 const isPartial = (f, field) => field === 'fructan_g' && PARTIAL_FRUCTAN.test(sourceOf(f, field));
+// A value its own table states it copied from another food or estimated (Frida's provenance):
+// kept as the food's value under that label, never a donor.
+const statedQuality = (f, field) => f.quality?.[field] ?? null;
 const FIELDS_ALL = [...FIELDS, 'water_g'];
 const factorOf = new Map(SPECIES.map(([id, , , o = {}]) => [id, o.factor ?? 1]));
 
@@ -158,7 +161,7 @@ for (const f of merged) {
   if (w == null || w >= 99.5 || !plain(f)) continue;
   for (const field of FIELDS) {
     const v = f.per100g[field];
-    if (v == null || isPartial(f, field)) continue;
+    if (v == null || isPartial(f, field) || statedQuality(f, field)) continue;
     const e = { dm: v / (100 - w), ref: sourceOf(f, field), cooked: COOKED_NAME.test(f.name) };
     if (f.sp) { push(pools.species, f.sp.id, field, e); push(pools.family, f.sp.family, field, e); }
   }
@@ -269,7 +272,7 @@ for (const f of targets) {
   for (const field of FIELDS) {
     const own = f.per100g[field];
     if (own != null && !isPartial(f, field)) {
-      rec.v[field] = own; rec.q[field] = 'measured'; rec.s[field] = sourceOf(f, field);
+      rec.v[field] = own; rec.q[field] = statedQuality(f, field) ?? 'measured'; rec.s[field] = sourceOf(f, field);
       tally[field].measured++; continue;
     }
     if (own != null) (rec.floor ??= {})[field] = { v: own, s: sourceOf(f, field) };
@@ -298,7 +301,7 @@ for (const f of targets) {
   out[f.fdcId] = rec;
   if (dmShare && !(f.sp && OUTLIER_FAMILIES.has(f.sp.family))) {
     for (const field of FIELDS) {
-      if (rec.v[field] == null || rec.s[field]?.startsWith('none:') || rec.s[field]?.startsWith('family:') || rec.s[field]?.endsWith('lower bound)')) continue;
+      if (rec.v[field] == null || statedQuality(f, field) || rec.s[field]?.startsWith('none:') || rec.s[field]?.startsWith('family:') || rec.s[field]?.endsWith('lower bound)')) continue;
       push(categoryPool, f.category, field, { dm: rec.v[field] / (100 * dmShare), ref: rec.s[field].split(/[: ]/)[0], cooked: false });
     }
   }

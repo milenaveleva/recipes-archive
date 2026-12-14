@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import tables from '../../scripts/food-tables.json';
+
+/** The citation a table asks for, when its licence names one ("… — cite: …"). */
+const citeOf = (licence: string) => licence.split(/ — cite: /)[1] ?? null;
+const termsOf = (licence: string) => licence.split(/ — cite: /)[0];
+---
+
+<BaseLayout title="Data sources">
+  <PageHeader
+    eyebrow="About"
+    title="Food composition data"
+    subtitle="Nutrition and score estimates are computed from these national food composition tables, under the terms below."
+  />
+  <section class="mx-auto max-w-6xl px-5 sm:px-8 pb-8">
+    <ul class="grid gap-y-5 sm:grid-cols-2 sm:gap-x-10">
+      {
+        tables.map((t) => (
+          <li class="font-ui text-xs text-ink-soft">
+            <a href={t.page} class="font-semibold text-ink underline">{t.name}</a>
+            <span class="block">{t.publisher}{t.version ? `, ${t.version}` : ''}</span>
+            <span class="block">
+              {t.licenceUrl ? <a href={t.licenceUrl} class="underline">{termsOf(t.licence)}</a> : termsOf(t.licence)}
+            </span>
+            {citeOf(t.licence) && <span class="block italic">{citeOf(t.licence)}</span>}
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</BaseLayout>

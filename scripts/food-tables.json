@@ -578,5 +578,51 @@
       }
     ],
     "fetchedAt": "2026-11-29"
+  },
+  {
+    "id": "frida",
+    "name": "Frida — The Danish Food Composition Database",
+    "publisher": "National Food Institute, Technical University of Denmark (DTU Food)",
+    "version": "6.1 (May 2026), DOI 10.11583/DTU.32312844",
+    "url": "https://ndownloader.figshare.com/files/65016537",
+    "page": "https://doi.org/10.11583/DTU.32312844",
+    "licence": "CC BY 4.0 — cite: The Danish Food Composition Database (http://fcdb.fooddata.dk), version 6.1, May 2026. The Food Institute, Technical University of Denmark",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenceNote": "Stated on the DTU Data record (licence CC BY 4.0) and in the workbook Readme: \"Datasets and documentation for the Danish Food Composition Database can be downloaded from DTU Data's repository at https://doi.org/10.11583/DTU.32312844. The dataset is published under the open source license CC-BY 4.0.\"",
+    "files": [
+      {
+        "path": "FCDB_6.1_Dataset.xlsx",
+        "url": "https://ndownloader.figshare.com/files/65016537",
+        "sha256": "aba52ade9dd75f085954ca5561f001efb58e4b37d412b135622fd34d77f45c09",
+        "bytes": 12591387
+      },
+      {
+        "path": "FCDB_6.1_Documentation_English.pdf",
+        "url": "https://ndownloader.figshare.com/files/65016552",
+        "sha256": "d68b99be9f9a1da89dac04e37b13ffc6ba9004ad2523f918d692397d4ee6b345",
+        "bytes": 2294455
+      }
+    ],
+    "fetchedAt": "2026-12-14"
+  },
+  {
+    "id": "tca",
+    "name": "TCA — Tabela da Composição de Alimentos (Base de Dados da Composição de Alimentos)",
+    "publisher": "Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P. (INSA), Portugal",
+    "version": "v 7.1 (2026, file updated 2026-03-03)",
+    "url": "https://portfir.insa.min-saude.pt/wp-content/uploads/2025/11/insa_tca.xlsx",
+    "page": "https://portfir.insa.min-saude.pt/pt/",
+    "licence": "Reuse with visible source attribution (INSA conditions of use, stated in the workbook) — cite: Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026",
+    "licenceUrl": null,
+    "licenceNote": "Sheet \"Informação adicional\" of the workbook: \"Ao descarregar o ficheiro está a concordar com as condições de utilização, de acordo com a legislação que rege os direitos de autor, devendo constar de forma visível, no sítio onde os dados da Tabela forem inseridos, a sua fonte (Ex. - Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026).\"",
+    "files": [
+      {
+        "path": "insa_tca.xlsx",
+        "url": "https://portfir.insa.min-saude.pt/wp-content/uploads/2025/11/insa_tca.xlsx",
+        "sha256": "155d233b6e16e21848d766bb9a13c1965b8c990b6cd8e69e3f39f4df75c066ca",
+        "bytes": 416691
+      }
+    ],
+    "fetchedAt": "2026-12-14"
   }
 ]

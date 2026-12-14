@@ -1,0 +1,358 @@
+{
+  "PT-INSA:4": {
+    "keep": false,
+    "reason": "brand-name mineral water"
+  },
+  "PT-INSA:29": {
+    "keep": false,
+    "reason": "flavoured milk"
+  },
+  "PT-INSA:40": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:47": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:49": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:54": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:55": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:59": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "PT-INSA:297": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "PT-INSA:298": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "PT-INSA:299": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "PT-INSA:300": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "PT-INSA:375": {
+    "keep": false,
+    "reason": "margarine-type vegetable fat blend"
+  },
+  "PT-INSA:383": {
+    "keep": false,
+    "reason": "margarine-type vegetable fat blend"
+  },
+  "PT-INSA:389": {
+    "keep": false,
+    "reason": "brand-name product"
+  },
+  "PT-INSA:424": {
+    "keep": true,
+    "reason": "plain pasta ('lasagne' matched dish)"
+  },
+  "PT-INSA:432": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "PT-INSA:434": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "PT-INSA:435": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "PT-INSA:436": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "PT-INSA:437": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "PT-INSA:438": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "PT-INSA:441": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "PT-INSA:442": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "PT-INSA:463": {
+    "keep": false,
+    "reason": "sweet biscuit"
+  },
+  "PT-INSA:471": {
+    "keep": true,
+    "reason": "cassava flour, sold toasted"
+  },
+  "PT-INSA:546": {
+    "keep": false,
+    "reason": "home-fried tofu (cooked)"
+  },
+  "PT-INSA:547": {
+    "keep": false,
+    "reason": "home-fried tofu (cooked)"
+  },
+  "PT-INSA:618": {
+    "keep": true,
+    "reason": "wrongly matched 'truffle': the fungus"
+  },
+  "PT-INSA:620": {
+    "keep": false,
+    "reason": "cooked: grilled"
+  },
+  "PT-INSA:800": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:815": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:823": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:826": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:837": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:841": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:850": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:853": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:856": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:859": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:862": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "PT-INSA:865": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "PT-INSA:870": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:875": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:882": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "PT-INSA:889": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "PT-INSA:896": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:899": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:928": {
+    "keep": false,
+    "reason": "composite sauce"
+  },
+  "PT-INSA:933": {
+    "keep": false,
+    "reason": "composite sauce"
+  },
+  "PT-INSA:956": {
+    "keep": true,
+    "reason": "plain pastry dough ('quiche' matched dish)"
+  },
+  "PT-INSA:966": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "PT-INSA:1164": {
+    "keep": false,
+    "reason": "composite sauce"
+  },
+  "PT-INSA:1211": {
+    "keep": false,
+    "reason": "composite sauce"
+  },
+  "PT-INSA:220003": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220004": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220005": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "PT-INSA:220006": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220007": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220009": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220010": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220011": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220012": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220013": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220015": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220017": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "PT-INSA:220018": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "PT-INSA:220019": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220020": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220021": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:220022": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:230004": {
+    "keep": false,
+    "reason": "flavoured milk"
+  },
+  "PT-INSA:240009": {
+    "keep": false,
+    "reason": "sweetened plant drink"
+  },
+  "PT-INSA:60302002": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "PT-INSA:1900000026": {
+    "keep": true,
+    "reason": "wrongly matched 'lamb': lamb's lettuce"
+  },
+  "PT-INSA:1900000060": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "PT-INSA:1900000084": {
+    "keep": false,
+    "reason": "industrial dairy ingredient"
+  },
+  "PT-INSA:1900000086": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "PT-INSA:1900000100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:1900000101": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:1920000019": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:2120000014": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:2120000015": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:2120000017": {
+    "keep": false,
+    "reason": "breadth: uncommon roe"
+  },
+  "PT-INSA:2120000018": {
+    "keep": true,
+    "reason": "wrongly matched 'goose': goose barnacles"
+  },
+  "PT-INSA:2120000019": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "PT-INSA:2122000003": {
+    "keep": false,
+    "reason": "dessert"
+  },
+  "PT-INSA:2122000011": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "PT-INSA:2122000014": {
+    "keep": false,
+    "reason": "margarine-type vegetable fat blend"
+  }
+}

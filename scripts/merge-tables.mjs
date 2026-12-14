@@ -39,7 +39,7 @@ const outDir = args.includes('--out') ? args[args.indexOf('--out') + 1] : null;
 if (!outDir) throw new Error('--out <dir> is required');
 
 /** Table order: the tie-break for the primary record and the order twins lend values in. */
-const ORDER = ['CUSTOM', 'US-FDC', 'UK-COFID', 'FR-CIQUAL', 'AU-AFCD', 'CA-CNF', 'DE-BLS', 'CH-SWISS', 'SE-SLV', 'NO-MVT', 'FI-FINELI', 'JP-MEXT', 'TW-FDA', 'BR-TACO'];
+const ORDER = ['CUSTOM', 'US-FDC', 'UK-COFID', 'FR-CIQUAL', 'AU-AFCD', 'CA-CNF', 'DE-BLS', 'CH-SWISS', 'SE-SLV', 'NO-MVT', 'FI-FINELI', 'DK-FRIDA', 'PT-INSA', 'JP-MEXT', 'TW-FDA', 'BR-TACO'];
 const rank = (s) => (ORDER.includes(s) ? ORDER.indexOf(s) : ORDER.length);
 
 // Words that carry no identity beyond nameKey's own filler: the default raw state, catalogue
@@ -86,7 +86,7 @@ const near = (a, b, abs, rel) => a == null || b == null || Math.abs(a - b) <= Ma
 const sameFood = (a, b) => near(a.water_g, b.water_g, 6, 0.12) && near(a.protein_g, b.protein_g, 1.5, 0.3) && near(a.fat_g, b.fat_g, 1.5, 0.3);
 
 const UNCERTAIN = {};
-for (const id of ['mext', 'taco', 'taiwan']) {
+for (const id of ['mext', 'taco', 'taiwan', 'tca']) {
   const f = `${HERE}lib/tables/names/${id}-uncertain.json`;
   if (existsSync(f)) for (const [code, why] of Object.entries(JSON.parse(readFileSync(f, 'utf8')))) UNCERTAIN[`${SOURCES[id].source}:${code}`] = why;
 }
@@ -114,12 +114,18 @@ for (const f of foods) {
   byKey.get(k).push(f);
 }
 const tag = (f) => `${f.source}:${f.code}`;
+// Tables that publish no per-value provenance but are known to copy values from other tables
+// (TCA): their records rank after a twin with stated provenance and are never taken as the
+// measured original that copies fold into.
+const UNSTATED = new Set(['PT-INSA']);
+const unstated = (f) => (UNSTATED.has(f.source) ? 1 : 0);
+const notMeasured = (f) => isBorrowed(f) || UNSTATED.has(f.source);
 const filled = (f) => Object.values(f.per100g ?? {}).filter((v) => v != null).length;
 const merged = [];
 const conflicts = [];
 for (const [k, group] of byKey) {
   const custom = (f) => (f.source === 'CUSTOM' ? 0 : 1);
-  const ranked = [...group].sort((a, b) => custom(a) - custom(b) || isBorrowed(a) - isBorrowed(b) || filled(b) - filled(a) || rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
+  const ranked = [...group].sort((a, b) => custom(a) - custom(b) || isBorrowed(a) - isBorrowed(b) || unstated(a) - unstated(b) || filled(b) - filled(a) || rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
   const pending = [...ranked];
   const clusters = [];
   while (pending.length) {
@@ -139,11 +145,16 @@ for (const [k, group] of byKey) {
     const [lead, ...twins] = c;
     const per100g = { ...lead.per100g };
     const sources = Object.fromEntries(Object.entries(per100g).filter(([, v]) => v != null).map(([f]) => [f, tag(lead)]));
+    // The provenance a table states for a value it did not measure itself (copied or estimated).
+    const quality = {};
+    const note = (t, f) => { const q = t.quality?.[f]; if (q === 'borrowed' || q === 'estimated') quality[f] = q; };
+    for (const f of Object.keys(sources)) note(lead, f);
     for (const t of [...twins].sort((a, b) => rank(a.source) - rank(b.source) || a.fdcId - b.fdcId)) {
       for (const f of NUTRIENT_FIELDS) {
         if (per100g[f] != null || t.per100g?.[f] == null) continue;
         per100g[f] = t.per100g[f];
         sources[f] = tag(t);
+        note(t, f);
       }
     }
     merged.push({
@@ -155,6 +166,7 @@ for (const [k, group] of byKey) {
       category: lead.category ?? c.find((t) => t.category)?.category ?? null,
       per100g,
       sources,
+      ...(Object.keys(quality).length ? { quality } : {}),
       aliases: twins.map((t) => t.fdcId),
       members: c.map(tag),
       portions: c.flatMap((t) => t.portions ?? []).slice(0, 12),
@@ -167,7 +179,7 @@ for (const [k, group] of byKey) {
 const signature = (n) => ['energyKcal', 'water_g', 'protein_g', 'fat_g', 'carbs_g'].map((k) => (n[k] == null ? '' : Math.round(n[k] * 10))).join('|');
 const leadOf = new Map(foods.map((f) => [tag(f), f]));
 const measured = new Map();
-for (const m of merged) if (!isBorrowed(leadOf.get(`${m.source}:${m.code}`)) && m.per100g.protein_g != null) measured.set(signature(m.per100g), m);
+for (const m of merged) if (!notMeasured(leadOf.get(`${m.source}:${m.code}`)) && m.per100g.protein_g != null) measured.set(signature(m.per100g), m);
 let copiesFolded = 0;
 for (let i = merged.length - 1; i >= 0; i--) {
   const m = merged[i];

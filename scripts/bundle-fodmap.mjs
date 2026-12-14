@@ -32,7 +32,9 @@ for (const f of merged) {
   home.set(f.fdcId, f.fdcId);
   for (const a of f.aliases ?? []) if (!home.has(a)) home.set(a, f.fdcId);
 }
-for (const [id, o] of Object.entries(orphans)) if (id !== '_doc') home.set(Number(id), o.to);
+// An orphan that has since gained a merged home keeps it; an orphan's target may itself be folded
+// into another merged food: follow it to that food.
+for (const [id, o] of Object.entries(orphans)) if (id !== '_doc' && !home.has(Number(id))) home.set(Number(id), home.get(o.to) ?? o.to);
 
 const bundled = JSON.parse(readFileSync(`${ROOT}src/data/usda-foods.json`, 'utf8'));
 const out = {};

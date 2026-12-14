@@ -1,0 +1,866 @@
+{
+  "DK-FRIDA:25": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:76": {
+    "keep": true,
+    "reason": "plain short-grain rice ('pudding rice' matched dessert)"
+  },
+  "DK-FRIDA:81": {
+    "keep": true,
+    "reason": "plain mineral water"
+  },
+  "DK-FRIDA:85": {
+    "keep": false,
+    "reason": "hydrogenated industrial fat"
+  },
+  "DK-FRIDA:94": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:108": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:109": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:114": {
+    "keep": false,
+    "reason": "deep-fried onions"
+  },
+  "DK-FRIDA:118": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:131": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:136": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:139": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:165": {
+    "keep": false,
+    "reason": "formed fish product"
+  },
+  "DK-FRIDA:166": {
+    "keep": false,
+    "reason": "sweetened bread crumbs"
+  },
+  "DK-FRIDA:183": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:184": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:188": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:203": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:209": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:214": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:229": {
+    "keep": false,
+    "reason": "bitter liqueur, a drink"
+  },
+  "DK-FRIDA:231": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:235": {
+    "keep": false,
+    "reason": "bitter liqueur, a drink"
+  },
+  "DK-FRIDA:240": {
+    "keep": false,
+    "reason": "bitter liqueur, a drink"
+  },
+  "DK-FRIDA:248": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:260": {
+    "keep": false,
+    "reason": "bitter liqueur, a drink"
+  },
+  "DK-FRIDA:270": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:277": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "DK-FRIDA:283": {
+    "keep": true,
+    "reason": "parboiled grain, sold raw"
+  },
+  "DK-FRIDA:291": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:324": {
+    "keep": false,
+    "reason": "formed fish product"
+  },
+  "DK-FRIDA:333": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:340": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:379": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:383": {
+    "keep": false,
+    "reason": "bitter liqueur, a drink"
+  },
+  "DK-FRIDA:395": {
+    "keep": false,
+    "reason": "breakfast cereal"
+  },
+  "DK-FRIDA:416": {
+    "keep": false,
+    "reason": "bitter liqueur, a drink"
+  },
+  "DK-FRIDA:432": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:436": {
+    "keep": false,
+    "reason": "frosted (sugar-coated) cereal"
+  },
+  "DK-FRIDA:439": {
+    "keep": false,
+    "reason": "composite sauce"
+  },
+  "DK-FRIDA:459": {
+    "keep": true,
+    "reason": "bottled sauce, a condiment"
+  },
+  "DK-FRIDA:462": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:467": {
+    "keep": false,
+    "reason": "concentrated berry juice (cordial base)"
+  },
+  "DK-FRIDA:472": {
+    "keep": false,
+    "reason": "concentrated berry juice (cordial base)"
+  },
+  "DK-FRIDA:473": {
+    "keep": false,
+    "reason": "concentrated berry juice (cordial base)"
+  },
+  "DK-FRIDA:474": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:481": {
+    "keep": false,
+    "reason": "concentrated berry juice (cordial base)"
+  },
+  "DK-FRIDA:497": {
+    "keep": false,
+    "reason": "canned in syrup"
+  },
+  "DK-FRIDA:500": {
+    "keep": false,
+    "reason": "concentrated berry juice (cordial base)"
+  },
+  "DK-FRIDA:513": {
+    "keep": false,
+    "reason": "concentrated berry juice (cordial base)"
+  },
+  "DK-FRIDA:525": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DK-FRIDA:526": {
+    "keep": false,
+    "reason": "industrial dairy ingredient"
+  },
+  "DK-FRIDA:529": {
+    "keep": false,
+    "reason": "drink syrup"
+  },
+  "DK-FRIDA:534": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "DK-FRIDA:546": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:549": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:561": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:564": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:570": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:575": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:584": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:601": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:611": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:615": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:634": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:637": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:639": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:646": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:658": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:665": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:667": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:676": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:694": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:701": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:722": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:726": {
+    "keep": false,
+    "reason": "canned in syrup"
+  },
+  "DK-FRIDA:736": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:737": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:745": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:751": {
+    "keep": false,
+    "reason": "fish in sauce (composite)"
+  },
+  "DK-FRIDA:760": {
+    "keep": false,
+    "reason": "cordial"
+  },
+  "DK-FRIDA:761": {
+    "keep": false,
+    "reason": "cordial"
+  },
+  "DK-FRIDA:762": {
+    "keep": false,
+    "reason": "cordial"
+  },
+  "DK-FRIDA:763": {
+    "keep": false,
+    "reason": "cordial"
+  },
+  "DK-FRIDA:766": {
+    "keep": true,
+    "reason": "plain bread roll ('hot dog' matched meat)"
+  },
+  "DK-FRIDA:768": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:772": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:783": {
+    "keep": true,
+    "reason": "crab meat ('meat' matched)"
+  },
+  "DK-FRIDA:784": {
+    "keep": true,
+    "reason": "crab meat ('meat' matched)"
+  },
+  "DK-FRIDA:786": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:790": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:791": {
+    "keep": false,
+    "reason": "cordial"
+  },
+  "DK-FRIDA:813": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:816": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:821": {
+    "keep": true,
+    "reason": "plain capelin roe ('imitation caviar' matched imitation)"
+  },
+  "DK-FRIDA:836": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:837": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:842": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:862": {
+    "keep": false,
+    "reason": "cordial"
+  },
+  "DK-FRIDA:863": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:874": {
+    "keep": false,
+    "reason": "breadth: fat-% or flavoured variant of a kept quark"
+  },
+  "DK-FRIDA:887": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:896": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DK-FRIDA:897": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:898": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:899": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:902": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:924": {
+    "keep": false,
+    "reason": "fish in sauce (composite)"
+  },
+  "DK-FRIDA:929": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:956": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:960": {
+    "keep": false,
+    "reason": "fish in sauce (composite)"
+  },
+  "DK-FRIDA:975": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DK-FRIDA:977": {
+    "keep": false,
+    "reason": "industrial dairy ingredient"
+  },
+  "DK-FRIDA:981": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DK-FRIDA:991": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:993": {
+    "keep": false,
+    "reason": "fish in sauce (composite)"
+  },
+  "DK-FRIDA:1002": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DK-FRIDA:1014": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1024": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DK-FRIDA:1031": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DK-FRIDA:1035": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DK-FRIDA:1047": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1054": {
+    "keep": false,
+    "reason": "fish in sauce (composite)"
+  },
+  "DK-FRIDA:1062": {
+    "keep": false,
+    "reason": "cake"
+  },
+  "DK-FRIDA:1063": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1078": {
+    "keep": false,
+    "reason": "fish in sauce (composite)"
+  },
+  "DK-FRIDA:1079": {
+    "keep": false,
+    "reason": "instant cocoa drink powder"
+  },
+  "DK-FRIDA:1098": {
+    "keep": true,
+    "reason": "plain golden syrup"
+  },
+  "DK-FRIDA:1107": {
+    "keep": false,
+    "reason": "flavoured milk"
+  },
+  "DK-FRIDA:1108": {
+    "keep": false,
+    "reason": "flavoured milk"
+  },
+  "DK-FRIDA:1110": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1132": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:1150": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DK-FRIDA:1152": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DK-FRIDA:1182": {
+    "keep": false,
+    "reason": "breadth: prepared fish product"
+  },
+  "DK-FRIDA:1187": {
+    "keep": false,
+    "reason": "salted or sugared egg yolk"
+  },
+  "DK-FRIDA:1188": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:1189": {
+    "keep": false,
+    "reason": "flavoured milk"
+  },
+  "DK-FRIDA:1202": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1203": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:1205": {
+    "keep": false,
+    "reason": "flavoured milk"
+  },
+  "DK-FRIDA:1206": {
+    "keep": false,
+    "reason": "instant cocoa drink powder"
+  },
+  "DK-FRIDA:1207": {
+    "keep": true,
+    "reason": "yeast extract, a condiment"
+  },
+  "DK-FRIDA:1210": {
+    "keep": false,
+    "reason": "salted or sugared egg yolk"
+  },
+  "DK-FRIDA:1211": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1215": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1218": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "DK-FRIDA:1225": {
+    "keep": true,
+    "reason": "plain short-grain rice ('pudding rice' matched dessert)"
+  },
+  "DK-FRIDA:1227": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1238": {
+    "keep": false,
+    "reason": "formed fish product"
+  },
+  "DK-FRIDA:1243": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1244": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1253": {
+    "keep": true,
+    "reason": "stock"
+  },
+  "DK-FRIDA:1259": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:1271": {
+    "keep": true,
+    "reason": "parboiled grain, sold raw"
+  },
+  "DK-FRIDA:1274": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1277": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1288": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:1299": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1304": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1305": {
+    "keep": false,
+    "reason": "sweetened yogurt with muesli"
+  },
+  "DK-FRIDA:1313": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1318": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "DK-FRIDA:1334": {
+    "keep": false,
+    "reason": "sweet bun"
+  },
+  "DK-FRIDA:1420": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1427": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1521": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1522": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1523": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1524": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1570": {
+    "keep": false,
+    "reason": "bread mix, not a plain flour"
+  },
+  "DK-FRIDA:1607": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1608": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1609": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1610": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "DK-FRIDA:1671": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1672": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1674": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1675": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1676": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1678": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1679": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1680": {
+    "keep": false,
+    "reason": "industrial dairy ingredient"
+  },
+  "DK-FRIDA:1682": {
+    "keep": false,
+    "reason": "sweetened buttermilk dessert"
+  },
+  "DK-FRIDA:1703": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "DK-FRIDA:1748": {
+    "keep": true,
+    "reason": "plain rice cakes"
+  },
+  "DK-FRIDA:1768": {
+    "keep": true,
+    "reason": "wrongly matched 'pizza': mozzarella"
+  },
+  "DK-FRIDA:1770": {
+    "keep": false,
+    "reason": "flavoured processed-cheese spread"
+  },
+  "DK-FRIDA:1771": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1772": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1774": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1778": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1779": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1780": {
+    "keep": false,
+    "reason": "breadth: fat-% or reduced variant of a kept cheese"
+  },
+  "DK-FRIDA:1783": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "DK-FRIDA:1785": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "DK-FRIDA:1786": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "DK-FRIDA:1787": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "DK-FRIDA:1788": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "DK-FRIDA:1789": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "DK-FRIDA:1790": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "DK-FRIDA:1792": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "DK-FRIDA:1793": {
+    "keep": false,
+    "reason": "meat analogue"
+  },
+  "DK-FRIDA:1826": {
+    "keep": true,
+    "reason": "plain frozen vegetable mix"
+  },
+  "DK-FRIDA:1839": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "DK-FRIDA:1842": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "DK-FRIDA:1843": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "DK-FRIDA:1844": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "DK-FRIDA:1846": {
+    "keep": false,
+    "reason": "processed potato product"
+  },
+  "DK-FRIDA:1879": {
+    "keep": false,
+    "reason": "sweetened juice"
+  },
+  "DK-FRIDA:1881": {
+    "keep": false,
+    "reason": "sweetened low-alcohol cider, a drink"
+  },
+  "DK-FRIDA:1882": {
+    "keep": false,
+    "reason": "sweetened low-alcohol cider, a drink"
+  },
+  "DK-FRIDA:1884": {
+    "keep": false,
+    "reason": "sweetened iced tea"
+  },
+  "DK-FRIDA:1885": {
+    "keep": false,
+    "reason": "sweetened iced tea"
+  },
+  "DK-FRIDA:1888": {
+    "keep": false,
+    "reason": "sweetened iced tea"
+  },
+  "DK-FRIDA:1947": {
+    "keep": false,
+    "reason": "composite mayonnaise salad"
+  }
+}

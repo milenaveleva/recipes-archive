@@ -63,6 +63,8 @@ export const SOURCES = {
   norway: { source: 'NO-MVT', band: 92_000_000 },
   taco: { source: 'BR-TACO', band: 93_000_000 },
   bls: { source: 'DE-BLS', band: 94_000_000 },
+  frida: { source: 'DK-FRIDA', band: 86_000_000 },
+  tca: { source: 'PT-INSA', band: 95_000_000 },
 };
 
 /** Every per100g field a reader may emit, with its unit in the name. */
