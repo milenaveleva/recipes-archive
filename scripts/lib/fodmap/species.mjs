@@ -11,13 +11,25 @@
  * before the general ones. `cat` limits a pattern to names in one USDA category (regex), when
  * the same word names different foods ("rice beans" are pulses). `factor` scales what a
  * species borrows from its family, for a processing step the family's raw foods have not had
- * (yeast-leavened bread keeps about half the flour's fructans, Laurent 2020).
+ * (yeast-leavened bread keeps about half the flour's fructans, Laurent 2020). `derived` marks a species that is
+ * itself a drink (soy milk): its drinks lend their values, which other drinks and sauces do not.
  */
 
 /** [id, family, pattern, options] */
 export const SPECIES = [
   // Seed spices, before the vegetables that share their names
-  ['spice-seed', 'spice', /\b(celery|fennel|coriander|cumin|caraway|dill|anise|aniseed|mustard|nigella|ajwain|fenugreek) ?seeds?\b|\bseeds?,? (celery|fennel|coriander|cumin|caraway|dill|anise|mustard|fenugreek)\b/],
+  // Fenugreek is a legume: its seed carries pulse GOS, not a seed spice's.
+  ['fenugreek', 'pulse', /\bfenugreek\b(?!,? (leaves|greens))/],
+  ['spice-seed', 'spice', /\b(celery|fennel|coriander|cumin|caraway|dill|anise|aniseed|mustard|nigella|ajwain),? ?seeds?\b|\bseeds?,? (celery|fennel|coriander|cumin|caraway|dill|anise|mustard)\b/],
+  // Gels and algae sold as noodles, before the wheat pasta and noodles they are named after
+  ['spirulina', 'microalgae', /\b(spirulina|chlorella)\b/],
+  ['agar', 'agar', /\bagar\b/],
+  ['kelp-noodle', 'agar', /\bkelp noodles?\b|\b(konjac|konnyaku|shirataki)\b/],
+  // Squash named after pasta, potato dumplings named as pasta
+  ['pumpkin', 'squash', /\bspaghetti squash\b|\bsquash\b.*\bspaghetti\b/],
+  ['gnocchi', 'root', /\bgnocchi\b/],
+  // Starch noodles (mung bean or sweet potato starch), before the pulses they are named after
+  ['rice-noodle', 'rice', /\b(glass|cellophane|bean thread|mung bean|starch) noodles?\b|\bnoodles?,? (glass|cellophane|bean thread)\b|\b(harusame|dangmyeon|fensi)\b/],
   // Pasta made without wheat, before the pulses and grains it is made from
   ['pasta-pulse', 'pulse', /\b(lentil|chickpea|pea|bean|edamame|soy) (pasta|spaghetti|penne|fusilli|noodles?|macaroni)\b/],
   ['pasta-gf', 'maize', /\b(gluten[- ]free|corn|maize|quinoa|brown rice|rice) (pasta|spaghetti|penne|fusilli|macaroni|lasagn\w*)\b|\bpasta,? (gluten[- ]free|corn|rice)\b/],
@@ -39,17 +51,20 @@ export const SPECIES = [
   ['salsify', 'inulin-root', /\b(salsify|scorzonera)\b/],
   ['burdock', 'inulin-root', /\b(burdock|gobo)\b/],
   ['yacon', 'inulin-root', /\byacon\b/],
-  ['dandelion', 'inulin-root', /\bdandelion\b/],
+  ['dandelion', 'inulin-root', /\bdandelion,? (root|coffee)\b/],
+  ['dandelion-leaf', 'leafy', /\bdandelion\b/],
   ['cardoon', 'inulin-root', /\bcardoons?\b/],
   // Pulses (galacto-oligosaccharides)
-  ['bean-sprout', 'sprout', /\b(bean ?sprouts?|mung bean sprouts?|soybean sprouts?|moyashi)\b/],
+  ['bean-sprout', 'sprout', /\b(bean ?sprouts?|mung bean sprouts?|soybean sprouts?|moyashi)\b|\bsprouted (mung|soy|lentils?|chickpeas?|beans?)\b|\b(mung|soy) ?beans?,?.*\bsprouted\b|\bsprouts?,? (mung|soy)/],
   ['green-bean', 'pod', /\b(green|string|snap|french|wax|runner|yardlong|haricots? verts?) beans?\b|\bbeans?,? (green|string|snap|french|wax|runner|yardlong)\b/],
   ['snow-pea', 'pod', /\b(snow ?peas?|sugar ?snap|mange ?tout|mangetout|pea pods?)\b/],
   ['edamame', 'pulse', /\b(edamame|green soybeans?|soybeans?,? green)\b/],
+  ['tofu-silken', 'soymilk', /\b(silken|silky|soft|kinugoshi) tofu\b|\btofu,? (silken|silky|soft)\b|\bdouhua\b/],
   ['tofu', 'soy-product', /\b(tofu|bean ?curd|aburaage|atsuage|yuba|douhua|okara)\b/],
   ['tempeh', 'soy-product', /\btempeh\b/],
-  ['soy-milk', 'soy-product', /\bso(y|ya) (milk|drink|beverage)\b/],
+  ['soy-milk', 'soymilk', /\bso(y|ya)[- ](milk|drink|beverage|yog\w*|cream|cuisine|dessert)\b|\bso(y|ya)-based\b/, { derived: true }],
   ['soybean', 'pulse', /\b(soy ?beans?|soya ?beans?|soya\b|kinako|natto)\b/],
+  ['chana-dal', 'pulse', /\b(chana dal|chickpeas?,? split|split chickpeas?|bengal gram,? dal)\b/],
   ['chickpea', 'pulse', /\b(chick ?peas?|garbanzos?|bengal gram|chana)\b/],
   ['lentil', 'pulse', /\b(lentils?|masoor|dahl?)\b/],
   ['mung-bean', 'pulse', /\b(mung|green gram|moong)\b/],
@@ -65,8 +80,8 @@ export const SPECIES = [
   ['pea-green', 'pod', /\bpeas?\b/, { cat: /Vegetables/ }],
   ['peanut', 'groundnut', /\b(peanuts?|groundnuts?|ground nut)\b/],
   // Nuts and seeds
-  ['cashew', 'nut', /\bcashews?\b/],
-  ['pistachio', 'nut', /\bpistachios?\b/],
+  ['cashew', 'nut-gos', /\bcashews?\b/],
+  ['pistachio', 'nut-gos', /\bpistachios?\b/],
   ['almond', 'nut', /\balmonds?\b/],
   ['hazelnut', 'nut', /\b(hazelnuts?|filberts?|barcelona nuts?)\b/],
   ['walnut', 'nut', /\bwalnuts?\b/],
@@ -74,7 +89,7 @@ export const SPECIES = [
   ['macadamia', 'nut', /\bmacadamias?\b/],
   ['brazil-nut', 'nut', /\bbrazil ?nuts?\b/],
   ['pine-nut', 'nut', /\bpine ?nuts?|pignoli|pinon\b/],
-  ['chestnut', 'nut', /\bchestnuts?\b(?!.*water)/],
+  ['chestnut', 'nut', /\bchestnuts?\b(?!.*(water|mushroom))/],
   ['coconut', 'coconut', /\bcoconut\b/],
   ['sesame', 'seed', /\b(sesame|gingelly|tahini|tahina)\b/],
   ['sunflower', 'seed', /\bsunflower\b/],
@@ -87,17 +102,18 @@ export const SPECIES = [
   ['buckwheat', 'pseudocereal', /\b(buckwheat|soba)\b/],
   ['quinoa', 'pseudocereal', /\bquinoa\b/],
   ['amaranth', 'pseudocereal', /\bamaranth\b/, { cat: /Cereal|Nut/ }],
-  ['rice-noodle', 'rice', /\brice (noodles?|sticks?|vermicelli|paper)|\bbee ?hoon|\bpho\b/],
+  ['rice-noodle', 'rice', /\brice (noodles?|sticks?|vermicelli|paper)|\bnoodles?,? rice\b|\bbee ?hoon|\bpho\b/],
   ['rice', 'rice', /\brice\b(?! ?beans?)/],
   ['oat', 'oat', /\boat(s|meal|bran)?\b|\boat\b/],
-  ['corn', 'maize', /\b(corn|maize|polenta|hominy|masa|cornmeal|cornflour|sweetcorn)\b/],
+  ['sweetcorn', 'sweetcorn', /\b(sweet ?corn|corn,? sweet|baby corn|corn,? baby|corn on the cob)\b/],
+  ['corn', 'maize', /\b(corn|maize|polenta|hominy|masa|cornmeal|cornflour)\b/],
   ['millet', 'millet', /\b(millet|bajra|ragi|samai|varagu|fonio)\b/],
   ['sorghum', 'millet', /\b(sorghum|jowar)\b/],
   ['teff', 'millet', /\bteff\b/],
   ['bread-sourdough', 'wheat', /\bsourdough\b/, { factor: 0.3 }],
   ['bread-rye', 'wheat', /\b(rye bread|pumpernickel|bread,? rye|rye,? bread|crispbread)\b/, { factor: 0.5 }],
   ['bread', 'wheat', /\b(bread|rolls?|bagels?|baguettes?|buns?|pita|naan|focaccia|ciabatta|brioche|croissants?|mantou|tortillas?|chapati|roti|crackers?|grissini|breadcrumbs?|croutons?|pastry|wonton)\b/, { factor: 0.5 }],
-  ['pasta', 'wheat', /\b(pasta|spaghetti|macaroni|penne|fusilli|lasagn\w*|noodles?|udon|somen|ramen|vermicelli|tagliatelle|linguine|orzo|gnocchi)\b/],
+  ['pasta', 'wheat', /\b(pasta|spaghetti|macaroni|penne|fusilli|lasagn\w*|noodles?|udon|somen|ramen|vermicelli|tagliatelle|linguine|orzo)\b/],
   ['rye', 'wheat', /\brye\b/],
   ['barley', 'wheat', /\b(barley|pearl barley)\b/],
   ['spelt', 'wheat', /\b(spelt|einkorn|emmer|farro|khorasan|kamut|dinkel)\b/],
@@ -123,24 +139,26 @@ export const SPECIES = [
   ['brussels-sprout', 'brassica', /\bbrussels? sprouts?\b/],
   ['savoy-cabbage', 'brassica', /\bsavoy\b/],
   ['cabbage', 'brassica', /\b(cabbages?|bok choy|pak choi|kale|collards?|kohlrabi|sauerkraut|kimchi|mustard greens?|mustard,? leaves|komatsuna)\b/],
-  ['mushroom', 'mushroom', /\b(mushrooms?|shiitake|shimeji|enoki|maitake|chanterelles?|porcini|ceps?|morels?|oyster|portobello|champignons?|eringi|truffles?|nameko)\b/, { cat: /Vegetables|Spices|Soups/ }],
+  ['agaricus', 'mushroom', /\b(button|white|brown|cremini|crimini|common|swiss brown|chestnut) mushrooms?\b|\bmushrooms?,? (white|brown|button|italian|cremini|crimini|portabell[ao]|portobell[ao]|common|champignon)\b|\b(portobell[ao]|portabell[ao]|champignons?|agaricus)\b/, { cat: /Vegetables|Spices|Soups/ }],
+  ['mushroom', 'mushroom', /\b(mushrooms?|shiitake|shimeji|enoki|maitake|chanterelles?|porcini|ceps?|morels?|oyster mushrooms?|mushrooms?,? oyster|eringi|truffles?|nameko|wood ?ears?|cloud ears?|kikurage)\b/, { cat: /Vegetables|Spices|Soups/ }],
   ['asparagus', 'other-veg', /\basparagus\b/],
   ['fennel', 'other-veg', /\bfennel\b/],
   ['okra', 'other-veg', /\bokra\b/],
   ['chicory-leaf', 'other-veg', /\b(radicchio|endive|chicory|witlof|whitlof)\b/],
   ['butternut', 'squash', /\bbutternut\b/],
   ['bitter-gourd', 'other-veg', /\b(bitter (gourd|melon)|karela)\b/],
-  ['pumpkin', 'squash', /\b(pumpkins?|squash|kabocha|zucchini|courgettes?|marrow|chayote|gourd)\b/],
+  ['zucchini', 'squash', /\b(zucchini|courgettes?|summer squash|squash,? summer|marrows?|chayote|pattypan)\b/],
+  ['pumpkin', 'squash', /\b(pumpkins?(?! pie spice)|squash|kabocha|hokkaido|red kuri|gourd)\b/],
   ['tomato', 'nightshade', /\btomato(es)?\b/],
-  ['pepper', 'nightshade', /(?<!(black|white|pink|long|sichuan|szechuan|sansho) )\b(peppers?|capsicum|paprika|chil(l)?i(es)?|jalape\w+|pimiento)\b(?!corn)/, { cat: /Vegetables|Spices/ }],
+  ['pepper', 'nightshade', /(?<!(black|white|pink|long|sichuan|szechuan|sansho) )\b(peppers?|capsicum|paprika|chil(l)?i(es)?|jalape\w+|pimiento)\b(?!corn|,? (black|white|pink|sichuan|szechuan|long)\b)/, { cat: /Vegetables|Spices/ }],
   ['eggplant', 'nightshade', /\b(eggplants?|aubergines?|brinjal)\b/],
   ['cucumber', 'other-veg', /\b(cucumbers?|gherkins?)\b/],
   ['lettuce', 'leafy', /\b(lettuce|rocket|arugula|lamb'?s lettuce|watercress|cress)\b/],
   ['spinach', 'leafy', /\b(spinach|chard|silverbeet)\b/],
-  ['spirulina', 'microalgae', /\b(spirulina|chlorella)\b/],
-  ['agar', 'agar', /\bagar\b/],
-  ['kelp-noodle', 'agar', /\bkelp noodles?\b/],
-  ['seaweed', 'seaweed', /\b(seaweed|kombu|kelp|wakame|nori|hijiki|agar|dulse|arame|mozuku|laver)\b/],
+  // Brown kelps store mannitol (Laminaria about a fifth of dry matter); red and green seaweeds do not.
+  ['kombu', 'brown-seaweed', /\b(kombu|kelp|laminaria|saccharina)\b/],
+  ['wakame', 'brown-seaweed', /\b(wakame|mekabu|hijiki|arame|mozuku|alaria)\b/],
+  ['seaweed', 'seaweed', /\b(seaweed|nori|dulse|laver|aonori)\b/],
   // Fruit
   ['apple', 'pome', /\bapples?\b(?!.*\b(custard|rose|wood|star|sugar|cashew)\b)(?<!(custard|rose|wood|star|sugar|cashew) apples?)/],
   ['pear', 'pome', /\bpears?\b(?!.*prickly)/],
@@ -152,6 +170,7 @@ export const SPECIES = [
   ['apricot', 'stone', /\bapricots?\b/],
   ['cherry', 'stone', /\bcherr(y|ies)\b(?!.*tomato)/],
   ['blackberry', 'berry-sorbitol', /\b(blackberr(y|ies)|boysenberr(y|ies)|dewberr(y|ies))\b/],
+  ['olive', 'olive', /\bolives?\b/],
   ['avocado', 'other-fruit', /\bavocados?\b/],
   ['lychee', 'other-fruit', /\b(lychees?|litchis?)\b/],
   ['watermelon', 'melon', /\bwatermelons?\b/],
@@ -165,7 +184,8 @@ export const SPECIES = [
   ['persimmon', 'other-fruit', /\b(persimmons?|kaki)\b/],
   ['pomegranate', 'other-fruit', /\bpomegranates?\b/],
   ['grapefruit', 'citrus', /\bgrapefruits?\b/],
-  ['citrus', 'citrus', /\b(oranges?|mandarins?|tangerines?|clementines?|lemons?|limes?|yuzu|pomelo|kumquats?)\b/],
+  ['citrus', 'citrus', /\b(oranges?|mandarins?|tangerines?|clementines?|lemons?|limes?|yuzu|pomelo|kumquats?)\b(?! ?(grass|balm|verbena|myrtle|thyme|leaves|leaf))/],
+  ['cranberry', 'berry', /\b(cranberr(y|ies)|lingonberr(y|ies))\b/],
   ['berry', 'berry', /\b(strawberr(y|ies)|raspberr(y|ies)|blueberr(y|ies)|cranberr(y|ies)|lingonberr(y|ies)|currants?|gooseberr(y|ies)|bilberr(y|ies)|cloudberr(y|ies)|elderberr(y|ies))\b/],
   ['guava', 'other-fruit', /\bguavas?\b/],
   ['tamarind', 'other-fruit', /\btamarinds?\b/],
@@ -177,19 +197,20 @@ export const SPECIES = [
 
 /** Families that borrow from another family when they have no measured value at all. */
 export const FAMILY_FALLBACK = {
-  sprout: 'pod', 'soy-product': 'pulse', groundnut: 'nut', coconut: 'nut', pseudocereal: 'millet', oat: 'millet',
+  sprout: 'pod', soymilk: 'soy-product', 'soy-product': 'pulse', groundnut: 'nut', 'nut-gos': 'nut', coconut: 'nut', sweetcorn: 'other-veg', pseudocereal: 'millet', oat: 'millet',
   rice: 'millet', maize: 'millet', gluten: 'wheat', 'mannitol-veg': 'other-veg', squash: 'other-veg', nightshade: 'other-veg',
   leafy: 'other-veg', brassica: 'other-veg', root: 'other-veg', pome: 'stone', 'berry-sorbitol': 'berry', melon: 'other-fruit',
   'dried-fruit': 'other-fruit', citrus: 'other-fruit',
 };
-// microalgae and agar borrow from nothing: their own measured zeros (Tuck 2018) or the category.
+// microalgae, agar, seaweeds and olives borrow from nothing: their own measured values or the category.
 
-const compiled = SPECIES.map(([id, family, re, opts = {}]) => ({ id, family, re, cat: opts.cat ?? null, factor: opts.factor ?? 1 }));
+const compiled = SPECIES.map(([id, family, re, opts = {}]) => ({ id, family, re, cat: opts.cat ?? null, factor: opts.factor ?? 1, derived: opts.derived ?? false }));
 
 /** The species a food name (and USDA category, when known) resolves to, or null. */
 export function speciesOf(name, category = null) {
-  // A "with …" clause names an addition, not the food ("black bean sauce, with garlic").
-  const s = String(name).toLowerCase().replace(/[,(]?\s*\bwith\b.*$/, '');
+  // A "with …" or "without …" clause names an addition or an absence, not the food
+  // ("black bean sauce, with garlic", "mixed nuts, without peanuts").
+  const s = String(name).toLowerCase().replace(/[,(]?\s*\bwith(out)?\b.*$/, '');
   for (const sp of compiled) {
     if (sp.cat && category && !sp.cat.test(category)) continue;
     if (sp.re.test(s)) return sp;

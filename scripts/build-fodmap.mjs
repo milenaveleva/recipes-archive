@@ -6,6 +6,9 @@
  *
  * Fill order per food and component, first hit wins:
  *   1. measured  — the food's own table value (the merged record names its "<SOURCE>:<code>").
+ *   1b. estimated — lactose of a plain dairy food without one: its total sugars, else its
+ *                  carbohydrate (milk sugar is lactose; aged cheeses that fermented it away
+ *                  publish 0).
  *   2. borrowed  — the median, per gram of dry matter, of every measured value of the food's
  *                  species (scripts/lib/fodmap/species.mjs): the table values of the merged foods
  *                  of that species and the literature values of scripts/lib/fodmap/sources/,
@@ -15,7 +18,8 @@
  *   3. borrowed  — the same median over the species' botanical family (then the family's
  *                  fallback family), times the species' processing factor.
  *   4. estimated — none by nature: lactose outside dairy foods, and every plant-only component
- *                  in animal foods, fats and oils, plain sugars and salt, water and spirits.
+ *                  in animal foods, fats and oils, plain sugars and salt, water and spirits, and
+ *                  purified isolates and starches (protein isolates, arrowroot, psyllium).
  *   5. estimated — the median per gram of dry matter over the food's USDA category: every food
  *                  of the category with a measured or species value (the onion family and the
  *                  inulin roots left out as outliers); 0 when the category has none.
@@ -78,7 +82,7 @@ if (bundledFile) {
   for (const id of Object.keys(orphans)) home.add(Number(id));
   for (const b of JSON.parse(readFileSync(bundledFile, 'utf8'))) {
     if (home.has(b.fdcId)) continue;
-    const per100g = Object.fromEntries(FIELDS_ALL.filter((k) => b.n?.[k] != null).map((k) => [k, b.n[k]]));
+    const per100g = Object.fromEntries([...FIELDS_ALL, 'sugar_g', 'carbs_g'].filter((k) => b.n?.[k] != null).map((k) => [k, b.n[k]]));
     targets.push({ fdcId: b.fdcId, source: b.source ?? 'US-FDC', code: String(b.fdcId), name: b.description, category: b.category ?? null, per100g, sources: {}, sp: speciesOf(b.description, b.category) });
   }
   log(`  ${targets.length - merged.length} bundled foods outside the merged list to fill`);
@@ -106,27 +110,35 @@ for (const file of readdirSync(SRC).filter((x) => x.endsWith('.json')).sort()) {
 log(`  ${lit.length} literature foods, ${lit.filter((l) => l.sp).length} resolved to a species`);
 
 // --- water per species and state class, to put literature values on a dry-matter basis
-const DRY_STATES = new Set(['dried', 'flour', 'as-sold', 'roasted']);
+const DRY_STATES = new Set(['dried', 'flour', 'roasted']);
 const COOKED_STATES = new Set(['cooked', 'cooked-drained', 'canned']);
 // Drinks, oils, pastes and sauces made from a species are not the species itself: they take its
 // values but lend none, and their water says nothing about the plain food's.
-const DERIVED = /\b(drink|beverage|milk|juice|nectar|oil|butter|paste|sauce|spread|syrup|jam|marmalade|jelly|soup|vinegar|wine|beer|liqueur|cider)\b/i;
-const plain = (f) => !DERIVED.test(f.name);
+const DERIVED = /\b(drink|beverage|milk|juice|nectar|oil|butter|paste|sauce|spread|syrup|molasses|jam|marmalade|jelly|soup|broth|stock|dashi|tea|vinegar|wine|beer|liqueur|cider|tsukudani)\b/i;
+const DRY_NAME = /\b(dry|dried|flour|powder|powdered|instant|meal|flakes|molasses|concentrate)\b/i;
+const DRINK = /\b(drink|beverage|milk|juice|broth|stock|tea)\b/i;
+const plain = (f) => !DERIVED.test(f.name) || f.sp?.derived === true;
+// Merged foods named cooked or canned count as cooked values, like the literature's cooked states.
+const COOKED_NAME = /\b(cooked|boiled|canned|drained|steamed|simmered|stewed|fried|roasted|rehydrated|desalted)\b/i;
 const SNACK = /\b(cakes?|crackers?|biscuits?|cookies?|chips|crisps|bars?|muesli|granola|cereal)\b/i;
 const waterBy = new Map();
 for (const f of merged) {
   if (!f.sp || f.per100g.water_g == null || !plain(f)) continue;
-  const cls = f.per100g.water_g < 30 ? 'dry' : /\b(cooked|boiled|canned|drained)\b/i.test(f.name) ? 'cooked' : 'fresh';
+  const cls = f.per100g.water_g < 30 ? 'dry' : COOKED_NAME.test(f.name) ? 'cooked' : 'fresh';
   const k = `${f.sp.id}|${cls}`;
   if (!waterBy.has(k)) waterBy.set(k, []);
   waterBy.get(k).push(f.per100g.water_g);
 }
 const DEFAULT_WATER = { dry: 10, fresh: 85, cooked: 70 };
+// Families whose plain "raw" food is sold dry: nuts, seeds, grains and dried pulses.
+const DRY_FAMILIES = new Set(['nut', 'nut-gos', 'seed', 'groundnut', 'coconut', 'pulse', 'wheat', 'rice', 'oat', 'maize', 'millet', 'pseudocereal', 'gluten', 'spice']);
 function litWater(l) {
   if (l.basis === 'dry') return 0;
   if (l.moisture != null) return l.moisture;
-  const cls = DRY_STATES.has(l.state) ? 'dry' : COOKED_STATES.has(l.state) ? 'cooked' : 'fresh';
-  // A nut, seed or grain named "raw" is sold dry: fall back to whichever class the species has.
+  // Bread and gnocchi are sold moist; every other "as sold" food in the sources is a dry grain product.
+  const cls = l.state === 'as-sold' ? (/^(bread|gnocchi)/.test(l.sp?.id ?? '') ? 'fresh' : 'dry')
+    : DRY_STATES.has(l.state) ? 'dry' : COOKED_STATES.has(l.state) ? 'cooked'
+    : DRY_FAMILIES.has(l.sp?.family) ? 'dry' : 'fresh';
   for (const c of [cls, 'dry', 'fresh', 'cooked']) {
     const ws = l.sp && waterBy.get(`${l.sp.id}|${c}`);
     if (ws?.length) return median(ws);
@@ -147,7 +159,7 @@ for (const f of merged) {
   for (const field of FIELDS) {
     const v = f.per100g[field];
     if (v == null || isPartial(f, field)) continue;
-    const e = { dm: v / (100 - w), ref: sourceOf(f, field), cooked: false };
+    const e = { dm: v / (100 - w), ref: sourceOf(f, field), cooked: COOKED_NAME.test(f.name) };
     if (f.sp) { push(pools.species, f.sp.id, field, e); push(pools.family, f.sp.family, field, e); }
   }
 }
@@ -172,19 +184,22 @@ function pooled(entries) {
 
 // --- none by nature
 const ANIMAL = /Finfish|Shellfish|Pork|Beef|Poultry|Lamb|Sausages|Egg/;
-const isDairy = (f) => /Dairy/.test(f.category ?? '') && !/\beggs?\b/i.test(f.name);
+const isDairy = (f) => /Dairy/.test(f.category ?? '') && !/substitute/i.test(f.category ?? '') && !/\beggs?\b/i.test(f.name);
 const isEgg = (f) => /\beggs?\b|\byolk|\balbumen/i.test(f.name) && /Dairy|Egg/.test(f.category ?? '');
 const MILKY = /\b(milk|cream|cheese|butter|yog(h)?urt|yogourt|whey|ghee|kefir|curd|quark|skyr|lactose)\b/i;
-const INERT = /^(salt|sea salt|table salt|water|mineral water|sugar|white sugar|granulated sugar|cane sugar|caster sugar|icing sugar|powdered sugar|gelatin|baking soda|sodium bicarbonate|cream of tartar|vodka|gin|whisky|whiskey|rum|brandy|shochu|spirits?)\b/i;
+const INERT = /^((common|table|sea|kosher|rock|iodi[sz]ed|himalayan|flaky) )?salt\b|^(water|mineral water|beverages, water|sugar|white sugar|granulated sugar|cane sugar|caster sugar|icing sugar|powdered sugar|gelatin|baking soda|sodium bicarbonate|cream of tartar|vodka|gin|whisky|whiskey|rum|brandy|shochu|spirits?)\b/i;
+// Purified compounds and starches: the extraction leaves no oligosaccharides or polyols.
+const PURIFIED = /\b(protein isolate|collagen|creatine|liquid smoke|arrowroot (flour|starch|powder)|psyllium)\b/i;
 function zeroReason(f, field) {
   const cat = f.category ?? '';
   if (field === 'lactose_g' && !isDairy(f) && !MILKY.test(f.name)) return 'non-dairy';
   if (field === 'lactose_g' && /Dairy substitutes/.test(cat)) return 'non-dairy';
   if (!PLANT_ONLY.includes(field)) {
     if (field !== 'lactose_g' && (ANIMAL.test(cat) || isEgg(f) || /Fats and Oils/.test(cat))) return 'animal or fat';
-    if (INERT.test(f.name)) return 'inert';
+    if (INERT.test(f.name) || /\b(collagen|creatine|liquid smoke)\b/i.test(f.name)) return 'inert';
     return null;
   }
+  if (PURIFIED.test(f.name)) return 'purified';
   if (ANIMAL.test(cat) || isEgg(f) || isDairy(f)) return 'animal';
   if (/Fats and Oils/.test(cat)) return 'fat';
   if (INERT.test(f.name)) return 'inert';
@@ -196,8 +211,8 @@ const GRAIN_FAMILIES = new Set(['wheat', 'rice', 'oat', 'maize', 'millet', 'pseu
 function classOf(f) {
   if (f.sp && (f.sp.id.startsWith('pasta') || f.sp.id === 'rice-noodle')) return 'pasta';
   if (f.sp && GRAIN_FAMILIES.has(f.sp.family)) return 'grain';
-  if (f.sp && ['pulse', 'soy-product', 'groundnut'].includes(f.sp.family)) return 'pulse';
-  if (f.sp && ['nut', 'seed', 'coconut'].includes(f.sp.family)) return 'nut';
+  if (f.sp && ['pulse', 'soy-product', 'soymilk', 'groundnut'].includes(f.sp.family)) return 'pulse';
+  if (f.sp && ['nut', 'nut-gos', 'seed', 'coconut'].includes(f.sp.family)) return 'nut';
   if (f.sp) return 'other';
   const cat = f.category ?? '';
   if (/Cereal|Baked|Breakfast/.test(cat)) return 'grain';
@@ -222,8 +237,11 @@ for (const f of merged) {
 }
 function dryShareOf(f) {
   let w = f.per100g.water_g;
+  // A drink made from a species is mostly water: its category's water first.
+  if (w == null && DRINK.test(f.name) && !DRY_NAME.test(f.name) && !f.sp?.derived && categoryWater.get(f.category)?.length) w = median(categoryWater.get(f.category));
   if (w == null && f.sp) {
-    const order = /\b(dry|dried|flour|powder|meal|flakes)\b/i.test(f.name) ? ['dry', 'fresh', 'cooked'] : ['fresh', 'dry', 'cooked'];
+    // A food named dry or concentrated takes only a dry species water, else its category's.
+    const order = DRY_NAME.test(f.name) ? ['dry'] : ['fresh', 'dry', 'cooked'];
     for (const c of order) {
       const ws = waterBy.get(`${f.sp.id}|${c}`);
       if (ws?.length) { w = median(ws); break; }
@@ -233,6 +251,9 @@ function dryShareOf(f) {
   return w != null && w < 100 ? (100 - w) / 100 : null;
 }
 
+// Sweetened or flavoured dairy: its sugars are not all lactose.
+const SWEETENED = /\b(sweeten\w*|sugar\w*|flavou?r\w*|fruit\w*|chocolate|cocoa|vanilla|honey|maple|ice cream|dessert|pudding|custard|eggnog|shakes?|smoothie|frozen yog\w*|condensed|caramel|dulce|jam|strawberr\w*|raspberr\w*|blueberr\w*|cherr\w*|peach\w*|banana|mango|apple|lemon|coffee|mocha|cereal|granola)\b/i;
+
 /** A partial table value (inulin only) is a floor: it wins when the borrowed total is lower. */
 function applyFloor(rec, field) {
   const fl = rec.floor?.[field];
@@ -241,7 +262,7 @@ function applyFloor(rec, field) {
 
 // --- fill
 const out = {};
-const tally = Object.fromEntries(FIELDS.map((f) => [f, { measured: 0, species: 0, family: 0, zero: 0, category: 0, floor: 0 }]));
+const tally = Object.fromEntries(FIELDS.map((f) => [f, { measured: 0, sugars: 0, species: 0, family: 0, zero: 0, category: 0, floor: 0 }]));
 for (const f of targets) {
   const dmShare = dryShareOf(f);
   const rec = { v: {}, q: {}, s: {}, c: classOf(f) };
@@ -252,6 +273,11 @@ for (const f of targets) {
       tally[field].measured++; continue;
     }
     if (own != null) (rec.floor ??= {})[field] = { v: own, s: sourceOf(f, field) };
+    // A plain dairy food's sugars (else its carbohydrate) are its lactose; aged cheeses have none left.
+    const sug = f.per100g.sugar_g ?? f.per100g.carbs_g ?? null;
+    if (field === 'lactose_g' && isDairy(f) && sug != null && !SWEETENED.test(f.name)) {
+      rec.v[field] = sug; rec.q[field] = 'estimated'; rec.s[field] = `sugars:${sourceOf(f, 'sugar_g')}`; tally[field].sugars++; continue;
+    }
     const zero = zeroReason(f, field);
     // A zero by nature outranks borrowing for components the food cannot hold.
     if (zero) { rec.v[field] = 0; rec.q[field] = 'estimated'; rec.s[field] = `none:${zero}`; tally[field].zero++; continue; }
@@ -295,4 +321,4 @@ for (const f of targets) {
 writeFileSync(`${outDir}/fodmap.json`, JSON.stringify(out));
 log(`→ ${Object.keys(out).length} foods (${merged.length} merged) with all ${FIELDS.length} components → ${outDir}/fodmap.json`);
 log(`  ${merged.filter((f) => f.sp).length} foods resolved to a species`);
-for (const [field, t] of Object.entries(tally)) log(`  ${field.padEnd(11)} measured ${t.measured}, species ${t.species}, family ${t.family}, none-by-nature ${t.zero}, category ${t.category}, lower bound kept ${t.floor}`);
+for (const [field, t] of Object.entries(tally)) log(`  ${field.padEnd(11)} measured ${t.measured}, dairy sugars ${t.sugars}, species ${t.species}, family ${t.family}, none-by-nature ${t.zero}, category ${t.category}, lower bound kept ${t.floor}`);

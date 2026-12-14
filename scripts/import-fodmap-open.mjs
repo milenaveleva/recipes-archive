@@ -44,7 +44,7 @@ const IFCT_NAMES = {
   C010: ['Betel leaves, large', 'raw'], C011: ['Betel leaves, small', 'raw'], C014: ['Collard greens', 'raw'],
   C017: ['Cauliflower leaves', 'raw'], C019: ['Moringa leaves', 'raw'], C020: ['Fenugreek leaves', 'raw'],
   C026: ['Mustard greens', 'raw'], C030: ['Pumpkin leaves', 'raw'], D002: ['Bamboo shoots', 'raw'], D042: ['Corn, baby', 'raw'],
-  D047: ['Broad beans, tender pods', 'raw'], D061: ['Peas, green', 'raw'], D065: ['Pumpkin, green', 'raw'],
+  D047: ['Green beans, broad flat (tender pods)', 'raw'], D061: ['Peas, green', 'raw'], D065: ['Pumpkin, green', 'raw'],
   D066: ['Pumpkin, orange', 'raw'], D067: ['Pigeon peas, green', 'raw'], E005: ['Apricots, dried', 'dried'],
   E067: ['Wood apple', 'raw'], F001: ['Beetroot', 'raw'], F002: ['Carrots', 'raw'], F003: ['Carrots, red', 'raw'],
   F011: ['Radishes, red', 'raw'], F015: ['Cassava', 'raw'], F018: ['Yam', 'raw'], G009: ['Coriander leaves', 'raw'],
