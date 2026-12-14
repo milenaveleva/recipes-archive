@@ -1,0 +1,386 @@
+{
+  "ref": {
+    "authors": "Natale A, Fiori F, Turati F, La Vecchia C, Parpinel M, Rossi M",
+    "year": 2025,
+    "title": "Quantification of Naturally Occurring Prebiotics in Selected Foods",
+    "journal": "Nutrients 17(4):683",
+    "doi": "10.3390/nu17040683",
+    "licence": "CC BY 4.0"
+  },
+  "method": "Alkaline hydrolysis + HPAEC-PAD (kestose, nystose, 1F-beta-fructofuranosylnystose, raffinose, stachyose); foods bought in Italian retail March-April 2024, homogenised as sold; LOQ 0.002-0.1 g/100 g by food (footnotes a-f); n not reported. Values g/100 g food as analysed (dried products as sold). Total fructans not measured: fos_g is the sum of the three FOS only.",
+  "foods": [
+    {
+      "name": "Blueberries",
+      "state": "raw",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.0106,
+      "raffinose_g": 0,
+      "stachyose_g": 0,
+      "note": "Group: fruit and nuts. FOS components (g/100 g): kestose <LOQ; nystose 0.0106; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g), raffinose <LOQ (0.01 g/100 g), stachyose <LOQ (0.01 g/100 g)."
+    },
+    {
+      "name": "Chestnuts, steamed",
+      "nameOriginal": "Chestnut, steamed",
+      "state": "cooked",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.0152,
+      "raffinose_g": 0.119,
+      "stachyose_g": 0.11,
+      "note": "Group: fruit and nuts. FOS components (g/100 g): kestose 0.0152; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.005 g/100 g)."
+    },
+    {
+      "name": "Raisins",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.0545,
+      "stachyose_g": 0,
+      "note": "Group: fruit and nuts. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.01 g/100 g), nystose <LOQ (0.05 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.05 g/100 g), stachyose <LOQ (0.01 g/100 g)."
+    },
+    {
+      "name": "Raspberries",
+      "state": "raw",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.0159,
+      "raffinose_g": 0,
+      "stachyose_g": 0,
+      "note": "Group: fruit and nuts. FOS components (g/100 g): kestose 0.0159; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.005 g/100 g), raffinose <LOQ (0.002 g/100 g), stachyose <LOQ (0.005 g/100 g)."
+    },
+    {
+      "name": "Walnuts, shelled, dried",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.087,
+      "stachyose_g": 0.047,
+      "note": "Group: fruit and nuts. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Beans, adzuki, red, dried",
+      "nameOriginal": "Adzuki beans, red, dried",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.124,
+      "stachyose_g": 2.7,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.02 g/100 g), nystose <LOQ (0.02 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.02 g/100 g)."
+    },
+    {
+      "name": "Beans, broad, shelled, dried",
+      "nameOriginal": "Broad beans, dried, shelled",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.171,
+      "stachyose_g": 0.588,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), nystose <LOQ (0.005 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Beans, broad, fresh",
+      "nameOriginal": "Broad beans, fresh",
+      "state": "raw",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0,
+      "stachyose_g": 0,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.01 g/100 g), nystose <LOQ (0.01 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.01 g/100 g), raffinose <LOQ (0.01 g/100 g), stachyose <LOQ (0.01 g/100 g)."
+    },
+    {
+      "name": "Chickpea, flour",
+      "nameOriginal": "Chickpeas flour",
+      "state": "flour",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.473,
+      "stachyose_g": 1.64,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.01 g/100 g), nystose <LOQ (0.01 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Lupin beans, fresh",
+      "state": "raw",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0,
+      "stachyose_g": 0,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g), raffinose <LOQ (0.002 g/100 g), stachyose <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Beans, mung, green, dried",
+      "nameOriginal": "Mung beans, green, dried",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.328,
+      "stachyose_g": 1.55,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Soybeans, toasted",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.0031,
+      "raffinose_g": 0.701,
+      "stachyose_g": 3.07,
+      "note": "Group: legume products. FOS components (g/100 g): kestose 0.0031; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: nystose <LOQ (0.01 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.01 g/100 g)."
+    },
+    {
+      "name": "Soybeans, dried",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.513,
+      "stachyose_g": 2.81,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.05 g/100 g), nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Soy, flour",
+      "nameOriginal": "Soy flour",
+      "state": "flour",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.677,
+      "stachyose_g": 3.22,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.02 g/100 g), nystose <LOQ (0.02 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Soy drink",
+      "nameOriginal": "Soy milk",
+      "state": "raw",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.0389,
+      "stachyose_g": 0.23,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g). 'Soy milk' is the paper's shorthand for soy beverage."
+    },
+    {
+      "name": "Soybean sprouts, fresh",
+      "nameOriginal": "Soy sprouts, fresh",
+      "state": "sprouted",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0,
+      "stachyose_g": 0,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g), raffinose <LOQ (0.005 g/100 g), stachyose <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Soy protein, textured (TVP), steak, dried",
+      "nameOriginal": "Soy TVP-based steak, dried",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 1.17,
+      "stachyose_g": 3.64,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.01 g/100 g), nystose <LOQ (0.01 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.01 g/100 g). Textured vegetable protein made from defatted soy flour."
+    },
+    {
+      "name": "Soy yoghurt alternative",
+      "nameOriginal": "Soy yogurt",
+      "state": "fermented",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.0263,
+      "stachyose_g": 0.112,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), nystose <LOQ (0.01 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g). Soy-based alternative to yoghurt."
+    },
+    {
+      "name": "Tempeh",
+      "state": "fermented",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0,
+      "stachyose_g": 0.0349,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.01 g/100 g), nystose <LOQ (0.01 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.01 g/100 g), raffinose <LOQ (0.01 g/100 g)."
+    },
+    {
+      "name": "Tofu",
+      "state": "raw",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.0263,
+      "stachyose_g": 0.114,
+      "note": "Group: legume products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.01 g/100 g), nystose <LOQ (0.01 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Amaranth, grain",
+      "nameOriginal": "Amaranth (grains)",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.0279,
+      "raffinose_g": 0.688,
+      "stachyose_g": 0.212,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose 0.0279; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g). Table 1 raffinose 0.6880 is used; the Results text attributes 0.0023 (buckwheat flour's table value) to amaranth."
+    },
+    {
+      "name": "Buckwheat, flour",
+      "nameOriginal": "Buckwheat flour",
+      "state": "flour",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.0032,
+      "raffinose_g": 0.0023,
+      "stachyose_g": 0,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose 0.0032; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g), stachyose <LOQ (0.002 g/100 g). The Results text names amaranth as the lowest-raffinose cereal (0.0023 g/100 g); Table 1 gives 0.0023 to buckwheat flour and 0.6880 to amaranth, and the table is followed here."
+    },
+    {
+      "name": "Bulgur",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.2937,
+      "raffinose_g": 0.319,
+      "stachyose_g": 0,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose 0.274; nystose 0.0197; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.02 g/100 g), stachyose <LOQ (0.02 g/100 g)."
+    },
+    {
+      "name": "Corn, flour, coarse-ground",
+      "nameOriginal": "Coarse-ground corn flour",
+      "state": "flour",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.006,
+      "stachyose_g": 0,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g), stachyose <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Millet, shelled, grain",
+      "nameOriginal": "Millet, shelled (grains)",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.004,
+      "raffinose_g": 0.0535,
+      "stachyose_g": 0.0107,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose 0.004; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Oat, flour",
+      "nameOriginal": "Oat flour",
+      "state": "flour",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.0038,
+      "raffinose_g": 0.101,
+      "stachyose_g": 0.164,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose 0.0038; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: nystose <LOQ (0.005 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Quinoa, grain",
+      "nameOriginal": "Quinoa (grains)",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.0569,
+      "stachyose_g": 0.0464,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.005 g/100 g), nystose <LOQ (0.01 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.01 g/100 g)."
+    },
+    {
+      "name": "Rice, basmati, grain",
+      "nameOriginal": "Rice, Basmati (grains)",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.009,
+      "stachyose_g": 0,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g), stachyose <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Rice, red, grain",
+      "nameOriginal": "Rice, red (grains)",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.0023,
+      "raffinose_g": 0.0486,
+      "stachyose_g": 0,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose 0.0023; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g), stachyose <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Rice, black (Venere), grain",
+      "nameOriginal": "Rice, Venere (grains)",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.0862,
+      "stachyose_g": 0,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g), stachyose <LOQ (0.002 g/100 g). 'Venere' is an Italian black rice."
+    },
+    {
+      "name": "Rye, flour, wholemeal",
+      "nameOriginal": "Rye flour, whole-meal",
+      "state": "flour",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.774,
+      "raffinose_g": 0.307,
+      "stachyose_g": 0,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose 0.501; nystose 0.165; 1F-beta-fructofuranosylnystose (GF4) 0.108; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: stachyose <LOQ (0.01 g/100 g). The Results text gives rye nystose as 0.5010 g/100 g, but that is the table's kestose value; Table 1 and the Discussion both give nystose 0.1650, used here."
+    },
+    {
+      "name": "Semolina",
+      "state": "flour",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.195,
+      "raffinose_g": 0.237,
+      "stachyose_g": 0,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose 0.195; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: nystose <LOQ (0.05 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.05 g/100 g), stachyose <LOQ (0.05 g/100 g)."
+    },
+    {
+      "name": "Spelt, grain",
+      "nameOriginal": "Spelt (grains)",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.3904,
+      "raffinose_g": 0.409,
+      "stachyose_g": 0,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose 0.371; nystose 0.0194; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.02 g/100 g), stachyose <LOQ (0.1 g/100 g)."
+    },
+    {
+      "name": "Teff, grain",
+      "nameOriginal": "Teff (grains)",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0,
+      "raffinose_g": 0.141,
+      "stachyose_g": 0,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose <LOQ; nystose <LOQ; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: kestose <LOQ (0.002 g/100 g), nystose <LOQ (0.002 g/100 g), 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.002 g/100 g), stachyose <LOQ (0.002 g/100 g)."
+    },
+    {
+      "name": "Wheat bran",
+      "state": "dried",
+      "table": "Table 1",
+      "basis": "fresh",
+      "fos_g": 0.7534,
+      "raffinose_g": 1.21,
+      "stachyose_g": 0.0213,
+      "note": "Group: cereal products. FOS components (g/100 g): kestose 0.73; nystose 0.0234; 1F-beta-fructofuranosylnystose (GF4) <LOQ; fos_g is their sum with <LOQ as 0. Below limit of quantification, entered as 0: 1F-beta-fructofuranosylnystose (GF4) <LOQ (0.02 g/100 g)."
+    }
+  ]
+}

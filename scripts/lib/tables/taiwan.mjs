@@ -18,6 +18,9 @@
  *   - carbs_g: 總碳水化合物 = 100 − water − protein − fat − ash (floored at 0), so it includes
  *     dietary fibre as USDA's by-difference value does; fiber_g: 膳食纖維 total dietary fibre.
  *   - sugar_g: 糖質總量, the sum of glucose, fructose, galactose, sucrose, maltose and lactose.
+ *   - fructose_g 果糖, glucose_g 葡萄糖, lactose_g 乳糖: the analysed single sugars (糖質分析), g
+ *     per 100 g as reported (lactose is not stated to be a monohydrate). The table publishes no
+ *     polyols, fructans or raffinose-family oligosaccharides.
  *   - satFat_g / monoFat_g / polyFat_g: 脂肪酸S/M/P總量 (mg of fatty acids per 100 g food) / 1000;
  *     transFat_g: 反式脂肪 mg / 1000; epa_g 廿碳五烯酸(20:5), dha_g 廿二碳六烯酸(22:6),
  *     fa4_0_g … fa12_0_g from the single acids, all mg / 1000.
@@ -83,6 +86,7 @@ const ANALYTES = {
   膽固醇: ['cholesterol_mg', 1], 總碳水化合物: ['carbs_g', 1], 膳食纖維: ['fiber_g', 1], 糖質總量: ['sugar_g', 1],
   鈉: ['sodium_mg', 1], 鉀: ['potassium_mg', 1], 鈣: ['calcium_mg', 1], 鎂: ['magnesium_mg', 1], 鐵: ['iron_mg', 1],
   維生素C: ['vitC_mg', 1], 'α-生育酚': ['vitE_mg', 1],
+  果糖: ['fructose_g', 1], 葡萄糖: ['glucose_g', 1], 乳糖: ['lactose_g', 1],
 };
 
 const CATEGORY = {

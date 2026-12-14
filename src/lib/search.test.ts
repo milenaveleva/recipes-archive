@@ -13,6 +13,7 @@ function doc(slug: string, over: Partial<SearchDoc> = {}): SearchDoc {
     course: null,
     difficulty: null,
     giBand: null,
+    fodmapBand: null,
     glBand: null,
     nutriGrade: null,
     inflammationBand: null,

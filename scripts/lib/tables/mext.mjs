@@ -29,6 +29,12 @@
  *   - sugar_g: sum of glucose, fructose, galactose, sucrose, maltose, lactose and trehalose by
  *     weight from the carbohydrate table (unknown when none is reported; estimated when a non-zero
  *     component is); polyol_g: 糖アルコール.
+ *   - FODMAP components from the carbohydrate table, g by weight: fructose_g 果糖 (FRUS),
+ *     glucose_g ぶどう糖 (GLUS), lactose_g 乳糖 (LACS, as reported; the table does not call it a
+ *     monohydrate), sorbitol_g ソルビトール (SORTL), mannitol_g マンニトール (MANTL). The table has
+ *     no oligosaccharide columns; where its 備考 (remarks) column states one ("ラフィノース： 4.7 g"),
+ *     gos_g is the sum of the raffinose, stachyose and verbascose it names and fructan_g the sum of
+ *     the kestose, nystose, inulin and fructo-oligosaccharide it names.
  *   - vitA_ug: レチノール活性当量 (VITA_RAE) = retinol + β-carotene equivalents / 12, where
  *     β-carotene equivalents = β-carotene + α-carotene / 2 + β-cryptoxanthin / 2, i.e. USDA RAE.
  *   - vitE_mg: α-トコフェロール only.
@@ -129,12 +135,17 @@ function cell(x) {
   return Number.isFinite(v) ? { v, est } : null;
 }
 
-/** Sheet 表全体 of a workbook → { col: tagname → column index, rows: food number → row }. */
+/**
+ * Sheet 表全体 of a workbook → { col: tagname → column index, rows: food number → row }; the
+ * remarks column, which has no tagname, is col['備考'].
+ */
 function readSheet(file) {
   const rows = XLSX.utils.sheet_to_json(XLSX.readFile(file).Sheets['表全体'], { header: 1, blankrows: false, defval: null });
   const tags = rows.find((r) => r && r[3] === '成分識別子');
   const col = {};
   tags.forEach((t, i) => { if (t && i > 3 && !(String(t).trim() in col)) col[String(t).trim()] = i; });
+  const remarks = rows.find((r) => r?.includes('備考'))?.indexOf('備考');
+  if (remarks != null) col['備考'] = remarks;
   const byNo = new Map(rows.filter((r) => r && /^[0-9]{5}$/.test(String(r[1]))).map((r) => [String(r[1]), r]));
   return { col, rows: byNo };
 }
@@ -160,6 +171,12 @@ const FAT_MG = {
   fa4_0_g: 'F4D0', fa6_0_g: 'F6D0', fa8_0_g: 'F8D0', fa10_0_g: 'F10D0', fa12_0_g: 'F12D0',
 };
 const SUGARS = ['GLUS', 'FRUS', 'GALS', 'SUCS', 'MALS', 'LACS', 'TRES'];
+const FODMAP = { fructose_g: 'FRUS', glucose_g: 'GLUS', lactose_g: 'LACS', sorbitol_g: 'SORTL', mannitol_g: 'MANTL' };
+/** Oligosaccharides the carbohydrate table's remarks state as "name： x g": field → name pattern. */
+const REMARK_OLIGOS = {
+  gos_g: /(?:ラフィノース|スタキオース|ベルバスコース)：\s*([0-9.]+)\s*g/g,
+  fructan_g: /(?:ケストース|ニストース|イヌリン|フラクトオリゴ糖)：\s*([0-9.]+)\s*g/g,
+};
 
 export async function readTable({ root }) {
   const files = readdirSync(root);
@@ -191,6 +208,12 @@ export async function readTable({ root }) {
     if (c) {
       const parts = SUGARS.map((tag) => cell(c[carb.col[tag]])).filter(Boolean);
       if (parts.length) put('sugar_g', { v: parts.reduce((s, p) => s + p.v, 0), est: parts.some((p) => p.est && p.v > 0) });
+      for (const [field, tag] of Object.entries(FODMAP)) put(field, cell(c[carb.col[tag]]));
+      const remark = String(c[carb.col['備考']] ?? '');
+      for (const [field, re] of Object.entries(REMARK_OLIGOS)) {
+        const amounts = [...remark.matchAll(re)].map((m) => Number(m[1]));
+        if (amounts.length) put(field, { v: amounts.reduce((s, v) => s + v, 0), est: false });
+      }
     }
     const nameNative = String(r[3] ?? '').replace(/\s+/g, ' ').trim();
     const curated = CURATED_EN[no] ?? NAMES[no];

@@ -1,0 +1,1747 @@
+{
+ "ref": {
+  "authors": "Neyrinck AM, Nazare JA, Rodriguez J, Jottard R, Dib S, Sothier M, Berger M, Laville M, Cani PD, Delzenne NM",
+  "year": 2020,
+  "title": "Development of a repertoire and a food frequency questionnaire for estimating dietary fiber intake considering prebiotics: input from the FiberTAG project",
+  "journal": "Nutrients 12(9):2824",
+  "doi": "10.3390/nu12092824",
+  "licence": "CC BY 4.0"
+ },
+ "method": "Literature compilation (medians); inulin-type fructans from Van Loo 1995, Moshfegh 1999, Praznik 2014, Kalala 2017, Biesiekierski 2011, Muir 2007; FOS from Van Loo, Moshfegh, Biesiekierski, Muir 2009, Campbell 1997; GOS from Biesiekierski 2011, Muir 2009. nd and tr read as 0.",
+ "foods": [
+  {
+   "name": "Biscuit, chocolate chip",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Biscuits",
+   "fructan_g": 1.82,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Biscuit, cream filled, chocolate coating",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Biscuits",
+   "fructan_g": 0.96,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Biscuit, savoury, plain",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Biscuits",
+   "fructan_g": 0.77,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Biscuit, shortbread",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Biscuits",
+   "fructan_g": 1.25,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Biscuit, sweet, plain",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Biscuits",
+   "fructan_g": 1,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Pretzels",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Biscuits",
+   "fructan_g": 1.4,
+   "fos_g": 0.48,
+   "gos_g": 0
+  },
+  {
+   "name": "Pumpernickel",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Breads",
+   "fructan_g": 1.42,
+   "fos_g": 0,
+   "gos_g": 0.27
+  },
+  {
+   "name": "Rye, bread",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Breads",
+   "fructan_g": 1.05,
+   "fos_g": 0
+  },
+  {
+   "name": "Rye, bread, seedless",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Breads",
+   "fructan_g": 1.005,
+   "fos_g": 0,
+   "gos_g": 0.24,
+   "rangeFructan": "[0,96 - 1,05]"
+  },
+  {
+   "name": "Rye, wholemeal, bread",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Breads",
+   "fos_g": 0.7
+  },
+  {
+   "name": "Spelt, bread (100% spelt flour)",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Breads",
+   "fructan_g": 0.2,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Wheat, multigrain, bread",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Breads",
+   "fructan_g": 0.56,
+   "fos_g": 0,
+   "gos_g": 0.38
+  },
+  {
+   "name": "Wheat, white firm bread",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Breads",
+   "fructan_g": 0.68,
+   "fos_g": 0.11,
+   "gos_g": 0.2
+  },
+  {
+   "name": "Wholewheat, firm bread",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Breads",
+   "fructan_g": 0.69,
+   "fos_g": 0,
+   "gos_g": 0.59
+  },
+  {
+   "name": "Barley, pearl",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals",
+   "fructan_g": 2.7
+  },
+  {
+   "name": "Barley, wholegrain",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals",
+   "note": "Without husk",
+   "fos_g": 0.485,
+   "rangeFos": "[nd - 0,8]"
+  },
+  {
+   "name": "Corn, whole grain",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Quinoa",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals",
+   "fructan_g": 0.14,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Rye, whole grain",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals",
+   "fructan_g": 4.8,
+   "fos_g": 0.38,
+   "rangeFos": "[nd - 0,38]"
+  },
+  {
+   "name": "semolina",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals",
+   "fructan_g": 0.73,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Wheat",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals",
+   "fructan_g": 2.2,
+   "fos_g": 0.13,
+   "rangeFos": "[nd - 0,13]"
+  },
+  {
+   "name": "Wheat, germs",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals",
+   "fos_g": 0.42
+  },
+  {
+   "name": "Cereal, corn flakes",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals breakfast",
+   "fructan_g": 1.07,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Cereal, Muesli",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals breakfast",
+   "fructan_g": 1.26,
+   "fos_g": 0,
+   "gos_g": 0.34
+  },
+  {
+   "name": "Muesli bar, with dried fruits",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals breakfast",
+   "fructan_g": 2.53,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Oatmeal",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Cereals breakfast",
+   "fructan_g": 0.36,
+   "fos_g": 0.03,
+   "gos_g": 0.34,
+   "rangeFructan": "[0,32 - 0,4]",
+   "rangeFos": "[nd - 0,03]"
+  },
+  {
+   "name": "Wheat bran",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Flours",
+   "fos_g": 1.4249999999999998,
+   "rangeFos": "[0,35 - 2,5]"
+  },
+  {
+   "name": "Wheat, flour, Type 550 (T55)",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Flours",
+   "fos_g": 2.4
+  },
+  {
+   "name": "Pasta, gnocchi",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Pasta",
+   "fructan_g": 0.6,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Pasta, wheat",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Pasta",
+   "fructan_g": 0.34,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Noodles, rice stick",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Rice",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Rice cakes, plain",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Rice",
+   "fructan_g": 0.78,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Rice, polished",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Rice",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Rice, unpolished",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Rice",
+   "note": "Cooked",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Rice, unpolished",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Cereals products / Rice",
+   "fos_g": 0
+  },
+  {
+   "name": "Chocolat (dark 85%)",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Chocolate products / Chocolate",
+   "fructan_g": 9.4
+  },
+  {
+   "name": "Apple",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "note": "With peel",
+   "fructan_g": 0,
+   "fos_g": 0.01,
+   "gos_g": 0,
+   "rangeFos": "[nd - 0,01]"
+  },
+  {
+   "name": "Apple",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "note": "Without peel",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Avocado",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Banana",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0.7,
+   "fos_g": 0.32,
+   "gos_g": 0,
+   "rangeFructan": "[0,3 - 1,4]",
+   "rangeFos": "[nd - 0,5]"
+  },
+  {
+   "name": "Blackberry",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0.02,
+   "gos_g": 0,
+   "rangeFos": "[tr - 0,02]"
+  },
+  {
+   "name": "Blueberry (Huckleberry,Bilberry)",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0.44,
+   "gos_g": 0,
+   "rangeFos": "[nd - 0,44]"
+  },
+  {
+   "name": "Gooseberry (Red currant)",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fos_g": 0.01
+  },
+  {
+   "name": "Grape",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0.015,
+   "gos_g": 0,
+   "rangeFos": "[nd - 0,02]"
+  },
+  {
+   "name": "Grapefruit",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0.23,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Kiwi",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Lychee",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Mandarin",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0
+  },
+  {
+   "name": "Mango",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Melon",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0.1725,
+   "fos_g": 0,
+   "gos_g": 0,
+   "rangeFructan": "[0,16 - 0,185]"
+  },
+  {
+   "name": "Melon, honeydew",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0.21,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Nectarine",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0.21,
+   "fos_g": 0.59,
+   "gos_g": 0
+  },
+  {
+   "name": "Orange",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0.03,
+   "gos_g": 0,
+   "rangeFos": "[nd - 0,03]"
+  },
+  {
+   "name": "Peach",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "note": "With peel",
+   "fructan_g": 0.4,
+   "fos_g": 0.04,
+   "gos_g": 0,
+   "rangeFructan": "[tr - 0,4]",
+   "rangeFos": "[tr - 0,04]"
+  },
+  {
+   "name": "Peach",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "note": "Without peel",
+   "gos_g": 0
+  },
+  {
+   "name": "Pear",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "note": "Without peel",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Pear",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "note": "With peel",
+   "fructan_g": 0,
+   "fos_g": 0.01,
+   "gos_g": 0,
+   "rangeFos": "[nd - 0,01]"
+  },
+  {
+   "name": "Persimmon, kakiplum",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0.33
+  },
+  {
+   "name": "Pineapple",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0.1,
+   "gos_g": 0
+  },
+  {
+   "name": "Plantain",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fos_g": 0.04
+  },
+  {
+   "name": "Plum",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0.02
+  },
+  {
+   "name": "Prickly pear",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Rambutan",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0.36,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Raspberry",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0.15999999999999998,
+   "gos_g": 0,
+   "rangeFos": "[0,02 - 0,3]"
+  },
+  {
+   "name": "Rhubarb",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fos_g": 0
+  },
+  {
+   "name": "Strawberry",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0
+  },
+  {
+   "name": "Tomato",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0,
+   "fos_g": 0.045,
+   "gos_g": 0
+  },
+  {
+   "name": "Watermelon",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Fruits / Fruits",
+   "fructan_g": 0.32,
+   "fos_g": 0.11000000000000001,
+   "gos_g": 0,
+   "rangeFos": "[0,02 - 0,2]"
+  },
+  {
+   "name": "Chickpea",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / legumes",
+   "note": "Cooked",
+   "fos_g": 0,
+   "gos_g": 1.25
+  },
+  {
+   "name": "Black radish",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Raw",
+   "fructan_g": 0
+  },
+  {
+   "name": "Black radish",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Steamed",
+   "fructan_g": 0
+  },
+  {
+   "name": "Jerusalem artichoke",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Raw",
+   "fructan_g": 13.649999999999999,
+   "fos_g": 7.35,
+   "gos_g": 0,
+   "rangeFructan": "[9,7 - 20]",
+   "rangeFos": "[tr - 13,5]"
+  },
+  {
+   "name": "Jerusalem artichoke",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Steamed",
+   "fructan_g": 11.7
+  },
+  {
+   "name": "Bean kidney",
+   "state": "dried",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "note": "Cooked and freeze-dried",
+   "fos_g": 0.01
+  },
+  {
+   "name": "Bean kidney",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "note": "Boiled",
+   "fructan_g": 0.54,
+   "fos_g": 0.51,
+   "gos_g": 1.44
+  },
+  {
+   "name": "Haricot bean",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "note": "Boiled",
+   "fructan_g": 0.26,
+   "fos_g": 0,
+   "gos_g": 1.09
+  },
+  {
+   "name": "Lentils, green",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "note": "Boiled",
+   "fructan_g": 0.22,
+   "fos_g": 0,
+   "gos_g": 0.46
+  },
+  {
+   "name": "Lentils, red",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "note": "Boiled",
+   "fructan_g": 0.14,
+   "fos_g": 0.17,
+   "gos_g": 0.46
+  },
+  {
+   "name": "Lima bean",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "note": "Cooked",
+   "fructan_g": 0.29,
+   "fos_g": 0.05,
+   "gos_g": 1.34
+  },
+  {
+   "name": "Peas split",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "note": "Cooked",
+   "fructan_g": 0.73,
+   "fos_g": 0,
+   "gos_g": 1.88
+  },
+  {
+   "name": "Peas split",
+   "state": "dried",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "note": "Dry",
+   "fos_g": 0.11
+  },
+  {
+   "name": "Peas, green",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "note": "Cooked",
+   "fos_g": 0.01
+  },
+  {
+   "name": "Pigeon pea",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "fructan_g": 0
+  },
+  {
+   "name": "Soya beans",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "fos_g": 0
+  },
+  {
+   "name": "Soya beans",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Legumes",
+   "note": "Boiled",
+   "fructan_g": 0.3,
+   "fos_g": 0,
+   "gos_g": 0.79
+  },
+  {
+   "name": "Beetroot",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "fructan_g": 0.4,
+   "fos_g": 0.33,
+   "gos_g": 0.14,
+   "rangeFos": "[nd - 0,33]"
+  },
+  {
+   "name": "Carrot",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Raw",
+   "fructan_g": 0.3,
+   "fos_g": 0.025,
+   "gos_g": 0,
+   "rangeFructan": "[nd - 0,3]",
+   "rangeFos": "[nd - 0,025]"
+  },
+  {
+   "name": "Carrot",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Steamed",
+   "fructan_g": 0.2
+  },
+  {
+   "name": "Celeriac",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Raw",
+   "fructan_g": 0
+  },
+  {
+   "name": "Celeriac",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Steamed",
+   "fructan_g": 0
+  },
+  {
+   "name": "Chicory root",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "fructan_g": 16.2,
+   "fos_g": 6.5,
+   "rangeFos": "[0,39 - 22,9]"
+  },
+  {
+   "name": "Chicory root",
+   "state": "roasted",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Roasted",
+   "fos_g": 0.42
+  },
+  {
+   "name": "Ginger root",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Parsnip",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "fructan_g": 0.3,
+   "rangeFructan": "[nd - 0,3]"
+  },
+  {
+   "name": "Parsnip",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Steamed",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Potato",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "raw",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Potato, chips",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Cooked",
+   "fructan_g": 0.22,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Radish",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Raw",
+   "fructan_g": 0,
+   "fos_g": 0.01
+  },
+  {
+   "name": "Radish",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Steamed",
+   "fructan_g": 0
+  },
+  {
+   "name": "Salsify",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Raw",
+   "fructan_g": 15.6
+  },
+  {
+   "name": "Salsify",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Steamed",
+   "fructan_g": 16.7
+  },
+  {
+   "name": "Swede, rutabaga",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Raw",
+   "fructan_g": 0.1,
+   "rangeFructan": "[nd - 0,1]"
+  },
+  {
+   "name": "Swede, rutabaga",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Steamed",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Sweet potato (Kamote)",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "fructan_g": 0,
+   "fos_g": 0.02,
+   "gos_g": 0,
+   "rangeFos": "[nd - 0,02]"
+  },
+  {
+   "name": "Taro (coco-yam)",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "fos_g": 0
+  },
+  {
+   "name": "Tuberous parsley",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Raw",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Tuberous parsley",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Steamed",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Turnip",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Raw",
+   "fructan_g": 0.1,
+   "fos_g": 0,
+   "gos_g": 0,
+   "rangeFructan": "[nd - 0,1]"
+  },
+  {
+   "name": "Turnip",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "note": "Steamed",
+   "fructan_g": 0
+  },
+  {
+   "name": "Yam",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Tubers and roots",
+   "fos_g": 0.02
+  },
+  {
+   "name": "Agave, leaves",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 7.3,
+   "fos_g": 4.9
+  },
+  {
+   "name": "Agave, trunks",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 14.3,
+   "fos_g": 9.9
+  },
+  {
+   "name": "Artichoke",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 6.8,
+   "fos_g": 0.4,
+   "gos_g": 0,
+   "rangeFructan": "[1,2 - 13,1]",
+   "rangeFos": "[tr - 1,3]"
+  },
+  {
+   "name": "Artichoke",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 14.6
+  },
+  {
+   "name": "Artichoke, hearts",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 11.7,
+   "fos_g": 1.2
+  },
+  {
+   "name": "Asparagus",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 2,
+   "fos_g": 1,
+   "gos_g": 0,
+   "rangeFructan": "[nd - 3]",
+   "rangeFos": "[nd - 2,5]"
+  },
+  {
+   "name": "Asparagus",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0,
+   "fos_g": 1.7
+  },
+  {
+   "name": "Aubergine (Eggplant)",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0
+  },
+  {
+   "name": "Beans, green",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Beans, green",
+   "state": "cooked-drained",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Cooked",
+   "fructan_g": 0.26,
+   "fos_g": 0,
+   "gos_g": 1.09
+  },
+  {
+   "name": "Broccoli",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0,
+   "fos_g": 0.79,
+   "gos_g": 0.13
+  },
+  {
+   "name": "Broccoli",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0
+  },
+  {
+   "name": "Brussels sprouts",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0.185,
+   "fos_g": 0.55,
+   "gos_g": 0,
+   "rangeFructan": "[0,1 - 0,27]"
+  },
+  {
+   "name": "Brussels sprouts",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Butternut",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Butternut",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Cabbage, savoy",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0.39,
+   "gos_g": 0
+  },
+  {
+   "name": "Cabbage, white",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Capsicum, green",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Capsicum, red",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Cardoon",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0.3
+  },
+  {
+   "name": "Cardoon",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0.3
+  },
+  {
+   "name": "Cauliflower",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0.1,
+   "fos_g": 0,
+   "gos_g": 0,
+   "rangeFructan": "[nd - 0,1]"
+  },
+  {
+   "name": "Cauliflower",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Celery",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0,
+   "fos_g": 0
+  },
+  {
+   "name": "Celery",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0
+  },
+  {
+   "name": "Chili, green",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0
+  },
+  {
+   "name": "Chili, red",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0.43,
+   "gos_g": 0
+  },
+  {
+   "name": "Chives",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 6.5,
+   "fos_g": 0.11,
+   "gos_g": 0,
+   "rangeFructan": "[nd - 6,5]",
+   "rangeFos": "[nd - 0,11]"
+  },
+  {
+   "name": "Cucumber",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "With peel",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Dandelion, leaves",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fos_g": 10.8
+  },
+  {
+   "name": "Fennel",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0,
+   "fos_g": 0.31,
+   "gos_g": 0.1
+  },
+  {
+   "name": "Fennel",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0
+  },
+  {
+   "name": "Fennel, leaves",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0.17,
+   "gos_g": 0
+  },
+  {
+   "name": "Garlic",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 16.7,
+   "fos_g": 0.655,
+   "gos_g": 0,
+   "rangeFructan": "[9,8 - 19,1]",
+   "rangeFos": "[0,2 - 5]"
+  },
+  {
+   "name": "Leek",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 3,
+   "fos_g": 3,
+   "rangeFructan": "[0,3 - 7,1]",
+   "rangeFos": "[0,09 - 5,2]"
+  },
+  {
+   "name": "Leek",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0.3
+  },
+  {
+   "name": "Lettuce",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0.035,
+   "gos_g": 0,
+   "rangeFos": "[tr - 0,05]"
+  },
+  {
+   "name": "Lettuce, iceberg",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0
+  },
+  {
+   "name": "Lettuce, raddiccio",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0.67,
+   "gos_g": 0.11
+  },
+  {
+   "name": "Lettuce, Red Coral",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Lettuce, rocket",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0
+  },
+  {
+   "name": "Mushroom",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0.33,
+   "gos_g": 0
+  },
+  {
+   "name": "Okra",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0.27,
+   "gos_g": 0
+  },
+  {
+   "name": "Onion",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 4.5,
+   "fos_g": 2,
+   "gos_g": 0.19,
+   "rangeFructan": "[1,1 - 7,5]",
+   "rangeFos": "[0,31 - 4,6]"
+  },
+  {
+   "name": "Onion",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 4.3,
+   "fos_g": 3
+  },
+  {
+   "name": "Pak Choï (Bok Choy)",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Pepper",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0.2
+  },
+  {
+   "name": "Pepper",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Pumpkin",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0.04,
+   "rangeFructan": "[nd - 0,04]"
+  },
+  {
+   "name": "Pumpkin",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0.085,
+   "rangeFructan": "[0,07 - 0,1]"
+  },
+  {
+   "name": "Pumpkin",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Pumpkin",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0.1,
+   "rangeFructan": "[nd - 0,1]"
+  },
+  {
+   "name": "Shallot",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 8.9,
+   "fos_g": 0.85
+  },
+  {
+   "name": "Snow pea",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0,
+   "fos_g": 0.35000000000000003,
+   "gos_g": 0,
+   "rangeFos": "[0,06 - 0,64]"
+  },
+  {
+   "name": "Spaghetti squash",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Spaghetti squash",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Spinach",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "fructan_g": 0.14,
+   "fos_g": 0,
+   "gos_g": 0
+  },
+  {
+   "name": "Squash",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0.1,
+   "fos_g": 0,
+   "gos_g": 0,
+   "rangeFructan": "[nd - 0,1]"
+  },
+  {
+   "name": "Squash",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Swiss chard",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0
+  },
+  {
+   "name": "Swiss chard",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0
+  },
+  {
+   "name": "Whitlof (Chicory leaves, Endive)",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0.1,
+   "fos_g": 0.085,
+   "gos_g": 0.08,
+   "rangeFructan": "[tr - 0,1]",
+   "rangeFos": "[nd - 0,17]"
+  },
+  {
+   "name": "Zucchini",
+   "state": "raw",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Raw",
+   "fructan_g": 0.29,
+   "fos_g": 0,
+   "gos_g": 0,
+   "rangeFructan": "[nd - 0,29]"
+  },
+  {
+   "name": "Zucchini",
+   "state": "cooked",
+   "basis": "fresh",
+   "table": "Table S2",
+   "category": "Vegetables / Vegetables",
+   "note": "Steamed",
+   "fructan_g": 0.1
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+#!/usr/bin/env node
+/**
+ * Give every merged food (scripts/merge-tables.mjs output) all seven FODMAP components per 100 g:
+ * fructan_g, gos_g, fructose_g, glucose_g (for the excess-fructose term), lactose_g, sorbitol_g
+ * and mannitol_g, each with its provenance.
+ *
+ * Fill order per food and component, first hit wins:
+ *   1. measured  — the food's own table value (the merged record names its "<SOURCE>:<code>").
+ *   2. borrowed  — the median, per gram of dry matter, of every measured value of the food's
+ *                  species (scripts/lib/fodmap/species.mjs): the table values of the merged foods
+ *                  of that species and the literature values of scripts/lib/fodmap/sources/,
+ *                  scaled to this food's dry matter, so dried, fresh and flour forms share one
+ *                  measurement. Literature values on cooked or canned food count only for
+ *                  species with no uncooked value (cooking water leaches GOS and fructans).
+ *   3. borrowed  — the same median over the species' botanical family (then the family's
+ *                  fallback family), times the species' processing factor.
+ *   4. estimated — none by nature: lactose outside dairy foods, and every plant-only component
+ *                  in animal foods, fats and oils, plain sugars and salt, water and spirits.
+ *   5. estimated — the median per gram of dry matter over the food's USDA category: every food
+ *                  of the category with a measured or species value (the onion family and the
+ *                  inulin roots left out as outliers); 0 when the category has none.
+ *
+ *   node scripts/build-fodmap.mjs --merged <dir>/merged.json --out <dir> [--bundled src/data/usda-foods.json]
+ *
+ * With --bundled, the bundled foods that have no merged food are filled too (as targets only).
+ * A food without a water value takes its species' or category's median water for the
+ * dry-matter scaling.
+ *     → <dir>/fodmap.json: { "<fdcId>": { v: {field: g/100 g}, q: {field: quality}, s: {field: source}, c: class } }
+ *
+ * `c` is the food's class for the oligosaccharide cut-off and the drained-water retention of
+ * src/core/fodmap.ts: pasta, grain, pulse, nut or other.
+ *
+ * Progress and the coverage summary go to stderr.
+ */
+import { readdirSync, readFileSync, writeFileSync, writeSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { speciesOf, FAMILY_FALLBACK, SPECIES } from './lib/fodmap/species.mjs';
+
+const HERE = fileURLToPath(new URL('.', import.meta.url));
+const log = (s) => writeSync(2, `${s}\n`);
+const args = process.argv.slice(2);
+const opt = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : null);
+const mergedFile = opt('--merged');
+const outDir = opt('--out');
+if (!mergedFile || !outDir) throw new Error('--merged <file> and --out <dir> are required');
+
+export const FIELDS = ['fructan_g', 'gos_g', 'fructose_g', 'glucose_g', 'lactose_g', 'sorbitol_g', 'mannitol_g'];
+const PLANT_ONLY = ['fructan_g', 'gos_g', 'sorbitol_g', 'mannitol_g'];
+const FIELDS_ALL = [...FIELDS, 'water_g'];
+const factorOf = new Map(SPECIES.map(([id, , , o = {}]) => [id, o.factor ?? 1]));
+
+const median = (xs) => {
+  const a = [...xs].sort((x, y) => x - y);
+  const m = a.length >> 1;
+  return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2;
+};
+const r4 = (x) => Math.round(x * 1e4) / 1e4;
+
+log('reading merged foods …');
+const merged = JSON.parse(readFileSync(mergedFile, 'utf8'));
+for (const f of merged) f.sp = speciesOf(f.name, f.category);
+
+// Bundled foods the merged list does not hold (src/data/usda-foods.json records with no merged
+// home: cooked forms, branded and custom records) are filled the same way, as targets only: they
+// take values from the pools but lend none.
+const bundledFile = opt('--bundled');
+const targets = [...merged];
+if (bundledFile) {
+  const home = new Set(merged.flatMap((f) => [f.fdcId, ...(f.aliases ?? [])]));
+  const orphans = JSON.parse(readFileSync(`${HERE}lib/tables/repoint-orphans.json`, 'utf8'));
+  for (const id of Object.keys(orphans)) home.add(Number(id));
+  for (const b of JSON.parse(readFileSync(bundledFile, 'utf8'))) {
+    if (home.has(b.fdcId)) continue;
+    const per100g = Object.fromEntries(FIELDS_ALL.filter((k) => b.n?.[k] != null).map((k) => [k, b.n[k]]));
+    targets.push({ fdcId: b.fdcId, source: b.source ?? 'US-FDC', code: String(b.fdcId), name: b.description, category: b.category ?? null, per100g, sources: {}, sp: speciesOf(b.description, b.category) });
+  }
+  log(`  ${targets.length - merged.length} bundled foods outside the merged list to fill`);
+}
+
+// --- literature sources → normalised components
+const SRC = `${HERE}lib/fodmap/sources/`;
+const lit = [];
+for (const file of readdirSync(SRC).filter((x) => x.endsWith('.json')).sort()) {
+  const src = JSON.parse(readFileSync(SRC + file, 'utf8'));
+  const id = file.replace(/\.json$/, '');
+  for (const food of src.foods) {
+    const v = {};
+    const fructan = food.fructan_g ?? (food.fos_g != null || food.inulin_g != null ? (food.fos_g ?? 0) + (food.inulin_g ?? 0) : null);
+    if (fructan != null) v.fructan_g = fructan;
+    const parts = ['raffinose_g', 'stachyose_g', 'verbascose_g', 'ajugose_g'].filter((k) => food[k] != null);
+    const gos = food.gos_g ?? (parts.length ? parts.reduce((s, k) => s + food[k], 0) : null);
+    if (gos != null) v.gos_g = gos;
+    for (const k of ['fructose_g', 'glucose_g', 'lactose_g', 'sorbitol_g', 'mannitol_g']) if (food[k] != null) v[k] = food[k];
+    if (!Object.keys(v).length) continue;
+    lit.push({ ref: id, name: food.name, state: food.state ?? 'raw', basis: food.basis ?? 'fresh', moisture: food.moisture_g ?? null, v, sp: speciesOf(food.name, null) });
+  }
+}
+log(`  ${lit.length} literature foods, ${lit.filter((l) => l.sp).length} resolved to a species`);
+
+// --- water per species and state class, to put literature values on a dry-matter basis
+const DRY_STATES = new Set(['dried', 'flour', 'as-sold', 'roasted']);
+const COOKED_STATES = new Set(['cooked', 'cooked-drained', 'canned']);
+// Drinks, oils, pastes and sauces made from a species are not the species itself: they take its
+// values but lend none, and their water says nothing about the plain food's.
+const DERIVED = /\b(drink|beverage|milk|juice|nectar|oil|butter|paste|sauce|spread|syrup|jam|marmalade|jelly|soup|vinegar|wine|beer|liqueur|cider)\b/i;
+const plain = (f) => !DERIVED.test(f.name);
+const waterBy = new Map();
+for (const f of merged) {
+  if (!f.sp || f.per100g.water_g == null || !plain(f)) continue;
+  const cls = f.per100g.water_g < 30 ? 'dry' : /\b(cooked|boiled|canned|drained)\b/i.test(f.name) ? 'cooked' : 'fresh';
+  const k = `${f.sp.id}|${cls}`;
+  if (!waterBy.has(k)) waterBy.set(k, []);
+  waterBy.get(k).push(f.per100g.water_g);
+}
+const DEFAULT_WATER = { dry: 10, fresh: 85, cooked: 70 };
+function litWater(l) {
+  if (l.basis === 'dry') return 0;
+  if (l.moisture != null) return l.moisture;
+  const cls = DRY_STATES.has(l.state) ? 'dry' : COOKED_STATES.has(l.state) ? 'cooked' : 'fresh';
+  // A nut, seed or grain named "raw" is sold dry: fall back to whichever class the species has.
+  for (const c of [cls, 'dry', 'fresh', 'cooked']) {
+    const ws = l.sp && waterBy.get(`${l.sp.id}|${c}`);
+    if (ws?.length) return median(ws);
+  }
+  return DEFAULT_WATER[cls];
+}
+
+// --- pools of measured values per gram of dry matter: species, family, category
+const pools = { species: new Map(), family: new Map() };
+const push = (map, key, field, entry) => {
+  if (!key) return;
+  const m = map.get(key) ?? map.set(key, {}).get(key);
+  (m[field] ??= []).push(entry);
+};
+for (const f of merged) {
+  const w = f.per100g.water_g;
+  if (w == null || w >= 99.5 || !plain(f)) continue;
+  for (const field of FIELDS) {
+    const v = f.per100g[field];
+    if (v == null) continue;
+    const e = { dm: v / (100 - w), ref: f.sources?.[field] ?? `${f.source}:${f.code}`, cooked: false };
+    if (f.sp) { push(pools.species, f.sp.id, field, e); push(pools.family, f.sp.family, field, e); }
+  }
+}
+for (const l of lit) {
+  const w = litWater(l);
+  const cooked = COOKED_STATES.has(l.state);
+  for (const [field, v] of Object.entries(l.v)) {
+    const e = { dm: v / (100 - w), ref: l.ref, cooked };
+    if (l.sp) { push(pools.species, l.sp.id, field, e); push(pools.family, l.sp.family, field, e); }
+  }
+}
+/** Median per g dry matter of a pool, preferring uncooked values; null when empty. */
+function pooled(entries) {
+  if (!entries?.length) return null;
+  const raw = entries.filter((e) => !e.cooked);
+  const use = raw.length ? raw : entries;
+  const refs = [...new Set(use.map((e) => e.ref.split(':')[0]))].sort();
+  return { dm: median(use.map((e) => e.dm)), n: use.length, refs };
+}
+
+// --- none by nature
+const ANIMAL = /Finfish|Shellfish|Pork|Beef|Poultry|Lamb|Sausages|Egg/;
+const isDairy = (f) => /Dairy/.test(f.category ?? '') && !/\beggs?\b/i.test(f.name);
+const isEgg = (f) => /\beggs?\b|\byolk|\balbumen/i.test(f.name) && /Dairy|Egg/.test(f.category ?? '');
+const MILKY = /\b(milk|cream|cheese|butter|yog(h)?urt|yogourt|whey|ghee|kefir|curd|quark|skyr|lactose)\b/i;
+const INERT = /^(salt|sea salt|table salt|water|mineral water|sugar|white sugar|granulated sugar|cane sugar|caster sugar|icing sugar|powdered sugar|gelatin|baking soda|sodium bicarbonate|cream of tartar|vodka|gin|whisky|whiskey|rum|brandy|shochu|spirits?)\b/i;
+function zeroReason(f, field) {
+  const cat = f.category ?? '';
+  if (field === 'lactose_g' && !isDairy(f) && !MILKY.test(f.name)) return 'non-dairy';
+  if (field === 'lactose_g' && /Dairy substitutes/.test(cat)) return 'non-dairy';
+  if (!PLANT_ONLY.includes(field)) {
+    if (field !== 'lactose_g' && (ANIMAL.test(cat) || isEgg(f) || /Fats and Oils/.test(cat))) return 'animal or fat';
+    if (INERT.test(f.name)) return 'inert';
+    return null;
+  }
+  if (ANIMAL.test(cat) || isEgg(f) || isDairy(f)) return 'animal';
+  if (/Fats and Oils/.test(cat)) return 'fat';
+  if (INERT.test(f.name)) return 'inert';
+  return null;
+}
+
+const GRAIN_FAMILIES = new Set(['wheat', 'rice', 'oat', 'maize', 'millet', 'pseudocereal', 'gluten']);
+/** pasta | grain | pulse | nut | other (src/core/fodmap.ts FodmapFoodClass). */
+function classOf(f) {
+  if (f.sp && (f.sp.id.startsWith('pasta') || f.sp.id === 'rice-noodle')) return 'pasta';
+  if (f.sp && GRAIN_FAMILIES.has(f.sp.family)) return 'grain';
+  if (f.sp && ['pulse', 'soy-product', 'groundnut'].includes(f.sp.family)) return 'pulse';
+  if (f.sp && ['nut', 'seed', 'coconut'].includes(f.sp.family)) return 'nut';
+  if (f.sp) return 'other';
+  const cat = f.category ?? '';
+  if (/Cereal|Baked|Breakfast/.test(cat)) return 'grain';
+  if (/Legumes/.test(cat)) return 'pulse';
+  if (/Nut and Seed/.test(cat)) return 'nut';
+  return 'other';
+}
+
+// --- category defaults: the median per gram of dry matter over every food of the category with a
+// measured or species value (first pass below), leaving out the onion family and the inulin roots,
+// whose fructans are exceptional and would lift every unknown herb or vegetable.
+const OUTLIER_FAMILIES = new Set(['allium', 'inulin-root']);
+const categoryPool = new Map();
+
+// Water for a food that publishes none: its species' median (the dry class for a food named
+// dry, dried, flour or powder), else its category's median, so it still scales by dry matter.
+const categoryWater = new Map();
+for (const f of merged) {
+  if (f.per100g.water_g == null || !plain(f)) continue;
+  if (!categoryWater.has(f.category)) categoryWater.set(f.category, []);
+  categoryWater.get(f.category).push(f.per100g.water_g);
+}
+function dryShareOf(f) {
+  let w = f.per100g.water_g;
+  if (w == null && f.sp) {
+    const order = /\b(dry|dried|flour|powder|meal|flakes)\b/i.test(f.name) ? ['dry', 'fresh', 'cooked'] : ['fresh', 'dry', 'cooked'];
+    for (const c of order) {
+      const ws = waterBy.get(`${f.sp.id}|${c}`);
+      if (ws?.length) { w = median(ws); break; }
+    }
+  }
+  if (w == null && categoryWater.get(f.category)?.length) w = median(categoryWater.get(f.category));
+  return w != null && w < 100 ? (100 - w) / 100 : null;
+}
+
+// --- fill
+const out = {};
+const tally = Object.fromEntries(FIELDS.map((f) => [f, { measured: 0, species: 0, family: 0, zero: 0, category: 0 }]));
+for (const f of targets) {
+  const dmShare = dryShareOf(f);
+  const rec = { v: {}, q: {}, s: {}, c: classOf(f) };
+  for (const field of FIELDS) {
+    const own = f.per100g[field];
+    if (own != null) {
+      rec.v[field] = own; rec.q[field] = 'measured'; rec.s[field] = f.sources?.[field] ?? `${f.source}:${f.code}`;
+      tally[field].measured++; continue;
+    }
+    const zero = zeroReason(f, field);
+    // A zero by nature outranks borrowing for components the food cannot hold.
+    if (zero) { rec.v[field] = 0; rec.q[field] = 'estimated'; rec.s[field] = `none:${zero}`; tally[field].zero++; continue; }
+    let hit = null;
+    if (f.sp && dmShare != null) {
+      const p = pooled(pools.species.get(f.sp.id)?.[field]);
+      if (p) hit = { v: p.dm * 100 * dmShare, s: `species:${f.sp.id} (n ${p.n}; ${p.refs.join(', ')})`, t: 'species' };
+      let fam = f.sp.family;
+      while (!hit && fam) {
+        const q = pooled(pools.family.get(fam)?.[field]);
+        if (q) hit = { v: q.dm * 100 * dmShare * (factorOf.get(f.sp.id) ?? 1), s: `family:${fam} (n ${q.n}; ${q.refs.join(', ')})`, t: 'family' };
+        fam = FAMILY_FALLBACK[fam];
+      }
+    }
+    if (hit) { rec.v[field] = r4(hit.v); rec.q[field] = 'borrowed'; rec.s[field] = hit.s; tally[field][hit.t]++; continue; }
+    rec.v[field] = null; // category default, second pass
+  }
+  out[f.fdcId] = rec;
+  if (dmShare && !(f.sp && OUTLIER_FAMILIES.has(f.sp.family))) {
+    for (const field of FIELDS) {
+      if (rec.v[field] == null || rec.s[field]?.startsWith('none:') || rec.s[field]?.startsWith('family:')) continue;
+      push(categoryPool, f.category, field, { dm: rec.v[field] / (100 * dmShare), ref: rec.s[field].split(/[: ]/)[0], cooked: false });
+    }
+  }
+}
+for (const f of targets) {
+  const rec = out[f.fdcId];
+  const dmShare = dryShareOf(f);
+  for (const field of FIELDS) {
+    if (rec.v[field] != null) continue;
+    const c = pooled(categoryPool.get(f.category)?.[field]);
+    rec.v[field] = c && dmShare != null ? r4(c.dm * 100 * dmShare) : 0;
+    rec.q[field] = 'estimated';
+    rec.s[field] = c ? `category:${f.category} (median of ${c.n})` : 'category:none';
+    tally[field].category++;
+  }
+}
+
+writeFileSync(`${outDir}/fodmap.json`, JSON.stringify(out));
+log(`→ ${Object.keys(out).length} foods (${merged.length} merged) with all ${FIELDS.length} components → ${outDir}/fodmap.json`);
+log(`  ${merged.filter((f) => f.sp).length} foods resolved to a species`);
+for (const [field, t] of Object.entries(tally)) log(`  ${field.padEnd(11)} measured ${t.measured}, species ${t.species}, family ${t.family}, none-by-nature ${t.zero}, category ${t.category}`);

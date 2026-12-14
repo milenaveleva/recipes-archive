@@ -30,6 +30,9 @@
  *     rebuilt as RETOL + CARTBTOT / 12 (other provitamin-A carotenoids are not published);
  *   - vitE_mg = VITE (α-tocopherol); cholesterol_mg = CHORL;
  *   - sodium_mg = NA, or salt (NACL, g) / 2.5 × 1000 when NA is absent.
+ * The snapshot publishes sugars only as totals (SUGAR, MNSAC monosaccharides, DISAC
+ * disaccharides, SUCS sucrose, added and free sugar): no free fructose, glucose or lactose, no
+ * polyols, fructans or raffinose-family sugars, so no FODMAP component field is read.
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';

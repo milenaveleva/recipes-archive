@@ -36,17 +36,19 @@ try {
     { cwd: ROOT, stdio: ['ignore', 'ignore', 'inherit'] },
   );
   const core = await import(pathToFileURL(join(outDir, 'core/recipeScore.js')).href);
-  await rescore(core);
+  const { storedFodmap } = await import(pathToFileURL(join(outDir, 'core/fodmap.js')).href);
+  await rescore({ ...core, storedFodmap });
 } finally {
   rmSync(outDir, { recursive: true, force: true });
 }
 
-async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor }) {
+async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor, storedFodmap }) {
   log('→ loading food data…');
   const foods = read('src/data/usda-foods.json');
   const foodById = new Map(foods.map((f) => [f.fdcId, f]));
   const foodScoring = read('src/data/food-scoring.json');
   const polyphenols = read('src/data/polyphenols.json');
+  const fodmapTable = read('src/data/fodmap.json');
 
   const dir = join(ROOT, 'src/content/recipes');
   let changed = 0;
@@ -72,11 +74,11 @@ async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor }) {
         redMeat: stored.redMeat,
         course: data.course,
       },
-      foodById, foodScoring, polyphenols,
+      foodById, foodScoring, polyphenols, fodmapTable,
     );
 
     const sources = dataSourcesFor(scores, (data.ingredients ?? []).map(storedScoringFields), foodById);
-    const block = serializeNutrition(macro, scores, data.nutrition.computedAt, sources, stored);
+    const block = serializeNutrition(macro, scores, data.nutrition.computedAt, sources, stored, storedFodmap);
     const blockRe = /^nutrition:\n(?:  .*(?:\n|$))*/m;
     if (!blockRe.test(text)) { log(`  ${file}: ⚠ nutrition block not matched — skipped`); continue; }
     const updated = text.replace(blockRe, block);
@@ -90,7 +92,7 @@ async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor }) {
 }
 
 /** Serialize the nutrition block to the committed YAML shape (2-space indent). */
-function serializeNutrition(macro, scores, computedAt, sources, nutriInputs = {}) {
+function serializeNutrition(macro, scores, computedAt, sources, nutriInputs = {}, storedFodmap = null) {
   const L = ['nutrition:'];
   const kv = (indent, k, v) => L.push(`${' '.repeat(indent)}${k}: ${v}`);
 
@@ -158,6 +160,19 @@ function serializeNutrition(macro, scores, computedAt, sources, nutriInputs = {}
     kv(4, 'ultraProcessedPct', scores.processing.ultraProcessedPct);
     kv(4, 'band', scores.processing.band);
     kv(4, 'method', 'NOVA (energy-weighted)');
+  }
+  if (scores.fodmap && storedFodmap) {
+    const f = storedFodmap(scores.fodmap);
+    L.push('  fodmap:');
+    kv(4, 'rating', f.rating);
+    kv(4, 'band', f.band);
+    kv(4, 'lowFodmap', f.lowFodmap);
+    kv(4, 'load', f.load);
+    L.push('    ratios:');
+    for (const [k, v] of Object.entries(f.ratios)) kv(6, k, v);
+    L.push('    perServing:');
+    for (const [k, v] of Object.entries(f.perServing)) kv(6, k, v);
+    kv(4, 'method', f.method);
   }
   kv(2, 'computedAt', `"${computedAt ?? new Date().toISOString().slice(0, 10)}"`);
 

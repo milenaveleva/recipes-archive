@@ -7,6 +7,7 @@
  * titles/notes containing colons, quotes, or ampersands. Pure + isomorphic, so
  * it is unit-testable and runs in the authoring island.
  */
+import type { storedFodmap } from './fodmap';
 import type { Prep } from './fii';
 import { Document, isScalar } from 'yaml';
 import type { PerServingMacros } from './types';
@@ -33,6 +34,8 @@ export interface DraftIngredient {
   starchForm?: 'dough';
   /** The fruit or vegetable is blended or juiced (re-classifies its sugars as free). */
   prep?: Prep;
+  /** Cooking water kept in the dish or poured off (FODMAP retention). */
+  liquid?: 'kept' | 'drained';
 }
 
 export interface DraftNutrition {
@@ -94,6 +97,8 @@ export interface DraftNutrition {
     band: 'minimally-processed' | 'moderately-processed' | 'highly-processed';
     method?: string;
   };
+  /** FODMAP estimate per serving (fodmap.ts `storedFodmap`). */
+  fodmap?: ReturnType<typeof storedFodmap>;
   computedAt?: string;
   dataSources?: string[];
 }
@@ -191,6 +196,7 @@ function cleanIngredient(ing: DraftIngredient): Record<string, unknown> {
   if (ing.proxyOk) out.proxyOk = true;
   if (ing.starchForm) out.starchForm = ing.starchForm;
   if (ing.prep) out.prep = ing.prep;
+  if (ing.liquid) out.liquid = ing.liquid;
   return out;
 }
 

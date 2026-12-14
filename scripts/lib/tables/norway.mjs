@@ -43,6 +43,8 @@
  *   - vitA_ug = "Vitamin A (RAE)" (retinol + β-carotene / 12);
  *   - vitamin E is published as α-tocopherol equivalents, not α-tocopherol, and is not read;
  *   - sodium_mg = Sodium, or Salt (g) / 2.5 × 1000 when sodium is absent.
+ * The FODMAP components (single sugars, polyols, fructans, raffinose-family oligosaccharides) are
+ * not published: sugars are given only as total, added and free sugar.
  */
 import { join } from 'node:path';
 import XLSX from 'xlsx';

@@ -1,0 +1,51 @@
+# FODMAP values
+
+Every merged food carries seven FODMAP components per 100 g raw food: fructans, galacto-oligosaccharides (GOS), free fructose and glucose (for fructose in excess of glucose), lactose, sorbitol and mannitol. The recipe FODMAP estimate (`src/core/fodmap.ts`) sums them per serving and reads each group against the Varney 2017 cut-offs.
+
+## Where the values come from
+
+`scripts/build-fodmap.mjs` fills each component of each food from the first source that has it:
+
+1. **Measured**: the food's own national-table value (free sugars and lactose in most tables; sorbitol and mannitol in BLS, MEXT, AFCD and CNF; fructans and GOS in AFCD, CNF and a few USDA records).
+2. **Borrowed from the species**: the median, per gram of dry matter, of every measured value of the same food (`species.mjs` resolves a food name to a species), from the tables and the literature files in `sources/`, scaled to the food's own dry matter, so dried, fresh and flour forms share one measurement. Values measured on cooked or canned food count only when the species has no uncooked one.
+3. **Borrowed from the botanical family**: the same median over the species' family (onion family, wheat tribe, pulses, stone and pome fruit, mushrooms, …), scaled by a processing factor where the species has had a step its family has not (yeast bread keeps about half the flour's fructans). This and the species step are the compiler rules of Liljebo 2020.
+4. **None by nature** (estimated): lactose outside dairy, and fructans, GOS and polyols in animal foods, fats and oils, plain sugars, salt and spirits.
+5. **Category default** (estimated): the median per gram of dry matter over the food's USDA category, the onion family and inulin roots left out as outliers.
+
+`scripts/import-fodmap-open.mjs` converts the two compilations that ship as data files (IFCT 2017, the FiberTAG repertoire) into source files; the others are transcribed by hand from the papers' tables.
+
+## Literature sources
+
+Each file in `sources/` holds one publication's per-food values.
+
+## Source file format
+
+`sources/<first-author-year>.json`:
+
+```json
+{
+  "ref": { "authors": "Muir JG, Rose R, …", "year": 2009, "title": "…", "journal": "J Agric Food Chem", "doi": "10.1021/jf802700e", "licence": "© ACS; single values with citation" },
+  "method": "HPLC-ELSD (sugars, polyols, GOS); Megazyme K-FRUC (fructans)",
+  "foods": [
+    { "name": "Onion, white", "state": "raw", "table": "Table 2", "n": 3, "basis": "fresh",
+      "fructan_g": 1.1, "raffinose_g": 0, "fructose_g": 0.9, "glucose_g": 1.2, "sorbitol_g": 0, "mannitol_g": 0 }
+  ]
+}
+```
+
+- `name`: English, in the "Head, qualifier" style of the merged list ("Beans, kidney, dried"); the paper's own name goes in `nameOriginal` when it differs.
+- `state`: `raw`, `dried`, `flour`, `canned`, `frozen`, `cooked-drained`, `cooked`, `sprouted`, `fermented`, `roasted`, `as-sold` (a processed food such as bread or pasta, as bought).
+- `basis`: `fresh` (per 100 g food as analysed) or `dry` (per 100 g dry matter, with `moisture_g` when the paper gives it).
+- Components in g per 100 g, as published, converted from mg or per-serving values: `fructan_g` (total fructans), `fos_g` and `inulin_g` when only those are reported, `raffinose_g`, `stachyose_g`, `verbascose_g`, `ajugose_g`, `gos_g` when only a total is reported, `fructose_g`, `glucose_g`, `lactose_g`, `sorbitol_g`, `mannitol_g`. A component below the detection limit is 0 and noted; a component not analysed is omitted.
+- `table` names where in the paper the value sits; `n` the number of samples; `note` anything a reader needs (variety, mean of several cultivars, range).
+
+## References
+
+- **FSANZ** (2025). *Australian Food Composition Database, Release 3* — inulin, raffinose, stachyose, sorbitol and mannitol columns.
+- **Natale, A., Fiori, F., Turati, F., La Vecchia, C., Parpinel, M., Rossi, M.** (2025). *Quantification of naturally occurring prebiotics in selected foods*. Nutrients 17(4):683. https://doi.org/10.3390/nu17040683
+- **Ferjančič, B., Korošec, M., Kočevar Baloh, A., Bertoncelj, J.** (2024). *Fructan content in most commonly consumed Slovenian foods and estimation of daily fructan consumption*. Frontiers in Nutrition 11:1446771. https://doi.org/10.3389/fnut.2024.1446771
+- **Pejcz, E., Wojciechowicz-Budzisz, A., Spychaj, R., Gil, Z., Harasym, J.** (2024). *Fructan concentrations in cooked cereal grains as a nutritional consideration for low-FODMAP diet*. Molecules 29(2):282. https://doi.org/10.3390/molecules29020282
+- **Liljebo, T., Störsrud, S., Andreasson, A.** (2020). *Presence of FODMAPs in commonly eaten foods: extension of a database to indicate dietary FODMAP content and calculation of intake in the general population from food diary data*. BMC Nutrition 6:47. https://doi.org/10.1186/s40795-020-00374-3 — the compiler rules (same food in another form, botanical family, none by nature).
+- **Neyrinck, A.M., et al.** (2020). *Development of a repertoire and a food frequency questionnaire for estimating dietary fiber intake considering prebiotics: input from the FiberTAG project*. Nutrients 12(9):2824. https://doi.org/10.3390/nu12092824 — Table S2, CC BY 4.0.
+- **Longvah, T., et al.** (2017). *Indian Food Composition Tables 2017*. National Institute of Nutrition, ICMR, Hyderabad — raffinose, stachyose, verbascose and ajugose.
+- **Varney, J., et al.** (2017). *FODMAPs: food composition, defining cutoff values and international application*. Journal of Gastroenterology and Hepatology 32(S1):53–61. https://doi.org/10.1111/jgh.13698 — the per-serving cut-offs.

@@ -12,6 +12,12 @@
  * so a partial analysis is not under-counted. Specific factors rank above general because they
  * are food-tailored and match SR Legacy's 208 basis.
  *
+ * FODMAP components: fructose (212), glucose (211) and lactose (213) by weight; sorbitol (261)
+ * and mannitol (260), which neither dataset currently fills; gos_g = raffinose (288) + stachyose
+ * (289) + verbascose (nutrient id 2063, which has no nutrient number), summed over the parts a
+ * food has, taking the worst quality of its parts. The datasets' inulin (806) and undifferentiated
+ * oligosaccharides (281) are not read: neither is total fructans.
+ *
  * Quality comes from each value's derivation code (food_nutrient.derivation_id, described in
  * SR Legacy's food_nutrient_derivation.csv; FDC shares the id space across datasets). A
  * Foundation value with no derivation is analytical; an SR Legacy value with none is omitted.
@@ -20,6 +26,7 @@ import { existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { readCsv } from './csv.mjs';
 import { SOURCES } from './contract.mjs';
+import { worstQuality } from './shared.mjs';
 
 const { source } = SOURCES.usda;
 
@@ -31,6 +38,7 @@ const FIELD = {
   609: 'fa8_0_g', 610: 'fa10_0_g', 611: 'fa12_0_g', 601: 'cholesterol_mg', 307: 'sodium_mg',
   306: 'potassium_mg', 301: 'calcium_mg', 304: 'magnesium_mg', 303: 'iron_mg', 320: 'vitA_ug',
   401: 'vitC_mg', 323: 'vitE_mg', 334: 'betaCryptoxanthin_ug', 337: 'lycopene_ug', 338: 'luteinZeaxanthin_ug',
+  212: 'fructose_g', 211: 'glucose_g', 213: 'lactose_g', 261: 'sorbitol_g', 260: 'mannitol_g',
 };
 
 // Alternate numbers under which Foundation Foods report the same analyte: total sugars (269.3),
@@ -41,6 +49,9 @@ const ALT_FIELD = { '269.3': 'sugar_g', 293: 'fiber_g', 619: 'ala_g' };
 const ATWATER_SPECIFIC = '958';
 const ATWATER_GENERAL = '957';
 const ALCOHOL = '221';
+// The raffinose-family parts summed into gos_g. Verbascose has no nutrient number, so it is keyed
+// by its nutrient id (see `nbrById`).
+const GOS_PARTS = ['288', '289', 'id2063'];
 
 // SR derivation code → contract quality. Codes not listed are calculated (recipes, summed
 // or by-difference values, concentration adjustments of the same food, formulations).
@@ -92,7 +103,8 @@ function readDataset(dir, ds, derivationCode, log) {
   const foods = readCsv(file('food')).filter((r) => r.data_type === ds.dataType);
   const wanted = new Set(foods.map((r) => r.fdc_id));
   const categories = new Map(readCsv(file('food_category')).map((r) => [r.id, r.description]));
-  const nbrById = new Map(readCsv(file('nutrient')).map((r) => [r.id, r.nutrient_nbr]));
+  // A nutrient without a USDA number is keyed by its id, as `id<id>`.
+  const nbrById = new Map(readCsv(file('nutrient')).map((r) => [r.id, r.nutrient_nbr || `id${r.id}`]));
   const units = new Map(readCsv(file('measure_unit')).map((r) => [r.id, r.name]));
 
   log(`  [usda] ${path.basename(dir)}: reading nutrient amounts for ${foods.length} foods…`);
@@ -135,6 +147,12 @@ function readDataset(dir, ds, derivationCode, log) {
     for (const [nbr, field] of Object.entries(ALT_FIELD)) {
       const v = m.get(nbr);
       if (per100g[field] == null && v && v.amount >= 0) set(field, v);
+    }
+    const gos = GOS_PARTS.map((k) => m.get(k)).filter((v) => v && v.amount >= 0);
+    if (gos.length) {
+      per100g.gos_g = round(gos.reduce((s, v) => s + v.amount, 0));
+      const q = worstQuality(...gos.map((v) => qualityOf(v.derivation) ?? ds.defaultQuality));
+      if (q) quality.gos_g = q;
     }
     if (per100g.energyKcal == null) {
       const atwater = m.get(ATWATER_SPECIFIC) ?? m.get(ATWATER_GENERAL);

@@ -94,6 +94,13 @@ const ingredient = z.object({
    * (src/core/fii.ts; WHO 2015 free-sugar definition).
    */
   prep: z.enum(PREPS as unknown as [Prep, ...Prep[]]).optional(),
+  /**
+   * Whether the water the ingredient boiled in stays in the dish (soup, stew, grains that
+   * absorb it) or is poured off. Absent: pasta and pulses are taken as drained, everything
+   * else as kept. Drained pasta and pulses lose part of their fructans and GOS to the water
+   * (FODMAP estimate, src/core/fodmap.ts).
+   */
+  liquid: z.enum(['kept', 'drained']).optional(),
 });
 
 const perServing = z
@@ -188,6 +195,26 @@ const nutrition = z.object({
       ultraProcessedPct: z.number(),
       band: processingBand,
       method: z.string().default('NOVA (energy-weighted)'),
+    })
+    .optional(),
+  /** FODMAP estimate per serving (src/core/fodmap.ts): 1–10 rating, band, the low-FODMAP
+   *  verdict, the dish load, each group's ratio to its Varney 2017 cut-off and the grams. */
+  fodmap: z
+    .object({
+      rating: z.number().int().min(1).max(10),
+      band: z.enum(['low', 'moderate', 'high']),
+      lowFodmap: z.boolean(),
+      load: z.number(),
+      ratios: z.object({ oligos: z.number(), fructose: z.number(), polyols: z.number(), lactose: z.number() }),
+      perServing: z.object({
+        fructan_g: z.number(),
+        gos_g: z.number(),
+        excessFructose_g: z.number(),
+        lactose_g: z.number(),
+        sorbitol_g: z.number(),
+        mannitol_g: z.number(),
+      }),
+      method: z.string(),
     })
     .optional(),
   /** ISO date (YYYY-MM-DD) the values were computed. */

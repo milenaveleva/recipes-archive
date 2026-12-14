@@ -26,6 +26,7 @@ export function buildSearchDoc(entry: Recipe): SearchDoc {
     nutriGrade: n?.nutriScore?.grade ?? null,
     inflammationBand: n?.inflammation?.band ?? null,
     balanceBand: n?.balance?.band ?? null,
+    fodmapBand: n?.fodmap?.band ?? null,
   };
 }
 

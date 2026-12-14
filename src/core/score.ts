@@ -33,6 +33,7 @@ import { aromaticAdjustment } from './aromatics';
 import { computeBalance, type BalanceResult } from './balance';
 import { computeProcessing, promoteNova, type ProcessingItem, type ProcessingResult, type NovaGroup } from './processing';
 import type { NutrientVector } from './types';
+import type { FodmapResult } from './fodmap';
 import { addMicronutrients, emptyMicronutrientTotals, micronutrientHighlights } from './micronutrients';
 
 /** Sodium (g) → salt (g) conversion used by Nutri-Score. */
@@ -100,6 +101,8 @@ export interface ScoreResult {
   processing?: ProcessingResult;
   /** Per-serving %DV of each vitamin and mineral at or above the good-source threshold (micronutrients.ts). */
   micronutrients?: Record<string, number>;
+  /** FODMAP estimate per serving (fodmap.ts). */
+  fodmap?: FodmapResult;
 }
 
 /**

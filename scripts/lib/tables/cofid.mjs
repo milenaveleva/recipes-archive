@@ -23,7 +23,10 @@
  *   - fatty-acid classes, trans, C4:0–C12:0, EPA (C20:5), DHA (C22:6) per 100 g food; ala_g:
  *     cis n-3 C18:3, else total C18:3 when its n-6 isomer is a known zero;
  *   - betaCryptoxanthin_ug, luteinZeaxanthin_ug, lycopene_ug: CoFID's cryptoxanthins, lutein
- *     and lycopene.
+ *     and lycopene;
+ *   - fructose_g, glucose_g: CoFID's fructose and glucose; lactose_g: CoFID's lactose
+ *     (monosaccharide equivalents) / 1.05, anhydrous lactose by weight. CoFID's oligosaccharide
+ *     column lumps fructans with the raffinose family, so it feeds neither fructan_g nor gos_g.
  * A food whose published water + protein + fat + carbohydrate exceeds 105 g loses carbs_g and
  * its energy, or water_g when the other three alone exceed it (`boundSolids`).
  *
@@ -163,6 +166,9 @@ export async function readTable({ root }) {
     if (v.RET != null && v.CAREQU != null) per100g.vitA_ug = round6(v.RET + v.CAREQU / 12);
     const sugars = sugarsByWeight(v);
     if (sugars != null) per100g.sugar_g = round6(sugars);
+    if (v.FRUCT != null) per100g.fructose_g = v.FRUCT;
+    if (v.GLUC != null) per100g.glucose_g = v.GLUC;
+    if (v.LACT != null) per100g.lactose_g = round6(v.LACT / 1.05);
     const avail = availableCarbByWeight(v, sugars ?? 0);
     if (avail != null) per100g.carbs_g = round6(avail + (per100g.fiber_g ?? 0));
     const quality = Object.fromEntries(Object.keys(per100g).map((k) => [k, qual]));

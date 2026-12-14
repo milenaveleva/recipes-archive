@@ -1,0 +1,21 @@
+{
+  "_doc": "Recipe foods with no merged record (cooked forms, Frida records, fortified or sweetened variants): old fdcId → the merged food a recipe line on it re-points to, with the reason.",
+  "86000043": { "to": 169145, "why": "Frida beets → Beets, raw" },
+  "86001831": { "to": 92006844, "why": "Frida mixed frozen berries → Berries, mixed, frozen" },
+  "86001805": { "to": 172420, "why": "Frida beluga lentils → Lentils, raw" },
+  "86001823": { "to": 170398, "why": "Frida frozen cauliflower → Cauliflower, frozen, unprepared" },
+  "86001240": { "to": 84001919, "why": "Frida buckwheat groats → Buckwheat groats, uncooked" },
+  "170516": { "to": 170427, "why": "boiled green peppers → Peppers, sweet, green, raw (cooking method on the line)" },
+  "170168": { "to": 170574, "why": "boiled chestnuts → Nuts, chestnuts, european, raw" },
+  "86001958": { "to": 83170622, "why": "Frida basil pesto → Pesto, green" },
+  "82011092": { "to": 83130857, "why": "Ciqual tarragon without energy → Tarragon, fresh" },
+  "82025510": { "to": 82026264, "why": "cooked potato gnocchi → Gnocchi, from potato, raw (cooking method on the line)" },
+  "2346414": { "to": 171695, "why": "applesauce with added vitamin C → Applesauce, canned, unsweetened, without added ascorbic acid" },
+  "169765": { "to": 81006105, "why": "pickled ginger with sweetener → Ginger, pickled in sweet vinegar (gari)" },
+  "86001744": { "to": 81006048, "why": "Frida red kuri squash → Squash, kabocha (Cucurbita maxima), raw" },
+  "82020984": { "to": 81009040, "why": "Ciqual dried wakame → Wakame, dried" },
+  "168386": { "to": 169205, "why": "boiled artichokes → Artichokes, (globe or french), raw (cooking method on the line)" },
+  "170472": { "to": 82020101, "why": "boiled frozen mixed vegetables → Mixed vegetables, frozen, raw (cooking method on the line)" },
+  "86001804": { "to": 172420, "why": "Frida Puy lentils → Lentils, raw" },
+  "86001725": { "to": 168874, "why": "Frida red quinoa → Quinoa, uncooked" }
+}

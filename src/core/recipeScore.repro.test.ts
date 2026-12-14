@@ -6,6 +6,8 @@ import type { FoodRecord } from './match';
 import usdaFoods from '../data/usda-foods.json';
 import foodScoringData from '../data/food-scoring.json';
 import polyphenolData from '../data/polyphenols.json';
+import fodmapData from '../data/fodmap.json';
+import { storedFodmap, type FodmapTable } from './fodmap';
 
 // Load every recipe's raw markdown at build time (Vite transform — no Node fs), so the
 // guard runs identically under Vitest and in the browser test environment.
@@ -68,7 +70,12 @@ describe('recipe nutrition blocks reproduce from the engine', () => {
         foodById,
         foodScoring,
         polyphenols,
+        fodmapData as unknown as FodmapTable,
       );
+
+      // FODMAP: every scored recipe carries the block, and it reproduces exactly.
+      expect(stored.fodmap, 'nutrition.fodmap').toBeDefined();
+      expect(scores.fodmap ? storedFodmap(scores.fodmap) : undefined, 'nutrition.fodmap').toEqual(stored.fodmap);
 
       // perServing macros
       if (stored.perServing) {

@@ -40,6 +40,11 @@
  *     (convert per-100 g-fatty-acid tables with their conversion factor); epa_g C20:5 n-3,
  *     dha_g C22:6 n-3, ala_g C18:3 n-3
  *   - sodium_mg (from salt only when sodium is absent: salt / 2.5 × 1000)
+ *   - FODMAP components, by weight: fructose_g, glucose_g and lactose_g are the free (mono- or
+ *     di-)saccharides (lactose as anhydrous lactose; a monohydrate value / 1.05); sorbitol_g and
+ *     mannitol_g the single polyols; fructan_g total fructans (inulin, oligofructose and FOS,
+ *     kestose upward); gos_g the raffinose-family galacto-oligosaccharides (raffinose +
+ *     stachyose + verbascose + ajugose), summed over the parts the table publishes.
  *   - energyKcal / energyKj: the table's own values when published (energyBasis "table")
  */
 
@@ -66,6 +71,7 @@ export const NUTRIENT_FIELDS = [
   'epa_g', 'dha_g', 'ala_g', 'fa4_0_g', 'fa6_0_g', 'fa8_0_g', 'fa10_0_g', 'fa12_0_g', 'cholesterol_mg',
   'carbs_g', 'fiber_g', 'sugar_g', 'polyol_g', 'sodium_mg', 'potassium_mg', 'calcium_mg', 'magnesium_mg', 'iron_mg',
   'vitA_ug', 'vitC_mg', 'vitE_mg', 'betaCryptoxanthin_ug', 'lycopene_ug', 'luteinZeaxanthin_ug',
+  'fructose_g', 'glucose_g', 'lactose_g', 'sorbitol_g', 'mannitol_g', 'fructan_g', 'gos_g',
 ];
 
 const KINDS = new Set(['food', 'dish', 'unknown']);

@@ -345,7 +345,7 @@ function formatMilliliters(ml: number): string {
 }
 
 /* ---- score normalization: every metric → a 1–10 rating ----
- * The six scores live on different native scales (GI 0–100, GL 0–60+, Nutri A–E,
+ * The seven scores live on different native scales (GI 0–100, GL 0–60+, Nutri A–E,
  * NRF 1–10, inflammation −2…+2, processing %). To read as one coherent wall they
  * are each normalized to a 1–10 rating where 1 = healthiest and 10 = least healthy
  * — lower is always better. Each metric's own good/medium/high bands land on
@@ -527,7 +527,7 @@ export function tipAlignClass(align: TooltipAlign): string {
 }
 
 export interface ScoreDial {
-  key: 'gi' | 'gl' | 'nutri' | 'balance' | 'inflam' | 'processing';
+  key: 'gi' | 'gl' | 'nutri' | 'balance' | 'inflam' | 'processing' | 'fodmap';
   label: string;
   /** One-line explanation of what the score measures, shown as a hover/focus tooltip. */
   blurb: string;
@@ -558,6 +558,12 @@ type NutritionLike =
       nutriScore?: { grade?: string | null; coverage?: number | null } | null;
       inflammation?: { score?: number | null; band?: string | null } | null;
       balance?: { score?: number | null; band?: string | null } | null;
+      fodmap?: {
+        rating?: number | null;
+        band?: string | null;
+        lowFodmap?: boolean | null;
+        ratios?: { oligos?: number; fructose?: number; polyols?: number; lactose?: number } | null;
+      } | null;
       processing?: {
         minimallyProcessedPct?: number | null;
         ultraProcessedPct?: number | null;
@@ -582,7 +588,7 @@ export function giEstimateLabel(gi: number): string {
 }
 
 /**
- * Build the six score dials from a nutrition block — the single source of the
+ * Build the seven score dials from a nutrition block — the single source of the
  * rating/tone/fill/caption logic shared by the Astro detail page, the React edit
  * preview, and the authoring panel (so the three renderers never drift). Every dial is
  * the same shape: `value` is the metric's 1–10 rating, `fill` is `rating / 10`, `tone`
@@ -595,6 +601,7 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
   const inflam = nutrition?.inflammation ?? undefined;
   const bal = nutrition?.balance ?? undefined;
   const proc = nutrition?.processing ?? undefined;
+  const fm = nutrition?.fodmap ?? undefined;
   const grade = nutri?.grade ?? null;
   const carbs = nutrition?.perServing?.availableCarb_g ?? null;
 
@@ -675,18 +682,42 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
         'How processed the dish is (NOVA), by share of its energy: “minimally processed” when whole foods and basic culinary ingredients (groups 1–2) supply at least 70 %, “highly processed” only when ultra-processed foods (group 4) supply 30 % or more, and “moderately processed” otherwise — including dishes built on processed foods such as canned beans, cheese or bread (group 3). Only a highly-processed dish reads 7–10. Shown as 1 (least processed) to 10 — lower is better. A rough estimate — processing is judged by food type and the ingredient wording.',
       ...dial(pr, proc?.band ? processingLabel(proc.band) : undefined),
     },
+    {
+      key: 'fodmap',
+      label: 'FODMAP',
+      blurb:
+        'Fermentable carbohydrates per serving (FODMAPs), each group read against the Monash cut-offs of Varney 2017: fructans and GOS (oligosaccharides), fructose in excess of glucose, the polyols sorbitol and mannitol, and lactose. Fructose and polyols both draw water into the gut, so they add up; the other groups add half. “Low FODMAP” means every group is within its cut-off. Pasta and pulses boiled and drained lose part of their fructans and GOS to the water. Shown as 1 (least) to 10 — lower is better. An estimate from published values, many borrowed from similar foods; tolerance differs a lot between people and groups.',
+      ...dial(fodmapRatingOf(fm), fm?.rating != null ? fodmapCaption(fm) : undefined),
+    },
   ];
 }
 
+const FODMAP_GROUP_LABELS: Record<string, string> = { oligos: 'fructans/GOS', fructose: 'fructose', polyols: 'polyols', lactose: 'lactose' };
+
+function fodmapRatingOf(fm: { rating?: number | null } | null | undefined): number | null {
+  return fm?.rating != null ? fm.rating : null;
+}
+
+/** "Low FODMAP", or the groups over their cut-off ("Over: fructans/GOS, lactose"). */
+export function fodmapCaption(fm: { lowFodmap?: boolean | null; ratios?: Record<string, number | undefined> | null }): string {
+  if (fm.lowFodmap) return 'Low FODMAP';
+  const over = Object.entries(fm.ratios ?? {})
+    .filter(([, r]) => r != null && r > 1)
+    .sort((a, b) => (b[1] ?? 0) - (a[1] ?? 0))
+    .map(([k]) => FODMAP_GROUP_LABELS[k] ?? k);
+  return over.length ? `Over: ${over.join(', ')}` : 'Several groups add up';
+}
+
 /** Whether a nutrition block carries any of the scored figures. Gates the detail-page
- *  rail, whose lg grid shows all six slots (an absent one as an "—" ring). */
+ *  rail, whose lg grid shows all seven slots (an absent one as an "—" ring). */
 export function hasAnyScore(nutrition: NutritionLike): boolean {
   return !!(
     nutrition?.glycemic ||
     nutrition?.nutriScore ||
     nutrition?.inflammation ||
     nutrition?.balance ||
-    nutrition?.processing
+    nutrition?.processing ||
+    nutrition?.fodmap
   );
 }
 

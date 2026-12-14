@@ -8,6 +8,9 @@
  * is total by difference including fibre, fibre (291) is total dietary fibre, vitamin A (320)
  * is µg RAE, vitamin E (323) is α-tocopherol, fatty-acid classes are g per 100 g food, and
  * energy is published in both kcal (208) and kJ (268). Values are per 100 g edible portion.
+ * FODMAP components: glucose_g (211), fructose_g (212), lactose_g (213, anhydrous as in SR),
+ * mannitol_g (260), sorbitol_g (261) and fructan_g (1001, "Fructans (inulin)", analysed mainly
+ * in foods with added inulin). CNF publishes no raffinose, stachyose or verbascose, so no gos_g.
  *
  * Household measures are the user-defined measures (Measure_Type_Code 6); each conversion
  * value is the measure's weight in grams (a bare gram measure such as "30 g" adds nothing and
@@ -27,6 +30,7 @@ const FIELD = {
   611: 'fa12_0_g', 601: 'cholesterol_mg', 307: 'sodium_mg', 306: 'potassium_mg', 301: 'calcium_mg',
   304: 'magnesium_mg', 303: 'iron_mg', 320: 'vitA_ug', 401: 'vitC_mg', 323: 'vitE_mg',
   334: 'betaCryptoxanthin_ug', 337: 'lycopene_ug', 338: 'luteinZeaxanthin_ug',
+  211: 'glucose_g', 212: 'fructose_g', 213: 'lactose_g', 260: 'mannitol_g', 261: 'sorbitol_g', 1001: 'fructan_g',
 };
 // Undifferentiated 18:3 stands in for ALA when the n-3 isomer (851) is not reported.
 const ALT_FIELD = { 619: 'ala_g' };

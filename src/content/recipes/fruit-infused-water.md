@@ -52,10 +52,29 @@ nutrition:
     category: beverage
     version: "2023"
     coverage: 1
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0
+    ratios:
+      oligos: 0
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - Nutri-Score 2023
+    - FODMAP estimate (Varney 2017 cut-offs; fructans and GOS from IFCT 2017, Neyrinck 2020, Natale 2025, Ferjančič 2024, Pejcz 2024 and AFCD)
 createdAt: "2026-11-14"
 ---
 

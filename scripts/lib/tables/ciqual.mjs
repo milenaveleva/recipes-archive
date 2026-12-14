@@ -19,7 +19,10 @@
  *     only for foods without a 71010 value;
  *   - sodium_mg: sodium (10110), else salt (10004) / 2.5 × 1000;
  *   - ala_g: FA 18:3 c9,c12,c15 n-3 (41833); EPA 42053, DHA 42263; fatty-acid classes and
- *     C4:0–C12:0 are per 100 g food as published. Ciqual publishes no trans fatty acids.
+ *     C4:0–C12:0 are per 100 g food as published. Ciqual publishes no trans fatty acids;
+ *   - fructose_g (32210), glucose_g (32250), lactose_g (32410) as published, by weight. Ciqual
+ *     publishes no single polyols (only total polyols, 34000), fructans or raffinose-family
+ *     sugars.
  *
  * Provenance (`quality`) comes per value from its source citation and confidence code
  * (code_confiance A–D, A most reliable): a source naming another food composition table or
@@ -51,7 +54,7 @@ const FIELD = {
   40400: 'fa4_0_g', 40600: 'fa6_0_g', 40800: 'fa8_0_g', 41000: 'fa10_0_g', 41200: 'fa12_0_g',
   75100: 'cholesterol_mg', 34100: 'fiber_g', 32000: 'sugar_g', 34000: 'polyol_g',
   10110: 'sodium_mg', 10190: 'potassium_mg', 10200: 'calcium_mg', 10120: 'magnesium_mg', 10260: 'iron_mg',
-  55100: 'vitC_mg', 71010: 'vitE_mg',
+  55100: 'vitC_mg', 71010: 'vitE_mg', 32210: 'fructose_g', 32250: 'glucose_g', 32410: 'lactose_g',
 };
 const C = { GLUCIDES: 31000, FIBRE: 34100, RETINOL: 51200, BETA_CAROTENE: 51330, VIT_E: 53100, SALT: 10004, ALCOHOL: 60000, ORGANIC_ACIDS: 65000 };
 const CORE = [400, 25000, 40000, C.GLUCIDES, C.FIBRE, 34000, C.ALCOHOL, C.ORGANIC_ACIDS];

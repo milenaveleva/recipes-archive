@@ -1,0 +1,413 @@
+{
+ "ref": {
+  "authors": "Ferjančič B, Korošec M, Kočevar Baloh A, Bertoncelj J",
+  "year": 2024,
+  "title": "Fructan content in most commonly consumed Slovenian foods and estimation of daily fructan consumption",
+  "journal": "Front Nutr 11:1446771",
+  "doi": "10.3389/fnut.2024.1446771",
+  "licence": "CC BY 4.0"
+ },
+ "method": "Megazyme Fructan Assay kit, AOAC 999.03 (enzymatic/spectrophotometric) on dried, ground (and defatted when >10% fat) composite samples; values below the limit of quantification reported as ND",
+ "foods": [
+  {
+   "name": "Onion",
+   "nameOriginal": "Onion",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 88,
+   "fructan_g": 1.97,
+   "note": "Composite of ≥3 cultivars/subsamples, edible part; preparation not stated (fresh produce as purchased). 16.41 g/100 g DW."
+  },
+  {
+   "name": "Carrot",
+   "nameOriginal": "Carrot",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 88,
+   "fructan_g": 0.11,
+   "note": "Composite of ≥3 subsamples; preparation not stated. 0.90 g/100 g DW."
+  },
+  {
+   "name": "Kohlrabi",
+   "nameOriginal": "Kohlrabi",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 91,
+   "fructan_g": 0,
+   "note": "ND (below limit of quantification). Composite of ≥3 subsamples; preparation not stated."
+  },
+  {
+   "name": "Tomato",
+   "nameOriginal": "Tomato",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 95,
+   "fructan_g": 0.01,
+   "note": "Composite of ≥3 subsamples; preparation not stated. 0.19 g/100 g DW."
+  },
+  {
+   "name": "Lettuce",
+   "nameOriginal": "Lettuce",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 98,
+   "fructan_g": 0.01,
+   "note": "Composite of ≥3 subsamples; preparation not stated. 0.61 g/100 g DW."
+  },
+  {
+   "name": "Pepper, bell",
+   "nameOriginal": "Bell pepper",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 90,
+   "fructan_g": 0.02,
+   "note": "Composite of ≥3 subsamples; preparation not stated. 0.17 g/100 g DW."
+  },
+  {
+   "name": "Cauliflower",
+   "nameOriginal": "Cauliflower",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 89,
+   "fructan_g": 0.09,
+   "note": "Composite of ≥3 subsamples; preparation not stated. Published DW value 0.49 g/100 g at 89% water implies ~0.05 FW; FW value entered as published."
+  },
+  {
+   "name": "Broccoli",
+   "nameOriginal": "Broccoli",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 87,
+   "fructan_g": 0.02,
+   "note": "Composite of ≥3 subsamples; preparation not stated. 0.12 g/100 g DW."
+  },
+  {
+   "name": "Cucumber",
+   "nameOriginal": "Cucumber",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 95,
+   "fructan_g": 0,
+   "note": "ND (below limit of quantification). Composite of ≥3 subsamples; preparation not stated."
+  },
+  {
+   "name": "Cabbage",
+   "nameOriginal": "Cabbage",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 91,
+   "fructan_g": 0.03,
+   "note": "Composite of ≥3 subsamples; preparation not stated. 0.36 g/100 g DW."
+  },
+  {
+   "name": "Leek",
+   "nameOriginal": "Leek",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 92,
+   "fructan_g": 0.24,
+   "note": "Composite of ≥3 subsamples; preparation not stated. 2.96 g/100 g DW."
+  },
+  {
+   "name": "Courgette",
+   "nameOriginal": "Courgette",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 95,
+   "fructan_g": 0.01,
+   "note": "Composite of ≥3 subsamples; preparation not stated. 0.16 g/100 g DW."
+  },
+  {
+   "name": "Cucumber, pickled",
+   "nameOriginal": "Pickle",
+   "state": "canned",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 94,
+   "fructan_g": 0,
+   "note": "ND (below limit of quantification). Jarred pickle as purchased; pickling method (vinegar or lacto-fermented) not stated."
+  },
+  {
+   "name": "Turnip, sour (fermented)",
+   "nameOriginal": "Sour turnip",
+   "state": "fermented",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 92,
+   "fructan_g": 0,
+   "note": "ND (below limit of quantification). Slovenian kisla repa, lacto-fermented turnip."
+  },
+  {
+   "name": "Sauerkraut",
+   "nameOriginal": "Sauerkraut",
+   "state": "fermented",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 92,
+   "fructan_g": 0,
+   "note": "ND (below limit of quantification)."
+  },
+  {
+   "name": "Potato, boiled",
+   "nameOriginal": "Cooked potato",
+   "state": "cooked",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "fructan_g": 0,
+   "note": "ND (below limit of quantification)."
+  },
+  {
+   "name": "Potato, baked",
+   "nameOriginal": "Baked potato",
+   "state": "cooked",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "fructan_g": 0,
+   "note": "ND (below limit of quantification). Water content not given."
+  },
+  {
+   "name": "Banana",
+   "nameOriginal": "Banana",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 74,
+   "fructan_g": 0.11,
+   "note": "Composite of ≥3 subsamples, edible part. 0.42 g/100 g DW."
+  },
+  {
+   "name": "Apple",
+   "nameOriginal": "Apple",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 85,
+   "fructan_g": 0.09,
+   "note": "Composite of ≥3 cultivars, edible part. Published DW value 0.87 g/100 g at 85% water implies ~0.13 FW; FW value entered as published."
+  },
+  {
+   "name": "Orange",
+   "nameOriginal": "Orange",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 77,
+   "fructan_g": 0.21,
+   "note": "Composite of ≥3 subsamples, edible part. 0.90 g/100 g DW."
+  },
+  {
+   "name": "Grapes",
+   "nameOriginal": "Grape",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 81,
+   "fructan_g": 0.06,
+   "note": "Composite of ≥3 cultivars. 0.33 g/100 g DW."
+  },
+  {
+   "name": "Pear",
+   "nameOriginal": "Pear",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 77,
+   "fructan_g": 0.13,
+   "note": "Composite of ≥3 cultivars, edible part. 0.58 g/100 g DW."
+  },
+  {
+   "name": "Tangerine",
+   "nameOriginal": "Tangerine",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 88,
+   "fructan_g": 0.11,
+   "note": "Composite of ≥3 subsamples, edible part. 0.76 g/100 g DW."
+  },
+  {
+   "name": "Bread, white, wheat",
+   "nameOriginal": "White bread",
+   "state": "as-sold",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 38,
+   "fructan_g": 0.14,
+   "note": "Baked bread as sold; composite of ≥3 brands. 0.22 g/100 g DW."
+  },
+  {
+   "name": "Bread, brown, wheat",
+   "nameOriginal": "Brown bread",
+   "state": "as-sold",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 44,
+   "fructan_g": 0.14,
+   "note": "Baked bread as sold; composite of ≥3 brands. 0.25 g/100 g DW."
+  },
+  {
+   "name": "Flour, wheat, white (type 500)",
+   "nameOriginal": "Wheat flour T500",
+   "state": "flour",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "fructan_g": 0.75,
+   "note": "Slovenian type 500 (white) flour; water content not given (DW and FW values identical in the table)."
+  },
+  {
+   "name": "Rice, cooked",
+   "nameOriginal": "Rice (cooked)",
+   "state": "cooked",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 79,
+   "fructan_g": 0,
+   "note": "ND (below limit of quantification). Rice type not stated."
+  },
+  {
+   "name": "Oats, rolled",
+   "nameOriginal": "Rolled oats",
+   "state": "dried",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "fructan_g": 0.32,
+   "note": "As sold (uncooked); water content not given (DW and FW values identical in the table)."
+  },
+  {
+   "name": "Pasta, wheat, cooked",
+   "nameOriginal": "Pasta (cooked)",
+   "state": "cooked-drained",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 55,
+   "fructan_g": 0.33,
+   "note": "Cooked pasta; composite of ≥3 brands. 0.73 g/100 g DW."
+  },
+  {
+   "name": "Polenta, cooked",
+   "nameOriginal": "Polenta (cooked)",
+   "state": "cooked",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 53,
+   "fructan_g": 0.04,
+   "note": "Cooked maize polenta. 0.07 g/100 g DW."
+  },
+  {
+   "name": "Barley, dehulled",
+   "nameOriginal": "Dehulled barley",
+   "state": "dried",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "fructan_g": 0.47,
+   "note": "As sold (uncooked); water content not given (DW and FW values identical in the table)."
+  },
+  {
+   "name": "Peas, green, canned",
+   "nameOriginal": "Canned peas",
+   "state": "canned",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 81,
+   "fructan_g": 0.33,
+   "note": "Composite of ≥3 brands. 1.70 g/100 g DW."
+  },
+  {
+   "name": "Beans, green",
+   "nameOriginal": "Green beans",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 92,
+   "fructan_g": 0.03,
+   "note": "Preparation not stated. 0.39 g/100 g DW."
+  },
+  {
+   "name": "Beans, mixed, canned",
+   "nameOriginal": "Canned beans",
+   "state": "canned",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "moisture_g": 87,
+   "fructan_g": 0.24,
+   "note": "Equal-mass mixture of canned red, brown and white beans (composite of brands). 1.85 g/100 g DW."
+  },
+  {
+   "name": "Almonds",
+   "nameOriginal": "Almond",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "fructan_g": 0.6,
+   "note": "Defatted before analysis; the table's water-content column gives fat content (48%) for nuts. 1.16 g/100 g DW."
+  },
+  {
+   "name": "Hazelnuts",
+   "nameOriginal": "Hazelnut",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "fructan_g": 0.73,
+   "note": "Defatted before analysis; the table's water-content column gives fat content (33%) for nuts. 1.09 g/100 g DW."
+  },
+  {
+   "name": "Walnuts",
+   "nameOriginal": "Walnut",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 1,
+   "basis": "fresh",
+   "fructan_g": 0.37,
+   "note": "Defatted before analysis; the table's water-content column gives fat content (44%) for nuts. 0.66 g/100 g DW."
+  }
+ ]
+}

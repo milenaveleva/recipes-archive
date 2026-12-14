@@ -22,6 +22,10 @@
  *   - satFat_g FASAT, monoFat_g FAMS (cis isomers), polyFat_g FAPU, ala_g F18:3CN3,
  *     epa_g F20:5CN3, dha_g F22:6CN3, fa4_0_g … fa12_0_g F4:0 … F12:0 (all g per 100 g food);
  *     the table publishes no trans-fat total.
+ *   - FODMAP components: fructose_g FRUS, glucose_g GLUS, lactose_g LACS (anhydrous; the table
+ *     states no hydrate), sorbitol_g SORTL, mannitol_g MANTL. BLS publishes no fructan or
+ *     raffinose-family component (OLSAC is undifferentiated available oligosaccharides), so no
+ *     fructan_g or gos_g.
  *   - vitA_ug VITAA (RAE = retinol + β-carotene / 12 + other provitamin-A carotenoids / 24),
  *     vitE_mg VITE (= α-tocopherol), vitC_mg VITC, sodium_mg NA, potassium_mg K, calcium_mg CA,
  *     magnesium_mg MG, iron_mg FE.
@@ -68,6 +72,7 @@ const FIELDS = {
   'F4:0': 'fa4_0_g', 'F6:0': 'fa6_0_g', 'F8:0': 'fa8_0_g', 'F10:0': 'fa10_0_g', 'F12:0': 'fa12_0_g',
   CHORL: 'cholesterol_mg', NA: 'sodium_mg', K: 'potassium_mg', CA: 'calcium_mg', MG: 'magnesium_mg',
   FE: 'iron_mg', VITAA: 'vitA_ug', VITE: 'vitE_mg', VITC: 'vitC_mg',
+  FRUS: 'fructose_g', GLUS: 'glucose_g', LACS: 'lactose_g', SORTL: 'sorbitol_g', MANTL: 'mannitol_g',
 };
 
 const ORIGIN = {

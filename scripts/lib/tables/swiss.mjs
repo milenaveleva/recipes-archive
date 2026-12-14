@@ -17,6 +17,8 @@
  *     activity / 12 when both are known; vitE_mg: α-tocopherol;
  *   - ala_g: α-linolenic acid; EPA, DHA and fatty-acid classes per 100 g food;
  *   - sodium_mg: sodium, else salt (NaCl) / 2.5 × 1000.
+ * The table publishes total sugars and starch only: no single sugars, polyols, fructans or
+ * raffinose-family sugars, so no FODMAP component field is read.
  *
  * Provenance per value from its "Derivation of value" and cited Sources: "Calculation on the
  * basis of ingredients" and "Automated calculation" → "calculated"; "Estimation" →

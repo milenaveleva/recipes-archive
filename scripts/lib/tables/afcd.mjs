@@ -21,7 +21,12 @@
  *   - fatty-acid class totals, C4–C12 and ALA (C18:3w3) per 100 g food; EPA (C20:5w3), DHA
  *     (C22:6w3) and trans fatty acids (AFCD's imputed total) from mg to g;
  *   - betaCryptoxanthin_ug, luteinZeaxanthin_ug, lycopene_ug: AFCD's cryptoxanthin, lutein and
- *     lycopene.
+ *     lycopene;
+ *   - FODMAP components: fructose_g, glucose_g, lactose_g (anhydrous; AFCD states no hydrate),
+ *     sorbitol_g and mannitol_g as published; fructan_g = Inulin (AFCD's only fructan column);
+ *     gos_g = Raffinose + Stachyose (the raffinose-family parts AFCD publishes; it has no
+ *     verbascose), when at least one is published. The undifferentiated Oligosaccharides column
+ *     is not a GOS value and feeds neither.
  *
  * Provenance: each food has one Derivation (Analysed → "analytical", Recipe → "calculated",
  * Borrowed → "borrowed", Imputed / Estimated / Label Data → "estimated"), and its Sampling
@@ -31,6 +36,7 @@
  * "calculated"; imputed, estimated, adjusted, assumed or label → "estimated"); a sentence that
  * disowns the bulk of the food ("The majority of nutrient data were borrowed …") sets the
  * food's default instead. Trans fatty acids are always at best "estimated" (imputed by AFCD);
+ * fructose_g, glucose_g and lactose_g share the quality of sugar_g; gos_g takes the default;
  * carbs_g takes the worst of the sugars, fibre and default qualities; energy computed here is
  * "calculated".
  *
@@ -65,6 +71,8 @@ const COLUMNS = {
   'Calcium (Ca) (mg)': ['calcium_mg', 1], 'Magnesium (Mg) (mg)': ['magnesium_mg', 1], 'Iron (Fe) (mg)': ['iron_mg', 1],
   'Vitamin C (mg)': ['vitC_mg', 1], 'Alpha tocopherol (mg)': ['vitE_mg', 1],
   'Cryptoxanthin (ug)': ['betaCryptoxanthin_ug', 1], 'Lutein (ug)': ['luteinZeaxanthin_ug', 1], 'Lycopene (ug)': ['lycopene_ug', 1],
+  'Fructose (g)': ['fructose_g', 1], 'Glucose (g)': ['glucose_g', 1], 'Lactose (g)': ['lactose_g', 1],
+  'Sorbitol (g)': ['sorbitol_g', 1], 'Mannitol (g)': ['mannitol_g', 1], 'Inulin (g)': ['fructan_g', 1],
 };
 const RETINOL = 'Retinol (preformed vitamin A) (ug)';
 const BCE = 'Beta-carotene equivalents (provitamin A) (ug)';
@@ -72,6 +80,7 @@ const ALCOHOL = 'Alcohol (g)';
 const STARCH = 'Starch (g)';
 const GLUCANS = ['Dextrin (g)', 'Glycogen (g)', 'Maltodextrin (g)'];
 const OLIGOS = ['Raffinose (g)', 'Stachyose (g)', 'Inulin (g)', 'Oligosaccharides (g)', 'Polydextrose (g)'];
+const GOS = ['Raffinose (g)', 'Stachyose (g)'];
 const POLYOLS = ['Sorbitol (g)', 'Mannitol (g)', 'Xylitol (g)', 'Erythritol (g)', 'Maltitol (g)', 'Glycerol (g)'];
 const ORGANIC_ACIDS = ['Acetic', 'Citric', 'Fumaric', 'Lactic', 'Malic', 'Oxalic', 'Propionic', 'Quinic', 'Shikimic', 'Succinic', 'Tartaric'].map((a) => `${a} acid (g)`);
 
@@ -80,6 +89,7 @@ const DERIVATION = { Analysed: 'analytical', Recipe: 'calculated', Borrowed: 'bo
 const ALSO = {
   satFat_g: ['ala_g', 'fa4_0_g', 'fa6_0_g', 'fa8_0_g', 'fa10_0_g', 'fa12_0_g'],
   vitA_ug: ['betaCryptoxanthin_ug', 'luteinZeaxanthin_ug', 'lycopene_ug'],
+  sugar_g: ['fructose_g', 'glucose_g', 'lactose_g'],
 };
 // USDA categories for the review groups that carry none (181 and 184 go by name first).
 const FILL = {
@@ -174,6 +184,11 @@ export async function readTable({ root }) {
     if (polyol != null) {
       per100g.polyol_g = round6(polyol);
       quality.polyol_g = def;
+    }
+    const gos = sum(GOS);
+    if (gos != null) {
+      per100g.gos_g = round6(gos);
+      quality.gos_g = def;
     }
     const sugars = at('Total sugars (g)'), starch = at(STARCH);
     let energyComputed = false;

@@ -17,6 +17,7 @@ import {
   giFor,
   cookIngredient,
   dataSourcesFor as dataSourcesForShared,
+  fodmapFor,
 } from '../../core/recipeScore';
 import { PARAMS, type Prep } from '../../core/fii';
 import { recipePrep, takesPrep } from '../../core/prep';
@@ -33,6 +34,8 @@ import type { ExtractedRecipe } from '../../core/types';
 import foodsUrl from '../../data/usda-foods.json?url';
 import foodScoringData from '../../data/food-scoring.json';
 import polyphenolData from '../../data/polyphenols.json';
+import fodmapData from '../../data/fodmap.json';
+import { storedFodmap, type FodmapTable } from '../../core/fodmap';
 
 // In-memory food cache, populated by loadFoods() (browser) or primeFoods() (tests/SSR).
 let FOODS: FoodRecord[] = [];
@@ -128,6 +131,8 @@ export interface IngredientRow {
    * null lets the draft infer it from the course and method (core/prep.ts).
    */
   prep: Prep | null;
+  /** Whether the water the food boiled in stays in the dish or is poured off; null = the default by food class (core/fodmap.ts). */
+  liquid: 'kept' | 'drained' | null;
 }
 
 let rowCounter = 0;
@@ -165,6 +170,7 @@ export function buildRow(raw: string): IngredientRow {
     userPickedFdcId: null,
     starchForm: null,
     prep: null,
+    liquid: null,
   };
 }
 
@@ -454,7 +460,14 @@ export function computeRecipeScores(
   servings: number,
   options: ScoreOptions = {},
 ): ScoreResult {
-  return computeScores(rowsToScored(rows), clampServings(servings), options);
+  const scores = computeScores(rowsToScored(rows), clampServings(servings), options);
+  const fodmap = fodmapFor(
+    rows.map((r) => ({ grams: safeGrams(r.grams), fdcId: r.selectedFdcId, cooking: r.cooking, excludeFromNutrition: r.excludeFromNutrition, liquid: r.liquid })),
+    clampServings(servings),
+    fodmapData as unknown as FodmapTable,
+  );
+  if (fodmap) scores.fodmap = fodmap;
+  return scores;
 }
 
 function rowToDraftIngredient(row: IngredientRow): DraftIngredient {
@@ -474,6 +487,7 @@ function rowToDraftIngredient(row: IngredientRow): DraftIngredient {
     proxyOk: row.proxyFdcId != null && row.proxyFdcId === row.selectedFdcId ? true : undefined,
     starchForm: row.starchForm ?? undefined,
     prep: row.prep ?? undefined,
+    liquid: row.liquid ?? undefined,
   };
 }
 
@@ -572,6 +586,7 @@ export interface StoredIngredient {
   proxyOk?: boolean;
   starchForm?: string;
   prep?: string;
+  liquid?: string;
 }
 
 /** The stored recipe frontmatter fields the editor re-seeds the form from. */
@@ -657,6 +672,7 @@ export function rowsFromIngredients(ingredients: StoredIngredient[]): Ingredient
       userPickedFdcId: null,
       starchForm: ing.starchForm === 'dough' ? 'dough' : null,
       prep: ing.prep === 'blended' || ing.prep === 'juiced' ? ing.prep : null,
+      liquid: ing.liquid === 'kept' || ing.liquid === 'drained' ? ing.liquid : null,
     };
   });
 }
@@ -841,6 +857,7 @@ export function buildDraft(
                 method: 'NOVA (energy-weighted)',
               }
             : undefined,
+          fodmap: scores.fodmap ? storedFodmap(scores.fodmap) : undefined,
           computedAt: dates.computedAt ?? createdAt,
           dataSources: dataSourcesFor(scores, rows),
         }

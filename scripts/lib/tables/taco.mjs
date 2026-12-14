@@ -39,6 +39,8 @@
  *   - vitA_ug = RAE; where TACO publishes no RAE, an animal food (meat, fish, milk, egg groups)
  *     takes its analysed retinol, its provitamin-A carotenoids being negligible in RAE;
  *   - vitamin E is not published.
+ * The FODMAP components (single sugars, polyols, fructans, raffinose-family oligosaccharides) are
+ * not published either.
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';

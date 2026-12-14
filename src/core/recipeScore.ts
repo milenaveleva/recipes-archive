@@ -22,6 +22,7 @@ import type { FoodRecord } from './match';
 import { applyCooking, cookingApplies, isCookingMethod, type CookingMethod } from './cooking';
 import type { NutrientVector, ResolvedIngredient } from './types';
 import { PREPS, type Prep } from './fii';
+import { computeFodmap, type FodmapLine, type FodmapResult, type FodmapTable } from './fodmap';
 
 const isPrep = (v: unknown): v is Prep => typeof v === 'string' && (PREPS as readonly string[]).includes(v);
 
@@ -103,6 +104,8 @@ export interface StoredScoringIngredient {
   starchForm?: string | null;
   /** Whether the fruit or vegetable is blended or juiced (re-classifies its sugars as free). */
   prep?: Prep | null;
+  /** Whether the water the food boiled in stays in the dish or is poured off (FODMAP retention). */
+  liquid?: 'kept' | 'drained' | null;
 }
 
 /** Pick the scoring fields from a stored frontmatter ingredient — shared by the
@@ -117,6 +120,7 @@ export function storedScoringFields(ing: Record<string, unknown>): StoredScoring
     cooking: isCookingMethod(ing.cooking) ? ing.cooking : undefined,
     starchForm: ing.starchForm === 'dough' ? 'dough' : undefined,
     prep: isPrep(ing.prep) ? ing.prep : undefined,
+    liquid: ing.liquid === 'kept' || ing.liquid === 'drained' ? ing.liquid : undefined,
   };
 }
 
@@ -194,13 +198,37 @@ export interface RecipeScore {
   scores: ScoreResult;
 }
 
-/** Recompute a recipe's macros + six scores from its stored ingredients + food data. */
+/**
+ * The FODMAP estimate's ingredient lines: the raw grams with the food's FODMAP components
+ * (src/data/fodmap.json), its class and how it is cooked. A matched food with no FODMAP entry
+ * leaves the dish without an estimate (null), so a gap never reads as "low".
+ */
+export function fodmapFor(ingredients: StoredScoringIngredient[], servings: number, table: FodmapTable): FodmapResult | null {
+  const lines: FodmapLine[] = [];
+  for (const ing of ingredients) {
+    if (ing.excludeFromNutrition || ing.fdcId == null || !(ing.grams && ing.grams > 0)) continue;
+    const e = table[String(ing.fdcId)];
+    if (!e) return null;
+    const [fructan_g, gos_g, fructose_g, glucose_g, lactose_g, sorbitol_g, mannitol_g] = e.v;
+    lines.push({
+      rawGrams: ing.grams,
+      fodmap: { fructan_g, gos_g, fructose_g, glucose_g, lactose_g, sorbitol_g, mannitol_g },
+      foodClass: e.c,
+      cooking: ing.cooking ?? null,
+      liquid: ing.liquid ?? null,
+    });
+  }
+  return computeFodmap(lines, servings);
+}
+
+/** Recompute a recipe's macros + seven scores from its stored ingredients + food data. */
 export function scoreRecipe(
   ingredients: StoredScoringIngredient[],
   options: RecipeScoringOptions,
   foodById: Map<number, FoodRecord>,
   foodScoring: Record<string, FoodScoring>,
   polyphenols: PolyphenolTable,
+  fodmapTable?: FodmapTable,
 ): RecipeScore {
   const { servings, ...scoreOptions } = options;
   const macro = computeMacros(
@@ -214,6 +242,10 @@ export function scoreRecipe(
         scoreOptions,
       )
     : {};
+  if (fodmapTable && macro.contributingCount) {
+    const fodmap = fodmapFor(ingredients, servings, fodmapTable);
+    if (fodmap) scores.fodmap = fodmap;
+  }
   return { macro, scores };
 }
 
@@ -233,6 +265,8 @@ export const INFLAMMATION_CREDIT = 'Inflammatory potential (estimate; pooled com
 export const AROMATIC_CREDIT = 'Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)';
 
 /** Credit line for the cooking retention + yield tables (cooking.ts). */
+export const FODMAP_CREDIT = 'FODMAP estimate (Varney 2017 cut-offs; fructans and GOS from IFCT 2017, Neyrinck 2020, Natale 2025, Ferjančič 2024, Pejcz 2024 and AFCD)';
+
 export const COOKING_FACTORS_CREDIT = 'USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields';
 
 /**
@@ -264,5 +298,6 @@ export function dataSourcesFor(
   if (scores.inflammation?.aromaticAdjustment) sources.push(AROMATIC_CREDIT);
   if (scores.balance) sources.push('Nutrient-Rich Foods Index (NRF9.3)');
   if (scores.processing) sources.push('NOVA food classification (energy-weighted)');
+  if (scores.fodmap) sources.push(FODMAP_CREDIT);
   return sources;
 }

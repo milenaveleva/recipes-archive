@@ -190,6 +190,24 @@ nutrition:
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 55.176
+    ratios:
+      oligos: 53.535
+      fructose: 0.912
+      polyols: 2.369
+      lactose: 0
+    perServing:
+      fructan_g: 9.583
+      gos_g: 1.829
+      excessFructose_g: 0.137
+      lactose_g: 0
+      sorbitol_g: 0.093
+      mannitol_g: 0.855
+    method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
@@ -202,6 +220,7 @@ nutrition:
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; fructans and GOS from IFCT 2017, Neyrinck 2020, Natale 2025, Ferjančič 2024, Pejcz 2024 and AFCD)
 createdAt: "2026-11-29"
 ---
 

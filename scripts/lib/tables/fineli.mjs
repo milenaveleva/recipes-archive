@@ -36,7 +36,10 @@
  *   - fat classes FASAT / FAMCIS (monounsaturated cis) / FAPU / FATRN are g per 100 g food;
  *     F20D5N3 (EPA), F22D6N3 (DHA), F18D3N3 (ALA) are mg per 100 g food → g;
  *   - vitA_ug = VITA (already µg retinol activity equivalents); vitE_mg = VITE (α-tocopherol);
- *   - sodium_mg = NA, or salt (NACL, mg) / 2.5 when NA is absent.
+ *   - sodium_mg = NA, or salt (NACL, mg) / 2.5 when NA is absent;
+ *   - FODMAP components: fructose_g = FRUS, glucose_g = GLUS, lactose_g = LACS (anhydrous; the
+ *     table states no hydrate). Fineli publishes polyols only as the SUGOH total and no fructan
+ *     or raffinose-family component, so no sorbitol_g, mannitol_g, fructan_g or gos_g.
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -79,6 +82,7 @@ const DIRECT = [
   ['FASAT', 'satFat_g', 1], ['FAMCIS', 'monoFat_g', 1], ['FAPU', 'polyFat_g', 1], ['FATRN', 'transFat_g', 1],
   ['F20D5N3', 'epa_g', 0.001], ['F22D6N3', 'dha_g', 0.001], ['F18D3N3', 'ala_g', 0.001],
   ['CHOLE', 'cholesterol_mg', 1], ['FIBC', 'fiber_g', 1], ['SUGAR', 'sugar_g', 1], ['SUGOH', 'polyol_g', 1],
+  ['FRUS', 'fructose_g', 1], ['GLUS', 'glucose_g', 1], ['LACS', 'lactose_g', 1],
   ['K', 'potassium_mg', 1], ['CA', 'calcium_mg', 1], ['MG', 'magnesium_mg', 1], ['FE', 'iron_mg', 1],
   ['VITA', 'vitA_ug', 1], ['VITC', 'vitC_mg', 1], ['VITE', 'vitE_mg', 1],
 ];
