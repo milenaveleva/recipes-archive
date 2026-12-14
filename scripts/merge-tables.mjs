@@ -39,7 +39,7 @@ const outDir = args.includes('--out') ? args[args.indexOf('--out') + 1] : null;
 if (!outDir) throw new Error('--out <dir> is required');
 
 /** Table order: the tie-break for the primary record and the order twins lend values in. */
-const ORDER = ['CUSTOM', 'US-FDC', 'UK-COFID', 'FR-CIQUAL', 'AU-AFCD', 'CA-CNF', 'DE-BLS', 'CH-SWISS', 'SE-SLV', 'NO-MVT', 'FI-FINELI', 'DK-FRIDA', 'PT-INSA', 'JP-MEXT', 'TW-FDA', 'BR-TACO'];
+const ORDER = ['CUSTOM', 'US-FDC', 'UK-COFID', 'FR-CIQUAL', 'AU-AFCD', 'CA-CNF', 'DE-BLS', 'CH-SWISS', 'SE-SLV', 'NO-MVT', 'FI-FINELI', 'DK-FRIDA', 'PT-INSA', 'IT-CREA', 'JP-MEXT', 'TW-FDA', 'BR-TACO'];
 const rank = (s) => (ORDER.includes(s) ? ORDER.indexOf(s) : ORDER.length);
 
 // Words that carry no identity beyond nameKey's own filler: the default raw state, catalogue
@@ -86,7 +86,7 @@ const near = (a, b, abs, rel) => a == null || b == null || Math.abs(a - b) <= Ma
 const sameFood = (a, b) => near(a.water_g, b.water_g, 6, 0.12) && near(a.protein_g, b.protein_g, 1.5, 0.3) && near(a.fat_g, b.fat_g, 1.5, 0.3);
 
 const UNCERTAIN = {};
-for (const id of ['mext', 'taco', 'taiwan', 'tca']) {
+for (const id of ['mext', 'taco', 'taiwan', 'tca', 'crea']) {
   const f = `${HERE}lib/tables/names/${id}-uncertain.json`;
   if (existsSync(f)) for (const [code, why] of Object.entries(JSON.parse(readFileSync(f, 'utf8')))) UNCERTAIN[`${SOURCES[id].source}:${code}`] = why;
 }

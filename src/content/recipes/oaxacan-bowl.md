@@ -241,15 +241,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.144
+    load: 15.079
     ratios:
-      oligos: 13.662
+      oligos: 13.596
       fructose: 2.444
       polyols: 0.52
       lactose: 0
     perServing:
-      fructan_g: 2.449
-      gos_g: 0.804
+      fructan_g: 2.439
+      gos_g: 0.803
       excessFructose_g: 0.367
       lactose_g: 0
       sorbitol_g: 0.104
@@ -265,7 +265,7 @@ nutrition:
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
-    - FODMAP estimate (Varney 2017 cut-offs; fructans and GOS from IFCT 2017, Neyrinck 2020, Natale 2025, Ferjančič 2024, Pejcz 2024 and AFCD)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-11-29"
 ---
 

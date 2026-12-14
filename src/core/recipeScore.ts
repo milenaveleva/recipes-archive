@@ -257,6 +257,8 @@ export const NATIONAL_TABLE_CREDITS: Record<string, string> = {
   'AU-AFCD': 'FSANZ Australian Food Composition Database Release 3',
   'CH-SWISS': 'Swiss Food Composition Database V 7.1 (FSVO)',
   'DK-FRIDA': 'Frida Danish Food Composition Database 6.1 (DTU Food Institute)',
+  'PT-INSA': 'Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026',
+  'IT-CREA': 'Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)',
 };
 
 /** Credit line for the inflammation score (inflammatory-potential estimate). */
@@ -265,7 +267,7 @@ export const INFLAMMATION_CREDIT = 'Inflammatory potential (estimate; pooled com
 export const AROMATIC_CREDIT = 'Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)';
 
 /** Credit line for the cooking retention + yield tables (cooking.ts). */
-export const FODMAP_CREDIT = 'FODMAP estimate (Varney 2017 cut-offs; fructans and GOS from IFCT 2017, Neyrinck 2020, Natale 2025, Ferjančič 2024, Pejcz 2024 and AFCD)';
+export const FODMAP_CREDIT = 'FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)';
 
 export const COOKING_FACTORS_CREDIT = 'USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields';
 

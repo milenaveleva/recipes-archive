@@ -1,0 +1,514 @@
+{
+  "IT-CREA:000125": {
+    "keep": false,
+    "reason": "cooked (boiled)"
+  },
+  "IT-CREA:000500": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "IT-CREA:000560": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "IT-CREA:000580": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "IT-CREA:000590": {
+    "keep": false,
+    "reason": "breadth: uncommon bread variant"
+  },
+  "IT-CREA:001000": {
+    "keep": false,
+    "reason": "flavoured cracker"
+  },
+  "IT-CREA:001010": {
+    "keep": false,
+    "reason": "flavoured cracker"
+  },
+  "IT-CREA:002500": {
+    "keep": false,
+    "reason": "breadth: sweet or enriched bakery item"
+  },
+  "IT-CREA:003000": {
+    "keep": false,
+    "reason": "breakfast cereal product"
+  },
+  "IT-CREA:005001": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005002": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005003": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005004": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005050": {
+    "keep": false,
+    "reason": "breadth: growing or packaging variant of a kept food"
+  },
+  "IT-CREA:005131": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005132": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005134": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005136": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005435": {
+    "keep": false,
+    "reason": "breadth: growing or packaging variant of a kept food"
+  },
+  "IT-CREA:005436": {
+    "keep": false,
+    "reason": "breadth: growing or packaging variant of a kept food"
+  },
+  "IT-CREA:005441": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005442": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005443": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005466": {
+    "keep": false,
+    "reason": "breadth: growing or packaging variant of a kept food"
+  },
+  "IT-CREA:005600": {
+    "keep": false,
+    "reason": "mixed or averaged entry"
+  },
+  "IT-CREA:005610": {
+    "keep": false,
+    "reason": "mixed or averaged entry"
+  },
+  "IT-CREA:005740": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005741": {
+    "keep": false,
+    "reason": "cooked (steamed)"
+  },
+  "IT-CREA:005750": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:005751": {
+    "keep": false,
+    "reason": "cooked (steamed)"
+  },
+  "IT-CREA:006200": {
+    "keep": true,
+    "reason": "fungus (\"truffle\" matched confectionery)"
+  },
+  "IT-CREA:006620": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:006630": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:006640": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:006990": {
+    "keep": false,
+    "reason": "mixed or averaged entry"
+  },
+  "IT-CREA:007053": {
+    "keep": false,
+    "reason": "processed (almond added)"
+  },
+  "IT-CREA:007130": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:007140": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:007150": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:007160": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:007170": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:007180": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:007261": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:007262": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:007263": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:007264": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:007265": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:007480": {
+    "keep": true,
+    "reason": "fruit (\"custard\" matched dessert)"
+  },
+  "IT-CREA:008001": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:008002": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:008003": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:008005": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:008006": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:008007": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:008011": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:008012": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:008605": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:008840": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:008850": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:008930": {
+    "keep": false,
+    "reason": "fruit juice blend"
+  },
+  "IT-CREA:009799": {
+    "keep": false,
+    "reason": "mixed or averaged entry"
+  },
+  "IT-CREA:120210": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:120220": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:120240": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:120250": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:120290": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:120400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:120710": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:120810": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:120920": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:121100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:121200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:121310": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:121320": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:121330": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:121420": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:121430": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:121490": {
+    "keep": false,
+    "reason": "breaded fish product"
+  },
+  "IT-CREA:121500": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:121600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:121710": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:121720": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:121800": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:121900": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:122200": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:122500": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:122600": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:122700": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:122900": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:123110": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:123220": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:123300": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:123400": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:124010": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:124050": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:124100": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species"
+  },
+  "IT-CREA:127110": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:128110": {
+    "keep": false,
+    "reason": "breadth: uncommon fish species or duplicate form"
+  },
+  "IT-CREA:160400": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:160420": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:160430": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:160810": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:160820": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:160830": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:160840": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:160850": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:160860": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:161200": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:162010": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:162030": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:162040": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:163200": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:164400": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:164810": {
+    "keep": true,
+    "reason": "mozzarella is a cheese, not milk"
+  },
+  "IT-CREA:164811": {
+    "keep": false,
+    "reason": "breadth: regional cultivar or variety of a kept food"
+  },
+  "IT-CREA:164820": {
+    "keep": true,
+    "reason": "mozzarella is a cheese, not milk"
+  },
+  "IT-CREA:166010": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:166070": {
+    "keep": false,
+    "reason": "breadth: uncommon cheese"
+  },
+  "IT-CREA:181500": {
+    "keep": false,
+    "reason": "breadth: duplicate form of a kept egg"
+  },
+  "IT-CREA:183800": {
+    "keep": false,
+    "reason": "breadth: duplicate form of a kept egg"
+  },
+  "IT-CREA:185010": {
+    "keep": false,
+    "reason": "breadth: uncommon egg"
+  },
+  "IT-CREA:189010": {
+    "keep": false,
+    "reason": "breadth: uncommon egg"
+  },
+  "IT-CREA:194000": {
+    "keep": false,
+    "reason": "supplement"
+  },
+  "IT-CREA:217000": {
+    "keep": false,
+    "reason": "sweet confection (almond paste)"
+  },
+  "IT-CREA:403010": {
+    "keep": false,
+    "reason": "liqueur or aromatised wine drink"
+  },
+  "IT-CREA:407010": {
+    "keep": false,
+    "reason": "liqueur or aromatised wine drink"
+  },
+  "IT-CREA:407510": {
+    "keep": false,
+    "reason": "liqueur or aromatised wine drink"
+  },
+  "IT-CREA:905100": {
+    "keep": false,
+    "reason": "dish: dried soup"
+  }
+}

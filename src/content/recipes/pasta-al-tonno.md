@@ -197,7 +197,7 @@ nutrition:
     lowFodmap: false
     load: 8.667
     ratios:
-      oligos: 7.585
+      oligos: 7.586
       fructose: 2.149
       polyols: 0.015
       lactose: 0
@@ -220,7 +220,7 @@ nutrition:
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
-    - FODMAP estimate (Varney 2017 cut-offs; fructans and GOS from IFCT 2017, Neyrinck 2020, Natale 2025, Ferjančič 2024, Pejcz 2024 and AFCD)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-11-22"
 ---
 

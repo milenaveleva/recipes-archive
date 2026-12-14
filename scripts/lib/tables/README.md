@@ -1,13 +1,13 @@
 # Food-composition tables
 
-The combined food database is built from 15 national food-composition tables, each read into one shared record shape, filtered to plain ingredients, categorised, cut to common foods, then merged.
+The combined food database is built from 16 national food-composition tables, each read into one shared record shape, filtered to plain ingredients, categorised, cut to common foods, then merged.
 
-1. **Fetch.** `scripts/food-tables.json` lists every table (publisher, version, licence, files with sha256); `node scripts/fetch-food-tables.mjs [--only <id>]` downloads them into the git-ignored `scripts/data-raw/tables/<id>/`. Fineli refuses automated clients and is downloaded by hand.
+1. **Fetch.** `scripts/food-tables.json` lists every table (publisher, version, licence, files with sha256); `node scripts/fetch-food-tables.mjs [--only <id>]` downloads them into the git-ignored `scripts/data-raw/tables/<id>/`. Fineli refuses automated clients and is downloaded by hand; the Italian CREA tables exist only as one web page per food and are crawled by `node scripts/fetch-crea.mjs` (robots.txt checked, one request at a time, every page cached so a rerun resumes).
 2. **Read.** `scripts/lib/tables/<id>.mjs` exports `readTable({ root })`, returning every food of the table as a TableFood (`contract.mjs`: USDA nutrient definitions, an fdcId band per table, English and native names, food/dish kind, per-value provenance). `node scripts/read-tables.mjs [--only <id>] [--out <dir>]` runs the readers and reports coverage and contract problems.
-3. **Name.** Tables without English names get hand-written ones in `names/<id>.json` (MEXT, TACO, the Portuguese TCA, Taiwan's unnamed foods); the less certain ones are listed with a reason in `names/<id>-uncertain.json`. Taiwan, BLS and TCA food codes are assigned stable fdcIds kept in `ids/<id>.json`.
+3. **Name.** Tables without English names get hand-written ones in `names/<id>.json` (MEXT, TACO, the Portuguese TCA, Taiwan's unnamed foods), and `names/crea.json` corrects the CREA site's English names where they are wrong or misleading for matching; the less certain ones are listed with a reason in `names/<id>-uncertain.json`. Taiwan, BLS and TCA food codes are assigned stable fdcIds kept in `ids/<id>.json`.
 4. **Filter.** `filter.mjs` keeps plain ingredients and drops dishes, land-animal meat, offal, cooked forms, supplements, animal milk, branded, sweetened, flavoured and fortified products, desserts, snacks and drinks; dried and freeze-dried forms stay. Hand decisions per food are in `filter-overrides/<id>.json` (`"<source>:<code>"` → `{ keep, reason }`) and win over the rules. `node scripts/filter-tables.mjs [--only <id>] [--out <dir>]` reports what each rule keeps and drops, and writes the kept and dropped lists for review.
 
-5. **Categorise and cut.** Foods a table publishes without a food group (Sweden ships none) get a reviewed USDA category in `category-overrides.json`, which the filter's category rules see too. `filter-overrides/breadth-*.json` hold the owner's cut to common breads, cheeses and widely sold fish and seafood; they load after the per-table files and win over them. Frida's and the TCA's cut to the same common foods sits in their per-table files, each entry's reason starting "breadth:".
+5. **Categorise and cut.** Foods a table publishes without a food group (Sweden ships none) get a reviewed USDA category in `category-overrides.json`, which the filter's category rules see too. `filter-overrides/breadth-*.json` hold the owner's cut to common breads, cheeses and widely sold fish and seafood; they load after the per-table files and win over them. Frida's, the TCA's and CREA's cut to the same common foods (CREA's also drops regional cultivars of a kept food) sits in their per-table files, each entry's reason starting "breadth:".
 6. **Merge.** `node scripts/merge-tables.mjs --out <dir>` folds the kept foods of every table and the custom records (`src/data/custom-foods.json`) into one de-duplicated list (`merged.json`): foods whose names reduce to the same identity key and whose water, protein and fat agree within national sample spread become one food built from the most complete record (USDA on ties), its gaps filled from the others, every value naming its source and `aliases` listing the folded records' fdcIds. Records whose core values are copied from another table never lead beside a measured twin, fold into the measured food with the same values under any name, and are otherwise dropped unless a recipe uses them. Same-name foods whose values disagree, and the uncertain names, are written to `conflicts.json` for the owner's review.
 7. **FODMAP components.** Readers emit free fructose, glucose and lactose, sorbitol, mannitol, fructans and raffinose-family GOS where their table publishes them (`contract.mjs`). `node scripts/build-fodmap.mjs --merged <dir>/merged.json --out <dir>` gives every merged food all seven, each marked measured, borrowed or estimated with its source (method and literature sources in `scripts/lib/fodmap/README.md`), and `node scripts/bundle-fodmap.mjs --dir <dir>` writes them for the bundled foods to `src/data/fodmap.json`.
 
@@ -30,6 +30,7 @@ The combined food database is built from 15 national food-composition tables, ea
 | bls | Bundeslebensmittelschlüssel (BLS) 4.0 | CC BY 4.0 |
 | frida | Frida, the Danish Food Composition Database 6.1 (DTU Food) | CC BY 4.0 |
 | tca | Tabela da Composição de Alimentos v 7.1 (INSA, Portugal) | reuse with visible source attribution (INSA conditions of use) |
+| crea | Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Alimenti e Nutrizione, Italy) | reuse for any purpose with the original source credited (site terms) |
 
 ## References
 
@@ -46,5 +47,7 @@ The combined food database is built from 15 national food-composition tables, ea
 - **Public Health England**, 2021. *McCance and Widdowson's Composition of Foods Integrated Dataset (CoFID)*.
 - **FSANZ**, 2025. *Australian Food Composition Database, Release 3*.
 - **Federal Food Safety and Veterinary Office**. *Swiss Food Composition Database*. https://naehrwertdaten.ch/
+- **Marletta L, Camilli E (eds.)**, 2019. *Tabelle di composizione degli alimenti, Aggiornamento 2019*. CREA Centro di ricerca Alimenti e Nutrizione, Roma. https://www.alimentinutrizione.it/sezioni/tabelle-nutrizionali
 - **THL**, 2019. *Fineli, Finnish food composition database, Release 20*. https://fineli.fi/
+- **FAO/INFOODS**, 2012. *FAO/INFOODS Guidelines for Converting Units, Denominators and Expressions, version 1.0* (fatty-acid conversion factors after Weihrauch 1977). FAO, Rome.
 - **NEPA/UNICAMP**, 2011. *Tabela Brasileira de Composição de Alimentos (TACO), 4th ed.* Campinas.

@@ -624,5 +624,19 @@
       }
     ],
     "fetchedAt": "2026-12-14"
+  },
+  {
+    "id": "crea",
+    "name": "Tabelle di composizione degli alimenti (CREA Alimenti e Nutrizione, Italy)",
+    "publisher": "CREA — Consiglio per la ricerca in agricoltura e l’analisi dell’economia agraria, Centro di ricerca Alimenti e Nutrizione, Italy",
+    "version": "Aggiornamento 2019 (website last updated December 2019)",
+    "url": null,
+    "page": "https://www.alimentinutrizione.it/sezioni/tabelle-nutrizionali",
+    "licence": "Reuse for any purpose (scientific, educational, commercial…) provided intellectual property is respected and the original source is credited — cite, as the site asks: Tabelle di composizione degli alimenti, Aggiornamento 2019 - Website a cura di L. Marletta e E. Camilli. CREA Centro di ricerca Alimenti e Nutrizione, https://www.crea.gov.it/alimenti-e-nutrizione e https://www.alimentinutrizione.it",
+    "licenceUrl": "https://www.alimentinutrizione.it/tabelle-di-composizione-degli-alimenti",
+    "licenceNote": "Page \"Tabelle di composizione degli alimenti\": \"I dati possono essere consultati dal sito liberamente da tutti gli interessati, dal consumatore all’esperto, e se utilizzati per diversi scopi (scientifici, educativi, commerciali…) si chiede di rispettare i diritti di proprietà intellettuale e riportare la fonte originale. Riferimento: Tabelle di composizione degli alimenti, Aggiornamento 2019 - Website a cura di L. Marletta e E. Camilli\". Site footer: \"Dati e testi di www.alimentinutrizione.it non possono essere copiati o in altro modo riprodotti o trasmessi in qualsiasi forma e con qualsiasi mezzo […] senza una chiara indicazione della fonte originale. Il riferimento è: CREA Centro di ricerca Alimenti e Nutrizione Pagina web: https://www.crea.gov.it/alimenti-e-nutrizione e Pagina web: https://www.alimentinutrizione.it\". robots.txt (Joomla defaults) disallows only the CMS system folders.",
+    "manual": "The table is published only as one web page per food: run node scripts/fetch-crea.mjs, which reads the food list and caches every food page in scripts/data-raw/tables/crea/pages/ (one request at a time, resumable).",
+    "files": [],
+    "fetchedAt": "2026-12-14"
   }
 ]

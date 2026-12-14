@@ -51,12 +51,18 @@ if (!mergedFile || !outDir) throw new Error('--merged <file> and --out <dir> are
 export const FIELDS = ['fructan_g', 'gos_g', 'fructose_g', 'glucose_g', 'lactose_g', 'sorbitol_g', 'mannitol_g'];
 const PLANT_ONLY = ['fructan_g', 'gos_g', 'sorbitol_g', 'mannitol_g'];
 // Tables whose fructan_g holds only inulin or named short-chain parts, not total fructan
-// (AFCD's Inulin column, CNF's "Fructans (inulin)", MEXT's kestose/nystose/inulin remarks):
+// (AFCD's Inulin column, CNF's "Fructans (inulin)", MEXT's kestose/nystose/inulin remarks,
+// CREA's "Fruttoligosaccaridi", named FOS):
 // a lower bound for the food, never a donor. GOS as raffinose + stachyose is the Monash
 // definition the Varney cut-off is set on, so table GOS sums count in full.
-const PARTIAL_FRUCTAN = /^(AU-AFCD|CA-CNF|JP-MEXT):/;
+const PARTIAL_FRUCTAN = /^(AU-AFCD|CA-CNF|JP-MEXT|IT-CREA):/;
 const sourceOf = (f, field) => f.sources?.[field] ?? `${f.source}:${f.code}`;
-const isPartial = (f, field) => field === 'fructan_g' && PARTIAL_FRUCTAN.test(sourceOf(f, field));
+// CREA publishes raffinose alone as its oligosaccharide (no stachyose or verbascose): a lower
+// bound on GOS in the same way.
+const PARTIAL_GOS = /^IT-CREA:/;
+const isPartial = (f, field) => (field === 'fructan_g' && PARTIAL_FRUCTAN.test(sourceOf(f, field)))
+  || (field === 'gos_g' && PARTIAL_GOS.test(sourceOf(f, field)));
+const PARTIAL_LABEL = { fructan_g: 'inulin or FOS only', gos_g: 'raffinose only' };
 // A value its own table states it copied from another food or estimated (Frida's provenance):
 // kept as the food's value under that label, never a donor.
 const statedQuality = (f, field) => f.quality?.[field] ?? null;
@@ -257,10 +263,10 @@ function dryShareOf(f) {
 // Sweetened or flavoured dairy: its sugars are not all lactose.
 const SWEETENED = /\b(sweeten\w*|sugar\w*|flavou?r\w*|fruit\w*|chocolate|cocoa|vanilla|honey|maple|ice cream|dessert|pudding|custard|eggnog|shakes?|smoothie|frozen yog\w*|condensed|caramel|dulce|jam|strawberr\w*|raspberr\w*|blueberr\w*|cherr\w*|peach\w*|banana|mango|apple|lemon|coffee|mocha|cereal|granola)\b/i;
 
-/** A partial table value (inulin only) is a floor: it wins when the borrowed total is lower. */
+/** A partial table value (inulin only, or raffinose alone) is a floor: it wins when the borrowed total is lower. */
 function applyFloor(rec, field) {
   const fl = rec.floor?.[field];
-  if (fl && fl.v > rec.v[field]) { rec.v[field] = fl.v; rec.q[field] = 'measured'; rec.s[field] = `${fl.s} (inulin only, lower bound)`; tally[field].floor++; }
+  if (fl && fl.v > rec.v[field]) { rec.v[field] = fl.v; rec.q[field] = 'measured'; rec.s[field] = `${fl.s} (${PARTIAL_LABEL[field]}, lower bound)`; tally[field].floor++; }
 }
 
 // --- fill
