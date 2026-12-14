@@ -190,14 +190,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.428
+    load: 28.43
     ratios:
-      oligos: 28.163
+      oligos: 28.164
       fructose: 0.429
       polyols: 0.103
       lactose: 0
     perServing:
-      fructan_g: 5.529
+      fructan_g: 5.53
       gos_g: 0.103
       excessFructose_g: 0.064
       lactose_g: 0

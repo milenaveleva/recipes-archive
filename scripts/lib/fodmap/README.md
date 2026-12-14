@@ -6,7 +6,7 @@ Every merged food carries seven FODMAP components per 100 g raw food: fructans, 
 
 `scripts/build-fodmap.mjs` fills each component of each food from the first source that has it:
 
-1. **Measured**: the food's own national-table value (free sugars and lactose in most tables; sorbitol and mannitol in BLS, MEXT, AFCD and CNF; fructans and GOS in AFCD, CNF and a few USDA records).
+1. **Measured**: the food's own national-table value (free sugars and lactose in most tables; sorbitol and mannitol in BLS, MEXT, AFCD and CNF; GOS as raffinose + stachyose, the Monash definition the Varney cut-off is set on, in AFCD and a few USDA records). Table fructan values that hold only inulin or named short-chain parts (AFCD, CNF, MEXT) are not total fructan: they lend no value to other foods and act only as a lower bound on the food's own borrowed value.
 2. **Borrowed from the species**: the median, per gram of dry matter, of every measured value of the same food (`species.mjs` resolves a food name to a species), from the tables and the literature files in `sources/`, scaled to the food's own dry matter, so dried, fresh and flour forms share one measurement. Values measured on cooked or canned food count only when the species has no uncooked one.
 3. **Borrowed from the botanical family**: the same median over the species' family (onion family, wheat tribe, pulses, stone and pome fruit, mushrooms, …), scaled by a processing factor where the species has had a step its family has not (yeast bread keeps about half the flour's fructans). This and the species step are the compiler rules of Liljebo 2020.
 4. **None by nature** (estimated): lactose outside dairy, and fructans, GOS and polyols in animal foods, fats and oils, plain sugars, salt and spirits.
@@ -36,7 +36,7 @@ Each file in `sources/` holds one publication's per-food values.
 - `name`: English, in the "Head, qualifier" style of the merged list ("Beans, kidney, dried"); the paper's own name goes in `nameOriginal` when it differs.
 - `state`: `raw`, `dried`, `flour`, `canned`, `frozen`, `cooked-drained`, `cooked`, `sprouted`, `fermented`, `roasted`, `as-sold` (a processed food such as bread or pasta, as bought).
 - `basis`: `fresh` (per 100 g food as analysed) or `dry` (per 100 g dry matter, with `moisture_g` when the paper gives it).
-- Components in g per 100 g, as published, converted from mg or per-serving values: `fructan_g` (total fructans), `fos_g` and `inulin_g` when only those are reported, `raffinose_g`, `stachyose_g`, `verbascose_g`, `ajugose_g`, `gos_g` when only a total is reported, `fructose_g`, `glucose_g`, `lactose_g`, `sorbitol_g`, `mannitol_g`. A component below the detection limit is 0 and noted; a component not analysed is omitted.
+- Components in g per 100 g, as published, converted from mg or per-serving values: `fructan_g` (total fructans), `fos_g` and `inulin_g` when only those are reported (recorded, but they lend no fructan value: only a total-fructan assay counts), `raffinose_g`, `stachyose_g`, `verbascose_g`, `ajugose_g`, `gos_g` when only a total is reported, `fructose_g`, `glucose_g`, `lactose_g`, `sorbitol_g`, `mannitol_g`. A component below the detection limit is 0 and noted; a component not analysed is omitted.
 - `table` names where in the paper the value sits; `n` the number of samples; `note` anything a reader needs (variety, mean of several cultivars, range).
 
 ## References

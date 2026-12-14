@@ -46,6 +46,13 @@ if (!mergedFile || !outDir) throw new Error('--merged <file> and --out <dir> are
 
 export const FIELDS = ['fructan_g', 'gos_g', 'fructose_g', 'glucose_g', 'lactose_g', 'sorbitol_g', 'mannitol_g'];
 const PLANT_ONLY = ['fructan_g', 'gos_g', 'sorbitol_g', 'mannitol_g'];
+// Tables whose fructan_g holds only inulin or named short-chain parts, not total fructan
+// (AFCD's Inulin column, CNF's "Fructans (inulin)", MEXT's kestose/nystose/inulin remarks):
+// a lower bound for the food, never a donor. GOS as raffinose + stachyose is the Monash
+// definition the Varney cut-off is set on, so table GOS sums count in full.
+const PARTIAL_FRUCTAN = /^(AU-AFCD|CA-CNF|JP-MEXT):/;
+const sourceOf = (f, field) => f.sources?.[field] ?? `${f.source}:${f.code}`;
+const isPartial = (f, field) => field === 'fructan_g' && PARTIAL_FRUCTAN.test(sourceOf(f, field));
 const FIELDS_ALL = [...FIELDS, 'water_g'];
 const factorOf = new Map(SPECIES.map(([id, , , o = {}]) => [id, o.factor ?? 1]));
 
@@ -85,8 +92,9 @@ for (const file of readdirSync(SRC).filter((x) => x.endsWith('.json')).sort()) {
   const id = file.replace(/\.json$/, '');
   for (const food of src.foods) {
     const v = {};
-    const fructan = food.fructan_g ?? (food.fos_g != null || food.inulin_g != null ? (food.fos_g ?? 0) + (food.inulin_g ?? 0) : null);
-    if (fructan != null) v.fructan_g = fructan;
+    // Only a total-fructan assay counts: FOS or inulin alone understate wheat and onion
+    // fructans, so a source giving only those lends no fructan value.
+    if (food.fructan_g != null) v.fructan_g = food.fructan_g;
     const parts = ['raffinose_g', 'stachyose_g', 'verbascose_g', 'ajugose_g'].filter((k) => food[k] != null);
     const gos = food.gos_g ?? (parts.length ? parts.reduce((s, k) => s + food[k], 0) : null);
     if (gos != null) v.gos_g = gos;
@@ -104,6 +112,7 @@ const COOKED_STATES = new Set(['cooked', 'cooked-drained', 'canned']);
 // values but lend none, and their water says nothing about the plain food's.
 const DERIVED = /\b(drink|beverage|milk|juice|nectar|oil|butter|paste|sauce|spread|syrup|jam|marmalade|jelly|soup|vinegar|wine|beer|liqueur|cider)\b/i;
 const plain = (f) => !DERIVED.test(f.name);
+const SNACK = /\b(cakes?|crackers?|biscuits?|cookies?|chips|crisps|bars?|muesli|granola|cereal)\b/i;
 const waterBy = new Map();
 for (const f of merged) {
   if (!f.sp || f.per100g.water_g == null || !plain(f)) continue;
@@ -137,12 +146,14 @@ for (const f of merged) {
   if (w == null || w >= 99.5 || !plain(f)) continue;
   for (const field of FIELDS) {
     const v = f.per100g[field];
-    if (v == null) continue;
-    const e = { dm: v / (100 - w), ref: f.sources?.[field] ?? `${f.source}:${f.code}`, cooked: false };
+    if (v == null || isPartial(f, field)) continue;
+    const e = { dm: v / (100 - w), ref: sourceOf(f, field), cooked: false };
     if (f.sp) { push(pools.species, f.sp.id, field, e); push(pools.family, f.sp.family, field, e); }
   }
 }
 for (const l of lit) {
+  // A drink, sauce or snack made from a species says nothing about the plain species.
+  if (!plain(l) || SNACK.test(l.name)) continue;
   const w = litWater(l);
   const cooked = COOKED_STATES.has(l.state);
   for (const [field, v] of Object.entries(l.v)) {
@@ -222,18 +233,25 @@ function dryShareOf(f) {
   return w != null && w < 100 ? (100 - w) / 100 : null;
 }
 
+/** A partial table value (inulin only) is a floor: it wins when the borrowed total is lower. */
+function applyFloor(rec, field) {
+  const fl = rec.floor?.[field];
+  if (fl && fl.v > rec.v[field]) { rec.v[field] = fl.v; rec.q[field] = 'measured'; rec.s[field] = `${fl.s} (inulin only, lower bound)`; tally[field].floor++; }
+}
+
 // --- fill
 const out = {};
-const tally = Object.fromEntries(FIELDS.map((f) => [f, { measured: 0, species: 0, family: 0, zero: 0, category: 0 }]));
+const tally = Object.fromEntries(FIELDS.map((f) => [f, { measured: 0, species: 0, family: 0, zero: 0, category: 0, floor: 0 }]));
 for (const f of targets) {
   const dmShare = dryShareOf(f);
   const rec = { v: {}, q: {}, s: {}, c: classOf(f) };
   for (const field of FIELDS) {
     const own = f.per100g[field];
-    if (own != null) {
-      rec.v[field] = own; rec.q[field] = 'measured'; rec.s[field] = f.sources?.[field] ?? `${f.source}:${f.code}`;
+    if (own != null && !isPartial(f, field)) {
+      rec.v[field] = own; rec.q[field] = 'measured'; rec.s[field] = sourceOf(f, field);
       tally[field].measured++; continue;
     }
+    if (own != null) (rec.floor ??= {})[field] = { v: own, s: sourceOf(f, field) };
     const zero = zeroReason(f, field);
     // A zero by nature outranks borrowing for components the food cannot hold.
     if (zero) { rec.v[field] = 0; rec.q[field] = 'estimated'; rec.s[field] = `none:${zero}`; tally[field].zero++; continue; }
@@ -248,13 +266,13 @@ for (const f of targets) {
         fam = FAMILY_FALLBACK[fam];
       }
     }
-    if (hit) { rec.v[field] = r4(hit.v); rec.q[field] = 'borrowed'; rec.s[field] = hit.s; tally[field][hit.t]++; continue; }
+    if (hit) { rec.v[field] = r4(hit.v); rec.q[field] = 'borrowed'; rec.s[field] = hit.s; tally[field][hit.t]++; applyFloor(rec, field); continue; }
     rec.v[field] = null; // category default, second pass
   }
   out[f.fdcId] = rec;
   if (dmShare && !(f.sp && OUTLIER_FAMILIES.has(f.sp.family))) {
     for (const field of FIELDS) {
-      if (rec.v[field] == null || rec.s[field]?.startsWith('none:') || rec.s[field]?.startsWith('family:')) continue;
+      if (rec.v[field] == null || rec.s[field]?.startsWith('none:') || rec.s[field]?.startsWith('family:') || rec.s[field]?.endsWith('lower bound)')) continue;
       push(categoryPool, f.category, field, { dm: rec.v[field] / (100 * dmShare), ref: rec.s[field].split(/[: ]/)[0], cooked: false });
     }
   }
@@ -269,10 +287,12 @@ for (const f of targets) {
     rec.q[field] = 'estimated';
     rec.s[field] = c ? `category:${f.category} (median of ${c.n})` : 'category:none';
     tally[field].category++;
+    applyFloor(rec, field);
   }
+  delete rec.floor;
 }
 
 writeFileSync(`${outDir}/fodmap.json`, JSON.stringify(out));
 log(`→ ${Object.keys(out).length} foods (${merged.length} merged) with all ${FIELDS.length} components → ${outDir}/fodmap.json`);
 log(`  ${merged.filter((f) => f.sp).length} foods resolved to a species`);
-for (const [field, t] of Object.entries(tally)) log(`  ${field.padEnd(11)} measured ${t.measured}, species ${t.species}, family ${t.family}, none-by-nature ${t.zero}, category ${t.category}`);
+for (const [field, t] of Object.entries(tally)) log(`  ${field.padEnd(11)} measured ${t.measured}, species ${t.species}, family ${t.family}, none-by-nature ${t.zero}, category ${t.category}, lower bound kept ${t.floor}`);
