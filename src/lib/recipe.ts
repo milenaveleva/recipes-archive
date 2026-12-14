@@ -533,8 +533,11 @@ export interface ScoreDial {
   blurb: string;
   /** Short native-value line under the label ("≈ 55, estimated"); absent when the score is. */
   caption?: string;
-  /** The 1–10 rating as a string ("1" … "10"), or "—" when the score is absent. */
+  /** The 1–10 rating as a string ("1" … "10"), or "—" when the score is absent; FODMAP shows
+   *  its load as a multiple of the cut-off instead ("0.6×", "14×"). */
   value: string;
+  /** Spoken form of `value` for screen readers ("3 out of 10", "14 times the cut-off"). */
+  ariaValue: string;
   /** Whether this score has a real value; when false, `value` is the "—" placeholder.
    *  The compact strip filters on this so it never carries a dangling "GI —" chip. */
   present: boolean;
@@ -560,6 +563,7 @@ type NutritionLike =
       balance?: { score?: number | null; band?: string | null } | null;
       fodmap?: {
         rating?: number | null;
+        load?: number | null;
         band?: string | null;
         lowFodmap?: boolean | null;
         ratios?: { oligos?: number; fructose?: number; polyols?: number; lactose?: number } | null;
@@ -615,6 +619,7 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
 
   const dial = (rating: number | null, caption?: string) => ({
     value: rating != null ? String(rating) : '—',
+    ariaValue: rating != null ? `${rating} out of 10` : 'not available',
     present: rating != null,
     tone: ratingTone(rating),
     fill: rating != null ? rating / 10 : 0,
@@ -686,13 +691,22 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
       key: 'fodmap',
       label: 'FODMAP',
       blurb:
-        'Fermentable carbohydrates per serving (FODMAPs), each group read against the Monash cut-offs of Varney 2017: fructans and GOS (oligosaccharides), fructose in excess of glucose, the polyols sorbitol and mannitol, and lactose. Fructose and polyols both draw water into the gut, so they add up; the other groups add half. “Low FODMAP” means every group is within its cut-off. Pasta and pulses boiled and drained lose part of their fructans and GOS to the water. Shown as 1 (least) to 10 — lower is better. An estimate from published values, many borrowed from similar foods; tolerance differs a lot between people and groups.',
+        'Fermentable carbohydrates per serving (FODMAPs), each group read against the Monash cut-offs of Varney 2017: fructans and GOS (oligosaccharides), fructose in excess of glucose, the polyols sorbitol and mannitol, and lactose. Fructose and polyols both draw water into the gut, so they add up; the other groups add half. “Low FODMAP” means every group is within its cut-off. Pasta and pulses boiled and drained lose part of their fructans and GOS to the water. Shown as the serving’s load in multiples of the cut-off: 1× or less is at the limit, 14× is fourteen times it. The ring is green when low, amber when moderate and red when high; it fills up to 10×. An estimate from published values, many borrowed from similar foods; tolerance differs a lot between people and groups.',
       ...dial(fodmapRatingOf(fm), fm?.rating != null ? fodmapCaption(fm) : undefined),
+      ...(fm?.rating != null && fm.load != null
+        ? { value: fodmapLoadLabel(fm.load), ariaValue: `${fodmapLoadLabel(fm.load).replace('×', '')} times the cut-off`, fill: Math.min(1, fm.load / 10) }
+        : {}),
     },
   ];
 }
 
 const FODMAP_GROUP_LABELS: Record<string, string> = { oligos: 'fructans/GOS', fructose: 'fructose', polyols: 'polyols', lactose: 'lactose' };
+
+/** The FODMAP load as a multiple of the cut-off: "0×", "0.6×", "2.4×", "14×". */
+export function fodmapLoadLabel(load: number): string {
+  if (!(load > 0)) return '0×';
+  return `${load >= 10 ? Math.round(load) : Math.round(load * 10) / 10}×`;
+}
 
 function fodmapRatingOf(fm: { rating?: number | null } | null | undefined): number | null {
   return fm?.rating != null ? fm.rating : null;

@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
+  fodmapLoadLabel,
   oliveOilSpoons,
   displayItemNote,
   formatQuantity,
@@ -484,5 +485,14 @@ describe('egg display', () => {
     expect(formatIngredientAmount({ quantity: 2, unit: 'medium', item: 'eggs', grams: 100 })).toBe('2');
     expect(formatIngredientAmount({ quantity: 3, item: 'egg yolks', grams: 51 })).toBe('3');
     expect(formatIngredientAmount({ quantity: 200, unit: 'g', item: 'eggplant', grams: 200 })).toBe('200 g');
+  });
+});
+
+describe('fodmapLoadLabel', () => {
+  it('reads the load as a multiple of the cut-off', () => {
+    expect(fodmapLoadLabel(0)).toBe('0×');
+    expect(fodmapLoadLabel(0.64)).toBe('0.6×');
+    expect(fodmapLoadLabel(2.44)).toBe('2.4×');
+    expect(fodmapLoadLabel(14.03)).toBe('14×');
   });
 });

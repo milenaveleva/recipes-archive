@@ -10,7 +10,7 @@ export default function ScoreDial({ dial, align = 'center' }: { dial: ScoreDialD
   // r = 15.9155 → circumference ≈ 100, so the arc length is the fill percentage.
   const dash = `${Math.round(dial.fill * 100)} 100`;
   const tipAlign = tipAlignClass(align);
-  const ariaValue = dial.present ? `${dial.value} out of 10` : 'not available';
+  const ariaValue = dial.ariaValue;
   return (
     <div
       className="group relative flex flex-col items-center text-center gap-1.5 rounded-xl bg-card border border-line px-3 py-4 outline-none focus-visible:ring-2 focus-visible:ring-spice focus-visible:ring-offset-2 focus-visible:ring-offset-paper"
