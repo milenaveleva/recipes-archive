@@ -141,7 +141,7 @@ export const SPECIES = [
   ['cabbage', 'brassica', /\b(cabbages?|bok choy|pak choi|kale|collards?|kohlrabi|sauerkraut|kimchi|mustard greens?|mustard,? leaves|komatsuna)\b/],
   ['agaricus', 'mushroom', /\b(button|white|brown|cremini|crimini|common|swiss brown|chestnut) mushrooms?\b|\bmushrooms?,? (white|brown|button|italian|cremini|crimini|portabell[ao]|portobell[ao]|common|champignon)\b|\b(portobell[ao]|portabell[ao]|champignons?|agaricus)\b/, { cat: /Vegetables|Spices|Soups/ }],
   ['mushroom', 'mushroom', /\b(mushrooms?|shiitake|shimeji|enoki|maitake|chanterelles?|porcini|ceps?|morels?|oyster mushrooms?|mushrooms?,? oyster|eringi|truffles?|nameko|wood ?ears?|cloud ears?|kikurage)\b/, { cat: /Vegetables|Spices|Soups/ }],
-  ['asparagus', 'other-veg', /\basparagus\b/],
+  ['asparagus', 'other-veg', /^(?!.*\broots?\b).*\basparagus\b/],
   ['fennel', 'other-veg', /\bfennel\b/],
   ['okra', 'other-veg', /\bokra\b/],
   ['chicory-leaf', 'other-veg', /\b(radicchio|endive|chicory|witlof|whitlof)\b/],

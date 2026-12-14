@@ -1,0 +1,33 @@
+{
+ "ref": {
+  "authors": "Torbica AM, Vujasinovic V, Miljic U, Radivojevic G, Filipcev B, Miljic M, Radosavljevic M",
+  "year": 2025,
+  "title": "Successful Strategy in Creating Low-FODMAP Wholegrain Bread—Simple and Global",
+  "journal": "Foods 14(2):304",
+  "doi": "10.3390/foods14020304",
+  "licence": "CC BY 4.0"
+ },
+ "method": "Lab-baked wholegrain wheat and rye yeast breads (Serbia); only the controls (standard breadmaking: 2% baker's yeast, 90 min fermentation + 30 min proof at 30 C, baked 180 C 30-35 min) are transcribed; the 6% yeast / 40 C / baking-powder / chia / psyllium low-FODMAP variants are omitted. Bread freeze-dried, extracted in boiling water; FOS, GOS, excess fructose and total polyols by HPAEC-PAD. No total-fructan assay reported, so no fructan_g. Units g/100 g 'as is' (as baked); moisture not reported. Table 2 values are given as mean +/- '(in range)' spread; individual FOS/GOS species, glucose and fructose not reported. Extra keys beyond the core schema: excess_fructose_g, polyols_total_g, gos_g.",
+ "foods": [
+  {
+   "name": "Bread, wheat, wholegrain, yeast-leavened",
+   "nameOriginal": "W control",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table 2",
+   "fos_g": 1.626,
+   "gos_g": 0.082,
+   "note": "Control: 100% wholegrain wheat flour, water 55%, 2% yeast, 1.5% salt, 0.5% sucrose, 90 min fermentation at 30 C. fos_g by HPAEC-PAD (FOS only, not total fructan), spread +/-0.608; GOS +/-0.082; FOS+GOS 1.708. Also reported (g/100 g): excess_fructose 0.036, polyols_total 0.17."
+  },
+  {
+   "name": "Bread, rye, wholegrain, yeast-leavened",
+   "nameOriginal": "R control",
+   "state": "as-sold",
+   "basis": "fresh",
+   "table": "Table 2",
+   "fos_g": 0.876,
+   "gos_g": 0.621,
+   "note": "Control: 100% wholegrain rye flour, water 63%, 2% yeast (no sourdough), 1.5% salt, 0.5% sucrose, 90 min fermentation at 30 C. fos_g by HPAEC-PAD (FOS only, not total fructan), spread +/-0.530; GOS +/-0.535; FOS+GOS 1.497. Also reported (g/100 g): excess_fructose 0.142, polyols_total 0.187."
+  }
+ ]
+}

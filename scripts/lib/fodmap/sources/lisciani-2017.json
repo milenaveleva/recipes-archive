@@ -1,0 +1,109 @@
+{
+ "ref": {
+  "authors": "Lisciani S, Gambelli L, Durazzo A, Marconi S, Camilli E, Rossetti C, Gabrielli P, Aguzzi A, Temperini O, Marletta L",
+  "year": 2017,
+  "title": "Carbohydrates Components of Some Italian Local Landraces: Garlic (Allium sativum L.)",
+  "journal": "Sustainability 9(10):1922",
+  "doi": "10.3390/su9101922",
+  "licence": "CC BY 4.0"
+ },
+ "method": "Total fructan by Megazyme Fructan HK assay (AOAC 999.03 / AACC 32.32; sucrase + pullulanase/beta-amylase/maltase, borohydride reduction, exo- + endo-inulinase hydrolysis, PAHBAH), a total-fructan assay. Glucose, fructose, sucrose by HPAE-PAD (Dionex ICS 5000, CarboPac PA1) on water extracts, accuracy checked with LGC-7103. Four Italian garlic landraces each grown at Viterbo and Alvito under the same agronomic conditions; peeled cloves pooled per landrace x area, homogenised, freeze-dried. Triplicate analyses, mean reported; values g/100 g dry weight (Tables 4 and 5). Moisture was measured but not reported. No LOD stated; starch reported as traces (<0.06 g/100 g fresh).",
+ "foods": [
+  {
+   "name": "Garlic, Bianco Piacentino, raw",
+   "nameOriginal": "Bianco Piacentino (Viterbo)",
+   "state": "raw",
+   "basis": "dry",
+   "table": "Table 4 (fructan); Table 5 (glucose, fructose, sucrose)",
+   "n": 3,
+   "fructan_g": 54.4,
+   "fructose_g": 0.07,
+   "glucose_g": 0.06,
+   "note": "Italian landrace grown at Viterbo (central Italy); peeled cloves pooled from 12 bulbs, lyophilised. Per 100 g dry weight; moisture not reported per sample (total carbohydrate 22.8-26.2 g/100 g fresh across samples). Starch traces only. Also reported (g/100 g): sucrose 2.18."
+  },
+  {
+   "name": "Garlic, Bianco Piacentino, raw",
+   "nameOriginal": "Bianco Piacentino (Alvito)",
+   "state": "raw",
+   "basis": "dry",
+   "table": "Table 4 (fructan); Table 5 (glucose, fructose, sucrose)",
+   "n": 3,
+   "fructan_g": 51.2,
+   "fructose_g": 0.2,
+   "glucose_g": 0.05,
+   "note": "Italian landrace grown at Alvito (central Italy); peeled cloves pooled from 12 bulbs, lyophilised. Per 100 g dry weight; moisture not reported per sample (total carbohydrate 22.8-26.2 g/100 g fresh across samples). Starch traces only. Also reported (g/100 g): sucrose 2.42."
+  },
+  {
+   "name": "Garlic, Rosso di Sulmona, raw",
+   "nameOriginal": "Rosso di Sulmona (Viterbo)",
+   "state": "raw",
+   "basis": "dry",
+   "table": "Table 4 (fructan); Table 5 (glucose, fructose, sucrose)",
+   "n": 3,
+   "fructan_g": 49.7,
+   "fructose_g": 0.03,
+   "glucose_g": 0.13,
+   "note": "Italian landrace grown at Viterbo (central Italy); peeled cloves pooled from 12 bulbs, lyophilised. Per 100 g dry weight; moisture not reported per sample (total carbohydrate 22.8-26.2 g/100 g fresh across samples). Starch traces only. Also reported (g/100 g): sucrose 2.37."
+  },
+  {
+   "name": "Garlic, Rosso di Sulmona, raw",
+   "nameOriginal": "Rosso di Sulmona (Alvito)",
+   "state": "raw",
+   "basis": "dry",
+   "table": "Table 4 (fructan); Table 5 (glucose, fructose, sucrose)",
+   "n": 3,
+   "fructan_g": 47.2,
+   "fructose_g": 0.09,
+   "glucose_g": 0.05,
+   "note": "Italian landrace grown at Alvito (central Italy); peeled cloves pooled from 12 bulbs, lyophilised. Per 100 g dry weight; moisture not reported per sample (total carbohydrate 22.8-26.2 g/100 g fresh across samples). Starch traces only. Also reported (g/100 g): sucrose 2.34."
+  },
+  {
+   "name": "Garlic, Rosso di Castelliri, raw",
+   "nameOriginal": "Rosso di Castelliri (Viterbo)",
+   "state": "raw",
+   "basis": "dry",
+   "table": "Table 4 (fructan); Table 5 (glucose, fructose, sucrose)",
+   "n": 3,
+   "fructan_g": 45.8,
+   "fructose_g": 0.1,
+   "glucose_g": 0.09,
+   "note": "Italian landrace grown at Viterbo (central Italy); peeled cloves pooled from 12 bulbs, lyophilised. Per 100 g dry weight; moisture not reported per sample (total carbohydrate 22.8-26.2 g/100 g fresh across samples). Starch traces only. Also reported (g/100 g): sucrose 3.08."
+  },
+  {
+   "name": "Garlic, Rosso di Castelliri, raw",
+   "nameOriginal": "Rosso di Castelliri (Alvito)",
+   "state": "raw",
+   "basis": "dry",
+   "table": "Table 4 (fructan); Table 5 (glucose, fructose, sucrose)",
+   "n": 3,
+   "fructan_g": 49.5,
+   "fructose_g": 0.09,
+   "glucose_g": 0.04,
+   "note": "Italian landrace grown at Alvito (central Italy); peeled cloves pooled from 12 bulbs, lyophilised. Per 100 g dry weight; moisture not reported per sample (total carbohydrate 22.8-26.2 g/100 g fresh across samples). Starch traces only. Also reported (g/100 g): sucrose 1.99."
+  },
+  {
+   "name": "Garlic, Rosso di Proceno, raw",
+   "nameOriginal": "Rosso di Proceno (Viterbo)",
+   "state": "raw",
+   "basis": "dry",
+   "table": "Table 4 (fructan); Table 5 (glucose, fructose, sucrose)",
+   "n": 3,
+   "fructan_g": 49.6,
+   "fructose_g": 0.05,
+   "glucose_g": 0.03,
+   "note": "Italian landrace grown at Viterbo (central Italy); peeled cloves pooled from 12 bulbs, lyophilised. Per 100 g dry weight; moisture not reported per sample (total carbohydrate 22.8-26.2 g/100 g fresh across samples). Starch traces only. Also reported (g/100 g): sucrose 2.6."
+  },
+  {
+   "name": "Garlic, Rosso di Proceno, raw",
+   "nameOriginal": "Rosso di Proceno (Alvito)",
+   "state": "raw",
+   "basis": "dry",
+   "table": "Table 4 (fructan); Table 5 (glucose, fructose, sucrose)",
+   "n": 3,
+   "fructan_g": 46.3,
+   "fructose_g": 0.09,
+   "glucose_g": 0.07,
+   "note": "Italian landrace grown at Alvito (central Italy); peeled cloves pooled from 12 bulbs, lyophilised. Per 100 g dry weight; moisture not reported per sample (total carbohydrate 22.8-26.2 g/100 g fresh across samples). Starch traces only. Also reported (g/100 g): sucrose 2.33."
+  }
+ ]
+}

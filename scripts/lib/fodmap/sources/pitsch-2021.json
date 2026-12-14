@@ -1,0 +1,213 @@
+{
+ "ref": {
+  "authors": "Pitsch J, Sandner G, Huemer J, Huemer M, Huemer S, Weghuber J",
+  "year": 2021,
+  "title": "FODMAP Fingerprinting of Bakery Products and Sourdoughs: Quantitative Assessment and Content Reduction through Fermentation",
+  "journal": "Foods 10(4):894",
+  "doi": "10.3390/foods10040894",
+  "licence": "CC BY 4.0"
+ },
+ "method": "Commercial Austrian bakery products (Fischer Brot GmbH, Linz; retail/wholesale) and commercial Austrian flours from several mills. Ground samples extracted in water/acetonitrile (1:1, 40 C, 120 min); FOS DP 2-7, FOS DP >7, fructose, glucose, maltose, mannitol, sucrose by UHPLC (BEH amide) with inverse-gradient charged aerosol detection, no hydrolysis for the tabulated FOS values (fructanase hydrolysis used only for method checks). Results corrected for dry matter content (moisture analyzer), reported as g/kg, converted here to g/100 g dry matter (/10). Means +/- SD; Section 2.7 states means are based on n = 9 individual samples. Tables 2-3 report only FOS DP 2-7, FOS DP >7 and fructose; mannitol/sugars are reported only for experimental sourdoughs (not transcribed). Eco flour (Pfahndl, unspecified cereal/type) omitted. Sourdough fermentation trials (special strains, weeks-long fermentation) omitted as experimental.",
+ "foods": [
+  {
+   "name": "Bread roll, wheat, white, hard",
+   "nameOriginal": "hard roll",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Table 2",
+   "fos_g": 0.828,
+   "fructose_g": 0.191,
+   "note": "Commercial Austrian product (Fischer Brot). fos_g = FOS DP 2-7 (5.09 g/kg) + FOS DP >7 (3.19 g/kg), measured directly by HILIC-HPLC-CAD on a water/acetonitrile extract without hydrolysis, not a total-fructan assay. Sourdough: none; flours: wheat W550. Fructose is free fructose (glucose not reported). Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Bread, wheat, white, yeast-leavened",
+   "nameOriginal": "light bread",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Table 2",
+   "fos_g": 0.966,
+   "fructose_g": 0.134,
+   "note": "Commercial Austrian product (Fischer Brot). fos_g = FOS DP 2-7 (5.5 g/kg) + FOS DP >7 (4.16 g/kg), measured directly by HILIC-HPLC-CAD on a water/acetonitrile extract without hydrolysis, not a total-fructan assay. Sourdough: none; flours: wheat W550. Fructose is free fructose (glucose not reported). Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Bread, wheat, white, sourdough",
+   "nameOriginal": "white bread",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Table 2",
+   "fos_g": 1.274,
+   "fructose_g": 0.258,
+   "note": "Commercial Austrian product (Fischer Brot). fos_g = FOS DP 2-7 (7.66 g/kg) + FOS DP >7 (5.08 g/kg), measured directly by HILIC-HPLC-CAD on a water/acetonitrile extract without hydrolysis, not a total-fructan assay. Sourdough: wheat; flours: wheat W550. Fructose is free fructose (glucose not reported). Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Bread, wheat-rye, mixed, sourdough",
+   "nameOriginal": "wheat-rye bread",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Table 2",
+   "fos_g": 3.002,
+   "fructose_g": 0.379,
+   "note": "Commercial Austrian product (Fischer Brot). fos_g = FOS DP 2-7 (16.9 g/kg) + FOS DP >7 (13.12 g/kg), measured directly by HILIC-HPLC-CAD on a water/acetonitrile extract without hydrolysis, not a total-fructan assay. Sourdough: wheat, rye; flours: wheat W1600, rye R960. Fructose is free fructose (glucose not reported). Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Bread, wheat, French",
+   "nameOriginal": "French bread",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Table 2",
+   "fos_g": 3.528,
+   "fructose_g": 0.154,
+   "note": "Commercial Austrian product (Fischer Brot). fos_g = FOS DP 2-7 (18.41 g/kg) + FOS DP >7 (16.87 g/kg), measured directly by HILIC-HPLC-CAD on a water/acetonitrile extract without hydrolysis, not a total-fructan assay. Sourdough: none; flours: wheat W550. Fructose is free fructose (glucose not reported). Values corrected for dry matter; moisture not reported. Table lists only W550 wheat flour and no sourdough, yet FOS is much higher than the other W550 breads; the text groups French bread with mixed wheat/rye products. Transcribed as tabulated."
+  },
+  {
+   "name": "Bread, rye-wheat, mixed, rye sourdough (farm-baked)",
+   "nameOriginal": "farm-baked bread",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Table 2",
+   "fos_g": 3.625,
+   "fructose_g": 0.382,
+   "note": "Commercial Austrian product (Fischer Brot). fos_g = FOS DP 2-7 (20.04 g/kg) + FOS DP >7 (16.21 g/kg), measured directly by HILIC-HPLC-CAD on a water/acetonitrile extract without hydrolysis, not a total-fructan assay. Sourdough: rye; flours: wheat W700;W1600, rye R960. Fructose is free fructose (glucose not reported). Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Bread, rye-wheat, mixed, rye sourdough, crusty",
+   "nameOriginal": "crusty bread",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Table 2",
+   "fos_g": 3.91,
+   "fructose_g": 0.556,
+   "note": "Commercial Austrian product (Fischer Brot). fos_g = FOS DP 2-7 (22.33 g/kg) + FOS DP >7 (16.77 g/kg), measured directly by HILIC-HPLC-CAD on a water/acetonitrile extract without hydrolysis, not a total-fructan assay. Sourdough: rye; flours: wheat W1600, rye R960. Fructose is free fructose (glucose not reported). Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Bread, rye, mixed, sourdough (cottage)",
+   "nameOriginal": "cottage bread",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Table 2",
+   "fos_g": 4.808,
+   "fructose_g": 0.782,
+   "note": "Commercial Austrian product (Fischer Brot). fos_g = FOS DP 2-7 (27.95 g/kg) + FOS DP >7 (20.13 g/kg), measured directly by HILIC-HPLC-CAD on a water/acetonitrile extract without hydrolysis, not a total-fructan assay. Sourdough: wheat, rye; flours: wheat W700; W1600, rye R960. Fructose is free fructose (glucose not reported). Values corrected for dry matter; moisture not reported. Text: >50% rye flour."
+  },
+  {
+   "name": "Bread roll, wheat-rye, multigrain (Kornspitz)",
+   "nameOriginal": "Bio-Kornspitz",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Table 2",
+   "fos_g": 5.003,
+   "fructose_g": 0.589,
+   "note": "Commercial Austrian product (Fischer Brot). fos_g = FOS DP 2-7 (27.96 g/kg) + FOS DP >7 (22.07 g/kg), measured directly by HILIC-HPLC-CAD on a water/acetonitrile extract without hydrolysis, not a total-fructan assay. Sourdough: none; flours: wheat W550, rye mixed. Fructose is free fructose (glucose not reported). Values corrected for dry matter; moisture not reported. Text: mainly wheat (>45%) with <30% rye; unusually high FOS for a wheat-based product."
+  },
+  {
+   "name": "Bread, rye, mixed, rye sourdough (farmhouse)",
+   "nameOriginal": "farmhouse bread",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Table 2",
+   "fos_g": 5.238,
+   "fructose_g": 0.378,
+   "note": "Commercial Austrian product (Fischer Brot). fos_g = FOS DP 2-7 (28.08 g/kg) + FOS DP >7 (24.3 g/kg), measured directly by HILIC-HPLC-CAD on a water/acetonitrile extract without hydrolysis, not a total-fructan assay. Sourdough: rye; flours: wheat W1600, rye R960. Fructose is free fructose (glucose not reported). Values corrected for dry matter; moisture not reported. Text: >50% rye flour."
+  },
+  {
+   "name": "Flour, wheat, white (type 500-550)",
+   "nameOriginal": "W500/W550",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 3",
+   "fos_g": 0.953,
+   "fructose_g": 0.0273,
+   "note": "fos_g = FOS DP 2-7 + DP >7 measured directly by HILIC-HPLC-CAD without hydrolysis, not a total-fructan assay. Mean of 3 vendor samples computed from Table 3 rows (fos_g range 0.944-0.966). Rows: Polsterer W550: DP2-7 1.71, DP>7 7.77, fructose 0.25 g/kg; Haberfellner W550: DP2-7 1.76, DP>7 7.68, fructose 0.27 g/kg; Haberfellner W500: DP2-7 1.91, DP>7 7.75, fructose 0.3 g/kg. Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Flour, wheat, type 700",
+   "nameOriginal": "W700",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 3",
+   "fos_g": 1.043,
+   "fructose_g": 0.0462,
+   "note": "fos_g = FOS DP 2-7 + DP >7 measured directly by HILIC-HPLC-CAD without hydrolysis, not a total-fructan assay. Mean of 4 vendor samples computed from Table 3 rows (fos_g range 0.961-1.133). Rows: Bio Muehle W700: DP2-7 1.67, DP>7 8.64, fructose 0.68 g/kg; Wiesbauer W700: DP2-7 1.7, DP>7 7.91, fructose 0.35 g/kg; Klinger W700: DP2-7 2.39, DP>7 8.09, fructose 0.48 g/kg; Good Mills W700: DP2-7 2.67, DP>7 8.66, fructose 0.34 g/kg. Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Flour, wheat, dark (type 1600)",
+   "nameOriginal": "W1600",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 3",
+   "fos_g": 1.673,
+   "fructose_g": 0.125,
+   "note": "fos_g = FOS DP 2-7 + DP >7 measured directly by HILIC-HPLC-CAD without hydrolysis, not a total-fructan assay. Mean of 2 vendor samples computed from Table 3 rows (fos_g range 1.549-1.797). Rows: Haberfellner W1600: DP2-7 2.77, DP>7 12.72, fructose 1.24 g/kg; Klinger W1600: DP2-7 3.12, DP>7 14.85, fructose 1.26 g/kg. Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Flour, wheat, wholemeal",
+   "nameOriginal": "wheat whole grain",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 3",
+   "fos_g": 1.687,
+   "fructose_g": 0.242,
+   "note": "fos_g = FOS DP 2-7 + DP >7 measured directly by HILIC-HPLC-CAD without hydrolysis, not a total-fructan assay. Single vendor sample. Rows: Haberfellner wheat whole grain: DP2-7 3.82, DP>7 13.05, fructose 2.42 g/kg. Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Flour, spelt, white",
+   "nameOriginal": "spelt",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 3",
+   "fos_g": 0.968,
+   "fructose_g": 0.0445,
+   "note": "fos_g = FOS DP 2-7 + DP >7 measured directly by HILIC-HPLC-CAD without hydrolysis, not a total-fructan assay. Mean of 2 vendor samples computed from Table 3 rows (fos_g range 0.775-1.16). Rows: Arnreiter spelt: DP2-7 1.68, DP>7 6.07, fructose 0.3 g/kg; Bio Muehle spelt: DP2-7 2.68, DP>7 8.92, fructose 0.59 g/kg. Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Flour, spelt, wholemeal",
+   "nameOriginal": "spelt whole grain",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 3",
+   "fos_g": 1.528,
+   "fructose_g": 0.151,
+   "note": "fos_g = FOS DP 2-7 + DP >7 measured directly by HILIC-HPLC-CAD without hydrolysis, not a total-fructan assay. Single vendor sample. Rows: Arnreiter spelt whole grain: DP2-7 3.94, DP>7 11.34, fructose 1.51 g/kg. Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Flour, rye, light (type 500)",
+   "nameOriginal": "R500",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 3",
+   "fos_g": 2.118,
+   "fructose_g": 0.081,
+   "note": "fos_g = FOS DP 2-7 + DP >7 measured directly by HILIC-HPLC-CAD without hydrolysis, not a total-fructan assay. Single vendor sample. Rows: Haberfellner R500: DP2-7 1.9, DP>7 19.28, fructose 0.81 g/kg. Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Flour, rye, medium (type 960)",
+   "nameOriginal": "R960",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 3",
+   "fos_g": 2.919,
+   "fructose_g": 0.2257,
+   "note": "fos_g = FOS DP 2-7 + DP >7 measured directly by HILIC-HPLC-CAD without hydrolysis, not a total-fructan assay. Mean of 3 vendor samples computed from Table 3 rows (fos_g range 2.701-3.198). Rows: Klinger R960: DP2-7 3.37, DP>7 25.2, fructose 2.42 g/kg; Premium-Bio Muehle R960: DP2-7 3.39, DP>7 23.62, fructose 1.94 g/kg; Haberfellner R960: DP2-7 3.93, DP>7 28.05, fructose 2.41 g/kg. Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Flour, rye, wholemeal",
+   "nameOriginal": "rye whole grain",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 3",
+   "fos_g": 3.362,
+   "fructose_g": 0.252,
+   "note": "fos_g = FOS DP 2-7 + DP >7 measured directly by HILIC-HPLC-CAD without hydrolysis, not a total-fructan assay. Single vendor sample. Rows: Haberfellner rye whole grain: DP2-7 4.28, DP>7 29.34, fructose 2.52 g/kg. Values corrected for dry matter; moisture not reported."
+  },
+  {
+   "name": "Flour, rye, dark (type 2500)",
+   "nameOriginal": "R2500",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 3",
+   "fos_g": 4.55,
+   "fructose_g": 0.486,
+   "note": "fos_g = FOS DP 2-7 + DP >7 measured directly by HILIC-HPLC-CAD without hydrolysis, not a total-fructan assay. Single vendor sample. Rows: Haberfellner R2500: DP2-7 5.44, DP>7 40.06, fructose 4.86 g/kg. Values corrected for dry matter; moisture not reported."
+  }
+ ]
+}

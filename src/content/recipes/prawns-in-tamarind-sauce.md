@@ -170,18 +170,18 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.34
+    load: 6.567
     ratios:
-      oligos: 1.584
+      oligos: 2.038
       fructose: 5.538
       polyols: 0.01
       lactose: 0
     perServing:
-      fructan_g: 0.274
-      gos_g: 0.059
+      fructan_g: 0.346
+      gos_g: 0.078
       excessFructose_g: 0.831
       lactose_g: 0
       sorbitol_g: 0.002

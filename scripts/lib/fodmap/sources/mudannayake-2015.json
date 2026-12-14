@@ -1,0 +1,224 @@
+{
+ "ref": {
+  "authors": "Mudannayake DC, Wimalasiri KMS, Silva KFST, Ajlouni S",
+  "year": 2015,
+  "title": "Selected Sri Lankan food plants and other herbs as potential sources of inulin-type fructans",
+  "journal": "J Natl Sci Found Sri Lanka 43(1):35-43",
+  "doi": "10.4038/jnsfsr.v43i1.7913",
+  "licence": "open access, licence not stated; single values with citation"
+ },
+ "method": "Total fructan by the enzymatic-spectrophotometric AOAC 999.03 / McCleary 2000 method (Megazyme fructan assay kit: sucrase/amylase, alkaline borohydride reduction, fructanase (exo- + endo-inulinase) hydrolysis, PAHBAH reducing-sugar measurement) on hot-water (85 C) extracts of the fresh, washed, peeled edible part; validated with the Megazyme fructan control. Although the paper calls it 'inulin-type fructan' (inulin + FOS), AOAC 999.03 is a total-fructan assay, so values go in fructan_g. Plants from Sri Lankan fields, gardens, roadsides and the Peradeniya market. Values g/100 g fresh weight, mean of three independent extractions each measured in duplicate (Table 2). moisture_g from Table 4 (g/100 g; AOAC 2005). No free fructose/glucose measured (only total water-soluble sugars by phenol-sulfuric, dry basis, not transcribed). No LOD reported; low values are reported as measured.",
+ "foods": [
+  {
+   "name": "Elephant foot yam, raw",
+   "nameOriginal": "Amophophallus campanulatus (Elephant foot yam/Kidaran), tuber",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 84.48,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.87
+  },
+  {
+   "name": "Queensland arrowroot, green, raw",
+   "nameOriginal": "Canna indica L. (green) (Buthsarana sudu), tuber",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 76.8,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Queensland arrowroot, red, raw",
+   "nameOriginal": "Canna indica L. (red) (Buthsarana rathu), tuber",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 79.32,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.67
+  },
+  {
+   "name": "Kithul palm flour",
+   "nameOriginal": "Caryota urens L. (Kithul palm), flour from heart of stem",
+   "state": "flour",
+   "basis": "fresh",
+   "moisture_g": 13.66,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.06,
+   "note": "Pith flour, purchased; not washed."
+  },
+  {
+   "name": "Yam, purple, raw",
+   "nameOriginal": "Diascorea alata L. (Purple yam/Raja ala), tuber",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 63.41,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.57,
+   "note": "Dioscorea alata."
+  },
+  {
+   "name": "Sweet potato, red, raw",
+   "nameOriginal": "Ipomoea batatas (L.) Lam. (red) (Rathu bathala), tuber",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 80.11,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.1
+  },
+  {
+   "name": "Sweet potato, yellow, raw",
+   "nameOriginal": "Ipomoea batatas (L.) Lam. (yellow) (Kaha bathala), tuber",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 72.8,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.24
+  },
+  {
+   "name": "Arrowroot, raw",
+   "nameOriginal": "Maranta arundinacea L. (Arrowroot/Hullankeeriya), tuber",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 61.97,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.04
+  },
+  {
+   "name": "Shallot, raw",
+   "nameOriginal": "Allium cepa L. (Shallot/Rathulunu), bulb",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 82.04,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 8.6,
+   "note": "Sri Lankan small red onion (Allium cepa, aggregatum-type 'shallot'), peeled bulb, local market."
+  },
+  {
+   "name": "Garlic, raw",
+   "nameOriginal": "Allium sativum L. (Garlic/Sudu lunu), bulb",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 65.74,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 18.62,
+   "note": "Peeled bulb, local market."
+  },
+  {
+   "name": "Leek, raw",
+   "nameOriginal": "Allium ampeloprasum L. (Leeks), leaf base",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 87.72,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 6.2,
+   "note": "Leaf base (white part)."
+  },
+  {
+   "name": "Beetroot, raw",
+   "nameOriginal": "Beta vulgaris L. (Beet root), tap root",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 88.27,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.6
+  },
+  {
+   "name": "Kohila rhizome (Lasia spinosa), raw",
+   "nameOriginal": "Lasia spinosa (L.) Thw. (Kohila), rhizome",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 85.72,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.36
+  },
+  {
+   "name": "Aloe vera gel, raw",
+   "nameOriginal": "Aloe vera (L.) Burm.f. (Aloe/Komarika), leaf gel",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 95.68,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.51
+  },
+  {
+   "name": "Alpinia calcarata rhizome, raw",
+   "nameOriginal": "Alpinia calcarata Roscoe (Heen araththa), rhizome",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 71.86,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.87,
+   "note": "Medicinal herb (Zingiberaceae)."
+  },
+  {
+   "name": "Asparagus root (Asparagus falcatus), raw",
+   "nameOriginal": "Asparagus falcatus L. (Hathawariya), root",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 81.03,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 17.74,
+   "note": "Root, not the spear. Abstract gives SD 2.92; Table 2 gives 1.29."
+  },
+  {
+   "name": "Shatavari root (Asparagus racemosus), raw",
+   "nameOriginal": "Asparagus racemosus Willd. (Hathawariya wild), root",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 82.48,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 11.83,
+   "note": "Root, not the spear; medicinal herb."
+  },
+  {
+   "name": "Vernonia cinerea root, raw",
+   "nameOriginal": "Vernonia cinerea (L.) Less (Ash coloured fleabane/Monarakudumbiya), root",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 68.8,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 4.55,
+   "note": "Medicinal herb."
+  },
+  {
+   "name": "Dandelion root, raw",
+   "nameOriginal": "Taraxacum javanicum v. Soest (Dandelion), tap root",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 79.19,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 5.77,
+   "note": "Taraxacum javanicum, wild, roadside."
+  },
+  {
+   "name": "Sow thistle root, raw",
+   "nameOriginal": "Sonchus oleraceus L. (Sow thistle/Galpothu kola), tap root",
+   "state": "raw",
+   "basis": "fresh",
+   "moisture_g": 80.28,
+   "table": "Table 2",
+   "n": 3,
+   "fructan_g": 0.75,
+   "note": "Wild herb, roadside."
+  }
+ ]
+}

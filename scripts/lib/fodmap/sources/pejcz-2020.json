@@ -1,0 +1,51 @@
+{
+ "ref": {
+  "authors": "Pejcz E, Spychaj R, Gil Z",
+  "year": 2020,
+  "title": "Technological methods for reducing the content of fructan in rye bread",
+  "journal": "Eur Food Res Technol 246:1839-1846",
+  "doi": "10.1007/s00217-020-03537-5",
+  "licence": "CC BY 4.0"
+ },
+ "method": "Total fructan by AACCI 32-32.01 enzymatic/spectrophotometric kit (total-fructan assay) on lyophilised, ground flour and bread. Polish rye grain milled in a lab mill to endosperm (light) and wholemeal flour. Breads: I-stage (yeast 3.5%, salt 1%, 5% dry rye leaven) and II-stage (50% of flour as a 24 h Lactobacillus plantarum sourdough, plus yeast), fermented 90-180 min, baked 220 C 30 min. Values g/100 g dry matter. Flours: Table 1, mean of two replicates. Breads: only the factor main-effect means are given, in the Results/Conclusions text and Fig. 1 (mean of four replicates); each bread value pools both flour types and all four fermentation times. No moisture reported; no LOD stated.",
+ "foods": [
+  {
+   "name": "Flour, rye, light (endosperm)",
+   "nameOriginal": "Endosperm rye flour",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 1",
+   "n": 2,
+   "fructan_g": 4.35
+  },
+  {
+   "name": "Flour, rye, wholemeal",
+   "nameOriginal": "Wholemeal rye flour",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 1",
+   "n": 2,
+   "fructan_g": 4.57
+  },
+  {
+   "name": "Bread, rye, yeast (dry leaven)",
+   "nameOriginal": "Rye bread, I-stage method (yeast + dry leavening)",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Results/Conclusions text (2.61, '2.6 g/100 g d.m.'); Fig. 1",
+   "n": 4,
+   "fructan_g": 2.61,
+   "note": "Main-effect mean across endosperm + wholemeal flour and 90-180 min fermentation; not a single bread. Number stated in the text, not in a table."
+  },
+  {
+   "name": "Bread, rye, sourdough",
+   "nameOriginal": "Rye bread, II-stage method (L. plantarum sourdough)",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Results/Conclusions text (1.90%); Fig. 1",
+   "n": 4,
+   "fructan_g": 1.9,
+   "note": "Main-effect mean across endosperm + wholemeal flour and 90-180 min fermentation; not a single bread. Number stated in the text, not in a table."
+  }
+ ]
+}

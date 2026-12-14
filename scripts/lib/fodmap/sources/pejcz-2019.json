@@ -1,0 +1,73 @@
+{
+ "ref": {
+  "authors": "Pejcz E, Spychaj R, Gil Z",
+  "year": 2019,
+  "title": "Technological Methods for Reducing the Content of Fructan in Wheat Bread",
+  "journal": "Foods 8(12):663",
+  "doi": "10.3390/foods8120663",
+  "licence": "CC BY 4.0"
+ },
+ "method": "Polish common wheat milled in the lab into light flour (type 450, ash 0.45%) and whole grain flour (type 1650, bran and shorts re-ground and recombined). Breads (flour 100%, fresh yeast 3.5%, salt 1%, water to 300 FU) by I-stage (straight yeast dough) or II-stage (24 h type I sourdough with pure L. plantarum culture at 50% of flour, plus yeast) methods, fermented 60/90/120/150 min, baked 220 C 30 min. Total fructan by Megazyme fructan kit (AACCI 32-32.01, enzymatic/spectrophotometric) on lyophilised samples, two replicates. Units g/100 g dry matter (Table 1 header; Figure 2 caption for breads). Per-bread values are plotted in Figure 2 only; the rows here use only values stated numerically in the text (Section 3). Moisture of breads not reported.",
+ "foods": [
+  {
+   "name": "Flour, wheat, white",
+   "nameOriginal": "flour type 450 (light flour)",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 1",
+   "n": 2,
+   "fructan_g": 1.18,
+   "note": "Lab-milled, ash 0.45 g/100 g d.m. Text rounds to 1.2."
+  },
+  {
+   "name": "Flour, wheat, wholegrain",
+   "nameOriginal": "flour type 1650 (whole grain flour)",
+   "state": "flour",
+   "basis": "dry",
+   "table": "Table 1",
+   "n": 2,
+   "fructan_g": 1.59,
+   "note": "Lab-milled, ash 1.65 g/100 g d.m. Text rounds to 1.6."
+  },
+  {
+   "name": "Bread, wheat, white, yeast-leavened",
+   "nameOriginal": "I-stage method bread, 450-type flour",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Section 3 text (data of Figure 2)",
+   "n": 2,
+   "fructan_g": 0.38,
+   "note": "Mean across 60-150 min fermentation (text). Shortest fermentation (60 min) gave 0.58 g/100 g d.m. Basis taken from Figure 2 caption (g/100 g d.m.); text states 'g/100 g'."
+  },
+  {
+   "name": "Bread, wheat, wholegrain, yeast-leavened",
+   "nameOriginal": "I-stage method bread, 1650-type flour",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Section 3 text (data of Figure 2)",
+   "n": 2,
+   "fructan_g": 0.47,
+   "note": "Mean across 60-150 min fermentation (text). 60 min fermentation gave 0.57 g/100 g d.m. Basis taken from Figure 2 caption (g/100 g d.m.); text states 'g/100 g'."
+  },
+  {
+   "name": "Bread, wheat, white, sourdough",
+   "nameOriginal": "II-stage method bread (L. plantarum sourdough + yeast), 450-type flour, 150 min",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Section 3 text (data of Figure 2)",
+   "n": 2,
+   "fructan_g": 0.23,
+   "note": "150 min fermentation only (lowest value in the study); means for other II-stage times are only in Figure 2. Sourdough from a pure L. plantarum culture. Overall II-stage breads had 33% less fructan than I-stage."
+  },
+  {
+   "name": "Bread, wheat, wholegrain, sourdough",
+   "nameOriginal": "II-stage method bread (L. plantarum sourdough + yeast), 1650-type flour, 150 min",
+   "state": "as-sold",
+   "basis": "dry",
+   "table": "Section 3 text (data of Figure 2)",
+   "n": 2,
+   "fructan_g": 0.25,
+   "note": "150 min fermentation only; other times only in Figure 2. Sourdough from a pure L. plantarum culture."
+  }
+ ]
+}
