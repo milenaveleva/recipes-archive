@@ -127,6 +127,7 @@ export const SPECIES = [
   ['okra', 'other-veg', /\bokra\b/],
   ['chicory-leaf', 'other-veg', /\b(radicchio|endive|chicory|witlof|whitlof)\b/],
   ['butternut', 'squash', /\bbutternut\b/],
+  ['bitter-gourd', 'other-veg', /\b(bitter (gourd|melon)|karela)\b/],
   ['pumpkin', 'squash', /\b(pumpkins?|squash|kabocha|zucchini|courgettes?|marrow|chayote|gourd)\b/],
   ['tomato', 'nightshade', /\btomato(es)?\b/],
   ['pepper', 'nightshade', /(?<!(black|white|pink|long|sichuan|szechuan|sansho) )\b(peppers?|capsicum|paprika|chil(l)?i(es)?|jalape\w+|pimiento)\b(?!corn)/, { cat: /Vegetables|Spices/ }],
@@ -134,6 +135,9 @@ export const SPECIES = [
   ['cucumber', 'other-veg', /\b(cucumbers?|gherkins?)\b/],
   ['lettuce', 'leafy', /\b(lettuce|rocket|arugula|lamb'?s lettuce|watercress|cress)\b/],
   ['spinach', 'leafy', /\b(spinach|chard|silverbeet)\b/],
+  ['spirulina', 'microalgae', /\b(spirulina|chlorella)\b/],
+  ['agar', 'agar', /\bagar\b/],
+  ['kelp-noodle', 'agar', /\bkelp noodles?\b/],
   ['seaweed', 'seaweed', /\b(seaweed|kombu|kelp|wakame|nori|hijiki|agar|dulse|arame|mozuku|laver)\b/],
   // Fruit
   ['apple', 'pome', /\bapples?\b(?!.*\b(custard|rose|wood|star|sugar|cashew)\b)(?<!(custard|rose|wood|star|sugar|cashew) apples?)/],
@@ -161,6 +165,8 @@ export const SPECIES = [
   ['grapefruit', 'citrus', /\bgrapefruits?\b/],
   ['citrus', 'citrus', /\b(oranges?|mandarins?|tangerines?|clementines?|lemons?|limes?|yuzu|pomelo|kumquats?)\b/],
   ['berry', 'berry', /\b(strawberr(y|ies)|raspberr(y|ies)|blueberr(y|ies)|cranberr(y|ies)|lingonberr(y|ies)|currants?|gooseberr(y|ies)|bilberr(y|ies)|cloudberr(y|ies)|elderberr(y|ies))\b/],
+  ['guava', 'other-fruit', /\bguavas?\b/],
+  ['tamarind', 'other-fruit', /\btamarinds?\b/],
   ['pineapple', 'other-fruit', /\bpineapples?\b/],
   ['kiwi', 'other-fruit', /\bkiwi/],
   ['papaya', 'other-fruit', /\bpapayas?\b/],
@@ -174,6 +180,7 @@ export const FAMILY_FALLBACK = {
   leafy: 'other-veg', brassica: 'other-veg', root: 'other-veg', pome: 'stone', 'berry-sorbitol': 'berry', melon: 'other-fruit',
   'dried-fruit': 'other-fruit', citrus: 'other-fruit',
 };
+// microalgae and agar borrow from nothing: their own measured zeros (Tuck 2018) or the category.
 
 const compiled = SPECIES.map(([id, family, re, opts = {}]) => ({ id, family, re, cat: opts.cat ?? null, factor: opts.factor ?? 1 }));
 

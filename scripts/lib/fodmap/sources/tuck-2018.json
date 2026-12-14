@@ -1,0 +1,9 @@
+{
+ "ref": { "authors": "Tuck CJ, Ly E, Bogatyrev A, Costetsou I, Gibson PR, Barrett JS, Muir JG", "year": 2018, "title": "Fermentable short chain carbohydrate (FODMAP) content of common plant-based foods and processed foods suitable for vegetarian- and vegan-based eating patterns", "journal": "J Hum Nutr Diet", "doi": "10.1111/jhn.12546", "licence": "© British Dietetic Association; single values with citation" },
+ "method": "HPLC-ELSD (sugars, polyols, GOS); Megazyme hexokinase assay (total fructans). Only the foods the abstract reports as free of every FODMAP are entered.",
+ "foods": [
+  { "name": "Spirulina, dried", "state": "dried", "basis": "fresh", "table": "Abstract", "fructan_g": 0, "gos_g": 0, "fructose_g": 0, "glucose_g": 0, "lactose_g": 0, "sorbitol_g": 0, "mannitol_g": 0, "note": "No FODMAPs detected" },
+  { "name": "Agar", "state": "dried", "basis": "fresh", "table": "Abstract", "fructan_g": 0, "gos_g": 0, "fructose_g": 0, "glucose_g": 0, "lactose_g": 0, "sorbitol_g": 0, "mannitol_g": 0, "note": "agar-agar; no FODMAPs detected" },
+  { "name": "Kelp noodles", "state": "as-sold", "basis": "fresh", "table": "Abstract", "fructan_g": 0, "gos_g": 0, "fructose_g": 0, "glucose_g": 0, "lactose_g": 0, "sorbitol_g": 0, "mannitol_g": 0, "note": "No FODMAPs detected" }
+ ]
+}

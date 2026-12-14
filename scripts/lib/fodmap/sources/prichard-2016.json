@@ -1,0 +1,11 @@
+{
+ "ref": { "authors": "Prichard R, Rossi M, Muir J, Yao C, Whelan K, Lomer M", "year": 2016, "title": "Fermentable oligosaccharide, disaccharide, monosaccharide and polyol content of foods commonly consumed by ethnic minority groups in the United Kingdom", "journal": "Int J Food Sci Nutr", "doi": "10.3109/09637486.2016.1163328", "licence": "© Taylor & Francis; single values with citation" },
+ "method": "Megazyme hexokinase assay (total fructans); HPLC-ELSD (GOS). Values from the abstract, g per 100 g; not detected entered as 0.",
+ "foods": [
+  { "name": "Chickpeas, split (chana dal)", "nameOriginal": "channa dal", "state": "dried", "basis": "fresh", "table": "Abstract", "fructan_g": 0.13, "gos_g": 0.36 },
+  { "name": "Fenugreek seed", "nameOriginal": "fenugreek seeds", "state": "dried", "basis": "fresh", "table": "Abstract", "fructan_g": 1.11, "gos_g": 1.27 },
+  { "name": "Guava", "state": "raw", "basis": "fresh", "table": "Abstract", "fructan_g": 0.41, "gos_g": 0, "note": "GOS not detected" },
+  { "name": "Bitter gourd (karela)", "nameOriginal": "karela", "state": "raw", "basis": "fresh", "table": "Abstract", "fructan_g": 0, "gos_g": 1.12, "note": "fructans not detected" },
+  { "name": "Tamarind", "state": "as-sold", "basis": "fresh", "table": "Abstract", "fructan_g": 2.35, "gos_g": 0.02 }
+ ]
+}

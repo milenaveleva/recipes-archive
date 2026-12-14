@@ -119,7 +119,7 @@ export const FACET_DEFS: FacetDef[] = [
   { key: 'gl', label: 'Glycemic load', primary: false, pick: (d) => (d.glBand ? [d.glBand] : []), labelOf: bandLabel, order: ['low', 'medium', 'high'] },
   { key: 'inflammation', label: 'Inflammation', primary: false, pick: (d) => (d.inflammationBand ? [d.inflammationBand] : []), labelOf: inflammationLabel, order: ['anti-inflammatory', 'mildly-anti-inflammatory', 'neutral', 'mildly-pro-inflammatory', 'pro-inflammatory'] },
   { key: 'nutri', label: 'Nutri-Score', primary: false, pick: (d) => (d.nutriGrade ? [d.nutriGrade] : []), order: ['a', 'b', 'c', 'd', 'e'] },
-  { key: 'fodmap', label: 'FODMAP', primary: false, pick: (d) => (d.fodmapBand ? [d.fodmapBand] : []), labelOf: (v) => (v === 'low' ? 'Low FODMAP' : titleCase(v)), order: ['low', 'moderate', 'high'] },
+  { key: 'fodmap', label: 'FODMAP', primary: false, pick: (d) => (d.fodmapBand ? [d.fodmapBand] : []), labelOf: bandLabel, order: ['low', 'moderate', 'high'] },
   { key: 'balance', label: 'Nutrient balance', primary: false, pick: (d) => (d.balanceBand ? [d.balanceBand] : []), labelOf: titleCase, order: ['excellent', 'high', 'moderate', 'low', 'poor'] },
 ];
 
