@@ -189,3 +189,29 @@ export function visibleSlugs(
     .filter((d) => (textSlugs === null || textSlugs.has(d.slug)) && matchesFacets(d, selected))
     .map((d) => d.slug);
 }
+
+/**
+ * Live per-value counts for the chips: for each group, how many docs pass the
+ * text search and every *other* group's selection carry each value. The group's
+ * own selection is left out because a pick in a group replaces that group's pick,
+ * so its chips show what choosing them would give. Keyed group → value slug → count;
+ * a value no doc reaches is absent (count 0).
+ */
+export function facetCounts(
+  docs: SearchDoc[],
+  textSlugs: ReadonlySet<string> | null,
+  selected: Selected,
+): Map<string, Map<string, number>> {
+  const out = new Map<string, Map<string, number>>();
+  const pool = textSlugs === null ? docs : docs.filter((d) => textSlugs.has(d.slug));
+  for (const def of FACET_DEFS) {
+    const others: Selected = { ...selected, [def.key]: [] };
+    const counts = new Map<string, number>();
+    for (const doc of pool) {
+      if (!matchesFacets(doc, others)) continue;
+      for (const v of new Set(def.pick(doc).map(slugifyTerm))) counts.set(v, (counts.get(v) ?? 0) + 1);
+    }
+    out.set(def.key, counts);
+  }
+  return out;
+}

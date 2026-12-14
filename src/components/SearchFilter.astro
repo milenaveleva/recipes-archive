@@ -190,7 +190,7 @@ const docsJson = JSON.stringify(docs)
 
 <script>
   import Fuse from 'fuse.js';
-  import { visibleSlugs, FUSE_OPTIONS, MIN_QUERY } from '../lib/search';
+  import { visibleSlugs, facetCounts, FUSE_OPTIONS, MIN_QUERY } from '../lib/search';
   import type { SearchDoc, Selected } from '../lib/search';
 
   // One visibility mechanism throughout: inline display, which beats Tailwind
@@ -279,6 +279,7 @@ const docsJson = JSON.stringify(docs)
       const real = [...cards.values()].filter((el) => el.dataset.pending == null).length;
       if (!filtering && randomPick.filter((s) => cards.has(s)).length < Math.min(RANDOM_COUNT, real)) pickRandom();
       const visible = new Set(visibleSlugs(docs, textSlugs, selected));
+      updateChipCounts(textSlugs);
       // A search lists the best matches first; filters alone keep the grid order.
       matches = (ranked ?? [...cards.keys()]).filter((slug) => cards.has(slug) && visible.has(slug));
       limit = PAGE;
@@ -336,6 +337,19 @@ const docsJson = JSON.stringify(docs)
       }, { rootMargin: `0px 0px ${REACH}px 0px` }).observe(marker);
     } else {
       window.addEventListener('scroll', () => requestAnimationFrame(maybeLoadMore), { passive: true });
+    }
+
+    // Each chip counts the recipes it would leave given the query and the other
+    // groups' picks; a chip that would leave none dims but stays clickable.
+    function updateChipCounts(textSlugs: ReadonlySet<string> | null) {
+      const counts = facetCounts(docs, textSlugs, selected);
+      for (const chip of chips) {
+        const n = counts.get(chip.dataset.facetGroup ?? '')?.get(chip.dataset.facetValue ?? '') ?? 0;
+        const countEl = chip.querySelector<HTMLElement>('[data-facet-count]');
+        if (countEl) countEl.textContent = String(n);
+        chip.setAttribute('aria-label', `${chip.dataset.facetLabel}, ${n} ${noun(n)}`);
+        chip.toggleAttribute('data-empty', n === 0 && chip.getAttribute('aria-pressed') !== 'true');
+      }
     }
 
     // Reflect each group's active-selection count on its rail icon, so the

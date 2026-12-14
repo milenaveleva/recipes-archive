@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import Fuse from 'fuse.js';
-import { facetsOf, matchesFacets, visibleSlugs, glLevelOf, FUSE_OPTIONS, type SearchDoc } from './search';
+import { facetsOf, facetCounts, matchesFacets, visibleSlugs, glLevelOf, FUSE_OPTIONS, type SearchDoc } from './search';
 
 function doc(slug: string, over: Partial<SearchDoc> = {}): SearchDoc {
   return {
@@ -133,6 +133,34 @@ describe('visibleSlugs', () => {
 
   it('filters by facet alone', () => {
     expect(visibleSlugs(docs, null, { course: ['soup'] })).toEqual(['a', 'b']);
+  });
+});
+
+describe('facetCounts', () => {
+  const docs = [
+    doc('a', { course: 'Soup', giBand: 'low', inflammationBand: 'anti' }),
+    doc('b', { course: 'Soup', giBand: 'high', inflammationBand: 'pro' }),
+    doc('c', { course: 'Salad', giBand: 'low', inflammationBand: 'anti' }),
+  ];
+  const get = (m: Map<string, Map<string, number>>, g: string, v: string) => m.get(g)?.get(v) ?? 0;
+
+  it('counts every doc with nothing selected', () => {
+    const m = facetCounts(docs, null, {});
+    expect(get(m, 'course', 'soup')).toBe(2);
+    expect(get(m, 'gi', 'low')).toBe(2);
+  });
+
+  it("narrows other groups' counts by a pick but not its own group's", () => {
+    const m = facetCounts(docs, null, { gi: ['low'] });
+    expect(get(m, 'course', 'soup')).toBe(1);
+    expect(get(m, 'course', 'salad')).toBe(1);
+    expect(get(m, 'gi', 'high')).toBe(1); // switching the GI pick would give b
+  });
+
+  it('combines several picks and the text match', () => {
+    const m = facetCounts(docs, new Set(['a', 'b']), { course: ['soup'], gi: ['low'] });
+    expect(get(m, 'inflammation', 'anti')).toBe(1);
+    expect(get(m, 'inflammation', 'pro')).toBe(0);
   });
 });
 
