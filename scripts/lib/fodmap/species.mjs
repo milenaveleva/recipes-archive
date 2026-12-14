@@ -23,11 +23,13 @@ export const SPECIES = [
   ['pasta-gf', 'maize', /\b(gluten[- ]free|corn|maize|quinoa|brown rice|rice) (pasta|spaghetti|penne|fusilli|macaroni|lasagn\w*)\b|\bpasta,? (gluten[- ]free|corn|rice)\b/],
   // Onion family (fructans)
   ['garlic-chive', 'allium', /\b(garlic chives?|chinese chives?|nira)\b/],
-  ['spring-onion', 'allium', /\b(spring onions?|scallions?|green onions?|welsh onions?|negi|salad onions?)\b/],
+  // AFCD's "Shallot" is the Australian name for spring onion (92 % water); wakegi is a leaf onion.
+  ['spring-onion', 'allium', /\b(spring onions?|scallions?|green onions?|welsh onions?|negi|salad onions?|wakegi)\b|^shallot, peeled, fresh, raw$/],
   ['chive', 'allium', /\bchives?\b/],
   ['shallot', 'allium', /\bshallots?\b/],
   ['leek', 'allium', /\bleeks?\b/],
   ['wild-garlic', 'allium', /\b(wild garlic|ramsons|bear'?s garlic|gyoja)\b/],
+  ['garlic-green', 'allium', /\bgarlic,? (green|scapes?|shoots?)\b|\bgreen garlic\b|\bgarlic (scapes?|shoots?)\b/],
   ['garlic', 'allium', /\bgarlic\b/],
   ['onion', 'allium', /\bonions?\b/],
   // Chicory and thistle family roots (inulin)

@@ -36,8 +36,9 @@
  * derives (no sample count: energy, carbohydrate by difference, fatty-acid class totals, total
  * sugars, and the computed RAE).
  *
- * Names: `name` is the first English name the table gives, else the hand-written name from
- * names/taiwan.json (less certain ones listed in names/taiwan-uncertain.json); `nameNative` the
+ * Names: `name` is the hand-written name from names/taiwan.json where the table gives none or a
+ * wrong one (青蒜, green garlic, is published as "Garlic"), else the first English name the table
+ * gives (less certain hand names listed in names/taiwan-uncertain.json); `nameNative` the
  * Chinese name. `portions` holds the table's unit weight (每單位重) when it is non-zero. fdcId =
  * 88_000_000 + the code's slot from scripts/lib/tables/code-ids.mjs, kept in scripts/lib/tables/ids/taiwan.json (first assigned as the FNV-1a hash of 整合編號
  * modulo 1,000,000, unique by probing). Foods of 加工調理食品及其他類 (processed, prepared and
@@ -164,7 +165,7 @@ export async function readTable({ root }) {
       source,
       code,
       fdcId: ids.get(code),
-      name: english ?? NAMES[code] ?? null,
+      name: NAMES[code] ?? english ?? null,
       nameNative,
       group,
       category: category(group, nameNative),
