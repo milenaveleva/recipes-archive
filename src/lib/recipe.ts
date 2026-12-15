@@ -694,7 +694,7 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
         'Fermentable carbohydrates per serving (FODMAPs), each group read against the Monash cut-offs of Varney 2017: fructans and GOS (oligosaccharides), fructose in excess of glucose, the polyols sorbitol and mannitol, and lactose. Fructose and polyols both draw water into the gut, so they add up; the other groups add half. “Low FODMAP” means every group is within its cut-off. Pasta and pulses boiled and drained lose part of their fructans and GOS to the water. Shown as the serving’s load in multiples of the cut-off: 1× or less is at the limit, 14× is fourteen times it. The ring is green when low, amber when moderate and red when high; it fills up to 10×. An estimate from published values, many borrowed from similar foods; tolerance differs a lot between people and groups.',
       ...dial(fodmapRatingOf(fm), fm?.rating != null ? fodmapCaption(fm) : undefined),
       ...(fm?.rating != null && fm.load != null
-        ? { value: fodmapLoadLabel(fm.load), ariaValue: `${fodmapLoadLabel(fm.load).replace('×', '')} times the cut-off`, fill: Math.min(1, fm.load / 10) }
+        ? { value: fodmapLoadLabel(fm.load), ariaValue: `${fodmapLoadLabel(fm.load).replace('×', '').replace('<', 'less than ')} times the cut-off`, fill: Math.min(1, fm.load / 10) }
         : {}),
     },
   ];
@@ -702,9 +702,11 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
 
 const FODMAP_GROUP_LABELS: Record<string, string> = { oligos: 'fructans/GOS', fructose: 'fructose', polyols: 'polyols', lactose: 'lactose' };
 
-/** The FODMAP load as a multiple of the cut-off: "0×", "0.6×", "2.4×", "14×". */
+/** The FODMAP load as a multiple of the cut-off: "0×", "<0.1×", "0.6×", "2.4×", "14×". A trace
+ *  load reads "<0.1×", so "0×" means none at all. */
 export function fodmapLoadLabel(load: number): string {
   if (!(load > 0)) return '0×';
+  if (load < 0.05) return '<0.1×';
   return `${load >= 10 ? Math.round(load) : Math.round(load * 10) / 10}×`;
 }
 

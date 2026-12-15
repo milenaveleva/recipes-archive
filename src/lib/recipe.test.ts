@@ -491,6 +491,7 @@ describe('egg display', () => {
 describe('fodmapLoadLabel', () => {
   it('reads the load as a multiple of the cut-off', () => {
     expect(fodmapLoadLabel(0)).toBe('0×');
+    expect(fodmapLoadLabel(0.029)).toBe('<0.1×');
     expect(fodmapLoadLabel(0.64)).toBe('0.6×');
     expect(fodmapLoadLabel(2.44)).toBe('2.4×');
     expect(fodmapLoadLabel(14.03)).toBe('14×');
