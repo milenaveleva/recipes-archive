@@ -109,10 +109,13 @@ export interface StoredScoringIngredient {
 }
 
 /** Pick the scoring fields from a stored frontmatter ingredient — shared by the
- *  rescorer and the reproducibility test so both feed the assembly identically. */
+ *  rescorer and the reproducibility test so both feed the assembly identically. The
+ *  grams are the eaten share (`eatenFraction`). */
 export function storedScoringFields(ing: Record<string, unknown>): StoredScoringIngredient {
+  const grams = ing.grams as number | null | undefined;
+  const eaten = typeof ing.eatenFraction === 'number' ? ing.eatenFraction : 1;
   return {
-    grams: ing.grams as number | null | undefined,
+    grams: grams != null ? grams * eaten : grams,
     fdcId: ing.fdcId as number | null | undefined,
     excludeFromNutrition: ing.excludeFromNutrition as boolean | undefined,
     raw: ing.raw as string | null | undefined,

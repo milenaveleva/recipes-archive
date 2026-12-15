@@ -33,7 +33,7 @@ ingredients:
     milliliters: 44.3604
     fdcId: 169640
     matchConfidence: high
-    excludeFromNutrition: true
+    eatenFraction: 0.3
     cooking: raw
   - raw: 80 g coarse sea salt
     quantity: 80
@@ -42,7 +42,7 @@ ingredients:
     grams: 80
     fdcId: 173468
     matchConfidence: high
-    excludeFromNutrition: true
+    eatenFraction: 0.3
     cooking: raw
   - raw: 30 g fresh dill (plus extra for garnish)
     quantity: 30
@@ -73,56 +73,56 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1180
+    energyKcal: 292
+    energyKj: 1221
     protein_g: 27.4
     fat_g: 18
     satFat_g: 4.1
-    carbs_g: 1.1
+    carbs_g: 3.7
     fiber_g: 0.2
-    sugar_g: 0.3
-    sodium_mg: 82
-    availableCarb_g: 0.9
+    sugar_g: 2.9
+    sodium_mg: 1634
+    availableCarb_g: 3.5
   glycemic:
-    gi: 15
-    gl: 0
+    gi: 35
+    gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 75
   nutriScore:
-    grade: A
-    points: -3
+    grade: D
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.9
-    nr: 49.5
-    lim: 8.6
+    score: 2
+    band: poor
+    nrf: 14.7
+    nr: 48
+    lim: 33.3
     penalties:
-      satFat: 7.2
-      freeSugar: 0.1
-      sodium: 1.3
+      satFat: 7
+      freeSugar: 1.9
+      sodium: 24.3
     coverage: 1
     energySources:
       - name: "skin-on salmon fillet"
-        pct: 98
+        pct: 95
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 179
     vitD: 73
     niacin: 73
-    selenium: 58
+    selenium: 59
     vitB6: 51
     pantothenicAcid: 42
     vitE: 32
@@ -134,6 +134,7 @@ nutrition:
     vitA: 11
     folate: 11
     potassium: 11
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -143,16 +144,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.029
+    load: 0.464
     ratios:
-      oligos: 0.014
-      fructose: 0.021
+      oligos: 0.059
+      fructose: 0.433
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.003
-      gos_g: 0
-      excessFructose_g: 0.008
+      fructan_g: 0.009
+      gos_g: 0.003
+      excessFructose_g: 0.173
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

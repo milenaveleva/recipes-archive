@@ -20,6 +20,7 @@ const draft: RecipeDraft = {
       matchConfidence: 'high',
     },
     { raw: 'water', item: 'water', excludeFromNutrition: true },
+    { raw: '80 g salt', item: 'salt', grams: 80, eatenFraction: 0.3 },
   ],
   instructions: ['Rinse the lentils.', 'Simmer until soft.'],
   nutrition: {
@@ -39,6 +40,11 @@ function frontmatter(md: string): Record<string, any> {
 describe('toRecipeMarkdown', () => {
   const md = toRecipeMarkdown(draft);
 
+  it('keeps the eaten share of a discarded cure', () => {
+    expect(frontmatter(md).ingredients[2].eatenFraction).toBe(0.3);
+    expect(frontmatter(md).ingredients[1].eatenFraction).toBeUndefined();
+  });
+
   it('wraps frontmatter in --- fences and a method body', () => {
     expect(md.startsWith('---\n')).toBe(true);
     expect(md).toContain('\n---\n');
@@ -54,7 +60,7 @@ describe('toRecipeMarkdown', () => {
     expect(fm.servings).toBe(4);
     expect(fm.lists).toEqual(['weeknight']);
     expect(fm).not.toHaveProperty('tags');
-    expect(fm.ingredients).toHaveLength(2);
+    expect(fm.ingredients).toHaveLength(3);
     expect(fm.nutrition.perServing.energyKcal).toBe(310);
   });
 

@@ -26,6 +26,8 @@ export interface DraftIngredient {
   fdcId?: number | null;
   matchConfidence?: 'high' | 'medium' | 'low' | 'none';
   excludeFromNutrition?: boolean;
+  /** The eaten share of a mostly discarded ingredient (a wiped-off cure); emitted when set. */
+  eatenFraction?: number;
   /** How the ingredient is cooked (absent = raw); emitted whenever set. */
   cooking?: CookingMethod;
   /** A reviewed stand-in match: silences the validation gate's identity/state checks. */
@@ -192,6 +194,7 @@ function cleanIngredient(ing: DraftIngredient): Record<string, unknown> {
   };
   // The schema defaults excludeFromNutrition to false — only emit when true.
   if (ing.excludeFromNutrition) out.excludeFromNutrition = true;
+  if (ing.eatenFraction != null && ing.eatenFraction < 1) out.eatenFraction = ing.eatenFraction;
   if (ing.cooking) out.cooking = ing.cooking;
   if (ing.proxyOk) out.proxyOk = true;
   if (ing.starchForm) out.starchForm = ing.starchForm;

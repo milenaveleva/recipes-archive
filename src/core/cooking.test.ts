@@ -182,6 +182,11 @@ describe('scores read the cooked state', () => {
     expect(s.grams).toBe(100);
   });
 
+  it('storedScoringFields scores only the eaten share of a discarded cure', () => {
+    expect(storedScoringFields({ grams: 80, eatenFraction: 0.3 }).grams).toBeCloseTo(24);
+    expect(storedScoringFields({ grams: 80 }).grams).toBe(80);
+  });
+
   it('storedScoringFields passes a valid method through and drops an unknown one', () => {
     expect(storedScoringFields({ cooking: 'steamed' }).cooking).toBe('steamed');
     expect(storedScoringFields({ cooking: 'sous-vide' }).cooking).toBeUndefined();

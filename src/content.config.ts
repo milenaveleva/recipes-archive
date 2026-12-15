@@ -71,6 +71,12 @@ const ingredient = z.object({
   /** Whether this item is excluded from nutrition totals (e.g. "water"). */
   excludeFromNutrition: z.boolean().default(false),
   /**
+   * The share of the ingredient that ends up eaten, when most of it is discarded: a salt-sugar
+   * cure wiped off gravlax leaves about 0.3 of it in the fish (Namiq 2017: 6.85 % salt in the
+   * flesh after a 20 % cure). Scores count `grams` × this share; absent = all of it.
+   */
+  eatenFraction: z.number().gt(0).lte(1).optional(),
+  /**
    * How the ingredient is cooked; absent = raw. `boiled` covers simmered / poached /
    * cooked in liquid, `baked` covers oven-roasted, `fried` covers pan-fried / sautéed /
    * stir-fried / deep-fried. Scores apply the method's nutrient retention and mass yield.
