@@ -147,24 +147,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1354
+    energyKcal: 312
+    energyKj: 1306
     protein_g: 12.1
-    fat_g: 11.3
-    satFat_g: 1.6
-    carbs_g: 47.4
-    fiber_g: 12.1
-    sugar_g: 12.9
-    sodium_mg: 764
-    availableCarb_g: 35.2
+    fat_g: 11.2
+    satFat_g: 1.5
+    carbs_g: 44.6
+    fiber_g: 12
+    sugar_g: 12.5
+    sodium_mg: 757
+    availableCarb_g: 32.6
   glycemic:
     gi: 47
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: 0
@@ -179,21 +179,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.5
-    nr: 92.4
-    lim: 12.9
+    nrf: 83.5
+    nr: 96.7
+    lim: 13.2
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0.2
-      sodium: 10.3
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 25
+        pct: 26
       - name: "olive oil"
-        pct: 18
+        pct: 19
       - name: "sweet potato"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -203,8 +203,8 @@ nutrition:
     manganese: 43
     thiamin: 37
     vitB6: 37
+    vitA: 27
     folate: 24
-    vitA: 22
     riboflavin: 22
     niacin: 22
     magnesium: 21
@@ -216,7 +216,7 @@ nutrition:
     pantothenicAcid: 17
     choline: 10
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -224,23 +224,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.613
+    load: 13.503
     ratios:
-      oligos: 12.434
+      oligos: 12.335
       fructose: 1.838
-      polyols: 0.518
+      polyols: 0.5
       lactose: 0
     perServing:
-      fructan_g: 2.254
+      fructan_g: 2.235
       gos_g: 0.308
       excessFructose_g: 0.276
       lactose_g: 0
-      sorbitol_g: 0.104
+      sorbitol_g: 0.1
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -250,7 +251,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

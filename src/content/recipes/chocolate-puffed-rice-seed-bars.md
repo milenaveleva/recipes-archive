@@ -171,7 +171,7 @@ nutrition:
     copper: 33
     manganese: 30
     vitE: 28
-    magnesium: 20
+    magnesium: 19
     phosphorus: 12
     zinc: 10
   processing:

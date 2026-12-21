@@ -2,16 +2,19 @@
  * One best value per nutrient for a food that several tables publish under the same name with
  * different values (Schakel 1997's procedure for combining food-composition sources):
  *
- *   1. Water basis: every record's nutrients are rescaled to the members' median water,
+ *   0. One vote per table: a table that publishes several records of the food (cultivars, two
+ *      releases) shares one vote among them, so its records weigh as much as another table's one.
+ *   1. Water basis: every record's nutrients are rescaled to the members' (table-weighted) median water,
  *      x × (100 − w_target) / (100 − w_record); records without water, and dry foods (record or
  *      target water below 15 g, where the water difference is small), are left as published.
  *   2. Quality weight per value from the table's stated provenance: analytical 1, calculated 0.75,
  *      borrowed 0.5, estimated 0.25; an unstated value takes the caller's default. A borrowed value
  *      equal to another member's value is the same measurement and counts once.
  *   3. Outliers: with at least three values, a value further than 3 × MAD from the median is
- *      dropped (MAD floored at 10 % of the median, so identical values do not reject every other).
+ *      dropped (median and MAD by table vote; MAD floored at 10 % of the median, so identical
+ *      values do not reject every other).
  *   4. The weighted median of the remaining values.
- *   5. Coherence: water is the members' median; energy is recomputed from the chosen protein, fat,
+ *   5. Coherence: water is the members' table-weighted median; energy is recomputed from the chosen protein, fat,
  *      available carbohydrate, fibre and polyols with the general factors of scripts/lib/eu-energy.mjs
  *      (4/9/4/2, polyols 2.4); sugar is clamped to carbohydrate and sat + mono + poly to fat; the
  *      proximates (water + protein + fat + carbs, carbs already including fibre) are totalled for
@@ -64,11 +67,16 @@ export function toWaterBasis(per100g, target) {
   return out;
 }
 
-/** The items within 3 × MAD of the median (all of them below three values). */
+/**
+ * The items within 3 × MAD of the median (all of them below three values). An item's `vote` (its
+ * share of its table's one vote, default 1) weighs the median and the MAD, so a table with several
+ * records of the food cannot outvote the others into calling them outliers.
+ */
 export function dropOutliers(items) {
   if (items.length < 3) return items;
-  const med = median(items.map((i) => i.v));
-  const mad = Math.max(median(items.map((i) => Math.abs(i.v - med))), MAD_FLOOR_REL * Math.abs(med));
+  const vote = (i) => i.vote ?? 1;
+  const med = weightedMedian(items.map((i) => ({ v: i.v, w: vote(i) })));
+  const mad = Math.max(weightedMedian(items.map((i) => ({ v: Math.abs(i.v - med), w: vote(i) }))), MAD_FLOOR_REL * Math.abs(med));
   return items.filter((i) => Math.abs(i.v - med) <= OUTLIER_MADS * mad + 1e-9);
 }
 
@@ -95,7 +103,10 @@ const round = (x, dp = 3) => Math.round(x * 10 ** dp) / 10 ** dp;
  */
 export function resolveFood(records, { defaultQuality = () => 'calculated' } = {}) {
   const tag = (r) => `${r.source}:${r.code}`;
-  const target = median(records.map((r) => r.per100g?.water_g).filter((w) => w != null));
+  // How many of the records from each table publish a field: each takes that share of the table's vote.
+  const share = (f, r) => 1 / records.filter((o) => o.source === r.source && o.per100g?.[f] != null).length;
+  const waters = records.filter((r) => r.per100g?.water_g != null).map((r) => ({ v: r.per100g.water_g, w: share('water_g', r) }));
+  const target = weightedMedian(waters);
   const scaled = records.map((r) => toWaterBasis(r.per100g ?? {}, target));
   const per100g = {};
   const sources = {};
@@ -108,7 +119,8 @@ export function resolveFood(records, { defaultQuality = () => 'calculated' } = {
       const raw = r.per100g?.[f];
       if (raw == null) return;
       const q = r.quality?.[f] ?? defaultQuality(r);
-      items.push({ r, raw, v: f === 'water_g' ? raw : scaled[i][f], q, w: QUALITY_WEIGHT[q] ?? QUALITY_WEIGHT.calculated });
+      const vote = share(f, r);
+      items.push({ r, raw, v: f === 'water_g' ? raw : scaled[i][f], q, vote, w: (QUALITY_WEIGHT[q] ?? QUALITY_WEIGHT.calculated) * vote });
     });
     if (!items.length) continue;
     // A borrowed value that repeats another member's value is that member's measurement again.

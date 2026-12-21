@@ -41,7 +41,7 @@ ingredients:
     item: orange juice
     grams: 31.4
     milliliters: 30
-    fdcId: 84004739
+    fdcId: 169098
     matchConfidence: high
     cooking: raw
   - raw: 2½ tsp curry powder
@@ -116,24 +116,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 737
-    energyKj: 3082
+    energyKcal: 740
+    energyKj: 3095
     protein_g: 19.6
-    fat_g: 55.4
+    fat_g: 55.5
     satFat_g: 6.8
-    carbs_g: 45.7
-    fiber_g: 11.4
-    sugar_g: 7.2
-    sodium_mg: 226
-    availableCarb_g: 34.2
+    carbs_g: 46.5
+    fiber_g: 11.5
+    sugar_g: 7.3
+    sodium_mg: 225
+    availableCarb_g: 35
   glycemic:
     gi: 36
-    gl: 12
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 6
@@ -148,8 +148,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.7
-    nr: 26.8
+    nrf: 20.6
+    nr: 26.7
     lim: 6.1
     penalties:
       satFat: 4.6
@@ -174,7 +174,7 @@ nutrition:
     zinc: 32
     vitE: 29
     vitB6: 29
-    magnesium: 27
+    magnesium: 26
     iron: 25
     pantothenicAcid: 24
     riboflavin: 22
@@ -192,16 +192,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.686
+    load: 8.7
     ratios:
-      oligos: 8.589
-      fructose: 0.192
+      oligos: 8.578
+      fructose: 0.244
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.387
+      fructan_g: 1.385
       gos_g: 1.094
-      excessFructose_g: 0.029
+      excessFructose_g: 0.037
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

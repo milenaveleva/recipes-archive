@@ -151,15 +151,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 825
-    energyKj: 3454
-    protein_g: 34.1
+    energyKj: 3453
+    protein_g: 34.2
     fat_g: 43.2
     satFat_g: 18.6
     carbs_g: 89.5
     fiber_g: 12.5
     sugar_g: 9.3
     sodium_mg: 1797
-    availableCarb_g: 77.1
+    availableCarb_g: 77
   glycemic:
     gi: 47
     gl: 36
@@ -220,7 +220,7 @@ nutrition:
     potassium: 17
     choline: 13
   processing:
-    minimallyProcessedPct: 60.9
+    minimallyProcessedPct: 60.8
     ultraProcessedPct: 2.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -228,16 +228,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.715
+    load: 12.662
     ratios:
-      oligos: 11.389
-      fructose: 1.877
+      oligos: 11.337
+      fructose: 1.876
       polyols: 0.774
       lactose: 0
     perServing:
-      fructan_g: 2.214
+      fructan_g: 2.203
       gos_g: 0.272
-      excessFructose_g: 0.282
+      excessFructose_g: 0.281
       lactose_g: 0
       sorbitol_g: 0.155
       mannitol_g: 0

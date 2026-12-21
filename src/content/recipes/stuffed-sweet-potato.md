@@ -136,24 +136,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 744
-    energyKj: 3113
-    protein_g: 12
-    fat_g: 25.9
-    satFat_g: 4.5
-    carbs_g: 128.4
-    fiber_g: 18.7
-    sugar_g: 30.7
-    sodium_mg: 262
-    availableCarb_g: 109.7
+    energyKcal: 686
+    energyKj: 2872
+    protein_g: 12.4
+    fat_g: 27
+    satFat_g: 4.3
+    carbs_g: 110.2
+    fiber_g: 17
+    sugar_g: 28.8
+    sodium_mg: 218
+    availableCarb_g: 93.1
   glycemic:
-    gi: 42
-    gl: 46
+    gi: 41
+    gl: 38
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 1
@@ -167,43 +167,43 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.7
-    nr: 76
+    nrf: 79.7
+    nr: 85
     lim: 5.3
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0.8
-      sodium: 1.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 50
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
       - name: "avocado"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 186
-    vitA: 120
+    vitC: 183
+    vitA: 153
     copper: 101
     manganese: 86
     pantothenicAcid: 83
     vitB6: 73
     vitK: 65
-    vitE: 52
+    vitE: 50
     folate: 49
-    potassium: 46
+    potassium: 47
     thiamin: 40
     riboflavin: 37
-    magnesium: 34
     niacin: 31
+    magnesium: 30
     phosphorus: 25
-    iron: 23
     zinc: 23
+    iron: 21
     choline: 17
-    calcium: 15
+    calcium: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -213,14 +213,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.531
+    load: 7.285
     ratios:
-      oligos: 4.2
+      oligos: 3.708
       fructose: 5.101
       polyols: 0.33
       lactose: 0
     perServing:
-      fructan_g: 0.77
+      fructan_g: 0.672
       gos_g: 0.197
       excessFructose_g: 0.765
       lactose_g: 0
@@ -237,9 +237,9 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

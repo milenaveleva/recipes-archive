@@ -138,7 +138,7 @@ nutrition:
     fiber_g: 4.3
     sugar_g: 3.7
     sodium_mg: 1068
-    availableCarb_g: 6.1
+    availableCarb_g: 6
   glycemic:
     gi: 22
     gl: 1
@@ -162,7 +162,7 @@ nutrition:
     score: 8
     band: high
     nrf: 72.4
-    nr: 104.1
+    nr: 104.2
     lim: 31.7
     penalties:
       satFat: 5
@@ -206,16 +206,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.928
+    load: 5.918
     ratios:
-      oligos: 5.636
+      oligos: 5.626
       fructose: 0.23
       polyols: 0.353
       lactose: 0
     perServing:
-      fructan_g: 1.053
-      gos_g: 0.131
-      excessFructose_g: 0.035
+      fructan_g: 1.051
+      gos_g: 0.13
+      excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0.01
       mannitol_g: 0.06

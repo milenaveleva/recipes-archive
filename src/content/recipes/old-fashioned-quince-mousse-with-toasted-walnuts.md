@@ -87,16 +87,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1441
+    energyKcal: 346
+    energyKj: 1447
     protein_g: 4.9
     fat_g: 19.5
     satFat_g: 2
-    carbs_g: 46.6
+    carbs_g: 47
     fiber_g: 11.6
     sugar_g: 32.7
     sodium_mg: 19
-    availableCarb_g: 35
+    availableCarb_g: 35.3
   glycemic:
     gi: 56
     gl: 20
@@ -106,8 +106,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 35
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -119,7 +119,7 @@ nutrition:
     score: 4
     band: low
     nrf: 31.9
-    nr: 45
+    nr: 44.9
     lim: 13.1
     penalties:
       satFat: 2.9
@@ -128,11 +128,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 30
+        pct: 31
       - name: "quince"
         pct: 28
       - name: "plant-based whipping cream"
-        pct: 28
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -145,8 +145,8 @@ nutrition:
     vitB6: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.6
+    minimallyProcessedPct: 72.5
+    ultraProcessedPct: 27.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -177,6 +177,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

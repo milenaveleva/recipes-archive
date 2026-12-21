@@ -113,24 +113,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 745
-    protein_g: 9.6
+    energyKcal: 168
+    energyKj: 704
+    protein_g: 9.7
     fat_g: 8.6
-    satFat_g: 3.4
-    carbs_g: 16.1
-    fiber_g: 2
-    sugar_g: 4.2
-    sodium_mg: 262
-    availableCarb_g: 14
+    satFat_g: 3.3
+    carbs_g: 13.5
+    fiber_g: 1.8
+    sugar_g: 3.9
+    sodium_mg: 256
+    availableCarb_g: 11.7
   glycemic:
-    gi: 39
-    gl: 5
+    gi: 37
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 3
@@ -145,31 +145,31 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.8
-    nr: 71.7
-    lim: 15.9
+    nrf: 60.8
+    nr: 77.4
+    lim: 16.5
     penalties:
-      satFat: 9.5
+      satFat: 9.9
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 40
+        pct: 43
       - name: "sweet potato"
-        pct: 30
+        pct: 26
       - name: "goat cheese"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 96
-    vitA: 37
+    vitA: 42
     selenium: 31
     riboflavin: 24
     choline: 24
     pantothenicAcid: 20
-    vitC: 19
+    vitC: 18
     copper: 18
     manganese: 17
     folate: 16
@@ -179,22 +179,22 @@ nutrition:
     vitE: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 82.6
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 1.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.27
+    load: 2.2
     ratios:
-      oligos: 2.033
+      oligos: 1.962
       fructose: 0.321
       polyols: 0
       lactose: 0.154
     perServing:
-      fructan_g: 0.388
+      fructan_g: 0.374
       gos_g: 0.02
       excessFructose_g: 0.048
       lactose_g: 0.154
@@ -204,11 +204,13 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1544
+    energyKcal: 377
+    energyKj: 1577
     protein_g: 15.4
-    fat_g: 24.9
+    fat_g: 25.9
     satFat_g: 4.6
-    carbs_g: 26.9
+    carbs_g: 26.6
     fiber_g: 10.3
-    sugar_g: 6.4
-    sodium_mg: 208
-    availableCarb_g: 16.3
+    sugar_g: 6.5
+    sodium_mg: 209
+    availableCarb_g: 16.1
   glycemic:
     gi: 35
     gl: 6
@@ -146,26 +146,26 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.1
-    nr: 68.3
-    lim: 11.2
+    nrf: 55.5
+    nr: 66.5
+    lim: 11
     penalties:
-      satFat: 6.2
+      satFat: 6.1
       freeSugar: 2.5
-      sodium: 2.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "ripe avocado"
-        pct: 20
+        pct: 21
       - name: "eggs"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 106
-    vitC: 65
+    vitC: 64
     copper: 48
     vitE: 42
     pantothenicAcid: 35
@@ -181,7 +181,7 @@ nutrition:
     magnesium: 19
     thiamin: 18
     potassium: 16
-    vitA: 15
+    vitA: 14
     vitB12: 14
     niacin: 12
   processing:
@@ -193,16 +193,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.46
+    load: 4.454
     ratios:
       oligos: 1.574
-      fructose: 2.558
+      fructose: 2.552
       polyols: 1.062
       lactose: 0.105
     perServing:
       fructan_g: 0.167
       gos_g: 0.263
-      excessFructose_g: 0.384
+      excessFructose_g: 0.383
       lactose_g: 0.105
       sorbitol_g: 0.212
       mannitol_g: 0
@@ -216,6 +216,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

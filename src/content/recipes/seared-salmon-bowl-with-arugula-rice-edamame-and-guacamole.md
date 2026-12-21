@@ -82,24 +82,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1343
-    energyKj: 5620
+    energyKcal: 1359
+    energyKj: 5685
     protein_g: 85.6
-    fat_g: 76.5
+    fat_g: 78.4
     satFat_g: 15.5
-    carbs_g: 80.2
-    fiber_g: 14.9
-    sugar_g: 5.2
-    sodium_mg: 965
-    availableCarb_g: 65.3
+    carbs_g: 79.6
+    fiber_g: 14.7
+    sugar_g: 5.4
+    sodium_mg: 966
+    availableCarb_g: 64.9
   glycemic:
-    gi: 47
-    gl: 31
+    gi: 46
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 1
@@ -114,11 +114,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 41.2
-    lim: 8.9
+    nrf: 32
+    nr: 40.8
+    lim: 8.8
     penalties:
-      satFat: 5.8
+      satFat: 5.7
       freeSugar: 0
       sodium: 3.1
     coverage: 1
@@ -127,8 +127,8 @@ nutrition:
         pct: 46
       - name: "brown rice"
         pct: 22
-      - name: "shelled edamame"
-        pct: 11
+      - name: "guacamole"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -146,12 +146,12 @@ nutrition:
     thiamin: 95
     vitE: 88
     riboflavin: 80
-    magnesium: 73
+    magnesium: 72
     choline: 62
     potassium: 55
     zinc: 47
     vitC: 42
-    iron: 33
+    iron: 34
     vitA: 24
     calcium: 15
   processing:
@@ -185,10 +185,10 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

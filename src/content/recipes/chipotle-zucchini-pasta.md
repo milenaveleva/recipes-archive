@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 721
+    energyKcal: 178
+    energyKj: 746
     protein_g: 6.7
-    fat_g: 8.1
+    fat_g: 8.8
     satFat_g: 1.5
-    carbs_g: 23.4
-    fiber_g: 7.1
-    sugar_g: 12.8
+    carbs_g: 23.2
+    fiber_g: 7
+    sugar_g: 12.9
     sodium_mg: 429
-    availableCarb_g: 16.3
+    availableCarb_g: 16.2
   glycemic:
     gi: 26
     gl: 4
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 107.9
-    nr: 123.9
-    lim: 15.9
+    nrf: 104.4
+    nr: 119.9
+    lim: 15.5
     penalties:
-      satFat: 4.4
+      satFat: 4.3
       freeSugar: 0.7
-      sodium: 10.8
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "mashed avocado"
-        pct: 32
+        pct: 34
       - name: "zucchini"
-        pct: 30
+        pct: 29
       - name: "almond milk"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,22 +179,22 @@ nutrition:
     phosphorus: 15
     zinc: 15
   processing:
-    minimallyProcessedPct: 73.1
-    ultraProcessedPct: 15.7
+    minimallyProcessedPct: 73.9
+    ultraProcessedPct: 15.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.403
+    load: 12.383
     ratios:
-      oligos: 8.682
+      oligos: 8.663
       fructose: 7.44
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.669
+      fructan_g: 1.665
       gos_g: 0.09
       excessFructose_g: 1.116
       lactose_g: 0
@@ -209,6 +209,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -53,7 +53,7 @@ ingredients:
     item: white wine vinegar
     grams: 15.1
     milliliters: 15
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: raw
   - raw: salt, to taste
@@ -72,14 +72,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 370
+    energyKcal: 90
+    energyKj: 377
     protein_g: 6
-    fat_g: 6.6
+    fat_g: 6.7
     satFat_g: 4.1
     carbs_g: 1.4
     fiber_g: 0.1
-    sugar_g: 0.8
+    sugar_g: 0.9
     sodium_mg: 308
     availableCarb_g: 1.2
   glycemic:
@@ -92,7 +92,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.4
-    nr: 39.1
-    lim: 38.7
+    nrf: 0.3
+    nr: 38.3
+    lim: 38
     penalties:
-      satFat: 23.4
+      satFat: 22.9
       freeSugar: 0.2
-      sodium: 15.1
+      sodium: 14.9
     coverage: 1
     energySources:
       - name: "blue cheese"
-        pct: 74
+        pct: 73
       - name: "Greek yogurt"
-        pct: 19
+        pct: 20
       - name: "plant-based sour cream"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -125,8 +125,8 @@ nutrition:
     vitB12: 16
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 20
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 21.4
+    ultraProcessedPct: 5.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -138,12 +138,12 @@ nutrition:
       oligos: 0.114
       fructose: 0.027
       polyols: 0
-      lactose: 0.5
+      lactose: 0.499
     perServing:
       fructan_g: 0.003
       gos_g: 0.031
       excessFructose_g: 0.004
-      lactose_g: 0.5
+      lactose_g: 0.499
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -154,8 +154,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

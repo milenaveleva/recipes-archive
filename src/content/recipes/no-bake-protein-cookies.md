@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 751
+    energyKcal: 180
+    energyKj: 753
     protein_g: 8.4
     fat_g: 9.9
     satFat_g: 1.6
-    carbs_g: 16.6
+    carbs_g: 16.7
     fiber_g: 2.8
     sugar_g: 12.4
     sodium_mg: 70
-    availableCarb_g: 13.8
+    availableCarb_g: 13.9
   glycemic:
     gi: 44
     gl: 6
@@ -122,7 +122,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: D
     points: 13
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
-    nr: 42.8
+    nrf: 35.8
+    nr: 42.7
     lim: 6.9
     penalties:
       satFat: 4.5
@@ -148,7 +148,7 @@ nutrition:
       - name: "Medjool dates"
         pct: 24
       - name: "walnuts"
-        pct: 19
+        pct: 20
       - name: "pumpkin seeds"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,6 +194,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

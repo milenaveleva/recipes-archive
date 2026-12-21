@@ -76,12 +76,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 124
+    energyKcal: 123
     energyKj: 517
     protein_g: 15.5
     fat_g: 6
     satFat_g: 1
-    carbs_g: 1.2
+    carbs_g: 1.1
     fiber_g: 0.2
     sugar_g: 0.3
     sodium_mg: 214
@@ -140,14 +140,14 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.971
+    load: 0.958
     ratios:
-      oligos: 0.927
+      oligos: 0.913
       fructose: 0.09
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.182
+      fructan_g: 0.179
       gos_g: 0.003
       excessFructose_g: 0.013
       lactose_g: 0

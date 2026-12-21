@@ -64,18 +64,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 142
-    energyKj: 595
+    energyKj: 593
     protein_g: 2.9
-    fat_g: 1.7
+    fat_g: 1.8
     satFat_g: 0.3
-    carbs_g: 31.6
+    carbs_g: 31.3
     fiber_g: 3.8
-    sugar_g: 16
-    sodium_mg: 59
-    availableCarb_g: 27.8
+    sugar_g: 16.5
+    sodium_mg: 58
+    availableCarb_g: 27.5
   glycemic:
     gi: 56
-    gl: 16
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -94,17 +94,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.8
-    nr: 69.8
-    lim: 7
+    nrf: 61.4
+    nr: 68.5
+    lim: 7.1
     penalties:
-      satFat: 0.9
+      satFat: 1.1
       freeSugar: 4.2
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 39
+        pct: 38
       - name: "ripe banana"
         pct: 37
       - name: "blueberries"
@@ -113,31 +113,31 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 79
-    vitC: 41
+    vitC: 40
     manganese: 30
     vitB6: 19
     copper: 13
     riboflavin: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 61.4
-    ultraProcessedPct: 38.6
+    minimallyProcessedPct: 61.6
+    ultraProcessedPct: 38.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.512
+    load: 1.5
     ratios:
-      oligos: 1.317
-      fructose: 0.233
+      oligos: 1.308
+      fructose: 0.225
       polyols: 0.158
       lactose: 0
     perServing:
-      fructan_g: 0.246
-      gos_g: 0.047
-      excessFructose_g: 0.035
+      fructan_g: 0.244
+      gos_g: 0.045
+      excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0.032
       mannitol_g: 0

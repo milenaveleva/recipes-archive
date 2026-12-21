@@ -126,13 +126,13 @@ nutrition:
     energyKcal: 219
     energyKj: 916
     protein_g: 12.7
-    fat_g: 11.8
+    fat_g: 11.9
     satFat_g: 1.1
-    carbs_g: 21
+    carbs_g: 20.9
     fiber_g: 7.2
-    sugar_g: 3.5
+    sugar_g: 3.6
     sodium_mg: 313
-    availableCarb_g: 13.8
+    availableCarb_g: 13.7
   glycemic:
     gi: 37
     gl: 5
@@ -165,7 +165,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 50
+        pct: 51
       - name: "white beans"
         pct: 17
       - name: "artichoke hearts in brine"
@@ -189,22 +189,22 @@ nutrition:
     vitC: 14
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 82.6
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 82.7
+    ultraProcessedPct: 6.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.175
+    load: 31.133
     ratios:
-      oligos: 30.972
-      fructose: 0.392
+      oligos: 30.931
+      fructose: 0.391
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 5.017
+      fructan_g: 5.009
       gos_g: 1.391
       excessFructose_g: 0.059
       lactose_g: 0.014

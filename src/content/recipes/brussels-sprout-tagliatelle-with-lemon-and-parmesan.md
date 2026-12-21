@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 527
-    energyKj: 2203
-    protein_g: 20.1
-    fat_g: 21.8
-    satFat_g: 4.5
-    carbs_g: 70.3
-    fiber_g: 12.2
-    sugar_g: 6.1
+    energyKcal: 524
+    energyKj: 2191
+    protein_g: 20
+    fat_g: 21.7
+    satFat_g: 4.4
+    carbs_g: 70
+    fiber_g: 12.3
+    sugar_g: 5.9
     sodium_mg: 738
-    availableCarb_g: 58
+    availableCarb_g: 57.6
   glycemic:
     gi: 47
     gl: 27
@@ -140,15 +140,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 48
-    nr: 58.4
+    nrf: 48.3
+    nr: 58.8
     lim: 10.5
     penalties:
       satFat: 4.2
@@ -157,9 +157,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 53
+        pct: 54
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "Brussels sprouts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,7 +168,7 @@ nutrition:
     vitK: 157
     selenium: 122
     manganese: 121
-    vitC: 118
+    vitC: 120
     copper: 50
     niacin: 33
     phosphorus: 32
@@ -184,7 +184,7 @@ nutrition:
     calcium: 16
     potassium: 13
   processing:
-    minimallyProcessedPct: 90.7
+    minimallyProcessedPct: 90.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,18 +192,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.956
+    load: 4.886
     ratios:
-      oligos: 4.302
+      oligos: 4.246
       fructose: 0.47
-      polyols: 0.826
+      polyols: 0.796
       lactose: 0.014
     perServing:
-      fructan_g: 0.878
+      fructan_g: 0.867
       gos_g: 0.038
-      excessFructose_g: 0.071
+      excessFructose_g: 0.07
       lactose_g: 0.014
-      sorbitol_g: 0.165
+      sorbitol_g: 0.159
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
@@ -218,7 +218,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

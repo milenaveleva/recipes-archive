@@ -168,16 +168,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2087
-    protein_g: 21.8
-    fat_g: 11
+    energyKcal: 507
+    energyKj: 2123
+    protein_g: 21.9
+    fat_g: 11.8
     satFat_g: 1.9
-    carbs_g: 88.4
+    carbs_g: 88.8
     fiber_g: 18.2
-    sugar_g: 11
-    sodium_mg: 262
-    availableCarb_g: 68.3
+    sugar_g: 10.7
+    sodium_mg: 252
+    availableCarb_g: 68.5
   glycemic:
     gi: 56
     gl: 38
@@ -193,34 +193,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 8
     band: high
-    nrf: 71
-    nr: 75.2
-    lim: 4.2
+    nrf: 70.6
+    nr: 74.7
+    lim: 4.1
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 55
+        pct: 54
       - name: "black beans"
         pct: 16
       - name: "avocado"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 246
     manganese: 145
-    vitC: 103
+    vitC: 106
     copper: 87
     folate: 56
     pantothenicAcid: 48
@@ -232,9 +232,9 @@ nutrition:
     phosphorus: 41
     riboflavin: 35
     iron: 35
-    potassium: 31
+    potassium: 32
     selenium: 23
-    vitA: 21
+    vitA: 20
     vitE: 17
     calcium: 16
     choline: 14
@@ -247,19 +247,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.697
+    load: 17.652
     ratios:
-      oligos: 11.52
-      fructose: 0.326
-      polyols: 10.028
+      oligos: 11.521
+      fructose: 1.196
+      polyols: 10.695
       lactose: 0
     perServing:
-      fructan_g: 2.21
-      gos_g: 0.643
-      excessFructose_g: 0.049
+      fructan_g: 2.209
+      gos_g: 0.645
+      excessFructose_g: 0.179
       lactose_g: 0
       sorbitol_g: 0.053
-      mannitol_g: 3.959
+      mannitol_g: 4.226
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

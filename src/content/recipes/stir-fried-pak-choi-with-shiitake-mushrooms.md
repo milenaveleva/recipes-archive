@@ -125,7 +125,7 @@ nutrition:
     protein_g: 10.1
     fat_g: 7.8
     satFat_g: 1.2
-    carbs_g: 68.9
+    carbs_g: 68.8
     fiber_g: 6
     sugar_g: 3.4
     sodium_mg: 814
@@ -195,14 +195,14 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.074
+    load: 2.054
     ratios:
-      oligos: 1.921
-      fructose: 0.044
+      oligos: 1.902
+      fructose: 0.043
       polyols: 0.261
       lactose: 0
     perServing:
-      fructan_g: 0.332
+      fructan_g: 0.328
       gos_g: 0.103
       excessFructose_g: 0.007
       lactose_g: 0

@@ -110,24 +110,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1229
-    protein_g: 3.7
-    fat_g: 12.5
-    satFat_g: 8.3
-    carbs_g: 45.6
-    fiber_g: 5.2
-    sugar_g: 10.5
-    sodium_mg: 706
-    availableCarb_g: 40.4
+    energyKcal: 264
+    energyKj: 1105
+    protein_g: 3.9
+    fat_g: 12.4
+    satFat_g: 8.2
+    carbs_g: 38
+    fiber_g: 4.5
+    sugar_g: 9.7
+    sodium_mg: 688
+    availableCarb_g: 33.4
   glycemic:
-    gi: 43
-    gl: 17
+    gi: 42
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 3
@@ -140,55 +140,55 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 26.2
-    nr: 51
-    lim: 24.8
+    score: 5
+    band: moderate
+    nrf: 32.3
+    nr: 59.3
+    lim: 27
     penalties:
-      satFat: 14.2
+      satFat: 15.5
       freeSugar: 0.2
-      sodium: 10.5
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 54
+        pct: 49
       - name: "reduced-fat coconut milk"
-        pct: 27
+        pct: 30
       - name: "vegetable oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 43
+    vitA: 56
     manganese: 40
     copper: 38
-    vitC: 28
+    vitC: 27
     vitB6: 23
     pantothenicAcid: 20
-    iron: 14
-    magnesium: 13
+    iron: 13
     potassium: 13
     thiamin: 12
+    magnesium: 12
     riboflavin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 71.2
+    minimallyProcessedPct: 68
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.644
+    load: 7.413
     ratios:
-      oligos: 7.359
+      oligos: 7.129
       fructose: 0.182
       polyols: 0.388
       lactose: 0
     perServing:
-      fructan_g: 1.421
+      fructan_g: 1.375
       gos_g: 0.078
       excessFructose_g: 0.027
       lactose_g: 0
@@ -198,10 +198,12 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

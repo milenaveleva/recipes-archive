@@ -131,16 +131,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 595
-    energyKj: 2490
-    protein_g: 21.6
-    fat_g: 24.9
+    energyKcal: 597
+    energyKj: 2498
+    protein_g: 21.7
+    fat_g: 25
     satFat_g: 4.6
-    carbs_g: 79.7
+    carbs_g: 80
     fiber_g: 11.8
-    sugar_g: 11.2
-    sodium_mg: 278
-    availableCarb_g: 66.2
+    sugar_g: 10.9
+    sodium_mg: 270
+    availableCarb_g: 66.4
   glycemic:
     gi: 51
     gl: 34
@@ -148,7 +148,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: 0
@@ -163,9 +163,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
-    nr: 44.4
-    lim: 6.1
+    nrf: 39.2
+    nr: 45.2
+    lim: 6
     penalties:
       satFat: 3.9
       freeSugar: 0.2
@@ -183,9 +183,9 @@ nutrition:
   micronutrients:
     manganese: 159
     selenium: 128
+    vitC: 67
     copper: 65
     vitK: 63
-    vitC: 62
     niacin: 39
     phosphorus: 37
     zinc: 36
@@ -209,19 +209,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.237
+    load: 22.979
     ratios:
-      oligos: 4.343
-      fructose: 2.453
-      polyols: 16.606
+      oligos: 4.324
+      fructose: 3.194
+      polyols: 17.616
       lactose: 0.014
     perServing:
-      fructan_g: 0.87
+      fructan_g: 0.866
       gos_g: 0.096
-      excessFructose_g: 0.368
+      excessFructose_g: 0.479
       lactose_g: 0.014
       sorbitol_g: 0.002
-      mannitol_g: 3.319
+      mannitol_g: 3.521
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -232,9 +232,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

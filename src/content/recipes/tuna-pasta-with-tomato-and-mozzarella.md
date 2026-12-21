@@ -139,7 +139,7 @@ nutrition:
     energyKcal: 486
     energyKj: 2033
     protein_g: 33
-    fat_g: 12
+    fat_g: 11.9
     satFat_g: 4.4
     carbs_g: 67.7
     fiber_g: 9.5
@@ -214,14 +214,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.019
+    load: 8.979
     ratios:
-      oligos: 7.931
-      fructose: 1.885
+      oligos: 7.892
+      fructose: 1.884
       polyols: 0
       lactose: 0.29
     perServing:
-      fructan_g: 1.558
+      fructan_g: 1.55
       gos_g: 0.084
       excessFructose_g: 0.283
       lactose_g: 0.29

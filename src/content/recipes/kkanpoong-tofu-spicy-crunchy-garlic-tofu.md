@@ -129,7 +129,7 @@ ingredients:
     item: white wine vinegar
     grams: 14.9
     milliliters: 14.7868
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp honey
@@ -174,16 +174,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 711
-    energyKj: 2977
+    energyKcal: 713
+    energyKj: 2982
     protein_g: 26.1
     fat_g: 52.5
     satFat_g: 5.6
     carbs_g: 42
-    fiber_g: 5.6
+    fiber_g: 5.7
     sugar_g: 23.2
     sodium_mg: 1427
-    availableCarb_g: 36.4
+    availableCarb_g: 36.3
   glycemic:
     gi: 52
     gl: 19
@@ -208,7 +208,7 @@ nutrition:
     band: low
     nrf: 22.4
     nr: 40.2
-    lim: 17.9
+    lim: 17.8
     penalties:
       satFat: 3.9
       freeSugar: 5.2
@@ -253,14 +253,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.931
+    load: 21.818
     ratios:
-      oligos: 18.082
-      fructose: 7.566
+      oligos: 17.97
+      fructose: 7.564
       polyols: 0.132
       lactose: 0
     perServing:
-      fructan_g: 3.377
+      fructan_g: 3.355
       gos_g: 0.369
       excessFructose_g: 1.135
       lactose_g: 0

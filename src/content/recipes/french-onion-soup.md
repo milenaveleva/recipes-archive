@@ -203,7 +203,7 @@ nutrition:
     fiber_g: 3.8
     sugar_g: 14.6
     sodium_mg: 1501
-    availableCarb_g: 36.1
+    availableCarb_g: 36
   glycemic:
     gi: 53
     gl: 19
@@ -219,7 +219,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.37
@@ -263,14 +263,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.806
+    load: 21.776
     ratios:
-      oligos: 21.682
+      oligos: 21.652
       fructose: 0.155
       polyols: 0.093
       lactose: 0
     perServing:
-      fructan_g: 3.852
+      fructan_g: 3.846
       gos_g: 0.696
       excessFructose_g: 0.023
       lactose_g: 0

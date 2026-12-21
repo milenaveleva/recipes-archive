@@ -255,16 +255,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1583
-    protein_g: 13.2
-    fat_g: 26.9
+    energyKcal: 383
+    energyKj: 1603
+    protein_g: 13.4
+    fat_g: 27
     satFat_g: 3.7
-    carbs_g: 28.3
-    fiber_g: 10.3
-    sugar_g: 11
-    sodium_mg: 872
-    availableCarb_g: 13.9
+    carbs_g: 29.1
+    fiber_g: 10.4
+    sugar_g: 10.3
+    sodium_mg: 852
+    availableCarb_g: 14.5
   glycemic:
     gi: 28
     gl: 4
@@ -280,32 +280,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 8
     band: high
-    nrf: 75.4
-    nr: 90.6
-    lim: 15.2
+    nrf: 78.3
+    nr: 93.1
+    lim: 14.8
     penalties:
-      satFat: 4.9
+      satFat: 4.8
       freeSugar: 0.3
-      sodium: 10
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 53
+        pct: 52
       - name: "cauliflower"
-        pct: 17
+        pct: 18
       - name: "plain soy yogurt"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 155
+    vitC: 167
     vitK: 73
     manganese: 55
     folate: 48
@@ -313,9 +313,9 @@ nutrition:
     copper: 42
     vitB6: 40
     vitE: 33
-    potassium: 27
+    potassium: 28
     choline: 26
-    iron: 25
+    iron: 26
     magnesium: 21
     phosphorus: 19
     riboflavin: 18
@@ -324,7 +324,7 @@ nutrition:
     niacin: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 83.5
+    minimallyProcessedPct: 83.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -332,19 +332,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 45.463
+    load: 49.898
     ratios:
-      oligos: 8.243
-      fructose: 1.587
-      polyols: 39.629
+      oligos: 8.215
+      fructose: 3.366
+      polyols: 42.299
       lactose: 0.252
     perServing:
-      fructan_g: 1.341
-      gos_g: 0.436
-      excessFructose_g: 0.238
+      fructan_g: 1.333
+      gos_g: 0.438
+      excessFructose_g: 0.505
       lactose_g: 0.252
       sorbitol_g: 0.009
-      mannitol_g: 7.917
+      mannitol_g: 8.451
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -8,14 +8,15 @@
  * (`nameKey` of scripts/lib/tables/shared.mjs after regional synonyms are unified, without the
  * merge's filler words) and their water, protein and fat agree (water within 6 g or 12 %, protein
  * and fat within 1.5 g or 30 %, the spread between national samples of one food). Each group of twins becomes one merged food built from its most complete record (the
- * most nutrient values; ties go to USDA, then the table order below); every value that record
+ * most nutrient values; ties go to USDA, then the table order below; a record named as a packaged
+ * product leads only when no twin is named raw or fresh); every value that record
  * lacks is filled from the other twins in table order, and every value names its source as
  * "<SOURCE>:<code>". The merged food keeps the primary record's fdcId; `aliases` lists the
  * twins' fdcIds, so a recipe line on any of them can be re-pointed to it. Custom records are
  * merged like any other food but always lead their group, being reviewed by hand. A record whose
  * core values are mostly copied from another table leads only when no twin measured its own, so
  * a copy never survives beside its original; a copy is also folded into the measured food with the
- * same core values under another name, and any other food led by a copy is dropped unless a recipe
+ * same core values under another name sharing an identity word, and any other food led by a copy is dropped unless a recipe
  * uses it today.
  *
  * Foods with the same identity key whose water, protein or fat disagree are resolved into one food
@@ -57,7 +58,8 @@ const MERGE_FILLER = new Set([
   'deep', 'product', 'hulled', 'split', 'prepacked', 'retail', 'industrial', 'organic', 'norwegian', 'english', 'swedish', 'finnish', 'danish',
 ]);
 // Words that only mean "as sold" for foods that are always sold dry (nuts, seeds, pulses, grains,
-// flours, spices, sugars), so "Lentils, dry" and "Lentils, raw" are one food.
+// flours, spices, sugars), so "Lentils, dry" and "Lentils, raw" are one food. Chestnuts and coconut
+// are sold fresh as well as dried, so their "dried" stays a word of the name.
 const ALWAYS_DRY = /Legumes|Nut and Seed|Cereal Grains|Spices|Sugars|Baked/;
 const DRY_STAPLE = /\b(lentils?|beans?|peas?|chickpeas?|nuts?|almonds?|hazelnuts?|walnuts?|cashews?|pistachios?|seeds?|rice|oats?|barley|wheat|rye|spelt|einkorn|flour|quinoa|millet|buckwheat|sorghum|teff|amaranth|polenta|semolina|couscous|bulgur|pasta|noodles?|macaroni|spaghetti)\b(?!.*\b(fresh|sprouted|sprouts?|green beans?|snow ?peas?|sugar snap)\b)/i;
 // Regional names for the same food, rewritten to one word before the key is built.
@@ -72,13 +74,21 @@ const SYNONYMS = [
   [/\bgroundnut oil\b|\boil, peanut\b|\bpeanut oil\b/gi, 'peanutoil'], [/\bbicarbonate of soda\b|\bsodium bicarbonate\b/gi, 'baking soda'], [/\bsultanas?\b/gi, 'raisin golden'],
   [/\b(no added sugars?|without added sugars?|unsweetened|not fortified|unfortified|non-?fortified|shelf[- ]stable|refrigerated|ambient|uht|no added salt|not salted)\b/gi, ' '],
   [/\b(almond|oat|soy|soya|rice|coconut|cashew|hazelnut|hemp|pea|spelt|quinoa)[- ]?(based )?(milk|drink|beverage)s?\b|\b(milk|drink|beverage)s?, (almond|oat|soy|soya|rice|coconut|cashew|hazelnut|hemp|pea)\b/gi, (m) => `${m.match(/almond|oat|soya?|rice|coconut|cashew|hazelnut|hemp|pea|spelt|quinoa/i)[0]} plantmilk`],
+  // "root" and "kernel" are part filler, but parsley root is another vegetable than the parsley
+  // herb and palm-kernel oil another oil than palm oil
+  [/\b(parsley,? root|root parsley|hamburg parsley)\b/gi, 'parsleyroot'], [/\bpalm[- ]kernel\b/gi, 'palmkernel'],
+  // Canada's and USDA's "Vegetable oil, X" is the other tables' "Oil, X"
+  [/\bvegetable oil, (?=[a-z])/gi, 'oil, '],
+  // "summer" and "winter" are season filler, but in the generic squash records they name two squashes
+  [/\bsquash, (summer|winter), all (varieties|types)\b|\b(summer|winter) squash, all (varieties|types)\b/gi, (m) => `${/summer/i.test(m) ? 'summer' : 'winter'}squash`],
   [/\bpak ?choi\b|\bbok ?choy\b|\bqing ?geng ?cai\b/gi, 'bokchoy'], [/\bdaikon\b|\bwhite radish\b|\bmooli\b/gi, 'daikon'], [/\bsoya\b/gi, 'soy'], [/\byoghurt|yogourt\b/gi, 'yogurt'],
 ];
+const FRESH_OR_DRIED = /\b(chestnuts?|coconuts?)\b/i;
 const key = (name, category) => {
   let n = name;
   for (const [re, to] of SYNONYMS) n = n.replace(re, to);
   const drop = new Set(MERGE_FILLER);
-  if (ALWAYS_DRY.test(category ?? '') || DRY_STAPLE.test(name)) drop.add('dry');
+  if ((ALWAYS_DRY.test(category ?? '') || DRY_STAPLE.test(name)) && !FRESH_OR_DRIED.test(name)) drop.add('dry');
   const words = nameKey(n).split(' ').filter(Boolean);
   const kept = words.filter((w) => !drop.has(w));
   return (kept.length ? kept : words).join(' ');
@@ -125,6 +135,11 @@ const UNSTATED = new Set(['PT-INSA']);
 const unstated = (f) => (UNSTATED.has(f.source) ? 1 : 0);
 const notMeasured = (f) => isBorrowed(f) || UNSTATED.has(f.source);
 const filled = (f) => Object.values(f.per100g ?? {}).filter((v) => v != null).length;
+// A record named as a packaged product (commercial, UHT, from concentrate …) does not lead when a
+// twin is named raw or fresh, so a plain "orange juice" line lands on the fresh juice's values.
+const PACKAGED = /\b(commercial(?! variet)|ambient|uht|long[- ]life|(?<!not )from concentrate|bottled|carton|cartoned)\b/i;
+const RAW_OR_FRESH = /\b(raw|fresh|freshly squeezed)\b/i;
+const isPackaged = (f) => PACKAGED.test(f.name ?? f.nameNative ?? '') && !RAW_OR_FRESH.test(f.name ?? f.nameNative ?? '');
 /** One merged food from a cluster of twins: the lead's values, each gap filled from the twins in table order. */
 const buildCluster = (c) => {
   const [lead, ...twins] = c;
@@ -160,14 +175,18 @@ const buildCluster = (c) => {
 };
 // Records sharing an identity key are sometimes different foods or forms: fresh and dried herbs,
 // a fruit and its seeds, a root and its flour. Two clusters are one food when their dry matter
-// (100 − water) is within a factor 2 and, moved to the same water, their protein, fat and
-// carbohydrate each agree within a factor 2 or 5 g; only such clusters are resolved together.
+// (100 − water) is within a factor 2, they are not one dry (below 15 g water) and one fresh (above
+// 30 g water), and, moved to the same water, their protein, fat and carbohydrate each agree within
+// a factor 2 or 5 g; only such clusters are resolved together.
+const DRY_BELOW_G = 15;
+const FRESH_ABOVE_G = 30;
 const sameForm = (a, b) => {
   const p = a[0].per100g ?? {};
   const q = b[0].per100g ?? {};
   const x = p.water_g == null ? null : 100 - p.water_g;
   const y = q.water_g == null ? null : 100 - q.water_g;
   if (x != null && y != null && Math.max(x, y) > 2 * Math.min(x, y)) return false;
+  if (x != null && y != null && Math.min(p.water_g, q.water_g) < DRY_BELOW_G && Math.max(p.water_g, q.water_g) > FRESH_ABOVE_G) return false;
   const scale = x && y ? x / y : 1;
   return ['protein_g', 'fat_g', 'carbs_g'].every((k) => {
     if (p[k] == null || q[k] == null) return true;
@@ -181,7 +200,9 @@ const conflicts = [];
 const resolvedFoods = [];
 for (const [k, group] of byKey) {
   const custom = (f) => (f.source === 'CUSTOM' ? 0 : 1);
-  const ranked = [...group].sort((a, b) => custom(a) - custom(b) || isBorrowed(a) - isBorrowed(b) || unstated(a) - unstated(b) || filled(b) - filled(a) || rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
+  const plainTwin = group.some((f) => !isPackaged(f) && RAW_OR_FRESH.test(f.name ?? f.nameNative ?? ''));
+  const packaged = (f) => (plainTwin && isPackaged(f) ? 1 : 0);
+  const ranked = [...group].sort((a, b) => custom(a) - custom(b) || isBorrowed(a) - isBorrowed(b) || unstated(a) - unstated(b) || packaged(a) - packaged(b) || filled(b) - filled(a) || rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
   const pending = [...ranked];
   const clusters = [];
   while (pending.length) {
@@ -242,21 +263,38 @@ for (const [k, group] of byKey) {
 }
 log(`→ ${resolvedFoods.length} same-name foods with different values resolved into one food each`);
 // A food whose lead is a copy from another table is folded into the measured food carrying the
-// same core values (the copy keeps the original's numbers under its own wording), whatever its name.
+// same core values (the copy keeps the original's numbers under its own wording) when the two names
+// share an identity word beyond the generic ones: every refined oil or fat reads 900 kcal and 100 g
+// fat, so the values alone do not tell palm oil from fish oil.
 const signature = (n) => ['energyKcal', 'water_g', 'protein_g', 'fat_g', 'carbs_g'].map((k) => (n[k] == null ? '' : Math.round(n[k] * 10))).join('|');
+const GENERIC_WORDS = new Set(['oil', 'fat', 'vegetable', 'refined', 'unrefined', 'virgin', 'extra', 'pressed', 'cold', 'plain', 'natural', 'whole', 'mixed', 'powder', 'dry', 'salted', 'unsalted', 'frozen', 'canned']);
+const identityWords = (f) => new Set(key(f.name ?? f.nameNative, f.category).split(' ').filter((w) => w && !GENERIC_WORDS.has(w)));
 const leadOf = new Map(foods.map((f) => [tag(f), f]));
 const measured = new Map();
-for (const m of merged) if (!notMeasured(leadOf.get(`${m.source}:${m.code}`)) && m.per100g.protein_g != null) measured.set(signature(m.per100g), m);
+const addMeasured = (values, record, food) => {
+  const k = signature(values);
+  if (!measured.has(k)) measured.set(k, []);
+  measured.get(k).push({ words: identityWords(record), values, food });
+};
+for (const m of merged) if (!notMeasured(leadOf.get(`${m.source}:${m.code}`)) && m.per100g.protein_g != null) addMeasured(m.per100g, m, m);
 // A resolved food also stands for each of its same-name clusters' published values.
 for (const { food, clusters } of resolvedFoods) {
-  for (const c of clusters) if (!notMeasured(leadOf.get(`${c.source}:${c.code}`)) && c.per100g.protein_g != null && !measured.has(signature(c.per100g))) measured.set(signature(c.per100g), food);
+  for (const c of clusters) if (!notMeasured(leadOf.get(`${c.source}:${c.code}`)) && c.per100g.protein_g != null) addMeasured(c.per100g, c, food);
 }
+const shared = (a, b) => [...a].filter((w) => b.has(w)).length;
+// Among originals with the same core values, the copy's sodium, sugars, fibre and saturated fat
+// pick the one it copies (the salted or unsalted twin), then the closest name.
+const distance = (p, q) => ['sodium_mg', 'sugar_g', 'fiber_g', 'satFat_g'].reduce((s, k) => (p[k] == null || q[k] == null ? s : s + Math.abs(p[k] - q[k]) / Math.max(1, p[k], q[k])), 0);
 let copiesFolded = 0;
 for (let i = merged.length - 1; i >= 0; i--) {
   const m = merged[i];
   if (!isBorrowed(leadOf.get(`${m.source}:${m.code}`))) continue;
-  const original = measured.get(signature(m.per100g));
-  if (!original) continue;
+  const words = identityWords(m);
+  const [best] = (measured.get(signature(m.per100g)) ?? [])
+    .filter((o) => o.food !== m && shared(words, o.words) > 0)
+    .sort((a, b) => distance(m.per100g, a.values) - distance(m.per100g, b.values) || shared(words, b.words) - shared(words, a.words) || a.words.size - b.words.size);
+  if (!best) continue;
+  const original = best.food;
   original.aliases.push(m.fdcId, ...m.aliases);
   original.members.push(...m.members);
   merged.splice(i, 1);

@@ -107,7 +107,7 @@ ingredients:
     item: wine vinegar
     note: a little
     grams: 5
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: raw
   - raw: 6½ tbsp extra virgin olive oil
@@ -141,14 +141,14 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2645
+    energyKcal: 634
+    energyKj: 2652
     protein_g: 23.3
-    fat_g: 41.1
+    fat_g: 41.3
     satFat_g: 6.9
     carbs_g: 45.5
     fiber_g: 5.3
-    sugar_g: 10.1
+    sugar_g: 10.3
     sodium_mg: 1448
     availableCarb_g: 40.2
   glycemic:
@@ -166,20 +166,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
-    nr: 47.8
-    lim: 15.7
+    nrf: 32
+    nr: 47.6
+    lim: 15.6
     penalties:
       satFat: 5.5
       freeSugar: 0.2
-      sodium: 10
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -221,17 +221,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.67
+    load: 14.66
     ratios:
-      oligos: 7.342
-      fructose: 2.626
+      oligos: 7.323
+      fructose: 2.625
       polyols: 8.047
-      lactose: 0.653
+      lactose: 0.652
     perServing:
-      fructan_g: 1.389
+      fructan_g: 1.385
       gos_g: 0.08
       excessFructose_g: 0.394
-      lactose_g: 0.653
+      lactose_g: 0.652
       sorbitol_g: 0
       mannitol_g: 1.609
     method: FODMAP v1 (Varney 2017 cut-offs)

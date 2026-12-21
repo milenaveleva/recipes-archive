@@ -44,7 +44,7 @@ ingredients:
     item: orange juice
     grams: 41.9
     milliliters: 40
-    fdcId: 84004739
+    fdcId: 169098
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice
@@ -123,16 +123,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 575
-    energyKj: 2406
+    energyKcal: 580
+    energyKj: 2426
     protein_g: 7.8
-    fat_g: 20.1
+    fat_g: 20.2
     satFat_g: 2.7
-    carbs_g: 104.7
+    carbs_g: 106.1
     fiber_g: 13.5
-    sugar_g: 20.3
+    sugar_g: 21
     sodium_mg: 110
-    availableCarb_g: 91.1
+    availableCarb_g: 92.6
   glycemic:
     gi: 49
     gl: 45
@@ -140,26 +140,26 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 3
+    measuredGiPct: 5
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 76.8
-    nr: 81.4
-    lim: 4.6
+    nrf: 75.7
+    nr: 80.5
+    lim: 4.8
     penalties:
       satFat: 2.3
-      freeSugar: 1.4
+      freeSugar: 1.6
       sodium: 0.8
     coverage: 1
     energySources:
@@ -172,9 +172,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 167
+    vitC: 164
     vitK: 88
-    vitA: 82
+    vitA: 83
     manganese: 75
     folate: 71
     copper: 68
@@ -199,16 +199,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.127
+    load: 11.327
     ratios:
-      oligos: 10.266
-      fructose: 1.218
+      oligos: 10.326
+      fructose: 1.498
       polyols: 0.505
       lactose: 0
     perServing:
-      fructan_g: 1.986
+      fructan_g: 1.998
       gos_g: 0.101
-      excessFructose_g: 0.183
+      excessFructose_g: 0.225
       lactose_g: 0
       sorbitol_g: 0.101
       mannitol_g: 0
@@ -223,8 +223,8 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

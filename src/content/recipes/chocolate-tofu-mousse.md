@@ -97,16 +97,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1315
-    protein_g: 13.8
-    fat_g: 11.3
-    satFat_g: 2.8
-    carbs_g: 42.8
+    energyKcal: 316
+    energyKj: 1324
+    protein_g: 13.9
+    fat_g: 11.6
+    satFat_g: 2.9
+    carbs_g: 42.6
     fiber_g: 9.7
-    sugar_g: 26.6
-    sodium_mg: 44
-    availableCarb_g: 33.1
+    sugar_g: 27.1
+    sodium_mg: 43
+    availableCarb_g: 32.9
   glycemic:
     gi: 47
     gl: 15
@@ -128,8 +128,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41
-    nr: 49.5
+    nrf: 40.6
+    nr: 49.1
     lim: 8.5
     penalties:
       satFat: 4.5
@@ -162,25 +162,25 @@ nutrition:
     folate: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 68.3
-    ultraProcessedPct: 8.7
+    minimallyProcessedPct: 68.5
+    ultraProcessedPct: 8.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.002
+    load: 2.997
     ratios:
-      oligos: 2.179
+      oligos: 2.175
       fructose: 0
       polyols: 0.602
-      lactose: 1.044
+      lactose: 1.043
     perServing:
-      fructan_g: 0.15
-      gos_g: 0.476
+      fructan_g: 0.149
+      gos_g: 0.475
       excessFructose_g: 0
-      lactose_g: 1.044
+      lactose_g: 1.043
       sorbitol_g: 0.12
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -195,7 +195,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables

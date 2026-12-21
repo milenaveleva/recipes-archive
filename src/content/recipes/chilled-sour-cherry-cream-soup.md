@@ -68,7 +68,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 220
-    energyKj: 919
+    energyKj: 918
     protein_g: 3.9
     fat_g: 11
     satFat_g: 3
@@ -76,7 +76,7 @@ nutrition:
     fiber_g: 3.1
     sugar_g: 21
     sodium_mg: 24
-    availableCarb_g: 26
+    availableCarb_g: 25.9
   glycemic:
     gi: 52
     gl: 13
@@ -152,7 +152,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Taiwan FDA Food Nutrition Database

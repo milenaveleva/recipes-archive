@@ -102,16 +102,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2064
-    protein_g: 20
+    energyKcal: 494
+    energyKj: 2069
+    protein_g: 20.3
     fat_g: 15.7
     satFat_g: 3.9
     carbs_g: 76.7
     fiber_g: 12.6
     sugar_g: 12.2
     sodium_mg: 448
-    availableCarb_g: 64.2
+    availableCarb_g: 64.1
   glycemic:
     gi: 51
     gl: 32
@@ -135,7 +135,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 37.5
-    nr: 45.4
+    nr: 45.5
     lim: 7.9
     penalties:
       satFat: 4
@@ -147,8 +147,8 @@ nutrition:
         pct: 57
       - name: "extra virgin olive oil"
         pct: 16
-      - name: "Parmesan cheese"
-        pct: 11
+      - name: "sun-dried tomatoes"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,7 +162,7 @@ nutrition:
     zinc: 31
     thiamin: 28
     pantothenicAcid: 26
-    iron: 25
+    iron: 26
     potassium: 25
     riboflavin: 24
     vitB6: 20
@@ -179,14 +179,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.443
+    load: 12.423
     ratios:
-      oligos: 3.619
+      oligos: 3.58
       fructose: 10.369
       polyols: 0.255
       lactose: 0.019
     perServing:
-      fructan_g: 0.692
+      fructan_g: 0.684
       gos_g: 0.088
       excessFructose_g: 1.555
       lactose_g: 0.019

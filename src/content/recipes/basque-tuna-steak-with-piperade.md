@@ -93,7 +93,7 @@ ingredients:
     item: white wine vinegar
     grams: 14.9
     milliliters: 14.7868
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp fine salt
@@ -126,8 +126,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2120
+    energyKcal: 508
+    energyKj: 2126
     protein_g: 53.3
     fat_g: 22.1
     satFat_g: 3.4
@@ -158,8 +158,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.5
-    nr: 98.3
+    nrf: 82.3
+    nr: 98
     lim: 15.7
     penalties:
       satFat: 3.3
@@ -206,19 +206,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.602
+    load: 14.567
     ratios:
-      oligos: 13.369
-      fructose: 2.214
-      polyols: 0.253
+      oligos: 13.31
+      fructose: 2.213
+      polyols: 0.301
       lactose: 0
     perServing:
-      fructan_g: 2.552
+      fructan_g: 2.541
       gos_g: 0.121
       excessFructose_g: 0.332
       lactose_g: 0
       sorbitol_g: 0.06
-      mannitol_g: 0.041
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -229,7 +229,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -102,16 +102,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 262
+    energyKcal: 261
     energyKj: 1094
     protein_g: 13.4
     fat_g: 7.8
     satFat_g: 1.3
-    carbs_g: 36.1
+    carbs_g: 36
     fiber_g: 2.5
     sugar_g: 4
     sodium_mg: 1411
-    availableCarb_g: 33.6
+    availableCarb_g: 33.5
   glycemic:
     gi: 48
     gl: 16
@@ -177,15 +177,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.138
+    load: 6.127
     ratios:
-      oligos: 6.067
-      fructose: 0.07
+      oligos: 6.056
+      fructose: 0.069
       polyols: 0.074
       lactose: 0
     perServing:
-      fructan_g: 1.14
-      gos_g: 0.191
+      fructan_g: 1.138
+      gos_g: 0.19
       excessFructose_g: 0.01
       lactose_g: 0
       sorbitol_g: 0.015

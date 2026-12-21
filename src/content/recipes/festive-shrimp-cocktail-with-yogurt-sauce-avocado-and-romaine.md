@@ -136,16 +136,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1685
+    energyKcal: 415
+    energyKj: 1737
     protein_g: 57.4
-    fat_g: 15.7
+    fat_g: 17.3
     satFat_g: 3.3
-    carbs_g: 10.6
-    fiber_g: 4.8
-    sugar_g: 3.6
-    sodium_mg: 618
-    availableCarb_g: 5.8
+    carbs_g: 10.2
+    fiber_g: 4.7
+    sugar_g: 3.8
+    sodium_mg: 619
+    availableCarb_g: 5.5
   glycemic:
     gi: 24
     gl: 1
@@ -168,19 +168,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.5
-    nr: 73.1
-    lim: 11.7
+    nrf: 59.7
+    nr: 71
+    lim: 11.4
     penalties:
       satFat: 4
       freeSugar: 0.9
-      sodium: 6.7
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "king prawns (or shrimp)"
-        pct: 57
+        pct: 55
       - name: "ripe avocados"
-        pct: 27
+        pct: 29
       - name: "olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,7 +191,7 @@ nutrition:
     phosphorus: 52
     zinc: 39
     folate: 34
-    vitE: 32
+    vitE: 33
     magnesium: 30
     potassium: 27
     vitA: 26
@@ -204,7 +204,7 @@ nutrition:
     manganese: 13
     niacin: 10
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 2.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -212,19 +212,19 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.151
+    load: 2.094
     ratios:
-      oligos: 0.855
+      oligos: 0.845
       fructose: 1.476
-      polyols: 0.051
-      lactose: 0.392
+      polyols: 0
+      lactose: 0.391
     perServing:
-      fructan_g: 0.138
+      fructan_g: 0.136
       gos_g: 0.033
       excessFructose_g: 0.221
-      lactose_g: 0.392
+      lactose_g: 0.391
       sorbitol_g: 0
-      mannitol_g: 0.01
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

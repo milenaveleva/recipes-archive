@@ -141,19 +141,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 617
-    energyKj: 2582
-    protein_g: 16
-    fat_g: 17.4
-    satFat_g: 2.6
-    carbs_g: 103.7
-    fiber_g: 12.1
-    sugar_g: 10.1
-    sodium_mg: 274
-    availableCarb_g: 91.6
+    energyKcal: 602
+    energyKj: 2521
+    protein_g: 16.1
+    fat_g: 17.3
+    satFat_g: 2.5
+    carbs_g: 99.9
+    fiber_g: 11.8
+    sugar_g: 9.7
+    sodium_mg: 264
+    availableCarb_g: 88.1
   glycemic:
     gi: 59
-    gl: 54
+    gl: 52
     giBand: medium
     glBand: high
     glBasis: meal
@@ -172,8 +172,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 47.7
+    nrf: 45.2
+    nr: 49.2
     lim: 4
     penalties:
       satFat: 2.1
@@ -182,31 +182,31 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 48
+        pct: 49
       - name: "tahini"
         pct: 14
       - name: "sweet potato"
-        pct: 13
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 163
     copper: 86
     vitK: 81
+    vitA: 63
     thiamin: 61
-    vitC: 58
-    vitA: 56
+    vitC: 55
     niacin: 49
     vitB6: 44
-    magnesium: 40
+    magnesium: 39
     phosphorus: 39
     zinc: 34
     pantothenicAcid: 33
     selenium: 29
     folate: 27
     riboflavin: 25
-    iron: 20
     potassium: 20
+    iron: 19
     calcium: 14
     vitE: 12
     choline: 10
@@ -219,16 +219,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.752
+    load: 3.643
     ratios:
-      oligos: 3.558
-      fructose: 0.027
+      oligos: 3.453
+      fructose: 0.019
       polyols: 0.36
       lactose: 0
     perServing:
-      fructan_g: 0.533
+      fructan_g: 0.512
       gos_g: 0.439
-      excessFructose_g: 0.004
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0.084
       mannitol_g: 0.06
@@ -236,15 +236,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

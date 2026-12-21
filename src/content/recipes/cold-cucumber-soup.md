@@ -55,7 +55,7 @@ ingredients:
     item: sherry vinegar
     grams: 14.9
     milliliters: 14.7868
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -83,8 +83,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
+    energyKcal: 469
+    energyKj: 1961
     protein_g: 7.9
     fat_g: 42.6
     satFat_g: 6.5
@@ -115,7 +115,7 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.2
+    nrf: 19.1
     nr: 27.1
     lim: 8
     penalties:
@@ -155,14 +155,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.743
+    load: 6.723
     ratios:
-      oligos: 5.343
-      fructose: 1.675
+      oligos: 5.324
+      fructose: 1.674
       polyols: 1.125
       lactose: 0
     perServing:
-      fructan_g: 0.475
+      fructan_g: 0.471
       gos_g: 0.991
       excessFructose_g: 0.251
       lactose_g: 0
@@ -177,7 +177,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -135,12 +135,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 673
-    energyKj: 2817
+    energyKj: 2816
     protein_g: 29.1
     fat_g: 18.2
     satFat_g: 2.6
     carbs_g: 110.7
-    fiber_g: 20.6
+    fiber_g: 20.7
     sugar_g: 19.7
     sodium_mg: 662
     availableCarb_g: 89.9
@@ -212,14 +212,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.188
+    load: 17.135
     ratios:
-      oligos: 15.223
-      fructose: 3.707
+      oligos: 15.171
+      fructose: 3.706
       polyols: 0.222
       lactose: 0
     perServing:
-      fructan_g: 2.837
+      fructan_g: 2.827
       gos_g: 0.377
       excessFructose_g: 0.556
       lactose_g: 0

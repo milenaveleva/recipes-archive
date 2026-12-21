@@ -83,15 +83,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 120
-    energyKj: 503
+    energyKj: 501
     protein_g: 2.4
-    fat_g: 1.4
+    fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 26
+    carbs_g: 25.7
     fiber_g: 1.8
-    sugar_g: 13.1
-    sodium_mg: 128
-    availableCarb_g: 24.3
+    sugar_g: 13.5
+    sodium_mg: 127
+    availableCarb_g: 24
   glycemic:
     gi: 67
     gl: 16
@@ -113,17 +113,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.7
-    nr: 57.7
-    lim: 20
+    nrf: 37.6
+    nr: 57.8
+    lim: 20.1
     penalties:
-      satFat: 0.8
+      satFat: 0.9
       freeSugar: 14.6
       sodium: 4.6
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 46
+        pct: 45
       - name: "honey"
         pct: 27
       - name: "agar powder"
@@ -139,23 +139,23 @@ nutrition:
     copper: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 54.4
-    ultraProcessedPct: 45.6
+    minimallyProcessedPct: 54.5
+    ultraProcessedPct: 45.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.853
+    load: 3.849
     ratios:
-      oligos: 0.371
+      oligos: 0.362
       fructose: 3.668
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.059
-      gos_g: 0.044
+      fructan_g: 0.057
+      gos_g: 0.043
       excessFructose_g: 0.55
       lactose_g: 0
       sorbitol_g: 0

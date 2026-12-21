@@ -62,18 +62,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 113
-    energyKj: 474
+    energyKj: 471
     protein_g: 2.7
-    fat_g: 2.1
+    fat_g: 2.2
     satFat_g: 0.3
-    carbs_g: 22.3
+    carbs_g: 21.8
     fiber_g: 1.6
-    sugar_g: 11.9
-    sodium_mg: 70
-    availableCarb_g: 20.7
+    sugar_g: 12.5
+    sodium_mg: 68
+    availableCarb_g: 20.3
   glycemic:
     gi: 67
-    gl: 14
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -81,7 +81,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1
@@ -90,19 +90,19 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32
+    score: 4
+    band: low
+    nrf: 31.8
     nr: 46.3
-    lim: 14.3
+    lim: 14.5
     penalties:
-      satFat: 1.2
-      freeSugar: 10.4
-      sodium: 2.7
+      satFat: 1.4
+      freeSugar: 10.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 73
+        pct: 72
       - name: "honey"
         pct: 19
       - name: "matcha powder"
@@ -117,23 +117,23 @@ nutrition:
     copper: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 27.4
-    ultraProcessedPct: 72.6
+    minimallyProcessedPct: 27.6
+    ultraProcessedPct: 72.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.728
+    load: 2.721
     ratios:
-      oligos: 0.542
+      oligos: 0.529
       fructose: 2.457
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.086
-      gos_g: 0.066
+      fructan_g: 0.084
+      gos_g: 0.064
       excessFructose_g: 0.368
       lactose_g: 0
       sorbitol_g: 0

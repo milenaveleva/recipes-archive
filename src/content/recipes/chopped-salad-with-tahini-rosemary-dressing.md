@@ -184,16 +184,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1727
+    energyKcal: 418
+    energyKj: 1751
     protein_g: 15.8
-    fat_g: 15.6
+    fat_g: 16.4
     satFat_g: 2.4
-    carbs_g: 59.5
-    fiber_g: 15.2
-    sugar_g: 16.8
+    carbs_g: 59.3
+    fiber_g: 15.1
+    sugar_g: 16.9
     sodium_mg: 426
-    availableCarb_g: 44
+    availableCarb_g: 43.9
   glycemic:
     gi: 48
     gl: 21
@@ -216,20 +216,20 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.2
-    nr: 87.4
-    lim: 9.2
+    nrf: 77.1
+    nr: 86.2
+    lim: 9.1
     penalties:
       satFat: 2.9
       freeSugar: 1.8
-      sodium: 4.5
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 27
       - name: "tahini"
-        pct: 16
-      - name: "potatoes"
+        pct: 15
+      - name: "avocado, diced"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -262,16 +262,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.136
+    load: 24.126
     ratios:
-      oligos: 9.492
+      oligos: 9.472
       fructose: 18.623
       polyols: 0.765
       lactose: 0.004
     perServing:
-      fructan_g: 1.543
-      gos_g: 0.691
-      excessFructose_g: 2.794
+      fructan_g: 1.539
+      gos_g: 0.69
+      excessFructose_g: 2.793
       lactose_g: 0.004
       sorbitol_g: 0.148
       mannitol_g: 0.005

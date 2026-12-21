@@ -199,16 +199,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1142
+    energyKcal: 274
+    energyKj: 1149
     protein_g: 7.9
     fat_g: 14.2
     satFat_g: 1.4
-    carbs_g: 31.5
-    fiber_g: 6.3
+    carbs_g: 32
+    fiber_g: 6.4
     sugar_g: 11.7
-    sodium_mg: 105
-    availableCarb_g: 24.9
+    sodium_mg: 104
+    availableCarb_g: 25.3
   glycemic:
     gi: 51
     gl: 13
@@ -216,7 +216,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -1
@@ -231,9 +231,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.8
-    nr: 39.5
-    lim: 9.8
+    nrf: 29.2
+    nr: 38.9
+    lim: 9.7
     penalties:
       satFat: 2.6
       freeSugar: 5.5
@@ -241,11 +241,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 45
+        pct: 46
       - name: "gluten-free oat flour"
         pct: 13
       - name: "lentils"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -255,10 +255,10 @@ nutrition:
     riboflavin: 20
     pantothenicAcid: 18
     selenium: 18
-    vitC: 17
+    vitC: 16
     thiamin: 15
-    magnesium: 15
     vitB6: 14
+    magnesium: 14
     niacin: 13
     folate: 13
     phosphorus: 13
@@ -273,16 +273,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.025
+    load: 10.014
     ratios:
-      oligos: 1.686
-      fructose: 6.936
+      oligos: 1.677
+      fructose: 6.929
       polyols: 2.246
       lactose: 0
     perServing:
-      fructan_g: 0.28
+      fructan_g: 0.278
       gos_g: 0.166
-      excessFructose_g: 1.04
+      excessFructose_g: 1.039
       lactose_g: 0
       sorbitol_g: 0.341
       mannitol_g: 0.558

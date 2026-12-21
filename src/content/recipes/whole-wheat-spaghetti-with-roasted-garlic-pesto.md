@@ -99,7 +99,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 517
-    energyKj: 2163
+    energyKj: 2162
     protein_g: 15.7
     fat_g: 25.4
     satFat_g: 4.9
@@ -107,7 +107,7 @@ nutrition:
     fiber_g: 8
     sugar_g: 2.5
     sodium_mg: 213
-    availableCarb_g: 54.1
+    availableCarb_g: 54
   glycemic:
     gi: 51
     gl: 27
@@ -130,7 +130,7 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.3
+    nrf: 22.4
     nr: 28.9
     lim: 6.5
     penalties:
@@ -140,7 +140,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 54
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 35
       - name: "Parmesan cheese"
@@ -173,19 +173,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.974
+    load: 9.765
     ratios:
-      oligos: 9.648
-      fructose: 0.484
-      polyols: 0.154
+      oligos: 9.516
+      fructose: 0.482
+      polyols: 0
       lactose: 0.015
     perServing:
-      fructan_g: 1.923
+      fructan_g: 1.897
       gos_g: 0.062
-      excessFructose_g: 0.073
+      excessFructose_g: 0.072
       lactose_g: 0.015
       sorbitol_g: 0
-      mannitol_g: 0.031
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

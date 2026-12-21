@@ -112,7 +112,7 @@ ingredients:
     item: red wine vinegar
     grams: 14.9
     milliliters: 14.7868
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp Dijon mustard
@@ -187,8 +187,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2708
+    energyKcal: 648
+    energyKj: 2713
     protein_g: 25.1
     fat_g: 28.4
     satFat_g: 3.4
@@ -219,7 +219,7 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.7
+    nrf: 46.6
     nr: 58.1
     lim: 11.4
     penalties:
@@ -258,7 +258,7 @@ nutrition:
     selenium: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 80.6
+    minimallyProcessedPct: 80.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -266,11 +266,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.981
+    load: 16.878
     ratios:
       oligos: 13.003
       fructose: 6.735
-      polyols: 1.221
+      polyols: 1.016
       lactose: 0
     perServing:
       fructan_g: 2.219
@@ -278,7 +278,7 @@ nutrition:
       excessFructose_g: 1.01
       lactose_g: 0
       sorbitol_g: 0.003
-      mannitol_g: 0.241
+      mannitol_g: 0.2
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -288,7 +288,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

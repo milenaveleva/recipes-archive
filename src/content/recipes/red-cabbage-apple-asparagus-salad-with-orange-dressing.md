@@ -93,7 +93,7 @@ ingredients:
     item: orange juice
     grams: 251.6
     milliliters: 240
-    fdcId: 84004739
+    fdcId: 169098
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -150,24 +150,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1031
-    protein_g: 8.6
-    fat_g: 1.2
+    energyKcal: 261
+    energyKj: 1091
+    protein_g: 8.4
+    fat_g: 1.4
     satFat_g: 0.2
-    carbs_g: 57.4
-    fiber_g: 11.9
-    sugar_g: 39.5
-    sodium_mg: 341
-    availableCarb_g: 44.4
+    carbs_g: 61.6
+    fiber_g: 11.8
+    sugar_g: 41.5
+    sodium_mg: 340
+    availableCarb_g: 48.7
   glycemic:
     gi: 40
-    gl: 18
+    gl: 20
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -4
@@ -175,47 +175,47 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 10
     band: excellent
-    nrf: 197.2
-    nr: 218.1
-    lim: 20.9
+    nrf: 183.3
+    nr: 204.7
+    lim: 21.4
     penalties:
-      satFat: 0.4
-      freeSugar: 14.5
-      sodium: 6
+      satFat: 0.5
+      freeSugar: 15.2
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 26
+        pct: 25
       - name: "orange juice"
-        pct: 17
+        pct: 22
       - name: "raw honey"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 549
-    vitC: 196
-    vitA: 132
+    vitC: 187
+    vitA: 134
     folate: 89
     manganese: 70
     copper: 52
     vitB6: 42
     riboflavin: 41
+    potassium: 38
     thiamin: 36
-    potassium: 36
-    magnesium: 35
-    iron: 33
+    magnesium: 36
+    iron: 34
     vitE: 28
     niacin: 21
     pantothenicAcid: 21
-    calcium: 17
+    calcium: 18
     phosphorus: 15
     zinc: 15
     choline: 13
@@ -228,16 +228,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.741
+    load: 44.579
     ratios:
       oligos: 9.344
-      fructose: 37.191
+      fructose: 38.029
       polyols: 1.878
       lactose: 0
     perServing:
       fructan_g: 1.847
       gos_g: 0.022
-      excessFructose_g: 5.579
+      excessFructose_g: 5.704
       lactose_g: 0
       sorbitol_g: 0.503
       mannitol_g: 0.248

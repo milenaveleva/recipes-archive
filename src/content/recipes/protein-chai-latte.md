@@ -79,16 +79,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 873
-    protein_g: 13.8
-    fat_g: 2.9
+    energyKcal: 208
+    energyKj: 871
+    protein_g: 13.7
+    fat_g: 3
     satFat_g: 0.3
-    carbs_g: 34.7
+    carbs_g: 34.3
     fiber_g: 2.2
-    sugar_g: 22
-    sodium_mg: 213
-    availableCarb_g: 32.5
+    sugar_g: 22.6
+    sodium_mg: 211
+    availableCarb_g: 32.1
   glycemic:
     gi: 56
     gl: 18
@@ -111,11 +111,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.9
-    nr: 38.9
-    lim: 8.9
+    nrf: 29.8
+    nr: 38.8
+    lim: 9
     penalties:
-      satFat: 0.6
+      satFat: 0.7
       freeSugar: 3.8
       sodium: 4.4
     coverage: 1
@@ -133,23 +133,23 @@ nutrition:
     iron: 22
     copper: 17
   processing:
-    minimallyProcessedPct: 34.1
-    ultraProcessedPct: 65.9
+    minimallyProcessedPct: 34.2
+    ultraProcessedPct: 65.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.877
+    load: 0.864
     ratios:
-      oligos: 0.642
+      oligos: 0.629
       fructose: 0.018
       polyols: 0.451
       lactose: 0
     perServing:
-      fructan_g: 0.098
-      gos_g: 0.073
+      fructan_g: 0.096
+      gos_g: 0.071
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0.09

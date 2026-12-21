@@ -164,24 +164,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2781
-    protein_g: 19.9
-    fat_g: 28.3
-    satFat_g: 3
-    carbs_g: 92.4
-    fiber_g: 18.9
-    sugar_g: 23.5
-    sodium_mg: 812
-    availableCarb_g: 73.5
+    energyKcal: 645
+    energyKj: 2699
+    protein_g: 20
+    fat_g: 28.2
+    satFat_g: 2.9
+    carbs_g: 87.3
+    fiber_g: 18.5
+    sugar_g: 23
+    sodium_mg: 799
+    availableCarb_g: 68.8
   glycemic:
-    gi: 39
-    gl: 28
+    gi: 38
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 36
   nutriScore:
     grade: A
     points: -1
@@ -196,35 +196,35 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.4
-    nr: 83.7
-    lim: 9.3
+    nrf: 77.6
+    nr: 87
+    lim: 9.5
     penalties:
       satFat: 2.2
       freeSugar: 1.8
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 30
+        pct: 31
       - name: "pecans"
         pct: 29
       - name: "sweet potato"
-        pct: 16
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 237
+    vitC: 236
     manganese: 114
     copper: 109
+    vitA: 64
     thiamin: 57
-    vitA: 55
     vitB6: 55
     vitK: 46
     iron: 46
-    magnesium: 40
     folate: 39
-    potassium: 35
+    magnesium: 39
+    potassium: 36
     phosphorus: 33
     pantothenicAcid: 30
     zinc: 30
@@ -241,14 +241,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.141
+    load: 15
     ratios:
-      oligos: 13.628
+      oligos: 13.487
       fructose: 2.51
       polyols: 0.517
       lactose: 0
     perServing:
-      fructan_g: 2.451
+      fructan_g: 2.423
       gos_g: 0.796
       excessFructose_g: 0.376
       lactose_g: 0
@@ -262,6 +262,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -123,16 +123,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2653
+    energyKcal: 635
+    energyKj: 2658
     protein_g: 14.1
     fat_g: 33.8
     satFat_g: 8.7
-    carbs_g: 69.9
-    fiber_g: 6.4
+    carbs_g: 70.3
+    fiber_g: 6.5
     sugar_g: 14.2
     sodium_mg: 937
-    availableCarb_g: 61.7
+    availableCarb_g: 62.1
   glycemic:
     gi: 54
     gl: 34
@@ -167,8 +167,8 @@ nutrition:
         pct: 36
       - name: "extra virgin olive oil"
         pct: 19
-      - name: "gorgonzola or other blue cheese"
-        pct: 16
+      - name: "walnuts"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -190,7 +190,7 @@ nutrition:
     pantothenicAcid: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -224,7 +224,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

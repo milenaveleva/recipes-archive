@@ -86,15 +86,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1257
-    protein_g: 17.2
-    fat_g: 16.6
+    energyKcal: 304
+    energyKj: 1274
+    protein_g: 17.3
+    fat_g: 17
     satFat_g: 6.4
     carbs_g: 21.8
     fiber_g: 5.3
-    sugar_g: 10.7
-    sodium_mg: 824
+    sugar_g: 11.2
+    sodium_mg: 825
     availableCarb_g: 16.4
   glycemic:
     gi: 28
@@ -118,21 +118,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.9
-    nr: 106.5
-    lim: 22.6
+    nrf: 82.7
+    nr: 105
+    lim: 22.3
     penalties:
-      satFat: 10.6
+      satFat: 10.5
       freeSugar: 0
-      sodium: 11.9
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "Parmesan or Grana Padano cheese"
-        pct: 33
+        pct: 32
       - name: "carrots"
         pct: 24
       - name: "plain creamy or Greek yogurt"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,7 +156,7 @@ nutrition:
     folate: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 67.4
+    minimallyProcessedPct: 67.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -164,19 +164,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.825
+    load: 6.631
     ratios:
-      oligos: 4.844
+      oligos: 4.805
       fructose: 0.049
-      polyols: 2.058
-      lactose: 1.855
+      polyols: 1.75
+      lactose: 1.853
     perServing:
-      fructan_g: 0.943
-      gos_g: 0.026
+      fructan_g: 0.936
+      gos_g: 0.025
       excessFructose_g: 0.007
-      lactose_g: 1.855
+      lactose_g: 1.853
       sorbitol_g: 0
-      mannitol_g: 0.412
+      mannitol_g: 0.35
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

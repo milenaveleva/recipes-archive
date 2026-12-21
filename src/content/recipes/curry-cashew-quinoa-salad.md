@@ -220,16 +220,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1027
-    energyKj: 4298
+    energyKcal: 1039
+    energyKj: 4347
     protein_g: 29.2
-    fat_g: 52.1
-    satFat_g: 8.5
-    carbs_g: 130.1
-    fiber_g: 23.4
+    fat_g: 53.6
+    satFat_g: 8.6
+    carbs_g: 129.7
+    fiber_g: 23.3
     sugar_g: 44.2
-    sodium_mg: 43
-    availableCarb_g: 106.4
+    sodium_mg: 44
+    availableCarb_g: 106.1
   glycemic:
     gi: 50
     gl: 53
@@ -252,17 +252,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.3
-    nr: 52
+    nrf: 46.7
+    nr: 51.5
     lim: 4.8
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 0.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 28
+        pct: 27
       - name: "raw cashews"
         pct: 27
       - name: "dried cherries"
@@ -281,7 +281,7 @@ nutrition:
     phosphorus: 59
     thiamin: 58
     pantothenicAcid: 56
-    iron: 52
+    iron: 53
     vitE: 49
     riboflavin: 43
     potassium: 40
@@ -299,11 +299,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.552
+    load: 24.475
     ratios:
       oligos: 18.381
       fructose: 1.891
-      polyols: 10.45
+      polyols: 10.296
       lactose: 0
     perServing:
       fructan_g: 2.623
@@ -311,7 +311,7 @@ nutrition:
       excessFructose_g: 0.284
       lactose_g: 0
       sorbitol_g: 4.007
-      mannitol_g: 0.173
+      mannitol_g: 0.111
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

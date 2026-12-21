@@ -63,7 +63,7 @@ ingredients:
     item: red wine vinegar
     grams: 7.5
     milliliters: 7.3934
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -102,8 +102,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1971
+    energyKcal: 472
+    energyKj: 1974
     protein_g: 13.9
     fat_g: 33.7
     satFat_g: 6.8
@@ -140,7 +140,7 @@ nutrition:
     penalties:
       satFat: 7.2
       freeSugar: 0.8
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -172,7 +172,7 @@ nutrition:
     pantothenicAcid: 12
     iron: 12
   processing:
-    minimallyProcessedPct: 60
+    minimallyProcessedPct: 60.1
     ultraProcessedPct: 26.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -180,14 +180,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.26
+    load: 7.246
     ratios:
-      oligos: 3.627
-      fructose: 5.433
+      oligos: 3.599
+      fructose: 5.432
       polyols: 0
       lactose: 0.028
     perServing:
-      fructan_g: 0.687
+      fructan_g: 0.682
       gos_g: 0.113
       excessFructose_g: 0.815
       lactose_g: 0.028
@@ -202,7 +202,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

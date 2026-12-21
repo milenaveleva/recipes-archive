@@ -120,15 +120,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 600
-    energyKj: 2509
+    energyKj: 2510
     protein_g: 18.9
     fat_g: 29.6
     satFat_g: 8.2
     carbs_g: 69
-    fiber_g: 8.2
+    fiber_g: 8.1
     sugar_g: 6.2
     sodium_mg: 867
-    availableCarb_g: 60.8
+    availableCarb_g: 60.9
   glycemic:
     gi: 57
     gl: 35
@@ -144,15 +144,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 2
     band: poor
-    nrf: 14.9
-    nr: 29
+    nrf: 14.8
+    nr: 28.9
     lim: 14.1
     penalties:
       satFat: 6.8
@@ -162,9 +162,9 @@ nutrition:
     energySources:
       - name: "bulgur"
         pct: 46
-      - name: "gorgonzola cheese"
-        pct: 17
       - name: "walnuts"
+        pct: 18
+      - name: "gorgonzola cheese"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -197,15 +197,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.076
+    load: 7.043
     ratios:
-      oligos: 5.971
+      oligos: 5.939
       fructose: 2.209
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.235
-      gos_g: 0.364
+      fructan_g: 1.228
+      gos_g: 0.363
       excessFructose_g: 0.331
       lactose_g: 0
       sorbitol_g: 0

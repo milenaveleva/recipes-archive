@@ -75,16 +75,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1218
-    protein_g: 13.4
-    fat_g: 12
-    satFat_g: 2
-    carbs_g: 35.1
+    energyKcal: 295
+    energyKj: 1236
+    protein_g: 13.5
+    fat_g: 12.3
+    satFat_g: 2.1
+    carbs_g: 35.6
     fiber_g: 7.5
-    sugar_g: 5.7
-    sodium_mg: 48
-    availableCarb_g: 25.6
+    sugar_g: 5.6
+    sodium_mg: 39
+    availableCarb_g: 25.9
   glycemic:
     gi: 59
     gl: 15
@@ -92,7 +92,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -2
@@ -100,32 +100,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.2
-    nr: 70.5
-    lim: 4.2
+    nrf: 67.6
+    nr: 71.7
+    lim: 4
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat self-raising flour"
         pct: 44
       - name: "curry sauce"
-        pct: 20
+        pct: 19
       - name: "plant-based cooking cream"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 74
-    vitC: 64
+    vitC: 70
     copper: 34
     vitE: 27
     pantothenicAcid: 25
@@ -141,29 +141,29 @@ nutrition:
     niacin: 16
     choline: 15
     potassium: 15
-    iron: 13
+    iron: 14
   processing:
-    minimallyProcessedPct: 67.4
-    ultraProcessedPct: 32.6
+    minimallyProcessedPct: 67.8
+    ultraProcessedPct: 32.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.048
+    load: 24.285
     ratios:
-      oligos: 3.661
-      fructose: 0
-      polyols: 19.793
-      lactose: 0.849
+      oligos: 3.687
+      fructose: 0.89
+      polyols: 21.128
+      lactose: 0.848
     perServing:
-      fructan_g: 0.544
-      gos_g: 0.354
-      excessFructose_g: 0
-      lactose_g: 0.849
+      fructan_g: 0.548
+      gos_g: 0.355
+      excessFructose_g: 0.133
+      lactose_g: 0.848
       sorbitol_g: 0
-      mannitol_g: 3.959
+      mannitol_g: 4.226
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -172,11 +172,12 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

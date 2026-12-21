@@ -333,6 +333,13 @@
   "flavonols_mg": 0.73,
   "source": "USDA Flavonoid R3.3 NDB 09200 (Oranges, raw, all commercial varieties)"
  },
+ "169098": {
+  "anthocyanidins_mg": 0,
+  "flavanones_mg": 14.26,
+  "flavones_mg": 0,
+  "flavonols_mg": 0.3,
+  "source": "USDA Flavonoid R3.3 NDB 09206 (Juice, orange, raw)"
+ },
  "169100": {
   "anthocyanidins_mg": 0,
   "flavanones_mg": 18.99,
@@ -949,7 +956,7 @@
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 12086 (Nuts, cashew nuts, oil roasted, without salt added)"
  },
- "170576": {
+ "170574": {
   "flavan3ols_mg": 0.02,
   "source": "USDA Flavonoid R3.3 NDB 12098 (Nuts, chestnuts, european, raw, peeled)"
  },
@@ -1817,6 +1824,11 @@
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 99116 (identical description)"
  },
+ "82011220": {
+  "anthocyanidins_mg": 0.66,
+  "flavan3ols_mg": 2.2,
+  "source": "USDA Flavonoid R3.3 NDB 99109 (Vinegar, wine, red; reviewed: red wine vinegar)"
+ },
  "82020170": {
   "flavonols_mg": 4.2,
   "source": "USDA Flavonoid R3.3 NDB 11547 (Tomato products, canned, puree, without salt added; reviewed: tomato purée, canned)"
@@ -1919,13 +1931,6 @@
   "tyrosols_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
- "84004739": {
-  "anthocyanidins_mg": 0,
-  "flavanones_mg": 14.26,
-  "flavones_mg": 0,
-  "flavonols_mg": 0.3,
-  "source": "USDA Flavonoid R3.3 NDB 09206 (Juice, orange, raw)"
- },
  "84006099": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
@@ -2022,22 +2027,15 @@
   "flavonols_mg": 78.09,
   "source": "USDA Flavonoid R3.3 NDB 99386 (identical description)"
  },
+ "88747894": {
+  "flavan3ols_mg": 37.41,
+  "source": "USDA Flavonoid R3.3 NDB 99686 (identical description)"
+ },
  "89034234": {
   "anthocyanidins_mg": 9.56,
   "flavones_mg": 0.45,
   "flavonols_mg": 47.19,
   "source": "USDA Flavonoid R3.3 NDB 99055 (identical description)"
- },
- "91001963": {
-  "flavan3ols_mg": 52.68,
-  "flavones_mg": 0,
-  "flavonols_mg": 4.51,
-  "source": "USDA Flavonoid R3.3 NDB 14352 (Tea, black, brewed, prepared with tap water, decaffeinated)"
- },
- "92012119": {
-  "anthocyanidins_mg": 0.66,
-  "flavan3ols_mg": 2.2,
-  "source": "USDA Flavonoid R3.3 NDB 99109 (Vinegar, wine, red; reviewed: red wine vinegar)"
  },
  "94402918": {
   "anthocyanidins_mg": 0,

@@ -96,24 +96,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1660
+    energyKcal: 408
+    energyKj: 1708
     protein_g: 4.9
-    fat_g: 24.8
+    fat_g: 26.3
     satFat_g: 9.2
-    carbs_g: 42.9
-    fiber_g: 8.7
-    sugar_g: 27.2
+    carbs_g: 42.4
+    fiber_g: 8.6
+    sugar_g: 27.4
     sodium_mg: 25
-    availableCarb_g: 34.2
+    availableCarb_g: 33.8
   glycemic:
-    gi: 52
+    gi: 53
     gl: 18
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 6
@@ -127,19 +127,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 37
-    lim: 20
+    nrf: 16.6
+    nr: 36.1
+    lim: 19.5
     penalties:
-      satFat: 11.6
-      freeSugar: 8.1
+      satFat: 11.3
+      freeSugar: 7.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 38
+        pct: 37
       - name: "ripe medium avocados"
-        pct: 27
+        pct: 29
       - name: "pitted dates"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,8 +152,8 @@ nutrition:
     magnesium: 24
     vitC: 21
     folate: 18
+    vitE: 17
     vitB6: 17
-    vitE: 16
     vitK: 16
     potassium: 16
     zinc: 15
@@ -162,23 +162,23 @@ nutrition:
     niacin: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 49.5
-    ultraProcessedPct: 47.2
+    minimallyProcessedPct: 50.9
+    ultraProcessedPct: 45.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.017
+    load: 11.016
     ratios:
-      oligos: 0.346
+      oligos: 0.343
       fructose: 10.619
       polyols: 0.225
       lactose: 0
     perServing:
-      fructan_g: 0.065
-      gos_g: 0.026
+      fructan_g: 0.064
+      gos_g: 0.025
       excessFructose_g: 1.593
       lactose_g: 0
       sorbitol_g: 0.045

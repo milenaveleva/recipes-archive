@@ -168,24 +168,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2070
-    protein_g: 19.6
+    energyKcal: 470
+    energyKj: 1965
+    protein_g: 19.8
     fat_g: 18.3
-    satFat_g: 2.8
-    carbs_g: 72.8
-    fiber_g: 17.4
-    sugar_g: 14.3
-    sodium_mg: 327
-    availableCarb_g: 54.1
+    satFat_g: 2.7
+    carbs_g: 66.2
+    fiber_g: 16.8
+    sugar_g: 13.4
+    sodium_mg: 305
+    availableCarb_g: 48
   glycemic:
-    gi: 40
-    gl: 22
+    gi: 39
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: -3
@@ -193,72 +193,72 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 72.4
-    nr: 78.2
+    nrf: 78.8
+    nr: 84.6
     lim: 5.8
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0.1
-      sodium: 2.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 28
+        pct: 24
       - name: "beluga lentils"
-        pct: 21
+        pct: 22
       - name: "plant-based feta"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 112
+    vitC: 114
     vitK: 101
     copper: 95
     manganese: 67
+    vitA: 58
     riboflavin: 51
     vitB6: 51
     selenium: 47
-    vitA: 46
     pantothenicAcid: 45
     folate: 38
     thiamin: 34
-    magnesium: 34
-    iron: 29
+    magnesium: 33
+    potassium: 29
+    iron: 28
     phosphorus: 28
-    potassium: 28
     zinc: 28
-    vitE: 22
+    vitE: 21
     niacin: 15
-    calcium: 15
+    calcium: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 86.6
-    ultraProcessedPct: 13.4
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 14.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.895
+    load: 10.639
     ratios:
-      oligos: 5.564
-      fructose: 1.016
-      polyols: 6.05
+      oligos: 5.391
+      fructose: 1.491
+      polyols: 6.406
       lactose: 0.095
     perServing:
-      fructan_g: 0.522
+      fructan_g: 0.487
       gos_g: 0.856
-      excessFructose_g: 0.152
+      excessFructose_g: 0.224
       lactose_g: 0.095
       sorbitol_g: 0.258
-      mannitol_g: 2.162
+      mannitol_g: 2.305
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -268,6 +268,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

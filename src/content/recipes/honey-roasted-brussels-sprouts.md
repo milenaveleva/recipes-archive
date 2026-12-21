@@ -88,24 +88,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 686
-    protein_g: 9.9
-    fat_g: 1.2
-    satFat_g: 0.2
-    carbs_g: 35.1
-    fiber_g: 10.7
-    sugar_g: 21.1
-    sodium_mg: 301
-    availableCarb_g: 24.2
+    energyKcal: 158
+    energyKj: 660
+    protein_g: 9.6
+    fat_g: 1
+    satFat_g: 0.1
+    carbs_g: 34.5
+    fiber_g: 10.9
+    sugar_g: 20.8
+    sodium_mg: 300
+    availableCarb_g: 23.4
   glycemic:
-    gi: 40
+    gi: 41
     gl: 10
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -5
@@ -120,32 +120,32 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 157.9
-    nr: 182.6
-    lim: 24.7
+    nrf: 158.8
+    nr: 184.3
+    lim: 25.5
     penalties:
-      satFat: 0.5
-      freeSugar: 16.2
-      sodium: 8
+      satFat: 0.4
+      freeSugar: 16.8
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
-        pct: 68
+        pct: 67
       - name: "raw honey"
-        pct: 29
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 332
-    vitC: 256
+    vitC: 259
     manganese: 35
     folate: 30
     vitB6: 29
     thiamin: 24
-    potassium: 23
+    potassium: 22
     copper: 19
     riboflavin: 16
-    vitE: 15
+    vitE: 14
     pantothenicAcid: 13
     magnesium: 13
     phosphorus: 13
@@ -161,18 +161,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.941
+    load: 8.851
     ratios:
-      oligos: 2.931
-      fructose: 5.613
-      polyols: 1.863
+      oligos: 2.886
+      fructose: 5.612
+      polyols: 1.796
       lactose: 0
     perServing:
-      fructan_g: 0.584
+      fructan_g: 0.575
       gos_g: 0.003
       excessFructose_g: 0.842
       lactose_g: 0
-      sorbitol_g: 0.373
+      sorbitol_g: 0.359
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
@@ -188,7 +188,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

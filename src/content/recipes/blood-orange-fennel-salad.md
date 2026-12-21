@@ -101,14 +101,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2445
-    protein_g: 20.7
-    fat_g: 28.6
+    energyKcal: 587
+    energyKj: 2457
+    protein_g: 21.4
+    fat_g: 28.7
     satFat_g: 3.2
     carbs_g: 74.6
     fiber_g: 22.5
-    sugar_g: 29.1
+    sugar_g: 29
     sodium_mg: 103
     availableCarb_g: 52.1
   glycemic:
@@ -133,8 +133,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.9
-    nr: 83.8
+    nrf: 79.8
+    nr: 83.7
     lim: 3.9
     penalties:
       satFat: 2.7
@@ -157,7 +157,7 @@ nutrition:
     manganese: 95
     vitE: 72
     folate: 60
-    magnesium: 50
+    magnesium: 49
     potassium: 44
     riboflavin: 41
     iron: 33

@@ -159,24 +159,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 496
-    energyKj: 2074
-    protein_g: 21.3
-    fat_g: 15.5
-    satFat_g: 1.8
-    carbs_g: 71.7
-    fiber_g: 5.8
-    sugar_g: 13.1
-    sodium_mg: 2077
-    availableCarb_g: 65.9
+    energyKcal: 476
+    energyKj: 1992
+    protein_g: 21.4
+    fat_g: 15.4
+    satFat_g: 1.7
+    carbs_g: 66.6
+    fiber_g: 5.4
+    sugar_g: 12.5
+    sodium_mg: 2064
+    availableCarb_g: 61.2
   glycemic:
     gi: 55
-    gl: 36
+    gl: 34
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 7
@@ -189,44 +189,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.4
-    nr: 60
-    lim: 22.6
+    nrf: 40
+    nr: 63.3
+    lim: 23.4
     penalties:
       satFat: 1.8
-      freeSugar: 2.6
-      sodium: 18.2
+      freeSugar: 2.7
+      sodium: 18.9
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
       - name: "brown rice flour"
-        pct: 22
+        pct: 23
       - name: "sweet potato"
-        pct: 21
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 101
     manganese: 92
+    vitA: 69
     copper: 68
-    vitA: 61
-    vitE: 51
-    vitC: 38
+    vitE: 50
+    vitC: 37
     vitB6: 35
-    magnesium: 32
+    magnesium: 31
     phosphorus: 28
     pantothenicAcid: 27
     iron: 22
     zinc: 22
     thiamin: 20
     niacin: 20
-    potassium: 19
+    potassium: 20
     folate: 16
     riboflavin: 14
-    calcium: 11
+    calcium: 10
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
@@ -236,14 +236,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.275
+    load: 4.195
     ratios:
-      oligos: 2.56
+      oligos: 2.4
       fructose: 2.988
       polyols: 0.008
       lactose: 0
     perServing:
-      fructan_g: 0.456
+      fructan_g: 0.424
       gos_g: 0.076
       excessFructose_g: 0.448
       lactose_g: 0
@@ -258,10 +258,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

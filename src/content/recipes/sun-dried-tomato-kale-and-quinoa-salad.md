@@ -145,16 +145,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 617
-    energyKj: 2583
+    energyKcal: 629
+    energyKj: 2631
     protein_g: 22.7
-    fat_g: 28.2
-    satFat_g: 4.4
-    carbs_g: 79.3
-    fiber_g: 18.4
-    sugar_g: 10.6
-    sodium_mg: 412
-    availableCarb_g: 60.9
+    fat_g: 29.7
+    satFat_g: 4.5
+    carbs_g: 78.9
+    fiber_g: 18.3
+    sugar_g: 10.7
+    sodium_mg: 413
+    availableCarb_g: 60.6
   glycemic:
     gi: 48
     gl: 29
@@ -162,7 +162,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -1
@@ -175,11 +175,11 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 67.7
-    nr: 74.4
-    lim: 6.7
+    nrf: 64.8
+    nr: 71.4
+    lim: 6.6
     penalties:
       satFat: 3.6
       freeSugar: 0.2
@@ -187,9 +187,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 46
+        pct: 45
       - name: "avocado"
-        pct: 18
+        pct: 19
       - name: "salted pistachios"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -198,7 +198,7 @@ nutrition:
     vitK: 348
     manganese: 141
     copper: 128
-    vitC: 121
+    vitC: 113
     folate: 67
     riboflavin: 63
     vitB6: 61
@@ -208,15 +208,15 @@ nutrition:
     pantothenicAcid: 45
     zinc: 41
     potassium: 40
+    vitE: 35
     niacin: 35
-    iron: 35
-    vitA: 34
-    vitE: 34
+    iron: 34
+    vitA: 33
     calcium: 25
     selenium: 18
     choline: 16
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 86.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -224,16 +224,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.592
+    load: 12.552
     ratios:
-      oligos: 10.874
-      fructose: 2.962
+      oligos: 10.854
+      fructose: 2.922
       polyols: 0.474
       lactose: 0
     perServing:
-      fructan_g: 1.522
+      fructan_g: 1.518
       gos_g: 1.085
-      excessFructose_g: 0.444
+      excessFructose_g: 0.438
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 0.075

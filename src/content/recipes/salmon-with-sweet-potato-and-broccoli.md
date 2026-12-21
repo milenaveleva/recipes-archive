@@ -105,24 +105,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1866
-    protein_g: 25.6
+    energyKcal: 429
+    energyKj: 1795
+    protein_g: 25.7
     fat_g: 25.8
-    satFat_g: 8.7
-    carbs_g: 29
-    fiber_g: 4
-    sugar_g: 6.6
-    sodium_mg: 254
-    availableCarb_g: 24.7
+    satFat_g: 8.6
+    carbs_g: 24.6
+    fiber_g: 3.6
+    sugar_g: 6.1
+    sodium_mg: 243
+    availableCarb_g: 20.7
   glycemic:
-    gi: 33
-    gl: 8
+    gi: 31
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 2
@@ -130,39 +130,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 59.8
-    lim: 12.3
+    nrf: 50.6
+    nr: 63.2
+    lim: 12.6
     penalties:
-      satFat: 9.7
+      satFat: 10.1
       freeSugar: 0.1
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 47
-      - name: "sweet potato"
-        pct: 21
+        pct: 48
       - name: "cream cheese"
-        pct: 19
+        pct: 20
+      - name: "sweet potato"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 117
     vitK: 92
-    vitC: 78
+    vitC: 77
     niacin: 60
     vitB6: 52
     selenium: 52
+    vitA: 51
     pantothenicAcid: 47
     vitD: 44
-    vitA: 42
     vitE: 31
     phosphorus: 28
     riboflavin: 27
@@ -172,10 +172,10 @@ nutrition:
     potassium: 19
     folate: 18
     manganese: 17
-    magnesium: 15
+    magnesium: 14
     zinc: 10
   processing:
-    minimallyProcessedPct: 80.5
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,19 +183,19 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.685
+    load: 3.204
     ratios:
-      oligos: 1.125
+      oligos: 1.002
       fructose: 0.929
-      polyols: 0.683
+      polyols: 1.263
       lactose: 1.022
     perServing:
-      fructan_g: 0.132
+      fructan_g: 0.107
       gos_g: 0.093
       excessFructose_g: 0.139
       lactose_g: 1.022
       sorbitol_g: 0.253
-      mannitol_g: 0.021
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -205,8 +205,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

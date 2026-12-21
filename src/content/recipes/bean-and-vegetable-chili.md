@@ -161,8 +161,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1488
+    energyKcal: 355
+    energyKj: 1487
     protein_g: 20.3
     fat_g: 2.1
     satFat_g: 0.3
@@ -170,7 +170,7 @@ nutrition:
     fiber_g: 16.7
     sugar_g: 15
     sodium_mg: 698
-    availableCarb_g: 52.3
+    availableCarb_g: 52.2
   glycemic:
     gi: 37
     gl: 19
@@ -194,7 +194,7 @@ nutrition:
     score: 8
     band: high
     nrf: 81.8
-    nr: 91.8
+    nr: 91.9
     lim: 10.1
     penalties:
       satFat: 0.5
@@ -240,14 +240,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.571
+    load: 19.518
     ratios:
-      oligos: 18.326
+      oligos: 18.273
       fructose: 2.329
       polyols: 0.161
       lactose: 0
     perServing:
-      fructan_g: 3.313
+      fructan_g: 3.303
       gos_g: 0.896
       excessFructose_g: 0.349
       lactose_g: 0

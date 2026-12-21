@@ -84,15 +84,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 92
-    energyKj: 384
+    energyKj: 383
     protein_g: 1.1
-    fat_g: 1.3
+    fat_g: 1.4
     satFat_g: 0.2
-    carbs_g: 20.1
+    carbs_g: 19.7
     fiber_g: 0.4
-    sugar_g: 12.8
-    sodium_mg: 52
-    availableCarb_g: 19.6
+    sugar_g: 13.2
+    sodium_mg: 51
+    availableCarb_g: 19.3
   glycemic:
     gi: 63
     gl: 12
@@ -114,13 +114,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.2
-    nr: 17.2
-    lim: 22.4
+    nrf: -5.5
+    nr: 17.1
+    lim: 22.6
     penalties:
-      satFat: 1
-      freeSugar: 18.9
-      sodium: 2.5
+      satFat: 1.1
+      freeSugar: 19
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "oat milk"
@@ -132,23 +132,23 @@ nutrition:
   micronutrients:
     manganese: 37
   processing:
-    minimallyProcessedPct: 40.1
-    ultraProcessedPct: 59.9
+    minimallyProcessedPct: 40.2
+    ultraProcessedPct: 59.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.828
+    load: 3.824
     ratios:
-      oligos: 0.314
+      oligos: 0.305
       fructose: 3.671
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.049
-      gos_g: 0.042
+      fructan_g: 0.048
+      gos_g: 0.041
       excessFructose_g: 0.551
       lactose_g: 0
       sorbitol_g: 0

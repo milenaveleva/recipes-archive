@@ -63,13 +63,13 @@ nutrition:
     protein_g: 5.7
     fat_g: 21.2
     satFat_g: 3
-    carbs_g: 14.7
+    carbs_g: 14.6
     fiber_g: 3.5
     sugar_g: 5.5
     sodium_mg: 23
     availableCarb_g: 11.2
   glycemic:
-    gi: 37
+    gi: 36
     gl: 4
     giBand: low
     glBand: low
@@ -91,7 +91,7 @@ nutrition:
     score: 2
     band: poor
     nrf: 16.6
-    nr: 22.7
+    nr: 22.8
     lim: 6.1
     penalties:
       satFat: 5.8
@@ -122,17 +122,17 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.671
+    load: 4.632
     ratios:
-      oligos: 4.562
-      fructose: 0.069
+      oligos: 4.522
+      fructose: 0.068
       polyols: 0.15
       lactose: 0
     perServing:
-      fructan_g: 0.774
+      fructan_g: 0.767
       gos_g: 0.314
       excessFructose_g: 0.01
       lactose_g: 0

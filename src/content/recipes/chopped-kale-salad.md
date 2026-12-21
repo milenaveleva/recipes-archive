@@ -73,7 +73,7 @@ ingredients:
     note: freshly squeezed
     grams: 94.3
     milliliters: 90
-    fdcId: 84004739
+    fdcId: 169098
     matchConfidence: medium
     cooking: raw
   - raw: 1 clove garlic, finely minced (optional)
@@ -103,24 +103,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 669
-    protein_g: 7.8
-    fat_g: 1.3
-    satFat_g: 0.2
-    carbs_g: 35.7
-    fiber_g: 10.2
-    sugar_g: 22.1
-    sodium_mg: 98
-    availableCarb_g: 24.8
+    energyKcal: 165
+    energyKj: 691
+    protein_g: 7.7
+    fat_g: 1.4
+    satFat_g: 0.3
+    carbs_g: 37.3
+    fiber_g: 10.1
+    sugar_g: 22.8
+    sodium_mg: 97
+    availableCarb_g: 26.4
   glycemic:
     gi: 33
-    gl: 8
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: -4
@@ -135,18 +135,18 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 209.1
-    nr: 216.5
-    lim: 7.4
+    nrf: 195.8
+    nr: 203.9
+    lim: 8.2
     penalties:
-      satFat: 0.7
-      freeSugar: 4
-      sodium: 2.7
+      satFat: 0.8
+      freeSugar: 4.8
+      sodium: 2.6
     coverage: 1
     energySources:
-      - name: "Medjool date, pitted and finely chopped"
-        pct: 21
       - name: "tomatoes"
+        pct: 20
+      - name: "Medjool date, pitted and finely chopped"
         pct: 20
       - name: "kale"
         pct: 15
@@ -154,7 +154,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 353
-    vitC: 149
+    vitC: 139
     manganese: 55
     copper: 47
     folate: 41
@@ -180,16 +180,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.117
+    load: 16.292
     ratios:
-      oligos: 12.61
-      fructose: 4.75
+      oligos: 12.642
+      fructose: 5.034
       polyols: 2.265
       lactose: 0
     perServing:
-      fructan_g: 2.47
+      fructan_g: 2.476
       gos_g: 0.052
-      excessFructose_g: 0.713
+      excessFructose_g: 0.755
       lactose_g: 0
       sorbitol_g: 0.111
       mannitol_g: 0.795
@@ -197,12 +197,14 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

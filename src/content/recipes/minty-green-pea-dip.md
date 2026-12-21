@@ -113,15 +113,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 120
-    energyKj: 500
-    protein_g: 6.4
+    energyKj: 501
+    protein_g: 6.5
     fat_g: 3.5
     satFat_g: 1
     carbs_g: 16.6
     fiber_g: 5.7
     sugar_g: 6.9
     sodium_mg: 98
-    availableCarb_g: 10.8
+    availableCarb_g: 10.9
   glycemic:
     gi: 35
     gl: 4
@@ -144,9 +144,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 92.3
-    nr: 100.2
-    lim: 8
+    nrf: 92.2
+    nr: 100.1
+    lim: 7.9
     penalties:
       satFat: 4.2
       freeSugar: 0.2
@@ -156,7 +156,7 @@ nutrition:
       - name: "frozen green peas"
         pct: 61
       - name: "plain yogurt"
-        pct: 17
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,14 +183,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.247
+    load: 7.239
     ratios:
-      oligos: 5.986
+      oligos: 5.978
       fructose: 1.635
       polyols: 0.003
       lactose: 0.887
     perServing:
-      fructan_g: 1.119
+      fructan_g: 1.118
       gos_g: 0.078
       excessFructose_g: 0.245
       lactose_g: 0.887
@@ -200,6 +200,7 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

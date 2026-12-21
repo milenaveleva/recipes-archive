@@ -176,16 +176,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 829
+    energyKcal: 203
+    energyKj: 847
     protein_g: 8
-    fat_g: 4.5
+    fat_g: 5.1
     satFat_g: 1
-    carbs_g: 35
+    carbs_g: 34.9
     fiber_g: 9.4
     sugar_g: 9.9
     sodium_mg: 172
-    availableCarb_g: 25
+    availableCarb_g: 24.9
   glycemic:
     gi: 30
     gl: 7
@@ -208,21 +208,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 161.1
-    nr: 167.6
-    lim: 6.5
+    nrf: 157.6
+    nr: 164
+    lim: 6.4
     penalties:
       satFat: 2.4
       freeSugar: 0.3
-      sodium: 3.8
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 41
+        pct: 40
       - name: "diced ripe avocado"
-        pct: 21
+        pct: 23
       - name: "carrots (orange and purple)"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -252,14 +252,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.049
+    load: 5.035
     ratios:
-      oligos: 3.611
+      oligos: 3.597
       fructose: 1.55
       polyols: 1.325
       lactose: 0
     perServing:
-      fructan_g: 0.63
+      fructan_g: 0.627
       gos_g: 0.277
       excessFructose_g: 0.233
       lactose_g: 0

@@ -171,15 +171,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 657
-    energyKj: 2747
+    energyKj: 2748
     protein_g: 35.1
-    fat_g: 24.3
-    satFat_g: 3.8
-    carbs_g: 82.6
-    fiber_g: 11.4
+    fat_g: 25
+    satFat_g: 3.5
+    carbs_g: 82.1
+    fiber_g: 11.5
     sugar_g: 16.5
-    sodium_mg: 1698
-    availableCarb_g: 71.1
+    sodium_mg: 1701
+    availableCarb_g: 70.6
   glycemic:
     gi: 48
     gl: 34
@@ -187,7 +187,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 3
@@ -195,20 +195,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 44.5
-    lim: 16.8
+    nrf: 28.3
+    nr: 44.9
+    lim: 16.6
     penalties:
-      satFat: 2.9
+      satFat: 2.7
       freeSugar: 2.7
-      sodium: 11.2
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
@@ -233,11 +233,11 @@ nutrition:
     folate: 31
     pantothenicAcid: 28
     vitB6: 28
+    iron: 26
     riboflavin: 24
-    iron: 24
+    vitE: 22
     vitC: 21
-    vitE: 21
-    potassium: 18
+    potassium: 19
     calcium: 10
   processing:
     minimallyProcessedPct: 97.4
@@ -248,15 +248,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.62
+    load: 9.626
     ratios:
-      oligos: 6.856
+      oligos: 6.863
       fructose: 4.889
       polyols: 0.638
       lactose: 0
     perServing:
-      fructan_g: 1.395
-      gos_g: 0.106
+      fructan_g: 1.397
+      gos_g: 0.105
       excessFructose_g: 0.733
       lactose_g: 0
       sorbitol_g: 0.003
@@ -272,7 +272,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

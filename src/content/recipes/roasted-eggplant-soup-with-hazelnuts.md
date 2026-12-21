@@ -119,16 +119,16 @@ nutrition:
     energyKcal: 490
     energyKj: 2051
     protein_g: 7.7
-    fat_g: 39.3
-    satFat_g: 4.8
-    carbs_g: 31.9
+    fat_g: 39.5
+    satFat_g: 4.9
+    carbs_g: 31.6
     fiber_g: 8.9
-    sugar_g: 13.4
-    sodium_mg: 95
-    availableCarb_g: 22.8
+    sugar_g: 13.8
+    sodium_mg: 93
+    availableCarb_g: 22.5
   glycemic:
     gi: 51
-    gl: 12
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
@@ -148,11 +148,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
+    nrf: 27.2
     nr: 33
     lim: 5.8
     penalties:
-      satFat: 4.9
+      satFat: 5
       freeSugar: 0
       sodium: 0.8
     coverage: 1
@@ -183,27 +183,27 @@ nutrition:
     iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 88.3
-    ultraProcessedPct: 11.7
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 11.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.096
+    load: 8.982
     ratios:
-      oligos: 8.352
-      fructose: 0.082
-      polyols: 1.177
+      oligos: 8.277
+      fructose: 0.081
+      polyols: 1.1
       lactose: 0.228
     perServing:
-      fructan_g: 1.639
-      gos_g: 0.119
+      fructan_g: 1.625
+      gos_g: 0.117
       excessFructose_g: 0.012
       lactose_g: 0.228
       sorbitol_g: 0.22
-      mannitol_g: 0.015
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

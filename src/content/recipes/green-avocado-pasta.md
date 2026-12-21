@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2105
-    protein_g: 22.7
-    fat_g: 15.5
+    energyKcal: 511
+    energyKj: 2137
+    protein_g: 22.6
+    fat_g: 16.5
     satFat_g: 5.4
-    carbs_g: 74.7
-    fiber_g: 12.3
-    sugar_g: 7
-    sodium_mg: 436
-    availableCarb_g: 62.4
+    carbs_g: 74.3
+    fiber_g: 12.2
+    sugar_g: 7.3
+    sodium_mg: 435
+    availableCarb_g: 62
   glycemic:
     gi: 50
     gl: 31
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 49.9
-    lim: 9.2
+    nrf: 40.1
+    nr: 49.2
+    lim: 9.1
     penalties:
       satFat: 5.3
       freeSugar: 0.1
-      sodium: 3.8
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 56
+        pct: 55
+      - name: "ripe avocado"
+        pct: 16
       - name: "Parmesan cheese"
         pct: 16
-      - name: "ripe avocado"
-        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -182,27 +182,27 @@ nutrition:
     potassium: 13
     vitB12: 12
   processing:
-    minimallyProcessedPct: 77.4
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 77.8
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.679
+    load: 2.571
     ratios:
-      oligos: 2.052
+      oligos: 2.047
       fructose: 1.007
-      polyols: 0.217
+      polyols: 0.012
       lactose: 0.03
     perServing:
-      fructan_g: 0.414
-      gos_g: 0.069
+      fructan_g: 0.413
+      gos_g: 0.068
       excessFructose_g: 0.151
       lactose_g: 0.03
       sorbitol_g: 0.002
-      mannitol_g: 0.041
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

@@ -249,24 +249,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 631
-    energyKj: 2638
+    energyKcal: 624
+    energyKj: 2613
     protein_g: 25.8
-    fat_g: 31
-    satFat_g: 6.1
-    carbs_g: 73.3
-    fiber_g: 16.3
-    sugar_g: 23.8
-    sodium_mg: 815
-    availableCarb_g: 56.9
+    fat_g: 31.8
+    satFat_g: 5.7
+    carbs_g: 71.1
+    fiber_g: 16.2
+    sugar_g: 23.7
+    sodium_mg: 814
+    availableCarb_g: 54.8
   glycemic:
     gi: 41
-    gl: 23
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: 0
@@ -281,17 +281,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.4
-    nr: 73.3
-    lim: 11.9
+    nrf: 63.1
+    nr: 74.7
+    lim: 11.7
     penalties:
-      satFat: 4.9
+      satFat: 4.6
       freeSugar: 1.4
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 40
+        pct: 41
       - name: "peanuts"
         pct: 16
       - name: "red kidney beans"
@@ -302,25 +302,25 @@ nutrition:
     copper: 104
     manganese: 102
     vitC: 83
-    vitA: 74
+    vitA: 77
     niacin: 71
     vitE: 60
     vitK: 59
     vitB6: 53
-    magnesium: 52
+    magnesium: 51
     thiamin: 48
     folate: 48
     pantothenicAcid: 37
-    iron: 35
+    iron: 37
     phosphorus: 35
     potassium: 34
     zinc: 32
     riboflavin: 27
     choline: 16
-    calcium: 14
+    calcium: 15
     selenium: 12
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 94.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -328,14 +328,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.757
+    load: 22.671
     ratios:
-      oligos: 17.087
+      oligos: 17.001
       fructose: 4.856
       polyols: 6.484
       lactose: 0
     perServing:
-      fructan_g: 3.254
+      fructan_g: 3.237
       gos_g: 0.452
       excessFructose_g: 0.728
       lactose_g: 0
@@ -350,6 +350,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

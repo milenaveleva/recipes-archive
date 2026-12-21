@@ -101,16 +101,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 626
-    energyKj: 2617
+    energyKcal: 627
+    energyKj: 2622
     protein_g: 20.5
     fat_g: 35.1
     satFat_g: 7.3
-    carbs_g: 63.3
+    carbs_g: 63.5
     fiber_g: 9
     sugar_g: 3.7
     sodium_mg: 867
-    availableCarb_g: 54.3
+    availableCarb_g: 54.5
   glycemic:
     gi: 49
     gl: 26
@@ -118,7 +118,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 5
@@ -177,14 +177,14 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.083
+    load: 2.069
     ratios:
-      oligos: 1.864
+      oligos: 1.85
       fructose: 0.419
       polyols: 0
       lactose: 0.019
     perServing:
-      fructan_g: 0.368
+      fructan_g: 0.366
       gos_g: 0.081
       excessFructose_g: 0.063
       lactose_g: 0.019
@@ -203,7 +203,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

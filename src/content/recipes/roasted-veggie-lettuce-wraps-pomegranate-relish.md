@@ -159,18 +159,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 789
-    energyKj: 3302
-    protein_g: 26.8
-    fat_g: 32
-    satFat_g: 5
-    carbs_g: 120
+    energyKcal: 797
+    energyKj: 3334
+    protein_g: 27.6
+    fat_g: 32.2
+    satFat_g: 5.1
+    carbs_g: 120.9
     fiber_g: 30.2
-    sugar_g: 39.9
-    sodium_mg: 211
-    availableCarb_g: 85.8
+    sugar_g: 39.1
+    sodium_mg: 191
+    availableCarb_g: 86.4
   glycemic:
-    gi: 57
+    gi: 56
     gl: 48
     giBand: medium
     glBand: high
@@ -179,25 +179,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.44
   balance:
     score: 9
     band: excellent
-    nrf: 94.1
-    nr: 98.7
-    lim: 4.6
+    nrf: 95.2
+    nr: 99.7
+    lim: 4.5
     penalties:
       satFat: 3.2
       freeSugar: 0.3
-      sodium: 1.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "white sweet potato"
@@ -210,15 +210,15 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 321
-    vitC: 243
+    vitC: 255
     manganese: 193
     copper: 146
     folate: 103
     magnesium: 90
     pantothenicAcid: 83
-    potassium: 79
+    potassium: 80
     vitB6: 77
-    iron: 72
+    iron: 73
     phosphorus: 68
     vitA: 54
     vitE: 49
@@ -238,19 +238,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.523
+    load: 41.376
     ratios:
-      oligos: 25.864
-      fructose: 4.998
-      polyols: 20.29
+      oligos: 25.915
+      fructose: 6.778
+      polyols: 21.625
       lactose: 0.03
     perServing:
-      fructan_g: 4.598
-      gos_g: 0.737
-      excessFructose_g: 0.75
+      fructan_g: 4.606
+      gos_g: 0.74
+      excessFructose_g: 1.017
       lactose_g: 0.03
       sorbitol_g: 0.06
-      mannitol_g: 8.056
+      mannitol_g: 8.59
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -262,12 +262,12 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

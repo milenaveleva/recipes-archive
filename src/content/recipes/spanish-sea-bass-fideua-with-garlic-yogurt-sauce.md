@@ -138,14 +138,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2428
-    protein_g: 38.6
-    fat_g: 17.8
+    energyKcal: 582
+    energyKj: 2434
+    protein_g: 38.7
+    fat_g: 18
     satFat_g: 3.3
     carbs_g: 71.8
     fiber_g: 9.7
-    sugar_g: 9
+    sugar_g: 9.2
     sodium_mg: 1294
     availableCarb_g: 61.8
   glycemic:
@@ -170,9 +170,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39.3
-    nr: 52.1
-    lim: 12.8
+    nrf: 39.2
+    nr: 51.9
+    lim: 12.7
     penalties:
       satFat: 2.8
       freeSugar: 0.2
@@ -180,7 +180,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 49
+        pct: 48
       - name: "sea bass fillet"
         pct: 21
       - name: "extra virgin olive oil"
@@ -218,19 +218,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.189
+    load: 9.046
     ratios:
-      oligos: 7.973
-      fructose: 1.509
-      polyols: 0.269
-      lactose: 0.653
+      oligos: 7.934
+      fructose: 1.508
+      polyols: 0.064
+      lactose: 0.652
     perServing:
-      fructan_g: 1.557
+      fructan_g: 1.55
       gos_g: 0.093
       excessFructose_g: 0.226
-      lactose_g: 0.653
+      lactose_g: 0.652
       sorbitol_g: 0.013
-      mannitol_g: 0.041
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

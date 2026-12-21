@@ -156,24 +156,24 @@ ingredients:
     cooking: blanched
 nutrition:
   perServing:
-    energyKcal: 767
-    energyKj: 3207
-    protein_g: 21.6
-    fat_g: 16.5
-    satFat_g: 2.8
-    carbs_g: 150.8
-    fiber_g: 28.2
-    sugar_g: 38.1
-    sodium_mg: 413
-    availableCarb_g: 117
+    energyKcal: 695
+    energyKj: 2907
+    protein_g: 22.4
+    fat_g: 16.3
+    satFat_g: 2.5
+    carbs_g: 131.7
+    fiber_g: 26.5
+    sugar_g: 34.8
+    sodium_mg: 338
+    availableCarb_g: 99.2
   glycemic:
-    gi: 43
-    gl: 50
+    gi: 42
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -1
@@ -181,73 +181,73 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 9
     band: excellent
-    nrf: 94.6
-    nr: 98.7
-    lim: 4.2
+    nrf: 110.4
+    nr: 114.3
+    lim: 3.9
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 55
+        pct: 50
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
       - name: "head cauliflower"
-        pct: 12
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 269
+    vitC: 282
+    vitA: 158
     vitK: 142
-    vitA: 123
     pantothenicAcid: 120
     vitB6: 120
     manganese: 111
     copper: 110
     thiamin: 103
     folate: 84
-    potassium: 63
+    potassium: 65
     riboflavin: 60
     choline: 50
-    magnesium: 50
+    magnesium: 46
     niacin: 43
-    iron: 43
     phosphorus: 43
-    vitE: 38
+    iron: 42
+    vitE: 36
     zinc: 34
-    calcium: 27
+    calcium: 25
     selenium: 15
   processing:
-    minimallyProcessedPct: 99.4
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 99.3
+    ultraProcessedPct: 0.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.305
+    load: 46.42
     ratios:
-      oligos: 25.337
-      fructose: 0.619
-      polyols: 29.017
+      oligos: 24.846
+      fructose: 3.111
+      polyols: 30.886
       lactose: 0
     perServing:
-      fructan_g: 4.887
-      gos_g: 0.182
-      excessFructose_g: 0.093
+      fructan_g: 4.786
+      gos_g: 0.185
+      excessFructose_g: 0.467
       lactose_g: 0
       sorbitol_g: 0.319
-      mannitol_g: 11.288
+      mannitol_g: 12.035
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -258,10 +258,11 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

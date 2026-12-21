@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2710
+    energyKcal: 649
+    energyKj: 2715
     protein_g: 25.8
     fat_g: 34.7
     satFat_g: 11.1
-    carbs_g: 63.7
+    carbs_g: 64
     fiber_g: 8.7
     sugar_g: 3.3
     sodium_mg: 1177
-    availableCarb_g: 55
+    availableCarb_g: 55.3
   glycemic:
     gi: 48
     gl: 27
@@ -147,7 +147,7 @@ nutrition:
     score: 2
     band: poor
     nrf: 16.4
-    nr: 32.9
+    nr: 32.8
     lim: 16.5
     penalties:
       satFat: 8.6
@@ -160,7 +160,7 @@ nutrition:
       - name: "gorgonzola"
         pct: 20
       - name: "walnuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,14 +191,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.025
+    load: 3.998
     ratios:
-      oligos: 3.616
+      oligos: 3.59
       fructose: 0.806
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 0.619
+      fructan_g: 0.614
       gos_g: 0.181
       excessFructose_g: 0.121
       lactose_g: 0.011
@@ -217,7 +217,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -164,9 +164,9 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1864
-    protein_g: 18.6
+    energyKcal: 446
+    energyKj: 1865
+    protein_g: 18.7
     fat_g: 15
     satFat_g: 3.1
     carbs_g: 65.8
@@ -194,10 +194,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 7
-    band: high
-    nrf: 46.8
-    nr: 64.9
+    score: 6
+    band: moderate
+    nrf: 46.5
+    nr: 64.6
     lim: 18.1
     penalties:
       satFat: 3.5
@@ -217,7 +217,7 @@ nutrition:
     vitK: 140
     manganese: 98
     copper: 71
-    vitC: 43
+    vitC: 42
     vitB6: 39
     vitA: 36
     folate: 35
@@ -243,19 +243,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.497
+    load: 12.421
     ratios:
-      oligos: 10.673
-      fructose: 2.149
-      polyols: 1.498
+      oligos: 10.653
+      fructose: 2.141
+      polyols: 1.396
       lactose: 0
     perServing:
-      fructan_g: 1.915
+      fructan_g: 1.912
       gos_g: 0.547
-      excessFructose_g: 0.322
+      excessFructose_g: 0.321
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.283
+      mannitol_g: 0.263
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -88,7 +88,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 90
-    energyKj: 379
+    energyKj: 378
     protein_g: 7.1
     fat_g: 5.5
     satFat_g: 0.9
@@ -144,7 +144,7 @@ nutrition:
     selenium: 14
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 40
+    minimallyProcessedPct: 39.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -152,14 +152,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.357
+    load: 4.343
     ratios:
-      oligos: 4.266
+      oligos: 4.253
       fructose: 0.182
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.779
+      fructan_g: 0.776
       gos_g: 0.099
       excessFructose_g: 0.027
       lactose_g: 0

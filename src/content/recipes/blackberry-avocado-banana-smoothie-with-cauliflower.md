@@ -96,19 +96,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1851
+    energyKcal: 450
+    energyKj: 1883
     protein_g: 32.2
-    fat_g: 16.7
+    fat_g: 17.6
     satFat_g: 2.4
-    carbs_g: 50.9
-    fiber_g: 17.3
-    sugar_g: 25.8
+    carbs_g: 50.7
+    fiber_g: 17.2
+    sugar_g: 25.9
     sodium_mg: 326
-    availableCarb_g: 31
+    availableCarb_g: 30.8
   glycemic:
     gi: 44
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
@@ -121,19 +121,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 73.9
-    nr: 82.7
-    lim: 8.8
+    nrf: 72.6
+    nr: 81.3
+    lim: 8.7
     penalties:
       satFat: 2.7
-      freeSugar: 2.9
-      sodium: 3.2
+      freeSugar: 2.8
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "vanilla plant protein powder"
@@ -141,14 +141,14 @@ nutrition:
       - name: "frozen blackberries"
         pct: 21
       - name: "avocado"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 120
-    vitC: 75
+    vitC: 76
     copper: 72
-    iron: 56
+    iron: 57
     vitK: 47
     folate: 45
     magnesium: 36
@@ -164,22 +164,22 @@ nutrition:
     thiamin: 14
     choline: 14
   processing:
-    minimallyProcessedPct: 74.9
-    ultraProcessedPct: 25.1
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 24.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.189
+    load: 30.182
     ratios:
-      oligos: 2.034
+      oligos: 2.02
       fructose: 0.88
       polyols: 28.292
       lactose: 0
     perServing:
-      fructan_g: 0.382
+      fructan_g: 0.38
       gos_g: 0.077
       excessFructose_g: 0.132
       lactose_g: 0

@@ -95,15 +95,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1285
-    protein_g: 10.2
-    fat_g: 9.6
+    energyKcal: 310
+    energyKj: 1297
+    protein_g: 10.3
+    fat_g: 9.9
     satFat_g: 3.7
     carbs_g: 50.7
     fiber_g: 7.5
-    sugar_g: 30.4
-    sodium_mg: 64
+    sugar_g: 30.8
+    sodium_mg: 65
     availableCarb_g: 43.2
   glycemic:
     gi: 50
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 58.2
-    lim: 14
+    nrf: 43.6
+    nr: 57.5
+    lim: 13.9
     penalties:
       satFat: 6
-      freeSugar: 7.1
+      freeSugar: 7
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 28
+        pct: 27
       - name: "freeze-dried mango"
         pct: 21
       - name: "Greek yogurt or skyr"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,10 +149,10 @@ nutrition:
     copper: 52
     folate: 21
     selenium: 20
-    magnesium: 18
     phosphorus: 18
     riboflavin: 17
     pantothenicAcid: 17
+    magnesium: 17
     vitB6: 16
     vitB12: 16
     vitE: 12
@@ -170,17 +170,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.524
+    load: 30.523
     ratios:
       oligos: 1.082
       fructose: 29.229
       polyols: 0.101
-      lactose: 1.306
+      lactose: 1.304
     perServing:
       fructan_g: 0.188
       gos_g: 0.136
       excessFructose_g: 4.384
-      lactose_g: 1.306
+      lactose_g: 1.304
       sorbitol_g: 0.02
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -196,7 +196,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables

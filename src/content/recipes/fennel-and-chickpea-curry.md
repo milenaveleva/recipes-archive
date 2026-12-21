@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 676
-    energyKj: 2829
-    protein_g: 19.4
+    energyKcal: 677
+    energyKj: 2834
+    protein_g: 19.7
     fat_g: 21.2
     satFat_g: 9.4
     carbs_g: 107.7
     fiber_g: 13.8
     sugar_g: 14.2
     sodium_mg: 819
-    availableCarb_g: 93.9
+    availableCarb_g: 93.8
   glycemic:
     gi: 56
     gl: 53
@@ -191,8 +191,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 38.6
+    nrf: 26.5
+    nr: 38.7
     lim: 12.2
     penalties:
       satFat: 6.9
@@ -218,7 +218,7 @@ nutrition:
     magnesium: 43
     folate: 42
     phosphorus: 38
-    iron: 36
+    iron: 37
     zinc: 33
     pantothenicAcid: 32
     selenium: 28
@@ -237,14 +237,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.04
+    load: 13.011
     ratios:
-      oligos: 11.809
+      oligos: 11.78
       fructose: 2.146
       polyols: 0.316
       lactose: 0
     perServing:
-      fructan_g: 2.08
+      fructan_g: 2.074
       gos_g: 0.67
       excessFructose_g: 0.322
       lactose_g: 0

@@ -114,15 +114,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 710
-    energyKj: 2971
+    energyKj: 2970
     protein_g: 24.8
     fat_g: 59.1
     satFat_g: 21.9
-    carbs_g: 23.8
-    fiber_g: 4.2
+    carbs_g: 23.7
+    fiber_g: 4.1
     sugar_g: 5.6
     sodium_mg: 1697
-    availableCarb_g: 19.6
+    availableCarb_g: 19.5
   glycemic:
     gi: 33
     gl: 6
@@ -159,7 +159,7 @@ nutrition:
       - name: "olive oil"
         pct: 42
       - name: "bulgur"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -190,19 +190,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.118
+    load: 5.501
     ratios:
-      oligos: 3.901
+      oligos: 3.898
       fructose: 1.831
-      polyols: 1.605
+      polyols: 0.375
       lactose: 1
     perServing:
-      fructan_g: 0.766
-      gos_g: 0.098
+      fructan_g: 0.765
+      gos_g: 0.097
       excessFructose_g: 0.275
       lactose_g: 1
       sorbitol_g: 0
-      mannitol_g: 0.321
+      mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

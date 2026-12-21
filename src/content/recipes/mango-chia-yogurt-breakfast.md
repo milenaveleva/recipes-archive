@@ -65,15 +65,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1847
-    protein_g: 23.7
-    fat_g: 19.2
+    energyKcal: 453
+    energyKj: 1896
+    protein_g: 23.9
+    fat_g: 20.4
     satFat_g: 5.8
     carbs_g: 51.2
     fiber_g: 10.2
-    sugar_g: 39.7
-    sodium_mg: 70
+    sugar_g: 41.2
+    sodium_mg: 72
     availableCarb_g: 40.9
   glycemic:
     gi: 41
@@ -96,19 +96,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 56.9
-    lim: 12.8
+    nrf: 42.7
+    nr: 55.1
+    lim: 12.5
     penalties:
-      satFat: 6.5
-      freeSugar: 5.6
+      satFat: 6.4
+      freeSugar: 5.4
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 41
+        pct: 43
       - name: "chia seeds"
-        pct: 21
+        pct: 20
       - name: "ripe mango"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -121,7 +121,7 @@ nutrition:
     riboflavin: 49
     selenium: 42
     phosphorus: 38
-    calcium: 28
+    calcium: 26
     magnesium: 26
     folate: 24
     pantothenicAcid: 22
@@ -142,17 +142,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.118
+    load: 35.115
     ratios:
       oligos: 1.233
       fructose: 31.89
       polyols: 0
-      lactose: 5.222
+      lactose: 5.216
     perServing:
       fructan_g: 0.185
       gos_g: 0.185
       excessFructose_g: 4.783
-      lactose_g: 5.222
+      lactose_g: 5.216
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -168,7 +168,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables

@@ -180,16 +180,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1828
+    energyKcal: 443
+    energyKj: 1852
     protein_g: 16.7
-    fat_g: 25.4
+    fat_g: 26.1
     satFat_g: 4.8
-    carbs_g: 43.3
-    fiber_g: 6.6
-    sugar_g: 12.9
-    sodium_mg: 699
-    availableCarb_g: 36.7
+    carbs_g: 43.1
+    fiber_g: 6.5
+    sugar_g: 13
+    sodium_mg: 700
+    availableCarb_g: 36.5
   glycemic:
     gi: 44
     gl: 16
@@ -212,13 +212,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 52.5
-    lim: 12.6
+    nrf: 39.5
+    nr: 51.9
+    lim: 12.4
     penalties:
-      satFat: 5.5
+      satFat: 5.4
       freeSugar: 0.1
-      sodium: 7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -251,7 +251,7 @@ nutrition:
     potassium: 17
     choline: 11
   processing:
-    minimallyProcessedPct: 83.6
+    minimallyProcessedPct: 83.9
     ultraProcessedPct: 0.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -281,10 +281,10 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

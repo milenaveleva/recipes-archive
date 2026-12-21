@@ -119,24 +119,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 752
-    energyKj: 3147
-    protein_g: 21.2
-    fat_g: 38.8
-    satFat_g: 6.8
-    carbs_g: 91.4
-    fiber_g: 20.5
-    sugar_g: 21.5
-    sodium_mg: 370
-    availableCarb_g: 70.7
+    energyKcal: 723
+    energyKj: 3024
+    protein_g: 21.4
+    fat_g: 38.7
+    satFat_g: 6.7
+    carbs_g: 83.8
+    fiber_g: 19.8
+    sugar_g: 20.7
+    sodium_mg: 351
+    availableCarb_g: 63.7
   glycemic:
-    gi: 43
-    gl: 30
+    gi: 42
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: 0
@@ -151,60 +151,60 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.8
-    nr: 53.4
+    nrf: 49.9
+    nr: 56.7
     lim: 6.7
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0
       sodium: 2.1
     coverage: 1
     energySources:
-      - name: "sweet potatoes"
-        pct: 21
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "beluga lentils"
-        pct: 19
+        pct: 20
+      - name: "sweet potatoes"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 121
-    vitC: 109
+    vitC: 107
     manganese: 86
+    vitA: 61
     selenium: 59
     riboflavin: 56
-    vitA: 47
     thiamin: 44
     pantothenicAcid: 41
     vitK: 38
     vitB6: 37
-    vitE: 33
     zinc: 33
-    magnesium: 32
+    vitE: 32
+    magnesium: 30
     phosphorus: 27
     folate: 26
-    iron: 26
-    potassium: 25
-    calcium: 15
+    potassium: 26
+    iron: 25
     niacin: 14
+    calcium: 14
   processing:
-    minimallyProcessedPct: 80.6
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 79.8
+    ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.109
+    load: 7.878
     ratios:
-      oligos: 7.127
+      oligos: 6.896
       fructose: 1.758
       polyols: 0
       lactose: 0.207
     perServing:
-      fructan_g: 0.936
+      fructan_g: 0.89
       gos_g: 0.73
       excessFructose_g: 0.264
       lactose_g: 0.207
@@ -218,10 +218,11 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

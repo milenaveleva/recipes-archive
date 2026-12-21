@@ -133,24 +133,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 483
-    energyKj: 2023
-    protein_g: 16.9
+    energyKcal: 461
+    energyKj: 1929
+    protein_g: 17.2
     fat_g: 15.5
-    satFat_g: 2.3
-    carbs_g: 75.1
-    fiber_g: 11.9
-    sugar_g: 12.9
-    sodium_mg: 814
-    availableCarb_g: 61.5
+    satFat_g: 2.2
+    carbs_g: 69.1
+    fiber_g: 11.4
+    sugar_g: 11.9
+    sodium_mg: 790
+    availableCarb_g: 55.9
   glycemic:
-    gi: 39
-    gl: 24
+    gi: 38
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: 0
@@ -158,51 +158,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 7
     band: high
-    nrf: 50.7
-    nr: 60.6
-    lim: 9.9
+    nrf: 56.1
+    nr: 66.2
+    lim: 10.1
     penalties:
       satFat: 2.4
       freeSugar: 0.2
-      sodium: 7.3
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 35
-      - name: "sweet potato"
-        pct: 27
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
+      - name: "sweet potato"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 83
     copper: 80
-    vitC: 79
     manganese: 71
+    vitA: 50
     pantothenicAcid: 39
-    vitA: 38
     vitB6: 38
     vitK: 30
-    iron: 30
     thiamin: 29
     folate: 29
+    iron: 29
     potassium: 24
     zinc: 22
     phosphorus: 21
-    magnesium: 19
-    vitE: 18
     riboflavin: 18
+    magnesium: 18
+    vitE: 17
     niacin: 13
     choline: 13
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 97.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,19 +210,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.622
+    load: 23.389
     ratios:
-      oligos: 9.645
-      fructose: 0.305
-      polyols: 16.495
+      oligos: 9.47
+      fructose: 1.046
+      polyols: 17.607
       lactose: 0
     perServing:
-      fructan_g: 1.647
-      gos_g: 0.499
-      excessFructose_g: 0.046
+      fructan_g: 1.612
+      gos_g: 0.5
+      excessFructose_g: 0.157
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 3.299
+      mannitol_g: 3.521
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -232,6 +232,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

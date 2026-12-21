@@ -77,7 +77,7 @@ ingredients:
     item: red wine vinegar
     grams: 44.7
     milliliters: 44.3604
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp salt
@@ -128,9 +128,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 492
-    protein_g: 3.4
+    energyKcal: 121
+    energyKj: 505
+    protein_g: 3.5
     fat_g: 5.2
     satFat_g: 0.8
     carbs_g: 17.6
@@ -160,21 +160,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 126.3
-    nr: 144.9
-    lim: 18.6
+    nrf: 123.3
+    nr: 141.4
+    lim: 18.1
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0.2
-      sodium: 15.1
+      sodium: 14.8
     coverage: 1
     energySources:
       - name: "ripe tomatoes"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil, to drizzle"
-        pct: 34
+        pct: 33
       - name: "cucumber"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -200,19 +200,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.252
+    load: 7.217
     ratios:
-      oligos: 5.271
+      oligos: 5.245
       fructose: 2.737
-      polyols: 1.22
+      polyols: 1.203
       lactose: 0.005
     perServing:
-      fructan_g: 1.008
-      gos_g: 0.047
+      fructan_g: 1.002
+      gos_g: 0.046
       excessFructose_g: 0.411
       lactose_g: 0.005
       sorbitol_g: 0.007
-      mannitol_g: 0.237
+      mannitol_g: 0.233
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -223,7 +223,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

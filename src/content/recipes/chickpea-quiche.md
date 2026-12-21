@@ -139,7 +139,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 66
+        pct: 67
       - name: "red onion"
         pct: 14
       - name: "cherry tomatoes"
@@ -172,15 +172,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.473
+    load: 32.42
     ratios:
-      oligos: 30.36
-      fructose: 2.901
+      oligos: 30.307
+      fructose: 2.9
       polyols: 1.2
       lactose: 0.126
     perServing:
-      fructan_g: 5.546
-      gos_g: 0.998
+      fructan_g: 5.535
+      gos_g: 0.997
       excessFructose_g: 0.435
       lactose_g: 0.126
       sorbitol_g: 0.24

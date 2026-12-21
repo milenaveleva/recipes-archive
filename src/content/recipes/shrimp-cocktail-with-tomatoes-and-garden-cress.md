@@ -88,14 +88,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 553
-    protein_g: 22.8
-    fat_g: 2.7
+    energyKcal: 135
+    energyKj: 566
+    protein_g: 22.9
+    fat_g: 3
     satFat_g: 1.3
     carbs_g: 4.6
     fiber_g: 0.6
-    sugar_g: 3.1
+    sugar_g: 3.5
     sodium_mg: 164
     availableCarb_g: 4
   glycemic:
@@ -117,21 +117,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 68.4
-    nr: 79.1
-    lim: 10.7
+    nrf: 66.6
+    nr: 77.1
+    lim: 10.5
     penalties:
-      satFat: 4.9
+      satFat: 4.8
       freeSugar: 0.4
-      sodium: 5.4
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "cocktail shrimp"
-        pct: 57
+        pct: 56
       - name: "Greek yogurt"
-        pct: 34
+        pct: 36
       - name: "cherry tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,17 +154,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.04
+    load: 2.041
     ratios:
-      oligos: 0.784
+      oligos: 0.789
       fructose: 0.685
       polyols: 0
-      lactose: 1.306
+      lactose: 1.304
     perServing:
-      fructan_g: 0.152
+      fructan_g: 0.153
       gos_g: 0.005
       excessFructose_g: 0.103
-      lactose_g: 1.306
+      lactose_g: 1.304
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -176,7 +176,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

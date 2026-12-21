@@ -105,24 +105,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 633
-    energyKj: 2649
-    protein_g: 36.1
-    fat_g: 39.8
+    energyKcal: 630
+    energyKj: 2636
+    protein_g: 36.2
+    fat_g: 41.2
     satFat_g: 8.1
-    carbs_g: 34.9
-    fiber_g: 9.1
-    sugar_g: 8.9
-    sodium_mg: 1329
-    availableCarb_g: 25.9
+    carbs_g: 30.7
+    fiber_g: 8.6
+    sugar_g: 8.6
+    sodium_mg: 1320
+    availableCarb_g: 22.1
   glycemic:
-    gi: 29
-    gl: 8
+    gi: 27
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 1
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 58
+    nrf: 43.4
+    nr: 58.9
     lim: 15.5
     penalties:
       satFat: 6.4
@@ -146,10 +146,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 49
+        pct: 50
       - name: "avocado"
-        pct: 17
-      - name: "sweet potato"
+        pct: 19
+      - name: "olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -157,12 +157,12 @@ nutrition:
     vitB12: 172
     niacin: 100
     vitK: 98
-    vitA: 81
+    vitA: 87
     vitB6: 81
     pantothenicAcid: 74
     selenium: 68
     vitD: 66
-    vitE: 53
+    vitE: 52
     vitC: 51
     copper: 50
     thiamin: 45
@@ -174,7 +174,7 @@ nutrition:
     manganese: 29
     magnesium: 24
     zinc: 17
-    iron: 14
+    iron: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -184,14 +184,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.551
+    load: 4.459
     ratios:
-      oligos: 3.85
+      oligos: 3.758
       fructose: 1.102
       polyols: 0.3
       lactose: 0
     perServing:
-      fructan_g: 0.719
+      fructan_g: 0.7
       gos_g: 0.051
       excessFructose_g: 0.165
       lactose_g: 0
@@ -201,15 +201,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

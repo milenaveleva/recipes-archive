@@ -106,15 +106,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 10
     band: excellent
-    nrf: 158.7
-    nr: 168.6
+    nrf: 158.5
+    nr: 168.4
     lim: 9.9
     penalties:
       satFat: 0.5
@@ -131,7 +131,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 165
+    vitC: 164
     vitK: 137
     manganese: 48
     copper: 35
@@ -153,16 +153,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.322
+    load: 6.32
     ratios:
       oligos: 0.073
-      fructose: 6.223
+      fructose: 6.221
       polyols: 0.062
       lactose: 0
     perServing:
       fructan_g: 0.012
       gos_g: 0.003
-      excessFructose_g: 2.489
+      excessFructose_g: 2.488
       lactose_g: 0
       sorbitol_g: 0.012
       mannitol_g: 0
@@ -175,6 +175,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

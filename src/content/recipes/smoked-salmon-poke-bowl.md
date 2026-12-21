@@ -133,16 +133,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1046
-    energyKj: 4375
+    energyKcal: 1054
+    energyKj: 4409
     protein_g: 63.2
-    fat_g: 54.7
-    satFat_g: 16.6
-    carbs_g: 81.3
+    fat_g: 55.7
+    satFat_g: 16.7
+    carbs_g: 81.2
     fiber_g: 13
     sugar_g: 8
     sodium_mg: 2345
-    availableCarb_g: 68.3
+    availableCarb_g: 68.2
   glycemic:
     gi: 47
     gl: 31
@@ -164,11 +164,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.5
-    nr: 44.2
-    lim: 17.7
+    nrf: 26.3
+    nr: 43.9
+    lim: 17.6
     penalties:
-      satFat: 8
+      satFat: 7.9
       freeSugar: 0
       sodium: 9.7
     coverage: 1
@@ -205,7 +205,7 @@ nutrition:
     vitA: 28
     vitK: 24
   processing:
-    minimallyProcessedPct: 67
+    minimallyProcessedPct: 67.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -237,9 +237,9 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

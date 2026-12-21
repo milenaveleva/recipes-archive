@@ -83,74 +83,73 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1405
-    protein_g: 4
-    fat_g: 14.1
-    satFat_g: 2.1
-    carbs_g: 51.8
-    fiber_g: 7.1
-    sugar_g: 14.2
-    sodium_mg: 396
-    availableCarb_g: 44.6
+    energyKcal: 306
+    energyKj: 1282
+    protein_g: 4.2
+    fat_g: 14
+    satFat_g: 2
+    carbs_g: 44.1
+    fiber_g: 6.5
+    sugar_g: 13.4
+    sodium_mg: 377
+    availableCarb_g: 37.6
   glycemic:
-    gi: 43
-    gl: 19
+    gi: 42
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 8
     band: high
-    nrf: 68.4
-    nr: 76.7
-    lim: 8.4
+    nrf: 77.9
+    nr: 86.6
+    lim: 8.7
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.1
-      sodium: 5.1
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 47
+        pct: 42
       - name: "cooking oil"
-        pct: 36
+        pct: 39
       - name: "carrot"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 99
-    vitC: 55
+    vitA: 113
+    vitC: 54
     vitK: 44
     copper: 37
     pantothenicAcid: 29
     vitB6: 29
     manganese: 29
-    vitE: 21
+    vitE: 20
     potassium: 20
     thiamin: 18
     riboflavin: 13
-    magnesium: 13
     niacin: 12
     folate: 11
-    iron: 10
+    magnesium: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -158,15 +157,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.331
+    load: 10.094
     ratios:
-      oligos: 9.193
-      fructose: 1.676
+      oligos: 8.956
+      fructose: 1.675
       polyols: 0.6
       lactose: 0
     perServing:
-      fructan_g: 1.803
-      gos_g: 0.036
+      fructan_g: 1.756
+      gos_g: 0.035
       excessFructose_g: 0.251
       lactose_g: 0
       sorbitol_g: 0
@@ -180,10 +179,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

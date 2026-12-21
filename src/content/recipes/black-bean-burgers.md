@@ -192,16 +192,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 670
-    energyKj: 2802
+    energyKcal: 677
+    energyKj: 2833
     protein_g: 28
-    fat_g: 32.6
+    fat_g: 33.3
     satFat_g: 3.9
-    carbs_g: 75.9
-    fiber_g: 26.7
-    sugar_g: 9.7
+    carbs_g: 76.3
+    fiber_g: 26.8
+    sugar_g: 9.8
     sodium_mg: 675
-    availableCarb_g: 49.2
+    availableCarb_g: 49.5
   glycemic:
     gi: 35
     gl: 17
@@ -224,13 +224,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.9
-    nr: 60.2
-    lim: 7.3
+    nrf: 52.4
+    nr: 59.6
+    lim: 7.2
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "black beans"
@@ -246,7 +246,7 @@ nutrition:
     vitK: 149
     manganese: 140
     folate: 65
-    magnesium: 60
+    magnesium: 59
     thiamin: 55
     iron: 55
     phosphorus: 49
@@ -262,7 +262,7 @@ nutrition:
     vitA: 17
     vitE: 15
   processing:
-    minimallyProcessedPct: 94.2
+    minimallyProcessedPct: 94.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -270,19 +270,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.151
+    load: 31.918
     ratios:
-      oligos: 30.63
-      fructose: 2.562
-      polyols: 0.481
+      oligos: 30.551
+      fructose: 2.561
+      polyols: 0.173
       lactose: 0
     perServing:
-      fructan_g: 5.577
-      gos_g: 1.325
+      fructan_g: 5.561
+      gos_g: 1.324
       excessFructose_g: 0.384
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 0.092
+      mannitol_g: 0.03
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:

@@ -159,7 +159,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
+    nrf: 39.7
     nr: 43.5
     lim: 3.8
     penalties:
@@ -198,15 +198,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.412
+    load: 6.392
     ratios:
-      oligos: 6.161
+      oligos: 6.141
       fructose: 0.289
       polyols: 0.212
       lactose: 0
     perServing:
-      fructan_g: 1.055
-      gos_g: 0.322
+      fructan_g: 1.051
+      gos_g: 0.321
       excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0.002

@@ -146,24 +146,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1153
-    energyKj: 4823
-    protein_g: 47.7
+    energyKcal: 1152
+    energyKj: 4821
+    protein_g: 47.8
     fat_g: 77.4
     satFat_g: 19.5
-    carbs_g: 75.7
-    fiber_g: 10.2
+    carbs_g: 75.6
+    fiber_g: 10.3
     sugar_g: 6.4
     sodium_mg: 1587
-    availableCarb_g: 65.4
+    availableCarb_g: 65.3
   glycemic:
     gi: 45
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: D
     points: 11
@@ -179,7 +179,7 @@ nutrition:
     score: 3
     band: low
     nrf: 21.6
-    nr: 36
+    nr: 36.1
     lim: 14.4
     penalties:
       satFat: 8.5
@@ -225,19 +225,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.97
+    load: 32.465
     ratios:
-      oligos: 32.383
-      fructose: 0.755
-      polyols: 0.307
+      oligos: 32.034
+      fructose: 0.749
+      polyols: 0
       lactose: 0.112
     perServing:
-      fructan_g: 6.123
-      gos_g: 0.471
-      excessFructose_g: 0.113
+      fructan_g: 6.055
+      gos_g: 0.469
+      excessFructose_g: 0.112
       lactose_g: 0.112
       sorbitol_g: 0
-      mannitol_g: 0.061
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

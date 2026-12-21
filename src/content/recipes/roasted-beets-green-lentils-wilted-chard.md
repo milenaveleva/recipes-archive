@@ -133,16 +133,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 805
-    energyKj: 3368
+    energyKcal: 806
+    energyKj: 3374
     protein_g: 36.5
     fat_g: 26.2
     satFat_g: 3.2
-    carbs_g: 116.1
+    carbs_g: 116.5
     fiber_g: 27.6
     sugar_g: 33
     sodium_mg: 602
-    availableCarb_g: 88.6
+    availableCarb_g: 88.9
   glycemic:
     gi: 43
     gl: 38
@@ -166,12 +166,12 @@ nutrition:
     score: 7
     band: high
     nrf: 64.4
-    nr: 69.8
+    nr: 69.7
     lim: 5.4
     penalties:
       satFat: 2
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "green lentils"
@@ -188,7 +188,7 @@ nutrition:
     copper: 152
     folate: 143
     iron: 80
-    vitC: 75
+    vitC: 76
     magnesium: 68
     thiamin: 61
     vitB6: 59
@@ -212,14 +212,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.081
+    load: 41.041
     ratios:
-      oligos: 37.284
-      fructose: 7.592
+      oligos: 37.244
+      fructose: 7.591
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 6.713
+      fructan_g: 6.705
       gos_g: 1.205
       excessFructose_g: 1.139
       lactose_g: 0
@@ -237,7 +237,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

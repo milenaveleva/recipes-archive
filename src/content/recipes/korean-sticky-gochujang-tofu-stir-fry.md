@@ -176,7 +176,7 @@ nutrition:
     band: low
     nrf: 24.4
     nr: 35.8
-    lim: 11.3
+    lim: 11.4
     penalties:
       satFat: 3.2
       freeSugar: 2.1
@@ -219,14 +219,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.767
+    load: 12.747
     ratios:
-      oligos: 11.4
-      fructose: 2.734
+      oligos: 11.381
+      fructose: 2.733
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.076
+      fructan_g: 2.072
       gos_g: 0.368
       excessFructose_g: 0.41
       lactose_g: 0

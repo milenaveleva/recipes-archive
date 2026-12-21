@@ -122,9 +122,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2450
-    protein_g: 17.1
+    energyKcal: 587
+    energyKj: 2456
+    protein_g: 17.5
     fat_g: 30.8
     satFat_g: 6.1
     carbs_g: 67.6
@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 32.9
+    nrf: 20.7
+    nr: 33
     lim: 12.3
     penalties:
       satFat: 5.2
@@ -166,7 +166,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 48
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "aged pecorino"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,7 +191,7 @@ nutrition:
     vitC: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 89.9
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -199,14 +199,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.159
+    load: 4.119
     ratios:
-      oligos: 3.793
+      oligos: 3.753
       fructose: 0.415
       polyols: 0.317
       lactose: 0
     perServing:
-      fructan_g: 0.723
+      fructan_g: 0.715
       gos_g: 0.11
       excessFructose_g: 0.062
       lactose_g: 0

@@ -181,16 +181,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2318
+    energyKcal: 555
+    energyKj: 2321
     protein_g: 19
     fat_g: 9.5
     satFat_g: 1.5
-    carbs_g: 100.7
+    carbs_g: 100.8
     fiber_g: 12
-    sugar_g: 6.9
-    sodium_mg: 636
-    availableCarb_g: 88
+    sugar_g: 6.8
+    sodium_mg: 633
+    availableCarb_g: 88.1
   glycemic:
     gi: 58
     gl: 51
@@ -213,12 +213,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 48
+    nrf: 42
+    nr: 48.3
     lim: 6.4
     penalties:
       satFat: 1.3
-      freeSugar: 0.1
+      freeSugar: 0
       sodium: 5
     coverage: 1
     energySources:
@@ -237,8 +237,8 @@ nutrition:
     thiamin: 50
     vitB6: 44
     niacin: 43
+    vitC: 41
     vitA: 40
-    vitC: 39
     magnesium: 36
     phosphorus: 33
     zinc: 33
@@ -259,19 +259,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.812
+    load: 15.152
     ratios:
-      oligos: 10.921
-      fructose: 0.808
-      polyols: 6.973
+      oligos: 10.89
+      fructose: 1.105
+      polyols: 7.418
       lactose: 0
     perServing:
-      fructan_g: 1.904
+      fructan_g: 1.898
       gos_g: 0.468
-      excessFructose_g: 0.121
+      excessFructose_g: 0.166
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 1.394
+      mannitol_g: 1.484
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -282,7 +282,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

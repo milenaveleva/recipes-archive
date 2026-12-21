@@ -120,16 +120,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2358
-    protein_g: 27.5
-    fat_g: 25.9
+    energyKcal: 566
+    energyKj: 2368
+    protein_g: 27.6
+    fat_g: 26
     satFat_g: 5.3
-    carbs_g: 66.3
+    carbs_g: 66.7
     fiber_g: 18.6
-    sugar_g: 13.2
-    sodium_mg: 115
-    availableCarb_g: 44.7
+    sugar_g: 12.8
+    sodium_mg: 106
+    availableCarb_g: 45
   glycemic:
     gi: 29
     gl: 13
@@ -137,7 +137,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -5
@@ -152,13 +152,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 100
-    nr: 106.6
-    lim: 6.6
+    nrf: 100.8
+    nr: 107.3
+    lim: 6.5
     penalties:
       satFat: 4.7
       freeSugar: 1
-      sodium: 0.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "black lentils"
@@ -170,7 +170,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 272
+    vitC: 277
     vitK: 218
     manganese: 116
     copper: 98
@@ -198,19 +198,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.33
+    load: 22.88
     ratios:
-      oligos: 8.191
-      fructose: 4.34
-      polyols: 12.629
+      oligos: 8.177
+      fructose: 5.229
+      polyols: 13.296
       lactose: 0.532
     perServing:
-      fructan_g: 0.984
-      gos_g: 0.913
-      excessFructose_g: 0.651
+      fructan_g: 0.981
+      gos_g: 0.914
+      excessFructose_g: 0.784
       lactose_g: 0.532
       sorbitol_g: 1.013
-      mannitol_g: 4.039
+      mannitol_g: 4.306
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -221,7 +221,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

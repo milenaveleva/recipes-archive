@@ -110,16 +110,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1697
+    energyKcal: 407
+    energyKj: 1704
     protein_g: 16.2
-    fat_g: 9.9
+    fat_g: 10
     satFat_g: 1.4
-    carbs_g: 70.7
+    carbs_g: 71
     fiber_g: 11.7
-    sugar_g: 6.6
-    sodium_mg: 338
-    availableCarb_g: 57.5
+    sugar_g: 6.3
+    sodium_mg: 330
+    availableCarb_g: 57.7
   glycemic:
     gi: 48
     gl: 27
@@ -135,20 +135,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 49.6
-    lim: 5.4
+    nrf: 45.3
+    nr: 50.6
+    lim: 5.3
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -156,14 +156,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
       - name: "cauliflower"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 118
     selenium: 115
     thiamin: 72
-    vitC: 53
+    vitC: 58
     copper: 51
     niacin: 38
     folate: 34
@@ -175,7 +175,7 @@ nutrition:
     phosphorus: 28
     riboflavin: 20
     iron: 17
-    potassium: 12
+    potassium: 13
     vitE: 11
     choline: 10
   processing:
@@ -187,19 +187,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.482
+    load: 22.141
     ratios:
-      oligos: 9.195
-      fructose: 0.679
-      polyols: 15.205
+      oligos: 9.165
+      fructose: 1.361
+      polyols: 16.198
       lactose: 0
     perServing:
-      fructan_g: 1.784
-      gos_g: 0.115
-      excessFructose_g: 0.102
+      fructan_g: 1.777
+      gos_g: 0.116
+      excessFructose_g: 0.204
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 3.041
+      mannitol_g: 3.24
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -210,9 +210,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -110,9 +110,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1091
-    energyKj: 4563
-    protein_g: 36.9
+    energyKcal: 1093
+    energyKj: 4573
+    protein_g: 37.5
     fat_g: 70.6
     satFat_g: 24.3
     carbs_g: 88.8
@@ -142,11 +142,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 40
+    nrf: 22.8
+    nr: 40.1
     lim: 17.3
     penalties:
-      satFat: 11.2
+      satFat: 11.1
       freeSugar: 0
       sodium: 6.2
     coverage: 1
@@ -164,7 +164,7 @@ nutrition:
     vitK: 171
     selenium: 117
     copper: 88
-    vitC: 81
+    vitC: 80
     vitE: 48
     magnesium: 46
     niacin: 42
@@ -175,12 +175,12 @@ nutrition:
     phosphorus: 36
     thiamin: 32
     pantothenicAcid: 31
-    iron: 29
+    iron: 30
     potassium: 26
     riboflavin: 24
     vitB6: 24
   processing:
-    minimallyProcessedPct: 66.4
+    minimallyProcessedPct: 66.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -188,14 +188,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.69
+    load: 5.65
     ratios:
-      oligos: 4.652
+      oligos: 4.613
       fructose: 1.569
       polyols: 0.507
       lactose: 0
     perServing:
-      fructan_g: 0.821
+      fructan_g: 0.813
       gos_g: 0.202
       excessFructose_g: 0.235
       lactose_g: 0

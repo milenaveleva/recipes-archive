@@ -128,7 +128,7 @@ ingredients:
     item: white wine vinegar
     grams: 7.4
     milliliters: 7.39338
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp whole-wheat flour
@@ -158,16 +158,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 383
+    energyKcal: 91
+    energyKj: 380
     protein_g: 3.5
     fat_g: 3.4
     satFat_g: 0.4
-    carbs_g: 13.1
-    fiber_g: 2.6
+    carbs_g: 12.9
+    fiber_g: 2.5
     sugar_g: 1.8
-    sodium_mg: 298
-    availableCarb_g: 10.6
+    sodium_mg: 297
+    availableCarb_g: 10.3
   glycemic:
     gi: 56
     gl: 6
@@ -175,7 +175,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 56
   nutriScore:
     grade: C
     points: 8
@@ -183,20 +183,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 47.8
-    nr: 64
-    lim: 16.2
+    nrf: 48.3
+    nr: 64.6
+    lim: 16.3
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 14.1
+      sodium: 14.2
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -222,16 +222,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.064
+    load: 2.057
     ratios:
-      oligos: 1.09
-      fructose: 1.465
+      oligos: 1.08
+      fructose: 1.463
       polyols: 0.054
       lactose: 0
     perServing:
-      fructan_g: 0.203
+      fructan_g: 0.201
       gos_g: 0.063
-      excessFructose_g: 0.22
+      excessFructose_g: 0.219
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0.006
@@ -249,7 +249,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -91,7 +91,7 @@ ingredients:
     item: white wine vinegar
     grams: 5
     milliliters: 4.92892
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp fresh dill
@@ -129,16 +129,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2593
+    energyKcal: 621
+    energyKj: 2599
     protein_g: 20.1
     fat_g: 49
     satFat_g: 11.7
-    carbs_g: 29.6
+    carbs_g: 29.7
     fiber_g: 9.7
     sugar_g: 20.2
     sodium_mg: 1266
-    availableCarb_g: 19.6
+    availableCarb_g: 19.7
   glycemic:
     gi: 28
     gl: 5
@@ -163,7 +163,7 @@ nutrition:
     band: poor
     nrf: 14.4
     nr: 32.7
-    lim: 18.3
+    lim: 18.2
     penalties:
       satFat: 9.4
       freeSugar: 0
@@ -201,7 +201,7 @@ nutrition:
     iron: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 73
+    minimallyProcessedPct: 73.1
     ultraProcessedPct: 3.6
     band: minimally-processed
     method: NOVA (energy-weighted)

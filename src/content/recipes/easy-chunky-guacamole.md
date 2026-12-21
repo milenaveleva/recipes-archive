@@ -96,18 +96,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 508
-    protein_g: 2
-    fat_g: 10.1
-    satFat_g: 2.1
-    carbs_g: 7.9
-    fiber_g: 4.3
-    sugar_g: 1.8
-    sodium_mg: 200
-    availableCarb_g: 3.7
+    energyKcal: 133
+    energyKj: 556
+    protein_g: 1.9
+    fat_g: 11.6
+    satFat_g: 2.2
+    carbs_g: 7.5
+    fiber_g: 4.2
+    sugar_g: 1.9
+    sodium_mg: 201
+    availableCarb_g: 3.4
   glycemic:
-    gi: 22
+    gi: 21
     gl: 1
     giBand: low
     glBand: low
@@ -121,24 +121,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 42.8
-    nr: 58.9
-    lim: 16.1
+    nrf: 39.2
+    nr: 54
+    lim: 14.8
     penalties:
-      satFat: 8.8
+      satFat: 8.1
       freeSugar: 0.1
-      sodium: 7.2
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 89
+        pct: 90
       - name: "tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,12 +147,12 @@ nutrition:
     pantothenicAcid: 22
     copper: 20
     vitK: 18
+    vitC: 17
     folate: 17
-    vitC: 16
     vitB6: 15
     vitE: 12
+    potassium: 11
     niacin: 10
-    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -162,14 +162,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.597
+    load: 2.583
     ratios:
-      oligos: 2.393
-      fructose: 0.403
+      oligos: 2.38
+      fructose: 0.402
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.462
+      fructan_g: 0.459
       gos_g: 0.017
       excessFructose_g: 0.06
       lactose_g: 0

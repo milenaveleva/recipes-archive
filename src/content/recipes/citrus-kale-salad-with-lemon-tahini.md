@@ -143,16 +143,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 643
-    energyKj: 2689
-    protein_g: 18.6
-    fat_g: 48.1
+    energyKcal: 654
+    energyKj: 2737
+    protein_g: 18.5
+    fat_g: 49.5
     satFat_g: 7
-    carbs_g: 45.9
-    fiber_g: 14.4
-    sugar_g: 15.3
+    carbs_g: 45.5
+    fiber_g: 14.3
+    sugar_g: 15.4
     sodium_mg: 138
-    availableCarb_g: 31.6
+    availableCarb_g: 31.3
   glycemic:
     gi: 39
     gl: 12
@@ -175,19 +175,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 49.8
-    lim: 6.5
+    nrf: 42.2
+    nr: 48.6
+    lim: 6.4
     penalties:
-      satFat: 5.4
+      satFat: 5.3
       freeSugar: 0.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 53
+        pct: 52
       - name: "avocado"
-        pct: 17
+        pct: 18
       - name: "sunflower seeds"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,7 +197,7 @@ nutrition:
     vitK: 108
     thiamin: 83
     manganese: 76
-    vitC: 56
+    vitC: 55
     vitE: 54
     phosphorus: 52
     riboflavin: 49
@@ -210,7 +210,7 @@ nutrition:
     vitB6: 28
     potassium: 24
     iron: 18
-    vitA: 13
+    vitA: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -220,16 +220,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.455
+    load: 12.411
     ratios:
-      oligos: 10.132
-      fructose: 4.543
+      oligos: 10.093
+      fructose: 4.533
       polyols: 0.103
       lactose: 0
     perServing:
-      fructan_g: 1.753
+      fructan_g: 1.745
       gos_g: 0.672
-      excessFructose_g: 0.681
+      excessFructose_g: 0.68
       lactose_g: 0
       sorbitol_g: 0.021
       mannitol_g: 0
@@ -243,6 +243,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

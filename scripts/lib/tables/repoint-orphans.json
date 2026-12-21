@@ -1,7 +1,6 @@
 {
   "_doc": "Recipe foods with no merged record (cooked forms, Frida records, fortified or sweetened variants): old fdcId → the merged food a recipe line on it re-points to, with the reason. `override: true` re-points a record the merge folded into a different food.",
   "167749": { "to": 169103, "override": true, "why": "lemon peel → Orange peel, raw (the merge folds the peel into the whole lemon; orange peel is the nearest peel record)" },
-  "172370": { "to": 171411, "override": true, "why": "refined soybean oil → Oil, soybean, salad or cooking (the merge folds it into pequi oil, which has the same core values)" },
   "170390": { "to": 2685572, "override": true, "why": "pak-choi → Cabbage, bok choy, raw (the merge folds it into napa cabbage under the shared name 'Cabbage, chinese')" },
   "86000043": { "to": 169145, "why": "Frida beets → Beets, raw" },
   "86001831": { "to": 92006844, "why": "Frida mixed frozen berries → Berries, mixed, frozen" },
@@ -20,5 +19,6 @@
   "168386": { "to": 82020155, "why": "boiled artichokes → Artichoke, globe, heart, canned, drained (the recipe line is drained artichoke hearts)" },
   "170472": { "to": 82020101, "why": "boiled frozen mixed vegetables → Mixed vegetables, frozen, raw (cooking method on the line)" },
   "86001804": { "to": 172420, "why": "Frida Puy lentils → Lentils, raw" },
-  "86001725": { "to": 168874, "why": "Frida red quinoa → Quinoa, uncooked" }
+  "86001725": { "to": 168874, "why": "Frida red quinoa → Quinoa, uncooked" },
+  "92012119": { "to": 172240, "why": "Norwegian red wine vinegar (filtered out: its 0 kcal and 100 g water leave out the acetic acid) → Vinegar, red wine" }
 }

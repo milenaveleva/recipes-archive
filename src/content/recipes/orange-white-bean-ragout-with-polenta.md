@@ -47,7 +47,7 @@ ingredients:
     quantity: 1
     item: juice of orange
     grams: 90
-    fdcId: 84004739
+    fdcId: 169098
     matchConfidence: high
     cooking: boiled
   - raw: 30 ml nutritional yeast flakes
@@ -163,24 +163,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2540
+    energyKcal: 613
+    energyKj: 2565
     protein_g: 27.8
     fat_g: 15.4
     satFat_g: 2
-    carbs_g: 95.7
+    carbs_g: 97.4
     fiber_g: 13.9
-    sugar_g: 11.2
-    sodium_mg: 657
-    availableCarb_g: 81.3
+    sugar_g: 11.9
+    sodium_mg: 656
+    availableCarb_g: 83
   glycemic:
     gi: 52
-    gl: 42
+    gl: 43
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 28
   nutriScore:
     grade: A
     points: 0
@@ -188,24 +188,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 48.8
-    lim: 7.4
+    nrf: 40.5
+    nr: 48.1
+    lim: 7.6
     penalties:
       satFat: 1.6
-      freeSugar: 1.1
+      freeSugar: 1.3
       sodium: 4.7
     coverage: 1
     energySources:
       - name: "cornmeal"
-        pct: 37
+        pct: 36
       - name: "white beans"
         pct: 20
       - name: "plain tofu"
@@ -222,36 +222,36 @@ nutrition:
     iron: 39
     magnesium: 38
     vitB6: 37
-    vitC: 36
+    vitC: 33
     zinc: 33
     pantothenicAcid: 32
     phosphorus: 32
     calcium: 31
-    potassium: 23
+    potassium: 24
     riboflavin: 21
     niacin: 16
     choline: 15
     vitE: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 84.7
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 84.8
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.688
+    load: 30.819
     ratios:
-      oligos: 28.092
-      fructose: 3.172
+      oligos: 28.073
+      fructose: 3.471
       polyols: 2.02
       lactose: 0
     perServing:
-      fructan_g: 5.295
+      fructan_g: 5.291
       gos_g: 0.691
-      excessFructose_g: 0.476
+      excessFructose_g: 0.521
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.4

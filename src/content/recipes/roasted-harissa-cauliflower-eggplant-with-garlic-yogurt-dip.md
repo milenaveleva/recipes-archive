@@ -169,16 +169,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
-    protein_g: 25
-    fat_g: 14.5
-    satFat_g: 2
-    carbs_g: 68.3
-    fiber_g: 19.8
-    sugar_g: 16.8
-    sodium_mg: 388
-    availableCarb_g: 45
+    energyKcal: 472
+    energyKj: 1973
+    protein_g: 25.2
+    fat_g: 14.6
+    satFat_g: 2.1
+    carbs_g: 69
+    fiber_g: 19.9
+    sugar_g: 16.2
+    sodium_mg: 372
+    availableCarb_g: 45.3
   glycemic:
     gi: 33
     gl: 15
@@ -201,13 +201,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.8
-    nr: 86.9
-    lim: 6.1
+    nrf: 82.7
+    nr: 88.7
+    lim: 6
     penalties:
       satFat: 2.2
       freeSugar: 0.4
-      sodium: 3.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "black lentils"
@@ -219,15 +219,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 158
     vitK: 152
-    vitC: 148
     manganese: 103
     copper: 89
     folate: 74
     vitB6: 60
     pantothenicAcid: 57
     thiamin: 46
-    potassium: 38
+    potassium: 39
     phosphorus: 34
     iron: 33
     choline: 31
@@ -239,7 +239,7 @@ nutrition:
     calcium: 13
     selenium: 12
   processing:
-    minimallyProcessedPct: 87.1
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -247,19 +247,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.195
+    load: 33.194
     ratios:
-      oligos: 22.838
-      fructose: 1.227
-      polyols: 17.267
+      oligos: 22.618
+      fructose: 2.706
+      polyols: 18.225
       lactose: 0.221
     perServing:
-      fructan_g: 4.06
-      gos_g: 0.852
-      excessFructose_g: 0.184
+      fructan_g: 4.015
+      gos_g: 0.853
+      excessFructose_g: 0.406
       lactose_g: 0.221
       sorbitol_g: 0.248
-      mannitol_g: 6.659
+      mannitol_g: 7.043
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -270,7 +270,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
