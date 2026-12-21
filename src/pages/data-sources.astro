@@ -2,10 +2,26 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import tables from '../../scripts/food-tables.json';
+import contested from '../data/contested-foods.json';
 
 /** The citation a table asks for, when its licence names one ("… — cite: …"). */
 const citeOf = (licence: string) => licence.split(/ — cite: /)[1] ?? null;
 const termsOf = (licence: string) => licence.split(/ — cite: /)[0];
+
+/** Display label and unit of the core nutrients a contested food can be flagged on. */
+const NUTRIENT: Record<string, [string, string]> = {
+  energyKcal: ['energy', 'kcal'],
+  protein_g: ['protein', 'g'],
+  fat_g: ['fat', 'g'],
+  carbs_g: ['carbohydrate', 'g'],
+  fiber_g: ['fibre', 'g'],
+  sugar_g: ['sugars', 'g'],
+  sodium_mg: ['sodium', 'mg'],
+};
+const spreadOf = (n: { field: string; value: number; lo: number; hi: number }) => {
+  const [label, unit] = NUTRIENT[n.field] ?? [n.field, ''];
+  return `${label} ${n.value} ${unit} (tables ${n.lo}–${n.hi})`;
+};
 ---
 
 <BaseLayout title="Data sources">
@@ -29,5 +45,30 @@ const termsOf = (licence: string) => licence.split(/ — cite: /)[0];
         ))
       }
     </ul>
+  </section>
+  <section class="mx-auto max-w-6xl px-5 sm:px-8 pb-12">
+    <h2 class="font-display text-xl text-ink">Foods the tables disagree on</h2>
+    <p class="mt-2 max-w-3xl font-ui text-xs text-ink-soft">
+      When several tables publish the same food with different values, each nutrient takes the quality-weighted median of the tables' values, on a common water content and with outliers set aside. For these {contested.length} foods the tables still differ widely (coefficient of variation above 30 %, per 100 g) on the nutrients shown, so their estimates are less certain.
+    </p>
+    <details class="mt-3 font-ui text-xs text-ink-soft">
+      <summary class="cursor-pointer text-ink underline">Show the {contested.length} foods</summary>
+      <table class="mt-3 w-full text-left">
+        <thead>
+          <tr class="text-ink"><th class="py-1 pr-4 font-semibold">Food</th><th class="py-1 pr-4 font-semibold">Tables</th><th class="py-1 font-semibold">Value used (range across tables, per 100 g)</th></tr>
+        </thead>
+        <tbody>
+          {
+            contested.map((f) => (
+              <tr class="border-t border-ink/10 align-top">
+                <td class="py-1 pr-4">{f.name}</td>
+                <td class="py-1 pr-4">{f.tables}</td>
+                <td class="py-1">{f.nutrients.map(spreadOf).join('; ')}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </details>
   </section>
 </BaseLayout>

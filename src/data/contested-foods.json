@@ -1,0 +1,1815 @@
+[
+ {
+  "fdcId": 84000089,
+  "name": "Apple, dried",
+  "tables": 8,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.8,
+    "value": 53.9,
+    "lo": 5.7,
+    "hi": 88
+   }
+  ]
+ },
+ {
+  "fdcId": 171705,
+  "name": "Avocados, raw, all commercial varieties",
+  "tables": 11,
+  "nutrients": [
+   {
+    "field": "carbs_g",
+    "cv": 0.34,
+    "value": 6.7,
+    "lo": 3.3,
+    "hi": 11.5
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.32,
+    "value": 4.6,
+    "lo": 2.4,
+    "hi": 8.2
+   }
+  ]
+ },
+ {
+  "fdcId": 84000379,
+  "name": "Barley, pearl, uncooked",
+  "tables": 5,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.39,
+    "value": 7.6,
+    "lo": 4.6,
+    "hi": 13.4
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.57,
+    "value": 1,
+    "lo": 0,
+    "hi": 1.7
+   }
+  ]
+ },
+ {
+  "fdcId": 173734,
+  "name": "Beans, black, mature seeds, raw",
+  "tables": 5,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.33,
+    "value": 2.9,
+    "lo": 2.1,
+    "hi": 4.7
+   }
+  ]
+ },
+ {
+  "fdcId": 83130070,
+  "name": "Beans, butter, dried, raw",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.34,
+    "value": 1.7,
+    "lo": 1.7,
+    "hi": 3.4
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.6,
+    "value": 10,
+    "lo": 10,
+    "hi": 40
+   }
+  ]
+ },
+ {
+  "fdcId": 175193,
+  "name": "Beans, kidney, all types, mature seeds, raw",
+  "tables": 6,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.35,
+    "value": 1.7,
+    "lo": 0.8,
+    "hi": 2.5
+   }
+  ]
+ },
+ {
+  "fdcId": 175202,
+  "name": "Beans, white, mature seeds, raw",
+  "tables": 6,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.62,
+    "value": 0.9,
+    "lo": 0.1,
+    "hi": 2.1
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.31,
+    "value": 3.1,
+    "lo": 2,
+    "hi": 4.6
+   }
+  ]
+ },
+ {
+  "fdcId": 81010086,
+  "name": "Bonito, skipjack tuna (katsuo), spring-caught, raw",
+  "tables": 1,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.83,
+    "value": 3.1,
+    "lo": 0.5,
+    "hi": 5.7
+   }
+  ]
+ },
+ {
+  "fdcId": 87003708,
+  "name": "Bread, pita, white",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.33,
+    "value": 3.8,
+    "lo": 1.9,
+    "hi": 3.8
+   }
+  ]
+ },
+ {
+  "fdcId": 87003711,
+  "name": "Bread, pumpernickel",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.73,
+    "value": 1.5,
+    "lo": 0.5,
+    "hi": 4
+   }
+  ]
+ },
+ {
+  "fdcId": 87004065,
+  "name": "Bread, rye",
+  "tables": 5,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.32,
+    "value": 3.4,
+    "lo": 1.8,
+    "hi": 3.9
+   }
+  ]
+ },
+ {
+  "fdcId": 81001079,
+  "name": "Breadcrumbs (panko), dried",
+  "tables": 1,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.49,
+    "value": 2.3,
+    "lo": 2.3,
+    "hi": 6.7
+   }
+  ]
+ },
+ {
+  "fdcId": 171714,
+  "name": "Breadfruit, raw",
+  "tables": 6,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.61,
+    "value": 4.9,
+    "lo": 1,
+    "hi": 8.5
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.44,
+    "value": 3.2,
+    "lo": 1.2,
+    "hi": 3.2
+   }
+  ]
+ },
+ {
+  "fdcId": 96002000,
+  "name": "Breadsticks",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.32,
+    "value": 2.2,
+    "lo": 2.2,
+    "hi": 4.3
+   }
+  ]
+ },
+ {
+  "fdcId": 94398708,
+  "name": "Buckwheat groats",
+  "tables": 5,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.3,
+    "value": 3.7,
+    "lo": 2.3,
+    "hi": 5.5
+   }
+  ]
+ },
+ {
+  "fdcId": 86000067,
+  "name": "Buckwheat, whole, raw",
+  "tables": 9,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.38,
+    "value": 5.5,
+    "lo": 3.5,
+    "hi": 10
+   }
+  ]
+ },
+ {
+  "fdcId": 87006184,
+  "name": "Cassava (manioc), flour",
+  "tables": 4,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.39,
+    "value": 0.9,
+    "lo": 0.6,
+    "hi": 1.6
+   },
+   {
+    "field": "sugar_g",
+    "cv": 1,
+    "value": 0,
+    "lo": 0,
+    "hi": 3.7
+   }
+  ]
+ },
+ {
+  "fdcId": 168556,
+  "name": "Catsup",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.45,
+    "value": 1,
+    "lo": 1,
+    "hi": 2.6
+   },
+   {
+    "field": "fat_g",
+    "cv": 0.93,
+    "value": 1.3,
+    "lo": 0.1,
+    "hi": 2.5
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.85,
+    "value": 1.9,
+    "lo": 0.3,
+    "hi": 3.5
+   }
+  ]
+ },
+ {
+  "fdcId": 173418,
+  "name": "Cheese, cream",
+  "tables": 5,
+  "nutrients": [
+   {
+    "field": "carbs_g",
+    "cv": 0.65,
+    "value": 5.2,
+    "lo": 0.2,
+    "hi": 8.3
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.66,
+    "value": 3.6,
+    "lo": 0.2,
+    "hi": 7.3
+   }
+  ]
+ },
+ {
+  "fdcId": 88242779,
+  "name": "Chestnut: raw",
+  "tables": 9,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.42,
+    "value": 1.4,
+    "lo": 0.6,
+    "hi": 2.7
+   }
+  ]
+ },
+ {
+  "fdcId": 169994,
+  "name": "Chives, raw",
+  "tables": 11,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.31,
+    "value": 2.7,
+    "lo": 1.4,
+    "hi": 3.9
+   }
+  ]
+ },
+ {
+  "fdcId": 84002980,
+  "name": "Cocoa powder",
+  "tables": 4,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.41,
+    "value": 58,
+    "lo": 26,
+    "hi": 81
+   }
+  ]
+ },
+ {
+  "fdcId": 169593,
+  "name": "Cocoa, dry powder, unsweetened",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "carbs_g",
+    "cv": 0.35,
+    "value": 41.9,
+    "lo": 23.2,
+    "hi": 57.9
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.42,
+    "value": 24,
+    "lo": 12.1,
+    "hi": 37
+   }
+  ]
+ },
+ {
+  "fdcId": 92001339,
+  "name": "Cocoa, prepared from instant powder and whole milk",
+  "tables": 1,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.41,
+    "value": 2.3,
+    "lo": 1.4,
+    "hi": 3.3
+   }
+  ]
+ },
+ {
+  "fdcId": 92006194,
+  "name": "Coriander seeds",
+  "tables": 7,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.99,
+    "value": 2.4,
+    "lo": 0,
+    "hi": 8.8
+   }
+  ]
+ },
+ {
+  "fdcId": 88288335,
+  "name": "Corn",
+  "tables": 1,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.51,
+    "value": 2.4,
+    "lo": 0.8,
+    "hi": 3.5
+   }
+  ]
+ },
+ {
+  "fdcId": 84003239,
+  "name": "Couscous, uncooked",
+  "tables": 8,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.63,
+    "value": 1.1,
+    "lo": 0.2,
+    "hi": 2.1
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.54,
+    "value": 2.2,
+    "lo": 0.4,
+    "hi": 3.4
+   }
+  ]
+ },
+ {
+  "fdcId": 9000120,
+  "name": "Cranberries, dried, unsweetened",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 1,
+    "value": 1.5,
+    "lo": 0,
+    "hi": 2.9
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.6,
+    "value": 5.8,
+    "lo": 5.8,
+    "hi": 23.1
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.45,
+    "value": 50.2,
+    "lo": 27.4,
+    "hi": 73
+   }
+  ]
+ },
+ {
+  "fdcId": 88976827,
+  "name": "Cream",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "carbs_g",
+    "cv": 1,
+    "value": 0,
+    "lo": 0,
+    "hi": 4.1
+   }
+  ]
+ },
+ {
+  "fdcId": 86000011,
+  "name": "Currants, black, raw",
+  "tables": 6,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.31,
+    "value": 5.4,
+    "lo": 3.8,
+    "hi": 9
+   }
+  ]
+ },
+ {
+  "fdcId": 88924199,
+  "name": "Day-lily",
+  "tables": 1,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.35,
+    "value": 1.4,
+    "lo": 0.9,
+    "hi": 1.9
+   }
+  ]
+ },
+ {
+  "fdcId": 169385,
+  "name": "Fennel, bulb, raw",
+  "tables": 11,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.56,
+    "value": 27,
+    "lo": 4.4,
+    "hi": 49
+   }
+  ]
+ },
+ {
+  "fdcId": 174665,
+  "name": "Figs, dried, uncooked",
+  "tables": 14,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.67,
+    "value": 78.3,
+    "lo": 10,
+    "hi": 127.8
+   }
+  ]
+ },
+ {
+  "fdcId": 89000183,
+  "name": "Flour, rice flour, whole grain",
+  "tables": 7,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.56,
+    "value": 1.5,
+    "lo": 0.8,
+    "hi": 3.3
+   }
+  ]
+ },
+ {
+  "fdcId": 84004004,
+  "name": "Flour, spelt",
+  "tables": 5,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.53,
+    "value": 0.9,
+    "lo": 0.3,
+    "hi": 1.9
+   }
+  ]
+ },
+ {
+  "fdcId": 94644101,
+  "name": "Fresh egg pasta raw",
+  "tables": 6,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 1.09,
+    "value": 19,
+    "lo": 17,
+    "hi": 156
+   }
+  ]
+ },
+ {
+  "fdcId": 169230,
+  "name": "Garlic, raw",
+  "tables": 15,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.36,
+    "value": 4.3,
+    "lo": 1.8,
+    "hi": 6.3
+   }
+  ]
+ },
+ {
+  "fdcId": 88202068,
+  "name": "Goji berries, dried",
+  "tables": 6,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.58,
+    "value": 2.4,
+    "lo": 0.4,
+    "hi": 4.1
+   }
+  ]
+ },
+ {
+  "fdcId": 87004500,
+  "name": "Grains, wheat flour, whole wheat",
+  "tables": 9,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.51,
+    "value": 1.3,
+    "lo": 0.2,
+    "hi": 2.3
+   }
+  ]
+ },
+ {
+  "fdcId": 88373122,
+  "name": "Green bean",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.34,
+    "value": 16.3,
+    "lo": 15.8,
+    "hi": 35
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.9,
+    "value": 1.3,
+    "lo": 1,
+    "hi": 22.6
+   }
+  ]
+ },
+ {
+  "fdcId": 82011105,
+  "name": "Hollandaise sauce, prepacked",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.34,
+    "value": 1.3,
+    "lo": 1.3,
+    "hi": 2.7
+   },
+   {
+    "field": "carbs_g",
+    "cv": 0.35,
+    "value": 8.5,
+    "lo": 4.1,
+    "hi": 8.5
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.76,
+    "value": 0.8,
+    "lo": 0.8,
+    "hi": 5.6
+   }
+  ]
+ },
+ {
+  "fdcId": 81006270,
+  "name": "Horseradish, root, raw",
+  "tables": 8,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.35,
+    "value": 6.2,
+    "lo": 3.8,
+    "hi": 9.1
+   }
+  ]
+ },
+ {
+  "fdcId": 88707995,
+  "name": "Jew's ear: dry",
+  "tables": 1,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.4,
+    "value": 20,
+    "lo": 12,
+    "hi": 28
+   }
+  ]
+ },
+ {
+  "fdcId": 168421,
+  "name": "Kale, raw",
+  "tables": 10,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.59,
+    "value": 1.1,
+    "lo": 0.3,
+    "hi": 2.5
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.71,
+    "value": 41.2,
+    "lo": 3.3,
+    "hi": 92.1
+   }
+  ]
+ },
+ {
+  "fdcId": 88959628,
+  "name": "Konjac flour",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.87,
+    "value": 0.2,
+    "lo": 0.2,
+    "hi": 3
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.83,
+    "value": 7.4,
+    "lo": 7.4,
+    "hi": 79.9
+   }
+  ]
+ },
+ {
+  "fdcId": 88293718,
+  "name": "Laver, nori",
+  "tables": 1,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.3,
+    "value": 742.5,
+    "lo": 517,
+    "hi": 968
+   }
+  ]
+ },
+ {
+  "fdcId": 87006183,
+  "name": "Lentils, flour",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.64,
+    "value": 3.6,
+    "lo": 1.3,
+    "hi": 5.9
+   }
+  ]
+ },
+ {
+  "fdcId": 88574483,
+  "name": "Lotus nut",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.97,
+    "value": 74.4,
+    "lo": 1,
+    "hi": 74.4
+   }
+  ]
+ },
+ {
+  "fdcId": 84005250,
+  "name": "Lupin, whole, uncooked",
+  "tables": 5,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.3,
+    "value": 32.3,
+    "lo": 18.9,
+    "hi": 41.5
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.87,
+    "value": 15,
+    "lo": 3.3,
+    "hi": 50
+   }
+  ]
+ },
+ {
+  "fdcId": 94343717,
+  "name": "Mango dried",
+  "tables": 5,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.73,
+    "value": 0.9,
+    "lo": 0,
+    "hi": 2.3
+   }
+  ]
+ },
+ {
+  "fdcId": 9000103,
+  "name": "Milk, oat, unsweetened, unfortified",
+  "tables": 9,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.3,
+    "value": 35.6,
+    "lo": 13.6,
+    "hi": 52.1
+   }
+  ]
+ },
+ {
+  "fdcId": 94753794,
+  "name": "Mixed fruit dried",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.51,
+    "value": 32.1,
+    "lo": 9.4,
+    "hi": 44.3
+   }
+  ]
+ },
+ {
+  "fdcId": 91003140,
+  "name": "Mixed nuts",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "carbs_g",
+    "cv": 0.31,
+    "value": 15.6,
+    "lo": 10.8,
+    "hi": 20.5
+   }
+  ]
+ },
+ {
+  "fdcId": 94574587,
+  "name": "Mixed vegetables (carrots, cauliflower and broccoli florets) deep-frozen",
+  "tables": 5,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.34,
+    "value": 5.3,
+    "lo": 2.6,
+    "hi": 5.3
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.34,
+    "value": 30.7,
+    "lo": 20.2,
+    "hi": 47
+   }
+  ]
+ },
+ {
+  "fdcId": 88813271,
+  "name": "Mushroom sauce",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.34,
+    "value": 4.2,
+    "lo": 2.7,
+    "hi": 5.6
+   }
+  ]
+ },
+ {
+  "fdcId": 92008124,
+  "name": "Mustard sauce",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.45,
+    "value": 1.1,
+    "lo": 0.6,
+    "hi": 1.7
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.84,
+    "value": 12.7,
+    "lo": 1.1,
+    "hi": 12.7
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.68,
+    "value": 1298.6,
+    "lo": 247.6,
+    "hi": 1298.6
+   }
+  ]
+ },
+ {
+  "fdcId": 172443,
+  "name": "Natto",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.44,
+    "value": 10.6,
+    "lo": 5.4,
+    "hi": 17.2
+   }
+  ]
+ },
+ {
+  "fdcId": 84006043,
+  "name": "Noodle, soba, dry",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.75,
+    "value": 563,
+    "lo": 1,
+    "hi": 850
+   }
+  ]
+ },
+ {
+  "fdcId": 83110719,
+  "name": "Noodles, egg, dried, raw",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.35,
+    "value": 2,
+    "lo": 2,
+    "hi": 4.2
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.49,
+    "value": 2.9,
+    "lo": 1,
+    "hi": 2.9
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.77,
+    "value": 370,
+    "lo": 21,
+    "hi": 500
+   }
+  ]
+ },
+ {
+  "fdcId": 170576,
+  "name": "Nuts, chestnuts, european, dried, unpeeled",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.36,
+    "value": 4.2,
+    "lo": 2.4,
+    "hi": 6.4
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.83,
+    "value": 20.6,
+    "lo": 3,
+    "hi": 37
+   }
+  ]
+ },
+ {
+  "fdcId": 169094,
+  "name": "Olives, ripe, canned (small-extra large)",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.33,
+    "value": 1.4,
+    "lo": 1.4,
+    "hi": 2.8
+   }
+  ]
+ },
+ {
+  "fdcId": 94422100,
+  "name": "Papaya dried",
+  "tables": 4,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.35,
+    "value": 7.8,
+    "lo": 5,
+    "hi": 10.6
+   }
+  ]
+ },
+ {
+  "fdcId": 88023229,
+  "name": "Passion fruit",
+  "tables": 9,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.69,
+    "value": 1.9,
+    "lo": 0.3,
+    "hi": 3.2
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.56,
+    "value": 6.8,
+    "lo": 1.8,
+    "hi": 14.3
+   }
+  ]
+ },
+ {
+  "fdcId": 84006543,
+  "name": "Pea, split, dried",
+  "tables": 5,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.62,
+    "value": 11,
+    "lo": 6.6,
+    "hi": 40
+   }
+  ]
+ },
+ {
+  "fdcId": 81001167,
+  "name": "Quinoa, whole grain, raw",
+  "tables": 10,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.5,
+    "value": 3.1,
+    "lo": 0,
+    "hi": 6
+   }
+  ]
+ },
+ {
+  "fdcId": 88969732,
+  "name": "Red bean",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.44,
+    "value": 0.6,
+    "lo": 0.6,
+    "hi": 1.5
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.81,
+    "value": 2.1,
+    "lo": 0.4,
+    "hi": 3.7
+   }
+  ]
+ },
+ {
+  "fdcId": 88906818,
+  "name": "Red lentils",
+  "tables": 8,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.35,
+    "value": 2.1,
+    "lo": 1.2,
+    "hi": 3.6
+   }
+  ]
+ },
+ {
+  "fdcId": 88013291,
+  "name": "Rice noodle",
+  "tables": 1,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.49,
+    "value": 1.2,
+    "lo": 0.6,
+    "hi": 1.7
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.8,
+    "value": 109.4,
+    "lo": 21.8,
+    "hi": 197
+   }
+  ]
+ },
+ {
+  "fdcId": 81001182,
+  "name": "Rice, black (kuromai), raw",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.42,
+    "value": 1.3,
+    "lo": 1.3,
+    "hi": 3.2
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.34,
+    "value": 2.2,
+    "lo": 1.1,
+    "hi": 2.2
+   }
+  ]
+ },
+ {
+  "fdcId": 94234924,
+  "name": "Rose hip raw",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.33,
+    "value": 12.7,
+    "lo": 6.7,
+    "hi": 16.2
+   }
+  ]
+ },
+ {
+  "fdcId": 173473,
+  "name": "Rosemary, fresh",
+  "tables": 8,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.91,
+    "value": 5.2,
+    "lo": 0.4,
+    "hi": 15.9
+   }
+  ]
+ },
+ {
+  "fdcId": 94385687,
+  "name": "Rye-wheat bread (> 50 % and < 90 % rye)",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.34,
+    "value": 1.6,
+    "lo": 0.9,
+    "hi": 2.3
+   }
+  ]
+ },
+ {
+  "fdcId": 96122400,
+  "name": "Salmon, raw",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.52,
+    "value": 109.5,
+    "lo": 34.4,
+    "hi": 109.5
+   }
+  ]
+ },
+ {
+  "fdcId": 84008026,
+  "name": "Sauce, oyster, commercial",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.39,
+    "value": 4.6,
+    "lo": 2.9,
+    "hi": 7.7
+   }
+  ]
+ },
+ {
+  "fdcId": 84008083,
+  "name": "Sauce, tomato, commercial",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.41,
+    "value": 1,
+    "lo": 1,
+    "hi": 2.5
+   },
+   {
+    "field": "fat_g",
+    "cv": 1,
+    "value": 0,
+    "lo": 0,
+    "hi": 2.9
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.43,
+    "value": 1,
+    "lo": 1,
+    "hi": 2.6
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.54,
+    "value": 18.7,
+    "lo": 5.6,
+    "hi": 18.7
+   }
+  ]
+ },
+ {
+  "fdcId": 82025598,
+  "name": "Seitan, prepacked",
+  "tables": 4,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.46,
+    "value": 2.9,
+    "lo": 1.9,
+    "hi": 6.5
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.38,
+    "value": 1,
+    "lo": 0.8,
+    "hi": 2.1
+   }
+  ]
+ },
+ {
+  "fdcId": 88193626,
+  "name": "Sorghum",
+  "tables": 6,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.36,
+    "value": 6.7,
+    "lo": 3,
+    "hi": 9.7
+   }
+  ]
+ },
+ {
+  "fdcId": 88036779,
+  "name": "Soy milk powder",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 1,
+    "value": 41.7,
+    "lo": 0,
+    "hi": 83.5
+   }
+  ]
+ },
+ {
+  "fdcId": 94594651,
+  "name": "Soya sauce",
+  "tables": 11,
+  "nutrients": [
+   {
+    "field": "carbs_g",
+    "cv": 0.37,
+    "value": 7.7,
+    "lo": 3.2,
+    "hi": 13.4
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.77,
+    "value": 3,
+    "lo": 0,
+    "hi": 9.1
+   }
+  ]
+ },
+ {
+  "fdcId": 171320,
+  "name": "Spices, cinnamon, ground",
+  "tables": 6,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.47,
+    "value": 2.2,
+    "lo": 1.2,
+    "hi": 3.5
+   }
+  ]
+ },
+ {
+  "fdcId": 170923,
+  "name": "Spices, cumin seed",
+  "tables": 6,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.49,
+    "value": 10.5,
+    "lo": 10.5,
+    "hi": 30.4
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.76,
+    "value": 1.4,
+    "lo": 0,
+    "hi": 2.3
+   }
+  ]
+ },
+ {
+  "fdcId": 170930,
+  "name": "Spices, parsley, dried",
+  "tables": 6,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.38,
+    "value": 7.3,
+    "lo": 4.9,
+    "hi": 12.4
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.35,
+    "value": 422,
+    "lo": 180,
+    "hi": 452
+   }
+  ]
+ },
+ {
+  "fdcId": 171333,
+  "name": "Spices, rosemary, dried",
+  "tables": 7,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.36,
+    "value": 35.2,
+    "lo": 19.6,
+    "hi": 46.4
+   }
+  ]
+ },
+ {
+  "fdcId": 170935,
+  "name": "Spices, sage, ground",
+  "tables": 4,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.83,
+    "value": 65.5,
+    "lo": 11,
+    "hi": 120
+   }
+  ]
+ },
+ {
+  "fdcId": 170937,
+  "name": "Spices, tarragon, dried",
+  "tables": 5,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 1,
+    "value": 0,
+    "lo": 0,
+    "hi": 42.8
+   }
+  ]
+ },
+ {
+  "fdcId": 89033553,
+  "name": "Sweet and sour sauce",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.48,
+    "value": 38,
+    "lo": 15.9,
+    "hi": 45.2
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.37,
+    "value": 888.6,
+    "lo": 406,
+    "hi": 888.6
+   }
+  ]
+ },
+ {
+  "fdcId": 89000363,
+  "name": "Sweet corn kernels",
+  "tables": 4,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.38,
+    "value": 5.5,
+    "lo": 2.4,
+    "hi": 7.9
+   }
+  ]
+ },
+ {
+  "fdcId": 168482,
+  "name": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+  "tables": 12,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.52,
+    "value": 47.1,
+    "lo": 8.1,
+    "hi": 80.5
+   }
+  ]
+ },
+ {
+  "fdcId": 91006869,
+  "name": "Teff flour",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.59,
+    "value": 1.5,
+    "lo": 0.6,
+    "hi": 2.3
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.37,
+    "value": 2.8,
+    "lo": 1.3,
+    "hi": 2.8
+   }
+  ]
+ },
+ {
+  "fdcId": 81004063,
+  "name": "Tempeh",
+  "tables": 7,
+  "nutrients": [
+   {
+    "field": "carbs_g",
+    "cv": 0.33,
+    "value": 9.8,
+    "lo": 6.1,
+    "hi": 15.7
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.49,
+    "value": 6.9,
+    "lo": 1.3,
+    "hi": 9.8
+   }
+  ]
+ },
+ {
+  "fdcId": 88940616,
+  "name": "Teriyaki sauce",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.32,
+    "value": 1.7,
+    "lo": 1.7,
+    "hi": 3.2
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.42,
+    "value": 1754.4,
+    "lo": 1020.9,
+    "hi": 2488
+   }
+  ]
+ },
+ {
+  "fdcId": 94181361,
+  "name": "Tofu",
+  "tables": 6,
+  "nutrients": [
+   {
+    "field": "carbs_g",
+    "cv": 0.37,
+    "value": 1.5,
+    "lo": 1,
+    "hi": 2.5
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.64,
+    "value": 1.1,
+    "lo": 0.4,
+    "hi": 2.5
+   }
+  ]
+ },
+ {
+  "fdcId": 94708881,
+  "name": "Tomato dried",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.66,
+    "value": 51,
+    "lo": 51,
+    "hi": 247
+   }
+  ]
+ },
+ {
+  "fdcId": 83130531,
+  "name": "Tomato puree",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.31,
+    "value": 3.4,
+    "lo": 3.4,
+    "hi": 6.4
+   },
+   {
+    "field": "fiber_g",
+    "cv": 0.43,
+    "value": 3.6,
+    "lo": 1.4,
+    "hi": 3.6
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.77,
+    "value": 37.7,
+    "lo": 37.7,
+    "hi": 285.8
+   }
+  ]
+ },
+ {
+  "fdcId": 81001038,
+  "name": "Udon noodles, fresh, raw",
+  "tables": 1,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.77,
+    "value": 2.3,
+    "lo": 0.3,
+    "hi": 2.3
+   }
+  ]
+ },
+ {
+  "fdcId": 88811518,
+  "name": "Vegetable soy bean",
+  "tables": 1,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.64,
+    "value": 1.1,
+    "lo": 0.4,
+    "hi": 1.8
+   }
+  ]
+ },
+ {
+  "fdcId": 169085,
+  "name": "Vegetables, mixed (corn, lima beans, peas, green beans, carrots) canned, no salt added",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.79,
+    "value": 218.5,
+    "lo": 26,
+    "hi": 218.5
+   }
+  ]
+ },
+ {
+  "fdcId": 81009040,
+  "name": "Wakame, dried",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 0.58,
+    "value": 0.7,
+    "lo": 0.7,
+    "hi": 2.6
+   }
+  ]
+ },
+ {
+  "fdcId": 88254090,
+  "name": "Water singharnut",
+  "tables": 1,
+  "nutrients": [
+   {
+    "field": "sodium_mg",
+    "cv": 0.43,
+    "value": 21.4,
+    "lo": 12.2,
+    "hi": 30.7
+   }
+  ]
+ },
+ {
+  "fdcId": 84009536,
+  "name": "Wheat germ",
+  "tables": 10,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.45,
+    "value": 10,
+    "lo": 2.5,
+    "hi": 16.4
+   }
+  ]
+ },
+ {
+  "fdcId": 81017109,
+  "name": "White sauce (bechamel)",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.32,
+    "value": 4.6,
+    "lo": 2.4,
+    "hi": 4.6
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.53,
+    "value": 1090.8,
+    "lo": 332.2,
+    "hi": 1090.8
+   }
+  ]
+ },
+ {
+  "fdcId": 94743579,
+  "name": "Wholemeal rye bread",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "sugar_g",
+    "cv": 0.53,
+    "value": 4.9,
+    "lo": 1.5,
+    "hi": 4.9
+   },
+   {
+    "field": "sodium_mg",
+    "cv": 0.39,
+    "value": 471.7,
+    "lo": 206.3,
+    "hi": 471.7
+   }
+  ]
+ },
+ {
+  "fdcId": 84009606,
+  "name": "Yeast, dry powder",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "fat_g",
+    "cv": 1,
+    "value": 2.5,
+    "lo": 0,
+    "hi": 5
+   }
+  ]
+ },
+ {
+  "fdcId": 87006987,
+  "name": "Yogourt (yogurt), soy, plain",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.32,
+    "value": 2.9,
+    "lo": 2,
+    "hi": 3.8
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.32,
+    "value": 3.7,
+    "lo": 3.7,
+    "hi": 7.1
+   }
+  ]
+ },
+ {
+  "fdcId": 83120555,
+  "name": "Yogurt, Greek style, plain",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "protein_g",
+    "cv": 0.4,
+    "value": 3,
+    "lo": 1.4,
+    "hi": 4.3
+   }
+  ]
+ },
+ {
+  "fdcId": 171304,
+  "name": "Yogurt, Greek, plain, whole milk",
+  "tables": 2,
+  "nutrients": [
+   {
+    "field": "carbs_g",
+    "cv": 0.37,
+    "value": 4,
+    "lo": 1.7,
+    "hi": 4.8
+   },
+   {
+    "field": "sugar_g",
+    "cv": 0.31,
+    "value": 3.3,
+    "lo": 1.7,
+    "hi": 4
+   }
+  ]
+ }
+]
