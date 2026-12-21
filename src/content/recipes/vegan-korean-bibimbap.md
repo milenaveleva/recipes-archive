@@ -82,7 +82,7 @@ ingredients:
     item: sesame seeds
     grams: 6
     milliliters: 9.85784
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 320 g brown rice, dry
@@ -129,7 +129,7 @@ ingredients:
     item: shiitake mushrooms
     note: sliced
     grams: 100
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: fried
   - raw: 125 g bean sprouts
@@ -180,24 +180,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1898
-    protein_g: 11.7
-    fat_g: 10.9
+    energyKcal: 450
+    energyKj: 1884
+    protein_g: 11.6
+    fat_g: 11
     satFat_g: 1.7
-    carbs_g: 80.5
-    fiber_g: 7.5
+    carbs_g: 79.6
+    fiber_g: 7.7
     sugar_g: 10.5
-    sodium_mg: 325
-    availableCarb_g: 72.7
+    sodium_mg: 322
+    availableCarb_g: 71.6
   glycemic:
-    gi: 63
+    gi: 64
     gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
@@ -229,26 +229,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 221
-    manganese: 137
-    vitC: 68
-    copper: 58
+    manganese: 136
+    vitC: 69
+    copper: 54
     niacin: 47
     vitB6: 47
     vitA: 42
     magnesium: 42
     thiamin: 41
-    folate: 34
+    folate: 35
     selenium: 32
-    riboflavin: 30
     phosphorus: 30
+    riboflavin: 29
     pantothenicAcid: 29
     zinc: 27
-    iron: 22
-    potassium: 21
+    iron: 21
+    potassium: 20
     vitE: 16
     vitB12: 12
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -256,16 +256,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.772
+    load: 8.728
     ratios:
-      oligos: 6.823
-      fructose: 3.278
+      oligos: 6.769
+      fructose: 3.297
       polyols: 0.622
       lactose: 0
     perServing:
-      fructan_g: 1.296
-      gos_g: 0.098
-      excessFructose_g: 0.492
+      fructan_g: 1.289
+      gos_g: 0.095
+      excessFructose_g: 0.495
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0.108
@@ -273,8 +273,13 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

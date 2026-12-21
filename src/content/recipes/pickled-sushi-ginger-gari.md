@@ -28,7 +28,7 @@ ingredients:
     item: salt
     grams: 12.2
     milliliters: 9.85784
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 240 ml rice vinegar, unseasoned
@@ -55,7 +55,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
@@ -68,7 +68,7 @@ nutrition:
     carbs_g: 11.7
     fiber_g: 0.4
     sugar_g: 7.3
-    sodium_mg: 597
+    sodium_mg: 587
     availableCarb_g: 11.3
   glycemic:
     gi: 58
@@ -92,13 +92,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -63.2
-    nr: 17
-    lim: 80.2
+    nrf: -62.2
+    nr: 17.1
+    lim: 79.3
     penalties:
       satFat: 0.4
       freeSugar: 27.6
-      sodium: 52.2
+      sodium: 51.4
     coverage: 1
     energySources:
       - name: "honey"
@@ -115,18 +115,18 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.086
+    load: 1.135
     ratios:
-      oligos: 0.153
-      fructose: 3.009
+      oligos: 0.013
+      fructose: 1.129
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.02
-      gos_g: 0.011
+      fructan_g: 0
+      gos_g: 0.003
       excessFructose_g: 0.451
       lactose_g: 0
       sorbitol_g: 0
@@ -135,7 +135,10 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

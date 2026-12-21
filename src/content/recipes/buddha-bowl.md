@@ -134,18 +134,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 784
-    energyKj: 3281
-    protein_g: 25
-    fat_g: 19.3
+    energyKcal: 779
+    energyKj: 3260
+    protein_g: 24.3
+    fat_g: 19.1
     satFat_g: 2.1
-    carbs_g: 147.5
-    fiber_g: 28.2
-    sugar_g: 29.6
-    sodium_mg: 211
-    availableCarb_g: 118.1
+    carbs_g: 147.9
+    fiber_g: 28.5
+    sugar_g: 30.4
+    sodium_mg: 196
+    availableCarb_g: 118
   glycemic:
-    gi: 44
+    gi: 45
     gl: 52
     giBand: low
     glBand: high
@@ -165,42 +165,42 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 124.2
-    nr: 127.1
-    lim: 2.8
+    nrf: 119
+    nr: 121.8
+    lim: 2.7
     penalties:
-      satFat: 1.4
+      satFat: 1.3
       freeSugar: 0.3
-      sodium: 1.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "Japanese sweet potato"
-        pct: 40
-      - name: "white beans"
-        pct: 17
+        pct: 41
       - name: "walnuts"
-        pct: 17
+        pct: 18
+      - name: "white beans"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 421
-    vitC: 370
+    vitC: 342
     manganese: 173
-    vitA: 171
+    vitA: 172
     copper: 165
-    folate: 112
-    vitB6: 92
-    thiamin: 78
+    folate: 109
+    vitB6: 90
+    thiamin: 75
     riboflavin: 75
-    iron: 74
-    potassium: 66
-    vitE: 61
-    pantothenicAcid: 60
-    magnesium: 60
+    potassium: 65
+    iron: 64
+    vitE: 63
+    pantothenicAcid: 58
+    magnesium: 56
     niacin: 46
-    calcium: 43
     zinc: 42
     phosphorus: 41
+    calcium: 37
     selenium: 21
     choline: 16
   processing:
@@ -212,24 +212,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.687
+    load: 36.727
     ratios:
-      oligos: 33.388
-      fructose: 5.294
-      polyols: 1.303
+      oligos: 33.397
+      fructose: 5.338
+      polyols: 1.322
       lactose: 0
     perServing:
-      fructan_g: 6.496
-      gos_g: 0.526
-      excessFructose_g: 0.794
+      fructan_g: 6.497
+      gos_g: 0.524
+      excessFructose_g: 0.801
       lactose_g: 0
-      sorbitol_g: 0.101
+      sorbitol_g: 0.109
       mannitol_g: 0.42
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

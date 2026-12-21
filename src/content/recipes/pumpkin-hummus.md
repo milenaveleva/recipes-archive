@@ -83,7 +83,7 @@ ingredients:
     note: to taste
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1½ tsp ground cumin
@@ -97,19 +97,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 483
-    energyKj: 2022
+    energyKcal: 484
+    energyKj: 2024
     protein_g: 13.9
     fat_g: 32.5
     satFat_g: 4.5
-    carbs_g: 39.2
+    carbs_g: 39.1
     fiber_g: 9.3
     sugar_g: 6.8
-    sodium_mg: 1005
-    availableCarb_g: 30
+    sodium_mg: 988
+    availableCarb_g: 29.8
   glycemic:
-    gi: 39
-    gl: 12
+    gi: 38
+    gl: 11
     giBand: low
     glBand: medium
     glBasis: portion
@@ -129,13 +129,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31
-    nr: 44.7
-    lim: 13.8
+    nrf: 30.6
+    nr: 44.2
+    lim: 13.6
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 9
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -152,8 +152,8 @@ nutrition:
     folate: 66
     vitA: 52
     thiamin: 45
-    vitE: 26
     phosphorus: 26
+    vitE: 24
     iron: 24
     zinc: 23
     pantothenicAcid: 22
@@ -162,9 +162,8 @@ nutrition:
     vitB6: 19
     magnesium: 18
     niacin: 15
-    calcium: 13
+    calcium: 12
     potassium: 12
-    vitC: 10
   processing:
     minimallyProcessedPct: 95.8
     ultraProcessedPct: 0
@@ -174,16 +173,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.85
+    load: 9.598
     ratios:
-      oligos: 8.366
-      fructose: 0.116
-      polyols: 2.853
+      oligos: 8.111
+      fructose: 0.122
+      polyols: 2.851
       lactose: 0
     perServing:
-      fructan_g: 1.372
-      gos_g: 0.883
-      excessFructose_g: 0.017
+      fructan_g: 1.323
+      gos_g: 0.882
+      excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.57
@@ -191,6 +190,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

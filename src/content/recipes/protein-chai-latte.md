@@ -79,24 +79,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 216
-    energyKj: 904
-    protein_g: 13.7
-    fat_g: 6.1
-    satFat_g: 0.6
-    carbs_g: 29.3
+    energyKcal: 209
+    energyKj: 873
+    protein_g: 13.8
+    fat_g: 2.9
+    satFat_g: 0.3
+    carbs_g: 34.7
     fiber_g: 2.2
-    sugar_g: 20.3
-    sodium_mg: 225
-    availableCarb_g: 27.1
+    sugar_g: 22
+    sodium_mg: 213
+    availableCarb_g: 32.5
   glycemic:
-    gi: 53
-    gl: 14
-    giBand: low
+    gi: 56
+    gl: 18
+    giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: C
     points: 6
@@ -104,60 +104,70 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 39.6
-    lim: 9.6
+    nrf: 29.9
+    nr: 38.9
+    lim: 8.9
     penalties:
-      satFat: 1.4
-      freeSugar: 3.7
-      sodium: 4.5
+      satFat: 0.6
+      freeSugar: 3.8
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 41
+        pct: 39
       - name: "Medjool date"
-        pct: 31
+        pct: 32
       - name: "scoop pea protein powder"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 31
-    iron: 24
+    iron: 22
     copper: 17
   processing:
-    minimallyProcessedPct: 32.9
-    ultraProcessedPct: 67.1
+    minimallyProcessedPct: 34.1
+    ultraProcessedPct: 65.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.733
+    load: 0.877
     ratios:
-      oligos: 0.625
+      oligos: 0.642
       fructose: 0.018
-      polyols: 0.198
+      polyols: 0.451
       lactose: 0
     perServing:
-      fructan_g: 0.095
-      gos_g: 0.071
+      fructan_g: 0.098
+      gos_g: 0.073
       excessFructose_g: 0.003
       lactose_g: 0
-      sorbitol_g: 0.04
+      sorbitol_g: 0.09
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

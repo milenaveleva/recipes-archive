@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: fresh goat cheese
     grams: 30
-    fdcId: 173435
+    fdcId: 87000098
     matchConfidence: high
     cooking: raw
   - raw: 10 g vegetable oil
@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: vegetable oil
     grams: 10
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -73,7 +73,7 @@ ingredients:
     unit: g
     item: plain yogurt
     grams: 50
-    fdcId: 171284
+    fdcId: 81013025
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp plant-based cooking cream
@@ -91,7 +91,7 @@ ingredients:
     item: white wine vinegar
     grams: 5
     milliliters: 4.92892
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp fresh dill
@@ -124,21 +124,21 @@ ingredients:
     item: salt
     note: to taste
     grams: 2
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2550
-    protein_g: 20.3
-    fat_g: 47.9
-    satFat_g: 11.2
-    carbs_g: 29
+    energyKcal: 620
+    energyKj: 2593
+    protein_g: 20.1
+    fat_g: 49
+    satFat_g: 11.7
+    carbs_g: 29.6
     fiber_g: 9.7
-    sugar_g: 19.9
-    sodium_mg: 1287
-    availableCarb_g: 19.3
+    sugar_g: 20.2
+    sodium_mg: 1266
+    availableCarb_g: 19.6
   glycemic:
     gi: 28
     gl: 5
@@ -146,7 +146,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 55
   nutriScore:
     grade: C
     points: 4
@@ -154,79 +154,87 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 33.9
-    lim: 18.4
+    nrf: 14.4
+    nr: 32.7
+    lim: 18.3
     penalties:
-      satFat: 9.2
+      satFat: 9.4
       freeSugar: 0
-      sodium: 9.2
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 36
-      - name: "vegetable oil"
-        pct: 15
       - name: "fresh goat cheese"
-        pct: 13
+        pct: 14
+      - name: "vegetable oil"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 78
-    copper: 71
+    vitB12: 76
+    copper: 47
     vitE: 46
-    vitD: 44
+    vitD: 43
     vitK: 39
-    manganese: 38
-    selenium: 35
-    pantothenicAcid: 33
-    vitB6: 29
-    riboflavin: 28
-    niacin: 28
-    phosphorus: 24
-    potassium: 21
+    selenium: 39
+    manganese: 37
+    pantothenicAcid: 29
+    niacin: 27
+    vitB6: 24
+    riboflavin: 23
+    phosphorus: 23
+    potassium: 22
     folate: 17
     magnesium: 17
-    vitA: 14
-    thiamin: 14
+    vitA: 15
     choline: 14
-    iron: 13
-    calcium: 12
-    zinc: 12
+    thiamin: 13
+    calcium: 10
+    iron: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 73.7
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 73
+    ultraProcessedPct: 3.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.74
+    load: 5.681
     ratios:
-      oligos: 0.553
+      oligos: 0.409
       fructose: 2.857
-      polyols: 1.651
-      lactose: 1.912
+      polyols: 1.65
+      lactose: 1.94
     perServing:
       fructan_g: 0.026
-      gos_g: 0.085
+      gos_g: 0.056
       excessFructose_g: 0.428
-      lactose_g: 1.912
+      lactose_g: 1.94
       sorbitol_g: 0.33
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

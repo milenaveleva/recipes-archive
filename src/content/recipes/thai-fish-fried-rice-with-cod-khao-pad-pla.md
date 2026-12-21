@@ -106,7 +106,7 @@ ingredients:
     item: sunflower oil
     grams: 27.6
     milliliters: 30
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 lime, cut into wedges
@@ -137,16 +137,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 708
-    energyKj: 2963
+    energyKcal: 707
+    energyKj: 2959
     protein_g: 51.1
     fat_g: 22.7
-    satFat_g: 3.8
-    carbs_g: 74.3
-    fiber_g: 4.3
-    sugar_g: 6.9
+    satFat_g: 3.7
+    carbs_g: 74
+    fiber_g: 4.4
+    sugar_g: 7
     sodium_mg: 1915
-    availableCarb_g: 70
+    availableCarb_g: 69.6
   glycemic:
     gi: 57
     gl: 40
@@ -154,7 +154,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -169,17 +169,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.5
-    nr: 45.9
+    nrf: 30.4
+    nr: 45.8
     lim: 15.4
     penalties:
-      satFat: 2.7
+      satFat: 2.6
       freeSugar: 1
       sodium: 11.8
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 41
+        pct: 42
       - name: "cod fillet"
         pct: 23
       - name: "sunflower oil"
@@ -217,16 +217,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.83
+    load: 11.189
     ratios:
-      oligos: 10.699
-      fructose: 1.874
+      oligos: 10.049
+      fructose: 1.892
       polyols: 0.388
       lactose: 0
     perServing:
-      fructan_g: 2.06
-      gos_g: 0.107
-      excessFructose_g: 0.281
+      fructan_g: 1.936
+      gos_g: 0.101
+      excessFructose_g: 0.284
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0.075
@@ -234,6 +234,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

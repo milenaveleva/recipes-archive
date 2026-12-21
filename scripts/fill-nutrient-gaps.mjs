@@ -30,8 +30,8 @@
  * Nothing is estimated without a reviewed entry: a field with neither stays missing, so the
  * engine can report the gap. Original values are never overwritten. The fills are written to src/data/nutrient-gap-fills.json (fdcId → field → [value,
  * provenance]); serializeFoods (scripts/usda-brands.mjs) layers them onto each food and
- * stamps `gapFill: { field: provenance }`, so they survive every re-clean
- * (scripts/old/prune-branded.mjs) and a fresh re-ingest (scripts/old/build-usda.mjs).
+ * stamps `gapFill: { field: provenance }`, so they survive every rebuild of the bundled foods
+ * (scripts/build-food-db.mjs).
  * A food's original values are its `n` minus the fields in its `gapFill`, so re-runs
  * are idempotent.
  *
@@ -44,7 +44,7 @@
  *                                                    # include foods reviewed as { source: null }
  *   add --gaps to print every recipe-used food's remaining gaps (TSV, stdout)
  *
- * Inputs: the git-ignored Ciqual 2020 XML and the Frida 6.1, CoFID 2021, AFCD R3 and Swiss FCDB workbooks in
+ * Inputs: the git-ignored Ciqual 2020 XML and the MEXT 2023, Frida 6.1, CoFID 2021, AFCD R3 and Swiss FCDB workbooks in
  * scripts/data-raw/ (readers in scripts/lib/), and the USDA FDC bulk
  * JSON (downloaded once into scripts/data-raw/fdc/ by scripts/lib/fdc.mjs).
  */
@@ -56,10 +56,10 @@ import { loadFrida } from './lib/frida.mjs';
 import { loadCofid } from './lib/cofid.mjs';
 import { loadAfcd } from './lib/afcd.mjs';
 import { loadSwiss } from './lib/swiss.mjs';
+import { loadMext } from './lib/mext.mjs';
 
 const P = (rel) => fileURLToPath(new URL(rel, import.meta.url));
 const FOODS_PATH = P('../src/data/usda-foods.json');
-const JAPAN_PATH = P('../src/data/japan-foods.json');
 const FILLS_PATH = P('../src/data/nutrient-gap-fills.json');
 const CROSSWALK_PATH = P('./nutrient-gap-crosswalk.json');
 const ESTIMATES_PATH = P('./nutrient-gap-estimates.json');
@@ -309,7 +309,7 @@ function main() {
   const cofid = loadCofid({ log });
   const afcd = loadAfcd({ log });
   const swiss = loadSwiss({ log });
-  const japan = new Map(JSON.parse(readFileSync(JAPAN_PATH, 'utf8')).map((j) => [j.foodCode, j]));
+  const japan = loadMext({ log });
   const byId = new Map(foods.map((f) => [f.fdcId, f]));
 
   // Identical-description FDC twins of each USDA food (other analyses of the same food).

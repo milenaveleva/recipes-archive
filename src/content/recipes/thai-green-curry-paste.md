@@ -91,7 +91,7 @@ ingredients:
     item: coriander seeds
     grams: 0.8
     milliliters: 2.46446
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: raw
   - raw: 2 cilantro roots, scraped and chopped
@@ -106,7 +106,7 @@ ingredients:
     item: peel of 2 kaffir limes
     note: chopped
     grams: 6
-    fdcId: 167749
+    fdcId: 169103
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -120,23 +120,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 70
-    energyKj: 294
+    energyKj: 295
     protein_g: 2.7
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 15.6
-    fiber_g: 2.7
-    sugar_g: 3.4
-    sodium_mg: 141
-    availableCarb_g: 13
+    carbs_g: 15.3
+    fiber_g: 2.9
+    sugar_g: 3.9
+    sodium_mg: 140
+    availableCarb_g: 12.5
   glycemic:
-    gi: 66
+    gi: 65
     gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 4
   nutriScore:
     grade: A
     points: -3
@@ -151,9 +151,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 141
-    nr: 150.3
-    lim: 9.4
+    nrf: 137.5
+    nr: 146.8
+    lim: 9.3
     penalties:
       satFat: 0.6
       freeSugar: 0
@@ -162,14 +162,14 @@ nutrition:
     energySources:
       - name: "shallot"
         pct: 20
-      - name: "garlic cloves"
-        pct: 19
       - name: "lemongrass stalks"
         pct: 18
+      - name: "garlic cloves"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 52
+    vitC: 50
     manganese: 44
     vitK: 24
     copper: 19
@@ -184,24 +184,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.284
+    load: 18.085
     ratios:
-      oligos: 18.983
-      fructose: 0.56
-      polyols: 0.043
+      oligos: 17.726
+      fructose: 0.676
+      polyols: 0.041
       lactose: 0
     perServing:
-      fructan_g: 3.711
-      gos_g: 0.086
-      excessFructose_g: 0.084
+      fructan_g: 3.466
+      gos_g: 0.08
+      excessFructose_g: 0.101
       lactose_g: 0
-      sorbitol_g: 0.009
+      sorbitol_g: 0.008
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -54,7 +54,7 @@ ingredients:
   - raw: juice of ½ orange
     item: juice of ½ orange
     grams: 50
-    fdcId: 169098
+    fdcId: 84004739
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -68,24 +68,24 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 517
-    protein_g: 2.3
+    energyKcal: 121
+    energyKj: 505
+    protein_g: 2.4
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 30.3
+    carbs_g: 29.5
     fiber_g: 6.2
-    sugar_g: 19.7
+    sugar_g: 19.3
     sodium_mg: 102
-    availableCarb_g: 24.1
+    availableCarb_g: 22.6
   glycemic:
     gi: 44
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 68
   nutriScore:
     grade: C
     points: 3
@@ -93,33 +93,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 9
     band: excellent
-    nrf: 106.6
-    nr: 121.4
-    lim: 14.8
+    nrf: 110.5
+    nr: 124.9
+    lim: 14.5
     penalties:
       satFat: 0.3
-      freeSugar: 10.9
-      sodium: 3.6
+      freeSugar: 10.4
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "apple"
-        pct: 38
+        pct: 39
       - name: "beetroot"
-        pct: 26
+        pct: 27
       - name: "carrots"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 56
-    vitC: 32
+    vitC: 34
     folate: 26
     manganese: 17
     copper: 16
@@ -134,14 +134,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.857
+    load: 24.854
     ratios:
-      oligos: 3.005
+      oligos: 2.998
       fructose: 22.38
       polyols: 0.975
       lactose: 0
     perServing:
-      fructan_g: 0.542
+      fructan_g: 0.54
       gos_g: 0.059
       excessFructose_g: 3.357
       lactose_g: 0
@@ -151,6 +151,10 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -52,27 +52,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 884
+    energyKcal: 203
+    energyKj: 850
     protein_g: 3
-    fat_g: 6.1
-    satFat_g: 0.8
-    carbs_g: 38.3
+    fat_g: 2.5
+    satFat_g: 0.4
+    carbs_g: 44.3
     fiber_g: 3.3
-    sugar_g: 19.6
-    sodium_mg: 88
-    availableCarb_g: 35
+    sugar_g: 21.5
+    sodium_mg: 75
+    availableCarb_g: 41.1
   glycemic:
-    gi: 56
-    gl: 20
+    gi: 58
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: D
-    points: 9
+    grade: E
+    points: 10
     category: beverage
     version: "2023"
     coverage: 1
@@ -83,19 +83,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 30.7
-    lim: 7.1
+    nrf: 23.2
+    nr: 29.4
+    lim: 6.2
     penalties:
-      satFat: 1.9
-      freeSugar: 3.5
-      sodium: 1.8
+      satFat: 1
+      freeSugar: 3.6
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "ripe"
-        pct: 51
+        pct: 53
       - name: "oat milk"
-        pct: 47
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -103,28 +103,28 @@ nutrition:
     vitB6: 27
     copper: 18
     vitC: 12
-    magnesium: 11
+    potassium: 11
     thiamin: 10
     pantothenicAcid: 10
-    potassium: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 52.9
-    ultraProcessedPct: 47.1
+    minimallyProcessedPct: 55
+    ultraProcessedPct: 45
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.497
+    load: 2.515
     ratios:
-      oligos: 2.495
+      oligos: 2.515
       fructose: 0.001
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.48
-      gos_g: 0.065
+      fructan_g: 0.483
+      gos_g: 0.068
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
@@ -133,6 +133,15 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -21,7 +21,7 @@ ingredients:
     item: rapeseed oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 172336
+    fdcId: 84006159
     matchConfidence: high
     cooking: fried
   - raw: ½ yellow onion, finely diced
@@ -29,7 +29,7 @@ ingredients:
     item: yellow onion
     note: finely diced
     grams: 55
-    fdcId: 790646
+    fdcId: 91000344
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves garlic, minced
@@ -123,27 +123,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 938
-    protein_g: 12.9
-    fat_g: 12.4
-    satFat_g: 1.2
-    carbs_g: 20.2
-    fiber_g: 7.1
-    sugar_g: 3.3
-    sodium_mg: 317
-    availableCarb_g: 13.1
+    energyKcal: 219
+    energyKj: 916
+    protein_g: 12.7
+    fat_g: 11.8
+    satFat_g: 1.1
+    carbs_g: 21
+    fiber_g: 7.2
+    sugar_g: 3.5
+    sodium_mg: 313
+    availableCarb_g: 13.8
   glycemic:
-    gi: 36
+    gi: 37
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 59
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -155,19 +155,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.5
-    nr: 84.5
-    lim: 9
+    nrf: 74.4
+    nr: 83.3
+    lim: 8.9
     penalties:
-      satFat: 2.7
+      satFat: 2.6
       freeSugar: 0.1
       sodium: 6.2
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 49
+        pct: 50
       - name: "white beans"
-        pct: 19
+        pct: 17
       - name: "artichoke hearts in brine"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,38 +176,37 @@ nutrition:
     vitK: 143
     manganese: 98
     copper: 60
-    magnesium: 49
+    magnesium: 48
     thiamin: 40
     phosphorus: 35
     folate: 28
     zinc: 27
-    iron: 23
     niacin: 20
-    potassium: 17
-    vitA: 16
+    iron: 20
+    vitA: 17
     vitB6: 16
+    potassium: 16
     vitC: 14
     riboflavin: 12
-    vitE: 10
   processing:
-    minimallyProcessedPct: 82.5
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 82.6
+    ultraProcessedPct: 6.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.589
+    load: 31.175
     ratios:
-      oligos: 31.389
-      fructose: 0.385
+      oligos: 30.972
+      fructose: 0.392
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 5.099
-      gos_g: 1.394
-      excessFructose_g: 0.058
+      fructan_g: 5.017
+      gos_g: 1.391
+      excessFructose_g: 0.059
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
@@ -215,9 +214,20 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

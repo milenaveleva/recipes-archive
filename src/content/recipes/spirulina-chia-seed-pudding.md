@@ -55,29 +55,29 @@ ingredients:
     unit: g
     item: chia seeds
     grams: 120
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 871
-    protein_g: 5
-    fat_g: 8.5
-    satFat_g: 0.9
-    carbs_g: 31.6
-    fiber_g: 9
-    sugar_g: 18.3
-    sodium_mg: 48
-    availableCarb_g: 22.6
+    energyKcal: 200
+    energyKj: 835
+    protein_g: 5.6
+    fat_g: 7.7
+    satFat_g: 0.8
+    carbs_g: 33
+    fiber_g: 9.4
+    sugar_g: 18.8
+    sodium_mg: 40
+    availableCarb_g: 23.6
   glycemic:
-    gi: 51
-    gl: 11
+    gi: 55
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 97
   nutriScore:
     grade: A
     points: -1
@@ -85,66 +85,77 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
-    nr: 47.4
-    lim: 7.1
+    nrf: 42.6
+    nr: 49.3
+    lim: 6.7
     penalties:
-      satFat: 2.3
-      freeSugar: 3.8
-      sodium: 1
+      satFat: 1.9
+      freeSugar: 4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 47
+        pct: 46
       - name: "Medjool dates"
-        pct: 32
+        pct: 33
       - name: "oat milk"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 40
-    manganese: 39
-    magnesium: 21
-    selenium: 20
-    phosphorus: 17
-    thiamin: 16
-    niacin: 15
-    iron: 13
-    calcium: 12
-    zinc: 10
+    copper: 57
+    manganese: 53
+    magnesium: 20
+    phosphorus: 16
+    niacin: 13
+    iron: 12
+    zinc: 12
+    calcium: 11
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 80.9
-    ultraProcessedPct: 19.1
+    minimallyProcessedPct: 81.7
+    ultraProcessedPct: 18.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.589
+    load: 1.72
     ratios:
-      oligos: 1.488
+      oligos: 1.493
       fructose: 0.004
-      polyols: 0.197
+      polyols: 0.451
       lactose: 0
     perServing:
       fructan_g: 0.208
       gos_g: 0.218
       excessFructose_g: 0.001
       lactose_g: 0
-      sorbitol_g: 0.039
+      sorbitol_g: 0.09
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

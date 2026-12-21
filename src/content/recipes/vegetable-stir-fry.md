@@ -39,7 +39,7 @@ ingredients:
     item: white cabbage
     note: shredded
     grams: 150
-    fdcId: 2346407
+    fdcId: 83130510
     matchConfidence: medium
     cooking: fried
   - raw: 200 g mung bean sprouts
@@ -65,7 +65,7 @@ ingredients:
     item: shiitake mushrooms
     note: sliced
     grams: 225
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: fried
   - raw: 150 g sugar snap peas
@@ -159,24 +159,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 483
-    energyKj: 2021
-    protein_g: 23.3
-    fat_g: 14.5
-    satFat_g: 2.5
-    carbs_g: 79.6
-    fiber_g: 21.3
-    sugar_g: 40.9
-    sodium_mg: 686
-    availableCarb_g: 58.3
+    energyKcal: 462
+    energyKj: 1932
+    protein_g: 24.2
+    fat_g: 14
+    satFat_g: 2.2
+    carbs_g: 76.6
+    fiber_g: 23.7
+    sugar_g: 42.8
+    sodium_mg: 619
+    availableCarb_g: 48.5
   glycemic:
-    gi: 32
-    gl: 18
+    gi: 35
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 4
+    measuredGiPct: 5
   nutriScore:
     grade: A
     points: -5
@@ -184,53 +184,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 131
-    nr: 142
-    lim: 11
+    nrf: 139.3
+    nr: 149.9
+    lim: 10.6
     penalties:
-      satFat: 2.6
-      freeSugar: 2.2
-      sodium: 6.2
+      satFat: 2.4
+      freeSugar: 2.4
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "cauliflower rice"
-        pct: 16
+        pct: 14
       - name: "pineapple chunks in juice"
         pct: 14
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 359
-    vitK: 234
-    manganese: 187
-    copper: 105
-    pantothenicAcid: 102
+    vitC: 357
+    vitK: 348
+    manganese: 185
+    copper: 108
+    pantothenicAcid: 107
     vitB6: 96
-    folate: 68
-    riboflavin: 64
-    magnesium: 55
-    potassium: 55
-    thiamin: 52
-    niacin: 52
+    folate: 76
+    thiamin: 71
+    riboflavin: 66
+    niacin: 55
+    potassium: 53
+    magnesium: 52
     phosphorus: 49
     iron: 43
-    zinc: 41
+    zinc: 42
     choline: 34
-    selenium: 31
-    vitE: 20
-    calcium: 20
-    vitA: 12
+    selenium: 32
+    calcium: 21
+    vitE: 18
+    vitA: 14
   processing:
-    minimallyProcessedPct: 84.2
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,23 +238,33 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.947
+    load: 33.939
     ratios:
-      oligos: 17.781
-      fructose: 3.951
-      polyols: 24
+      oligos: 17.783
+      fructose: 3.351
+      polyols: 21.591
       lactose: 0.212
     perServing:
-      fructan_g: 3.079
-      gos_g: 0.608
-      excessFructose_g: 0.593
+      fructan_g: 3.082
+      gos_g: 0.605
+      excessFructose_g: 0.503
       lactose_g: 0.212
       sorbitol_g: 0.539
-      mannitol_g: 9.061
+      mannitol_g: 8.098
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

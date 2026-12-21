@@ -86,7 +86,7 @@ ingredients:
   - raw: a little lemon juice or wine vinegar
     item: a little lemon juice or wine vinegar
     grams: 10
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: boiled
   - raw: fresh herbs
@@ -101,7 +101,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -114,15 +114,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 476
-    energyKj: 1990
-    protein_g: 18.4
+    energyKj: 1993
+    protein_g: 18.5
     fat_g: 38.8
     satFat_g: 7.4
     carbs_g: 16.8
-    fiber_g: 5.8
-    sugar_g: 5.2
-    sodium_mg: 582
-    availableCarb_g: 11
+    fiber_g: 5
+    sugar_g: 5.5
+    sodium_mg: 577
+    availableCarb_g: 11.5
   glycemic:
     gi: 21
     gl: 2
@@ -130,7 +130,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 42
   nutriScore:
     grade: A
     points: 0
@@ -145,9 +145,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.7
-    nr: 74.8
-    lim: 13.1
+    nrf: 60.6
+    nr: 73.6
+    lim: 13
     penalties:
       satFat: 7.7
       freeSugar: 0
@@ -164,12 +164,12 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 273
-    vitC: 92
+    vitC: 91
     vitA: 73
     selenium: 64
     riboflavin: 52
-    vitE: 51
     choline: 51
+    vitE: 49
     folate: 37
     pantothenicAcid: 36
     vitB12: 34
@@ -194,23 +194,34 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.776
+    load: 4.841
     ratios:
-      oligos: 1.227
-      fructose: 1.8
-      polyols: 2.31
+      oligos: 1.226
+      fructose: 1.853
+      polyols: 2.323
       lactose: 0.105
     perServing:
       fructan_g: 0.156
       gos_g: 0.089
-      excessFructose_g: 0.27
+      excessFructose_g: 0.278
       lactose_g: 0.105
-      sorbitol_g: 0.27
+      sorbitol_g: 0.275
       mannitol_g: 0.654
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

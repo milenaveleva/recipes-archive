@@ -38,14 +38,14 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: baked
   - raw: 1 red onion
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: baked
   - raw: 2 carrots
@@ -128,7 +128,7 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -140,16 +140,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1335
-    protein_g: 15.9
-    fat_g: 18.6
-    satFat_g: 2.3
-    carbs_g: 26.9
-    fiber_g: 7.5
-    sugar_g: 15.2
-    sodium_mg: 1110
-    availableCarb_g: 18.4
+    energyKcal: 314
+    energyKj: 1312
+    protein_g: 16
+    fat_g: 18.3
+    satFat_g: 2.2
+    carbs_g: 26.1
+    fiber_g: 7.6
+    sugar_g: 14.4
+    sodium_mg: 1106
+    availableCarb_g: 17.5
   glycemic:
     gi: 21
     gl: 4
@@ -157,7 +157,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 16
   nutriScore:
     grade: A
     points: 0
@@ -165,20 +165,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 9
     band: excellent
-    nrf: 105.9
-    nr: 124.8
-    lim: 18.9
+    nrf: 109.3
+    nr: 128.4
+    lim: 19.1
     penalties:
-      satFat: 3.6
-      freeSugar: 0.1
-      sodium: 15.1
+      satFat: 3.5
+      freeSugar: 0.2
+      sodium: 15.3
     coverage: 1
     energySources:
       - name: "hazelnuts"
@@ -190,14 +190,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 159
+    vitC: 164
     manganese: 67
-    vitA: 58
+    vitA: 57
     copper: 57
-    vitE: 48
+    vitE: 46
     riboflavin: 38
     vitB6: 37
-    vitK: 27
+    vitK: 26
     thiamin: 24
     folate: 24
     magnesium: 24
@@ -206,12 +206,12 @@ nutrition:
     pantothenicAcid: 20
     vitB12: 18
     niacin: 17
+    iron: 17
     zinc: 17
-    iron: 16
-    calcium: 14
+    calcium: 15
     selenium: 14
   processing:
-    minimallyProcessedPct: 82.8
+    minimallyProcessedPct: 82.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -219,16 +219,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.259
+    load: 11.291
     ratios:
-      oligos: 9.017
-      fructose: 2.378
+      oligos: 9.016
+      fructose: 2.443
       polyols: 0.293
       lactose: 1.813
     perServing:
       fructan_g: 1.74
       gos_g: 0.129
-      excessFructose_g: 0.357
+      excessFructose_g: 0.366
       lactose_g: 1.813
       sorbitol_g: 0.037
       mannitol_g: 0.08
@@ -237,6 +237,12 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

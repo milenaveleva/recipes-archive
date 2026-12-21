@@ -48,7 +48,7 @@ ingredients:
     item: yellow onion
     note: diced
     grams: 150
-    fdcId: 790646
+    fdcId: 91000344
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves garlic, minced
@@ -116,29 +116,29 @@ ingredients:
     item: zest of 1 lemon
     note: optional
     grams: 2
-    fdcId: 167749
+    fdcId: 169103
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2879
-    protein_g: 30.5
+    energyKcal: 689
+    energyKj: 2882
+    protein_g: 30.8
     fat_g: 16.9
     satFat_g: 2.4
-    carbs_g: 108.4
-    fiber_g: 20.6
-    sugar_g: 22.6
+    carbs_g: 108.5
+    fiber_g: 20.8
+    sugar_g: 21.7
     sodium_mg: 609
-    availableCarb_g: 87.8
+    availableCarb_g: 86.9
   glycemic:
     gi: 34
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -1
@@ -153,8 +153,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.5
-    nr: 67.2
+    nrf: 60.4
+    nr: 67.1
     lim: 6.7
     penalties:
       satFat: 1.8
@@ -163,7 +163,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 59
+        pct: 58
       - name: "extra virgin olive oil"
         pct: 17
       - name: "carrots"
@@ -182,9 +182,9 @@ nutrition:
     zinc: 39
     potassium: 33
     phosphorus: 32
-    vitC: 30
+    vitC: 29
     vitE: 25
-    magnesium: 24
+    magnesium: 25
     riboflavin: 20
     niacin: 20
     pantothenicAcid: 14
@@ -198,16 +198,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.203
+    load: 32.405
     ratios:
-      oligos: 29.641
-      fructose: 0.823
-      polyols: 6.302
+      oligos: 28.808
+      fructose: 0.893
+      polyols: 6.301
       lactose: 0
     perServing:
-      fructan_g: 4.983
-      gos_g: 1.46
-      excessFructose_g: 0.123
+      fructan_g: 4.82
+      gos_g: 1.456
+      excessFructose_g: 0.134
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 1.26
@@ -215,6 +215,19 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

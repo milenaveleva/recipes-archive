@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: pineapple
     grams: 150
-    fdcId: 2346398
+    fdcId: 169124
     matchConfidence: high
     cooking: boiled
   - raw: 2 tomatoes
@@ -72,7 +72,7 @@ ingredients:
     item: sunflower oil
     grams: 13.8
     milliliters: 15
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -129,19 +129,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 654
-    energyKj: 2738
-    protein_g: 46.8
-    fat_g: 11.3
+    energyKcal: 651
+    energyKj: 2725
+    protein_g: 46.9
+    fat_g: 11.2
     satFat_g: 1.5
-    carbs_g: 93.4
-    fiber_g: 7.1
-    sugar_g: 27.3
-    sodium_mg: 2272
-    availableCarb_g: 86.3
+    carbs_g: 92.3
+    fiber_g: 7.5
+    sugar_g: 26.1
+    sodium_mg: 2271
+    availableCarb_g: 84.8
   glycemic:
     gi: 59
-    gl: 51
+    gl: 50
     giBand: medium
     glBand: high
     glBasis: meal
@@ -161,13 +161,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 56.3
+    nrf: 36.7
+    nr: 55.6
     lim: 18.8
     penalties:
-      satFat: 1.2
+      satFat: 1.1
       freeSugar: 2.5
-      sodium: 15.1
+      sodium: 15.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -179,19 +179,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 142
+    manganese: 144
     selenium: 139
-    vitC: 79
     vitK: 74
+    vitC: 72
     vitB6: 70
     vitB12: 70
-    niacin: 66
-    copper: 64
-    magnesium: 58
+    niacin: 68
+    copper: 65
+    magnesium: 57
     phosphorus: 54
-    thiamin: 52
+    thiamin: 53
     vitE: 38
-    potassium: 34
+    potassium: 33
     choline: 32
     zinc: 30
     riboflavin: 28
@@ -208,16 +208,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.983
+    load: 14.743
     ratios:
-      oligos: 11.172
-      fructose: 7.602
+      oligos: 10.675
+      fructose: 8.117
       polyols: 0.02
       lactose: 0
     perServing:
-      fructan_g: 2.146
-      gos_g: 0.105
-      excessFructose_g: 1.14
+      fructan_g: 2.059
+      gos_g: 0.092
+      excessFructose_g: 1.217
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
@@ -225,6 +225,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

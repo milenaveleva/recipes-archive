@@ -32,7 +32,7 @@ ingredients:
     unit: small
     item: red onion
     grams: 70
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: boiled
   - raw: 2 cloves garlic, crushed
@@ -99,7 +99,7 @@ ingredients:
     unit: g
     item: feta cheese
     grams: 50
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: high
     cooking: raw
   - raw: 200 g whole-grain sourdough bread
@@ -125,7 +125,7 @@ ingredients:
     item: sea salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -139,16 +139,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1833
-    protein_g: 20.2
-    fat_g: 16.8
-    satFat_g: 4.4
-    carbs_g: 54.4
+    energyKcal: 437
+    energyKj: 1827
+    protein_g: 20.6
+    fat_g: 16.9
+    satFat_g: 4.6
+    carbs_g: 53.4
     fiber_g: 8.4
-    sugar_g: 10
-    sodium_mg: 633
-    availableCarb_g: 45.6
+    sugar_g: 9.7
+    sodium_mg: 721
+    availableCarb_g: 44.6
   glycemic:
     gi: 51
     gl: 23
@@ -156,7 +156,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -169,15 +169,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
-    band: high
-    nrf: 47.1
-    nr: 58.5
-    lim: 11.3
+    score: 6
+    band: moderate
+    nrf: 46
+    nr: 58.4
+    lim: 12.4
     penalties:
-      satFat: 5
+      satFat: 5.2
       freeSugar: 0
-      sodium: 6.3
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "whole-grain sourdough bread"
@@ -190,8 +190,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 65
-    vitC: 62
     selenium: 62
+    vitC: 61
     copper: 56
     vitK: 49
     riboflavin: 46
@@ -200,18 +200,18 @@ nutrition:
     vitB6: 36
     choline: 30
     pantothenicAcid: 28
-    vitE: 27
     phosphorus: 27
+    vitE: 26
     niacin: 26
     vitB12: 25
+    iron: 25
     zinc: 25
-    iron: 24
     vitA: 23
     magnesium: 20
     potassium: 16
     calcium: 14
   processing:
-    minimallyProcessedPct: 57.9
+    minimallyProcessedPct: 57.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -219,16 +219,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.615
+    load: 9.349
     ratios:
-      oligos: 8.449
-      fructose: 2.25
-      polyols: 0.079
+      oligos: 8.168
+      fructose: 2.28
+      polyols: 0.078
       lactose: 0.004
     perServing:
-      fructan_g: 1.539
-      gos_g: 0.428
-      excessFructose_g: 0.337
+      fructan_g: 1.485
+      gos_g: 0.425
+      excessFructose_g: 0.342
       lactose_g: 0.004
       sorbitol_g: 0.016
       mannitol_g: 0
@@ -236,6 +236,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

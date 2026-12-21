@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: red onions
     grams: 500
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: boiled
   - raw: 250 g chestnuts (cooked, peeled)
@@ -33,7 +33,7 @@ ingredients:
     item: chestnuts
     note: cooked, peeled
     grams: 250
-    fdcId: 170168
+    fdcId: 82015039
     matchConfidence: high
     cooking: boiled
   - raw: 750 ml vegetable broth
@@ -80,7 +80,7 @@ ingredients:
     item: fine salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: ground black pepper, 1 pinch
@@ -113,24 +113,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1556
-    protein_g: 6.6
+    energyKcal: 367
+    energyKj: 1536
+    protein_g: 7.3
     fat_g: 17.9
     satFat_g: 2.5
     carbs_g: 47
-    fiber_g: 6.9
-    sugar_g: 12.3
-    sodium_mg: 697
-    availableCarb_g: 40.1
+    fiber_g: 6.3
+    sugar_g: 8.5
+    sodium_mg: 716
+    availableCarb_g: 40.7
   glycemic:
-    gi: 49
-    gl: 19
+    gi: 45
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 33
   nutriScore:
     grade: C
     points: 3
@@ -138,47 +138,46 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 4
-    band: low
-    nrf: 28.8
-    nr: 40.5
-    lim: 11.6
+    score: 2
+    band: poor
+    nrf: 18.2
+    nr: 30.2
+    lim: 12
     penalties:
-      satFat: 3.4
-      freeSugar: 0.1
-      sodium: 8.2
-    coverage: 1
+      satFat: 3.3
+      freeSugar: 0.2
+      sodium: 8.5
+    coverage: 0.86
     energySources:
       - name: "chestnuts"
-        pct: 22
+        pct: 25
       - name: "whole-wheat baguette"
-        pct: 19
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 54
-    manganese: 33
-    vitE: 30
-    vitC: 28
-    thiamin: 27
-    folate: 20
+    vitE: 25
+    folate: 23
+    copper: 21
+    thiamin: 19
     selenium: 18
-    vitB6: 17
-    magnesium: 17
-    potassium: 17
-    phosphorus: 15
-    riboflavin: 13
-    niacin: 13
-    iron: 11
+    niacin: 16
+    vitB6: 16
+    magnesium: 13
+    potassium: 13
+    riboflavin: 12
+    phosphorus: 12
+    pantothenicAcid: 11
+    manganese: 10
   processing:
-    minimallyProcessedPct: 62.9
+    minimallyProcessedPct: 37.9
     ultraProcessedPct: 15.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -186,15 +185,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.964
+    load: 27.278
     ratios:
-      oligos: 27.964
+      oligos: 27.278
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 5.059
-      gos_g: 0.694
+      fructan_g: 5.004
+      gos_g: 0.58
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
@@ -203,7 +202,13 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

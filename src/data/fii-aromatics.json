@@ -25,24 +25,17 @@
       "effect": -0.301,
       "foods": {
         "170000": { "form": "fresh", "doseG": 40 },
-        "790577": { "form": "fresh (red)", "doseG": 40 },
-        "1104962": { "form": "fresh (white)", "doseG": 40 },
-        "790646": { "form": "fresh (yellow)", "doseG": 40 },
+        "170002": { "form": "dehydrated flakes", "doseG": 4.6 },
+        "170003": { "form": "canned", "doseG": 40 },
         "170008": { "form": "fresh (sweet)", "doseG": 40 },
-        "170499": { "form": "shallot, fresh", "doseG": 40 },
+        "170082": { "form": "shallot, freeze-dried", "doseG": 8.3 },
         "170410": { "form": "frozen, chopped", "doseG": 40 },
         "170412": { "form": "frozen, whole", "doseG": 40 },
-        "170001": { "form": "boiled", "doseG": 40 },
-        "170100": { "form": "boiled, salted", "doseG": 40 },
-        "170411": { "form": "frozen, boiled", "doseG": 40 },
-        "170101": { "form": "frozen, boiled, salted", "doseG": 40 },
-        "170413": { "form": "frozen whole, boiled", "doseG": 40 },
-        "170507": { "form": "frozen whole, boiled, salted", "doseG": 40 },
-        "170003": { "form": "canned", "doseG": 40 },
-        "170004": { "form": "sautéed", "doseG": 25 },
-        "170002": { "form": "dehydrated flakes", "doseG": 4.6 },
+        "170499": { "form": "shallot, fresh", "doseG": 40 },
         "171327": { "form": "powder", "doseG": 4.7 },
-        "170082": { "form": "shallot, freeze-dried", "doseG": 8.3 }
+        "1104962": { "form": "fresh (white)", "doseG": 40 },
+        "89034234": { "form": "fresh (red)", "doseG": 40 },
+        "91000344": { "form": "fresh (yellow)", "doseG": 40 }
       }
     },
     "saffron": {
@@ -57,8 +50,8 @@
       "effect": -0.102,
       "foods": {
         "170938": { "form": "thyme, dried", "doseG": 0.5 },
-        "173470": { "form": "thyme, fresh", "doseG": 1.4 },
-        "171328": { "form": "oregano, dried", "doseG": 0.5 }
+        "171328": { "form": "oregano, dried", "doseG": 0.5 },
+        "173470": { "form": "thyme, fresh", "doseG": 1.4 }
       }
     },
     "rosemary": {

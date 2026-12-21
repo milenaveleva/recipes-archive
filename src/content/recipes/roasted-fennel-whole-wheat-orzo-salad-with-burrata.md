@@ -78,7 +78,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -110,27 +110,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1109
-    energyKj: 4640
-    protein_g: 37.4
+    energyKcal: 1091
+    energyKj: 4563
+    protein_g: 36.9
     fat_g: 70.6
-    satFat_g: 24.4
-    carbs_g: 93.1
-    fiber_g: 17.2
-    sugar_g: 20.1
-    sodium_mg: 1617
-    availableCarb_g: 75.9
+    satFat_g: 24.3
+    carbs_g: 88.8
+    fiber_g: 15.8
+    sugar_g: 16.8
+    sodium_mg: 1547
+    availableCarb_g: 73
   glycemic:
-    gi: 42
+    gi: 44
     gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -142,19 +142,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.1
-    nr: 42.4
-    lim: 17.4
+    nrf: 22.7
+    nr: 40
+    lim: 17.3
     penalties:
-      satFat: 11
+      satFat: 11.2
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "burrata cheeses"
-        pct: 33
+        pct: 34
       - name: "whole-wheat orzo pasta"
-        pct: 25
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,23 +164,23 @@ nutrition:
     vitK: 171
     selenium: 117
     copper: 88
-    vitC: 85
-    magnesium: 52
-    vitE: 50
-    vitA: 43
+    vitC: 81
+    vitE: 48
+    magnesium: 46
     niacin: 42
-    calcium: 41
     folate: 40
+    calcium: 39
+    vitA: 38
     zinc: 37
     phosphorus: 36
-    iron: 35
     thiamin: 32
     pantothenicAcid: 31
-    potassium: 29
+    iron: 29
+    potassium: 26
     riboflavin: 24
     vitB6: 24
   processing:
-    minimallyProcessedPct: 67
+    minimallyProcessedPct: 66.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -188,23 +188,38 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.176
+    load: 5.69
     ratios:
-      oligos: 5.06
-      fructose: 1.56
-      polyols: 0.671
+      oligos: 4.652
+      fructose: 1.569
+      polyols: 0.507
       lactose: 0
     perServing:
-      fructan_g: 0.902
-      gos_g: 0.203
-      excessFructose_g: 0.234
+      fructan_g: 0.821
+      gos_g: 0.202
+      excessFructose_g: 0.235
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.134
+      mannitol_g: 0.101
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

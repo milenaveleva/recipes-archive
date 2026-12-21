@@ -59,7 +59,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: boiled
   - raw: 3 cloves garlic
@@ -126,7 +126,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 320 g brown basmati rice, dry
@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2879
-    protein_g: 19.5
+    energyKcal: 676
+    energyKj: 2829
+    protein_g: 19.4
     fat_g: 21.2
     satFat_g: 9.4
-    carbs_g: 110.5
-    fiber_g: 14.5
-    sugar_g: 16.4
-    sodium_mg: 852
-    availableCarb_g: 95.9
+    carbs_g: 107.7
+    fiber_g: 13.8
+    sugar_g: 14.2
+    sodium_mg: 819
+    availableCarb_g: 93.9
   glycemic:
     gi: 56
     gl: 53
@@ -176,7 +176,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 1
@@ -191,13 +191,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 40.4
-    lim: 12.3
+    nrf: 26.4
+    nr: 38.6
+    lim: 12.2
     penalties:
       satFat: 6.9
       freeSugar: 0.1
-      sodium: 5.4
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -205,7 +205,7 @@ nutrition:
       - name: "chickpeas"
         pct: 24
       - name: "reduced-fat coconut milk"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -215,21 +215,21 @@ nutrition:
     niacin: 50
     thiamin: 49
     vitB6: 47
-    magnesium: 44
+    magnesium: 43
     folate: 42
-    iron: 39
     phosphorus: 38
+    iron: 36
     zinc: 33
     pantothenicAcid: 32
-    vitC: 30
-    potassium: 28
     selenium: 28
-    vitE: 27
+    vitC: 27
+    potassium: 27
+    vitE: 26
     riboflavin: 18
     choline: 17
-    calcium: 11
+    calcium: 10
   processing:
-    minimallyProcessedPct: 83.9
+    minimallyProcessedPct: 83.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -237,23 +237,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.375
+    load: 13.04
     ratios:
-      oligos: 12.126
-      fructose: 2.139
-      polyols: 0.357
+      oligos: 11.809
+      fructose: 2.146
+      polyols: 0.316
       lactose: 0
     perServing:
-      fructan_g: 2.142
-      gos_g: 0.671
-      excessFructose_g: 0.321
+      fructan_g: 2.08
+      gos_g: 0.67
+      excessFructose_g: 0.322
       lactose_g: 0
       sorbitol_g: 0.076
-      mannitol_g: 0.067
+      mannitol_g: 0.051
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -68,7 +68,7 @@ ingredients:
     group: Pasta and sauce
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 167749
+    fdcId: 169103
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp salt
@@ -78,7 +78,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -116,11 +116,11 @@ nutrition:
     protein_g: 23.2
     fat_g: 21.2
     satFat_g: 4.8
-    carbs_g: 79.2
-    fiber_g: 12.4
-    sugar_g: 5.5
-    sodium_mg: 916
-    availableCarb_g: 66.8
+    carbs_g: 79
+    fiber_g: 12.5
+    sugar_g: 5.7
+    sodium_mg: 905
+    availableCarb_g: 66.1
   glycemic:
     gi: 50
     gl: 33
@@ -128,7 +128,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 1
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 56
-    lim: 11.5
+    nrf: 44.4
+    nr: 55.8
+    lim: 11.4
     penalties:
       satFat: 4.2
       freeSugar: 0.3
-      sodium: 7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
@@ -164,7 +164,7 @@ nutrition:
     manganese: 139
     selenium: 136
     vitK: 106
-    vitC: 103
+    vitC: 102
     copper: 55
     niacin: 40
     phosphorus: 37
@@ -188,16 +188,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.451
+    load: 7.93
     ratios:
-      oligos: 6.078
-      fructose: 1.957
+      oligos: 5.531
+      fructose: 2.009
       polyols: 2.51
       lactose: 0.279
     perServing:
-      fructan_g: 1.031
-      gos_g: 0.274
-      excessFructose_g: 0.294
+      fructan_g: 0.925
+      gos_g: 0.271
+      excessFructose_g: 0.301
       lactose_g: 0.279
       sorbitol_g: 0.502
       mannitol_g: 0
@@ -205,6 +205,17 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

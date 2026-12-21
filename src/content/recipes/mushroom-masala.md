@@ -75,7 +75,7 @@ ingredients:
     item: vegetable oil
     grams: 40.8
     milliliters: 44.3604
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: fried
   - raw: 1 bell pepper, cubed
@@ -149,7 +149,7 @@ ingredients:
     item: ground coriander
     grams: 3.3
     milliliters: 9.85784
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tsp red chilli powder
@@ -174,23 +174,23 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 758
-    protein_g: 4.8
-    fat_g: 12.5
+    energyKcal: 183
+    energyKj: 764
+    protein_g: 4.4
+    fat_g: 12.4
     satFat_g: 2.9
-    carbs_g: 16.4
+    carbs_g: 16.2
     fiber_g: 4.1
-    sugar_g: 7.1
-    sodium_mg: 264
-    availableCarb_g: 12.2
+    sugar_g: 5.9
+    sodium_mg: 254
+    availableCarb_g: 12.1
   glycemic:
-    gi: 25
+    gi: 24
     gl: 3
     giBand: low
     glBand: low
@@ -211,17 +211,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.6
-    nr: 79.9
-    lim: 14.2
+    nrf: 63.5
+    nr: 77.5
+    lim: 14
     penalties:
       satFat: 7.9
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6
     coverage: 1
     energySources:
       - name: "vegetable oil"
-        pct: 50
+        pct: 49
       - name: "onions"
         pct: 12
       - name: "white mushrooms"
@@ -229,7 +229,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 57
+    vitC: 56
     copper: 41
     riboflavin: 28
     manganese: 27
@@ -238,14 +238,14 @@ nutrition:
     vitB6: 21
     pantothenicAcid: 19
     vitE: 15
+    potassium: 14
     selenium: 14
-    potassium: 13
-    iron: 12
     vitA: 11
     thiamin: 11
+    iron: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.8
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -253,23 +253,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.233
+    load: 17.697
     ratios:
-      oligos: 16.191
-      fructose: 0.827
-      polyols: 3.258
+      oligos: 15.376
+      fructose: 1.478
+      polyols: 3.163
       lactose: 0
     perServing:
-      fructan_g: 3.102
-      gos_g: 0.14
-      excessFructose_g: 0.124
+      fructan_g: 2.943
+      gos_g: 0.136
+      excessFructose_g: 0.222
       lactose_g: 0
-      sorbitol_g: 0.097
-      mannitol_g: 1.207
+      sorbitol_g: 0.094
+      mannitol_g: 1.171
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

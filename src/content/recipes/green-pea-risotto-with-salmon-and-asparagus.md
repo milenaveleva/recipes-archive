@@ -57,7 +57,7 @@ ingredients:
     quantity: 12
     item: spears green asparagus
     grams: 200
-    fdcId: 2710823
+    fdcId: 84000155
     matchConfidence: high
     cooking: fried
   - raw: 1 small onion
@@ -141,7 +141,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -153,24 +153,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 933
-    energyKj: 3905
-    protein_g: 35.3
+    energyKcal: 932
+    energyKj: 3901
+    protein_g: 35.8
     fat_g: 54.4
     satFat_g: 10.7
-    carbs_g: 76.5
-    fiber_g: 5.7
+    carbs_g: 75.7
+    fiber_g: 5.8
     sugar_g: 7.6
-    sodium_mg: 2438
-    availableCarb_g: 70.9
+    sodium_mg: 2432
+    availableCarb_g: 69.9
   glycemic:
     gi: 59
-    gl: 42
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 3
@@ -178,20 +178,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 2
     band: poor
-    nrf: 14.8
-    nr: 32.1
-    lim: 17.3
+    nrf: 15.5
+    nr: 33
+    lim: 17.4
     penalties:
       satFat: 5.7
-      freeSugar: 0.2
-      sodium: 11.4
+      freeSugar: 0.4
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -207,24 +207,24 @@ nutrition:
     vitB12: 105
     niacin: 87
     vitB6: 69
-    vitE: 59
+    vitE: 61
+    thiamin: 60
     vitK: 58
-    thiamin: 57
-    pantothenicAcid: 56
-    selenium: 52
-    copper: 51
+    pantothenicAcid: 55
+    selenium: 50
     phosphorus: 49
+    copper: 47
     vitD: 44
     magnesium: 41
-    riboflavin: 37
-    vitC: 30
-    zinc: 29
-    vitA: 23
-    potassium: 20
+    riboflavin: 36
+    vitC: 33
+    zinc: 28
+    vitA: 22
+    potassium: 21
     folate: 19
+    iron: 19
     choline: 18
     calcium: 18
-    iron: 18
   processing:
     minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
@@ -234,15 +234,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.147
+    load: 11.01
     ratios:
-      oligos: 10.231
-      fructose: 1.566
+      oligos: 10.093
+      fructose: 1.57
       polyols: 0.247
       lactose: 0.019
     perServing:
-      fructan_g: 1.949
-      gos_g: 0.114
+      fructan_g: 1.922
+      gos_g: 0.113
       excessFructose_g: 0.235
       lactose_g: 0.019
       sorbitol_g: 0
@@ -251,7 +251,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

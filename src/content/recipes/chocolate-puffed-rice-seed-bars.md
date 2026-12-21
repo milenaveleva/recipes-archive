@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: sunflower seeds
     grams: 70
-    fdcId: 170562
+    fdcId: 84008215
     matchConfidence: high
     cooking: baked
   - raw: 65 g pumpkin seeds
@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: chia seeds
     grams: 20
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
   - raw: 20 g hulled hemp seeds
@@ -96,7 +96,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp cacao powder
@@ -119,16 +119,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 667
-    protein_g: 4.7
+    energyKcal: 160
+    energyKj: 670
+    protein_g: 4.9
     fat_g: 12.4
-    satFat_g: 1.4
-    carbs_g: 10.2
+    satFat_g: 1.5
+    carbs_g: 9.9
     fiber_g: 2.4
-    sugar_g: 6.1
-    sodium_mg: 12
-    availableCarb_g: 7.9
+    sugar_g: 6
+    sodium_mg: 11
+    availableCarb_g: 7.4
   glycemic:
     gi: 49
     gl: 4
@@ -136,25 +136,25 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 83
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 48.5
+    nrf: 38.3
+    nr: 49.9
     lim: 11.6
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 6.8
       sodium: 0.3
     coverage: 1
@@ -168,10 +168,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 31
-    manganese: 28
-    vitE: 26
-    magnesium: 19
+    copper: 33
+    manganese: 30
+    vitE: 28
+    magnesium: 20
     phosphorus: 12
     zinc: 10
   processing:
@@ -183,15 +183,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.703
+    load: 2.646
     ratios:
-      oligos: 0.795
+      oligos: 0.682
       fructose: 2.305
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.146
-      gos_g: 0.081
+      fructan_g: 0.131
+      gos_g: 0.074
       excessFructose_g: 0.346
       lactose_g: 0.001
       sorbitol_g: 0
@@ -200,6 +200,19 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

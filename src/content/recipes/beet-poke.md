@@ -84,7 +84,7 @@ ingredients:
     note: toasted
     grams: 2.7
     milliliters: 4.92892
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 40 g cilantro, fresh
@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2225
-    protein_g: 13.5
-    fat_g: 26.4
-    satFat_g: 3.7
-    carbs_g: 71.6
-    fiber_g: 21.4
-    sugar_g: 42.5
-    sodium_mg: 687
-    availableCarb_g: 50.1
+    energyKcal: 523
+    energyKj: 2186
+    protein_g: 13.4
+    fat_g: 25.7
+    satFat_g: 4.3
+    carbs_g: 70
+    fiber_g: 20
+    sugar_g: 42.4
+    sodium_mg: 685
+    availableCarb_g: 49.9
   glycemic:
     gi: 53
     gl: 26
@@ -147,42 +147,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.9
-    nr: 86
-    lim: 10.1
+    nrf: 69.9
+    nr: 80.7
+    lim: 10.8
     penalties:
-      satFat: 3.5
+      satFat: 4.1
       freeSugar: 1
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "beets"
-        pct: 33
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "avocado"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 178
     folate: 122
-    vitC: 98
-    copper: 91
-    manganese: 86
-    vitA: 61
+    vitC: 97
+    manganese: 85
+    copper: 83
     potassium: 51
     magnesium: 49
-    vitB6: 42
+    vitB6: 41
     pantothenicAcid: 39
     vitE: 38
-    iron: 36
-    riboflavin: 35
+    vitA: 36
+    iron: 35
+    riboflavin: 34
     zinc: 26
     niacin: 24
     thiamin: 23
     phosphorus: 23
-    calcium: 20
+    calcium: 18
   processing:
     minimallyProcessedPct: 96.7
     ultraProcessedPct: 0
@@ -192,14 +192,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.496
+    load: 28.487
     ratios:
-      oligos: 19.717
+      oligos: 19.707
       fructose: 17.153
       polyols: 0.406
       lactose: 0
     perServing:
-      fructan_g: 3.607
+      fructan_g: 3.605
       gos_g: 0.359
       excessFructose_g: 2.573
       lactose_g: 0
@@ -210,6 +210,13 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

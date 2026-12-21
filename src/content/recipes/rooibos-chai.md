@@ -121,11 +121,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -17.2
+    nrf: -17.1
     nr: 27.6
     lim: 44.7
     penalties:
-      satFat: 44.3
+      satFat: 44.4
       freeSugar: 0
       sodium: 0.4
     coverage: 1
@@ -146,23 +146,28 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.447
+    load: 0.445
     ratios:
-      oligos: 0.238
+      oligos: 0.237
       fructose: 0.021
-      polyols: 0.308
+      polyols: 0.306
       lactose: 0
     perServing:
       fructan_g: 0.057
       gos_g: 0.012
       excessFructose_g: 0.003
       lactose_g: 0
-      sorbitol_g: 0.062
+      sorbitol_g: 0.061
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

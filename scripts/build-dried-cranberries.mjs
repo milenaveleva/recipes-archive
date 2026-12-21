@@ -12,8 +12,8 @@
  * capped at 1. Minerals are not given this loss: in 171723 they also leach into the syrup,
  * which plain drying does not do.
  *
- * Writes the record into src/data/custom-foods.json (re-injected by scripts/usda-brands.mjs on
- * every rebuild) and replaces it in src/data/usda-foods.json, so no rebuild is needed now.
+ * Writes the record into src/data/custom-foods.json (merged as a custom record by
+ * scripts/merge-tables.mjs on every rebuild) and replaces it in src/data/usda-foods.json, so no rebuild is needed now.
  * Idempotent.
  *
  * Usage: node scripts/build-dried-cranberries.mjs

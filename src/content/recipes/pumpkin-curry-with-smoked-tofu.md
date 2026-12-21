@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: smoked tofu
     grams: 300
-    fdcId: 82020912
+    fdcId: 92006866
     matchConfidence: high
     cooking: boiled
   - raw: 40 g tomato paste
@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: tomato paste
     grams: 40
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: medium
     cooking: boiled
   - raw: 160 ml reduced-fat coconut milk
@@ -125,29 +125,29 @@ ingredients:
     item: salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2361
+    energyKcal: 551
+    energyKj: 2305
     protein_g: 20.8
     fat_g: 17.1
     satFat_g: 5.3
-    carbs_g: 83.6
-    fiber_g: 8.3
-    sugar_g: 9.3
-    sodium_mg: 790
-    availableCarb_g: 75.2
+    carbs_g: 81.5
+    fiber_g: 8.4
+    sugar_g: 9.4
+    sodium_mg: 781
+    availableCarb_g: 73.1
   glycemic:
-    gi: 60
+    gi: 61
     gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 1
@@ -160,29 +160,28 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.8
-    nr: 51.7
-    lim: 10.9
+    score: 4
+    band: low
+    nrf: 31.3
+    nr: 42.4
+    lim: 11.1
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0.1
-      sodium: 6.1
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 52
+        pct: 53
       - name: "smoked tofu"
-        pct: 22
+        pct: 20
       - name: "Hokkaido pumpkin"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 155
-    vitA: 71
-    copper: 65
+    copper: 66
     magnesium: 55
     vitB6: 43
     niacin: 40
@@ -198,25 +197,26 @@ nutrition:
     vitE: 19
     riboflavin: 15
     folate: 15
+    vitA: 14
   processing:
-    minimallyProcessedPct: 70.7
-    ultraProcessedPct: 0.2
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 0.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.914
+    load: 18.008
     ratios:
-      oligos: 17.214
-      fructose: 0.26
+      oligos: 16.295
+      fructose: 0.286
       polyols: 3.14
       lactose: 0
     perServing:
-      fructan_g: 3.222
-      gos_g: 0.283
-      excessFructose_g: 0.039
+      fructan_g: 3.043
+      gos_g: 0.279
+      excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0.033
       mannitol_g: 1.223
@@ -224,9 +224,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

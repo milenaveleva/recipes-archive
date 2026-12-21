@@ -159,20 +159,20 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 818
-    energyKj: 3423
-    protein_g: 27
-    fat_g: 32.4
-    satFat_g: 5.5
-    carbs_g: 125.7
-    fiber_g: 31.5
-    sugar_g: 42.6
-    sodium_mg: 320
-    availableCarb_g: 94.1
+    energyKcal: 789
+    energyKj: 3302
+    protein_g: 26.8
+    fat_g: 32
+    satFat_g: 5
+    carbs_g: 120
+    fiber_g: 30.2
+    sugar_g: 39.9
+    sodium_mg: 211
+    availableCarb_g: 85.8
   glycemic:
-    gi: 53
-    gl: 49
-    giBand: low
+    gi: 57
+    gl: 48
+    giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -191,43 +191,43 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 96.7
-    nr: 102
-    lim: 5.3
+    nrf: 94.1
+    nr: 98.7
+    lim: 4.6
     penalties:
-      satFat: 3.4
+      satFat: 3.2
       freeSugar: 0.3
-      sodium: 1.7
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "white sweet potato"
-        pct: 27
+        pct: 28
       - name: "pumpkin seeds"
-        pct: 20
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 321
-    vitC: 258
+    vitC: 243
     manganese: 193
     copper: 146
     folate: 103
-    magnesium: 94
-    potassium: 84
+    magnesium: 90
     pantothenicAcid: 83
-    iron: 79
+    potassium: 79
     vitB6: 77
+    iron: 72
     phosphorus: 68
-    vitA: 65
-    vitE: 57
+    vitA: 54
+    vitE: 49
     zinc: 49
     riboflavin: 45
     niacin: 41
     thiamin: 40
     choline: 40
-    calcium: 32
+    calcium: 31
     selenium: 16
   processing:
     minimallyProcessedPct: 100
@@ -238,24 +238,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.292
+    load: 38.523
     ratios:
-      oligos: 25.863
-      fructose: 5.55
-      polyols: 22.795
+      oligos: 25.864
+      fructose: 4.998
+      polyols: 20.29
       lactose: 0.03
     perServing:
-      fructan_g: 4.596
-      gos_g: 0.739
-      excessFructose_g: 0.832
+      fructan_g: 4.598
+      gos_g: 0.737
+      excessFructose_g: 0.75
       lactose_g: 0.03
-      sorbitol_g: 0.061
-      mannitol_g: 9.057
+      sorbitol_g: 0.06
+      mannitol_g: 8.056
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

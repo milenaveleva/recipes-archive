@@ -95,83 +95,83 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 577
+    energyKcal: 135
+    energyKj: 566
     protein_g: 4
-    fat_g: 8.1
+    fat_g: 7.9
     satFat_g: 1.4
-    carbs_g: 14.7
+    carbs_g: 14.4
     fiber_g: 1.7
-    sugar_g: 7.5
-    sodium_mg: 169
-    availableCarb_g: 13
+    sugar_g: 7.3
+    sodium_mg: 30
+    availableCarb_g: 12.7
   glycemic:
-    gi: 39
+    gi: 38
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 73
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 8
-    band: high
-    nrf: 71.8
-    nr: 88.9
-    lim: 17.1
+    score: 9
+    band: excellent
+    nrf: 95.1
+    nr: 108
+    lim: 12.9
     penalties:
       satFat: 5.2
-      freeSugar: 6.6
-      sodium: 5.3
+      freeSugar: 6.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 70
+        pct: 72
       - name: "honey"
         pct: 12
       - name: "roasted red peppers"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 62
+    vitC: 87
     copper: 50
     manganese: 19
     vitB6: 15
-    magnesium: 15
+    magnesium: 14
     zinc: 11
     iron: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 92.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.66
+    load: 6.181
     ratios:
-      oligos: 5.221
-      fructose: 2.781
+      oligos: 4.731
+      fructose: 2.801
       polyols: 0.099
       lactose: 0
     perServing:
-      fructan_g: 0.732
-      gos_g: 0.511
-      excessFructose_g: 0.417
+      fructan_g: 0.642
+      gos_g: 0.504
+      excessFructose_g: 0.42
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0
@@ -179,7 +179,17 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

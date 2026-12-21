@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: feta cheese
     grams: 150
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: high
     cooking: raw
   - raw: 60 g shelled walnuts
@@ -58,7 +58,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 200 g cherry tomatoes
@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: raw
   - raw: 1 long cucumber
@@ -75,7 +75,7 @@ ingredients:
     quantity: 1
     item: long cucumber
     grams: 300
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 1 bunch fresh parsley
@@ -141,7 +141,7 @@ ingredients:
     item: fine salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -159,50 +159,50 @@ ingredients:
     quantity: 4
     item: whole-wheat pita breads
     grams: 240
-    fdcId: 174916
+    fdcId: 87003709
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 784
-    energyKj: 3279
-    protein_g: 34
-    fat_g: 31.3
-    satFat_g: 8
-    carbs_g: 100.5
+    energyKcal: 793
+    energyKj: 3319
+    protein_g: 35.9
+    fat_g: 31.7
+    satFat_g: 8.4
+    carbs_g: 98.9
     fiber_g: 21
-    sugar_g: 17
-    sodium_mg: 743
-    availableCarb_g: 79.6
+    sugar_g: 17.2
+    sodium_mg: 964
+    availableCarb_g: 77.8
   glycemic:
     gi: 46
-    gl: 37
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 37.8
-    nr: 47.4
-    lim: 9.6
+    nrf: 36.6
+    nr: 47.7
+    lim: 11.1
     penalties:
-      satFat: 5.1
-      freeSugar: 0.4
-      sodium: 4.1
+      satFat: 5.3
+      freeSugar: 0.5
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "mung beans"
@@ -214,29 +214,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 125
-    copper: 120
-    manganese: 116
-    folate: 79
+    vitK: 130
+    copper: 117
+    manganese: 117
+    folate: 77
     selenium: 72
     thiamin: 57
-    magnesium: 51
-    iron: 50
+    iron: 52
+    magnesium: 50
     phosphorus: 47
+    pantothenicAcid: 46
     riboflavin: 45
-    pantothenicAcid: 45
     zinc: 44
     vitB6: 43
-    vitC: 38
-    potassium: 28
-    calcium: 27
+    vitC: 42
+    potassium: 29
+    calcium: 28
     vitB12: 26
     niacin: 25
-    vitE: 21
     choline: 20
-    vitA: 13
+    vitE: 19
+    vitA: 12
   processing:
-    minimallyProcessedPct: 67.3
+    minimallyProcessedPct: 67.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -244,24 +244,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.171
+    load: 21.948
     ratios:
-      oligos: 18.743
-      fructose: 6.152
-      polyols: 0.685
+      oligos: 18.523
+      fructose: 6.147
+      polyols: 0.683
       lactose: 0.019
     perServing:
-      fructan_g: 3.577
-      gos_g: 1.321
-      excessFructose_g: 0.923
+      fructan_g: 3.535
+      gos_g: 1.318
+      excessFructose_g: 0.922
       lactose_g: 0.019
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0.137
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -263,16 +263,26 @@ export function scoreRecipe(
   return { macro, scores };
 }
 
-/** Credit line per national food-composition table, keyed by a matched food's `source` tag. */
+/**
+ * Credit line per national food-composition table, keyed by the table tag a matched food's
+ * `source` or `src` names (scripts/build-food-db.mjs), in the merge's table order.
+ */
 export const NATIONAL_TABLE_CREDITS: Record<string, string> = {
-  'JP-MEXT': 'MEXT Standard Tables of Food Composition in Japan 2020',
-  'FR-CIQUAL': 'ANSES Ciqual French food composition table 2020',
   'UK-COFID': 'McCance and Widdowson\'s Composition of Foods Integrated Dataset 2021 (CoFID)',
+  'FR-CIQUAL': 'ANSES Ciqual French food composition table 2025',
   'AU-AFCD': 'FSANZ Australian Food Composition Database Release 3',
-  'CH-SWISS': 'Swiss Food Composition Database V 7.1 (FSVO)',
+  'CA-CNF': 'Canadian Nutrient File 2026 (Health Canada)',
+  'DE-BLS': 'Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)',
+  'CH-SWISS': 'Swiss Food Composition Database (FSVO)',
+  'SE-SLV': 'Livsmedelsverket Swedish food composition database',
+  'NO-MVT': 'Matvaretabellen 2026 (Norwegian Food Safety Authority)',
+  'FI-FINELI': 'Fineli Finnish food composition database Release 20 (THL)',
   'DK-FRIDA': 'Frida Danish Food Composition Database 6.1 (DTU Food Institute)',
   'PT-INSA': 'Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026',
   'IT-CREA': 'Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)',
+  'JP-MEXT': 'MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement',
+  'TW-FDA': 'Taiwan FDA Food Nutrition Database',
+  'BR-TACO': 'TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)',
 };
 
 /** Credit line for the inflammation score (inflammatory-potential estimate). */
@@ -290,8 +300,9 @@ export const COOKING_FACTORS_CREDIT = 'USDA Nutrient Retention Factors Release 6
  * non-excluded ingredient's matched food comes from (in NATIONAL_TABLE_CREDITS order, so
  * the list is stable), the cooking factor tables when at least one contributing
  * ingredient actually had retention/yield applied (`cookingApplies`), and one line per
- * score present. Credits follow the matched food's own `source`; per-field gap-fill
- * provenance is not a matched-food source and is not credited here.
+ * score present. Credits follow every table the matched food's values come from (its `src`,
+ * else its own `source`); per-field gap-fill provenance is not a matched-food source and is
+ * not credited here.
  */
 export function dataSourcesFor(
   scores: ScoreResult,
@@ -302,7 +313,7 @@ export function dataSourcesFor(
   const matched = ingredients
     .filter((i) => !i.excludeFromNutrition && i.fdcId != null)
     .map((i) => ({ ing: i, food: foodById.get(i.fdcId!) }));
-  const used = new Set(matched.map((m) => m.food?.source));
+  const used = new Set(matched.flatMap((m) => m.food?.src ?? [m.food?.source]));
   for (const [tag, credit] of Object.entries(NATIONAL_TABLE_CREDITS)) if (used.has(tag)) sources.push(credit);
   const cooked = matched.some(
     ({ ing, food }) => ing.grams != null && ing.grams > 0 && food?.n != null && cookingApplies(food, ing.cooking),

@@ -24,7 +24,7 @@ ingredients:
     item: millet
     note: dry
     grams: 160
-    fdcId: 169702
+    fdcId: 94704962
     matchConfidence: high
     cooking: boiled
   - raw: 500 ml water
@@ -45,7 +45,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 2 pears
@@ -62,7 +62,7 @@ ingredients:
     unit: g
     item: goat cheese
     grams: 120
-    fdcId: 173435
+    fdcId: 87000098
     matchConfidence: high
     cooking: raw
   - raw: 80 g arugula
@@ -99,7 +99,7 @@ ingredients:
     item: balsamic vinegar
     grams: 21.6
     milliliters: 20
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: raw
   - raw: 15 g honey
@@ -123,27 +123,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 903
-    energyKj: 3779
-    protein_g: 25.9
-    fat_g: 47.1
-    satFat_g: 13
-    carbs_g: 99.4
-    fiber_g: 15.6
-    sugar_g: 27.3
-    sodium_mg: 373
-    availableCarb_g: 79.8
+    energyKcal: 898
+    energyKj: 3756
+    protein_g: 25.7
+    fat_g: 47.8
+    satFat_g: 13.5
+    carbs_g: 99.2
+    fiber_g: 11.4
+    sugar_g: 29
+    sodium_mg: 349
+    availableCarb_g: 84.2
   glycemic:
-    gi: 67
-    gl: 53
+    gi: 66
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -155,44 +155,45 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.8
-    nr: 34.2
-    lim: 10.4
+    nrf: 20.5
+    nr: 31.1
+    lim: 10.6
     penalties:
-      satFat: 7.2
+      satFat: 7.5
       freeSugar: 1.4
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 20
       - name: "goat cheese"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 154
-    manganese: 89
-    vitE: 57
-    riboflavin: 57
+    copper: 107
+    manganese: 87
+    vitE: 58
     vitK: 55
-    magnesium: 45
-    vitB6: 43
-    phosphorus: 39
+    magnesium: 41
+    riboflavin: 33
+    phosphorus: 33
     niacin: 32
-    thiamin: 31
-    iron: 29
+    selenium: 32
+    zinc: 31
     folate: 27
-    pantothenicAcid: 26
-    zinc: 26
+    vitB6: 26
     vitA: 25
-    calcium: 17
+    thiamin: 23
+    iron: 22
+    pantothenicAcid: 19
+    potassium: 15
     vitC: 14
-    potassium: 14
+    calcium: 14
   processing:
-    minimallyProcessedPct: 82.5
+    minimallyProcessedPct: 80.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,23 +201,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 71.459
+    load: 71.403
     ratios:
-      oligos: 2.336
+      oligos: 2.227
       fructose: 49.126
-      polyols: 20.703
+      polyols: 20.701
       lactose: 0.924
     perServing:
-      fructan_g: 0.592
-      gos_g: 0.079
+      fructan_g: 0.578
+      gos_g: 0.072
       excessFructose_g: 7.369
       lactose_g: 0.924
-      sorbitol_g: 4.141
+      sorbitol_g: 4.14
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

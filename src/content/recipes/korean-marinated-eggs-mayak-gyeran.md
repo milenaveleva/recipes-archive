@@ -31,7 +31,7 @@ ingredients:
     note: for the cooking water
     grams: 12.2
     milliliters: 9.85784
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
@@ -91,7 +91,7 @@ ingredients:
     item: sesame seeds
     grams: 9
     milliliters: 14.7868
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 240 ml low-sodium soy sauce
@@ -139,15 +139,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 145
-    energyKj: 605
+    energyKj: 606
     protein_g: 8.4
-    fat_g: 6.3
+    fat_g: 6.4
     satFat_g: 1.8
-    carbs_g: 14.5
-    fiber_g: 0.4
+    carbs_g: 14.3
+    fiber_g: 0.5
     sugar_g: 12.3
     sodium_mg: 730
-    availableCarb_g: 14
+    availableCarb_g: 13.8
   glycemic:
     gi: 51
     gl: 7
@@ -155,7 +155,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: D
     points: 16
@@ -170,12 +170,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.9
-    nr: 43.5
+    nrf: -1.8
+    nr: 42.6
     lim: 44.4
     penalties:
       satFat: 6.2
-      freeSugar: 16.3
+      freeSugar: 16.2
       sodium: 21.9
     coverage: 1
     energySources:
@@ -193,29 +193,28 @@ nutrition:
     riboflavin: 21
     vitB12: 16
     pantothenicAcid: 14
-    manganese: 12
     phosphorus: 11
+    manganese: 11
     vitC: 10
-    copper: 10
   processing:
     minimallyProcessedPct: 92.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.48
+    load: 6.284
     ratios:
-      oligos: 2.982
-      fructose: 4.979
+      oligos: 2.574
+      fructose: 4.987
       polyols: 0.01
       lactose: 0
     perServing:
-      fructan_g: 0.576
-      gos_g: 0.049
-      excessFructose_g: 0.747
+      fructan_g: 0.509
+      gos_g: 0.034
+      excessFructose_g: 0.748
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
@@ -223,6 +222,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

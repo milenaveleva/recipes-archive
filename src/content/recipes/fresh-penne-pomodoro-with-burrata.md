@@ -91,7 +91,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: boiled
   - raw: 10 g Parmesan
@@ -126,29 +126,29 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1166
-    energyKj: 4880
-    protein_g: 34.9
-    fat_g: 81.6
-    satFat_g: 24.6
-    carbs_g: 83
-    fiber_g: 12.1
-    sugar_g: 12.7
-    sodium_mg: 724
-    availableCarb_g: 70.9
+    energyKcal: 1161
+    energyKj: 4858
+    protein_g: 34.7
+    fat_g: 81.1
+    satFat_g: 24.5
+    carbs_g: 82.7
+    fiber_g: 12.7
+    sugar_g: 12.6
+    sodium_mg: 722
+    availableCarb_g: 70.1
   glycemic:
     gi: 42
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: C
     points: 4
@@ -161,10 +161,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 2
-    band: poor
-    nrf: 19.7
-    nr: 33
+    score: 3
+    band: low
+    nrf: 20.5
+    nr: 33.8
     lim: 13.3
     penalties:
       satFat: 10.6
@@ -183,25 +183,25 @@ nutrition:
   micronutrients:
     manganese: 137
     selenium: 121
-    vitK: 112
+    vitK: 110
     copper: 80
-    vitE: 69
+    vitE: 64
+    vitC: 49
     niacin: 40
-    magnesium: 40
-    vitC: 39
-    calcium: 38
-    vitA: 35
+    magnesium: 38
+    vitA: 37
+    calcium: 37
     vitB6: 34
+    iron: 34
     phosphorus: 33
     thiamin: 32
-    iron: 32
     zinc: 32
     pantothenicAcid: 25
     folate: 25
     riboflavin: 22
     potassium: 19
   processing:
-    minimallyProcessedPct: 68.8
+    minimallyProcessedPct: 68.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -209,16 +209,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.708
+    load: 18.616
     ratios:
-      oligos: 17.454
-      fructose: 4.493
-      polyols: 0.002
+      oligos: 16.352
+      fructose: 4.518
+      polyols: 0.001
       lactose: 0.011
     perServing:
-      fructan_g: 3.381
-      gos_g: 0.165
-      excessFructose_g: 0.674
+      fructan_g: 3.166
+      gos_g: 0.16
+      excessFructose_g: 0.678
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
@@ -227,6 +227,17 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

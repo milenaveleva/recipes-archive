@@ -57,7 +57,7 @@ ingredients:
     note: 3.5% fat
     grams: 45.9
     milliliters: 44.3604
-    fdcId: 171284
+    fdcId: 81013025
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -84,19 +84,19 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 998
-    protein_g: 9.1
+    energyKcal: 240
+    energyKj: 1002
+    protein_g: 9.2
     fat_g: 14.6
     satFat_g: 5.4
     carbs_g: 18.3
     fiber_g: 2
-    sugar_g: 2.1
+    sugar_g: 2
     sodium_mg: 255
     availableCarb_g: 16.3
   glycemic:
@@ -120,13 +120,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 39.4
-    lim: 17
+    nrf: 22.2
+    nr: 39.1
+    lim: 16.9
     penalties:
       satFat: 11.3
-      freeSugar: 1
-      sodium: 4.7
+      freeSugar: 0.9
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "ricotta cheese"
@@ -152,31 +152,42 @@ nutrition:
     copper: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 29
-    ultraProcessedPct: 31.7
+    minimallyProcessedPct: 29.3
+    ultraProcessedPct: 31.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.174
+    load: 3.212
     ratios:
-      oligos: 1.211
-      fructose: 2.317
+      oligos: 1.195
+      fructose: 2.36
       polyols: 0
-      lactose: 0.505
+      lactose: 0.511
     perServing:
-      fructan_g: 0.23
-      gos_g: 0.058
-      excessFructose_g: 0.348
-      lactose_g: 0.505
+      fructan_g: 0.227
+      gos_g: 0.057
+      excessFructose_g: 0.354
+      lactose_g: 0.511
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

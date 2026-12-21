@@ -47,7 +47,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 150
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: raw
   - raw: 100 g marinated tofu
@@ -91,7 +91,7 @@ ingredients:
     item: salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 100 ml water
@@ -106,16 +106,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2171
-    protein_g: 26.4
-    fat_g: 14.3
-    satFat_g: 2.6
-    carbs_g: 82.1
-    fiber_g: 14.5
-    sugar_g: 9.1
-    sodium_mg: 361
-    availableCarb_g: 67.6
+    energyKcal: 516
+    energyKj: 2160
+    protein_g: 26.2
+    fat_g: 14
+    satFat_g: 2.5
+    carbs_g: 82.3
+    fiber_g: 14.8
+    sugar_g: 9
+    sodium_mg: 358
+    availableCarb_g: 66.9
   glycemic:
     gi: 43
     gl: 29
@@ -123,7 +123,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -2
@@ -131,24 +131,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 69.7
-    nr: 75.2
-    lim: 5.5
+    nrf: 71.4
+    nr: 76.9
+    lim: 5.4
     penalties:
-      satFat: 2.5
+      satFat: 2.4
       freeSugar: 0
       sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 54
+        pct: 55
       - name: "cashews"
         pct: 21
       - name: "broccoli"
@@ -157,9 +157,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 151
-    vitC: 139
+    vitC: 148
     selenium: 136
-    vitK: 124
+    vitK: 122
     copper: 115
     thiamin: 87
     magnesium: 51
@@ -169,13 +169,13 @@ nutrition:
     niacin: 43
     pantothenicAcid: 40
     vitB6: 37
-    iron: 33
+    iron: 34
     riboflavin: 32
     potassium: 23
     calcium: 17
-    vitE: 16
+    vitE: 13
   processing:
-    minimallyProcessedPct: 92.5
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,16 +183,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.418
+    load: 9.409
     ratios:
-      oligos: 4.52
-      fructose: 4
+      oligos: 4.521
+      fructose: 3.991
       polyols: 3
       lactose: 0.315
     perServing:
       fructan_g: 0.34
       gos_g: 0.867
-      excessFructose_g: 0.6
+      excessFructose_g: 0.599
       lactose_g: 0.315
       sorbitol_g: 0.6
       mannitol_g: 0
@@ -200,8 +200,11 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

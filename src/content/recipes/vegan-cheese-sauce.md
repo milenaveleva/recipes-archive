@@ -38,7 +38,7 @@ ingredients:
     item: yellow onion
     note: chopped
     grams: 35
-    fdcId: 790646
+    fdcId: 91000344
     matchConfidence: high
     cooking: boiled
   - raw: 35 g canned jalapeños
@@ -72,7 +72,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp apple cider vinegar
@@ -149,7 +149,7 @@ nutrition:
     carbs_g: 2.8
     fiber_g: 0.6
     sugar_g: 0.4
-    sodium_mg: 103
+    sodium_mg: 102
     availableCarb_g: 2.2
   glycemic:
     gi: 58
@@ -173,13 +173,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 67.4
-    lim: 26.8
+    nrf: 41
+    nr: 67.5
+    lim: 26.5
     penalties:
       satFat: 2.8
       freeSugar: 0.2
-      sodium: 23.8
+      sodium: 23.5
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -218,7 +218,11 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

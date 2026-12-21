@@ -18,7 +18,7 @@ ingredients:
     quantity: 0.5
     item: red onion
     grams: 55
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 1 fennel bulb
@@ -101,24 +101,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2603
-    protein_g: 21.7
-    fat_g: 28.7
-    satFat_g: 3.4
-    carbs_g: 80.7
-    fiber_g: 24.3
-    sugar_g: 33.7
-    sodium_mg: 166
-    availableCarb_g: 56.4
+    energyKcal: 584
+    energyKj: 2445
+    protein_g: 20.7
+    fat_g: 28.6
+    satFat_g: 3.2
+    carbs_g: 74.6
+    fiber_g: 22.5
+    sugar_g: 29.1
+    sodium_mg: 103
+    availableCarb_g: 52.1
   glycemic:
     gi: 36
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: -5
@@ -126,51 +126,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 8
     band: high
-    nrf: 86
-    nr: 90.2
-    lim: 4.3
+    nrf: 79.9
+    nr: 83.8
+    lim: 3.9
     penalties:
       satFat: 2.7
       freeSugar: 0.4
-      sodium: 1.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "slivered almonds"
-        pct: 25
+        pct: 27
       - name: "white beans"
         pct: 21
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 140
     vitK: 137
+    vitC: 132
     copper: 103
     manganese: 95
-    vitE: 74
+    vitE: 72
     folate: 60
-    magnesium: 55
-    potassium: 50
-    iron: 46
+    magnesium: 50
+    potassium: 44
     riboflavin: 41
-    vitA: 36
+    iron: 33
     phosphorus: 32
     pantothenicAcid: 31
     thiamin: 30
-    calcium: 30
     zinc: 29
+    calcium: 27
     vitB6: 25
     niacin: 20
     choline: 16
     selenium: 16
+    vitA: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -180,24 +180,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.709
+    load: 18.584
     ratios:
-      oligos: 15.974
+      oligos: 15.946
       fructose: 4.684
-      polyols: 0.787
+      polyols: 0.594
       lactose: 0
     perServing:
-      fructan_g: 2.852
-      gos_g: 0.718
+      fructan_g: 2.845
+      gos_g: 0.717
       excessFructose_g: 0.703
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.157
+      mannitol_g: 0.119
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

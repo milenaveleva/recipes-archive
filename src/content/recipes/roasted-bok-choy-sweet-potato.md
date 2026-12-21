@@ -26,7 +26,7 @@ ingredients:
     quantity: 4
     item: baby bok choy
     grams: 240
-    fdcId: 170390
+    fdcId: 2685572
     matchConfidence: medium
     cooking: baked
   - raw: 30 g green onions, chopped
@@ -44,7 +44,7 @@ ingredients:
     item: orange juice
     grams: 41.9
     milliliters: 40
-    fdcId: 169098
+    fdcId: 84004739
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice
@@ -123,24 +123,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 569
-    energyKj: 2381
-    protein_g: 8.9
-    fat_g: 20
+    energyKcal: 575
+    energyKj: 2406
+    protein_g: 7.8
+    fat_g: 20.1
     satFat_g: 2.7
-    carbs_g: 102.9
-    fiber_g: 12.9
-    sugar_g: 20.5
-    sodium_mg: 232
-    availableCarb_g: 90
+    carbs_g: 104.7
+    fiber_g: 13.5
+    sugar_g: 20.3
+    sodium_mg: 110
+    availableCarb_g: 91.1
   glycemic:
-    gi: 50
+    gi: 49
     gl: 45
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 5
+    measuredGiPct: 3
   nutriScore:
     grade: A
     points: 0
@@ -148,48 +148,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 85
-    nr: 90.7
-    lim: 5.8
+    nrf: 76.8
+    nr: 81.4
+    lim: 4.6
     penalties:
-      satFat: 2.4
-      freeSugar: 1.6
-      sodium: 1.8
+      satFat: 2.3
+      freeSugar: 1.4
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "Japanese sweet potato"
-        pct: 56
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 21
       - name: "baby bok choy"
-        pct: 5
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 206
-    vitK: 179
-    folate: 74
-    vitA: 73
-    manganese: 71
-    vitB6: 65
-    copper: 65
-    potassium: 42
-    thiamin: 41
+    vitC: 167
+    vitK: 88
+    vitA: 82
+    manganese: 75
+    folate: 71
+    copper: 68
     vitE: 40
-    pantothenicAcid: 35
-    magnesium: 33
-    calcium: 32
-    riboflavin: 28
-    iron: 27
-    niacin: 24
-    phosphorus: 23
-    zinc: 15
+    potassium: 40
+    vitB6: 38
+    thiamin: 30
+    pantothenicAcid: 29
+    magnesium: 29
+    calcium: 24
+    iron: 22
+    phosphorus: 22
+    niacin: 17
+    zinc: 16
+    riboflavin: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -199,24 +199,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.106
+    load: 11.127
     ratios:
-      oligos: 10.245
-      fructose: 1.204
-      polyols: 0.519
+      oligos: 10.266
+      fructose: 1.218
+      polyols: 0.505
       lactose: 0
     perServing:
-      fructan_g: 1.981
+      fructan_g: 1.986
       gos_g: 0.101
-      excessFructose_g: 0.181
+      excessFructose_g: 0.183
       lactose_g: 0
-      sorbitol_g: 0.104
+      sorbitol_g: 0.101
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

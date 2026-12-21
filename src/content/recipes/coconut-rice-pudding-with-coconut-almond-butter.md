@@ -80,16 +80,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 711
-    energyKj: 2975
+    energyKcal: 710
+    energyKj: 2970
     protein_g: 15
-    fat_g: 41.8
-    satFat_g: 21.3
-    carbs_g: 75.8
+    fat_g: 41.3
+    satFat_g: 21.2
+    carbs_g: 76.6
     fiber_g: 8.1
-    sugar_g: 9.3
-    sodium_mg: 30
-    availableCarb_g: 67.6
+    sugar_g: 9.7
+    sodium_mg: 28
+    availableCarb_g: 68.5
   glycemic:
     gi: 65
     gl: 44
@@ -97,7 +97,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 4
@@ -105,14 +105,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 18
-    nr: 33.2
+    nrf: 18.6
+    nr: 33.8
     lim: 15.1
     penalties:
       satFat: 15
@@ -132,7 +132,7 @@ nutrition:
     manganese: 198
     copper: 88
     magnesium: 58
-    vitE: 41
+    vitE: 45
     phosphorus: 37
     niacin: 33
     iron: 32
@@ -146,23 +146,23 @@ nutrition:
     folate: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 48.7
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 48.8
+    ultraProcessedPct: 1.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.809
+    load: 2.811
     ratios:
-      oligos: 1.745
+      oligos: 1.747
       fructose: 0.93
       polyols: 1.007
       lactose: 0
     perServing:
-      fructan_g: 0.389
-      gos_g: 0.134
+      fructan_g: 0.39
+      gos_g: 0.135
       excessFructose_g: 0.139
       lactose_g: 0
       sorbitol_g: 0.201
@@ -171,6 +171,14 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

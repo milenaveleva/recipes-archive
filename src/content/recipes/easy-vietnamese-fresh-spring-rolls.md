@@ -62,15 +62,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 302
+    energyKcal: 70
+    energyKj: 294
     protein_g: 2.7
-    fat_g: 3.5
-    satFat_g: 0.8
-    carbs_g: 8.1
-    fiber_g: 1.4
+    fat_g: 3.3
+    satFat_g: 0.9
+    carbs_g: 7.9
+    fiber_g: 1.1
     sugar_g: 1
-    sodium_mg: 75
+    sodium_mg: 74
     availableCarb_g: 6.7
   glycemic:
     gi: 44
@@ -87,27 +87,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 52.2
-    nr: 62.3
-    lim: 10.1
+    nrf: 51.1
+    nr: 62
+    lim: 10.9
     penalties:
-      satFat: 5.6
+      satFat: 6.3
       freeSugar: 0
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 33
+        pct: 34
       - name: "rice paper sheets"
-        pct: 28
+        pct: 29
       - name: "ripe avocado"
-        pct: 28
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -140,7 +140,14 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

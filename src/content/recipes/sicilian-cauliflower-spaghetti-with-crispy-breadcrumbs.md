@@ -88,7 +88,7 @@ ingredients:
     item: fine salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch black pepper
@@ -131,27 +131,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 558
-    energyKj: 2334
-    protein_g: 22
-    fat_g: 20.8
-    satFat_g: 4.1
-    carbs_g: 78.2
-    fiber_g: 11.9
-    sugar_g: 6.9
-    sodium_mg: 315
-    availableCarb_g: 66.3
+    energyKcal: 553
+    energyKj: 2315
+    protein_g: 22.1
+    fat_g: 20.7
+    satFat_g: 4
+    carbs_g: 77.6
+    fiber_g: 12.1
+    sugar_g: 7.4
+    sodium_mg: 293
+    availableCarb_g: 63.8
   glycemic:
-    gi: 49
+    gi: 50
     gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -163,19 +163,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 46.6
-    lim: 6.4
+    nrf: 39.9
+    nr: 46.1
+    lim: 6.2
     penalties:
-      satFat: 3.7
+      satFat: 3.6
       freeSugar: 0.3
-      sodium: 2.5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 50
+        pct: 51
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
       - name: "pine nuts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,8 +184,8 @@ nutrition:
     manganese: 162
     selenium: 129
     copper: 64
-    vitC: 60
     vitK: 59
+    vitC: 56
     niacin: 40
     phosphorus: 37
     zinc: 36
@@ -201,7 +201,7 @@ nutrition:
     choline: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 82.6
+    minimallyProcessedPct: 82.4
     ultraProcessedPct: 8.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -209,23 +209,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.898
+    load: 21.444
     ratios:
-      oligos: 9.356
-      fructose: 0.61
-      polyols: 18.603
+      oligos: 8.941
+      fructose: 0.369
+      polyols: 16.597
       lactose: 0.014
     perServing:
-      fructan_g: 1.819
-      gos_g: 0.155
-      excessFructose_g: 0.092
+      fructan_g: 1.74
+      gos_g: 0.151
+      excessFructose_g: 0.055
       lactose_g: 0.014
       sorbitol_g: 0
-      mannitol_g: 3.721
+      mannitol_g: 3.319
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: gorgonzola cheese
     grams: 150
-    fdcId: 172175
+    fdcId: 83120354
     matchConfidence: high
     cooking: raw
   - raw: 60 g walnuts
@@ -80,7 +80,7 @@ ingredients:
     item: balsamic vinegar
     grams: 21.6
     milliliters: 20
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: raw
   - raw: 15 g honey
@@ -99,7 +99,7 @@ ingredients:
     item: salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp black pepper
@@ -114,18 +114,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 664
-    energyKj: 2776
-    protein_g: 21.9
-    fat_g: 33.3
-    satFat_g: 9.9
-    carbs_g: 77.6
+    energyKcal: 666
+    energyKj: 2787
+    protein_g: 21.4
+    fat_g: 33.7
+    satFat_g: 10
+    carbs_g: 76.4
     fiber_g: 12.5
-    sugar_g: 12.4
-    sodium_mg: 1010
-    availableCarb_g: 65
+    sugar_g: 14.4
+    sodium_mg: 1029
+    availableCarb_g: 64
   glycemic:
-    gi: 58
+    gi: 59
     gl: 38
     giBand: medium
     glBand: medium
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 5
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -146,46 +146,46 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 35.9
-    lim: 15
+    nrf: 20.6
+    nr: 35.8
+    lim: 15.2
     penalties:
-      satFat: 7.4
+      satFat: 7.5
       freeSugar: 0.9
-      sodium: 6.6
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "buckwheat groats"
         pct: 42
       - name: "gorgonzola cheese"
-        pct: 20
+        pct: 19
       - name: "walnuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 99
-    copper: 95
-    magnesium: 58
+    copper: 93
+    magnesium: 57
     folate: 41
-    phosphorus: 40
-    pantothenicAcid: 39
-    vitB6: 35
-    zinc: 35
-    riboflavin: 34
+    phosphorus: 38
+    zinc: 36
+    riboflavin: 35
+    vitB6: 33
     niacin: 31
-    vitK: 25
-    selenium: 25
+    pantothenicAcid: 30
+    vitK: 26
     thiamin: 22
-    calcium: 21
-    iron: 21
-    vitB12: 19
-    potassium: 18
-    vitE: 13
+    vitB12: 20
+    calcium: 20
+    iron: 20
+    selenium: 20
+    vitE: 16
+    potassium: 16
+    vitA: 14
     choline: 12
-    vitA: 11
   processing:
-    minimallyProcessedPct: 80
+    minimallyProcessedPct: 80.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,23 +193,35 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.419
+    load: 5.357
     ratios:
-      oligos: 3.781
-      fructose: 3
-      polyols: 0.276
+      oligos: 3.725
+      fructose: 2.99
+      polyols: 0.274
       lactose: 0
     perServing:
-      fructan_g: 0.71
-      gos_g: 0.119
-      excessFructose_g: 0.45
+      fructan_g: 0.703
+      gos_g: 0.115
+      excessFructose_g: 0.448
       lactose_g: 0
       sorbitol_g: 0.031
-      mannitol_g: 0.08
+      mannitol_g: 0.079
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

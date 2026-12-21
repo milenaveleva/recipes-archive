@@ -110,7 +110,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -133,16 +133,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 530
-    energyKj: 2218
+    energyKcal: 529
+    energyKj: 2212
     protein_g: 11
     fat_g: 24.6
     satFat_g: 3.2
-    carbs_g: 69.2
-    fiber_g: 7
+    carbs_g: 68.9
+    fiber_g: 7.1
     sugar_g: 8.3
-    sodium_mg: 1493
-    availableCarb_g: 62.2
+    sodium_mg: 1483
+    availableCarb_g: 61.7
   glycemic:
     gi: 69
     gl: 43
@@ -158,19 +158,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 3
     band: low
-    nrf: 25.3
-    nr: 40.7
+    nrf: 25.2
+    nr: 40.6
     lim: 15.4
     penalties:
       satFat: 3
-      freeSugar: 0.1
+      freeSugar: 0.2
       sodium: 12.2
     coverage: 1
     energySources:
@@ -204,23 +204,23 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 59
-    ultraProcessedPct: 10.9
+    ultraProcessedPct: 10.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 48.436
+    load: 47.519
     ratios:
-      oligos: 46.41
-      fructose: 4.053
+      oligos: 45.486
+      fructose: 4.066
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 8.782
-      gos_g: 0.593
-      excessFructose_g: 0.608
+      fructan_g: 8.674
+      gos_g: 0.515
+      excessFructose_g: 0.61
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -228,7 +228,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

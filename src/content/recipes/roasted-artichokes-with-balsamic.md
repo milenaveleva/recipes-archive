@@ -94,24 +94,24 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 277
-    energyKj: 1160
+    energyKj: 1158
     protein_g: 4.2
     fat_g: 20.5
     satFat_g: 2.9
-    carbs_g: 22.2
-    fiber_g: 6.9
-    sugar_g: 7.6
-    sodium_mg: 192
-    availableCarb_g: 15.2
+    carbs_g: 22
+    fiber_g: 7
+    sugar_g: 7.7
+    sodium_mg: 190
+    availableCarb_g: 15
   glycemic:
-    gi: 44
-    gl: 7
+    gi: 43
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
@@ -131,8 +131,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.7
-    nr: 42.2
+    nrf: 31.3
+    nr: 41.8
     lim: 10.5
     penalties:
       satFat: 5.2
@@ -145,17 +145,17 @@ nutrition:
       - name: "artichokes"
         pct: 20
       - name: "balsamic glaze"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 33
     vitK: 25
-    vitE: 22
+    vitE: 21
     folate: 18
     magnesium: 18
     manganese: 18
-    vitC: 17
+    vitC: 16
     vitB6: 11
     iron: 11
     potassium: 10
@@ -168,16 +168,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 74.438
+    load: 74.028
     ratios:
-      oligos: 74.417
-      fructose: 0.04
-      polyols: 0.001
+      oligos: 74.003
+      fructose: 0.049
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 11.783
-      gos_g: 3.1
-      excessFructose_g: 0.006
+      fructan_g: 11.702
+      gos_g: 3.098
+      excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -185,6 +185,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: quince
     grams: 800
-    fdcId: 168163
+    fdcId: 81007131
     matchConfidence: high
     cooking: boiled
     prep: blended
@@ -87,24 +87,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1495
-    protein_g: 5.2
-    fat_g: 19.2
+    energyKcal: 344
+    energyKj: 1441
+    protein_g: 4.9
+    fat_g: 19.5
     satFat_g: 2
-    carbs_g: 47.4
-    fiber_g: 5.2
-    sugar_g: 26.5
-    sodium_mg: 25
-    availableCarb_g: 42.2
+    carbs_g: 46.6
+    fiber_g: 11.6
+    sugar_g: 32.7
+    sodium_mg: 19
+    availableCarb_g: 35
   glycemic:
     gi: 56
-    gl: 24
+    gl: 20
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 35
   nutriScore:
     grade: B
     points: 1
@@ -112,57 +112,57 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.5
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.8
-    nr: 36.7
-    lim: 11.8
+    nrf: 31.9
+    nr: 45
+    lim: 13.1
     penalties:
-      satFat: 2.8
-      freeSugar: 8.8
-      sodium: 0.3
+      satFat: 2.9
+      freeSugar: 10
+      sodium: 0.2
     coverage: 1
     energySources:
-      - name: "quince"
-        pct: 32
-      - name: "plant-based whipping cream"
-        pct: 27
       - name: "walnuts"
-        pct: 27
+        pct: 30
+      - name: "quince"
+        pct: 28
+      - name: "plant-based whipping cream"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 61
+    vitE: 37
     manganese: 35
-    vitE: 30
-    vitC: 27
-    iron: 13
-    magnesium: 13
+    vitC: 31
+    zinc: 16
+    magnesium: 12
     vitB6: 11
-    potassium: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 73.1
-    ultraProcessedPct: 26.9
+    minimallyProcessedPct: 72.4
+    ultraProcessedPct: 27.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.129
+    load: 32.705
     ratios:
-      oligos: 2.406
-      fructose: 31.925
-      polyols: 0.001
+      oligos: 1.58
+      fructose: 31.915
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.137
-      gos_g: 0.369
-      excessFructose_g: 4.789
+      fructan_g: 0.109
+      gos_g: 0.232
+      excessFructose_g: 4.787
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -170,7 +170,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

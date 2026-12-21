@@ -23,7 +23,7 @@ ingredients:
     item: mixed vegetables
     note: leftover cooked
     grams: 400
-    fdcId: 170472
+    fdcId: 94574587
     matchConfidence: high
     cooking: fried
   - raw: 6 eggs
@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: Trappist cheese
     grams: 150
-    fdcId: 173419
+    fdcId: 84002448
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -70,7 +70,7 @@ ingredients:
     item: sunflower oil
     grams: 27.6
     milliliters: 30
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2¼ tsp sweet paprika
@@ -88,7 +88,7 @@ ingredients:
     item: fine salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -109,19 +109,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1686
-    protein_g: 23.8
+    energyKcal: 396
+    energyKj: 1655
+    protein_g: 24.6
     fat_g: 25.8
-    satFat_g: 10.2
-    carbs_g: 19.5
-    fiber_g: 5.8
-    sugar_g: 5
-    sodium_mg: 1008
-    availableCarb_g: 13.7
+    satFat_g: 9.8
+    carbs_g: 19.2
+    fiber_g: 6.9
+    sugar_g: 7.2
+    sodium_mg: 968
+    availableCarb_g: 10.6
   glycemic:
     gi: 13
-    gl: 2
+    gl: 1
     giBand: low
     glBand: low
     glBasis: meal
@@ -134,53 +134,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33.4
-    nr: 57
-    lim: 23.6
+    nrf: 41.1
+    nr: 64
+    lim: 23
     penalties:
-      satFat: 12.7
+      satFat: 12.3
       freeSugar: 0
-      sodium: 10.9
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "Trappist cheese"
-        pct: 33
+        pct: 34
       - name: "eggs"
         pct: 27
-      - name: "mixed vegetables"
-        pct: 16
+      - name: "sunflower oil"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 58
+    vitA: 54
     selenium: 54
-    vitA: 52
-    riboflavin: 48
-    choline: 40
+    riboflavin: 45
+    vitE: 38
+    vitK: 38
     vitB12: 37
+    choline: 35
     phosphorus: 35
-    vitE: 30
-    calcium: 28
+    calcium: 30
     zinc: 28
-    manganese: 27
     pantothenicAcid: 25
-    copper: 24
-    vitB6: 18
+    copper: 25
+    manganese: 21
+    vitB6: 19
     iron: 17
+    vitC: 16
     folate: 16
-    magnesium: 13
-    vitC: 12
-    thiamin: 11
+    magnesium: 14
+    thiamin: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 62.6
+    minimallyProcessedPct: 61.7
     ultraProcessedPct: 4.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -188,24 +188,33 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.397
+    load: 11.415
     ratios:
-      oligos: 7.116
-      fructose: 0.367
-      polyols: 0.127
+      oligos: 8.626
+      fructose: 1.053
+      polyols: 4.458
       lactose: 0.068
     perServing:
-      fructan_g: 1.3
-      gos_g: 0.154
-      excessFructose_g: 0.055
+      fructan_g: 1.588
+      gos_g: 0.171
+      excessFructose_g: 0.158
       lactose_g: 0.068
-      sorbitol_g: 0.005
-      mannitol_g: 0.021
+      sorbitol_g: 0.176
+      mannitol_g: 1.608
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: plain yogurt
     grams: 120
-    fdcId: 171284
+    fdcId: 81013025
     matchConfidence: high
     cooking: raw
   - raw: 100 g whole-wheat flour
@@ -118,7 +118,7 @@ ingredients:
     item: salt
     grams: 2
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp black pepper
@@ -139,23 +139,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 452
-    energyKj: 1891
-    protein_g: 14.2
-    fat_g: 19.4
+    energyKj: 1890
+    protein_g: 14.5
+    fat_g: 19.5
     satFat_g: 3.8
-    carbs_g: 59.6
-    fiber_g: 10.3
-    sugar_g: 13.7
-    sodium_mg: 893
-    availableCarb_g: 49.2
+    carbs_g: 59
+    fiber_g: 10.6
+    sugar_g: 14.1
+    sodium_mg: 864
+    availableCarb_g: 46.4
   glycemic:
-    gi: 60
-    gl: 30
+    gi: 63
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 3
@@ -163,34 +163,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 6
     band: moderate
-    nrf: 45
-    nr: 60.8
-    lim: 15.8
+    nrf: 44.2
+    nr: 59.8
+    lim: 15.5
     penalties:
-      satFat: 4.3
-      freeSugar: 2.9
-      sodium: 8.6
+      satFat: 4.2
+      freeSugar: 3
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 41
       - name: "extra virgin olive oil"
         pct: 29
-      - name: "cauliflower"
-        pct: 8
+      - name: "plain yogurt"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 101
     manganese: 101
-    vitC: 84
+    vitC: 79
     copper: 41
     vitB6: 37
     pantothenicAcid: 32
@@ -217,23 +217,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.594
+    load: 31.634
     ratios:
-      oligos: 12.764
-      fructose: 4.889
-      polyols: 22.454
-      lactose: 1.74
+      oligos: 12.203
+      fructose: 4.6
+      polyols: 20.046
+      lactose: 1.773
     perServing:
-      fructan_g: 2.547
-      gos_g: 0.243
-      excessFructose_g: 0.733
-      lactose_g: 1.74
+      fructan_g: 2.443
+      gos_g: 0.234
+      excessFructose_g: 0.69
+      lactose_g: 1.773
       sorbitol_g: 0.01
-      mannitol_g: 4.481
+      mannitol_g: 4
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

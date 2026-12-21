@@ -40,7 +40,7 @@ ingredients:
     item: red onion
     note: thinly sliced
     grams: 40
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: ½ apple, cut into matchsticks
@@ -159,7 +159,7 @@ ingredients:
     item: sea salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp coconut aminos
@@ -184,16 +184,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1761
+    energyKcal: 413
+    energyKj: 1727
     protein_g: 15.8
-    fat_g: 16.2
-    satFat_g: 2.1
-    carbs_g: 60.8
-    fiber_g: 15.9
-    sugar_g: 17.3
-    sodium_mg: 433
-    availableCarb_g: 44.9
+    fat_g: 15.6
+    satFat_g: 2.4
+    carbs_g: 59.5
+    fiber_g: 15.2
+    sugar_g: 16.8
+    sodium_mg: 426
+    availableCarb_g: 44
   glycemic:
     gi: 48
     gl: 21
@@ -201,7 +201,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -6
@@ -217,10 +217,10 @@ nutrition:
     score: 8
     band: high
     nrf: 78.2
-    nr: 87
-    lim: 8.8
+    nr: 87.4
+    lim: 9.2
     penalties:
-      satFat: 2.6
+      satFat: 2.9
       freeSugar: 1.8
       sodium: 4.5
     coverage: 1
@@ -228,8 +228,8 @@ nutrition:
       - name: "chickpeas"
         pct: 27
       - name: "tahini"
-        pct: 15
-      - name: "avocado, diced"
+        pct: 16
+      - name: "potatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -241,10 +241,10 @@ nutrition:
     copper: 80
     thiamin: 48
     vitB6: 41
-    vitC: 39
+    vitC: 38
     magnesium: 32
+    potassium: 32
     phosphorus: 31
-    potassium: 31
     riboflavin: 30
     pantothenicAcid: 30
     iron: 29
@@ -252,7 +252,7 @@ nutrition:
     niacin: 24
     calcium: 14
     choline: 13
-    vitE: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
@@ -262,16 +262,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.261
+    load: 24.136
     ratios:
-      oligos: 9.749
-      fructose: 18.619
+      oligos: 9.492
+      fructose: 18.623
       polyols: 0.765
       lactose: 0.004
     perServing:
-      fructan_g: 1.59
-      gos_g: 0.695
-      excessFructose_g: 2.793
+      fructan_g: 1.543
+      gos_g: 0.691
+      excessFructose_g: 2.794
       lactose_g: 0.004
       sorbitol_g: 0.148
       mannitol_g: 0.005
@@ -279,6 +279,21 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -23,7 +23,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 74
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp ground flaxseed (mixed with 6 tbsp water)
@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: oat flour
     grams: 50
-    fdcId: 2261421
+    fdcId: 89030190
     matchConfidence: high
     cooking: baked
   - raw: 35 g sunflower seeds
@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: sunflower seeds
     grams: 35
-    fdcId: 170562
+    fdcId: 84008215
     matchConfidence: high
     cooking: baked
   - raw: 60 g finely grated sweet potato
@@ -92,7 +92,7 @@ ingredients:
     item: red onion
     note: finely chopped
     grams: 20
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: baked
   - raw: 1 clove garlic, finely chopped
@@ -128,7 +128,7 @@ ingredients:
     item: white wine vinegar
     grams: 7.4
     milliliters: 7.39338
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp whole-wheat flour
@@ -153,21 +153,21 @@ ingredients:
     item: salt
     grams: 9.1
     milliliters: 7.39338
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 92
-    energyKj: 385
-    protein_g: 3.4
+    energyKj: 383
+    protein_g: 3.5
     fat_g: 3.4
     satFat_g: 0.4
-    carbs_g: 12.8
-    fiber_g: 2.5
+    carbs_g: 13.1
+    fiber_g: 2.6
     sugar_g: 1.8
-    sodium_mg: 304
-    availableCarb_g: 10.3
+    sodium_mg: 298
+    availableCarb_g: 10.6
   glycemic:
     gi: 56
     gl: 6
@@ -175,7 +175,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 57
   nutriScore:
     grade: C
     points: 8
@@ -190,30 +190,29 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.1
-    nr: 63.5
-    lim: 16.5
+    nrf: 47.8
+    nr: 64
+    lim: 16.2
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 14.4
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 25
-      - name: "sunflower seeds"
-        pct: 19
+        pct: 24
       - name: "oat flour"
-        pct: 17
+        pct: 18
+      - name: "sunflower seeds"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 24
+    manganese: 25
     copper: 23
     vitK: 16
     magnesium: 11
-    selenium: 11
-    thiamin: 10
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -223,14 +222,14 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.076
+    load: 2.064
     ratios:
-      oligos: 1.118
+      oligos: 1.09
       fructose: 1.465
-      polyols: 0.053
+      polyols: 0.054
       lactose: 0
     perServing:
-      fructan_g: 0.208
+      fructan_g: 0.203
       gos_g: 0.063
       excessFructose_g: 0.22
       lactose_g: 0
@@ -240,6 +239,21 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

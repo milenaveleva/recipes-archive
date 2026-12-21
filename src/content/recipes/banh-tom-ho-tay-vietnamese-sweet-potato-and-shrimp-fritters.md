@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: brown rice flour
     grams: 120
-    fdcId: 168898
+    fdcId: 81001157
     matchConfidence: high
     cooking: fried
   - raw: 40 g cornstarch
@@ -70,7 +70,7 @@ ingredients:
     item: fine salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 60 ml sunflower oil, for frying
@@ -81,7 +81,7 @@ ingredients:
     note: for frying
     grams: 55.2
     milliliters: 60
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 60 ml fish sauce
@@ -159,27 +159,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 475
-    energyKj: 1988
-    protein_g: 21.5
-    fat_g: 15.3
-    satFat_g: 1.7
-    carbs_g: 64.9
-    fiber_g: 6.6
-    sugar_g: 12.3
-    sodium_mg: 2093
-    availableCarb_g: 58.3
+    energyKcal: 496
+    energyKj: 2074
+    protein_g: 21.3
+    fat_g: 15.5
+    satFat_g: 1.8
+    carbs_g: 71.7
+    fiber_g: 5.8
+    sugar_g: 13.1
+    sodium_mg: 2077
+    availableCarb_g: 65.9
   glycemic:
     gi: 55
-    gl: 32
+    gl: 36
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -189,41 +189,41 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 44.8
-    nr: 68.5
-    lim: 23.7
+    nrf: 37.4
+    nr: 60
+    lim: 22.6
     penalties:
       satFat: 1.8
-      freeSugar: 2.7
-      sodium: 19.2
+      freeSugar: 2.6
+      sodium: 18.2
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 26
+        pct: 25
       - name: "brown rice flour"
-        pct: 23
+        pct: 22
       - name: "sweet potato"
-        pct: 18
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 101
-    vitA: 99
     manganese: 92
     copper: 68
-    vitE: 49
+    vitA: 61
+    vitE: 51
+    vitC: 38
     vitB6: 35
-    magnesium: 33
+    magnesium: 32
     phosphorus: 28
     pantothenicAcid: 27
-    iron: 24
-    vitC: 23
+    iron: 22
     zinc: 22
     thiamin: 20
     niacin: 20
-    potassium: 20
+    potassium: 19
     folate: 16
     riboflavin: 14
     calcium: 11
@@ -236,16 +236,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.36
+    load: 4.275
     ratios:
-      oligos: 2.738
-      fructose: 2.981
-      polyols: 0.01
+      oligos: 2.56
+      fructose: 2.988
+      polyols: 0.008
       lactose: 0
     perServing:
-      fructan_g: 0.483
-      gos_g: 0.084
-      excessFructose_g: 0.447
+      fructan_g: 0.456
+      gos_g: 0.076
+      excessFructose_g: 0.448
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
@@ -253,6 +253,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

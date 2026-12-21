@@ -24,7 +24,7 @@ ingredients:
     item: bulgur
     note: dry
     grams: 320
-    fdcId: 170688
+    fdcId: 84001929
     matchConfidence: medium
     cooking: boiled
   - raw: 1 head radicchio
@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: gorgonzola cheese
     grams: 120
-    fdcId: 172175
+    fdcId: 83120354
     matchConfidence: high
     cooking: raw
   - raw: 60 g walnuts
@@ -76,7 +76,7 @@ ingredients:
     item: balsamic vinegar
     grams: 27.1
     milliliters: 25
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: raw
   - raw: 15 g honey
@@ -104,7 +104,7 @@ ingredients:
     item: fine salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: ¾ tsp ground black pepper
@@ -119,19 +119,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 594
-    energyKj: 2484
-    protein_g: 19.8
-    fat_g: 28.8
-    satFat_g: 8
-    carbs_g: 71.2
-    fiber_g: 11.9
-    sugar_g: 5.5
-    sodium_mg: 861
-    availableCarb_g: 59.4
+    energyKcal: 600
+    energyKj: 2509
+    protein_g: 18.9
+    fat_g: 29.6
+    satFat_g: 8.2
+    carbs_g: 69
+    fiber_g: 8.2
+    sugar_g: 6.2
+    sodium_mg: 867
+    availableCarb_g: 60.8
   glycemic:
-    gi: 56
-    gl: 34
+    gi: 57
+    gl: 35
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -144,15 +144,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 3
-    band: low
-    nrf: 20.6
-    nr: 34.7
+    score: 2
+    band: poor
+    nrf: 14.9
+    nr: 29
     lim: 14.1
     penalties:
       satFat: 6.8
@@ -163,32 +163,33 @@ nutrition:
       - name: "bulgur"
         pct: 46
       - name: "gorgonzola cheese"
-        pct: 18
+        pct: 17
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 138
-    vitK: 125
-    copper: 78
-    magnesium: 42
-    vitB6: 33
-    phosphorus: 33
+    vitK: 126
+    manganese: 84
+    copper: 77
+    zinc: 38
+    phosphorus: 31
     niacin: 30
-    pantothenicAcid: 29
-    zinc: 29
-    riboflavin: 19
-    vitE: 18
-    thiamin: 18
+    magnesium: 26
+    vitE: 19
     folate: 18
-    calcium: 18
-    iron: 17
-    vitB12: 15
-    potassium: 14
-    selenium: 14
+    vitB6: 17
+    calcium: 17
+    thiamin: 16
+    vitB12: 16
+    iron: 16
+    riboflavin: 13
+    pantothenicAcid: 13
+    selenium: 13
+    potassium: 12
+    vitA: 11
   processing:
-    minimallyProcessedPct: 82.2
+    minimallyProcessedPct: 82.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -196,16 +197,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.267
+    load: 7.076
     ratios:
-      oligos: 6.158
-      fructose: 2.214
-      polyols: 0.002
+      oligos: 5.971
+      fructose: 2.209
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.266
-      gos_g: 0.363
-      excessFructose_g: 0.332
+      fructan_g: 1.235
+      gos_g: 0.364
+      excessFructose_g: 0.331
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -213,6 +214,21 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

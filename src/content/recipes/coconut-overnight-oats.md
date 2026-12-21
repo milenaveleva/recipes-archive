@@ -40,7 +40,7 @@ ingredients:
     item: chia seeds
     grams: 12
     milliliters: 14.7868
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp pumpkin seeds
@@ -94,15 +94,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 394
-    energyKj: 1650
-    protein_g: 10.4
-    fat_g: 17.3
+    energyKj: 1647
+    protein_g: 10.5
+    fat_g: 17.4
     satFat_g: 11.8
-    carbs_g: 52.7
-    fiber_g: 8.1
+    carbs_g: 52.6
+    fiber_g: 8.2
     sugar_g: 7.2
-    sodium_mg: 11
-    availableCarb_g: 44.5
+    sodium_mg: 10
+    availableCarb_g: 44.4
   glycemic:
     gi: 55
     gl: 25
@@ -124,8 +124,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16
-    nr: 32.3
+    nrf: 16.1
+    nr: 32.4
     lim: 16.3
     penalties:
       satFat: 15
@@ -142,19 +142,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 112
-    copper: 49
-    selenium: 32
+    manganese: 114
+    copper: 51
     magnesium: 30
+    selenium: 30
     iron: 26
     phosphorus: 26
-    thiamin: 24
+    thiamin: 23
     pantothenicAcid: 20
     zinc: 20
     vitB6: 12
     folate: 12
+    potassium: 10
   processing:
-    minimallyProcessedPct: 73.9
+    minimallyProcessedPct: 73.8
     ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -162,15 +163,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.112
+    load: 3.071
     ratios:
-      oligos: 2.328
+      oligos: 2.287
       fructose: 0.978
       polyols: 0.52
       lactose: 0.071
     perServing:
-      fructan_g: 0.414
-      gos_g: 0.24
+      fructan_g: 0.408
+      gos_g: 0.237
       excessFructose_g: 0.147
       lactose_g: 0.071
       sorbitol_g: 0.104
@@ -179,6 +180,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

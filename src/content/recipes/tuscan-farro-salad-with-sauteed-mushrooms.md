@@ -98,7 +98,7 @@ ingredients:
     item: balsamic vinegar
     grams: 32
     milliliters: 29.5736
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -128,7 +128,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: ground black pepper, 1 pinch
@@ -143,16 +143,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 873
-    energyKj: 3651
-    protein_g: 28.8
-    fat_g: 54
+    energyKcal: 881
+    energyKj: 3688
+    protein_g: 28.6
+    fat_g: 54.5
     satFat_g: 10.4
-    carbs_g: 78.8
-    fiber_g: 9.9
-    sugar_g: 14.7
-    sodium_mg: 1637
-    availableCarb_g: 68.9
+    carbs_g: 78.6
+    fiber_g: 9.8
+    sugar_g: 15.5
+    sodium_mg: 1615
+    availableCarb_g: 68.8
   glycemic:
     gi: 57
     gl: 39
@@ -175,21 +175,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 32.9
-    lim: 14.1
+    nrf: 18.3
+    nr: 32.2
+    lim: 13.8
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 8.2
+      sodium: 8
     coverage: 1
     energySources:
       - name: "farro (spelt grains)"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 31
       - name: "walnuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -203,18 +203,18 @@ nutrition:
     zinc: 62
     vitB6: 54
     vitK: 46
-    magnesium: 43
+    magnesium: 42
     thiamin: 41
     vitE: 38
     calcium: 35
-    potassium: 31
-    iron: 29
+    potassium: 30
     folate: 28
+    iron: 28
     vitB12: 22
     vitA: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 88.1
+    minimallyProcessedPct: 88.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -222,23 +222,38 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.267
+    load: 25.806
     ratios:
-      oligos: 21.515
-      fructose: 1.713
-      polyols: 7.752
+      oligos: 21.058
+      fructose: 1.709
+      polyols: 7.75
       lactose: 0.038
     perServing:
-      fructan_g: 4.247
-      gos_g: 0.457
-      excessFructose_g: 0.257
+      fructan_g: 4.154
+      gos_g: 0.454
+      excessFructose_g: 0.256
       lactose_g: 0.038
-      sorbitol_g: 0.162
+      sorbitol_g: 0.161
       mannitol_g: 2.939
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

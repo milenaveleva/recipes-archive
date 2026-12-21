@@ -39,7 +39,7 @@ ingredients:
     item: ground coriander
     grams: 5
     milliliters: 14.7868
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp toasted sesame seeds
@@ -48,7 +48,7 @@ ingredients:
     item: toasted sesame seeds
     grams: 9
     milliliters: 14.7868
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sumac
@@ -65,7 +65,7 @@ ingredients:
     item: kosher salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: ¼ tsp Aleppo chili flakes (optional)
@@ -80,18 +80,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 100
-    energyKj: 417
-    protein_g: 3.7
-    fat_g: 7.1
-    satFat_g: 0.9
-    carbs_g: 9.8
+    energyKcal: 111
+    energyKj: 463
+    protein_g: 3.9
+    fat_g: 8.1
+    satFat_g: 1.1
+    carbs_g: 8.7
     fiber_g: 5
-    sugar_g: 0.4
-    sodium_mg: 1179
-    availableCarb_g: 4.7
+    sugar_g: 0.3
+    sodium_mg: 1163
+    availableCarb_g: 3.7
   glycemic:
-    gi: 45
+    gi: 49
     gl: 2
     giBand: low
     glBand: low
@@ -100,7 +100,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: E
-    points: 22
+    points: 23
     category: general
     version: "2023"
     coverage: 1
@@ -110,34 +110,35 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 79.7
-    nr: 135.5
-    lim: 55.8
+    nrf: 61.9
+    nr: 112.4
+    lim: 50.5
     penalties:
-      satFat: 4.4
+      satFat: 4.8
       freeSugar: 0
-      sodium: 51.4
+      sodium: 45.7
     coverage: 1
     energySources:
       - name: "toasted sesame seeds"
-        pct: 52
+        pct: 51
       - name: "ground cumin"
         pct: 24
       - name: "ground coriander"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    iron: 56
-    copper: 55
+    iron: 52
     vitK: 43
-    manganese: 34
+    manganese: 30
+    copper: 29
     magnesium: 19
-    calcium: 18
-    zinc: 13
-    thiamin: 12
+    calcium: 12
+    zinc: 12
+    thiamin: 11
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -147,23 +148,31 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.796
+    load: 0.789
     ratios:
-      oligos: 0.782
-      fructose: 0
-      polyols: 0.028
+      oligos: 0.78
+      fructose: 0.003
+      polyols: 0.015
       lactose: 0
     perServing:
       fructan_g: 0.068
-      gos_g: 0.141
+      gos_g: 0.14
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.006
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

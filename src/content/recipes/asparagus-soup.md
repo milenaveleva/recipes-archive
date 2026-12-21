@@ -30,7 +30,7 @@ ingredients:
     quantity: 34
     item: green asparagus spears
     grams: 340
-    fdcId: 2710823
+    fdcId: 84000155
     matchConfidence: high
     cooking: boiled
   - raw: 100 ml plant-based cooking cream
@@ -54,24 +54,24 @@ ingredients:
     item: salt
     note: to taste
     grams: 4
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 830
-    protein_g: 4.8
-    fat_g: 17
+    energyKcal: 196
+    energyKj: 822
+    protein_g: 5.7
+    fat_g: 16.9
     satFat_g: 2.3
-    carbs_g: 9.7
-    fiber_g: 4.2
-    sugar_g: 4.3
-    sodium_mg: 399
-    availableCarb_g: 5.5
+    carbs_g: 8.4
+    fiber_g: 4.5
+    sugar_g: 3.9
+    sodium_mg: 392
+    availableCarb_g: 3.8
   glycemic:
-    gi: 13
-    gl: 1
+    gi: 10
+    gl: 0
     giBand: low
     glBand: low
     glBasis: meal
@@ -79,22 +79,22 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 47.7
-    nr: 62.2
-    lim: 14.5
+    nrf: 50.6
+    nr: 65
+    lim: 14.4
     penalties:
-      satFat: 5.8
+      satFat: 5.7
       freeSugar: 0
       sodium: 8.7
     coverage: 1
@@ -109,37 +109,35 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 73
-    copper: 40
-    vitE: 37
-    riboflavin: 22
+    vitE: 34
+    copper: 34
+    thiamin: 22
+    riboflavin: 20
     folate: 20
-    thiamin: 17
-    iron: 17
-    manganese: 15
-    vitC: 13
+    iron: 20
+    vitC: 18
+    manganese: 16
     niacin: 12
-    vitB6: 12
-    zinc: 11
-    vitA: 10
-    potassium: 10
+    vitB6: 11
+    potassium: 11
   processing:
-    minimallyProcessedPct: 80.6
-    ultraProcessedPct: 19.4
+    minimallyProcessedPct: 80.7
+    ultraProcessedPct: 19.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.7
+    load: 23.456
     ratios:
-      oligos: 20.901
+      oligos: 20.657
       fructose: 4.617
       polyols: 0.982
       lactose: 0
     perServing:
       fructan_g: 4.046
-      gos_g: 0.134
+      gos_g: 0.085
       excessFructose_g: 0.693
       lactose_g: 0
       sorbitol_g: 0
@@ -148,7 +146,9 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

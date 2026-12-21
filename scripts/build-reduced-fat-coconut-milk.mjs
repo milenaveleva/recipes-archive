@@ -9,7 +9,7 @@
  * (F002990, 89.7 g).
  *
  * Writes the record into src/data/custom-foods.json (the curated-foods file that
- * scripts/usda-brands.mjs re-injects on every food-database rebuild; it carries its `nova`
+ * scripts/merge-tables.mjs merges as a custom record on every food-database rebuild; it carries its `nova`
  * and a volume portion so a rebuild keeps both, and its NOVA group is also recorded in
  * food-nova-overrides.json) and appends it to src/data/usda-foods.json, so no rebuild is
  * needed now. Copies the base record's GI entry in food-scoring.json. Idempotent.

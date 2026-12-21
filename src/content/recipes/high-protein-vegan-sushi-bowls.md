@@ -22,7 +22,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 320
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
   - raw: 280 g red cabbage, shredded
@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: frozen shelled edamame
     grams: 300
-    fdcId: 168410
+    fdcId: 81006017
     matchConfidence: high
     cooking: boiled
   - raw: 1 large avocado
@@ -89,7 +89,7 @@ ingredients:
     item: pickled ginger
     grams: 80
     milliliters: 118.2944
-    fdcId: 169765
+    fdcId: 81006105
     matchConfidence: high
     cooking: raw
   - raw: 4 scallions, thinly sliced
@@ -108,7 +108,7 @@ ingredients:
     item: sesame seeds
     grams: 18
     milliliters: 29.5736
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 120 g tahini
@@ -227,16 +227,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 802
-    energyKj: 3357
-    protein_g: 36.5
-    fat_g: 35.7
-    satFat_g: 5
-    carbs_g: 95.6
-    fiber_g: 22.1
-    sugar_g: 16.9
-    sodium_mg: 624
-    availableCarb_g: 73.4
+    energyKcal: 806
+    energyKj: 3372
+    protein_g: 37.7
+    fat_g: 36.2
+    satFat_g: 5.6
+    carbs_g: 96.9
+    fiber_g: 21.5
+    sugar_g: 17.1
+    sodium_mg: 597
+    availableCarb_g: 75.4
   glycemic:
     gi: 43
     gl: 32
@@ -244,62 +244,62 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.98
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 7
     band: high
-    nrf: 57.5
-    nr: 65
-    lim: 7.5
+    nrf: 56.2
+    nr: 63.9
+    lim: 7.7
     penalties:
-      satFat: 3.1
+      satFat: 3.5
       freeSugar: 1
-      sodium: 3.4
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 37
+        pct: 35
       - name: "tahini"
         pct: 21
       - name: "frozen shelled edamame"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 189
-    manganese: 169
+    copper: 175
+    manganese: 163
     vitK: 101
     folate: 99
     thiamin: 92
     magnesium: 80
-    vitC: 73
+    vitC: 74
     phosphorus: 73
-    riboflavin: 69
-    vitB6: 64
+    riboflavin: 68
     zinc: 63
-    pantothenicAcid: 57
-    iron: 57
-    vitA: 47
+    vitB6: 62
+    pantothenicAcid: 56
+    iron: 54
+    vitA: 46
+    potassium: 43
     vitB12: 41
-    potassium: 40
     niacin: 39
-    calcium: 39
-    vitE: 33
+    calcium: 36
     selenium: 32
-    choline: 28
+    vitE: 31
+    choline: 27
   processing:
-    minimallyProcessedPct: 92.7
+    minimallyProcessedPct: 92.1
     ultraProcessedPct: 0.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -307,16 +307,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.795
+    load: 13.845
     ratios:
-      oligos: 11.176
-      fructose: 4.304
-      polyols: 0.933
+      oligos: 11.142
+      fructose: 4.474
+      polyols: 0.932
       lactose: 0
     perServing:
-      fructan_g: 1.766
-      gos_g: 0.888
-      excessFructose_g: 0.646
+      fructan_g: 1.74
+      gos_g: 0.92
+      excessFructose_g: 0.671
       lactose_g: 0
       sorbitol_g: 0.076
       mannitol_g: 0.297
@@ -324,8 +324,20 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

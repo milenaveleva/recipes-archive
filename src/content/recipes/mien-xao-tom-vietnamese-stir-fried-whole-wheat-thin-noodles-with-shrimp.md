@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: white button mushrooms
     grams: 150
-    fdcId: 1999629
+    fdcId: 81008031
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -127,7 +127,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 bunch fresh coriander
@@ -142,24 +142,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2606
+    energyKcal: 614
+    energyKj: 2570
     protein_g: 47
-    fat_g: 19.6
+    fat_g: 19.5
     satFat_g: 2.3
-    carbs_g: 72.6
-    fiber_g: 10.9
-    sugar_g: 6.2
-    sodium_mg: 1990
-    availableCarb_g: 61.3
+    carbs_g: 70.7
+    fiber_g: 11.3
+    sugar_g: 4.7
+    sodium_mg: 1989
+    availableCarb_g: 59.3
   glycemic:
     gi: 44
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -174,21 +174,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
-    nr: 53.7
-    lim: 15.7
+    nrf: 38
+    nr: 54
+    lim: 15.9
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 13.9
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
-        pct: 45
+        pct: 46
       - name: "shrimp"
-        pct: 20
+        pct: 21
       - name: "sunflower oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,8 +196,8 @@ nutrition:
     selenium: 145
     manganese: 132
     vitK: 71
-    vitE: 55
     phosphorus: 55
+    vitE: 54
     niacin: 52
     zinc: 47
     magnesium: 45
@@ -209,10 +209,9 @@ nutrition:
     iron: 24
     potassium: 24
     folate: 21
-    calcium: 14
-    vitC: 11
+    calcium: 13
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 1.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,16 +219,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.589
+    load: 13.79
     ratios:
-      oligos: 13.021
-      fructose: 0.415
+      oligos: 12.212
+      fructose: 0.434
       polyols: 2.721
       lactose: 0
     perServing:
-      fructan_g: 2.583
-      gos_g: 0.098
-      excessFructose_g: 0.062
+      fructan_g: 2.425
+      gos_g: 0.094
+      excessFructose_g: 0.065
       lactose_g: 0
       sorbitol_g: 0.053
       mannitol_g: 1.035
@@ -237,6 +236,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

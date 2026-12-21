@@ -88,7 +88,7 @@ ingredients:
     item: fine salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -102,24 +102,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2104
-    protein_g: 20.3
+    energyKcal: 493
+    energyKj: 2064
+    protein_g: 20
     fat_g: 15.7
-    satFat_g: 4
-    carbs_g: 78.9
-    fiber_g: 13.2
-    sugar_g: 13.8
-    sodium_mg: 475
-    availableCarb_g: 65.7
+    satFat_g: 3.9
+    carbs_g: 76.7
+    fiber_g: 12.6
+    sugar_g: 12.2
+    sodium_mg: 448
+    availableCarb_g: 64.2
   glycemic:
-    gi: 50
-    gl: 33
+    gi: 51
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 1
@@ -132,23 +132,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.1
-    nr: 48.1
-    lim: 8.1
+    nrf: 37.5
+    nr: 45.4
+    lim: 7.9
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 4.1
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 56
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 16
-      - name: "sun-dried tomatoes"
-        pct: 10
+      - name: "Parmesan cheese"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,21 +157,21 @@ nutrition:
     copper: 84
     vitK: 67
     niacin: 43
-    magnesium: 36
     phosphorus: 36
+    magnesium: 35
     zinc: 31
     thiamin: 28
-    iron: 28
     pantothenicAcid: 26
-    potassium: 26
+    iron: 25
+    potassium: 25
     riboflavin: 24
     vitB6: 20
-    calcium: 20
-    vitC: 19
+    calcium: 19
+    vitC: 17
     folate: 17
-    vitE: 16
+    vitE: 15
   processing:
-    minimallyProcessedPct: 89.4
+    minimallyProcessedPct: 89.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,23 +179,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.722
+    load: 12.443
     ratios:
-      oligos: 4.03
-      fructose: 10.36
-      polyols: 0.338
+      oligos: 3.619
+      fructose: 10.369
+      polyols: 0.255
       lactose: 0.019
     perServing:
-      fructan_g: 0.773
-      gos_g: 0.089
-      excessFructose_g: 1.554
+      fructan_g: 0.692
+      gos_g: 0.088
+      excessFructose_g: 1.555
       lactose_g: 0.019
       sorbitol_g: 0
-      mannitol_g: 0.067
+      mannitol_g: 0.051
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

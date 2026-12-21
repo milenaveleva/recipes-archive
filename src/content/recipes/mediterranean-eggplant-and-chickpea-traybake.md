@@ -46,7 +46,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: baked
   - raw: 3 cloves garlic
@@ -62,7 +62,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: baked
   - raw: 4 tbsp extra virgin olive oil
@@ -102,7 +102,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -127,24 +127,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1271
-    protein_g: 8.8
-    fat_g: 15.9
-    satFat_g: 2.2
-    carbs_g: 36.1
-    fiber_g: 10.2
-    sugar_g: 14.8
-    sodium_mg: 791
-    availableCarb_g: 26
+    energyKcal: 299
+    energyKj: 1251
+    protein_g: 8.9
+    fat_g: 15.6
+    satFat_g: 2.1
+    carbs_g: 35.4
+    fiber_g: 10.4
+    sugar_g: 14.1
+    sodium_mg: 782
+    availableCarb_g: 24.9
   glycemic:
-    gi: 31
-    gl: 8
+    gi: 30
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 48
   nutriScore:
     grade: A
     points: -2
@@ -152,24 +152,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 58.1
+    nrf: 45.4
+    nr: 60.3
     lim: 14.9
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 0
-      sodium: 11.3
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 40
       - name: "chickpeas"
         pct: 29
       - name: "chopped tomatoes"
@@ -178,23 +178,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 73
-    vitK: 54
+    vitK: 53
     copper: 50
-    vitC: 28
-    vitE: 28
+    vitC: 32
     folate: 28
+    vitE: 26
     vitB6: 24
+    iron: 20
     potassium: 20
     thiamin: 19
     pantothenicAcid: 19
-    iron: 19
     niacin: 16
     magnesium: 16
     riboflavin: 12
     phosphorus: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -202,16 +202,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.193
+    load: 11.885
     ratios:
-      oligos: 10.447
-      fructose: 3.097
-      polyols: 0.396
+      oligos: 10.135
+      fructose: 3.104
+      polyols: 0.395
       lactose: 0
     perServing:
-      fructan_g: 1.916
-      gos_g: 0.42
-      excessFructose_g: 0.464
+      fructan_g: 1.855
+      gos_g: 0.418
+      excessFructose_g: 0.466
       lactose_g: 0
       sorbitol_g: 0.138
       mannitol_g: 0.021
@@ -220,6 +220,18 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

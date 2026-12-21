@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: chia seeds
     grams: 80
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp vanilla extract
@@ -113,24 +113,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1553
-    protein_g: 10.2
-    fat_g: 24.4
+    energyKcal: 369
+    energyKj: 1544
+    protein_g: 10.7
+    fat_g: 25.2
     satFat_g: 4.1
-    carbs_g: 33.1
-    fiber_g: 12.1
-    sugar_g: 13.3
-    sodium_mg: 116
-    availableCarb_g: 21
+    carbs_g: 32
+    fiber_g: 12.5
+    sugar_g: 13.1
+    sodium_mg: 113
+    availableCarb_g: 19.5
   glycemic:
-    gi: 43
+    gi: 44
     gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 47
   nutriScore:
     grade: B
     points: 1
@@ -138,64 +138,62 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 41
-    nr: 49
-    lim: 8
+    nrf: 41.3
+    nr: 49.2
+    lim: 7.9
     penalties:
-      satFat: 5.6
+      satFat: 5.5
       freeSugar: 1
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 26
+        pct: 25
       - name: "granola"
-        pct: 13
+        pct: 14
       - name: "walnuts, chopped"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 74
-    copper: 60
-    magnesium: 41
-    phosphorus: 28
-    vitE: 23
-    selenium: 22
-    thiamin: 21
-    niacin: 19
+    manganese: 88
+    copper: 77
+    magnesium: 39
+    phosphorus: 27
+    vitE: 22
+    zinc: 21
     iron: 19
-    zinc: 19
-    calcium: 17
+    niacin: 18
     vitK: 16
-    riboflavin: 14
-    vitC: 10
-    vitB6: 10
+    calcium: 16
+    thiamin: 15
+    riboflavin: 12
+    folate: 10
   processing:
-    minimallyProcessedPct: 75.4
-    ultraProcessedPct: 11.1
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 11.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.527
+    load: 2.52
     ratios:
-      oligos: 1.941
-      fructose: 0.992
+      oligos: 1.937
+      fructose: 0.987
       polyols: 0
       lactose: 0.181
     perServing:
-      fructan_g: 0.306
-      gos_g: 0.277
-      excessFructose_g: 0.149
+      fructan_g: 0.305
+      gos_g: 0.276
+      excessFructose_g: 0.148
       lactose_g: 0.181
       sorbitol_g: 0
       mannitol_g: 0
@@ -203,6 +201,18 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

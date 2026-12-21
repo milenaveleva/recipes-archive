@@ -66,8 +66,7 @@ import { SOURCES } from './contract.mjs';
 const NAMES = JSON.parse(readFileSync(new URL('./names/mext.json', import.meta.url), 'utf8'));
 
 // Hand-verified English names for the foods recipes use (and close pantry staples), keyed by
-// MEXT food number. Kept in step with CURATED_EN in scripts/build-japan.mjs, which runs on import
-// and so cannot be imported from.
+// MEXT food number.
 const CURATED_EN = {
   '16025': 'Mirin, hon-mirin (sweet rice seasoning)',
   '02045': 'Sweet potato, Japanese (satsumaimo), with skin, raw',

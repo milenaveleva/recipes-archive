@@ -47,7 +47,7 @@ ingredients:
     item: Honeycrisp apples
     note: peeled, cored and diced
     grams: 300
-    fdcId: 1750343
+    fdcId: 1105547
     matchConfidence: high
     cooking: baked
   - raw: 2 large carrots, peeled and chopped
@@ -147,24 +147,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2246
-    protein_g: 9.1
+    energyKcal: 541
+    energyKj: 2263
+    protein_g: 9.2
     fat_g: 36.7
     satFat_g: 9.2
-    carbs_g: 51.2
-    fiber_g: 9.2
-    sugar_g: 20.1
-    sodium_mg: 665
-    availableCarb_g: 42
+    carbs_g: 51
+    fiber_g: 9.3
+    sugar_g: 19.5
+    sodium_mg: 664
+    availableCarb_g: 41.2
   glycemic:
-    gi: 49
+    gi: 48
     gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 59
   nutriScore:
     grade: B
     points: 1
@@ -179,13 +179,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.7
-    nr: 75
-    lim: 14.3
+    nrf: 60.2
+    nr: 74.4
+    lim: 14.2
     penalties:
       satFat: 8.5
       freeSugar: 0.4
-      sodium: 5.4
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -214,9 +214,9 @@ nutrition:
     vitK: 17
     riboflavin: 17
     zinc: 16
-    calcium: 12
+    calcium: 11
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -224,24 +224,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.252
+    load: 46.015
     ratios:
-      oligos: 10.469
-      fructose: 32.777
-      polyols: 8.241
+      oligos: 10.159
+      fructose: 32.774
+      polyols: 8.161
       lactose: 0
     perServing:
-      fructan_g: 1.885
-      gos_g: 0.284
-      excessFructose_g: 4.917
+      fructan_g: 1.824
+      gos_g: 0.282
+      excessFructose_g: 4.916
       lactose_g: 0
-      sorbitol_g: 0.327
+      sorbitol_g: 0.296
       mannitol_g: 2.969
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -91,7 +91,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp ground black pepper
@@ -110,7 +110,7 @@ ingredients:
     unit: g
     item: plain yogurt
     grams: 120
-    fdcId: 171284
+    fdcId: 81013025
     matchConfidence: high
     cooking: raw
   - raw: 40 g tahini
@@ -173,22 +173,22 @@ nutrition:
   perServing:
     energyKcal: 334
     energyKj: 1398
-    protein_g: 8.3
-    fat_g: 27.6
-    satFat_g: 4.4
-    carbs_g: 18.7
-    fiber_g: 6.3
-    sugar_g: 7
-    sodium_mg: 678
-    availableCarb_g: 12.4
+    protein_g: 8.6
+    fat_g: 27.9
+    satFat_g: 4.3
+    carbs_g: 17.7
+    fiber_g: 6.4
+    sugar_g: 7.6
+    sodium_mg: 639
+    availableCarb_g: 9
   glycemic:
-    gi: 29
-    gl: 3
+    gi: 28
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 17
   nutriScore:
     grade: B
     points: 2
@@ -201,27 +201,27 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 7
-    band: high
-    nrf: 46.6
-    nr: 62.1
-    lim: 15.6
+    score: 6
+    band: moderate
+    nrf: 44.9
+    nr: 59.7
+    lim: 14.9
     penalties:
-      satFat: 6.6
+      satFat: 6.5
       freeSugar: 0.1
-      sodium: 8.8
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 46
       - name: "tahini"
         pct: 17
-      - name: "cauliflower"
+      - name: "pistachios"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 88
+    vitC: 82
     vitK: 70
     copper: 42
     vitB6: 30
@@ -229,16 +229,16 @@ nutrition:
     pantothenicAcid: 27
     manganese: 27
     thiamin: 25
-    vitE: 23
+    vitE: 22
     phosphorus: 19
     riboflavin: 18
     potassium: 16
     choline: 15
     magnesium: 13
     zinc: 13
-    iron: 12
     niacin: 11
     calcium: 11
+    iron: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -248,23 +248,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.86
+    load: 26.692
     ratios:
-      oligos: 4.655
-      fructose: 1.063
-      polyols: 26.035
-      lactose: 0.87
+      oligos: 4.521
+      fructose: 0.763
+      polyols: 23.226
+      lactose: 0.887
     perServing:
-      fructan_g: 0.656
-      gos_g: 0.458
-      excessFructose_g: 0.159
-      lactose_g: 0.87
+      fructan_g: 0.63
+      gos_g: 0.457
+      excessFructose_g: 0.114
+      lactose_g: 0.887
       sorbitol_g: 0.006
-      mannitol_g: 5.201
+      mannitol_g: 4.639
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

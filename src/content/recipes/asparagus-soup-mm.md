@@ -81,7 +81,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 167749
+    fdcId: 169103
     matchConfidence: medium
     cooking: boiled
   - raw: 30 g asparagus, shaved into ribbons, for garnish (optional)
@@ -96,18 +96,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 136
-    energyKj: 568
+    energyKcal: 135
+    energyKj: 565
     protein_g: 11.6
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 28.1
-    fiber_g: 11.6
+    carbs_g: 27.8
+    fiber_g: 11.7
     sugar_g: 12.5
     sodium_mg: 13
-    availableCarb_g: 16.5
+    availableCarb_g: 15.8
   glycemic:
-    gi: 18
+    gi: 16
     gl: 3
     giBand: low
     glBand: low
@@ -128,8 +128,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 189.6
-    nr: 191.2
+    nrf: 189.8
+    nr: 191.4
     lim: 1.6
     penalties:
       satFat: 0.9
@@ -141,8 +141,6 @@ nutrition:
         pct: 67
       - name: "chopped onions"
         pct: 24
-      - name: "garlic cloves"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -154,7 +152,7 @@ nutrition:
     folate: 47
     manganese: 39
     vitE: 36
-    vitC: 34
+    vitC: 33
     vitB6: 31
     niacin: 27
     zinc: 24
@@ -175,16 +173,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 68.544
+    load: 67.938
     ratios:
-      oligos: 61.964
-      fructose: 11.051
+      oligos: 61.345
+      fructose: 11.077
       polyols: 2.109
       lactose: 0
     perServing:
-      fructan_g: 12.221
-      gos_g: 0.172
-      excessFructose_g: 1.658
+      fructan_g: 12.1
+      gos_g: 0.169
+      excessFructose_g: 1.662
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.422
@@ -192,6 +190,16 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

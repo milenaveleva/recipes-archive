@@ -24,7 +24,7 @@ ingredients:
     item: millet
     note: dry
     grams: 320
-    fdcId: 169702
+    fdcId: 94704962
     matchConfidence: high
     cooking: boiled
   - raw: 1 beetroot
@@ -86,57 +86,57 @@ ingredients:
     item: salt
     grams: 10
     milliliters: 8.62561
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2104
-    protein_g: 15.6
-    fat_g: 11.6
-    satFat_g: 1.7
-    carbs_g: 86.5
-    fiber_g: 15.5
-    sugar_g: 10.6
-    sodium_mg: 1040
-    availableCarb_g: 71
+    energyKcal: 472
+    energyKj: 1974
+    protein_g: 16
+    fat_g: 10.2
+    satFat_g: 1.9
+    carbs_g: 83.2
+    fiber_g: 10.2
+    sugar_g: 9.8
+    sodium_mg: 1005
+    availableCarb_g: 73
   glycemic:
-    gi: 69
-    gl: 49
-    giBand: medium
+    gi: 70
+    gl: 51
+    giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30.9
-    nr: 41.6
-    lim: 10.7
+    nrf: 26.5
+    nr: 37.7
+    lim: 11.2
     penalties:
-      satFat: 1.7
+      satFat: 2
       freeSugar: 0
-      sodium: 9
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "millet"
         pct: 60
       - name: "chickpeas"
-        pct: 16
+        pct: 17
       - name: "avocado"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -144,18 +144,18 @@ nutrition:
     copper: 91
     folate: 47
     vitK: 36
-    thiamin: 34
-    vitC: 32
-    niacin: 32
-    vitB6: 32
-    magnesium: 32
+    niacin: 34
+    vitC: 30
     pantothenicAcid: 29
-    riboflavin: 26
-    phosphorus: 26
-    iron: 22
-    zinc: 22
-    potassium: 18
-    vitE: 10
+    zinc: 29
+    thiamin: 28
+    magnesium: 28
+    vitB6: 23
+    phosphorus: 23
+    selenium: 21
+    iron: 19
+    potassium: 17
+    riboflavin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -165,11 +165,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.208
+    load: 5.188
     ratios:
-      oligos: 4.61
+      oligos: 4.611
       fructose: 0.938
-      polyols: 0.258
+      polyols: 0.217
       lactose: 0
     perServing:
       fructan_g: 0.946
@@ -177,11 +177,23 @@ nutrition:
       excessFructose_g: 0.141
       lactose_g: 0
       sorbitol_g: 0.011
-      mannitol_g: 0.041
+      mannitol_g: 0.033
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -79,10 +79,10 @@ nutrition:
     fiber_g: 4.4
     sugar_g: 25.1
     sodium_mg: 7
-    availableCarb_g: 28
+    availableCarb_g: 26.6
   glycemic:
-    gi: 41
-    gl: 12
+    gi: 42
+    gl: 11
     giBand: low
     glBand: medium
     glBasis: portion
@@ -95,14 +95,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 2
     band: poor
-    nrf: 15.7
+    nrf: 15.8
     nr: 34.4
     lim: 18.7
     penalties:
@@ -128,15 +128,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.026
+    load: 46.971
     ratios:
-      oligos: 0.134
+      oligos: 0.024
       fructose: 44.259
       polyols: 2.7
       lactose: 0
     perServing:
-      fructan_g: 0.019
-      gos_g: 0.008
+      fructan_g: 0.005
+      gos_g: 0
       excessFructose_g: 6.639
       lactose_g: 0
       sorbitol_g: 0.54
@@ -145,6 +145,9 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -5,8 +5,10 @@
  * compiled to CommonJS in a temp dir, as scripts/rescore-recipes.mjs does), so the referent
  * and the score can never drift apart.
  *
- * Over every USDA food (src/data/usda-foods.json, polyphenol subclasses merged in), each
- * scored as a one-item dish of 100 g:
+ * Over every bundled food a USDA record lives in, plus the custom records (src/data/usda-foods.json,
+ * polyphenol subclasses merged in; the foods only the national tables carry are left out, so
+ * the referent stays the USDA corpus and does not move with the national tables), each scored
+ * as a one-item dish of 100 g:
  *   - `corpus` parameters: centred on an approximation of the average diet's density per kcal (fii-parameters.json
  *     dietMean ÷ dietEnergyKcal, Shivappa 2014) and scaled by the robust spread (IQR/1.349)
  *     of the per-food per-100-kcal densities;
@@ -68,8 +70,13 @@ function robustStats(values) {
 
 function build({ PARAMS, pooledDensities, rawScore, scoreComposition }, { nutrientsFor }) {
   log('→ reading composition data…');
-  // National-table records (`secondary`) repeat foods USDA already carries; the referent is the USDA corpus.
-  const foods = read('src/data/usda-foods.json').filter((f) => !f.secondary);
+  // The USDA corpus: every merged food a USDA record lives in (USDA-led, a USDA lender in
+  // `src`, or the home of a folded USDA record in the id-map) and the custom records
+  // (fdcId 9_000_000+).
+  const all = read('src/data/usda-foods.json');
+  const idMap = read('scripts/lib/tables/id-map.json');
+  const usdaHomes = new Set(Object.entries(idMap).filter(([id, home]) => home != null && Number(id) < 9_000_000).map(([, home]) => home));
+  const foods = all.filter((f) => !f.source || f.src?.includes('US-FDC') || usdaHomes.has(f.fdcId) || (f.fdcId >= 9_000_000 && f.fdcId < 10_000_000));
   const polyphenols = read('src/data/polyphenols.json');
   const { fallbackMinN = 50 } = read('src/data/fii-parameters.json');
   const items = foods.map((f) => ({ grams: 100, nutrients: nutrientsFor(f, polyphenols), fdcId: f.fdcId }));

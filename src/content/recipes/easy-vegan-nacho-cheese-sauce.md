@@ -93,7 +93,7 @@ ingredients:
     item: salt
     grams: 12.2
     milliliters: 9.85784
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp sriracha (optional)
@@ -126,7 +126,7 @@ nutrition:
     carbs_g: 9.1
     fiber_g: 1.5
     sugar_g: 1.7
-    sodium_mg: 416
+    sodium_mg: 409
     availableCarb_g: 7.6
   glycemic:
     gi: 26
@@ -135,7 +135,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: E
     points: 25
@@ -150,13 +150,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 38.1
-    lim: 19.5
+    nrf: 18.8
+    nr: 38.2
+    lim: 19.3
     penalties:
       satFat: 6.5
       freeSugar: 0.2
-      sodium: 12.8
+      sodium: 12.6
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -182,16 +182,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.721
+    load: 3.719
     ratios:
       oligos: 3.592
-      fructose: 0.254
+      fructose: 0.25
       polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.319
       gos_g: 0.665
-      excessFructose_g: 0.038
+      excessFructose_g: 0.037
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -199,7 +199,10 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

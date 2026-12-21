@@ -64,7 +64,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 2
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -77,17 +77,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 124
-    energyKj: 518
+    energyKj: 517
     protein_g: 15.5
     fat_g: 6
     satFat_g: 1
     carbs_g: 1.2
     fiber_g: 0.2
     sugar_g: 0.3
-    sodium_mg: 218
-    availableCarb_g: 1.1
+    sodium_mg: 214
+    availableCarb_g: 1
   glycemic:
-    gi: 23
+    gi: 20
     gl: 0
     giBand: low
     glBand: low
@@ -101,20 +101,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 57.3
-    lim: 12.2
+    nrf: 39.7
+    nr: 51.8
+    lim: 12.1
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 0.4
-      sodium: 7.7
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "whole trout"
@@ -130,7 +130,6 @@ nutrition:
     selenium: 17
     phosphorus: 16
     pantothenicAcid: 12
-    vitE: 10
     copper: 10
   processing:
     minimallyProcessedPct: 100
@@ -138,18 +137,18 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.108
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.971
     ratios:
-      oligos: 1.065
-      fructose: 0.087
+      oligos: 0.927
+      fructose: 0.09
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.209
-      gos_g: 0.004
+      fructan_g: 0.182
+      gos_g: 0.003
       excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0
@@ -158,6 +157,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

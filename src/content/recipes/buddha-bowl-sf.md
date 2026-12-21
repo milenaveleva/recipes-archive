@@ -110,7 +110,7 @@ ingredients:
     item: sesame seeds
     grams: 18
     milliliters: 29.5736
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp tahini
@@ -135,30 +135,30 @@ ingredients:
   - raw: sea salt and black pepper, to taste
     item: sea salt and black pepper
     note: to taste
-    fdcId: 170516
+    fdcId: 170427
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 600
-    energyKj: 2512
+    energyKcal: 617
+    energyKj: 2582
     protein_g: 16
-    fat_g: 16.9
-    satFat_g: 2.5
-    carbs_g: 99.6
-    fiber_g: 12.5
-    sugar_g: 9.4
-    sodium_mg: 280
-    availableCarb_g: 87.1
+    fat_g: 17.4
+    satFat_g: 2.6
+    carbs_g: 103.7
+    fiber_g: 12.1
+    sugar_g: 10.1
+    sodium_mg: 274
+    availableCarb_g: 91.6
   glycemic:
     gi: 59
-    gl: 52
+    gl: 54
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: 0
@@ -166,49 +166,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 50.6
-    nr: 54.7
-    lim: 4.1
+    score: 6
+    band: moderate
+    nrf: 43.7
+    nr: 47.7
+    lim: 4
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 49
+        pct: 48
       - name: "tahini"
         pct: 14
       - name: "sweet potato"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 165
-    copper: 99
-    vitA: 88
+    manganese: 163
+    copper: 86
     vitK: 81
-    thiamin: 62
-    vitC: 49
+    thiamin: 61
+    vitC: 58
+    vitA: 56
     niacin: 49
-    vitB6: 45
-    magnesium: 41
-    phosphorus: 38
+    vitB6: 44
+    magnesium: 40
+    phosphorus: 39
     zinc: 34
     pantothenicAcid: 33
     selenium: 29
     folate: 27
-    riboflavin: 26
-    iron: 23
+    riboflavin: 25
+    iron: 20
     potassium: 20
-    calcium: 18
-    vitE: 13
+    calcium: 14
+    vitE: 12
     choline: 10
   processing:
     minimallyProcessedPct: 99.2
@@ -219,24 +219,35 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.645
+    load: 3.752
     ratios:
-      oligos: 3.451
-      fructose: 0.032
-      polyols: 0.355
+      oligos: 3.558
+      fructose: 0.027
+      polyols: 0.36
       lactose: 0
     perServing:
-      fructan_g: 0.512
+      fructan_g: 0.533
       gos_g: 0.439
-      excessFructose_g: 0.005
+      excessFructose_g: 0.004
       lactose_g: 0
-      sorbitol_g: 0.082
+      sorbitol_g: 0.084
       mannitol_g: 0.06
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

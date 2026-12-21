@@ -32,7 +32,7 @@ ingredients:
     quantity: 1
     item: long cucumber
     grams: 300
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 250 g cherry tomatoes
@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: raw
   - raw: 1 red onion
@@ -49,7 +49,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 15 g fresh parsley
@@ -126,7 +126,7 @@ ingredients:
     item: fine salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -145,7 +145,7 @@ ingredients:
     unit: g
     item: feta cheese
     grams: 150
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: high
     cooking: raw
   - raw: 30 g pine nuts
@@ -162,50 +162,50 @@ ingredients:
     quantity: 4
     item: whole-wheat pita breads
     grams: 240
-    fdcId: 174916
+    fdcId: 87003709
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2480
-    protein_g: 20.8
+    energyKcal: 595
+    energyKj: 2491
+    protein_g: 22.7
     fat_g: 31.8
-    satFat_g: 8
-    carbs_g: 62.8
-    fiber_g: 10.1
-    sugar_g: 9.8
-    sodium_mg: 742
-    availableCarb_g: 52.7
+    satFat_g: 8.4
+    carbs_g: 61.5
+    fiber_g: 10.2
+    sugar_g: 10
+    sodium_mg: 964
+    availableCarb_g: 51.3
   glycemic:
     gi: 46
-    gl: 24
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 81
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 40.3
-    lim: 12.7
+    nrf: 26.7
+    nr: 41.6
+    lim: 14.8
     penalties:
-      satFat: 6.7
-      freeSugar: 0.6
-      sodium: 5.4
+      satFat: 7.1
+      freeSugar: 0.7
+      sodium: 7
     coverage: 1
     energySources:
       - name: "whole-wheat pita breads"
@@ -218,28 +218,28 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 134
-    copper: 82
-    vitK: 69
+    copper: 80
+    vitK: 73
     selenium: 59
-    folate: 54
+    folate: 53
     thiamin: 51
     riboflavin: 41
-    phosphorus: 37
+    phosphorus: 38
     zinc: 37
-    pantothenicAcid: 34
+    vitC: 36
+    pantothenicAcid: 35
     vitB6: 34
-    vitC: 30
-    magnesium: 29
-    iron: 28
+    iron: 30
+    magnesium: 28
     vitB12: 26
-    vitE: 24
     niacin: 24
-    calcium: 23
+    calcium: 24
+    vitE: 20
     potassium: 17
-    vitA: 11
+    vitA: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 56.7
+    minimallyProcessedPct: 56.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -247,16 +247,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.091
+    load: 12.945
     ratios:
-      oligos: 10.995
-      fructose: 3.643
-      polyols: 0.53
+      oligos: 10.848
+      fructose: 3.646
+      polyols: 0.529
       lactose: 0.019
     perServing:
-      fructan_g: 1.965
-      gos_g: 0.669
-      excessFructose_g: 0.546
+      fructan_g: 1.938
+      gos_g: 0.666
+      excessFructose_g: 0.547
       lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0.106
@@ -265,6 +265,18 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

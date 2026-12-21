@@ -57,89 +57,87 @@ ingredients:
     unit: g
     item: chia seeds
     grams: 45
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 745
-    protein_g: 4.7
-    fat_g: 8.4
-    satFat_g: 0.9
-    carbs_g: 23.3
-    fiber_g: 9.5
-    sugar_g: 10.7
-    sodium_mg: 98
-    availableCarb_g: 13.8
+    energyKcal: 172
+    energyKj: 720
+    protein_g: 5.4
+    fat_g: 9.1
+    satFat_g: 0.8
+    carbs_g: 22.2
+    fiber_g: 9.9
+    sugar_g: 10.5
+    sodium_mg: 95
+    availableCarb_g: 12.3
   glycemic:
-    gi: 46
+    gi: 49
     gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 88
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 51.8
-    nr: 59.9
-    lim: 8.1
+    nrf: 55
+    nr: 63.1
+    lim: 8.2
     penalties:
       satFat: 2.4
-      freeSugar: 3.3
+      freeSugar: 3.4
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 61
+        pct: 60
       - name: "blueberries"
-        pct: 20
+        pct: 21
       - name: "almond milk"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 38
-    copper: 30
-    selenium: 23
-    magnesium: 21
-    phosphorus: 17
-    niacin: 15
-    thiamin: 14
+    manganese: 54
+    copper: 50
+    magnesium: 20
+    phosphorus: 16
+    niacin: 13
     iron: 13
-    calcium: 12
-    zinc: 11
+    zinc: 13
+    calcium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 89
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 11.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.325
+    load: 2.297
     ratios:
-      oligos: 1.442
+      oligos: 1.387
       fructose: 1.603
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.202
-      gos_g: 0.225
+      fructan_g: 0.195
+      gos_g: 0.221
       excessFructose_g: 0.24
       lactose_g: 0
       sorbitol_g: 0
@@ -148,6 +146,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

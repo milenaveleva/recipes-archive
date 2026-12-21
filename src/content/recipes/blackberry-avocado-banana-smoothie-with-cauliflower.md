@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: frozen cauliflower florets
     grams: 220
-    fdcId: 86001823
+    fdcId: 170398
     matchConfidence: medium
     cooking: raw
     prep: blended
@@ -65,7 +65,7 @@ ingredients:
     item: chia seeds
     grams: 12
     milliliters: 14.7868
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp almond butter
@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1814
-    protein_g: 31.2
-    fat_g: 16.6
-    satFat_g: 1.9
-    carbs_g: 50.6
-    fiber_g: 18.6
-    sugar_g: 24.5
-    sodium_mg: 317
-    availableCarb_g: 32
+    energyKcal: 442
+    energyKj: 1851
+    protein_g: 32.2
+    fat_g: 16.7
+    satFat_g: 2.4
+    carbs_g: 50.9
+    fiber_g: 17.3
+    sugar_g: 25.8
+    sodium_mg: 326
+    availableCarb_g: 31
   glycemic:
     gi: 44
     gl: 14
@@ -113,74 +113,74 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 39
   nutriScore:
     grade: B
-    points: -2
+    points: -1
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 67.7
-    nr: 75.8
-    lim: 8.1
+    nrf: 73.9
+    nr: 82.7
+    lim: 8.8
     penalties:
-      satFat: 2.2
-      freeSugar: 2.8
+      satFat: 2.7
+      freeSugar: 2.9
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "vanilla plant protein powder"
-        pct: 26
+        pct: 25
       - name: "frozen blackberries"
         pct: 21
       - name: "avocado"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 110
-    copper: 65
-    iron: 55
-    vitC: 38
-    vitK: 35
-    magnesium: 35
-    vitE: 33
-    folate: 33
-    vitB6: 32
-    pantothenicAcid: 30
-    niacin: 25
-    riboflavin: 23
-    potassium: 21
+    manganese: 120
+    vitC: 75
+    copper: 72
+    iron: 56
+    vitK: 47
+    folate: 45
+    magnesium: 36
+    vitB6: 34
+    vitE: 32
+    niacin: 27
+    riboflavin: 26
+    pantothenicAcid: 26
+    potassium: 23
     phosphorus: 18
-    calcium: 16
-    zinc: 15
-    thiamin: 13
-    selenium: 10
+    zinc: 16
+    calcium: 15
+    thiamin: 14
+    choline: 14
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 74.9
+    ultraProcessedPct: 25.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.195
+    load: 30.189
     ratios:
-      oligos: 2.047
+      oligos: 2.034
       fructose: 0.88
       polyols: 28.292
       lactose: 0
     perServing:
       fructan_g: 0.382
-      gos_g: 0.08
+      gos_g: 0.077
       excessFructose_g: 0.132
       lactose_g: 0
       sorbitol_g: 7.885
@@ -189,7 +189,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

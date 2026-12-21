@@ -51,7 +51,7 @@ ingredients:
     item: vegetable oil
     grams: 54.4
     milliliters: 59.1472
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: fried
   - raw: 1 red onion, roughly chopped
@@ -60,7 +60,7 @@ ingredients:
     item: red onion
     note: roughly chopped
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves garlic, minced
@@ -139,7 +139,7 @@ ingredients:
     item: sesame seeds
     grams: 27
     milliliters: 44.3604
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 2 heads pak choi
@@ -148,7 +148,7 @@ ingredients:
     unit: heads
     item: pak choi
     grams: 300
-    fdcId: 170390
+    fdcId: 2685572
     matchConfidence: medium
     cooking: steamed
   - raw: 150 g broccoli, cut into florets
@@ -169,21 +169,21 @@ ingredients:
     note: to serve
     grams: 9
     milliliters: 14.7868
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2012
+    energyKcal: 486
+    energyKj: 2032
     protein_g: 18.8
-    fat_g: 28.6
-    satFat_g: 4.5
-    carbs_g: 44.3
-    fiber_g: 6.1
-    sugar_g: 21.8
-    sodium_mg: 827
-    availableCarb_g: 38.2
+    fat_g: 29.6
+    satFat_g: 4.7
+    carbs_g: 43.4
+    fiber_g: 6.3
+    sugar_g: 21.3
+    sodium_mg: 792
+    availableCarb_g: 37
   glycemic:
     gi: 51
     gl: 19
@@ -191,7 +191,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 35
   nutriScore:
     grade: B
     points: 1
@@ -206,13 +206,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.9
-    nr: 57.7
-    lim: 18.8
+    nrf: 33.7
+    nr: 52.3
+    lim: 18.6
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 6.7
-      sodium: 7.5
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "vegetable oil"
@@ -220,32 +220,32 @@ nutrition:
       - name: "block extra-firm tofu"
         pct: 19
       - name: "sesame seeds"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 92
-    vitK: 81
-    vitC: 72
-    manganese: 68
-    calcium: 43
-    selenium: 37
-    iron: 29
-    magnesium: 29
-    pantothenicAcid: 28
-    vitB6: 27
+    copper: 66
+    manganese: 65
+    vitC: 60
+    vitK: 53
+    selenium: 36
+    calcium: 34
+    magnesium: 28
+    pantothenicAcid: 27
+    folate: 26
     phosphorus: 26
     zinc: 26
-    folate: 25
-    thiamin: 23
-    riboflavin: 22
-    vitA: 19
-    potassium: 15
-    niacin: 14
+    iron: 24
+    vitA: 22
+    thiamin: 20
+    vitB6: 18
+    riboflavin: 17
+    potassium: 14
     vitE: 12
-    choline: 11
+    niacin: 12
+    choline: 10
   processing:
-    minimallyProcessedPct: 71.6
+    minimallyProcessedPct: 71.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -253,16 +253,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.579
+    load: 13.939
     ratios:
-      oligos: 11.063
-      fructose: 6.046
-      polyols: 0.907
+      oligos: 10.418
+      fructose: 6.059
+      polyols: 0.903
       lactose: 0.079
     perServing:
-      fructan_g: 1.933
-      gos_g: 0.455
-      excessFructose_g: 0.907
+      fructan_g: 1.821
+      gos_g: 0.438
+      excessFructose_g: 0.909
       lactose_g: 0.079
       sorbitol_g: 0.181
       mannitol_g: 0
@@ -270,6 +270,18 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

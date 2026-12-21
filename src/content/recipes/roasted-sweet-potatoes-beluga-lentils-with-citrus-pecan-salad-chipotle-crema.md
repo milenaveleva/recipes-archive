@@ -54,7 +54,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 2 oranges, peeled and roughly chopped
@@ -119,27 +119,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 723
-    energyKj: 3026
-    protein_g: 21.6
-    fat_g: 38.6
-    satFat_g: 6.7
-    carbs_g: 82.9
-    fiber_g: 21.4
-    sugar_g: 20.2
-    sodium_mg: 385
-    availableCarb_g: 61.3
+    energyKcal: 752
+    energyKj: 3147
+    protein_g: 21.2
+    fat_g: 38.8
+    satFat_g: 6.8
+    carbs_g: 91.4
+    fiber_g: 20.5
+    sugar_g: 21.5
+    sodium_mg: 370
+    availableCarb_g: 70.7
   glycemic:
-    gi: 42
-    gl: 26
+    gi: 43
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 67
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -151,62 +151,62 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.3
-    nr: 62.3
-    lim: 7
+    nrf: 46.8
+    nr: 53.4
+    lim: 6.7
     penalties:
-      satFat: 4.7
+      satFat: 4.5
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.1
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 21
-      - name: "beluga lentils"
-        pct: 20
       - name: "sweet potatoes"
-        pct: 18
+        pct: 21
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "beluga lentils"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 121
-    vitA: 111
+    vitC: 109
     manganese: 86
-    vitC: 85
     selenium: 59
     riboflavin: 56
+    vitA: 47
     thiamin: 44
     pantothenicAcid: 41
     vitK: 38
     vitB6: 37
-    magnesium: 34
+    vitE: 33
     zinc: 33
-    vitE: 32
-    iron: 27
+    magnesium: 32
     phosphorus: 27
     folate: 26
-    potassium: 26
+    iron: 26
+    potassium: 25
     calcium: 15
     niacin: 14
   processing:
-    minimallyProcessedPct: 79.8
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 80.6
+    ultraProcessedPct: 3.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.988
+    load: 8.109
     ratios:
-      oligos: 8.008
-      fructose: 1.753
+      oligos: 7.127
+      fructose: 1.758
       polyols: 0
       lactose: 0.207
     perServing:
       fructan_g: 0.936
-      gos_g: 0.907
-      excessFructose_g: 0.263
+      gos_g: 0.73
+      excessFructose_g: 0.264
       lactose_g: 0.207
       sorbitol_g: 0
       mannitol_g: 0
@@ -214,8 +214,18 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

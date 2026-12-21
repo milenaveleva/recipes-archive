@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: goat cheese
     grams: 150
-    fdcId: 173435
+    fdcId: 87000098
     matchConfidence: high
     cooking: baked
   - raw: 4 eggs
@@ -90,7 +90,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -104,19 +104,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 362
-    energyKj: 1515
-    protein_g: 17.7
-    fat_g: 21.9
-    satFat_g: 8.3
-    carbs_g: 24.4
-    fiber_g: 3.2
-    sugar_g: 5.6
-    sodium_mg: 863
-    availableCarb_g: 20.3
+    energyKcal: 368
+    energyKj: 1541
+    protein_g: 17.2
+    fat_g: 21.7
+    satFat_g: 8.6
+    carbs_g: 26.8
+    fiber_g: 3.3
+    sugar_g: 6.8
+    sodium_mg: 837
+    availableCarb_g: 22.6
   glycemic:
-    gi: 51
-    gl: 10
+    gi: 53
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
@@ -136,61 +136,61 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.2
-    nr: 75.1
-    lim: 21.8
+    nrf: 49.9
+    nr: 71.5
+    lim: 21.5
     penalties:
-      satFat: 11.5
+      satFat: 11.7
       freeSugar: 0
-      sodium: 10.4
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "goat cheese"
-        pct: 27
-      - name: "eggs"
-        pct: 20
+        pct: 29
       - name: "whole-wheat flour"
         pct: 20
+      - name: "eggs"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 121
-    copper: 51
-    manganese: 43
-    riboflavin: 39
-    selenium: 39
+    selenium: 44
+    manganese: 42
     vitA: 36
-    vitB6: 28
-    phosphorus: 25
-    pantothenicAcid: 24
+    riboflavin: 33
+    vitB6: 24
     choline: 24
-    vitE: 23
-    zinc: 17
-    thiamin: 16
+    phosphorus: 23
+    vitE: 22
+    copper: 22
+    pantothenicAcid: 20
     folate: 16
-    vitB12: 16
-    iron: 16
-    niacin: 13
-    magnesium: 13
+    thiamin: 15
+    vitB12: 15
+    zinc: 15
+    niacin: 12
+    iron: 12
+    magnesium: 12
   processing:
-    minimallyProcessedPct: 64.1
-    ultraProcessedPct: 8.6
+    minimallyProcessedPct: 62.9
+    ultraProcessedPct: 7.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.04
+    load: 2.872
     ratios:
-      oligos: 2.662
-      fructose: 0.02
+      oligos: 2.461
+      fructose: 0.083
       polyols: 0.16
       lactose: 0.578
     perServing:
-      fructan_g: 0.544
+      fructan_g: 0.505
       gos_g: 0.097
-      excessFructose_g: 0.003
+      excessFructose_g: 0.013
       lactose_g: 0.578
       sorbitol_g: 0.032
       mannitol_g: 0
@@ -198,6 +198,21 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -17,7 +17,7 @@ ingredients:
     unit: small
     item: kabocha squash
     grams: 900
-    fdcId: 170489
+    fdcId: 81006048
     matchConfidence: medium
     cooking: boiled
   - raw: 8 medium potatoes
@@ -103,7 +103,7 @@ ingredients:
     item: salt
     grams: 9.1
     milliliters: 7.39338
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 8 g cilantro, fresh
@@ -144,77 +144,75 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1745
-    protein_g: 9
-    fat_g: 13.3
+    energyKcal: 482
+    energyKj: 2018
+    protein_g: 10.5
+    fat_g: 13.6
     satFat_g: 9.5
-    carbs_g: 72.1
-    fiber_g: 11.5
-    sugar_g: 14.6
-    sodium_mg: 672
-    availableCarb_g: 60.6
+    carbs_g: 89.8
+    fiber_g: 14.6
+    sugar_g: 22.3
+    sodium_mg: 657
+    availableCarb_g: 75.2
   glycemic:
-    gi: 56
-    gl: 34
+    gi: 67
+    gl: 50
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 56
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -1.2
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 57.1
-    nr: 76.4
-    lim: 19.3
+    nrf: 73.7
+    nr: 90.2
+    lim: 16.6
     penalties:
-      satFat: 11.3
-      freeSugar: 1
-      sodium: 7
+      satFat: 9.8
+      freeSugar: 0.8
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 42
-      - name: "reduced-fat coconut milk"
-        pct: 22
+        pct: 36
       - name: "kabocha squash"
-        pct: 12
+        pct: 24
+      - name: "reduced-fat coconut milk"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 79
-    vitC: 65
-    vitB6: 65
-    copper: 61
-    manganese: 57
-    potassium: 39
-    iron: 28
-    magnesium: 27
-    niacin: 26
-    thiamin: 23
-    vitK: 21
-    phosphorus: 21
-    pantothenicAcid: 20
-    folate: 20
-    riboflavin: 17
-    zinc: 15
-    vitE: 12
-    choline: 11
-    calcium: 10
+    vitC: 105
+    vitA: 100
+    vitB6: 52
+    vitE: 50
+    copper: 50
+    manganese: 48
+    potassium: 41
+    magnesium: 31
+    iron: 26
+    niacin: 22
+    thiamin: 20
+    vitK: 19
+    phosphorus: 18
+    pantothenicAcid: 16
+    folate: 13
+    zinc: 12
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 77.7
+    minimallyProcessedPct: 80.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -222,23 +220,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.566
+    load: 21.673
     ratios:
-      oligos: 15.808
-      fructose: 2.883
-      polyols: 0.633
+      oligos: 16.682
+      fructose: 0.896
+      polyols: 9.088
       lactose: 0
     perServing:
-      fructan_g: 3.045
-      gos_g: 0.149
-      excessFructose_g: 0.432
+      fructan_g: 3.166
+      gos_g: 0.203
+      excessFructose_g: 0.134
       lactose_g: 0
       sorbitol_g: 0.09
-      mannitol_g: 0.163
+      mannitol_g: 3.545
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

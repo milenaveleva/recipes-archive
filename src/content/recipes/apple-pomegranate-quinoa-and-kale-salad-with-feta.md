@@ -22,7 +22,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 320
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
   - raw: 640 ml water
@@ -83,7 +83,7 @@ ingredients:
     item: feta
     note: crumbled
     grams: 38
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp cider vinegar
@@ -151,7 +151,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -164,16 +164,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2097
-    protein_g: 15.3
+    energyKcal: 494
+    energyKj: 2068
+    protein_g: 15.4
     fat_g: 19.6
-    satFat_g: 3.3
-    carbs_g: 68.9
-    fiber_g: 9.4
-    sugar_g: 14.6
-    sodium_mg: 275
-    availableCarb_g: 59.5
+    satFat_g: 3.4
+    carbs_g: 69.2
+    fiber_g: 9.6
+    sugar_g: 14.7
+    sodium_mg: 344
+    availableCarb_g: 59.3
   glycemic:
     gi: 52
     gl: 31
@@ -181,10 +181,10 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -196,46 +196,46 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39.4
-    nr: 46.9
-    lim: 7.5
+    nrf: 37.2
+    nr: 45.5
+    lim: 8.3
     penalties:
-      satFat: 3.3
-      freeSugar: 1.7
-      sodium: 2.4
+      satFat: 3.5
+      freeSugar: 1.8
+      sodium: 3
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 59
+        pct: 58
       - name: "extra virgin olive oil"
         pct: 12
       - name: "walnuts"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 112
     manganese: 100
     copper: 70
-    magnesium: 45
-    vitC: 38
+    magnesium: 43
     riboflavin: 36
     folate: 35
     phosphorus: 35
+    vitC: 32
     vitB6: 32
     zinc: 29
     thiamin: 27
-    iron: 25
-    vitE: 23
+    vitE: 24
+    iron: 22
     selenium: 17
     pantothenicAcid: 16
-    potassium: 15
-    calcium: 14
+    potassium: 16
     niacin: 12
     choline: 12
-    vitA: 10
+    calcium: 12
+    vitA: 11
   processing:
-    minimallyProcessedPct: 95
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -243,24 +243,38 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.159
+    load: 17.065
     ratios:
-      oligos: 2.142
-      fructose: 15.354
-      polyols: 0.733
+      oligos: 1.964
+      fructose: 15.342
+      polyols: 0.74
       lactose: 0.003
     perServing:
-      fructan_g: 0.306
-      gos_g: 0.247
-      excessFructose_g: 2.303
+      fructan_g: 0.275
+      gos_g: 0.242
+      excessFructose_g: 2.301
       lactose_g: 0.003
-      sorbitol_g: 0.218
+      sorbitol_g: 0.221
       mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

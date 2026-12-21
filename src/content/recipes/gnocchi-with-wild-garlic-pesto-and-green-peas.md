@@ -35,7 +35,7 @@ ingredients:
     unit: g
     item: potato gnocchi
     grams: 500
-    fdcId: 82025510
+    fdcId: 82026264
     matchConfidence: high
     cooking: boiled
   - raw: 150 g Pecorino, finely grated
@@ -102,50 +102,50 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 722
-    energyKj: 3019
-    protein_g: 22.3
-    fat_g: 24.7
-    satFat_g: 5.1
-    carbs_g: 106.3
-    fiber_g: 11.4
-    sugar_g: 8.8
-    sodium_mg: 1386
-    availableCarb_g: 94.9
+    energyKcal: 718
+    energyKj: 3003
+    protein_g: 21.4
+    fat_g: 23.2
+    satFat_g: 5.2
+    carbs_g: 110
+    fiber_g: 12
+    sugar_g: 14
+    sodium_mg: 964
+    availableCarb_g: 98
   glycemic:
     gi: 57
-    gl: 54
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 9
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
-    nrf: 23.4
-    nr: 35.3
-    lim: 11.9
+    score: 2
+    band: poor
+    nrf: 20.3
+    nr: 29.8
+    lim: 9.5
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0
-      sodium: 8.4
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -157,24 +157,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 189
-    copper: 71
-    vitC: 58
-    thiamin: 41
-    niacin: 38
-    vitE: 33
-    vitB6: 33
-    folate: 30
-    selenium: 28
+    vitC: 45
+    manganese: 37
+    copper: 32
     vitK: 27
-    zinc: 24
-    magnesium: 23
-    iron: 20
-    phosphorus: 18
-    potassium: 17
-    pantothenicAcid: 16
-    vitB12: 16
-    calcium: 14
+    thiamin: 23
+    magnesium: 20
+    vitE: 18
+    vitB6: 15
+    niacin: 13
+    folate: 13
+    calcium: 13
+    iron: 13
+    potassium: 13
+    zinc: 13
+    phosphorus: 11
     riboflavin: 10
   processing:
     minimallyProcessedPct: 31.3
@@ -185,16 +182,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.14
+    load: 17.391
     ratios:
-      oligos: 17.196
-      fructose: 1.888
+      oligos: 16.438
+      fructose: 1.905
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.37
-      gos_g: 0.085
-      excessFructose_g: 0.283
+      fructan_g: 3.222
+      gos_g: 0.082
+      excessFructose_g: 0.286
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -202,7 +199,16 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

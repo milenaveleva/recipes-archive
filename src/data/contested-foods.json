@@ -1442,6 +1442,20 @@
   ]
  },
  {
+  "fdcId": 9000158,
+  "name": "Sunflower sprouts (shoots), raw",
+  "tables": 3,
+  "nutrients": [
+   {
+    "field": "fiber_g",
+    "cv": 0.48,
+    "value": 2,
+    "lo": 1.2,
+    "hi": 3.9
+   }
+  ]
+ },
+ {
   "fdcId": 89033553,
   "name": "Sweet and sour sauce",
   "tables": 3,

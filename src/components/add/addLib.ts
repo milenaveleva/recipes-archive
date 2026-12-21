@@ -18,6 +18,7 @@ import {
   cookIngredient,
   dataSourcesFor as dataSourcesForShared,
   fodmapFor,
+  NATIONAL_TABLE_CREDITS,
 } from '../../core/recipeScore';
 import { PARAMS, type Prep } from '../../core/fii';
 import { linePrep, recipePrep, takesPrep } from '../../core/prep';
@@ -147,17 +148,22 @@ export function buildRow(raw: string): IngredientRow {
   const found = parsed.isGroupHeader ? [] : searchFoods(parsed.item, FOODS, 6, CURATED_IDS, parsed.note);
   // An amount needs a food it can weigh: when the best match cannot weigh the line (no
   // density for a volume, no portion for a count), a weighable candidate goes first — after a
-  // national-table record any candidate that is no weak guess, after any other record only one
-  // that ranks as well (the same form and state, not a flour or a cooked record).
+  // food a national table leads any candidate that is no weak guess, after a USDA-led or custom
+  // food only one that ranks as well (the same form and state, not a flour or a cooked record).
   const weighable = (m: FoodMatch) => initialGrams(est, parsed, m.food) != null;
   const top0 = found[0];
   const asGood = (m: FoodMatch) => m.score >= top0.score && (m.rank ?? 0) >= (top0.rank ?? 0) - 0.06;
+  const tableLed = (f: FoodRecord) => f.source != null && f.source in NATIONAL_TABLE_CREDITS;
   const altOf = (list: FoodMatch[]) =>
-    list.find((m) => m.food !== top0.food && weighable(m) && m.confidence !== 'low' && (top0.food.secondary || asGood(m)));
-  // A note that narrowed the list to an unweighable record ("lemon juice, freshly squeezed")
-  // also looks among the item's own matches.
+    list.find((m) => m.food !== top0.food && weighable(m) && m.confidence !== 'low' && (tableLed(top0.food) || asGood(m)));
+  // A note that narrowed the list to an unweighable record ("flour (all-purpose)", "lemon juice,
+  // freshly squeezed") takes the first confident, weighable match that still names every word of
+  // the note (the same food, recorded with a density), else looks among the item's own matches.
+  const noteWords = (parsed.note ?? '').toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 2);
+  const noteAlt = () =>
+    found.find((m) => m.food !== top0.food && weighable(m) && m.confidence !== 'low' && noteWords.every((w) => m.food.description.toLowerCase().includes(w)));
   const alt = top0 && parsed.quantity != null && est.grams == null && !weighable(top0)
-    ? altOf(found) ?? (parsed.note ? altOf(searchFoods(parsed.item, FOODS, 6, CURATED_IDS)) : undefined)
+    ? altOf(found) ?? (parsed.note ? noteAlt() ?? altOf(searchFoods(parsed.item, FOODS, 6, CURATED_IDS)) : undefined)
     : undefined;
   const candidates = alt ? [alt, ...found.filter((m) => m !== alt)] : found;
   const top = candidates[0];

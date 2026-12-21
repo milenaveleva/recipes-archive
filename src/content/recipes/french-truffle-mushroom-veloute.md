@@ -91,7 +91,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -123,16 +123,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1624
+    energyKcal: 387
+    energyKj: 1619
     protein_g: 10.7
     fat_g: 20.7
     satFat_g: 2.7
-    carbs_g: 42.7
+    carbs_g: 42.6
     fiber_g: 4.1
     sugar_g: 5.4
-    sodium_mg: 1467
-    availableCarb_g: 38.6
+    sodium_mg: 1457
+    availableCarb_g: 38.5
   glycemic:
     gi: 59
     gl: 23
@@ -148,24 +148,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 2
     band: poor
-    nrf: 10.4
-    nr: 30.4
-    lim: 20
+    nrf: 10.3
+    nr: 30.3
+    lim: 20.1
     penalties:
-      satFat: 3.4
-      freeSugar: 0.1
+      satFat: 3.5
+      freeSugar: 0.2
       sodium: 16.4
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 38
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 17
       - name: "plant-based cooking cream"
@@ -189,24 +189,24 @@ nutrition:
     magnesium: 14
     vitK: 11
   processing:
-    minimallyProcessedPct: 28.6
-    ultraProcessedPct: 30.2
+    minimallyProcessedPct: 28.5
+    ultraProcessedPct: 30.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.075
+    load: 15.431
     ratios:
-      oligos: 13.107
-      fructose: 0.402
+      oligos: 12.459
+      fructose: 0.408
       polyols: 5.535
       lactose: 0
     perServing:
-      fructan_g: 2.346
-      gos_g: 0.368
-      excessFructose_g: 0.06
+      fructan_g: 2.292
+      gos_g: 0.292
+      excessFructose_g: 0.061
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 2.099
@@ -214,7 +214,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

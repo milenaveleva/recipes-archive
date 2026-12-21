@@ -66,7 +66,7 @@ ingredients:
     item: balsamic vinegar
     grams: 10.7
     milliliters: 9.85784
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp honey
@@ -112,21 +112,21 @@ ingredients:
     item: tomato paste
     grams: 16
     milliliters: 14.7868
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: medium
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 90
-    energyKj: 375
+    energyKcal: 89
+    energyKj: 374
     protein_g: 4.4
-    fat_g: 0.9
+    fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 18.6
+    carbs_g: 18.7
     fiber_g: 4.7
-    sugar_g: 11.3
+    sugar_g: 11.5
     sodium_mg: 208
-    availableCarb_g: 13.9
+    availableCarb_g: 14
   glycemic:
     gi: 35
     gl: 5
@@ -149,12 +149,12 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 130.9
-    nr: 147
+    nrf: 130.8
+    nr: 146.9
     lim: 16.1
     penalties:
-      satFat: 0.8
-      freeSugar: 5.2
+      satFat: 0.7
+      freeSugar: 5.3
       sodium: 10.1
     coverage: 1
     energySources:
@@ -180,7 +180,7 @@ nutrition:
     vitE: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,15 +188,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.772
+    load: 4.753
     ratios:
-      oligos: 2.902
-      fructose: 3.27
-      polyols: 0.051
+      oligos: 2.876
+      fructose: 3.264
+      polyols: 0.05
       lactose: 0
     perServing:
-      fructan_g: 0.56
-      gos_g: 0.023
+      fructan_g: 0.557
+      gos_g: 0.022
       excessFructose_g: 0.49
       lactose_g: 0
       sorbitol_g: 0.01
@@ -205,7 +205,11 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

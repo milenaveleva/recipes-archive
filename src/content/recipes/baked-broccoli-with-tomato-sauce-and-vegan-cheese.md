@@ -37,7 +37,7 @@ ingredients:
     quantity: 16
     item: cherry tomatoes
     grams: 270
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: baked
   - raw: 2-3 spring onions
@@ -63,7 +63,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 125 g vegan cheese
@@ -93,7 +93,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 2
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -105,18 +105,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 989
-    protein_g: 5.5
-    fat_g: 14.4
-    satFat_g: 6.9
-    carbs_g: 24.7
-    fiber_g: 5.3
+    energyKcal: 234
+    energyKj: 980
+    protein_g: 5.4
+    fat_g: 14
+    satFat_g: 6.8
+    carbs_g: 24.9
+    fiber_g: 5.5
     sugar_g: 11.5
-    sodium_mg: 1123
-    availableCarb_g: 19.4
+    sodium_mg: 1120
+    availableCarb_g: 19
   glycemic:
-    gi: 39
+    gi: 40
     gl: 8
     giBand: low
     glBand: low
@@ -137,58 +137,58 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.7
-    nr: 94.1
-    lim: 38.4
+    nrf: 58.3
+    nr: 97.5
+    lim: 39.2
     penalties:
       satFat: 14.5
-      freeSugar: 3.3
-      sodium: 20.7
+      freeSugar: 3.9
+      sodium: 20.8
     coverage: 1
     energySources:
       - name: "vegan cheese"
         pct: 31
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
       - name: "jar sun-dried tomato and cranberry vegetable spread"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 123
-    vitC: 100
-    vitE: 35
+    vitK: 121
+    vitC: 108
+    vitE: 32
     folate: 24
     copper: 19
     vitB6: 17
-    potassium: 17
     manganese: 17
+    potassium: 16
     riboflavin: 14
     pantothenicAcid: 14
-    vitA: 12
     thiamin: 12
+    magnesium: 12
     niacin: 11
-    magnesium: 11
-    iron: 10
+    iron: 11
+    vitA: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 49.9
-    ultraProcessedPct: 50.1
+    minimallyProcessedPct: 49.4
+    ultraProcessedPct: 50.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.984
+    load: 11.693
     ratios:
-      oligos: 5.919
+      oligos: 5.337
       fructose: 7.182
       polyols: 1.75
       lactose: 0.184
     perServing:
-      fructan_g: 0.684
-      gos_g: 0.5
+      fructan_g: 0.687
+      gos_g: 0.381
       excessFructose_g: 1.077
       lactose_g: 0.184
       sorbitol_g: 0.35
@@ -198,6 +198,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

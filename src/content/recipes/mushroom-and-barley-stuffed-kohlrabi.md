@@ -38,7 +38,7 @@ ingredients:
     item: pearl barley
     note: dry
     grams: 320
-    fdcId: 170284
+    fdcId: 86001730
     matchConfidence: high
     cooking: boiled
   - raw: 1 onion
@@ -71,7 +71,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp fine salt
@@ -80,7 +80,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: ½ tsp ground black pepper
@@ -123,57 +123,57 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
-    protein_g: 15.2
-    fat_g: 8.9
+    energyKcal: 439
+    energyKj: 1839
+    protein_g: 15.6
+    fat_g: 9.5
     satFat_g: 1.1
-    carbs_g: 83.2
-    fiber_g: 21.2
-    sugar_g: 8.9
-    sodium_mg: 935
-    availableCarb_g: 62
+    carbs_g: 81.9
+    fiber_g: 16.2
+    sugar_g: 10.3
+    sodium_mg: 920
+    availableCarb_g: 65.4
   glycemic:
-    gi: 28
-    gl: 17
+    gi: 27
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 77
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 7
     band: high
-    nrf: 64.5
-    nr: 74.8
-    lim: 10.3
+    nrf: 58.7
+    nr: 69.1
+    lim: 10.4
     penalties:
       satFat: 1.2
-      freeSugar: 0
+      freeSugar: 0.1
       sodium: 9.1
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 63
+        pct: 61
       - name: "sunflower oil"
-        pct: 13
+        pct: 14
       - name: "kohlrabi"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 114
+    vitC: 110
     vitK: 107
     copper: 104
     selenium: 85
@@ -181,43 +181,55 @@ nutrition:
     niacin: 43
     vitB6: 36
     riboflavin: 34
-    magnesium: 28
     phosphorus: 28
-    vitE: 26
-    potassium: 26
+    magnesium: 27
+    potassium: 27
     thiamin: 25
     zinc: 25
     pantothenicAcid: 23
-    iron: 21
+    vitE: 21
+    iron: 18
     folate: 17
     choline: 13
   processing:
-    minimallyProcessedPct: 95.2
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 3.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.337
+    load: 14.091
     ratios:
-      oligos: 12.211
-      fructose: 0.563
-      polyols: 3.621
+      oligos: 11.963
+      fructose: 0.517
+      polyols: 3.671
       lactose: 0.068
     perServing:
-      fructan_g: 2.62
-      gos_g: 0.333
-      excessFructose_g: 0.084
+      fructan_g: 2.566
+      gos_g: 0.344
+      excessFructose_g: 0.078
       lactose_g: 0.068
-      sorbitol_g: 0.338
+      sorbitol_g: 0.358
       mannitol_g: 1.111
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: tomato paste
     grams: 70
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: medium
     cooking: fried
   - raw: 2 sprigs fresh rosemary
@@ -91,7 +91,7 @@ ingredients:
     item: salt
     grams: 5
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp ground black pepper
@@ -105,16 +105,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 669
-    energyKj: 2801
+    energyKcal: 667
+    energyKj: 2792
     protein_g: 28.6
-    fat_g: 21
+    fat_g: 20.9
     satFat_g: 4.5
-    carbs_g: 98.6
+    carbs_g: 98.1
     fiber_g: 15.1
-    sugar_g: 10.1
-    sodium_mg: 688
-    availableCarb_g: 83.5
+    sugar_g: 10.2
+    sodium_mg: 678
+    availableCarb_g: 83
   glycemic:
     gi: 47
     gl: 39
@@ -122,7 +122,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 1
@@ -137,19 +137,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 35.4
+    nrf: 27.2
+    nr: 35.2
     lim: 8
     penalties:
       satFat: 3.4
       freeSugar: 0.2
-      sodium: 4.5
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 42
       - name: "chickpeas"
-        pct: 30
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,24 +157,24 @@ nutrition:
   micronutrients:
     manganese: 210
     selenium: 122
-    copper: 75
+    copper: 76
     folate: 45
     phosphorus: 38
     zinc: 38
     niacin: 36
     thiamin: 33
-    magnesium: 33
+    magnesium: 32
     vitB6: 28
-    iron: 28
+    iron: 27
     pantothenicAcid: 25
     riboflavin: 23
-    vitE: 22
-    calcium: 19
+    vitE: 21
+    calcium: 18
     vitK: 13
     potassium: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 88.9
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,16 +182,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.318
+    load: 8.773
     ratios:
-      oligos: 9.064
-      fructose: 0.49
+      oligos: 8.513
+      fructose: 0.502
       polyols: 0.001
       lactose: 0.017
     perServing:
-      fructan_g: 1.654
-      gos_g: 0.644
-      excessFructose_g: 0.073
+      fructan_g: 1.546
+      gos_g: 0.642
+      excessFructose_g: 0.075
       lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0
@@ -199,6 +199,19 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

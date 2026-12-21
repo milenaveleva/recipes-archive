@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: potato gnocchi
     grams: 500
-    fdcId: 82025510
+    fdcId: 82026264
     matchConfidence: high
     cooking: boiled
   - raw: 200 g fresh baby spinach
@@ -39,7 +39,7 @@ ingredients:
     item: gorgonzola
     note: or another blue cheese
     grams: 150
-    fdcId: 172175
+    fdcId: 83120354
     matchConfidence: medium
     cooking: boiled
   - raw: 150 ml plant-based cooking cream
@@ -91,7 +91,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -105,27 +105,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1115
-    energyKj: 4665
-    protein_g: 37.9
-    fat_g: 65.7
-    satFat_g: 19.1
-    carbs_g: 100.7
-    fiber_g: 9
-    sugar_g: 5.4
-    sodium_mg: 3150
-    availableCarb_g: 91.7
+    energyKcal: 1112
+    energyKj: 4654
+    protein_g: 36.2
+    fat_g: 64.8
+    satFat_g: 19.5
+    carbs_g: 102.1
+    fiber_g: 9.5
+    sugar_g: 10.3
+    sodium_mg: 2762
+    availableCarb_g: 92.6
   glycemic:
-    gi: 56
-    gl: 51
+    gi: 57
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -137,62 +137,61 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.9
-    nr: 39.7
-    lim: 20.8
+    nrf: 16.5
+    nr: 36.1
+    lim: 19.6
     penalties:
-      satFat: 8.6
+      satFat: 8.8
       freeSugar: 0
-      sodium: 12.3
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "potato gnocchi"
         pct: 40
       - name: "gorgonzola"
-        pct: 24
+        pct: 23
       - name: "shelled walnuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 414
-    manganese: 238
-    copper: 112
-    folate: 72
-    vitE: 69
-    vitA: 68
-    selenium: 48
-    vitB6: 47
-    magnesium: 47
-    vitC: 45
-    phosphorus: 45
-    zinc: 44
-    calcium: 43
-    pantothenicAcid: 42
-    riboflavin: 39
-    vitB12: 37
-    niacin: 36
-    thiamin: 33
-    iron: 33
-    potassium: 31
+    vitK: 415
+    manganese: 86
+    vitA: 74
+    copper: 69
+    vitE: 57
+    folate: 55
+    magnesium: 44
+    riboflavin: 41
+    calcium: 40
+    zinc: 35
+    phosphorus: 34
+    vitC: 33
+    vitB6: 27
+    iron: 24
+    potassium: 24
+    vitB12: 22
+    thiamin: 15
+    selenium: 15
+    pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 26.2
-    ultraProcessedPct: 10.3
+    minimallyProcessedPct: 27.1
+    ultraProcessedPct: 10.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.977
+    load: 13.69
     ratios:
-      oligos: 14.809
-      fructose: 0.337
+      oligos: 13.524
+      fructose: 0.332
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.553
-      gos_g: 0.451
+      fructan_g: 2.444
+      gos_g: 0.302
       excessFructose_g: 0.05
       lactose_g: 0
       sorbitol_g: 0
@@ -201,7 +200,19 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

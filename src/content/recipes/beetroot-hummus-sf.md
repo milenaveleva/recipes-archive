@@ -56,7 +56,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 167749
+    fdcId: 169103
     matchConfidence: medium
     cooking: raw
   - raw: 45 ml lemon juice
@@ -121,29 +121,29 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 717
+    energyKcal: 170
+    energyKj: 712
     protein_g: 9.3
     fat_g: 3.8
     satFat_g: 0.6
-    carbs_g: 27.3
-    fiber_g: 5.3
+    carbs_g: 26.8
+    fiber_g: 5.4
     sugar_g: 3.5
-    sodium_mg: 71
-    availableCarb_g: 22
+    sodium_mg: 70
+    availableCarb_g: 21.4
   glycemic:
-    gi: 39
-    gl: 9
+    gi: 38
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -7
@@ -158,8 +158,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 49.5
+    nrf: 44.9
+    nr: 48.6
     lim: 3.7
     penalties:
       satFat: 1.6
@@ -193,16 +193,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.626
+    load: 9.677
     ratios:
-      oligos: 10.195
-      fructose: 0.851
-      polyols: 0.01
+      oligos: 9.229
+      fructose: 0.888
+      polyols: 0.009
       lactose: 0
     perServing:
-      fructan_g: 1.834
-      gos_g: 0.373
-      excessFructose_g: 0.128
+      fructan_g: 1.645
+      gos_g: 0.369
+      excessFructose_g: 0.133
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
@@ -210,6 +210,19 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

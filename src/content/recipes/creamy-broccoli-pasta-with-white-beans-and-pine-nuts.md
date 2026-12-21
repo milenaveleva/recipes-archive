@@ -137,21 +137,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2782
-    protein_g: 26.5
+    energyKcal: 659
+    energyKj: 2756
+    protein_g: 26
     fat_g: 27.3
     satFat_g: 3.2
-    carbs_g: 89.6
+    carbs_g: 89.5
     fiber_g: 17.1
-    sugar_g: 6.8
-    sodium_mg: 234
-    availableCarb_g: 72.5
+    sugar_g: 7
+    sodium_mg: 230
+    availableCarb_g: 72
   glycemic:
     gi: 44
     gl: 32
@@ -174,8 +174,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48
-    nr: 52
+    nrf: 47.1
+    nr: 51.2
     lim: 4
     penalties:
       satFat: 2.4
@@ -184,7 +184,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (e.g. shells or fusilli)"
-        pct: 42
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 18
       - name: "pine nuts"
@@ -201,15 +201,15 @@ nutrition:
     folate: 54
     niacin: 51
     zinc: 50
-    magnesium: 47
     phosphorus: 47
+    magnesium: 46
     pantothenicAcid: 37
     riboflavin: 34
-    iron: 34
     vitB6: 33
     vitE: 30
-    potassium: 22
-    calcium: 11
+    iron: 30
+    potassium: 21
+    calcium: 10
   processing:
     minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
@@ -219,16 +219,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.232
+    load: 12.074
     ratios:
-      oligos: 9.941
-      fructose: 2.373
+      oligos: 9.793
+      fructose: 2.353
       polyols: 2
       lactose: 0.21
     perServing:
-      fructan_g: 1.741
-      gos_g: 0.501
-      excessFructose_g: 0.356
+      fructan_g: 1.712
+      gos_g: 0.499
+      excessFructose_g: 0.353
       lactose_g: 0.21
       sorbitol_g: 0.4
       mannitol_g: 0
@@ -236,7 +236,20 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

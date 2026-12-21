@@ -46,7 +46,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: boiled
   - raw: 1 red bell pepper (kápia)
@@ -132,7 +132,7 @@ ingredients:
     item: fine salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: ¾ tsp ground black pepper
@@ -146,16 +146,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2317
-    protein_g: 28
+    energyKcal: 550
+    energyKj: 2303
+    protein_g: 28.2
     fat_g: 17
     satFat_g: 3.6
-    carbs_g: 74
+    carbs_g: 73.2
     fiber_g: 5.4
-    sugar_g: 7.2
-    sodium_mg: 1352
-    availableCarb_g: 68.3
+    sugar_g: 6.8
+    sodium_mg: 1344
+    availableCarb_g: 67.5
   glycemic:
     gi: 63
     gl: 43
@@ -163,7 +163,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -171,26 +171,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
-    nr: 46.2
-    lim: 14.1
+    nrf: 33.1
+    nr: 47.3
+    lim: 14.2
     penalties:
       satFat: 3.3
-      freeSugar: 0.2
+      freeSugar: 0.3
       sodium: 10.6
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 52
+        pct: 53
       - name: "sea bream fillet"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,18 +201,18 @@ nutrition:
     vitB12: 71
     vitK: 63
     vitB6: 59
-    vitC: 58
+    vitC: 57
     niacin: 48
     phosphorus: 45
     copper: 43
     thiamin: 42
     magnesium: 40
     pantothenicAcid: 33
-    vitE: 25
+    vitE: 29
     zinc: 24
     riboflavin: 22
     iron: 19
-    potassium: 18
+    potassium: 19
     vitA: 14
   processing:
     minimallyProcessedPct: 95
@@ -223,16 +223,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.819
+    load: 8.525
     ratios:
-      oligos: 8.144
-      fructose: 1.118
+      oligos: 7.831
+      fructose: 1.154
       polyols: 0.232
       lactose: 0
     perServing:
-      fructan_g: 1.519
-      gos_g: 0.126
-      excessFructose_g: 0.168
+      fructan_g: 1.458
+      gos_g: 0.125
+      excessFructose_g: 0.173
       lactose_g: 0
       sorbitol_g: 0.016
       mannitol_g: 0.031
@@ -240,7 +240,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

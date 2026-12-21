@@ -65,7 +65,7 @@ ingredients:
     item: tomato paste
     grams: 85.2
     milliliters: 78.783804
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: high
     cooking: boiled
   - raw: 210 g kidney beans, dry
@@ -137,7 +137,7 @@ ingredients:
     item: sea salt
     note: to taste
     grams: 2
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 15 ml fresh lime juice, to serve
@@ -162,15 +162,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 356
-    energyKj: 1490
+    energyKj: 1488
     protein_g: 20.3
     fat_g: 2.1
     satFat_g: 0.3
-    carbs_g: 69.7
-    fiber_g: 16.8
-    sugar_g: 14.8
-    sodium_mg: 713
-    availableCarb_g: 52.7
+    carbs_g: 69.2
+    fiber_g: 16.7
+    sugar_g: 15
+    sodium_mg: 698
+    availableCarb_g: 52.3
   glycemic:
     gi: 37
     gl: 19
@@ -186,20 +186,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 8
     band: high
-    nrf: 81.7
-    nr: 92
-    lim: 10.2
+    nrf: 81.8
+    nr: 91.8
+    lim: 10.1
     penalties:
-      satFat: 0.4
+      satFat: 0.5
       freeSugar: 1.1
-      sodium: 8.7
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "kidney beans"
@@ -211,10 +211,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 72
+    copper: 74
     manganese: 57
     vitC: 55
-    iron: 43
+    iron: 42
     folate: 40
     vitB6: 38
     thiamin: 34
@@ -225,14 +225,14 @@ nutrition:
     phosphorus: 27
     niacin: 24
     riboflavin: 23
-    zinc: 22
+    zinc: 23
     vitK: 21
     pantothenicAcid: 15
     choline: 14
-    calcium: 12
+    calcium: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -240,16 +240,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.114
+    load: 19.571
     ratios:
-      oligos: 18.885
-      fructose: 2.295
-      polyols: 0.162
+      oligos: 18.326
+      fructose: 2.329
+      polyols: 0.161
       lactose: 0
     perServing:
-      fructan_g: 3.423
-      gos_g: 0.899
-      excessFructose_g: 0.344
+      fructan_g: 3.313
+      gos_g: 0.896
+      excessFructose_g: 0.349
       lactose_g: 0
       sorbitol_g: 0.035
       mannitol_g: 0.03
@@ -257,6 +257,19 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

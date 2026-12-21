@@ -82,21 +82,21 @@ ingredients:
     item: red onions
     note: thinly sliced
     grams: 220
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 18
-    energyKj: 76
-    protein_g: 0.3
+    energyKcal: 16
+    energyKj: 66
+    protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 2.5
-    fiber_g: 0.6
-    sugar_g: 1.4
-    sodium_mg: 1
-    availableCarb_g: 2
+    carbs_g: 2
+    fiber_g: 0.5
+    sugar_g: 0.9
+    sodium_mg: 2
+    availableCarb_g: 1.5
   glycemic:
     gi: 52
     gl: 1
@@ -112,26 +112,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 62
-    nr: 63.3
-    lim: 1.3
+    nrf: 71.3
+    nr: 72.1
+    lim: 0.9
     penalties:
-      satFat: 1.1
+      satFat: 0.4
       freeSugar: 0
-      sodium: 0.3
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "red onions"
-        pct: 54
+        pct: 47
       - name: "white vinegar"
-        pct: 36
+        pct: 41
+      - name: "red chili pepper"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -145,9 +147,9 @@ nutrition:
     lowFodmap: false
     load: 4.44
     ratios:
-      oligos: 4.434
-      fructose: 0.006
-      polyols: 0.006
+      oligos: 4.433
+      fructose: 0.008
+      polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 0.836
@@ -160,6 +162,10 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

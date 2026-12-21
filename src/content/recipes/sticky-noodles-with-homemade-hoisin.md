@@ -51,7 +51,7 @@ ingredients:
     item: tomato paste
     grams: 11
     milliliters: 9.85784
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp Chinese five-spice powder
@@ -112,7 +112,7 @@ ingredients:
     item: rapeseed oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 172336
+    fdcId: 84006159
     matchConfidence: medium
     cooking: fried
   - raw: 6 g fresh ginger, chopped
@@ -140,7 +140,7 @@ ingredients:
     item: red onions
     note: thinly sliced
     grams: 220
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: fried
   - raw: 100 g tenderstem broccoli, halved
@@ -160,7 +160,7 @@ ingredients:
     item: frozen edamame
     note: thawed
     grams: 100
-    fdcId: 168410
+    fdcId: 81006017
     matchConfidence: high
     cooking: fried
   - raw: 1 red chili, deseeded and chopped
@@ -184,24 +184,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2472
-    protein_g: 24.5
-    fat_g: 15.3
+    energyKcal: 588
+    energyKj: 2461
+    protein_g: 26.1
+    fat_g: 15.7
     satFat_g: 2.2
-    carbs_g: 96.2
-    fiber_g: 17.3
-    sugar_g: 23
-    sodium_mg: 117
-    availableCarb_g: 78.9
+    carbs_g: 94
+    fiber_g: 17.5
+    sugar_g: 20.8
+    sodium_mg: 120
+    availableCarb_g: 76.4
   glycemic:
     gi: 48
-    gl: 38
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -2
@@ -209,18 +209,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 67
-    nr: 69.8
+    nrf: 68.6
+    nr: 71.4
     lim: 2.8
     penalties:
-      satFat: 1.9
+      satFat: 1.8
       freeSugar: 0.1
       sodium: 0.9
     coverage: 1
@@ -230,28 +230,28 @@ nutrition:
       - name: "crunchy peanut butter"
         pct: 16
       - name: "frozen edamame"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 166
+    vitC: 164
     manganese: 136
     selenium: 108
-    copper: 86
+    copper: 87
     vitK: 77
     niacin: 52
     folate: 51
     vitB6: 43
-    magnesium: 41
+    magnesium: 42
     phosphorus: 36
     zinc: 34
     riboflavin: 33
     thiamin: 32
     pantothenicAcid: 32
+    iron: 30
     vitE: 27
-    iron: 27
-    potassium: 25
-    calcium: 10
+    potassium: 26
+    calcium: 11
   processing:
     minimallyProcessedPct: 99
     ultraProcessedPct: 0
@@ -261,16 +261,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.717
+    load: 28.711
     ratios:
-      oligos: 25.906
-      fructose: 4.367
+      oligos: 25.813
+      fructose: 4.54
       polyols: 1.151
       lactose: 0.105
     perServing:
-      fructan_g: 4.768
-      gos_g: 0.581
-      excessFructose_g: 0.655
+      fructan_g: 4.73
+      gos_g: 0.612
+      excessFructose_g: 0.681
       lactose_g: 0.105
       sorbitol_g: 0.23
       mannitol_g: 0
@@ -278,6 +278,17 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

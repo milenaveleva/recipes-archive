@@ -37,7 +37,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: baked
   - raw: 160 g buckwheat groats, dry
@@ -87,7 +87,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -99,19 +99,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2438
-    protein_g: 24.5
+    energyKcal: 565
+    energyKj: 2362
+    protein_g: 24
     fat_g: 10.4
-    satFat_g: 1.9
-    carbs_g: 108
+    satFat_g: 1.8
+    carbs_g: 106.4
     fiber_g: 19.6
-    sugar_g: 17
-    sodium_mg: 612
-    availableCarb_g: 88.4
+    sugar_g: 18.2
+    sodium_mg: 597
+    availableCarb_g: 86.8
   glycemic:
     gi: 50
-    gl: 44
+    gl: 43
     giBand: low
     glBand: high
     glBasis: meal
@@ -131,8 +131,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.1
-    nr: 63.3
+    nrf: 56.3
+    nr: 62.5
     lim: 6.2
     penalties:
       satFat: 1.6
@@ -141,33 +141,33 @@ nutrition:
     coverage: 1
     energySources:
       - name: "buckwheat groats"
-        pct: 48
+        pct: 49
       - name: "white beans"
-        pct: 23
+        pct: 22
       - name: "olive oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 134
     manganese: 128
-    magnesium: 76
+    magnesium: 74
     vitB6: 55
-    vitC: 54
+    vitC: 52
     vitK: 47
     riboflavin: 46
     folate: 45
-    potassium: 44
-    iron: 43
     phosphorus: 43
     niacin: 42
+    potassium: 42
     thiamin: 41
     pantothenicAcid: 41
     zinc: 41
+    iron: 35
     selenium: 25
     choline: 20
-    calcium: 16
-    vitE: 11
+    calcium: 14
+    vitE: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -177,23 +177,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.095
+    load: 26.657
     ratios:
-      oligos: 20.87
-      fructose: 12.174
-      polyols: 0.276
+      oligos: 20.428
+      fructose: 12.183
+      polyols: 0.274
       lactose: 0
     perServing:
-      fructan_g: 3.9
-      gos_g: 0.742
-      excessFructose_g: 1.826
+      fructan_g: 3.813
+      gos_g: 0.736
+      excessFructose_g: 1.827
       lactose_g: 0
-      sorbitol_g: 0.031
-      mannitol_g: 0.08
+      sorbitol_g: 0.03
+      mannitol_g: 0.079
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

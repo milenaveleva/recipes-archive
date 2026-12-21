@@ -102,7 +102,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 2
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: ground black pepper, to taste
@@ -115,24 +115,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2288
+    energyKcal: 540
+    energyKj: 2259
     protein_g: 17.2
-    fat_g: 24
+    fat_g: 23.6
     satFat_g: 4
-    carbs_g: 71.7
-    fiber_g: 8.5
-    sugar_g: 4.6
-    sodium_mg: 311
-    availableCarb_g: 63.2
+    carbs_g: 70.6
+    fiber_g: 9
+    sugar_g: 4.9
+    sodium_mg: 303
+    availableCarb_g: 61.6
   glycemic:
     gi: 51
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -145,19 +145,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.5
-    nr: 32.7
+    nrf: 25.6
+    nr: 31.8
     lim: 6.2
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 51
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 22
       - name: "plant-based cooking cream"
@@ -177,30 +177,29 @@ nutrition:
     magnesium: 26
     thiamin: 24
     pantothenicAcid: 18
-    iron: 18
+    iron: 17
     riboflavin: 15
-    vitC: 14
     folate: 14
-    calcium: 13
+    calcium: 10
   processing:
     minimallyProcessedPct: 82.3
-    ultraProcessedPct: 12.4
+    ultraProcessedPct: 12.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.532
+    load: 28.759
     ratios:
-      oligos: 32.124
-      fructose: 0.653
+      oligos: 28.313
+      fructose: 0.73
       polyols: 0.154
       lactose: 0.008
     perServing:
-      fructan_g: 6.099
-      gos_g: 0.386
-      excessFructose_g: 0.098
+      fructan_g: 5.426
+      gos_g: 0.297
+      excessFructose_g: 0.11
       lactose_g: 0.008
       sorbitol_g: 0
       mannitol_g: 0.031
@@ -208,7 +207,21 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

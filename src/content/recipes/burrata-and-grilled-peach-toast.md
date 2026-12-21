@@ -58,7 +58,7 @@ ingredients:
     item: vegetable oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp balsamic glaze
@@ -81,10 +81,10 @@ nutrition:
     fiber_g: 4.4
     sugar_g: 16
     sodium_mg: 328
-    availableCarb_g: 38.7
+    availableCarb_g: 38.2
   glycemic:
     gi: 64
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
@@ -103,8 +103,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 30.9
+    nrf: 14.6
+    nr: 31.2
     lim: 16.6
     penalties:
       satFat: 12.5
@@ -125,14 +125,14 @@ nutrition:
     selenium: 26
     copper: 23
     thiamin: 22
+    vitA: 20
     folate: 19
     niacin: 18
-    vitA: 17
     calcium: 15
-    magnesium: 14
     vitE: 13
     riboflavin: 13
     vitC: 12
+    magnesium: 12
   processing:
     minimallyProcessedPct: 28.4
     ultraProcessedPct: 4
@@ -142,15 +142,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.291
+    load: 4.286
     ratios:
-      oligos: 3.496
+      oligos: 3.491
       fructose: 0
       polyols: 1.589
       lactose: 0
     perServing:
       fructan_g: 0.669
-      gos_g: 0.097
+      gos_g: 0.096
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.45
@@ -159,6 +159,11 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

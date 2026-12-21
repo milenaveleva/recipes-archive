@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: raw
   - raw: 1 long cucumber
@@ -41,7 +41,7 @@ ingredients:
     quantity: 1
     item: long cucumber
     grams: 300
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 1 bunch spring onions
@@ -116,7 +116,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -135,7 +135,7 @@ ingredients:
     unit: g
     item: feta cheese
     grams: 150
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: high
     cooking: raw
   - raw: 40 g pine nuts
@@ -152,21 +152,21 @@ ingredients:
     quantity: 4
     item: whole-wheat pita breads
     grams: 240
-    fdcId: 174916
+    fdcId: 87003709
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 694
-    energyKj: 2902
-    protein_g: 30.5
-    fat_g: 28.8
-    satFat_g: 7.5
-    carbs_g: 86.1
-    fiber_g: 13.8
-    sugar_g: 7.8
-    sodium_mg: 1297
-    availableCarb_g: 72.3
+    energyKcal: 699
+    energyKj: 2924
+    protein_g: 32.3
+    fat_g: 28.9
+    satFat_g: 8
+    carbs_g: 85.5
+    fiber_g: 14
+    sugar_g: 8.5
+    sodium_mg: 1509
+    availableCarb_g: 71.4
   glycemic:
     gi: 40
     gl: 29
@@ -189,47 +189,47 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 49.5
-    lim: 14.1
+    nrf: 34.7
+    nr: 50.5
+    lim: 15.8
     penalties:
-      satFat: 5.4
-      freeSugar: 0.6
-      sodium: 8.1
+      satFat: 5.7
+      freeSugar: 0.7
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "green lentils"
-        pct: 32
+        pct: 31
       - name: "whole-wheat pita breads"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 319
+    vitK: 323
     manganese: 136
-    copper: 87
-    folate: 62
+    copper: 84
+    vitC: 66
+    folate: 61
     thiamin: 60
-    vitC: 59
-    selenium: 59
-    iron: 51
+    selenium: 60
+    iron: 52
     zinc: 46
     riboflavin: 44
     pantothenicAcid: 42
     vitB6: 41
     phosphorus: 40
-    magnesium: 32
-    vitE: 28
+    magnesium: 31
     niacin: 27
     vitB12: 26
+    vitE: 25
     calcium: 23
     potassium: 21
-    vitA: 20
+    vitA: 19
     choline: 18
   processing:
-    minimallyProcessedPct: 63
+    minimallyProcessedPct: 62.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -237,16 +237,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.062
+    load: 12.778
     ratios:
-      oligos: 10.02
-      fructose: 4.867
-      polyols: 1.197
+      oligos: 9.734
+      fructose: 4.873
+      polyols: 1.196
       lactose: 0.019
     perServing:
-      fructan_g: 1.7
-      gos_g: 0.717
-      excessFructose_g: 0.73
+      fructan_g: 1.645
+      gos_g: 0.713
+      excessFructose_g: 0.731
       lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0.239
@@ -255,6 +255,18 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

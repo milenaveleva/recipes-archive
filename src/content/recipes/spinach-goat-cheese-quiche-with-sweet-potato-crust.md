@@ -75,7 +75,7 @@ ingredients:
     item: salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: freshly ground black pepper, to taste
@@ -108,29 +108,29 @@ ingredients:
     item: goat cheese
     note: crumbled
     grams: 60
-    fdcId: 173435
+    fdcId: 87000098
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 694
-    protein_g: 9.9
-    fat_g: 8.3
-    satFat_g: 3.2
-    carbs_g: 13
-    fiber_g: 2.4
-    sugar_g: 3.6
-    sodium_mg: 271
-    availableCarb_g: 10.7
+    energyKcal: 178
+    energyKj: 745
+    protein_g: 9.6
+    fat_g: 8.6
+    satFat_g: 3.4
+    carbs_g: 16.1
+    fiber_g: 2
+    sugar_g: 4.2
+    sodium_mg: 262
+    availableCarb_g: 14
   glycemic:
-    gi: 36
-    gl: 4
+    gi: 39
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 3
@@ -143,60 +143,58 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 70.9
-    nr: 87.7
-    lim: 16.8
+    nrf: 55.8
+    nr: 71.7
+    lim: 15.9
     penalties:
-      satFat: 9.7
+      satFat: 9.5
       freeSugar: 0
-      sodium: 7.1
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 43
+        pct: 40
       - name: "sweet potato"
-        pct: 26
+        pct: 30
       - name: "goat cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 96
-    vitA: 59
-    selenium: 29
-    riboflavin: 25
-    copper: 25
+    vitA: 37
+    selenium: 31
+    riboflavin: 24
     choline: 24
-    pantothenicAcid: 21
-    manganese: 18
+    pantothenicAcid: 20
+    vitC: 19
+    copper: 18
+    manganese: 17
     folate: 16
-    vitB6: 15
     vitB12: 15
+    vitB6: 14
     phosphorus: 13
-    iron: 12
-    vitC: 11
     vitE: 10
-    magnesium: 10
-    zinc: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 82.7
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 82.6
+    ultraProcessedPct: 1.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.2
+    load: 2.27
     ratios:
-      oligos: 1.963
+      oligos: 2.033
       fructose: 0.321
       polyols: 0
       lactose: 0.154
     perServing:
-      fructan_g: 0.374
+      fructan_g: 0.388
       gos_g: 0.02
       excessFructose_g: 0.048
       lactose_g: 0.154
@@ -206,6 +204,14 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

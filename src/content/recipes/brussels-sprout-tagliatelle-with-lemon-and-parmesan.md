@@ -91,7 +91,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch black pepper
@@ -115,24 +115,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2178
-    protein_g: 19.2
-    fat_g: 21.6
-    satFat_g: 4.4
-    carbs_g: 70
-    fiber_g: 11.3
-    sugar_g: 4.8
-    sodium_mg: 768
-    availableCarb_g: 58.8
+    energyKcal: 527
+    energyKj: 2203
+    protein_g: 20.1
+    fat_g: 21.8
+    satFat_g: 4.5
+    carbs_g: 70.3
+    fiber_g: 12.2
+    sugar_g: 6.1
+    sodium_mg: 738
+    availableCarb_g: 58
   glycemic:
-    gi: 46
+    gi: 47
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
@@ -140,27 +140,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 41.8
-    nr: 52.6
-    lim: 10.8
+    score: 7
+    band: high
+    nrf: 48
+    nr: 58.4
+    lim: 10.5
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0.1
-      sodium: 6.4
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 54
+        pct: 53
       - name: "extra virgin olive oil"
-        pct: 27
-      - name: "Parmesan"
+        pct: 26
+      - name: "Brussels sprouts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -168,7 +168,7 @@ nutrition:
     vitK: 157
     selenium: 122
     manganese: 121
-    vitC: 87
+    vitC: 118
     copper: 50
     niacin: 33
     phosphorus: 32
@@ -178,13 +178,13 @@ nutrition:
     vitB6: 25
     vitE: 24
     folate: 21
-    iron: 21
     riboflavin: 20
     pantothenicAcid: 20
-    calcium: 17
-    potassium: 11
+    iron: 18
+    calcium: 16
+    potassium: 13
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,23 +192,37 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.758
+    load: 4.956
     ratios:
-      oligos: 4.646
-      fructose: 1.261
-      polyols: 0.951
+      oligos: 4.302
+      fructose: 0.47
+      polyols: 0.826
       lactose: 0.014
     perServing:
-      fructan_g: 0.945
-      gos_g: 0.04
-      excessFructose_g: 0.189
+      fructan_g: 0.878
+      gos_g: 0.038
+      excessFructose_g: 0.071
       lactose_g: 0.014
-      sorbitol_g: 0.19
+      sorbitol_g: 0.165
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

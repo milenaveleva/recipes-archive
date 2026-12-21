@@ -72,15 +72,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 129.1
+    nrf: 129.2
     nr: 145
-    lim: 15.9
+    lim: 15.8
     penalties:
       satFat: 0.2
       freeSugar: 15.5
@@ -115,15 +115,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.542
+    load: 8.405
     ratios:
-      oligos: 0.328
-      fructose: 22.378
+      oligos: 0.027
+      fructose: 8.392
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.045
-      gos_g: 0.02
+      fructan_g: 0.005
+      gos_g: 0
       excessFructose_g: 3.357
       lactose_g: 0
       sorbitol_g: 0
@@ -132,6 +132,9 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

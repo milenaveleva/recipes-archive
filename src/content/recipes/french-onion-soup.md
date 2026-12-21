@@ -80,7 +80,7 @@ ingredients:
     note: optional
     grams: 12
     milliliters: 22.1802
-    fdcId: 170684
+    fdcId: 84003983
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tbsp water
@@ -99,7 +99,7 @@ ingredients:
     item: sea salt, to taste
     note: optional
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 4 slices whole-grain gluten-free bread, toasted
@@ -128,7 +128,7 @@ ingredients:
     item: arrowroot starch
     grams: 8
     milliliters: 14.7868
-    fdcId: 170684
+    fdcId: 84003983
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp onion powder
@@ -178,7 +178,7 @@ ingredients:
     item: sea salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: ½ cup water
@@ -194,16 +194,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1166
+    energyKcal: 277
+    energyKj: 1157
     protein_g: 7.2
     fat_g: 10.7
     satFat_g: 1.6
-    carbs_g: 40.3
+    carbs_g: 39.9
     fiber_g: 3.8
     sugar_g: 14.6
-    sodium_mg: 1508
-    availableCarb_g: 36.6
+    sodium_mg: 1501
+    availableCarb_g: 36.1
   glycemic:
     gi: 53
     gl: 19
@@ -226,13 +226,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.1
-    nr: 32.7
-    lim: 29.6
+    nrf: 2.9
+    nr: 32.8
+    lim: 29.8
     penalties:
-      satFat: 2.8
-      freeSugar: 3.2
-      sodium: 23.5
+      satFat: 2.9
+      freeSugar: 3.4
+      sodium: 23.6
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -246,34 +246,33 @@ nutrition:
   micronutrients:
     copper: 56
     manganese: 29
-    magnesium: 19
+    magnesium: 18
     thiamin: 14
     phosphorus: 14
     zinc: 13
     selenium: 13
     riboflavin: 12
     iron: 11
-    vitC: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 58.5
-    ultraProcessedPct: 31
+    minimallyProcessedPct: 58.2
+    ultraProcessedPct: 31.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.58
+    load: 21.806
     ratios:
-      oligos: 22.459
-      fructose: 0.148
-      polyols: 0.094
+      oligos: 21.682
+      fructose: 0.155
+      polyols: 0.093
       lactose: 0
     perServing:
-      fructan_g: 3.993
-      gos_g: 0.757
-      excessFructose_g: 0.022
+      fructan_g: 3.852
+      gos_g: 0.696
+      excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0.019
       mannitol_g: 0
@@ -281,6 +280,17 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

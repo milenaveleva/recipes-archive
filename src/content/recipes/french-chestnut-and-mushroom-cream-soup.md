@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: cooked chestnuts
     grams: 250
-    fdcId: 170168
+    fdcId: 82015039
     matchConfidence: high
     cooking: boiled
   - raw: 3 shallots
@@ -108,7 +108,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -130,24 +130,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1850
+    energyKcal: 450
+    energyKj: 1882
     protein_g: 12
     fat_g: 18.2
-    satFat_g: 2.4
-    carbs_g: 60.6
-    fiber_g: 7
-    sugar_g: 9.2
-    sodium_mg: 1485
-    availableCarb_g: 53.6
+    satFat_g: 2.5
+    carbs_g: 63.6
+    fiber_g: 6.7
+    sugar_g: 8.1
+    sodium_mg: 1490
+    availableCarb_g: 56.9
   glycemic:
-    gi: 52
+    gi: 49
     gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 49
   nutriScore:
     grade: C
     points: 4
@@ -155,65 +155,63 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
-    nrf: 22.6
-    nr: 40
-    lim: 17.4
+    score: 2
+    band: poor
+    nrf: 12.9
+    nr: 30.3
+    lim: 17.3
     penalties:
       satFat: 2.7
-      freeSugar: 0.1
-      sodium: 14.6
-    coverage: 1
+      freeSugar: 0.2
+      sodium: 14.4
+    coverage: 0.88
     energySources:
       - name: "crusty whole-wheat baguette"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
       - name: "cooked chestnuts"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 122
     selenium: 90
-    riboflavin: 65
-    thiamin: 49
-    niacin: 47
-    manganese: 38
-    pantothenicAcid: 35
-    folate: 35
-    vitE: 29
+    copper: 89
+    riboflavin: 64
+    niacin: 50
+    thiamin: 41
+    folate: 38
+    pantothenicAcid: 36
     vitB6: 29
-    phosphorus: 27
-    potassium: 26
-    zinc: 23
-    vitC: 22
-    magnesium: 22
-    iron: 15
+    vitE: 25
+    phosphorus: 25
+    potassium: 21
+    zinc: 21
+    magnesium: 17
+    manganese: 15
   processing:
-    minimallyProcessedPct: 50.8
-    ultraProcessedPct: 13
+    minimallyProcessedPct: 31.6
+    ultraProcessedPct: 12.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.524
+    load: 17.631
     ratios:
-      oligos: 15.522
-      fructose: 0.47
+      oligos: 14.626
+      fructose: 0.475
       polyols: 5.535
       lactose: 0
     perServing:
-      fructan_g: 2.793
-      gos_g: 0.52
+      fructan_g: 2.697
+      gos_g: 0.404
       excessFructose_g: 0.071
       lactose_g: 0
       sorbitol_g: 0.115
@@ -222,7 +220,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

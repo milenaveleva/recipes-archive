@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: fried
   - raw: 125 g arugula
@@ -79,23 +79,23 @@ ingredients:
     item: fine salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1888
-    protein_g: 16.4
-    fat_g: 16.8
+    energyKcal: 448
+    energyKj: 1876
+    protein_g: 16.2
+    fat_g: 16.5
     satFat_g: 4.5
     carbs_g: 64.2
-    fiber_g: 8.8
+    fiber_g: 9.1
     sugar_g: 5.3
-    sodium_mg: 829
-    availableCarb_g: 55.5
+    sodium_mg: 822
+    availableCarb_g: 55.1
   glycemic:
-    gi: 49
+    gi: 48
     gl: 27
     giBand: low
     glBand: medium
@@ -116,8 +116,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 40
+    nrf: 28.3
+    nr: 41.3
     lim: 13
     penalties:
       satFat: 5
@@ -126,7 +126,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette pasta"
-        pct: 62
+        pct: 63
       - name: "extra virgin olive oil"
         pct: 18
       - name: "aged pecorino"
@@ -137,39 +137,39 @@ nutrition:
     selenium: 114
     manganese: 114
     copper: 48
-    vitK: 36
+    vitK: 34
     niacin: 31
+    vitC: 28
     magnesium: 28
     zinc: 24
     thiamin: 22
     phosphorus: 22
-    vitC: 21
     folate: 20
     pantothenicAcid: 18
     vitB6: 17
     calcium: 17
     iron: 17
-    vitE: 16
     riboflavin: 14
+    vitE: 13
   processing:
     minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.672
+    load: 4.266
     ratios:
-      oligos: 3.862
-      fructose: 1.61
+      oligos: 3.449
+      fructose: 1.623
       polyols: 0.01
       lactose: 0
     perServing:
-      fructan_g: 0.76
-      gos_g: 0.068
-      excessFructose_g: 0.241
+      fructan_g: 0.68
+      gos_g: 0.066
+      excessFructose_g: 0.243
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
@@ -178,6 +178,16 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

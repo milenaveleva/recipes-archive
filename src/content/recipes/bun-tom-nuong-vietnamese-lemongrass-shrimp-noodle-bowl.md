@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: roasted peanuts
     grams: 40
-    fdcId: 2515376
+    fdcId: 172430
     matchConfidence: high
     cooking: raw
   - raw: 300 g shrimp
@@ -105,7 +105,7 @@ ingredients:
     item: sunflower oil
     grams: 27.6
     milliliters: 30
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 45 ml fish sauce
@@ -156,24 +156,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 758
-    energyKj: 3171
-    protein_g: 50.1
-    fat_g: 26
-    satFat_g: 3.3
-    carbs_g: 91.7
-    fiber_g: 12.6
-    sugar_g: 18.6
+    energyKcal: 760
+    energyKj: 3179
+    protein_g: 50.6
+    fat_g: 26.3
+    satFat_g: 3.7
+    carbs_g: 89.9
+    fiber_g: 12.7
+    sugar_g: 18.7
     sodium_mg: 2368
-    availableCarb_g: 79.1
+    availableCarb_g: 77.2
   glycemic:
     gi: 46
-    gl: 36
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 2
@@ -181,18 +181,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
-    nr: 55.9
-    lim: 18
+    nrf: 37.5
+    nr: 55.8
+    lim: 18.3
     penalties:
-      satFat: 2.2
+      satFat: 2.4
       freeSugar: 2.3
       sodium: 13.6
     coverage: 1
@@ -206,25 +206,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 160
-    copper: 137
-    selenium: 127
+    manganese: 162
+    copper: 152
+    selenium: 123
     vitE: 66
-    magnesium: 63
+    magnesium: 62
     phosphorus: 57
+    zinc: 54
     niacin: 53
-    zinc: 53
     vitK: 46
     vitB6: 39
     thiamin: 38
     folate: 36
+    iron: 36
     vitA: 35
-    vitC: 35
-    iron: 35
+    vitC: 34
     pantothenicAcid: 32
     potassium: 27
     riboflavin: 23
-    calcium: 17
+    calcium: 16
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
@@ -234,16 +234,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.194
+    load: 20.425
     ratios:
-      oligos: 18.236
-      fructose: 5.093
-      polyols: 0.822
+      oligos: 17.458
+      fructose: 5.114
+      polyols: 0.821
       lactose: 0
     perServing:
-      fructan_g: 3.614
-      gos_g: 0.133
-      excessFructose_g: 0.764
+      fructan_g: 3.472
+      gos_g: 0.121
+      excessFructose_g: 0.767
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.16
@@ -251,6 +251,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

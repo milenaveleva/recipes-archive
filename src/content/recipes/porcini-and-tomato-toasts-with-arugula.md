@@ -109,7 +109,7 @@ ingredients:
     item: white wine vinegar
     grams: 29.8
     milliliters: 29.5736
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: raw
   - raw: 6½ tbsp extra virgin olive oil
@@ -124,7 +124,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 4
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -136,24 +136,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 730
-    energyKj: 3055
-    protein_g: 14.5
-    fat_g: 50.7
-    satFat_g: 6.7
-    carbs_g: 58.3
-    fiber_g: 8.6
-    sugar_g: 8.8
-    sodium_mg: 721
-    availableCarb_g: 49.1
+    energyKcal: 724
+    energyKj: 3028
+    protein_g: 14.7
+    fat_g: 50.8
+    satFat_g: 6.8
+    carbs_g: 57
+    fiber_g: 8.9
+    sugar_g: 8.3
+    sodium_mg: 733
+    availableCarb_g: 47.5
   glycemic:
-    gi: 56
-    gl: 28
+    gi: 58
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -168,17 +168,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.9
-    nr: 32.8
-    lim: 8.9
+    nrf: 24.1
+    nr: 33.2
+    lim: 9.1
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0
-      sodium: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 50
+        pct: 51
       - name: "slices whole-wheat sourdough bread"
         pct: 26
       - name: "plant-based cooking cream"
@@ -205,9 +205,8 @@ nutrition:
     iron: 18
     zinc: 18
     vitA: 12
-    calcium: 10
   processing:
-    minimallyProcessedPct: 63.3
+    minimallyProcessedPct: 63.1
     ultraProcessedPct: 10.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -215,16 +214,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.155
+    load: 15.249
     ratios:
-      oligos: 15.184
-      fructose: 1.04
+      oligos: 14.274
+      fructose: 1.049
       polyols: 0.902
       lactose: 0
     perServing:
-      fructan_g: 2.607
-      gos_g: 0.548
-      excessFructose_g: 0.156
+      fructan_g: 2.526
+      gos_g: 0.446
+      excessFructose_g: 0.157
       lactose_g: 0
       sorbitol_g: 0.046
       mannitol_g: 0.315
@@ -232,7 +231,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

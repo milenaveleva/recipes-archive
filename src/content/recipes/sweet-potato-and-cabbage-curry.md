@@ -21,7 +21,7 @@ ingredients:
     item: cabbage
     note: shredded
     grams: 150
-    fdcId: 2346407
+    fdcId: 83130510
     matchConfidence: medium
     cooking: boiled
   - raw: 180 g sweet potato, cut into 2.5 cm cubes
@@ -83,7 +83,7 @@ ingredients:
     item: ground coriander
     grams: 1.7
     milliliters: 4.92892
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp red chili powder
@@ -101,7 +101,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 10 g cilantro, fresh, chopped
@@ -142,24 +142,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 602
-    energyKj: 2517
-    protein_g: 13.1
-    fat_g: 29.8
-    satFat_g: 4.5
-    carbs_g: 80.4
-    fiber_g: 20.8
-    sugar_g: 25.2
-    sodium_mg: 2643
-    availableCarb_g: 59.6
+    energyKcal: 642
+    energyKj: 2688
+    protein_g: 15.1
+    fat_g: 29.6
+    satFat_g: 4.3
+    carbs_g: 92.6
+    fiber_g: 22.2
+    sugar_g: 29.1
+    sodium_mg: 2520
+    availableCarb_g: 66.4
   glycemic:
-    gi: 34
-    gl: 20
+    gi: 37
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 64
   nutriScore:
     grade: B
     points: 2
@@ -167,50 +167,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 8
     band: high
-    nrf: 78.9
-    nr: 101.8
-    lim: 22.9
+    nrf: 69.3
+    nr: 89.8
+    lim: 20.5
     penalties:
-      satFat: 3.7
+      satFat: 3.4
       freeSugar: 0.1
-      sodium: 19.1
+      sodium: 17.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 37
       - name: "sweet potato"
-        pct: 26
+        pct: 30
       - name: "cauliflower rice"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 197
-    vitK: 156
-    vitA: 132
-    manganese: 95
+    vitK: 385
+    vitC: 223
+    manganese: 90
     vitB6: 74
-    copper: 61
-    pantothenicAcid: 60
-    folate: 47
+    copper: 68
+    pantothenicAcid: 67
+    vitA: 64
+    thiamin: 63
+    folate: 58
     potassium: 46
-    vitE: 43
-    iron: 38
-    magnesium: 35
+    vitE: 40
+    iron: 39
+    riboflavin: 35
+    magnesium: 33
     choline: 31
-    riboflavin: 30
-    thiamin: 28
-    phosphorus: 26
-    niacin: 21
-    zinc: 21
-    calcium: 20
+    phosphorus: 27
+    niacin: 26
+    calcium: 22
+    zinc: 22
+    selenium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -220,23 +221,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.819
+    load: 33.236
     ratios:
-      oligos: 22.761
-      fructose: 0.882
-      polyols: 22.557
+      oligos: 23.011
+      fructose: 0.305
+      polyols: 20.147
       lactose: 0
     perServing:
-      fructan_g: 4.244
-      gos_g: 0.308
-      excessFructose_g: 0.132
+      fructan_g: 4.297
+      gos_g: 0.305
+      excessFructose_g: 0.046
       lactose_g: 0
-      sorbitol_g: 0.143
-      mannitol_g: 8.88
+      sorbitol_g: 0.142
+      mannitol_g: 7.917
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

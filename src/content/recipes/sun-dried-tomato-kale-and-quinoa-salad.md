@@ -32,7 +32,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 160
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
   - raw: 180 g tomatoes, chopped
@@ -53,7 +53,7 @@ ingredients:
     note: thinly sliced
     grams: 50
     milliliters: 78.783804
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 30 g salted pistachios
@@ -130,7 +130,7 @@ ingredients:
     item: sea salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp dried oregano
@@ -145,16 +145,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 644
-    energyKj: 2694
-    protein_g: 22.6
-    fat_g: 30
-    satFat_g: 4
-    carbs_g: 79.6
-    fiber_g: 19.6
-    sugar_g: 11.1
-    sodium_mg: 435
-    availableCarb_g: 60.1
+    energyKcal: 617
+    energyKj: 2583
+    protein_g: 22.7
+    fat_g: 28.2
+    satFat_g: 4.4
+    carbs_g: 79.3
+    fiber_g: 18.4
+    sugar_g: 10.6
+    sodium_mg: 412
+    availableCarb_g: 60.9
   glycemic:
     gi: 48
     gl: 29
@@ -165,7 +165,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -177,11 +177,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.2
-    nr: 76.4
-    lim: 6.3
+    nrf: 67.7
+    nr: 74.4
+    lim: 6.7
     penalties:
-      satFat: 3.1
+      satFat: 3.6
       freeSugar: 0.2
       sodium: 2.9
     coverage: 1
@@ -189,34 +189,34 @@ nutrition:
       - name: "quinoa"
         pct: 46
       - name: "avocado"
-        pct: 19
+        pct: 18
       - name: "salted pistachios"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 348
-    vitC: 141
     manganese: 141
     copper: 128
+    vitC: 121
     folate: 67
     riboflavin: 63
-    magnesium: 62
     vitB6: 61
     thiamin: 60
+    magnesium: 58
     phosphorus: 52
     pantothenicAcid: 45
     zinc: 41
-    iron: 40
-    potassium: 38
-    vitE: 35
+    potassium: 40
     niacin: 35
-    vitA: 32
-    calcium: 30
+    iron: 35
+    vitA: 34
+    vitE: 34
+    calcium: 25
     selenium: 18
     choline: 16
   processing:
-    minimallyProcessedPct: 86.7
+    minimallyProcessedPct: 86.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -224,23 +224,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.79
+    load: 12.592
     ratios:
-      oligos: 11.072
-      fructose: 2.984
-      polyols: 0.45
+      oligos: 10.874
+      fructose: 2.962
+      polyols: 0.474
       lactose: 0
     perServing:
-      fructan_g: 1.562
-      gos_g: 1.084
-      excessFructose_g: 0.448
+      fructan_g: 1.522
+      gos_g: 1.085
+      excessFructose_g: 0.444
       lactose_g: 0
-      sorbitol_g: 0.105
+      sorbitol_g: 0.115
       mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -89,7 +89,7 @@ ingredients:
     item: salt
     grams: 1
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -103,16 +103,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2124
-    protein_g: 18.8
+    energyKcal: 507
+    energyKj: 2122
+    protein_g: 18.7
     fat_g: 22.2
     satFat_g: 4.8
-    carbs_g: 65
-    fiber_g: 8.3
+    carbs_g: 64.8
+    fiber_g: 8.4
     sugar_g: 3.8
-    sodium_mg: 282
-    availableCarb_g: 56.6
+    sodium_mg: 280
+    availableCarb_g: 56.4
   glycemic:
     gi: 48
     gl: 27
@@ -135,8 +135,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.5
-    nr: 33.7
+    nrf: 26.2
+    nr: 33.5
     lim: 7.2
     penalties:
       satFat: 4.7
@@ -145,7 +145,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
-        pct: 55
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 28
       - name: "Parmesan"
@@ -165,12 +165,11 @@ nutrition:
     thiamin: 24
     vitB6: 19
     vitE: 18
-    calcium: 18
     iron: 18
+    calcium: 17
     folate: 14
     vitB12: 11
     potassium: 11
-    vitC: 10
     vitK: 10
   processing:
     minimallyProcessedPct: 88.4
@@ -181,16 +180,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.631
+    load: 5.433
     ratios:
-      oligos: 3.717
-      fructose: 0.443
-      polyols: 3.322
+      oligos: 3.304
+      fructose: 0.452
+      polyols: 3.321
       lactose: 0.017
     perServing:
-      fructan_g: 0.759
-      gos_g: 0.04
-      excessFructose_g: 0.066
+      fructan_g: 0.679
+      gos_g: 0.038
+      excessFructose_g: 0.068
       lactose_g: 0.017
       sorbitol_g: 0.069
       mannitol_g: 1.259
@@ -198,6 +197,18 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

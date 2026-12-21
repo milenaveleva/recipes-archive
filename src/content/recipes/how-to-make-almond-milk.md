@@ -45,21 +45,21 @@ ingredients:
     item: sea salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 953
     energyKj: 3985
-    protein_g: 32.4
+    protein_g: 32.3
     fat_g: 74.9
     satFat_g: 5.7
-    carbs_g: 54.3
+    carbs_g: 54.2
     fiber_g: 19
     sugar_g: 27.6
-    sodium_mg: 214
-    availableCarb_g: 35.3
+    sodium_mg: 211
+    availableCarb_g: 35.2
   glycemic:
     gi: 30
     gl: 10
@@ -75,14 +75,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 53.7
-    nr: 62.1
+    nrf: 53.8
+    nr: 62.2
     lim: 8.4
     penalties:
       satFat: 3
@@ -123,23 +123,26 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.001
+    load: 4.169
     ratios:
       oligos: 3.872
       fructose: 0
-      polyols: 0.258
+      polyols: 0.595
       lactose: 0
     perServing:
       fructan_g: 0.938
       gos_g: 0.196
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.052
+      sorbitol_g: 0.119
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-07-05"
   dataSources:
     - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

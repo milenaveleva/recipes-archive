@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: tomato paste
     grams: 70
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: medium
     cooking: boiled
   - raw: 2 medium potatoes, peeled and diced
@@ -111,7 +111,7 @@ ingredients:
     item: yoghurt
     note: optional; a plant-based alternative works too
     grams: 60
-    fdcId: 171284
+    fdcId: 81013025
     matchConfidence: high
     cooking: raw
   - raw: chilli flakes (optional)
@@ -126,7 +126,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -139,18 +139,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 338
-    energyKj: 1416
-    protein_g: 15.9
-    fat_g: 7.1
-    satFat_g: 1.3
-    carbs_g: 55.8
+    energyKj: 1414
+    protein_g: 16
+    fat_g: 7.2
+    satFat_g: 1.4
+    carbs_g: 55.5
     fiber_g: 8.6
     sugar_g: 7
-    sodium_mg: 1010
-    availableCarb_g: 47.2
+    sodium_mg: 1005
+    availableCarb_g: 46.9
   glycemic:
     gi: 44
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
@@ -170,13 +170,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
+    nrf: 33.3
     nr: 48.9
-    lim: 15.4
+    lim: 15.6
     penalties:
       satFat: 2
-      freeSugar: 0.5
-      sodium: 13
+      freeSugar: 0.7
+      sodium: 12.9
     coverage: 1
     energySources:
       - name: "red lentils (rinsed)"
@@ -188,8 +188,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 67
-    manganese: 50
+    copper: 68
+    manganese: 49
     vitB6: 29
     vitK: 25
     iron: 25
@@ -199,13 +199,13 @@ nutrition:
     potassium: 18
     phosphorus: 17
     folate: 16
-    magnesium: 14
     riboflavin: 13
     niacin: 13
+    magnesium: 13
     vitE: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 92
+    minimallyProcessedPct: 92.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,23 +213,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.452
+    load: 11.152
     ratios:
-      oligos: 11.001
-      fructose: 0.418
+      oligos: 10.686
+      fructose: 0.439
       polyols: 0.049
-      lactose: 0.435
+      lactose: 0.443
     perServing:
-      fructan_g: 1.907
-      gos_g: 0.522
-      excessFructose_g: 0.063
-      lactose_g: 0.435
+      fructan_g: 1.845
+      gos_g: 0.521
+      excessFructose_g: 0.066
+      lactose_g: 0.443
       sorbitol_g: 0.001
       mannitol_g: 0.009
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

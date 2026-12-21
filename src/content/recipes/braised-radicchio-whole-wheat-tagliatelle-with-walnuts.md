@@ -71,7 +71,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2301
-    protein_g: 17.9
-    fat_g: 27.7
+    energyKcal: 555
+    energyKj: 2321
+    protein_g: 17.8
+    fat_g: 27.9
     satFat_g: 4.9
-    carbs_g: 64.6
+    carbs_g: 64.1
     fiber_g: 8.8
     sugar_g: 3.2
-    sodium_mg: 882
-    availableCarb_g: 55.8
+    sodium_mg: 872
+    availableCarb_g: 55.3
   glycemic:
     gi: 48
     gl: 27
@@ -120,28 +120,28 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 2
     band: poor
-    nrf: 19.5
-    nr: 30.9
-    lim: 11.4
+    nrf: 19.1
+    nr: 30.4
+    lim: 11.2
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 7
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -149,7 +149,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "walnuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,16 +161,16 @@ nutrition:
     niacin: 31
     phosphorus: 30
     magnesium: 29
-    vitE: 26
+    vitE: 27
     thiamin: 23
     folate: 20
     pantothenicAcid: 19
     vitB6: 19
     iron: 17
     riboflavin: 16
-    calcium: 14
+    calcium: 13
   processing:
-    minimallyProcessedPct: 92.1
+    minimallyProcessedPct: 92.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -178,15 +178,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.966
+    load: 3.69
     ratios:
-      oligos: 3.498
-      fructose: 0.922
+      oligos: 3.222
+      fructose: 0.919
       polyols: 0
       lactose: 0.015
     perServing:
-      fructan_g: 0.667
-      gos_g: 0.109
+      fructan_g: 0.614
+      gos_g: 0.108
       excessFructose_g: 0.138
       lactose_g: 0.015
       sorbitol_g: 0
@@ -195,6 +195,20 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

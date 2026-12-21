@@ -22,7 +22,7 @@ ingredients:
     item: frozen shelled edamame
     note: thawed
     grams: 450
-    fdcId: 168410
+    fdcId: 81006017
     matchConfidence: high
     cooking: raw
   - raw: 320 g black rice, dry
@@ -62,7 +62,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber, diced
@@ -109,7 +109,7 @@ ingredients:
     item: sesame seeds
     grams: 12
     milliliters: 19.71568
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 1 avocado, diced (optional)
@@ -173,16 +173,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2469
-    protein_g: 23.9
-    fat_g: 19.8
-    satFat_g: 2.5
-    carbs_g: 87.9
-    fiber_g: 14.9
-    sugar_g: 10.6
-    sodium_mg: 270
-    availableCarb_g: 73
+    energyKcal: 606
+    energyKj: 2534
+    protein_g: 25.9
+    fat_g: 20.5
+    satFat_g: 3.1
+    carbs_g: 88.5
+    fiber_g: 15
+    sugar_g: 10.9
+    sodium_mg: 269
+    availableCarb_g: 73.5
   glycemic:
     gi: 49
     gl: 36
@@ -198,49 +198,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 7
     band: high
     nrf: 52
-    nr: 56.9
-    lim: 4.9
+    nr: 57.2
+    lim: 5.2
     penalties:
-      satFat: 2.2
-      freeSugar: 0.8
-      sodium: 2
+      satFat: 2.5
+      freeSugar: 0.7
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "black rice"
-        pct: 49
+        pct: 48
       - name: "frozen shelled edamame"
-        pct: 21
+        pct: 24
       - name: "avocado, diced"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 211
+    manganese: 210
     folate: 103
     vitK: 97
-    copper: 95
-    vitC: 67
+    copper: 86
+    vitC: 69
     niacin: 59
-    magnesium: 55
+    magnesium: 58
     phosphorus: 44
     riboflavin: 43
     thiamin: 42
     vitB6: 39
-    zinc: 37
+    zinc: 36
     iron: 31
+    potassium: 31
+    vitE: 30
     pantothenicAcid: 30
-    vitE: 29
-    potassium: 29
     choline: 17
-    calcium: 15
+    calcium: 14
   processing:
     minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
@@ -250,16 +250,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.84
+    load: 6.196
     ratios:
-      oligos: 4.15
-      fructose: 3.06
+      oligos: 4.378
+      fructose: 3.315
       polyols: 0.32
       lactose: 0
     perServing:
-      fructan_g: 0.492
-      gos_g: 0.558
-      excessFructose_g: 0.459
+      fructan_g: 0.495
+      gos_g: 0.627
+      excessFructose_g: 0.497
       lactose_g: 0
       sorbitol_g: 0.053
       mannitol_g: 0.075
@@ -267,7 +267,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

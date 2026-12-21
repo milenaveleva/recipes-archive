@@ -70,16 +70,16 @@ nutrition:
     energyKcal: 220
     energyKj: 919
     protein_g: 3.9
-    fat_g: 10.9
+    fat_g: 11
     satFat_g: 3
-    carbs_g: 29.3
-    fiber_g: 3.2
+    carbs_g: 29.1
+    fiber_g: 3.1
     sugar_g: 21
     sodium_mg: 24
-    availableCarb_g: 26.1
+    availableCarb_g: 26
   glycemic:
     gi: 52
-    gl: 14
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
@@ -92,14 +92,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
-    nr: 42.5
+    nrf: 34.8
+    nr: 42.2
     lim: 7.4
     penalties:
       satFat: 6.9
@@ -122,32 +122,40 @@ nutrition:
     manganese: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 52.9
-    ultraProcessedPct: 47.1
+    minimallyProcessedPct: 53.3
+    ultraProcessedPct: 46.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.937
+    load: 9.853
     ratios:
-      oligos: 3.468
-      fructose: 0
-      polyols: 8.093
+      oligos: 2.982
+      fructose: 0.013
+      polyols: 8.239
       lactose: 0.221
     perServing:
       fructan_g: 0.352
-      gos_g: 0.383
-      excessFructose_g: 0
+      gos_g: 0.286
+      excessFructose_g: 0.002
       lactose_g: 0.221
-      sorbitol_g: 1.619
+      sorbitol_g: 1.648
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

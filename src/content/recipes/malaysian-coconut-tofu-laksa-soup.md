@@ -91,7 +91,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp low-sodium soy sauce
@@ -119,7 +119,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 2 spring onions
@@ -150,16 +150,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 827
-    energyKj: 3459
-    protein_g: 34.2
+    energyKcal: 825
+    energyKj: 3454
+    protein_g: 34.1
     fat_g: 43.2
-    satFat_g: 18.7
-    carbs_g: 90
-    fiber_g: 12.3
+    satFat_g: 18.6
+    carbs_g: 89.5
+    fiber_g: 12.5
     sugar_g: 9.3
-    sodium_mg: 1800
-    availableCarb_g: 77.6
+    sodium_mg: 1797
+    availableCarb_g: 77.1
   glycemic:
     gi: 47
     gl: 36
@@ -175,7 +175,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
@@ -183,8 +183,8 @@ nutrition:
     score: 3
     band: low
     nrf: 23.4
-    nr: 44.3
-    lim: 20.9
+    nr: 44.4
+    lim: 21
     penalties:
       satFat: 11.3
       freeSugar: 0.2
@@ -203,19 +203,19 @@ nutrition:
     manganese: 228
     selenium: 179
     copper: 116
-    magnesium: 56
-    iron: 55
+    iron: 57
+    magnesium: 55
     vitE: 50
     pantothenicAcid: 50
     zinc: 50
     phosphorus: 48
     vitK: 47
     niacin: 46
-    calcium: 40
+    calcium: 39
     thiamin: 38
     vitB6: 34
     riboflavin: 30
-    vitC: 29
+    vitC: 28
     folate: 24
     potassium: 17
     choline: 13
@@ -228,16 +228,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.524
+    load: 12.715
     ratios:
-      oligos: 12.212
-      fructose: 1.852
+      oligos: 11.389
+      fructose: 1.877
       polyols: 0.774
       lactose: 0
     perServing:
-      fructan_g: 2.375
-      gos_g: 0.275
-      excessFructose_g: 0.278
+      fructan_g: 2.214
+      gos_g: 0.272
+      excessFructose_g: 0.282
       lactose_g: 0
       sorbitol_g: 0.155
       mannitol_g: 0
@@ -245,7 +245,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

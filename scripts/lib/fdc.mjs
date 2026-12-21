@@ -66,7 +66,7 @@ export function loadFdc({ log = () => {} } = {}) {
   return byId;
 }
 
-/** USDA nutrient number → NutrientVector field (the mapping build-usda.mjs uses). */
+/** USDA nutrient number → NutrientVector field (the compact shape of src/data/usda-foods.json). */
 export const FDC_FIELD = {
   208: 'energyKcal', 268: 'energyKj', 203: 'protein_g', 204: 'fat_g', 205: 'carbs_g', 291: 'fiber_g',
   269: 'sugar_g', 299: 'polyol_g', 255: 'water_g', 606: 'satFat_g', 605: 'transFat_g', 645: 'monoFat_g',

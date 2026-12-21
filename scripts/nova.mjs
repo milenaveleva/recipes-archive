@@ -100,6 +100,8 @@ function leadNoun(desc) {
  * Estimate the NOVA group (1–4) for a compact food record ({ description, category }).
  * Pure and deterministic; callers layer fdcId overrides on top.
  */
+const RE_PLANT_DRINK = /\b(?:oat|soy|soya|almond|rice|cashew|hazelnut|hemp|spelt|macadamia|coconut|plant)[- ]?(?:nut )?(?:based )?(?:drink|beverage)s?\b|\bplant-based beverage\b|\b(?:oat|almond|rice|cashew|hazelnut|hemp) milk\b|\bsoy(?:a)?(?: ?bean)? milk\b|\bsoymilk\b|^soy, milk\b|^milk, (?:oat|soy|almond|rice|cashew|hazelnut|hemp|macadamia)\b/i;
+
 export function classifyNova(food) {
   const desc = food?.description || '';
   const category = food?.category || '';
@@ -114,6 +116,10 @@ export function classifyNova(food) {
     return !RE_NUT_BUTTER_SALTED.test(desc) && RE_NUT_BUTTER_PLAIN.test(desc) ? 1 : 3;
   }
   if (RE_NOVA4_PRODUCT.test(desc) || RE_FLAVOURED_YOGURT.test(desc)) return 4;
+  // Plant drinks (oat, soy, almond, rice, nut and coconut beverages) are formulated
+  // milk substitutes: base + water + oil, with emulsifiers, stabilisers and often added
+  // vitamins (Monteiro 2019), whether or not the name says so.
+  if (RE_PLANT_DRINK.test(desc) && !/\b(coffee|cappuc+ino|cortado|macchiato|latte|glutinous)\b|\bcaf[eé]/i.test(desc)) return 4;
   // Chocolate: a SWEETENED chocolate (dark/milk bars, the sugar-laden "mexican" baking
   // tablet) is a NOVA-4 confection; UNSWEETENED baking chocolate / cocoa liquor is pure
   // cocoa mass — a culinary ingredient that stays low, like cocoa powder. The split can't

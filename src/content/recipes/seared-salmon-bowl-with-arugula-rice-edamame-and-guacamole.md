@@ -38,7 +38,7 @@ ingredients:
     item: shelled edamame
     grams: 118
     milliliters: 236.588
-    fdcId: 168410
+    fdcId: 81006017
     matchConfidence: high
     cooking: raw
   - raw: guacamole
@@ -63,14 +63,14 @@ ingredients:
     item: oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: fried
   - raw: salt, to taste
     item: salt
     note: to taste
     grams: 2
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -82,24 +82,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1338
-    energyKj: 5597
-    protein_g: 83.5
-    fat_g: 76.9
-    satFat_g: 14.5
+    energyKcal: 1343
+    energyKj: 5620
+    protein_g: 85.6
+    fat_g: 76.5
+    satFat_g: 15.5
     carbs_g: 80.2
-    fiber_g: 16
-    sugar_g: 4.9
-    sodium_mg: 982
-    availableCarb_g: 64.2
+    fiber_g: 14.9
+    sugar_g: 5.2
+    sodium_mg: 965
+    availableCarb_g: 65.3
   glycemic:
     gi: 47
-    gl: 30
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
@@ -114,21 +114,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 40.8
-    lim: 8.6
+    nrf: 32.3
+    nr: 41.2
+    lim: 8.9
     penalties:
-      satFat: 5.4
+      satFat: 5.8
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 47
+        pct: 46
       - name: "brown rice"
         pct: 22
-      - name: "guacamole"
-        pct: 12
+      - name: "shelled edamame"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -146,14 +146,14 @@ nutrition:
     thiamin: 95
     vitE: 88
     riboflavin: 80
-    magnesium: 70
+    magnesium: 73
     choline: 62
-    potassium: 53
+    potassium: 55
     zinc: 47
-    vitC: 41
-    iron: 32
+    vitC: 42
+    iron: 33
     vitA: 24
-    calcium: 14
+    calcium: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -163,16 +163,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.866
+    load: 3.274
     ratios:
-      oligos: 2.04
-      fructose: 1.652
+      oligos: 2.314
+      fructose: 1.919
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.042
-      gos_g: 0.552
-      excessFructose_g: 0.248
+      fructan_g: 0.049
+      gos_g: 0.627
+      excessFructose_g: 0.288
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -180,6 +180,15 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

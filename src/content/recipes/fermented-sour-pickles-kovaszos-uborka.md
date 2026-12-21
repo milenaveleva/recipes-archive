@@ -56,24 +56,24 @@ ingredients:
     item: salt
     grams: 36.5
     milliliters: 29.5736
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 215
-    energyKj: 901
+    energyKcal: 212
+    energyKj: 887
     protein_g: 9.8
     fat_g: 1.7
     satFat_g: 0.5
-    carbs_g: 50.6
-    fiber_g: 6.9
-    sugar_g: 20.5
-    sodium_mg: 14207
-    availableCarb_g: 43.7
+    carbs_g: 49.7
+    fiber_g: 7.3
+    sugar_g: 21.7
+    sodium_mg: 13968
+    availableCarb_g: 41.9
   glycemic:
-    gi: 21
-    gl: 9
+    gi: 20
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
@@ -93,39 +93,39 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -157.9
-    nr: 130.3
-    lim: 288.2
+    nrf: -156.5
+    nr: 131
+    lim: 287.5
     penalties:
-      satFat: 1.2
+      satFat: 1.1
       freeSugar: 0
-      sodium: 287
+      sodium: 286.4
     coverage: 1
     energySources:
       - name: "pickling cucumbers"
-        pct: 84
+        pct: 85
       - name: "garlic"
-        pct: 10
+        pct: 9
       - name: "dill"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 164
-    vitC: 71
     manganese: 71
+    vitC: 67
     pantothenicAcid: 67
     copper: 65
-    potassium: 44
+    potassium: 45
     vitB6: 43
     magnesium: 42
     riboflavin: 36
     thiamin: 34
     folate: 32
-    iron: 32
+    iron: 31
     phosphorus: 26
     zinc: 26
-    calcium: 22
+    calcium: 21
     vitA: 20
     choline: 14
     selenium: 12
@@ -139,23 +139,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.208
+    load: 21.866
     ratios:
-      oligos: 15.705
-      fructose: 9
-      polyols: 6.006
+      oligos: 13.635
+      fructose: 9.046
+      polyols: 6.002
       lactose: 0
     perServing:
-      fructan_g: 3.079
-      gos_g: 0.063
-      excessFructose_g: 1.35
+      fructan_g: 2.674
+      gos_g: 0.053
+      excessFructose_g: 1.357
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 1.2
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

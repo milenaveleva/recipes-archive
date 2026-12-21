@@ -63,7 +63,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -98,7 +98,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 1 bunch fresh mint
@@ -145,7 +145,7 @@ ingredients:
     unit: g
     item: feta cheese
     grams: 150
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: high
     cooking: raw
   - raw: 1 pomegranate, seeds only
@@ -159,27 +159,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 929
-    energyKj: 3885
-    protein_g: 35.7
-    fat_g: 57.7
-    satFat_g: 15.8
-    carbs_g: 75.9
-    fiber_g: 15.6
-    sugar_g: 14.1
-    sodium_mg: 2111
-    availableCarb_g: 60.3
+    energyKcal: 927
+    energyKj: 3878
+    protein_g: 38
+    fat_g: 58.4
+    satFat_g: 16.7
+    carbs_g: 71.7
+    fiber_g: 15.5
+    sugar_g: 13
+    sodium_mg: 2620
+    availableCarb_g: 56.2
   glycemic:
     gi: 34
-    gl: 21
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 63
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -189,15 +189,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.2
-    nr: 44.7
-    lim: 18.5
+    nrf: 22.7
+    nr: 44.1
+    lim: 21.4
     penalties:
-      satFat: 8.5
+      satFat: 9
       freeSugar: 0.1
-      sodium: 9.9
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -205,7 +205,7 @@ nutrition:
       - name: "brown lentils"
         pct: 25
       - name: "feta cheese"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -219,19 +219,19 @@ nutrition:
     zinc: 57
     vitB12: 53
     vitB6: 51
-    iron: 50
+    iron: 51
     pantothenicAcid: 47
-    calcium: 47
-    vitE: 44
     vitA: 43
-    vitC: 43
-    magnesium: 34
+    vitE: 42
+    calcium: 42
+    vitC: 41
+    magnesium: 32
     niacin: 27
     potassium: 27
     selenium: 24
     choline: 18
   processing:
-    minimallyProcessedPct: 78.6
+    minimallyProcessedPct: 78.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,16 +239,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.41
+    load: 21.2
     ratios:
-      oligos: 18.503
-      fructose: 5.265
-      polyols: 0.526
+      oligos: 18.288
+      fructose: 5.278
+      polyols: 0.524
       lactose: 0.023
     perServing:
-      fructan_g: 3.091
-      gos_g: 1.16
-      excessFructose_g: 0.79
+      fructan_g: 3.049
+      gos_g: 1.159
+      excessFructose_g: 0.792
       lactose_g: 0.023
       sorbitol_g: 0.005
       mannitol_g: 0.1
@@ -256,6 +256,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

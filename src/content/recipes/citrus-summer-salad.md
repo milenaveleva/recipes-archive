@@ -72,21 +72,21 @@ ingredients:
     item: balsamic vinegar
     grams: 16
     milliliters: 14.7868
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 521
+    energyKcal: 125
+    energyKj: 523
     protein_g: 2.4
     fat_g: 7.2
     satFat_g: 1
-    carbs_g: 14.5
+    carbs_g: 14.7
     fiber_g: 3.7
-    sugar_g: 9.6
+    sugar_g: 10
     sodium_mg: 34
-    availableCarb_g: 10.8
+    availableCarb_g: 11.1
   glycemic:
     gi: 48
     gl: 5
@@ -94,7 +94,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -4
@@ -108,9 +108,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 125.7
-    nr: 130.9
-    lim: 5.2
+    nrf: 124.7
+    nr: 129.9
+    lim: 5.1
     penalties:
       satFat: 4
       freeSugar: 0
@@ -120,7 +120,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 48
       - name: "orange"
-        pct: 25
+        pct: 24
       - name: "lettuce"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -145,23 +145,29 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.034
+    load: 3.029
     ratios:
-      oligos: 0.483
+      oligos: 0.477
       fructose: 2.482
-      polyols: 0.31
+      polyols: 0.308
       lactose: 0
     perServing:
-      fructan_g: 0.044
+      fructan_g: 0.043
       gos_g: 0.052
       excessFructose_g: 0.372
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0.061
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

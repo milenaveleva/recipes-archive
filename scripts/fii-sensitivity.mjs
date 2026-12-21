@@ -86,8 +86,7 @@ function run(fii, rs) {
   const { PARAMS, bundledReference, scoreComposition, pooledDensities, rawScore } = fii;
   const base = bundledReference();
   const foods = read('src/data/usda-foods.json');
-  const foodById = new Map(['usda-foods', 'japan-foods', 'france-foods', 'custom-foods']
-    .flatMap((n) => read(`src/data/${n}.json`)).map((f) => [f.fdcId, f]));
+  const foodById = new Map(foods.map((f) => [f.fdcId, f]));
   const scoring = read('src/data/food-scoring.json');
   const poly = read('src/data/polyphenols.json');
 

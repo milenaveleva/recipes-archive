@@ -22,7 +22,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 320
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: high
     cooking: boiled
   - raw: 640 ml water
@@ -110,7 +110,7 @@ ingredients:
     item: peanuts, chopped
     note: optional
     grams: 30
-    fdcId: 2515376
+    fdcId: 172430
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp peanut butter
@@ -158,21 +158,21 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2071
+    energyKcal: 487
+    energyKj: 2036
     protein_g: 18.8
-    fat_g: 16.7
-    satFat_g: 2.8
+    fat_g: 16.8
+    satFat_g: 2.9
     carbs_g: 72.1
-    fiber_g: 10.2
+    fiber_g: 10.1
     sugar_g: 11.8
-    sodium_mg: 191
-    availableCarb_g: 61.5
+    sodium_mg: 186
+    availableCarb_g: 61.6
   glycemic:
     gi: 48
     gl: 29
@@ -180,7 +180,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -1
@@ -188,18 +188,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 8
     band: high
-    nrf: 69.9
-    nr: 74.6
-    lim: 4.6
+    nrf: 70.4
+    nr: 75.2
+    lim: 4.8
     penalties:
-      satFat: 2.8
+      satFat: 3
       freeSugar: 0.2
       sodium: 1.7
     coverage: 1
@@ -207,16 +207,16 @@ nutrition:
       - name: "quinoa"
         pct: 59
       - name: "peanut butter"
-        pct: 19
+        pct: 20
       - name: "peanuts, chopped"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 106
-    manganese: 101
-    copper: 72
-    magnesium: 54
+    manganese: 102
+    copper: 77
+    magnesium: 53
     vitK: 50
     vitB6: 47
     folate: 45
@@ -227,11 +227,11 @@ nutrition:
     niacin: 33
     zinc: 33
     riboflavin: 32
-    iron: 27
     pantothenicAcid: 26
-    potassium: 22
-    selenium: 18
+    iron: 25
+    potassium: 24
     choline: 16
+    selenium: 16
   processing:
     minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
@@ -241,16 +241,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.526
+    load: 6.542
     ratios:
-      oligos: 5.862
-      fructose: 0.59
-      polyols: 0.739
+      oligos: 5.865
+      fructose: 0.617
+      polyols: 0.738
       lactose: 0
     perServing:
-      fructan_g: 1.069
+      fructan_g: 1.07
       gos_g: 0.271
-      excessFructose_g: 0.088
+      excessFructose_g: 0.092
       lactose_g: 0
       sorbitol_g: 0.08
       mannitol_g: 0.215
@@ -258,6 +258,19 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

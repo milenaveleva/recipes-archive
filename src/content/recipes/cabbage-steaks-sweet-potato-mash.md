@@ -19,7 +19,7 @@ ingredients:
     quantity: 1
     item: orange sweet potato
     grams: 200
-    fdcId: 2346404
+    fdcId: 84009035
     matchConfidence: high
     cooking: boiled
   - raw: ¼ head purple cabbage
@@ -133,24 +133,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2243
-    protein_g: 11.4
+    energyKcal: 521
+    energyKj: 2180
+    protein_g: 10.9
     fat_g: 31.1
-    satFat_g: 4.1
-    carbs_g: 61.9
-    fiber_g: 17.2
-    sugar_g: 23.4
-    sodium_mg: 158
-    availableCarb_g: 44.8
+    satFat_g: 3.9
+    carbs_g: 58.4
+    fiber_g: 13.4
+    sugar_g: 22.9
+    sodium_mg: 170
+    availableCarb_g: 45
   glycemic:
-    gi: 48
-    gl: 21
+    gi: 44
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 60
   nutriScore:
     grade: B
     points: 2
@@ -158,76 +158,88 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 9
-    band: excellent
-    nrf: 94.4
-    nr: 100
+    score: 8
+    band: high
+    nrf: 75.5
+    nr: 81.1
     lim: 5.6
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 0.4
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
-      - name: "orange sweet potato"
-        pct: 29
       - name: "walnuts"
-        pct: 24
+        pct: 27
+      - name: "orange sweet potato"
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 210
-    vitC: 149
-    vitA: 142
-    manganese: 105
-    copper: 93
-    vitE: 50
-    vitB6: 48
-    potassium: 35
-    magnesium: 33
-    iron: 27
-    thiamin: 24
-    zinc: 21
-    phosphorus: 20
-    riboflavin: 18
+    vitC: 148
+    manganese: 107
+    vitA: 81
+    copper: 72
+    vitB6: 53
+    magnesium: 31
+    iron: 26
+    potassium: 26
+    vitE: 24
+    riboflavin: 23
+    pantothenicAcid: 23
+    zinc: 23
+    thiamin: 22
     folate: 18
+    phosphorus: 18
     niacin: 16
-    calcium: 15
-    pantothenicAcid: 11
+    calcium: 16
     choline: 10
   processing:
-    minimallyProcessedPct: 96.3
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 3.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.06
+    load: 4.043
     ratios:
-      oligos: 3.418
-      fructose: 0.731
-      polyols: 0.554
+      oligos: 3.408
+      fructose: 0.718
+      polyols: 0.553
       lactose: 0
     perServing:
-      fructan_g: 0.634
+      fructan_g: 0.632
       gos_g: 0.114
-      excessFructose_g: 0.11
+      excessFructose_g: 0.108
       lactose_g: 0
-      sorbitol_g: 0.14
+      sorbitol_g: 0.139
       mannitol_g: 0.082
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

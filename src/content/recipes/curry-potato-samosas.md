@@ -32,7 +32,7 @@ ingredients:
     note: plus extra for dusting
     grams: 120
     milliliters: 177.441
-    fdcId: 82004090
+    fdcId: 92005020
     matchConfidence: high
     cooking: baked
   - raw: ¼ cup finely chopped onion
@@ -136,16 +136,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 483
+    energyKcal: 114
+    energyKj: 476
     protein_g: 1.9
-    fat_g: 0.2
+    fat_g: 0.1
     satFat_g: 0
-    carbs_g: 27.1
-    fiber_g: 2
+    carbs_g: 26.7
+    fiber_g: 1.9
     sugar_g: 1.2
     sodium_mg: 87
-    availableCarb_g: 25.1
+    availableCarb_g: 24.8
   glycemic:
     gi: 66
     gl: 16
@@ -153,7 +153,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 46
   nutriScore:
     grade: B
     points: 1
@@ -168,8 +168,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 37.2
+    nrf: 33.2
+    nr: 36.8
     lim: 3.6
     penalties:
       satFat: 0.2
@@ -178,11 +178,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potato starch"
-        pct: 45
+        pct: 44
       - name: "potatoes"
         pct: 38
       - name: "finely chopped potato"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -201,7 +201,7 @@ nutrition:
     load: 1.535
     ratios:
       oligos: 1.489
-      fructose: 0.091
+      fructose: 0.092
       polyols: 0.001
       lactose: 0
     perServing:
@@ -215,7 +215,14 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

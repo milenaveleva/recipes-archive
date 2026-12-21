@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: feta cheese
     grams: 200
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: high
     cooking: raw
   - raw: 1 avocado
@@ -90,21 +90,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1706
-    protein_g: 13
+    energyKcal: 403
+    energyKj: 1688
+    protein_g: 14.6
     fat_g: 33.6
-    satFat_g: 11.9
-    carbs_g: 17.8
-    fiber_g: 9.1
+    satFat_g: 13.1
+    carbs_g: 14.5
+    fiber_g: 8.1
     sugar_g: 6.3
-    sodium_mg: 1119
-    availableCarb_g: 8.6
+    sodium_mg: 1584
+    availableCarb_g: 6.2
   glycemic:
     gi: 10
     gl: 1
@@ -115,32 +115,32 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 6
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 16.4
-    nr: 42.9
-    lim: 26.5
+    nrf: 7.9
+    nr: 41.3
+    lim: 33.3
     penalties:
-      satFat: 14.6
+      satFat: 16.2
       freeSugar: 0
-      sodium: 11.9
+      sodium: 17.1
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 43
-      - name: "avocado"
-        pct: 20
+        pct: 45
       - name: "olive oil"
         pct: 20
+      - name: "avocado"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,22 +149,22 @@ nutrition:
     vitB12: 48
     pantothenicAcid: 36
     vitB6: 31
-    calcium: 30
     copper: 30
-    vitE: 24
+    calcium: 26
     phosphorus: 24
     zinc: 24
+    vitE: 23
     folate: 23
     manganese: 21
     selenium: 20
     thiamin: 17
     niacin: 16
     potassium: 15
-    vitC: 14
-    magnesium: 13
+    vitC: 13
     vitA: 12
+    magnesium: 12
   processing:
-    minimallyProcessedPct: 49.7
+    minimallyProcessedPct: 48.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -172,14 +172,14 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.555
+    load: 0.554
     ratios:
-      oligos: 0.033
+      oligos: 0.031
       fructose: 0
       polyols: 0.527
       lactose: 0.022
     perServing:
-      fructan_g: 0.007
+      fructan_g: 0.006
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0.022
@@ -189,6 +189,15 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -27,7 +27,7 @@ ingredients:
     item: kiwis
     note: peeled
     grams: 150
-    fdcId: 2710831
+    fdcId: 168153
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -102,29 +102,29 @@ ingredients:
     item: chia seeds
     grams: 8
     milliliters: 9.85784
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1270
-    protein_g: 6.3
-    fat_g: 13.5
-    satFat_g: 1.9
-    carbs_g: 47.7
-    fiber_g: 13.1
-    sugar_g: 24.5
-    sodium_mg: 93
-    availableCarb_g: 34.6
+    energyKcal: 293
+    energyKj: 1225
+    protein_g: 6.4
+    fat_g: 12.5
+    satFat_g: 2.4
+    carbs_g: 46.8
+    fiber_g: 12.3
+    sugar_g: 24.6
+    sodium_mg: 89
+    availableCarb_g: 33.4
   glycemic:
-    gi: 46
+    gi: 47
     gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 65
   nutriScore:
     grade: C
     points: 3
@@ -132,47 +132,47 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 76.6
-    nr: 85.3
-    lim: 8.6
+    score: 9
+    band: excellent
+    nrf: 87.2
+    nr: 97
+    lim: 9.8
     penalties:
-      satFat: 3.2
-      freeSugar: 4.1
+      satFat: 4.2
+      freeSugar: 4.3
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 40
+        pct: 37
       - name: "banana"
-        pct: 17
-      - name: "apple"
-        pct: 15
+        pct: 18
+      - name: "kiwis"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 171
-    vitC: 82
-    copper: 63
+    vitC: 109
+    copper: 66
     folate: 43
-    vitB6: 36
-    manganese: 36
+    manganese: 39
+    vitB6: 35
     pantothenicAcid: 33
     riboflavin: 28
     potassium: 26
-    vitE: 25
-    magnesium: 24
-    thiamin: 19
+    magnesium: 25
+    vitE: 24
     niacin: 19
     vitA: 18
-    iron: 14
-    zinc: 13
+    thiamin: 17
+    iron: 15
     phosphorus: 12
+    zinc: 11
     calcium: 10
   processing:
     minimallyProcessedPct: 100
@@ -185,7 +185,7 @@ nutrition:
     lowFodmap: false
     load: 24.514
     ratios:
-      oligos: 1.365
+      oligos: 1.364
       fructose: 22.157
       polyols: 1.675
       lactose: 0
@@ -200,6 +200,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

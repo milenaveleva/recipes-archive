@@ -55,12 +55,12 @@ describe('computeScores (orchestration)', () => {
 
   it('reads the matched food’s class: plain yogurt’s lactose is not free sugar and its matrix correction applies', () => {
     // Without an fdcId the sugar is unclassified (Louie step 10: half free) and no matrix
-    // correction applies; as fdcId 171284 (plain whole-milk yogurt) the lactose is intrinsic
+    // correction applies; as fdcId 81013025 (plain whole-milk yogurt) the lactose is intrinsic
     // and the fermented-milk correction applies, so the score moves anti.
     const YOGURT = { energyKcal: 61, protein_g: 3.5, fat_g: 3.25, satFat_g: 2.1, monoFat_g: 0.9, polyFat_g: 0.1, carbs_g: 4.66, sugar_g: 4.66, sodium_mg: 46 };
     const plain = computeScores([{ grams: 150, nutrients: YOGURT, gi: null }], 1);
-    const classified = computeScores([{ grams: 150, nutrients: YOGURT, gi: null, fdcId: 171284 }], 1);
-    expect(foodClassOf(171284)).toMatchObject({ fs: 0, matrix: 'fermented-milk' });
+    const classified = computeScores([{ grams: 150, nutrients: YOGURT, gi: null, fdcId: 81013025 }], 1);
+    expect(foodClassOf(81013025)).toMatchObject({ fs: 0, matrix: 'fermented-milk' });
     expect(classified.inflammation!.score).toBeLessThan(plain.inflammation!.score);
   });
 

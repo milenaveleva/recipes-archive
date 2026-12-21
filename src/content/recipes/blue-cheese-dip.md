@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: blue cheese
     grams: 115
-    fdcId: 172175
+    fdcId: 83120354
     matchConfidence: high
     cooking: raw
   - raw: 110 g Greek yogurt
@@ -53,14 +53,14 @@ ingredients:
     item: white wine vinegar
     grams: 15.1
     milliliters: 15
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: raw
   - raw: salt, to taste
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: freshly ground black pepper, to taste
@@ -72,16 +72,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 386
-    protein_g: 6.2
-    fat_g: 6.7
+    energyKcal: 89
+    energyKj: 370
+    protein_g: 6
+    fat_g: 6.6
     satFat_g: 4.1
-    carbs_g: 1.8
+    carbs_g: 1.4
     fiber_g: 0.1
-    sugar_g: 1
-    sodium_mg: 296
-    availableCarb_g: 1.7
+    sugar_g: 0.8
+    sodium_mg: 308
+    availableCarb_g: 1.2
   glycemic:
     gi: 10
     gl: 0
@@ -92,7 +92,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -104,17 +104,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.3
-    nr: 37.4
-    lim: 36.1
+    nrf: 0.4
+    nr: 39.1
+    lim: 38.7
     penalties:
-      satFat: 22
+      satFat: 23.4
       freeSugar: 0.2
-      sodium: 14
+      sodium: 15.1
     coverage: 1
     energySources:
       - name: "blue cheese"
-        pct: 73
+        pct: 74
       - name: "Greek yogurt"
         pct: 19
       - name: "plant-based sour cream"
@@ -122,35 +122,40 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 15
+    vitB12: 16
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 20.9
-    ultraProcessedPct: 5.7
+    minimallyProcessedPct: 20
+    ultraProcessedPct: 5.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.563
+    load: 0.57
     ratios:
-      oligos: 0.102
+      oligos: 0.114
       fructose: 0.027
       polyols: 0
-      lactose: 0.499
+      lactose: 0.5
     perServing:
       fructan_g: 0.003
-      gos_g: 0.027
+      gos_g: 0.031
       excessFructose_g: 0.004
-      lactose_g: 0.499
+      lactose_g: 0.5
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

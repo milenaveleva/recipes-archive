@@ -90,24 +90,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 750
-    energyKj: 3138
+    energyKcal: 746
+    energyKj: 3122
     protein_g: 38.1
     fat_g: 47.6
     satFat_g: 6.5
-    carbs_g: 45.9
-    fiber_g: 4.2
-    sugar_g: 1.3
-    sodium_mg: 468
-    availableCarb_g: 41.7
+    carbs_g: 44.7
+    fiber_g: 4.6
+    sugar_g: 1.4
+    sodium_mg: 466
+    availableCarb_g: 40.1
   glycemic:
-    gi: 59
-    gl: 24
+    gi: 58
+    gl: 23
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 1
@@ -115,18 +115,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 34.8
+    nrf: 27
+    nr: 34.3
     lim: 7.2
     penalties:
-      satFat: 4.3
+      satFat: 4.4
       freeSugar: 0.2
       sodium: 2.7
     coverage: 1
@@ -144,9 +144,9 @@ nutrition:
     copper: 90
     vitE: 58
     selenium: 48
-    vitC: 40
     phosphorus: 38
     thiamin: 37
+    vitC: 36
     zinc: 29
     folate: 28
     magnesium: 25
@@ -155,10 +155,10 @@ nutrition:
     riboflavin: 18
     manganese: 17
     potassium: 15
-    iron: 14
-    calcium: 13
+    iron: 13
+    calcium: 11
   processing:
-    minimallyProcessedPct: 76.1
+    minimallyProcessedPct: 76
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -166,16 +166,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.537
+    load: 18.157
     ratios:
-      oligos: 20.207
-      fructose: 0.415
+      oligos: 17.771
+      fructose: 0.526
       polyols: 0.245
       lactose: 0
     perServing:
-      fructan_g: 3.938
-      gos_g: 0.215
-      excessFructose_g: 0.062
+      fructan_g: 3.464
+      gos_g: 0.201
+      excessFructose_g: 0.079
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0.041
@@ -183,6 +183,21 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

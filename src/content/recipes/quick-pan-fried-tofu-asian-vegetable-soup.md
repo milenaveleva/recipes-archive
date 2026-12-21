@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: shiitake mushrooms
     grams: 150
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: boiled
   - raw: 100 g carrot
@@ -64,7 +64,7 @@ ingredients:
     item: sunflower oil
     grams: 18.4
     milliliters: 20
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 15 g ginger
@@ -103,24 +103,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1396
-    protein_g: 23.1
-    fat_g: 18.4
+    energyKcal: 321
+    energyKj: 1341
+    protein_g: 22.8
+    fat_g: 18.2
     satFat_g: 2.6
-    carbs_g: 27.1
-    fiber_g: 8.3
-    sugar_g: 9.7
-    sodium_mg: 1773
-    availableCarb_g: 18.9
+    carbs_g: 24.6
+    fiber_g: 9
+    sugar_g: 9.8
+    sodium_mg: 1766
+    availableCarb_g: 15.2
   glycemic:
-    gi: 23
-    gl: 4
+    gi: 21
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 18
+    measuredGiPct: 22
   nutriScore:
     grade: A
     points: 0
@@ -128,33 +128,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 8
     band: high
-    nrf: 83.2
-    nr: 110.5
-    lim: 27.3
+    nrf: 86.1
+    nr: 114.6
+    lim: 28.5
     penalties:
-      satFat: 3.9
-      freeSugar: 0.2
-      sodium: 23.1
+      satFat: 4
+      freeSugar: 0.5
+      sodium: 24
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 37
+        pct: 39
       - name: "sunflower oil"
-        pct: 24
+        pct: 25
       - name: "broccoli florets"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 123
-    vitC: 89
+    vitC: 90
     manganese: 76
     copper: 63
     pantothenicAcid: 58
@@ -168,13 +168,13 @@ nutrition:
     phosphorus: 30
     zinc: 29
     iron: 28
-    magnesium: 28
+    magnesium: 26
     thiamin: 23
     folate: 23
-    potassium: 23
+    potassium: 22
     choline: 15
   processing:
-    minimallyProcessedPct: 54.3
+    minimallyProcessedPct: 52.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -182,16 +182,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.075
+    load: 13.407
     ratios:
-      oligos: 12.473
-      fructose: 1.397
+      oligos: 11.798
+      fructose: 1.412
       polyols: 1.597
       lactose: 0.21
     perServing:
-      fructan_g: 2.213
-      gos_g: 0.365
-      excessFructose_g: 0.21
+      fructan_g: 2.081
+      gos_g: 0.362
+      excessFructose_g: 0.212
       lactose_g: 0.21
       sorbitol_g: 0.418
       mannitol_g: 0.221
@@ -199,6 +199,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

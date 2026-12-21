@@ -74,7 +74,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -110,8 +110,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.4
-    nr: 46.6
+    nrf: 34.5
+    nr: 46.7
     lim: 12.2
     penalties:
       satFat: 9.9
@@ -138,23 +138,30 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.371
+    load: 0.385
     ratios:
       oligos: 0.307
       fructose: 0
-      polyols: 0.128
+      polyols: 0.156
       lactose: 0
     perServing:
       fructan_g: 0.058
       gos_g: 0.026
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.016
+      sorbitol_g: 0.021
       mannitol_g: 0.01
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

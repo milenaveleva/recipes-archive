@@ -105,13 +105,13 @@ nutrition:
     protein_g: 9.1
     fat_g: 12.4
     satFat_g: 2.6
-    carbs_g: 15
+    carbs_g: 14.9
     fiber_g: 3.4
     sugar_g: 8
-    sodium_mg: 270
-    availableCarb_g: 11.1
+    sodium_mg: 268
+    availableCarb_g: 10.9
   glycemic:
-    gi: 17
+    gi: 16
     gl: 2
     giBand: low
     glBand: low
@@ -132,8 +132,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 87.6
-    nr: 100.3
+    nrf: 87.3
+    nr: 99.9
     lim: 12.6
     penalties:
       satFat: 6.7
@@ -178,16 +178,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.999
+    load: 7.742
     ratios:
-      oligos: 6.772
-      fructose: 2.296
+      oligos: 6.495
+      fructose: 2.335
       polyols: 0.158
       lactose: 0
     perServing:
-      fructan_g: 1.291
-      gos_g: 0.063
-      excessFructose_g: 0.344
+      fructan_g: 1.237
+      gos_g: 0.062
+      excessFructose_g: 0.35
       lactose_g: 0
       sorbitol_g: 0.021
       mannitol_g: 0.01
@@ -195,6 +195,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

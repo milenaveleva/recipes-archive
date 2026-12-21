@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: feta cheese
     grams: 80
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: high
     cooking: raw
   - raw: 10 g fresh basil
@@ -89,44 +89,44 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1182
-    protein_g: 7.1
-    fat_g: 22.4
-    satFat_g: 7.2
-    carbs_g: 15.9
+    energyKcal: 285
+    energyKj: 1191
+    protein_g: 8.2
+    fat_g: 22.8
+    satFat_g: 7.8
+    carbs_g: 14.5
     fiber_g: 1.2
-    sugar_g: 10.5
-    sodium_mg: 461
-    availableCarb_g: 14.7
+    sugar_g: 10.6
+    sodium_mg: 742
+    availableCarb_g: 13
   glycemic:
-    gi: 39
-    gl: 6
+    gi: 41
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 77
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 14
-    nr: 36
-    lim: 22.1
+    nrf: 8
+    nr: 35.1
+    lim: 27.1
     penalties:
-      satFat: 12.8
-      freeSugar: 2.2
-      sodium: 7.1
+      satFat: 13.6
+      freeSugar: 2.1
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -141,11 +141,11 @@ nutrition:
     vitK: 35
     riboflavin: 30
     vitB12: 28
-    calcium: 18
     pantothenicAcid: 17
     vitC: 16
     vitB6: 16
     vitE: 15
+    calcium: 15
     phosphorus: 14
     zinc: 14
     copper: 13
@@ -154,7 +154,7 @@ nutrition:
     thiamin: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 62.5
+    minimallyProcessedPct: 62.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -162,15 +162,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.026
+    load: 16
     ratios:
-      oligos: 1.587
+      oligos: 1.536
       fructose: 13.65
-      polyols: 1.577
+      polyols: 1.576
       lactose: 0.012
     perServing:
-      fructan_g: 0.314
-      gos_g: 0.004
+      fructan_g: 0.307
+      gos_g: 0
       excessFructose_g: 2.047
       lactose_g: 0.012
       sorbitol_g: 0
@@ -179,6 +179,10 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

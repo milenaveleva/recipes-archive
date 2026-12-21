@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: goat cheese
     grams: 100
-    fdcId: 173435
+    fdcId: 87000098
     matchConfidence: high
     cooking: raw
   - raw: 5½ tbsp extra virgin olive oil
@@ -138,7 +138,7 @@ ingredients:
     item: salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: ¾ tsp black pepper
@@ -152,24 +152,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 872
-    energyKj: 3646
+    energyKcal: 873
+    energyKj: 3653
     protein_g: 20.5
-    fat_g: 51.4
-    satFat_g: 17.1
-    carbs_g: 84.4
+    fat_g: 51.6
+    satFat_g: 17.4
+    carbs_g: 84.3
     fiber_g: 7.2
-    sugar_g: 14.5
-    sodium_mg: 2444
-    availableCarb_g: 77.2
+    sugar_g: 14.8
+    sodium_mg: 2428
+    availableCarb_g: 77
   glycemic:
     gi: 63
-    gl: 49
+    gl: 48
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: C
     points: 5
@@ -184,13 +184,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.6
-    nr: 28.8
-    lim: 22.2
+    nrf: 6.3
+    nr: 28.7
+    lim: 22.4
     penalties:
-      satFat: 9.8
-      freeSugar: 0.2
-      sodium: 12.2
+      satFat: 9.9
+      freeSugar: 0.3
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -202,27 +202,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 160
-    copper: 66
-    vitB6: 40
+    manganese: 159
+    copper: 47
     magnesium: 40
-    thiamin: 37
-    phosphorus: 37
-    pantothenicAcid: 35
-    vitE: 33
+    vitE: 38
+    vitB6: 37
+    thiamin: 36
+    phosphorus: 36
     folate: 33
+    pantothenicAcid: 32
     vitA: 29
-    riboflavin: 29
     niacin: 29
-    zinc: 28
+    zinc: 27
     vitK: 26
-    calcium: 24
-    iron: 22
-    vitC: 19
+    riboflavin: 25
+    calcium: 22
+    iron: 19
     potassium: 18
-    selenium: 10
+    vitC: 17
+    selenium: 13
   processing:
-    minimallyProcessedPct: 72.5
+    minimallyProcessedPct: 72.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -230,16 +230,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.399
+    load: 13.93
     ratios:
-      oligos: 12.908
-      fructose: 1.829
-      polyols: 0.001
+      oligos: 12.413
+      fructose: 1.883
+      polyols: 0
       lactose: 1.151
     perServing:
-      fructan_g: 2.384
-      gos_g: 0.214
-      excessFructose_g: 0.274
+      fructan_g: 2.287
+      gos_g: 0.212
+      excessFructose_g: 0.282
       lactose_g: 1.151
       sorbitol_g: 0
       mannitol_g: 0
@@ -247,7 +247,21 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

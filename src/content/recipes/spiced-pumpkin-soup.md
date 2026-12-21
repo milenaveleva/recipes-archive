@@ -66,7 +66,7 @@ ingredients:
     item: ground coriander
     grams: 1.7
     milliliters: 4.92892
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp paprika
@@ -129,23 +129,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 160
-    energyKj: 671
-    protein_g: 5
+    energyKj: 670
+    protein_g: 5.1
     fat_g: 7.7
     satFat_g: 5.1
-    carbs_g: 22.7
-    fiber_g: 2.7
+    carbs_g: 22.6
+    fiber_g: 2.8
     sugar_g: 9.3
     sodium_mg: 341
-    availableCarb_g: 20.1
+    availableCarb_g: 19.8
   glycemic:
-    gi: 49
-    gl: 10
+    gi: 48
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: 0
@@ -160,12 +160,12 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 113.4
-    nr: 138.8
-    lim: 25.4
+    nrf: 112.9
+    nr: 138.4
+    lim: 25.6
     penalties:
       satFat: 16
-      freeSugar: 0.1
+      freeSugar: 0.3
       sodium: 9.3
     coverage: 1
     energySources:
@@ -194,7 +194,7 @@ nutrition:
     niacin: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 66.6
+    minimallyProcessedPct: 66.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -202,16 +202,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.924
+    load: 13.578
     ratios:
-      oligos: 11.519
-      fructose: 0.211
-      polyols: 4.599
+      oligos: 11.169
+      fructose: 0.221
+      polyols: 4.598
       lactose: 0
     perServing:
-      fructan_g: 2.172
-      gos_g: 0.169
-      excessFructose_g: 0.032
+      fructan_g: 2.104
+      gos_g: 0.167
+      excessFructose_g: 0.033
       lactose_g: 0
       sorbitol_g: 0.049
       mannitol_g: 1.791
@@ -219,6 +219,20 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

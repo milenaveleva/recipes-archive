@@ -64,7 +64,7 @@ ingredients:
     item: dried wakame seaweed
     grams: 5
     milliliters: 14.7868
-    fdcId: 82020984
+    fdcId: 81009040
     matchConfidence: high
     cooking: boiled
   - raw: 1 green onion/scallion
@@ -78,13 +78,13 @@ nutrition:
   perServing:
     energyKcal: 67
     energyKj: 282
-    protein_g: 6
+    protein_g: 6.1
     fat_g: 2.9
     satFat_g: 0.4
-    carbs_g: 5.8
-    fiber_g: 1.6
+    carbs_g: 5.7
+    fiber_g: 1.5
     sugar_g: 1.5
-    sodium_mg: 705
+    sodium_mg: 739
     availableCarb_g: 4.1
   glycemic:
     gi: 32
@@ -105,15 +105,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 22.4
-    nr: 71.1
-    lim: 48.7
+    score: 2
+    band: poor
+    nrf: 16.1
+    nr: 66.9
+    lim: 50.9
     penalties:
       satFat: 3.3
       freeSugar: 0
-      sodium: 45.5
+      sodium: 47.6
     coverage: 1
     energySources:
       - name: "miso"
@@ -124,12 +124,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 20
-    vitK: 18
     manganese: 15
-    selenium: 12
-    magnesium: 10
+    vitK: 11
+    selenium: 10
   processing:
-    minimallyProcessedPct: 5.2
+    minimallyProcessedPct: 5.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -137,24 +136,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.993
+    load: 8.012
     ratios:
-      oligos: 2.196
+      oligos: 2.233
       fructose: 6.803
-      polyols: 0.092
+      polyols: 0.093
       lactose: 0
     perServing:
-      fructan_g: 0.323
-      gos_g: 0.243
+      fructan_g: 0.322
+      gos_g: 0.255
       excessFructose_g: 1.02
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.018
+      mannitol_g: 0.019
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-06-28"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -24,7 +24,7 @@ ingredients:
     item: grated lemon zest
     grams: 5
     milliliters: 12.322299999999998
-    fdcId: 167749
+    fdcId: 169103
     matchConfidence: high
     cooking: raw
   - raw: 60 ml lemon juice
@@ -136,7 +136,7 @@ ingredients:
     item: salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp black pepper
@@ -151,15 +151,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 535
-    energyKj: 2237
+    energyKj: 2239
     protein_g: 22
     fat_g: 18.8
     satFat_g: 3.6
-    carbs_g: 80.3
-    fiber_g: 13.2
-    sugar_g: 10.6
-    sodium_mg: 495
-    availableCarb_g: 66.7
+    carbs_g: 80.2
+    fiber_g: 13.3
+    sugar_g: 10.7
+    sodium_mg: 492
+    availableCarb_g: 66.2
   glycemic:
     gi: 46
     gl: 31
@@ -167,7 +167,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -1
@@ -182,9 +182,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.4
-    nr: 75
-    lim: 7.6
+    nrf: 67.3
+    nr: 74.8
+    lim: 7.5
     penalties:
       satFat: 3.4
       freeSugar: 0.1
@@ -227,16 +227,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.513
+    load: 7.347
     ratios:
-      oligos: 5.949
-      fructose: 1.734
+      oligos: 5.754
+      fructose: 1.793
       polyols: 1.183
       lactose: 0.21
     perServing:
-      fructan_g: 1.096
-      gos_g: 0.228
-      excessFructose_g: 0.26
+      fructan_g: 1.058
+      gos_g: 0.227
+      excessFructose_g: 0.269
       lactose_g: 0.21
       sorbitol_g: 0.413
       mannitol_g: 0.06
@@ -244,6 +244,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

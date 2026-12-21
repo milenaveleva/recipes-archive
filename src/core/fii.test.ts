@@ -89,13 +89,13 @@ describe('free sugar by food class (WHO definition, Louie/Wanselius tree)', () =
   it('counts no free sugar in whole, frozen or dried fruit, or in plain dairy', () => {
     expect(freeSugarFraction(byDesc('Bananas, raw').fdcId)).toBe(0);
     expect(freeSugarFraction(byDesc('Dates, medjool').fdcId)).toBe(0);
-    expect(freeSugarFraction(byDesc('Yogurt, plain, whole milk').fdcId)).toBe(0);
+    expect(freeSugarFraction(byDesc('Yogurt, whole milk, plain').fdcId)).toBe(0);
   });
 
   it('counts honey, syrups and juice as wholly free sugar', () => {
     expect(freeSugarFraction(byDesc('Honey').fdcId)).toBe(1);
     expect(freeSugarFraction(byDesc('Sugars, granulated').fdcId)).toBe(1);
-    expect(freeSugarFraction(byDesc('Orange juice, raw').fdcId)).toBe(1);
+    expect(freeSugarFraction(byDesc('Juice, orange, commercial').fdcId)).toBe(1);
   });
 
   it('re-classifies blended and juiced fruit by the ingredient’s prep', () => {
@@ -151,14 +151,14 @@ describe('pooled dish composition', () => {
 describe('evidence-based orderings (face validity, the report’s golden pairs)', () => {
   // Each pair is ordered by human trial evidence; the score must agree (more anti first).
   const pairs: [string, string, string][] = [
-    ['Fish, salmon, Atlantic, farmed, raw', 'Butter, without salt', 'oily fish < butter (EPA + DHA; saturated fat)'],
-    ['Oil, olive, salad or cooking', 'Butter, without salt', 'olive oil < butter'],
+    ['Fish, salmon, Atlantic, farmed, raw', 'Butter, plain, no added salt', 'oily fish < butter (EPA + DHA; saturated fat)'],
+    ['Oil, olive, salad or cooking', 'Butter, plain, no added salt', 'olive oil < butter'],
     ['Blueberries, raw', 'Bananas, raw', 'berries < banana (anthocyanins)'],
     ['Bananas, raw', 'Honey', 'whole fruit < honey (free sugar)'],
     ['Dates, medjool', 'Sugars, granulated', 'dates (intact sugar) < table sugar'],
-    ['Orange juice, raw', 'Sugars, granulated', '100 % juice < sugar'],
-    ['Yogurt, plain, whole milk', 'Butter, without salt', 'yogurt < butter (fermented-dairy matrix)'],
-    ['Spinach, raw', 'Bread, white wheat', 'leafy greens < white bread'],
+    ['Juice, orange, commercial', 'Sugars, granulated', '100 % juice < sugar'],
+    ['Yogurt, whole milk, plain', 'Butter, plain, no added salt', 'yogurt < butter (fermented-dairy matrix)'],
+    ['Spinach, raw', 'Bread, white, commercial', 'leafy greens < white bread'],
     ['Nuts, almonds', 'Sugars, granulated', 'almonds < sugar'],
   ];
   for (const [anti, pro, why] of pairs) {
@@ -173,7 +173,7 @@ describe('evidence-based orderings (face validity, the report’s golden pairs)'
   });
 
   it('keeps coconut oil no more pro than butter', () => {
-    expect(tagOf('Oil, coconut')).toBeLessThanOrEqual(tagOf('Butter, without salt') + 0.1);
+    expect(tagOf('Oil, coconut')).toBeLessThanOrEqual(tagOf('Butter, plain, no added salt') + 0.1);
   });
 });
 

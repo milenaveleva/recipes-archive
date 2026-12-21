@@ -91,7 +91,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch black pepper
@@ -106,24 +106,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 697
-    energyKj: 2917
+    energyKcal: 694
+    energyKj: 2906
     protein_g: 26.3
     fat_g: 37.6
     satFat_g: 7.7
-    carbs_g: 69.8
-    fiber_g: 9.7
-    sugar_g: 9
-    sodium_mg: 1529
-    availableCarb_g: 60.2
+    carbs_g: 69.5
+    fiber_g: 9.8
+    sugar_g: 9.4
+    sodium_mg: 1507
+    availableCarb_g: 59.8
   glycemic:
     gi: 46
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 3
@@ -131,7 +131,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
@@ -139,16 +139,16 @@ nutrition:
     score: 4
     band: low
     nrf: 30.2
-    nr: 45.2
-    lim: 15.1
+    nr: 45.3
+    lim: 15
     penalties:
-      satFat: 5.5
+      satFat: 5.6
       freeSugar: 0
-      sodium: 9.5
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 40
+        pct: 41
       - name: "plant-based cooking cream"
         pct: 22
       - name: "extra virgin olive oil"
@@ -173,28 +173,28 @@ nutrition:
     folate: 26
     iron: 24
     vitK: 21
-    vitA: 19
     potassium: 19
+    vitA: 18
     vitB12: 13
   processing:
-    minimallyProcessedPct: 63.9
-    ultraProcessedPct: 22.1
+    minimallyProcessedPct: 64
+    ultraProcessedPct: 21.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.434
+    load: 9.913
     ratios:
-      oligos: 9.166
-      fructose: 4.507
-      polyols: 0.002
+      oligos: 7.64
+      fructose: 4.519
+      polyols: 0.001
       lactose: 0.028
     perServing:
-      fructan_g: 1.31
-      gos_g: 0.579
-      excessFructose_g: 0.676
+      fructan_g: 1.203
+      gos_g: 0.381
+      excessFructose_g: 0.678
       lactose_g: 0.028
       sorbitol_g: 0
       mannitol_g: 0
@@ -202,7 +202,17 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

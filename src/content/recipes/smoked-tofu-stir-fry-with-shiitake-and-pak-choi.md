@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: smoked tofu
     grams: 300
-    fdcId: 82020912
+    fdcId: 92006866
     matchConfidence: medium
     cooking: fried
   - raw: 200 g shiitake mushrooms
@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: shiitake mushrooms
     grams: 200
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: fried
   - raw: 2 heads pak choi
@@ -41,7 +41,7 @@ ingredients:
     unit: heads
     item: pak choi
     grams: 300
-    fdcId: 170390
+    fdcId: 2685572
     matchConfidence: medium
     cooking: fried
   - raw: 3 spring onions
@@ -77,7 +77,7 @@ ingredients:
     item: sunflower oil
     grams: 13.8
     milliliters: 15
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 30 ml low-sodium soy sauce
@@ -125,82 +125,82 @@ ingredients:
     unit: g
     item: sesame seeds
     grams: 10
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2139
-    protein_g: 30.1
-    fat_g: 31.5
+    energyKcal: 480
+    energyKj: 2010
+    protein_g: 29.1
+    fat_g: 31.9
     satFat_g: 4.5
-    carbs_g: 29
-    fiber_g: 5.6
-    sugar_g: 9.1
-    sodium_mg: 1132
-    availableCarb_g: 23.3
+    carbs_g: 24
+    fiber_g: 6.9
+    sugar_g: 9.7
+    sodium_mg: 1049
+    availableCarb_g: 17
   glycemic:
-    gi: 27
-    gl: 6
+    gi: 30
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 13
+    measuredGiPct: 17
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 71.8
-    lim: 15.1
+    nrf: 54.2
+    nr: 69.5
+    lim: 15.3
     penalties:
-      satFat: 4.4
-      freeSugar: 1.1
-      sodium: 9.6
+      satFat: 4.6
+      freeSugar: 1.2
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "smoked tofu"
-        pct: 48
+        pct: 47
       - name: "sunflower oil"
-        pct: 12
+        pct: 13
       - name: "sesame oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 113
-    manganese: 111
-    copper: 90
-    magnesium: 71
-    vitC: 69
-    vitB6: 45
-    phosphorus: 43
-    pantothenicAcid: 38
-    zinc: 37
-    vitA: 35
-    folate: 35
-    iron: 34
-    niacin: 31
-    riboflavin: 30
-    vitE: 28
-    calcium: 26
-    potassium: 25
-    selenium: 21
-    thiamin: 15
+    manganese: 112
+    copper: 77
+    magnesium: 67
+    vitK: 56
+    vitC: 49
+    phosphorus: 42
+    vitA: 40
+    zinc: 38
+    pantothenicAcid: 36
+    folate: 36
+    vitE: 29
+    vitB6: 28
+    iron: 28
+    niacin: 27
+    potassium: 22
+    riboflavin: 21
+    selenium: 19
+    calcium: 16
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 50.1
+    minimallyProcessedPct: 51.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -208,24 +208,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.392
+    load: 13.538
     ratios:
-      oligos: 13.401
-      fructose: 1.374
-      polyols: 0.61
+      oligos: 12.539
+      fructose: 1.392
+      polyols: 0.606
       lactose: 0
     perServing:
-      fructan_g: 2.484
-      gos_g: 0.341
-      excessFructose_g: 0.206
+      fructan_g: 2.319
+      gos_g: 0.335
+      excessFructose_g: 0.209
       lactose_g: 0
-      sorbitol_g: 0.083
+      sorbitol_g: 0.082
       mannitol_g: 0.161
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

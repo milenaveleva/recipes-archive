@@ -98,21 +98,21 @@ ingredients:
     item: sesame seeds
     grams: 3
     milliliters: 4.92892
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 814
-    energyKj: 3406
-    protein_g: 48.6
-    fat_g: 38.2
-    satFat_g: 7.8
-    carbs_g: 66.6
-    fiber_g: 3.6
+    energyKcal: 813
+    energyKj: 3403
+    protein_g: 48.7
+    fat_g: 38.4
+    satFat_g: 7.9
+    carbs_g: 66
+    fiber_g: 3.8
     sugar_g: 1.3
     sodium_mg: 413
-    availableCarb_g: 63
+    availableCarb_g: 62.3
   glycemic:
     gi: 61
     gl: 38
@@ -120,7 +120,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: 0
@@ -135,8 +135,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.2
-    nr: 32.3
+    nrf: 24.8
+    nr: 31.9
     lim: 7.1
     penalties:
       satFat: 4.8
@@ -156,22 +156,22 @@ nutrition:
     vitB12: 229
     niacin: 143
     selenium: 115
-    manganese: 112
-    vitB6: 98
+    manganese: 111
+    vitB6: 97
     vitD: 88
     thiamin: 65
-    pantothenicAcid: 64
+    pantothenicAcid: 65
     phosphorus: 61
-    copper: 49
+    copper: 44
     vitE: 43
     magnesium: 39
     riboflavin: 33
     choline: 33
     zinc: 25
     potassium: 22
-    vitC: 20
+    vitC: 18
     folate: 17
-    iron: 13
+    iron: 12
     vitA: 11
     vitK: 11
   processing:
@@ -183,16 +183,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.026
+    load: 8.073
     ratios:
-      oligos: 8.951
-      fructose: 0.137
+      oligos: 7.985
+      fructose: 0.163
       polyols: 0.013
       lactose: 0
     perServing:
-      fructan_g: 1.719
-      gos_g: 0.108
-      excessFructose_g: 0.021
+      fructan_g: 1.53
+      gos_g: 0.103
+      excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
@@ -200,6 +200,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -39,7 +39,7 @@ ingredients:
     item: gorgonzola
     note: or other blue cheese
     grams: 200
-    fdcId: 172175
+    fdcId: 83120354
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
@@ -57,7 +57,7 @@ ingredients:
     item: fine salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: ¾ tsp black pepper
@@ -89,24 +89,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 736
-    energyKj: 3081
-    protein_g: 28.2
-    fat_g: 39.4
-    satFat_g: 13.8
-    carbs_g: 75.5
+    energyKcal: 737
+    energyKj: 3084
+    protein_g: 27.6
+    fat_g: 39.8
+    satFat_g: 14
+    carbs_g: 74
     fiber_g: 11.1
-    sugar_g: 11.2
-    sodium_mg: 1234
-    availableCarb_g: 62.5
+    sugar_g: 11
+    sodium_mg: 1260
+    availableCarb_g: 61.2
   glycemic:
-    gi: 47
+    gi: 48
     gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 98
   nutriScore:
     grade: C
     points: 6
@@ -121,44 +121,44 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 29.7
-    lim: 16.6
+    nrf: 12.6
+    nr: 29.5
+    lim: 16.9
     penalties:
-      satFat: 9.3
+      satFat: 9.5
       freeSugar: 0
-      sodium: 7.3
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 38
       - name: "gorgonzola"
-        pct: 24
+        pct: 23
       - name: "walnuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 132
     manganese: 131
-    copper: 77
-    phosphorus: 44
-    zinc: 42
-    calcium: 34
-    niacin: 33
-    magnesium: 32
-    riboflavin: 31
-    pantothenicAcid: 29
+    selenium: 125
+    copper: 75
+    phosphorus: 43
+    zinc: 43
+    riboflavin: 32
+    niacin: 32
+    calcium: 32
+    magnesium: 31
     thiamin: 23
-    vitB6: 21
-    vitB12: 20
+    vitB12: 21
+    pantothenicAcid: 20
+    vitB6: 19
+    vitA: 18
     folate: 17
-    iron: 17
-    vitE: 15
-    vitA: 14
-    vitK: 11
+    vitE: 16
+    iron: 16
+    vitK: 12
   processing:
-    minimallyProcessedPct: 70.4
+    minimallyProcessedPct: 71.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -166,16 +166,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.163
+    load: 32.153
     ratios:
       oligos: 0.808
-      fructose: 21.977
+      fructose: 21.967
       polyols: 9.775
       lactose: 0.015
     perServing:
       fructan_g: 0.195
       gos_g: 0.047
-      excessFructose_g: 3.297
+      excessFructose_g: 3.295
       lactose_g: 0.015
       sorbitol_g: 1.955
       mannitol_g: 0
@@ -183,6 +183,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -38,7 +38,7 @@ ingredients:
     note: pumpkin and sunflower
     grams: 26.3
     milliliters: 44.3604
-    fdcId: 170562
+    fdcId: 84008215
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp honey, plus 1 tsp for the dressing
@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1582
-    protein_g: 15.2
-    fat_g: 25.9
-    satFat_g: 4.3
-    carbs_g: 27.9
-    fiber_g: 11
-    sugar_g: 6.5
-    sodium_mg: 213
-    availableCarb_g: 16.9
+    energyKcal: 369
+    energyKj: 1544
+    protein_g: 15.4
+    fat_g: 24.9
+    satFat_g: 4.6
+    carbs_g: 26.9
+    fiber_g: 10.3
+    sugar_g: 6.4
+    sodium_mg: 208
+    availableCarb_g: 16.3
   glycemic:
     gi: 35
     gl: 6
@@ -132,10 +132,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 27
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -147,10 +147,10 @@ nutrition:
     score: 7
     band: high
     nrf: 57.1
-    nr: 67.7
-    lim: 10.6
+    nr: 68.3
+    lim: 11.2
     penalties:
-      satFat: 5.7
+      satFat: 6.2
       freeSugar: 2.5
       sodium: 2.5
     coverage: 1
@@ -158,32 +158,32 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "ripe avocado"
-        pct: 21
+        pct: 20
       - name: "eggs"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 106
-    vitC: 69
+    vitC: 65
     copper: 48
-    vitE: 40
-    selenium: 37
-    pantothenicAcid: 36
-    riboflavin: 33
-    manganese: 33
+    vitE: 42
+    pantothenicAcid: 35
+    manganese: 34
+    riboflavin: 32
+    selenium: 32
     folate: 30
-    vitB6: 26
+    vitB6: 23
     choline: 23
     phosphorus: 22
     zinc: 21
     iron: 20
-    thiamin: 19
     magnesium: 19
+    thiamin: 18
     potassium: 16
-    vitA: 14
-    niacin: 14
+    vitA: 15
     vitB12: 14
+    niacin: 12
   processing:
     minimallyProcessedPct: 99.5
     ultraProcessedPct: 0
@@ -193,24 +193,33 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.495
+    load: 4.46
     ratios:
-      oligos: 1.651
-      fructose: 2.562
-      polyols: 1.055
+      oligos: 1.574
+      fructose: 2.558
+      polyols: 1.062
       lactose: 0.105
     perServing:
-      fructan_g: 0.178
-      gos_g: 0.267
+      fructan_g: 0.167
+      gos_g: 0.263
       excessFructose_g: 0.384
       lactose_g: 0.105
-      sorbitol_g: 0.211
+      sorbitol_g: 0.212
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -1,10 +1,9 @@
 /**
  * Shared reader for the ANSES Ciqual 2020 XML release (git-ignored build inputs in
  * scripts/data-raw/): foods, constituents and per-100g composition, mapped to the
- * NutrientVector field names used by usda-foods.json. Used by build-ciqual.mjs (the
- * curated france-foods.json subset), fill-nutrient-gaps.mjs (borrowing missing values
- * for USDA foods) and build-national-foods.mjs (`loadCiqualFoods`, the reviewed plain
- * ingredients as primary records).
+ * NutrientVector field names used by usda-foods.json. Used by fill-nutrient-gaps.mjs
+ * (borrowing missing values); `loadCiqualFoods` returns the reviewed plain ingredients as
+ * primary records.
  *
  * The files are windows-1252 encoded and use decimal commas. Special values:
  * "traces" → 0, "-" → unknown, "< x" → unknown (below the quantification limit, value

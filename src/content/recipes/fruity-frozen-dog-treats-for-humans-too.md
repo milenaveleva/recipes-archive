@@ -45,13 +45,13 @@ ingredients:
     item: plain yogurt
     note: optional
     grams: 50
-    fdcId: 171284
+    fdcId: 81013025
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 15
-    energyKj: 62
+    energyKj: 64
     protein_g: 0.3
     fat_g: 0.2
     satFat_g: 0.1
@@ -75,27 +75,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 43.9
-    lim: 3.2
+    nrf: 40.1
+    nr: 43.5
+    lim: 3.4
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 48
+        pct: 47
       - name: "apple"
-        pct: 21
+        pct: 20
       - name: "blueberries"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -107,23 +107,29 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.622
+    load: 1.623
     ratios:
       oligos: 0.136
       fructose: 1.416
       polyols: 0.09
-      lactose: 0.097
+      lactose: 0.099
     perServing:
       fructan_g: 0.027
       gos_g: 0
       excessFructose_g: 0.212
-      lactose_g: 0.097
+      lactose_g: 0.099
       sorbitol_g: 0.018
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

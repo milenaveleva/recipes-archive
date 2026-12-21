@@ -55,7 +55,7 @@ ingredients:
     item: salt and black pepper
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 320 g farro, dry
@@ -168,24 +168,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 510
-    energyKj: 2132
-    protein_g: 21.6
-    fat_g: 12
-    satFat_g: 1.8
-    carbs_g: 89.2
-    fiber_g: 18.5
-    sugar_g: 10.4
-    sodium_mg: 297
-    availableCarb_g: 70.7
+    energyKcal: 499
+    energyKj: 2087
+    protein_g: 21.8
+    fat_g: 11
+    satFat_g: 1.9
+    carbs_g: 88.4
+    fiber_g: 18.2
+    sugar_g: 11
+    sodium_mg: 262
+    availableCarb_g: 68.3
   glycemic:
-    gi: 55
+    gi: 56
     gl: 38
-    giBand: low
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -2
@@ -200,43 +200,43 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.5
-    nr: 76.8
-    lim: 4.3
+    nrf: 71
+    nr: 75.2
+    lim: 4.2
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 54
+        pct: 55
       - name: "black beans"
-        pct: 15
+        pct: 16
       - name: "avocado"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 246
     manganese: 145
-    vitC: 113
+    vitC: 103
     copper: 87
     folate: 56
     pantothenicAcid: 48
     thiamin: 46
-    magnesium: 46
     niacin: 45
     vitB6: 45
+    magnesium: 44
     zinc: 43
     phosphorus: 41
-    iron: 37
     riboflavin: 35
+    iron: 35
     potassium: 31
     selenium: 23
-    vitA: 20
-    calcium: 19
+    vitA: 21
     vitE: 17
+    calcium: 16
     choline: 14
   processing:
     minimallyProcessedPct: 99.3
@@ -247,23 +247,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.787
+    load: 16.697
     ratios:
-      oligos: 11.86
-      fructose: 0.635
-      polyols: 11.219
+      oligos: 11.52
+      fructose: 0.326
+      polyols: 10.028
       lactose: 0
     perServing:
-      fructan_g: 2.281
-      gos_g: 0.645
-      excessFructose_g: 0.095
+      fructan_g: 2.21
+      gos_g: 0.643
+      excessFructose_g: 0.049
       lactose_g: 0
-      sorbitol_g: 0.048
-      mannitol_g: 4.44
+      sorbitol_g: 0.053
+      mannitol_g: 3.959
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

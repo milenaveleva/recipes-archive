@@ -25,7 +25,7 @@ ingredients:
     quantity: 0.5
     item: red onion
     grams: 50
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: plain yogurt
     grams: 150
-    fdcId: 171284
+    fdcId: 81013025
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -68,7 +68,7 @@ ingredients:
     item: ground coriander
     grams: 0.8
     milliliters: 2.46446
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml lime juice
@@ -93,7 +93,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: chilli flakes, to taste
@@ -112,24 +112,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 493
-    protein_g: 6.3
-    fat_g: 3.3
+    energyKcal: 120
+    energyKj: 500
+    protein_g: 6.4
+    fat_g: 3.5
     satFat_g: 1
-    carbs_g: 16.7
-    fiber_g: 5.8
-    sugar_g: 7.2
+    carbs_g: 16.6
+    fiber_g: 5.7
+    sugar_g: 6.9
     sodium_mg: 98
-    availableCarb_g: 11
+    availableCarb_g: 10.8
   glycemic:
-    gi: 36
+    gi: 35
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -2
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 93.4
-    nr: 101.3
-    lim: 7.9
+    nrf: 92.3
+    nr: 100.2
+    lim: 8
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 0.2
       sodium: 3.6
     coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 62
+        pct: 61
       - name: "plain yogurt"
-        pct: 16
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,8 +171,8 @@ nutrition:
     riboflavin: 13
     zinc: 13
     niacin: 12
+    iron: 12
     vitB6: 11
-    iron: 11
     phosphorus: 11
   processing:
     minimallyProcessedPct: 100
@@ -183,23 +183,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.321
+    load: 7.247
     ratios:
-      oligos: 6.069
-      fructose: 1.632
+      oligos: 5.986
+      fructose: 1.635
       polyols: 0.003
-      lactose: 0.87
+      lactose: 0.887
     perServing:
-      fructan_g: 1.136
+      fructan_g: 1.119
       gos_g: 0.078
       excessFructose_g: 0.245
-      lactose_g: 0.87
+      lactose_g: 0.887
       sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

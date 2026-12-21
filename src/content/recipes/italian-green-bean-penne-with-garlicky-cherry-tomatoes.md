@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: fried
   - raw: 3 cloves garlic
@@ -70,7 +70,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2036
-    protein_g: 18.9
-    fat_g: 18
+    energyKcal: 484
+    energyKj: 2025
+    protein_g: 18.8
+    fat_g: 17.7
     satFat_g: 4.2
-    carbs_g: 68.7
-    fiber_g: 10.4
-    sugar_g: 7
-    sodium_mg: 779
-    availableCarb_g: 58.3
+    carbs_g: 68.6
+    fiber_g: 10.7
+    sugar_g: 6.9
+    sodium_mg: 769
+    availableCarb_g: 58
   glycemic:
     gi: 47
     gl: 27
@@ -131,7 +131,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 2
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.5
-    nr: 41.8
-    lim: 11.3
+    nrf: 31.7
+    nr: 43
+    lim: 11.2
     penalties:
-      satFat: 4.4
+      satFat: 4.3
       freeSugar: 0
-      sodium: 7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -166,42 +166,41 @@ nutrition:
   micronutrients:
     selenium: 121
     manganese: 119
-    vitK: 54
+    vitK: 53
     copper: 53
     niacin: 34
     phosphorus: 31
-    magnesium: 29
+    magnesium: 30
     zinc: 29
+    vitC: 27
     thiamin: 26
     vitB6: 22
     riboflavin: 21
-    vitC: 20
-    iron: 20
-    vitE: 19
+    iron: 21
     pantothenicAcid: 19
     calcium: 19
     folate: 18
-    vitA: 11
+    vitE: 17
     potassium: 10
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 87.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.856
+    load: 4.448
     ratios:
-      oligos: 3.803
-      fructose: 1.61
+      oligos: 3.391
+      fructose: 1.619
       polyols: 0.478
       lactose: 0.017
     perServing:
-      fructan_g: 0.774
-      gos_g: 0.042
-      excessFructose_g: 0.241
+      fructan_g: 0.693
+      gos_g: 0.04
+      excessFructose_g: 0.243
       lactose_g: 0.017
       sorbitol_g: 0.115
       mannitol_g: 0.076
@@ -210,6 +209,16 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

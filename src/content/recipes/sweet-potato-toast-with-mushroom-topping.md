@@ -19,7 +19,7 @@ ingredients:
     quantity: 1
     item: orange sweet potato
     grams: 200
-    fdcId: 2346404
+    fdcId: 84009035
     matchConfidence: high
     cooking: baked
   - raw: 2 oyster mushrooms
@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: shiitake mushrooms
     grams: 40
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: fried
   - raw: 1 clove garlic
@@ -84,7 +84,7 @@ ingredients:
     note: toasted
     grams: 4
     milliliters: 7.3934
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp smoked paprika
@@ -125,95 +125,95 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2101
-    protein_g: 11.3
-    fat_g: 27.7
-    satFat_g: 4.1
-    carbs_g: 60.5
-    fiber_g: 19.3
-    sugar_g: 19.4
-    sodium_mg: 325
-    availableCarb_g: 41.2
+    energyKcal: 463
+    energyKj: 1939
+    protein_g: 10.8
+    fat_g: 26.8
+    satFat_g: 4.3
+    carbs_g: 54.3
+    fiber_g: 14.6
+    sugar_g: 18.8
+    sodium_mg: 331
+    availableCarb_g: 39.4
   glycemic:
-    gi: 56
-    gl: 22
-    giBand: medium
+    gi: 52
+    gl: 20
+    giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 85.4
-    nr: 93
-    lim: 7.7
+    nrf: 63.7
+    nr: 72.4
+    lim: 8.7
     penalties:
-      satFat: 4.1
-      freeSugar: 0.8
-      sodium: 2.8
+      satFat: 4.7
+      freeSugar: 0.9
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "orange sweet potato"
-        pct: 31
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
       - name: "avocado"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 144
-    copper: 113
+    copper: 78
+    vitA: 77
+    pantothenicAcid: 70
     manganese: 65
-    vitC: 60
+    vitC: 58
     vitK: 57
-    vitE: 56
-    pantothenicAcid: 55
-    niacin: 49
-    potassium: 45
-    vitB6: 44
-    riboflavin: 41
+    niacin: 50
+    vitB6: 49
+    riboflavin: 46
     folate: 38
-    magnesium: 31
-    phosphorus: 26
-    zinc: 26
-    thiamin: 25
-    iron: 25
-    calcium: 15
+    potassium: 34
+    vitE: 29
+    zinc: 29
+    magnesium: 28
+    phosphorus: 24
+    thiamin: 23
+    iron: 23
+    calcium: 13
     selenium: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.046
+    load: 4.637
     ratios:
-      oligos: 4.663
-      fructose: 0.109
+      oligos: 4.242
+      fructose: 0.135
       polyols: 0.655
       lactose: 0
     perServing:
-      fructan_g: 0.87
-      gos_g: 0.092
-      excessFructose_g: 0.016
+      fructan_g: 0.788
+      gos_g: 0.09
+      excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0.07
       mannitol_g: 0.192
@@ -221,7 +221,19 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

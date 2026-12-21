@@ -87,7 +87,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: grilled
   - raw: 1 pinch fine salt
@@ -97,7 +97,7 @@ ingredients:
     item: fine salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: grilled
   - raw: 160 g brown jasmine rice, dry
@@ -122,18 +122,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 672
-    energyKj: 2810
-    protein_g: 45.2
-    fat_g: 20.4
+    energyKcal: 671
+    energyKj: 2806
+    protein_g: 45.3
+    fat_g: 20.3
     satFat_g: 2.9
-    carbs_g: 76.5
-    fiber_g: 3.8
+    carbs_g: 76.3
+    fiber_g: 3.9
     sugar_g: 8.8
-    sodium_mg: 2345
-    availableCarb_g: 72.7
+    sodium_mg: 2343
+    availableCarb_g: 72.3
   glycemic:
-    gi: 61
+    gi: 60
     gl: 44
     giBand: medium
     glBand: high
@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 25.9
-    nr: 45.2
+    nrf: 25.8
+    nr: 45
     lim: 19.3
     penalties:
       satFat: 2.2
@@ -183,14 +183,14 @@ nutrition:
     thiamin: 49
     pantothenicAcid: 41
     copper: 41
-    vitC: 32
+    vitC: 31
     vitK: 28
     riboflavin: 28
     vitB12: 28
     choline: 27
     zinc: 27
     potassium: 21
-    iron: 17
+    iron: 16
     vitA: 14
     folate: 14
   processing:
@@ -199,19 +199,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.44
+    load: 5.711
     ratios:
-      oligos: 5.166
-      fructose: 2.529
+      oligos: 4.426
+      fructose: 2.55
       polyols: 0.02
       lactose: 0
     perServing:
-      fructan_g: 0.967
-      gos_g: 0.083
-      excessFructose_g: 0.379
+      fructan_g: 0.829
+      gos_g: 0.073
+      excessFructose_g: 0.382
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
@@ -219,6 +219,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -69,7 +69,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 80
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
   - raw: 45 ml lemon juice
@@ -129,32 +129,32 @@ ingredients:
     item: sea salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1042
-    energyKj: 4361
-    protein_g: 26
-    fat_g: 51.9
-    satFat_g: 7.2
-    carbs_g: 134.2
-    fiber_g: 30.3
-    sugar_g: 48.7
-    sodium_mg: 885
-    availableCarb_g: 104
+    energyKcal: 1006
+    energyKj: 4207
+    protein_g: 25.3
+    fat_g: 51.2
+    satFat_g: 8.1
+    carbs_g: 126.5
+    fiber_g: 25.3
+    sugar_g: 45.4
+    sodium_mg: 821
+    availableCarb_g: 101.2
   glycemic:
-    gi: 52
-    gl: 54
+    gi: 53
+    gl: 53
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 52
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -166,46 +166,46 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.5
-    nr: 55.2
-    lim: 8.7
+    nrf: 42.1
+    nr: 51.3
+    lim: 9.2
     penalties:
-      satFat: 3.4
-      freeSugar: 1.5
-      sodium: 3.7
+      satFat: 4
+      freeSugar: 1.6
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "quinoa"
         pct: 28
       - name: "avocado"
-        pct: 23
+        pct: 22
       - name: "roasted pistachios"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 159
-    vitC: 132
     vitK: 129
     manganese: 127
+    vitC: 124
     vitB6: 101
     folate: 87
     pantothenicAcid: 76
-    magnesium: 75
+    magnesium: 70
     thiamin: 67
     phosphorus: 61
-    vitE: 59
-    potassium: 59
+    potassium: 58
+    vitE: 53
     riboflavin: 49
     zinc: 46
-    iron: 44
     niacin: 40
-    calcium: 25
+    iron: 35
     choline: 24
+    calcium: 23
     selenium: 22
-    vitA: 20
+    vitA: 10
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,23 +213,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.701
+    load: 30.66
     ratios:
-      oligos: 26.576
-      fructose: 7.647
-      polyols: 0.604
+      oligos: 26.491
+      fructose: 7.807
+      polyols: 0.531
       lactose: 0
     perServing:
-      fructan_g: 4.218
-      gos_g: 1.719
-      excessFructose_g: 1.147
+      fructan_g: 4.205
+      gos_g: 1.717
+      excessFructose_g: 1.171
       lactose_g: 0
       sorbitol_g: 0.049
-      mannitol_g: 0.193
+      mannitol_g: 0.164
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

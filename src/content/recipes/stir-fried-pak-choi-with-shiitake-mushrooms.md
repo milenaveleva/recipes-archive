@@ -22,14 +22,14 @@ ingredients:
     quantity: 4
     item: pak choi
     grams: 500
-    fdcId: 170390
+    fdcId: 2685572
     matchConfidence: medium
     cooking: fried
   - raw: 8 shiitake mushrooms
     quantity: 8
     item: shiitake mushrooms
     grams: 120
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -97,7 +97,7 @@ ingredients:
     item: sesame seeds
     grams: 9
     milliliters: 14.7868
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 320 g brown jasmine rice, dry
@@ -115,21 +115,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1582
-    protein_g: 10.7
-    fat_g: 7.6
+    energyKcal: 379
+    energyKj: 1587
+    protein_g: 10.1
+    fat_g: 7.8
     satFat_g: 1.2
-    carbs_g: 68.4
-    fiber_g: 5.4
-    sugar_g: 3.1
-    sodium_mg: 880
-    availableCarb_g: 63
+    carbs_g: 68.9
+    fiber_g: 6
+    sugar_g: 3.4
+    sodium_mg: 814
+    availableCarb_g: 62.9
   glycemic:
     gi: 67
     gl: 42
@@ -137,7 +137,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 2
@@ -150,42 +150,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 43.5
-    nr: 55.2
-    lim: 11.7
+    nrf: 37.7
+    nr: 48.6
+    lim: 10.9
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 10.1
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 78
+        pct: 77
       - name: "sesame oil"
         pct: 8
+      - name: "pak choi"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 122
-    vitC: 57
-    vitK: 49
-    copper: 46
-    niacin: 45
-    vitB6: 44
-    thiamin: 35
-    magnesium: 35
-    selenium: 31
-    phosphorus: 29
-    vitA: 28
-    pantothenicAcid: 25
-    folate: 24
+    manganese: 123
+    niacin: 42
+    vitC: 40
+    copper: 40
+    vitA: 33
+    magnesium: 33
+    thiamin: 31
+    vitB6: 31
+    selenium: 30
+    phosphorus: 28
+    folate: 25
     zinc: 24
-    riboflavin: 21
-    iron: 15
-    potassium: 15
-    calcium: 13
+    pantothenicAcid: 23
+    riboflavin: 14
+    potassium: 14
+    iron: 11
   processing:
     minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
@@ -195,23 +195,33 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.283
+    load: 2.074
     ratios:
-      oligos: 2.132
-      fructose: 0.037
-      polyols: 0.265
+      oligos: 1.921
+      fructose: 0.044
+      polyols: 0.261
       lactose: 0
     perServing:
-      fructan_g: 0.373
-      gos_g: 0.104
-      excessFructose_g: 0.005
+      fructan_g: 0.332
+      gos_g: 0.103
+      excessFructose_g: 0.007
       lactose_g: 0
-      sorbitol_g: 0.058
+      sorbitol_g: 0.056
       mannitol_g: 0.048
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

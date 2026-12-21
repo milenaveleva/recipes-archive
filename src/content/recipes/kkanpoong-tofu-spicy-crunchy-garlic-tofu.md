@@ -29,7 +29,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp potato starch, plus 1 tsp
@@ -40,7 +40,7 @@ ingredients:
     note: plus 1 tsp
     grams: 23
     milliliters: 29.5736
-    fdcId: 82004090
+    fdcId: 92005020
     matchConfidence: medium
     cooking: fried
   - raw: 5 tbsp rapeseed oil, divided
@@ -51,7 +51,7 @@ ingredients:
     note: divided
     grams: 67.5
     milliliters: 73.934
-    fdcId: 172336
+    fdcId: 84006159
     matchConfidence: high
     cooking: fried
   - raw: 7 cloves garlic, minced
@@ -70,7 +70,7 @@ ingredients:
     item: red onion
     note: diced
     grams: 35
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: fried
   - raw: 2 Korean green chilies, sliced
@@ -129,7 +129,7 @@ ingredients:
     item: white wine vinegar
     grams: 14.9
     milliliters: 14.7868
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp honey
@@ -169,29 +169,29 @@ ingredients:
     item: toasted sesame seeds
     grams: 9
     milliliters: 14.7868
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2971
-    protein_g: 25.8
-    fat_g: 52
-    satFat_g: 5.5
-    carbs_g: 44
-    fiber_g: 5.5
-    sugar_g: 23.5
-    sodium_mg: 1446
-    availableCarb_g: 38.5
+    energyKcal: 711
+    energyKj: 2977
+    protein_g: 26.1
+    fat_g: 52.5
+    satFat_g: 5.6
+    carbs_g: 42
+    fiber_g: 5.6
+    sugar_g: 23.2
+    sodium_mg: 1427
+    availableCarb_g: 36.4
   glycemic:
     gi: 52
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 48
   nutriScore:
     grade: C
     points: 4
@@ -206,17 +206,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 41.4
-    lim: 18
+    nrf: 22.4
+    nr: 40.2
+    lim: 17.9
     penalties:
       satFat: 3.9
       freeSugar: 5.2
-      sodium: 8.9
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 42
+        pct: 43
       - name: "extra firm tofu"
         pct: 26
       - name: "honey"
@@ -224,28 +224,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 89
-    copper: 83
+    manganese: 87
+    copper: 70
     selenium: 60
     vitK: 57
-    calcium: 56
-    vitE: 47
+    calcium: 51
+    vitE: 48
     pantothenicAcid: 41
-    iron: 36
-    vitC: 32
+    iron: 33
+    vitC: 30
     zinc: 29
-    vitB6: 28
     magnesium: 28
+    vitB6: 27
     phosphorus: 27
-    riboflavin: 18
-    thiamin: 17
+    riboflavin: 17
+    thiamin: 16
     choline: 16
     potassium: 13
     folate: 12
     vitA: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 71.6
+    minimallyProcessedPct: 71.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -253,16 +253,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.624
+    load: 21.931
     ratios:
-      oligos: 19.815
-      fructose: 7.485
+      oligos: 18.082
+      fructose: 7.566
       polyols: 0.132
       lactose: 0
     perServing:
-      fructan_g: 3.697
-      gos_g: 0.396
-      excessFructose_g: 1.123
+      fructan_g: 3.377
+      gos_g: 0.369
+      excessFructose_g: 1.135
       lactose_g: 0
       sorbitol_g: 0.026
       mannitol_g: 0
@@ -270,8 +270,18 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

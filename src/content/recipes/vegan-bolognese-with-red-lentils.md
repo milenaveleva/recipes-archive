@@ -81,7 +81,7 @@ ingredients:
     item: tomato paste
     grams: 32
     milliliters: 29.5736
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: medium
     cooking: fried
   - raw: 300 ml vegetable broth
@@ -99,7 +99,7 @@ ingredients:
     item: tomato passata
     grams: 720
     milliliters: 700
-    fdcId: 2685582
+    fdcId: 82020170
     matchConfidence: medium
     cooking: boiled
   - raw: 1 sprig fresh rosemary
@@ -135,7 +135,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -149,24 +149,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2316
-    protein_g: 23.6
-    fat_g: 13
+    energyKcal: 576
+    energyKj: 2408
+    protein_g: 23.5
+    fat_g: 12.8
     satFat_g: 1.8
-    carbs_g: 95.1
-    fiber_g: 16.8
-    sugar_g: 16.4
-    sodium_mg: 502
-    availableCarb_g: 78.3
+    carbs_g: 98.4
+    fiber_g: 16.1
+    sugar_g: 14.6
+    sodium_mg: 750
+    availableCarb_g: 82
   glycemic:
-    gi: 41
-    gl: 32
+    gi: 40
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: 0
@@ -181,45 +181,45 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.8
-    nr: 60.1
-    lim: 6.3
+    nrf: 51.8
+    nr: 59.6
+    lim: 7.9
     penalties:
       satFat: 1.6
-      freeSugar: 0.8
-      sodium: 3.9
+      freeSugar: 0.7
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 51
+        pct: 49
+      - name: "tomato passata"
+        pct: 15
       - name: "vegan plant-based mince"
-        pct: 13
-      - name: "olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 149
-    selenium: 117
-    copper: 106
-    niacin: 54
-    vitE: 44
-    magnesium: 42
-    iron: 38
-    pantothenicAcid: 37
-    vitB6: 37
+    manganese: 150
+    selenium: 116
+    copper: 112
+    niacin: 52
+    vitE: 48
+    potassium: 47
+    magnesium: 46
+    thiamin: 42
+    vitB6: 42
+    phosphorus: 37
     zinc: 36
-    phosphorus: 35
     vitA: 32
-    potassium: 32
     vitK: 31
-    thiamin: 31
-    riboflavin: 29
-    vitC: 28
+    iron: 31
+    pantothenicAcid: 30
+    vitC: 25
     folate: 25
+    riboflavin: 24
     calcium: 10
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 83.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,16 +227,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.313
+    load: 12.088
     ratios:
-      oligos: 10.714
-      fructose: 1.897
-      polyols: 1.301
+      oligos: 10.483
+      fructose: 1.909
+      polyols: 1.3
       lactose: 0
     perServing:
-      fructan_g: 1.798
-      gos_g: 0.589
-      excessFructose_g: 0.285
+      fructan_g: 1.717
+      gos_g: 0.642
+      excessFructose_g: 0.286
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.26
@@ -244,7 +244,19 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

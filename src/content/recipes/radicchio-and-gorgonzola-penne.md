@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: gorgonzola
     grams: 150
-    fdcId: 172175
+    fdcId: 83120354
     matchConfidence: medium
     cooking: boiled
   - raw: 100 ml plant-based cooking cream
@@ -81,7 +81,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -116,22 +116,22 @@ nutrition:
   perServing:
     energyKcal: 648
     energyKj: 2710
-    protein_g: 26.3
-    fat_g: 34.3
-    satFat_g: 11
-    carbs_g: 65.1
+    protein_g: 25.8
+    fat_g: 34.7
+    satFat_g: 11.1
+    carbs_g: 63.7
     fiber_g: 8.7
-    sugar_g: 3.4
-    sodium_mg: 1161
-    availableCarb_g: 56.4
+    sugar_g: 3.3
+    sodium_mg: 1177
+    availableCarb_g: 55
   glycemic:
-    gi: 47
+    gi: 48
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 93
   nutriScore:
     grade: C
     points: 6
@@ -139,20 +139,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 2
     band: poor
-    nrf: 16.8
-    nr: 33.1
-    lim: 16.3
+    nrf: 16.4
+    nr: 32.9
+    lim: 16.5
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 0
-      sodium: 7.8
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -164,27 +164,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 129
     manganese: 129
-    vitK: 113
-    copper: 87
-    phosphorus: 42
-    zinc: 41
+    selenium: 124
+    vitK: 114
+    copper: 85
+    zinc: 42
+    phosphorus: 40
     niacin: 32
     magnesium: 31
-    pantothenicAcid: 30
-    calcium: 28
-    vitE: 27
-    riboflavin: 26
+    vitE: 28
+    riboflavin: 27
+    calcium: 27
     thiamin: 23
+    pantothenicAcid: 22
     folate: 22
-    vitB6: 21
-    iron: 18
-    vitB12: 15
-    vitA: 12
-    potassium: 10
+    vitB6: 20
+    iron: 17
+    vitB12: 16
+    vitA: 15
   processing:
-    minimallyProcessedPct: 67.6
+    minimallyProcessedPct: 68.3
     ultraProcessedPct: 5.9
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,15 +191,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.545
+    load: 4.025
     ratios:
-      oligos: 4.136
-      fructose: 0.808
+      oligos: 3.616
+      fructose: 0.806
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 0.673
-      gos_g: 0.231
+      fructan_g: 0.619
+      gos_g: 0.181
       excessFructose_g: 0.121
       lactose_g: 0.011
       sorbitol_g: 0
@@ -209,7 +208,20 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

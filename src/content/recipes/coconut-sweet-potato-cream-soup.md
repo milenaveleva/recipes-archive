@@ -51,7 +51,7 @@ ingredients:
     item: vegetable oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: boiled
   - raw: 1 onion, finely chopped
@@ -98,36 +98,36 @@ ingredients:
     item: ground coriander, to taste
     note: about 2 tsp recommended
     grams: 4
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: high
     cooking: boiled
   - raw: salt, to taste
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1105
-    protein_g: 4.1
-    fat_g: 12.4
-    satFat_g: 8.2
-    carbs_g: 37.1
-    fiber_g: 6.1
-    sugar_g: 9.1
-    sodium_mg: 722
-    availableCarb_g: 30.9
+    energyKcal: 294
+    energyKj: 1229
+    protein_g: 3.7
+    fat_g: 12.5
+    satFat_g: 8.3
+    carbs_g: 45.6
+    fiber_g: 5.2
+    sugar_g: 10.5
+    sodium_mg: 706
+    availableCarb_g: 40.4
   glycemic:
-    gi: 42
-    gl: 13
+    gi: 43
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 3
@@ -140,55 +140,56 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
-    band: high
-    nrf: 46.8
-    nr: 74.2
-    lim: 27.5
+    score: 4
+    band: low
+    nrf: 26.2
+    nr: 51
+    lim: 24.8
     penalties:
-      satFat: 15.5
-      freeSugar: 0.1
-      sodium: 11.9
+      satFat: 14.2
+      freeSugar: 0.2
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 49
+        pct: 54
       - name: "reduced-fat coconut milk"
-        pct: 30
+        pct: 27
       - name: "vegetable oil"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 103
+    vitA: 43
     manganese: 40
     copper: 38
+    vitC: 28
     vitB6: 23
     pantothenicAcid: 20
-    iron: 15
-    magnesium: 15
-    potassium: 14
+    iron: 14
+    magnesium: 13
+    potassium: 13
     thiamin: 12
     riboflavin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 67.9
+    minimallyProcessedPct: 71.2
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.639
+    load: 7.644
     ratios:
-      oligos: 7.356
-      fructose: 0.177
-      polyols: 0.389
+      oligos: 7.359
+      fructose: 0.182
+      polyols: 0.388
       lactose: 0
     perServing:
-      fructan_g: 1.419
-      gos_g: 0.08
+      fructan_g: 1.421
+      gos_g: 0.078
       excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0.078
@@ -197,6 +198,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

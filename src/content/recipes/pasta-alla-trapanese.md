@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 500
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: raw
   - raw: 60 g almonds
@@ -80,7 +80,7 @@ ingredients:
     item: fine salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: ¾ tsp ground black pepper
@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2414
-    protein_g: 20.6
-    fat_g: 27.4
-    satFat_g: 4.8
-    carbs_g: 69.7
-    fiber_g: 11.1
-    sugar_g: 7.4
-    sodium_mg: 641
-    availableCarb_g: 58.5
+    energyKcal: 572
+    energyKj: 2394
+    protein_g: 20.3
+    fat_g: 26.7
+    satFat_g: 4.7
+    carbs_g: 69.9
+    fiber_g: 11.7
+    sugar_g: 7.3
+    sodium_mg: 635
+    availableCarb_g: 58.2
   glycemic:
     gi: 46
     gl: 27
@@ -124,7 +124,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -136,11 +136,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
-    nr: 43.7
-    lim: 9
+    nrf: 37
+    nr: 45.9
+    lim: 8.9
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 0
       sodium: 4.8
     coverage: 1
@@ -157,24 +157,23 @@ nutrition:
     manganese: 133
     selenium: 120
     copper: 69
-    vitE: 49
-    vitK: 38
+    vitE: 43
+    vitC: 38
     magnesium: 37
+    vitK: 35
     niacin: 35
     phosphorus: 34
     zinc: 32
     riboflavin: 28
     thiamin: 26
-    vitC: 23
+    iron: 22
     pantothenicAcid: 21
     folate: 20
-    iron: 20
     vitB6: 19
     calcium: 19
     potassium: 13
-    vitA: 11
   processing:
-    minimallyProcessedPct: 91.5
+    minimallyProcessedPct: 91.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,16 +181,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.489
+    load: 4.252
     ratios:
-      oligos: 3.059
-      fructose: 2.847
-      polyols: 0.001
+      oligos: 2.783
+      fructose: 2.853
+      polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 0.65
-      gos_g: 0.053
-      excessFructose_g: 0.427
+      fructan_g: 0.596
+      gos_g: 0.052
+      excessFructose_g: 0.428
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
@@ -200,6 +199,16 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

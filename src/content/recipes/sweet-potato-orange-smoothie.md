@@ -97,7 +97,7 @@ ingredients:
     note: optional
     grams: 62.9
     milliliters: 60
-    fdcId: 169098
+    fdcId: 84004739
     matchConfidence: medium
     cooking: raw
     prep: blended
@@ -111,88 +111,88 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1046
-    protein_g: 5.3
-    fat_g: 6.4
-    satFat_g: 0.6
-    carbs_g: 46
-    fiber_g: 7.1
-    sugar_g: 16.3
-    sodium_mg: 144
-    availableCarb_g: 38.9
+    energyKcal: 271
+    energyKj: 1134
+    protein_g: 5
+    fat_g: 6.5
+    satFat_g: 0.7
+    carbs_g: 52.2
+    fiber_g: 6.3
+    sugar_g: 16.9
+    sodium_mg: 135
+    availableCarb_g: 45.9
   glycemic:
     gi: 46
-    gl: 18
+    gl: 21
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: D
-    points: 7
+    points: 8
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 82
-    nr: 90.3
-    lim: 8.3
+    nrf: 61.4
+    nr: 68.9
+    lim: 7.5
     penalties:
       satFat: 1.2
-      freeSugar: 4.6
-      sodium: 2.5
+      freeSugar: 4.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 43
+        pct: 49
       - name: "ripe banana"
-        pct: 21
+        pct: 19
       - name: "almond butter"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 89
+    vitC: 48
     copper: 42
     manganese: 41
+    vitA: 35
     vitB6: 29
-    vitC: 26
     pantothenicAcid: 24
-    magnesium: 21
-    vitE: 19
-    potassium: 17
+    vitE: 20
+    magnesium: 19
     riboflavin: 16
+    potassium: 16
     thiamin: 12
-    iron: 11
     phosphorus: 11
     niacin: 10
     folate: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 94
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 5.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.501
+    load: 2.675
     ratios:
-      oligos: 2.18
+      oligos: 2.355
       fructose: 0.64
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.442
+      fructan_g: 0.477
       gos_g: 0.032
       excessFructose_g: 0.096
       lactose_g: 0
@@ -202,6 +202,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

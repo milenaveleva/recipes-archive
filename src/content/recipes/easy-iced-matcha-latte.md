@@ -61,21 +61,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 504
+    energyKcal: 113
+    energyKj: 474
     protein_g: 2.7
-    fat_g: 5.3
-    satFat_g: 0.6
-    carbs_g: 16.9
+    fat_g: 2.1
+    satFat_g: 0.3
+    carbs_g: 22.3
     fiber_g: 1.6
-    sugar_g: 10.2
-    sodium_mg: 81
-    availableCarb_g: 15.3
+    sugar_g: 11.9
+    sodium_mg: 70
+    availableCarb_g: 20.7
   glycemic:
-    gi: 66
-    gl: 10
+    gi: 67
+    gl: 14
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
@@ -92,48 +92,48 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
-    nr: 47.4
-    lim: 15.3
+    nrf: 32
+    nr: 46.3
+    lim: 14.3
     penalties:
-      satFat: 2.6
-      freeSugar: 9.8
-      sodium: 2.9
+      satFat: 1.2
+      freeSugar: 10.4
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 74
+        pct: 73
       - name: "honey"
-        pct: 18
+        pct: 19
       - name: "matcha powder"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 97
-    vitE: 14
+    vitE: 12
     folate: 12
     vitA: 11
     copper: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 25.8
-    ultraProcessedPct: 74.2
+    minimallyProcessedPct: 27.4
+    ultraProcessedPct: 72.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.77
+    load: 2.728
     ratios:
-      oligos: 0.626
+      oligos: 0.542
       fructose: 2.457
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.096
-      gos_g: 0.07
+      fructan_g: 0.086
+      gos_g: 0.066
       excessFructose_g: 0.368
       lactose_g: 0
       sorbitol_g: 0
@@ -142,7 +142,15 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -55,7 +55,7 @@ ingredients:
     item: mixed seeds
     note: chia, flax, sesame
     grams: 35
-    fdcId: 2710819
+    fdcId: 84008209
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp ground cinnamon
@@ -82,7 +82,7 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 5 tbsp extra virgin olive oil
@@ -124,16 +124,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 694
-    energyKj: 2902
-    protein_g: 19.8
-    fat_g: 49.5
-    satFat_g: 11.1
+    energyKcal: 692
+    energyKj: 2894
+    protein_g: 19.9
+    fat_g: 49.6
+    satFat_g: 11
     carbs_g: 51.4
-    fiber_g: 12.7
-    sugar_g: 18.9
-    sodium_mg: 201
-    availableCarb_g: 38.7
+    fiber_g: 12.9
+    sugar_g: 18.8
+    sodium_mg: 197
+    availableCarb_g: 38.5
   glycemic:
     gi: 52
     gl: 20
@@ -141,52 +141,53 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 41.4
+    nrf: 27.9
+    nr: 41.7
     lim: 13.7
     penalties:
       satFat: 8
       freeSugar: 4.5
-      sodium: 1.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "raw almonds"
         pct: 29
       - name: "pumpkin seeds"
-        pct: 17
+        pct: 18
       - name: "rolled oats"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 154
-    copper: 106
+    manganese: 145
+    copper: 107
     vitE: 75
     magnesium: 69
     phosphorus: 41
     zinc: 38
     riboflavin: 36
-    iron: 29
-    selenium: 24
-    thiamin: 20
+    iron: 30
+    selenium: 25
+    thiamin: 19
     niacin: 19
     pantothenicAcid: 15
     potassium: 14
     calcium: 12
+    folate: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -196,15 +197,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.76
+    load: 8.621
     ratios:
-      oligos: 3.518
+      oligos: 3.242
       fructose: 6.663
       polyols: 0.338
       lactose: 0
     perServing:
-      fructan_g: 0.615
-      gos_g: 0.412
+      fructan_g: 0.579
+      gos_g: 0.393
       excessFructose_g: 0.999
       lactose_g: 0
       sorbitol_g: 0.068
@@ -213,6 +214,17 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

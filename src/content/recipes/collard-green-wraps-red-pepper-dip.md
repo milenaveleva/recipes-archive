@@ -94,7 +94,7 @@ ingredients:
     note: soaked for 1–2 hours
     grams: 67
     milliliters: 118.294
-    fdcId: 170178
+    fdcId: 84006099
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -120,16 +120,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 875
-    energyKj: 3660
-    protein_g: 17.4
-    fat_g: 76.6
-    satFat_g: 11.7
-    carbs_g: 48.1
-    fiber_g: 25.2
-    sugar_g: 14.9
-    sodium_mg: 105
-    availableCarb_g: 21.7
+    energyKcal: 886
+    energyKj: 3706
+    protein_g: 16.3
+    fat_g: 76.2
+    satFat_g: 12
+    carbs_g: 45.9
+    fiber_g: 23.2
+    sugar_g: 14.8
+    sodium_mg: 99
+    availableCarb_g: 21.5
   glycemic:
     gi: 17
     gl: 4
@@ -140,7 +140,7 @@ nutrition:
     measuredGiPct: 16
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -151,44 +151,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.3
-    nr: 91.6
-    lim: 7.2
+    nrf: 80.1
+    nr: 87.4
+    lim: 7.3
     penalties:
-      satFat: 6.7
+      satFat: 6.8
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "macadamia nuts"
-        pct: 55
+        pct: 57
       - name: "extra virgin olive oil"
-        pct: 14
-      - name: "avocado"
         pct: 13
+      - name: "avocado"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 998
-    vitC: 269
-    manganese: 214
+    vitC: 267
+    manganese: 213
     vitA: 142
-    copper: 104
-    thiamin: 93
     folate: 90
-    vitE: 80
     vitB6: 78
-    riboflavin: 60
-    pantothenicAcid: 54
-    calcium: 53
-    magnesium: 52
-    iron: 43
-    niacin: 42
+    copper: 77
+    vitE: 76
+    riboflavin: 56
+    calcium: 51
+    pantothenicAcid: 48
+    magnesium: 48
+    thiamin: 43
     potassium: 38
+    niacin: 36
+    iron: 35
     phosphorus: 25
-    zinc: 23
+    selenium: 24
+    zinc: 22
     choline: 17
-    selenium: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -198,16 +198,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.171
+    load: 3.198
     ratios:
-      oligos: 2.478
-      fructose: 0.367
+      oligos: 2.465
+      fructose: 0.445
       polyols: 1.019
       lactose: 0
     perServing:
-      fructan_g: 0.531
+      fructan_g: 0.528
       gos_g: 0.131
-      excessFructose_g: 0.055
+      excessFructose_g: 0.067
       lactose_g: 0
       sorbitol_g: 0.258
       mannitol_g: 0.15
@@ -215,6 +215,17 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -77,7 +77,7 @@ ingredients:
     item: red wine vinegar
     grams: 44.7
     milliliters: 44.3604
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp salt
@@ -86,7 +86,7 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: freshly cracked black pepper, to taste
@@ -128,16 +128,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 506
+    energyKcal: 118
+    energyKj: 492
     protein_g: 3.4
     fat_g: 5.2
     satFat_g: 0.8
-    carbs_g: 17.8
+    carbs_g: 17.6
     fiber_g: 4.2
     sugar_g: 10.4
-    sodium_mg: 417
-    availableCarb_g: 13.4
+    sodium_mg: 409
+    availableCarb_g: 13
   glycemic:
     gi: 22
     gl: 3
@@ -153,32 +153,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 9
     band: excellent
-    nrf: 123
-    nr: 141.4
-    lim: 18.4
+    nrf: 126.3
+    nr: 144.9
+    lim: 18.6
     penalties:
       satFat: 3.2
       freeSugar: 0.2
-      sodium: 15
+      sodium: 15.1
     coverage: 1
     energySources:
       - name: "ripe tomatoes"
-        pct: 36
+        pct: 37
       - name: "extra virgin olive oil, to drizzle"
-        pct: 33
+        pct: 34
       - name: "cucumber"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 77
+    vitC: 76
     vitK: 43
     copper: 25
     vitB6: 21
@@ -200,16 +200,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.518
+    load: 7.252
     ratios:
-      oligos: 5.547
-      fructose: 2.718
+      oligos: 5.271
+      fructose: 2.737
       polyols: 1.22
       lactose: 0.005
     perServing:
-      fructan_g: 1.062
-      gos_g: 0.048
-      excessFructose_g: 0.408
+      fructan_g: 1.008
+      gos_g: 0.047
+      excessFructose_g: 0.411
       lactose_g: 0.005
       sorbitol_g: 0.007
       mannitol_g: 0.237
@@ -217,6 +217,19 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -101,7 +101,7 @@ ingredients:
     item: sea salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 320 g quinoa, dry
@@ -111,7 +111,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 320
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
   - raw: 40 g roasted cashews, chopped
@@ -136,18 +136,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2493
-    protein_g: 22
+    energyKcal: 586
+    energyKj: 2454
+    protein_g: 21.8
     fat_g: 23.8
     satFat_g: 4
-    carbs_g: 79.7
-    fiber_g: 13.4
+    carbs_g: 80.3
+    fiber_g: 13.3
     sugar_g: 16.5
-    sodium_mg: 740
-    availableCarb_g: 66.3
+    sodium_mg: 732
+    availableCarb_g: 66.7
   glycemic:
-    gi: 49
+    gi: 50
     gl: 33
     giBand: low
     glBand: medium
@@ -161,18 +161,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 54.1
-    lim: 10.4
+    nrf: 45
+    nr: 55.5
+    lim: 10.5
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 1.7
       sodium: 5.4
     coverage: 1
@@ -180,7 +180,7 @@ nutrition:
       - name: "quinoa"
         pct: 49
       - name: "smooth peanut butter"
-        pct: 21
+        pct: 22
       - name: "savoy cabbage"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,25 +189,25 @@ nutrition:
     vitK: 124
     manganese: 110
     copper: 99
-    magnesium: 67
+    magnesium: 66
     folate: 61
     vitB6: 53
     vitC: 51
     phosphorus: 44
+    vitE: 41
     zinc: 38
     thiamin: 36
-    vitE: 34
-    iron: 31
     niacin: 29
+    iron: 28
     riboflavin: 27
-    potassium: 24
+    potassium: 26
     pantothenicAcid: 23
     selenium: 21
     choline: 17
     vitA: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0.8
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,15 +215,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.228
+    load: 4.173
     ratios:
-      oligos: 2.89
+      oligos: 2.835
       fructose: 1.721
-      polyols: 0.956
+      polyols: 0.955
       lactose: 0
     perServing:
-      fructan_g: 0.326
-      gos_g: 0.534
+      fructan_g: 0.318
+      gos_g: 0.531
       excessFructose_g: 0.258
       lactose_g: 0
       sorbitol_g: 0.307
@@ -232,6 +232,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

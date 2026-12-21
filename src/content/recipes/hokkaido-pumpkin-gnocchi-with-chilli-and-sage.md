@@ -111,24 +111,24 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 981
-    energyKj: 4104
+    energyKcal: 979
+    energyKj: 4097
     protein_g: 41.2
-    fat_g: 21.6
+    fat_g: 21.7
     satFat_g: 6.2
-    carbs_g: 159.4
-    fiber_g: 28.6
-    sugar_g: 9.2
-    sodium_mg: 895
-    availableCarb_g: 130.8
+    carbs_g: 158.9
+    fiber_g: 28.8
+    sugar_g: 9.5
+    sodium_mg: 883
+    availableCarb_g: 130.1
   glycemic:
     gi: 64
-    gl: 84
+    gl: 83
     giBand: medium
     glBand: high
     glBasis: meal
@@ -146,15 +146,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 7
-    band: high
-    nrf: 51.8
-    nr: 58.9
+    score: 6
+    band: moderate
+    nrf: 40.1
+    nr: 47.2
     lim: 7.1
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 4
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -167,7 +167,6 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 309
-    vitA: 145
     copper: 111
     selenium: 93
     phosphorus: 73
@@ -178,11 +177,12 @@ nutrition:
     vitB6: 52
     iron: 50
     riboflavin: 37
-    calcium: 35
     pantothenicAcid: 34
+    calcium: 34
     potassium: 34
+    vitA: 32
     vitE: 30
-    vitC: 29
+    vitC: 27
     folate: 27
     choline: 16
     vitK: 13
@@ -196,16 +196,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.164
+    load: 24.163
     ratios:
-      oligos: 18.974
-      fructose: 0.107
-      polyols: 12.246
+      oligos: 17.96
+      fructose: 0.136
+      polyols: 12.244
       lactose: 0.028
     perServing:
-      fructan_g: 3.946
-      gos_g: 0.737
-      excessFructose_g: 0.016
+      fructan_g: 3.748
+      gos_g: 0.732
+      excessFructose_g: 0.02
       lactose_g: 0.028
       sorbitol_g: 0.003
       mannitol_g: 2.446
@@ -213,8 +213,20 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

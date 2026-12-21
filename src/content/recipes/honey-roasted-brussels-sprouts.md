@@ -83,32 +83,32 @@ ingredients:
     note: divided
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 623
-    protein_g: 7.8
-    fat_g: 0.8
-    satFat_g: 0.1
-    carbs_g: 34.2
-    fiber_g: 8.7
-    sugar_g: 18.2
-    sodium_mg: 348
-    availableCarb_g: 25.5
+    energyKcal: 164
+    energyKj: 686
+    protein_g: 9.9
+    fat_g: 1.2
+    satFat_g: 0.2
+    carbs_g: 35.1
+    fiber_g: 10.7
+    sugar_g: 21.1
+    sodium_mg: 301
+    availableCarb_g: 24.2
   glycemic:
-    gi: 39
+    gi: 40
     gl: 10
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 54
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -120,38 +120,38 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 157.7
-    nr: 186.1
-    lim: 28.5
+    nrf: 157.9
+    nr: 182.6
+    lim: 24.7
     penalties:
       satFat: 0.5
-      freeSugar: 17.8
-      sodium: 10.2
+      freeSugar: 16.2
+      sodium: 8
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
-        pct: 65
+        pct: 68
       - name: "raw honey"
-        pct: 32
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 332
-    vitC: 184
+    vitC: 256
     manganese: 35
     folate: 30
     vitB6: 29
     thiamin: 24
-    potassium: 19
+    potassium: 23
     copper: 19
-    iron: 18
     riboflavin: 16
-    vitE: 14
+    vitE: 15
     pantothenicAcid: 13
     magnesium: 13
     phosphorus: 13
     vitA: 10
     niacin: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -161,23 +161,38 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.107
+    load: 8.941
     ratios:
-      oligos: 3.108
-      fructose: 7.409
-      polyols: 2.144
+      oligos: 2.931
+      fructose: 5.613
+      polyols: 1.863
       lactose: 0
     perServing:
-      fructan_g: 0.603
-      gos_g: 0.019
-      excessFructose_g: 1.111
+      fructan_g: 0.584
+      gos_g: 0.003
+      excessFructose_g: 0.842
       lactose_g: 0
-      sorbitol_g: 0.429
+      sorbitol_g: 0.373
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

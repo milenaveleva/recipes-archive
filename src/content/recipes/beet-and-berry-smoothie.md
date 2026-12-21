@@ -48,7 +48,7 @@ ingredients:
     item: red beets
     note: roasted, peeled and chopped
     grams: 300
-    fdcId: 86000043
+    fdcId: 89000305
     matchConfidence: high
     cooking: baked
     prep: blended
@@ -76,7 +76,7 @@ ingredients:
     item: chia seeds
     grams: 24
     milliliters: 29.5736
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
   - raw: 4 sprigs mint, to garnish, fresh, optional
@@ -90,24 +90,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 742
-    protein_g: 4.2
+    energyKcal: 170
+    energyKj: 711
+    protein_g: 4.1
     fat_g: 3.9
     satFat_g: 0.4
-    carbs_g: 35.4
-    fiber_g: 8.7
-    sugar_g: 20
-    sodium_mg: 131
-    availableCarb_g: 26.7
+    carbs_g: 34.1
+    fiber_g: 8.9
+    sugar_g: 18.5
+    sodium_mg: 111
+    availableCarb_g: 25.1
   glycemic:
     gi: 49
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 63
   nutriScore:
     grade: C
     points: 5
@@ -115,46 +115,43 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 70.1
-    nr: 79.8
-    lim: 9.7
+    nrf: 70.9
+    nr: 80.1
+    lim: 9.2
     penalties:
       satFat: 1.2
-      freeSugar: 5.3
-      sodium: 3.2
+      freeSugar: 5.1
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 34
+        pct: 36
       - name: "red beets"
-        pct: 22
+        pct: 20
       - name: "chia seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 53
-    vitC: 45
-    copper: 31
-    folate: 22
+    manganese: 57
+    vitC: 42
+    copper: 36
+    folate: 23
     vitB6: 20
     magnesium: 17
     potassium: 14
-    iron: 11
     zinc: 11
-    riboflavin: 10
-    niacin: 10
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 88.8
-    ultraProcessedPct: 11.2
+    minimallyProcessedPct: 88.3
+    ultraProcessedPct: 11.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -163,13 +160,13 @@ nutrition:
     lowFodmap: false
     load: 6.483
     ratios:
-      oligos: 4.062
+      oligos: 4.061
       fructose: 4.296
       polyols: 0.156
       lactose: 0
     perServing:
       fructan_g: 0.728
-      gos_g: 0.134
+      gos_g: 0.133
       excessFructose_g: 0.644
       lactose_g: 0
       sorbitol_g: 0
@@ -178,7 +175,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

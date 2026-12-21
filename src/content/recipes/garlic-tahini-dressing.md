@@ -59,15 +59,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 257
-    energyKj: 1077
+    energyKj: 1074
     protein_g: 5.7
     fat_g: 21.2
     satFat_g: 3
-    carbs_g: 14.9
-    fiber_g: 3.4
+    carbs_g: 14.7
+    fiber_g: 3.5
     sugar_g: 5.5
     sodium_mg: 23
-    availableCarb_g: 11.5
+    availableCarb_g: 11.2
   glycemic:
     gi: 37
     gl: 4
@@ -75,7 +75,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 49
   nutriScore:
     grade: D
     points: 11
@@ -83,24 +83,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 2
     band: poor
-    nrf: 17.8
-    nr: 23.9
+    nrf: 16.6
+    nr: 22.7
     lim: 6.1
     penalties:
-      satFat: 5.7
+      satFat: 5.8
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "raw tahini"
-        pct: 66
+        pct: 67
       - name: "extra virgin olive oil"
         pct: 23
       - name: "dates"
@@ -115,7 +115,7 @@ nutrition:
     zinc: 13
     riboflavin: 12
     niacin: 12
-    calcium: 11
+    calcium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -125,23 +125,33 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.038
+    load: 4.671
     ratios:
-      oligos: 4.975
-      fructose: 0.06
-      polyols: 0.065
+      oligos: 4.562
+      fructose: 0.069
+      polyols: 0.15
       lactose: 0
     perServing:
-      fructan_g: 0.855
-      gos_g: 0.316
-      excessFructose_g: 0.009
+      fructan_g: 0.774
+      gos_g: 0.314
+      excessFructose_g: 0.01
       lactose_g: 0
-      sorbitol_g: 0.013
+      sorbitol_g: 0.03
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

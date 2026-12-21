@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 500
-    fdcId: 2710823
+    fdcId: 84000155
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -64,7 +64,7 @@ ingredients:
     item: vegetable oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp Greek yogurt
@@ -96,7 +96,7 @@ ingredients:
   - raw: grated zest of ½ lemon
     item: grated zest of ½ lemon
     grams: 3
-    fdcId: 167749
+    fdcId: 169103
     matchConfidence: medium
     cooking: raw
   - raw: 15 g fresh parsley
@@ -121,29 +121,29 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1839
-    protein_g: 22.6
-    fat_g: 25.3
+    energyKcal: 434
+    energyKj: 1818
+    protein_g: 25.2
+    fat_g: 25
     satFat_g: 7
-    carbs_g: 33.6
-    fiber_g: 7.6
-    sugar_g: 7.7
-    sodium_mg: 1102
-    availableCarb_g: 26
+    carbs_g: 29.8
+    fiber_g: 8.5
+    sugar_g: 6.6
+    sodium_mg: 1090
+    availableCarb_g: 21.3
   glycemic:
     gi: 44
-    gl: 11
+    gl: 9
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 68
   nutriScore:
     grade: B
     points: 1
@@ -151,24 +151,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 60.3
-    lim: 19.6
+    nrf: 44.4
+    nr: 64.1
+    lim: 19.7
     penalties:
       satFat: 8
-      freeSugar: 0.8
+      freeSugar: 0.7
       sodium: 10.9
     coverage: 1
     energySources:
       - name: "vegetable oil"
-        pct: 27
+        pct: 28
       - name: "whole-wheat panko breadcrumbs"
         pct: 22
       - name: "eggs"
@@ -177,53 +177,64 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 213
-    selenium: 67
-    manganese: 57
-    riboflavin: 56
-    copper: 55
-    vitC: 40
+    manganese: 62
+    selenium: 56
+    vitC: 53
+    riboflavin: 52
+    thiamin: 44
     folate: 40
-    vitE: 37
-    phosphorus: 37
-    pantothenicAcid: 33
+    copper: 38
+    phosphorus: 35
     choline: 32
-    zinc: 32
-    vitB6: 30
-    thiamin: 29
-    niacin: 28
-    calcium: 28
-    vitA: 26
+    vitB6: 29
+    pantothenicAcid: 28
+    iron: 28
+    vitE: 27
+    niacin: 27
+    calcium: 26
     vitB12: 24
-    potassium: 21
-    iron: 20
-    magnesium: 20
+    potassium: 23
+    zinc: 23
+    magnesium: 21
+    vitA: 20
   processing:
-    minimallyProcessedPct: 63.1
-    ultraProcessedPct: 22.7
+    minimallyProcessedPct: 62.7
+    ultraProcessedPct: 23
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.06
+    load: 33.674
     ratios:
-      oligos: 30.521
-      fructose: 5.109
+      oligos: 30.113
+      fructose: 5.155
       polyols: 1.54
-      lactose: 0.427
+      lactose: 0.428
     perServing:
-      fructan_g: 6.057
+      fructan_g: 5.976
       gos_g: 0.111
-      excessFructose_g: 0.766
-      lactose_g: 0.427
+      excessFructose_g: 0.773
+      lactose_g: 0.428
       sorbitol_g: 0
       mannitol_g: 0.308
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

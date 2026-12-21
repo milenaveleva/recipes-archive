@@ -47,7 +47,7 @@ ingredients:
     quantity: 1
     item: juice of orange
     grams: 90
-    fdcId: 169098
+    fdcId: 84004739
     matchConfidence: high
     cooking: boiled
   - raw: 30 ml nutritional yeast flakes
@@ -139,7 +139,7 @@ ingredients:
     item: salt
     grams: 1
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 100 ml water
@@ -163,24 +163,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2595
-    protein_g: 28.7
-    fat_g: 15.2
+    energyKcal: 607
+    energyKj: 2540
+    protein_g: 27.8
+    fat_g: 15.4
     satFat_g: 2
-    carbs_g: 97.6
+    carbs_g: 95.7
     fiber_g: 13.9
-    sugar_g: 11.5
-    sodium_mg: 665
-    availableCarb_g: 83.7
+    sugar_g: 11.2
+    sodium_mg: 657
+    availableCarb_g: 81.3
   glycemic:
     gi: 52
-    gl: 43
+    gl: 42
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 26
   nutriScore:
     grade: A
     points: 0
@@ -195,19 +195,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 50.3
-    lim: 7.6
+    nrf: 41.3
+    nr: 48.8
+    lim: 7.4
     penalties:
       satFat: 1.6
-      freeSugar: 1.3
+      freeSugar: 1.1
       sodium: 4.7
     coverage: 1
     energySources:
       - name: "cornmeal"
-        pct: 36
+        pct: 37
       - name: "white beans"
-        pct: 22
+        pct: 20
       - name: "plain tofu"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -216,41 +216,41 @@ nutrition:
     manganese: 105
     copper: 93
     thiamin: 70
-    iron: 48
     vitK: 46
     folate: 46
     selenium: 46
-    magnesium: 40
+    iron: 39
+    magnesium: 38
     vitB6: 37
-    vitC: 34
-    calcium: 33
+    vitC: 36
     zinc: 33
     pantothenicAcid: 32
     phosphorus: 32
-    potassium: 26
+    calcium: 31
+    potassium: 23
     riboflavin: 21
     niacin: 16
     choline: 15
     vitE: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 84.7
+    ultraProcessedPct: 2.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.986
+    load: 30.688
     ratios:
-      oligos: 28.39
+      oligos: 28.092
       fructose: 3.172
       polyols: 2.02
       lactose: 0
     perServing:
-      fructan_g: 5.353
-      gos_g: 0.695
+      fructan_g: 5.295
+      gos_g: 0.691
       excessFructose_g: 0.476
       lactose_g: 0
       sorbitol_g: 0.004
@@ -259,7 +259,21 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

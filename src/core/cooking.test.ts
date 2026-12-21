@@ -28,7 +28,7 @@ const food = (id: number) => {
 
 const BROCCOLI = 170379; // Broccoli, raw
 const PASTA_DRY = 168927; // Pasta, dry, unenriched
-const PASTA_COOKED = 168928; // Pasta, cooked, unenriched, without added salt
+const BEANS_COOKED = 86001814; // Beans, black, boiled, canned
 const LENTILS_RAW = 172420; // Lentils, raw
 
 describe('applyCooking', () => {
@@ -38,7 +38,8 @@ describe('applyCooking', () => {
       const c = applyCooking(100, b.n, b, m);
       expect(c.cookedGrams).toBe(100);
       expect(c.yieldFactor).toBe(1);
-      expect(c.cookedPer100).toEqual(b.n);
+      for (const [k, v] of Object.entries(b.n)) expect(c.cookedPer100[k as keyof typeof b.n], k).toBeCloseTo(v as number, 10);
+      expect(Object.keys(c.cookedPer100).sort()).toEqual(Object.keys(b.n).sort());
       expect(c.nutrientsTotal.vitC_mg).toBeCloseTo(b.n.vitC_mg!, 10);
     }
   });
@@ -73,7 +74,7 @@ describe('applyCooking', () => {
   });
 
   it('is the identity for an already-cooked record, whatever the method', () => {
-    const p = food(PASTA_COOKED);
+    const p = food(BEANS_COOKED);
     expect(isPreparedFood(p.description)).toBe(true);
     const c = applyCooking(100, p.n, p, 'boiled');
     expect(c.group).toBe('none');
@@ -232,18 +233,25 @@ describe('dataSourcesFor', () => {
   it('credits the cooking factor tables only when a factor was actually applied', () => {
     expect(credit([{ fdcId: LENTILS_RAW, grams: 200, cooking: 'boiled' }])).toContain(COOKING_FACTORS_CREDIT);
     expect(credit([{ fdcId: TOFU, grams: 200, cooking: 'fried' }])).not.toContain(COOKING_FACTORS_CREDIT);
-    expect(credit([{ fdcId: PASTA_COOKED, grams: 200, cooking: 'boiled' }])).not.toContain(COOKING_FACTORS_CREDIT);
+    expect(credit([{ fdcId: BEANS_COOKED, grams: 200, cooking: 'boiled' }])).not.toContain(COOKING_FACTORS_CREDIT);
     expect(credit([{ fdcId: LENTILS_RAW, grams: 200, cooking: 'boiled', excludeFromNutrition: true }])).not.toContain(COOKING_FACTORS_CREDIT);
     expect(credit([{ fdcId: LENTILS_RAW, grams: null, cooking: 'boiled' }])).not.toContain(COOKING_FACTORS_CREDIT);
     expect(credit([{ fdcId: LENTILS_RAW, grams: 200, cooking: 'raw' }])).not.toContain(COOKING_FACTORS_CREDIT);
   });
 
-  it('credits a national table from the matched food source, in a stable order', () => {
-    const bySource = (tag: string) => foods.find((f) => f.source === tag)!;
+  it('credits the national table a matched food comes from, in a stable order', () => {
+    // Foods with no lending table beside their own, so each credits exactly its source.
+    const bySource = (tag: string) => foods.find((f) => f.source === tag && !f.src)!;
     const jp = bySource('JP-MEXT');
     const fr = bySource('FR-CIQUAL');
-    const out = credit([{ fdcId: fr.fdcId, grams: 50 }, { fdcId: jp.fdcId, grams: 50 }]);
-    expect(out.slice(0, 3)).toEqual(['USDA FoodData Central', NATIONAL_TABLE_CREDITS['JP-MEXT'], NATIONAL_TABLE_CREDITS['FR-CIQUAL']]);
+    const out = credit([{ fdcId: jp.fdcId, grams: 50 }, { fdcId: fr.fdcId, grams: 50 }]);
+    expect(out.slice(0, 3)).toEqual(['USDA FoodData Central', NATIONAL_TABLE_CREDITS['FR-CIQUAL'], NATIONAL_TABLE_CREDITS['JP-MEXT']]);
+  });
+
+  it('credits every table that lent a matched food a value', () => {
+    const lent = foods.find((f) => !f.source && f.src && f.src.length > 2)!;
+    const out = credit([{ fdcId: lent.fdcId, grams: 100 }]);
+    for (const tag of lent.src!.filter((t) => t !== 'US-FDC')) expect(out).toContain(NATIONAL_TABLE_CREDITS[tag]);
   });
 });
 

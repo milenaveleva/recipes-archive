@@ -55,7 +55,7 @@ nutrition:
     fiber_g: 5.5
     sugar_g: 19.2
     sodium_mg: 3
-    availableCarb_g: 29.3
+    availableCarb_g: 28.7
   glycemic:
     gi: 47
     gl: 14
@@ -77,8 +77,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 40.9
+    nrf: 40.1
+    nr: 41
     lim: 0.9
     penalties:
       satFat: 0.8
@@ -124,6 +124,8 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

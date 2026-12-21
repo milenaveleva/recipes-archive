@@ -39,7 +39,7 @@ ingredients:
     item: rapeseed oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 172336
+    fdcId: 84006159
     matchConfidence: medium
     cooking: baked
   - raw: 130 g feta cheese
@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: feta cheese
     grams: 130
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: high
     cooking: raw
   - raw: 160 g dry whole-wheat pasta
@@ -74,7 +74,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -88,51 +88,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2760
-    protein_g: 23.9
-    fat_g: 30.2
-    satFat_g: 10
-    carbs_g: 80.3
-    fiber_g: 11.5
-    sugar_g: 10.9
-    sodium_mg: 926
-    availableCarb_g: 68.8
+    energyKcal: 661
+    energyKj: 2764
+    protein_g: 25.5
+    fat_g: 30.8
+    satFat_g: 10.9
+    carbs_g: 76.7
+    fiber_g: 12
+    sugar_g: 11.1
+    sodium_mg: 1380
+    availableCarb_g: 64.7
   glycemic:
-    gi: 53
-    gl: 36
+    gi: 54
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
-    nrf: 23.6
-    nr: 37.3
-    lim: 13.7
+    score: 2
+    band: poor
+    nrf: 18.7
+    nr: 36
+    lim: 17.3
     penalties:
-      satFat: 7.6
+      satFat: 8.2
       freeSugar: 0
-      sodium: 6.1
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 43
       - name: "feta cheese"
-        pct: 26
+        pct: 27
       - name: "rapeseed oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -149,17 +149,17 @@ nutrition:
     zinc: 45
     phosphorus: 43
     niacin: 36
-    magnesium: 33
     thiamin: 32
     pantothenicAcid: 32
-    calcium: 31
+    magnesium: 31
+    calcium: 24
     iron: 24
-    vitC: 21
     vitE: 20
+    vitC: 18
     potassium: 14
     vitA: 13
   processing:
-    minimallyProcessedPct: 73.9
+    minimallyProcessedPct: 73.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -167,16 +167,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.425
+    load: 23.695
     ratios:
-      oligos: 25.126
-      fructose: 2.27
+      oligos: 22.366
+      fructose: 2.331
       polyols: 0.307
       lactose: 0.02
     perServing:
-      fructan_g: 4.881
-      gos_g: 0.2
-      excessFructose_g: 0.34
+      fructan_g: 4.342
+      gos_g: 0.187
+      excessFructose_g: 0.35
       lactose_g: 0.02
       sorbitol_g: 0
       mannitol_g: 0.061
@@ -184,6 +184,17 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -107,7 +107,7 @@ ingredients:
     item: wine vinegar
     note: a little
     grams: 5
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: raw
   - raw: 6½ tbsp extra virgin olive oil
@@ -122,14 +122,14 @@ ingredients:
     item: vegetable oil
     note: for deep frying
     grams: 40
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: medium
     cooking: fried
   - raw: salt, to taste
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -141,16 +141,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2654
+    energyKcal: 632
+    energyKj: 2645
     protein_g: 23.3
-    fat_g: 41.3
+    fat_g: 41.1
     satFat_g: 6.9
-    carbs_g: 45.6
-    fiber_g: 5.2
-    sugar_g: 10.3
-    sodium_mg: 1453
-    availableCarb_g: 40.4
+    carbs_g: 45.5
+    fiber_g: 5.3
+    sugar_g: 10.1
+    sodium_mg: 1448
+    availableCarb_g: 40.2
   glycemic:
     gi: 45
     gl: 18
@@ -173,12 +173,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 47.7
-    lim: 15.5
+    nrf: 32.1
+    nr: 47.8
+    lim: 15.7
     penalties:
-      satFat: 5.4
-      freeSugar: 0.1
+      satFat: 5.5
+      freeSugar: 0.2
       sodium: 10
     coverage: 1
     energySources:
@@ -193,7 +193,7 @@ nutrition:
   micronutrients:
     vitB12: 98
     vitA: 73
-    vitC: 48
+    vitC: 47
     vitE: 45
     vitK: 37
     vitB6: 37
@@ -206,7 +206,7 @@ nutrition:
     manganese: 26
     potassium: 25
     thiamin: 24
-    magnesium: 24
+    magnesium: 23
     folate: 16
     choline: 16
     zinc: 14
@@ -221,23 +221,38 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.758
+    load: 14.67
     ratios:
-      oligos: 7.553
-      fructose: 2.608
+      oligos: 7.342
+      fructose: 2.626
       polyols: 8.047
-      lactose: 0.652
+      lactose: 0.653
     perServing:
-      fructan_g: 1.43
-      gos_g: 0.081
-      excessFructose_g: 0.391
-      lactose_g: 0.652
+      fructan_g: 1.389
+      gos_g: 0.08
+      excessFructose_g: 0.394
+      lactose_g: 0.653
       sorbitol_g: 0
       mannitol_g: 1.609
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

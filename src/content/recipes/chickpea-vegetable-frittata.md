@@ -144,16 +144,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 658
-    energyKj: 2753
-    protein_g: 35.7
-    fat_g: 16.8
+    energyKcal: 660
+    energyKj: 2761
+    protein_g: 35.1
+    fat_g: 16.6
     satFat_g: 2.1
-    carbs_g: 95.5
+    carbs_g: 95.3
     fiber_g: 19
-    sugar_g: 25.2
-    sodium_mg: 112
-    availableCarb_g: 75.3
+    sugar_g: 23.4
+    sodium_mg: 111
+    availableCarb_g: 75.1
   glycemic:
     gi: 39
     gl: 29
@@ -176,8 +176,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 90.6
-    nr: 92.9
+    nrf: 89.2
+    nr: 91.5
     lim: 2.3
     penalties:
       satFat: 1.6
@@ -186,7 +186,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 71
+        pct: 70
       - name: "extra virgin olive oil"
         pct: 9
       - name: "red bell peppers"
@@ -195,24 +195,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 317
-    vitC: 220
+    vitC: 216
     copper: 187
     folate: 160
     manganese: 115
     vitB6: 81
     thiamin: 72
     riboflavin: 66
-    magnesium: 66
-    iron: 62
+    magnesium: 65
+    iron: 60
     pantothenicAcid: 59
     niacin: 50
     phosphorus: 50
-    potassium: 48
+    potassium: 50
     zinc: 47
     selenium: 41
     vitA: 32
     vitE: 31
-    calcium: 13
+    calcium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -222,23 +222,38 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.189
+    load: 40.243
     ratios:
-      oligos: 36.189
-      fructose: 2.708
-      polyols: 5.292
+      oligos: 35.699
+      fructose: 3.94
+      polyols: 5.148
       lactose: 0
     perServing:
-      fructan_g: 6.64
-      gos_g: 1.855
-      excessFructose_g: 0.406
+      fructan_g: 6.543
+      gos_g: 1.853
+      excessFructose_g: 0.591
       lactose_g: 0
-      sorbitol_g: 0.143
-      mannitol_g: 1.974
+      sorbitol_g: 0.139
+      mannitol_g: 1.92
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

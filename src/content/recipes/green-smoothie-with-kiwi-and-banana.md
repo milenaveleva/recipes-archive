@@ -31,7 +31,7 @@ ingredients:
     quantity: 4
     item: kiwis
     grams: 300
-    fdcId: 2710831
+    fdcId: 168153
     matchConfidence: medium
     cooking: raw
     prep: blended
@@ -71,27 +71,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1211
-    protein_g: 5.3
-    fat_g: 14.3
-    satFat_g: 1.5
-    carbs_g: 38.9
-    fiber_g: 4.1
-    sugar_g: 20
-    sodium_mg: 119
-    availableCarb_g: 34.8
+    energyKcal: 285
+    energyKj: 1194
+    protein_g: 5.4
+    fat_g: 9.9
+    satFat_g: 1.1
+    carbs_g: 46.9
+    fiber_g: 4.7
+    sugar_g: 22.7
+    sodium_mg: 103
+    availableCarb_g: 42.2
   glycemic:
-    gi: 59
-    gl: 21
+    gi: 62
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 78
   nutriScore:
     grade: D
-    points: 8
+    points: 9
     category: beverage
     version: "2023"
     coverage: 1
@@ -100,57 +100,57 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.5
-    nr: 51.4
-    lim: 6.8
+    score: 7
+    band: high
+    nrf: 55.3
+    nr: 61.1
+    lim: 5.9
     penalties:
-      satFat: 2.6
-      freeSugar: 2.4
-      sodium: 1.8
+      satFat: 1.9
+      freeSugar: 2.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 43
+        pct: 40
       - name: "walnuts"
-        pct: 23
+        pct: 24
       - name: "ripe bananas"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 86
     vitK: 69
-    vitC: 58
     copper: 44
-    manganese: 43
+    manganese: 44
     vitB6: 22
-    vitE: 19
-    magnesium: 16
+    vitE: 16
     thiamin: 15
     folate: 15
+    magnesium: 15
     potassium: 13
     phosphorus: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 57
-    ultraProcessedPct: 43
+    minimallyProcessedPct: 59.9
+    ultraProcessedPct: 40.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.417
+    load: 2.438
     ratios:
-      oligos: 1.8
-      fructose: 1.233
+      oligos: 1.824
+      fructose: 1.227
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.34
-      gos_g: 0.095
-      excessFructose_g: 0.185
+      fructan_g: 0.343
+      gos_g: 0.098
+      excessFructose_g: 0.184
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -158,6 +158,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

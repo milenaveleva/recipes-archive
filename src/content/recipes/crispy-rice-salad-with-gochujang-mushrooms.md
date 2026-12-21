@@ -35,7 +35,7 @@ ingredients:
     unit: oz
     item: king oyster mushrooms
     grams: 255.1
-    fdcId: 2003599
+    fdcId: 81008025
     matchConfidence: high
     cooking: fried
   - raw: 6 oz shimeji mushrooms
@@ -173,7 +173,7 @@ ingredients:
     note: thawed
     grams: 177
     milliliters: 354.882
-    fdcId: 168410
+    fdcId: 81006017
     matchConfidence: high
     cooking: raw
   - raw: 1 medium cucumbers (diced)
@@ -213,27 +213,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 842
-    energyKj: 3525
-    protein_g: 28.7
-    fat_g: 34.9
-    satFat_g: 5.4
-    carbs_g: 116
-    fiber_g: 20.9
-    sugar_g: 24.5
-    sodium_mg: 667
-    availableCarb_g: 95.1
+    energyKcal: 836
+    energyKj: 3496
+    protein_g: 30.7
+    fat_g: 34.1
+    satFat_g: 6
+    carbs_g: 113.6
+    fiber_g: 20.5
+    sugar_g: 25
+    sodium_mg: 663
+    availableCarb_g: 92.6
   glycemic:
-    gi: 57
+    gi: 59
     gl: 54
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 77
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -243,23 +243,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 4
-    band: low
-    nrf: 31.6
-    nr: 40.8
-    lim: 9.3
+    score: 5
+    band: moderate
+    nrf: 32.4
+    nr: 42.1
+    lim: 9.7
     penalties:
-      satFat: 3.2
-      freeSugar: 2.6
+      satFat: 3.6
+      freeSugar: 2.7
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "brown rice"
         pct: 35
-      - name: "avocado"
-        pct: 14
       - name: "shelled frozen edamame"
-        pct: 11
+        pct: 13
+      - name: "avocado"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -272,42 +272,57 @@ nutrition:
     vitK: 66
     vitB6: 63
     thiamin: 62
-    magnesium: 61
+    magnesium: 62
     phosphorus: 58
     zinc: 50
-    potassium: 45
+    potassium: 48
     selenium: 34
-    iron: 32
-    vitC: 30
+    iron: 33
+    vitC: 31
     vitE: 30
     choline: 18
+    calcium: 10
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.335
+    load: 11.454
     ratios:
-      oligos: 4.996
-      fructose: 6.635
+      oligos: 4.824
+      fructose: 6.84
       polyols: 2.203
       lactose: 0
     perServing:
-      fructan_g: 0.736
-      gos_g: 0.458
-      excessFructose_g: 0.995
+      fructan_g: 0.678
+      gos_g: 0.502
+      excessFructose_g: 1.026
       lactose_g: 0
-      sorbitol_g: 0.077
+      sorbitol_g: 0.076
       mannitol_g: 0.805
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-06-30"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

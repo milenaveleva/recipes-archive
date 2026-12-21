@@ -64,18 +64,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1341
-    protein_g: 13.4
-    fat_g: 25.6
-    satFat_g: 2.8
-    carbs_g: 16.1
-    fiber_g: 7
-    sugar_g: 4.8
-    sodium_mg: 278
-    availableCarb_g: 9.1
+    energyKcal: 313
+    energyKj: 1309
+    protein_g: 13.3
+    fat_g: 24.9
+    satFat_g: 3.2
+    carbs_g: 15.2
+    fiber_g: 6
+    sugar_g: 4.7
+    sodium_mg: 275
+    availableCarb_g: 9.2
   glycemic:
-    gi: 11
+    gi: 12
     gl: 1
     giBand: low
     glBand: low
@@ -89,25 +89,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 70.6
-    nr: 79
-    lim: 8.4
+    nrf: 70.1
+    nr: 79.2
+    lim: 9.1
     penalties:
-      satFat: 4.4
-      freeSugar: 0.3
+      satFat: 5
+      freeSugar: 0.2
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 52
+        pct: 53
       - name: "avocado"
-        pct: 25
+        pct: 23
       - name: "walnut milk"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -121,10 +121,10 @@ nutrition:
     thiamin: 43
     zinc: 34
     vitC: 29
-    vitE: 29
+    vitE: 28
     vitB6: 28
-    iron: 28
     niacin: 27
+    iron: 27
     riboflavin: 25
     folate: 24
     vitA: 23
@@ -132,8 +132,8 @@ nutrition:
     pantothenicAcid: 17
     calcium: 10
   processing:
-    minimallyProcessedPct: 84.5
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 84.1
+    ultraProcessedPct: 15.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -157,6 +157,14 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

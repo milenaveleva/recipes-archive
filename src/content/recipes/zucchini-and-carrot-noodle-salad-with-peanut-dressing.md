@@ -83,7 +83,7 @@ ingredients:
     item: shelled edamame, thawed
     note: optional
     grams: 150
-    fdcId: 168410
+    fdcId: 81006017
     matchConfidence: high
     cooking: blanched
   - raw: 125 g peanut butter, unsweetened
@@ -157,18 +157,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 725
-    energyKj: 3033
-    protein_g: 38.9
-    fat_g: 42.6
-    satFat_g: 8.1
-    carbs_g: 61.2
-    fiber_g: 14.8
-    sugar_g: 35.1
+    energyKcal: 737
+    energyKj: 3084
+    protein_g: 40.3
+    fat_g: 43.2
+    satFat_g: 8.3
+    carbs_g: 61.9
+    fiber_g: 15.5
+    sugar_g: 35.5
     sodium_mg: 376
     availableCarb_g: 46.4
   glycemic:
-    gi: 37
+    gi: 36
     gl: 17
     giBand: low
     glBand: low
@@ -189,21 +189,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.7
-    nr: 68.6
+    nrf: 60.9
+    nr: 68.8
     lim: 7.9
     penalties:
       satFat: 5.6
       freeSugar: 0.1
-      sodium: 2.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 52
+        pct: 51
       - name: "firm tofu"
         pct: 13
       - name: "shelled edamame, thawed"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -213,22 +213,22 @@ nutrition:
     folate: 79
     vitA: 74
     niacin: 72
+    magnesium: 65
     vitC: 63
     vitB6: 63
-    magnesium: 63
     pantothenicAcid: 58
     riboflavin: 51
-    vitE: 49
+    vitE: 50
     phosphorus: 48
     zinc: 45
-    potassium: 41
-    calcium: 39
+    potassium: 42
+    iron: 39
     thiamin: 38
-    iron: 38
+    calcium: 38
     selenium: 34
     choline: 28
   processing:
-    minimallyProcessedPct: 86.4
+    minimallyProcessedPct: 86.6
     ultraProcessedPct: 0.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -236,24 +236,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.981
+    load: 21.464
     ratios:
-      oligos: 19
-      fructose: 5.501
-      polyols: 0.46
+      oligos: 18.326
+      fructose: 5.689
+      polyols: 0.588
       lactose: 0
     perServing:
-      fructan_g: 3.609
-      gos_g: 0.477
-      excessFructose_g: 0.825
+      fructan_g: 3.455
+      gos_g: 0.509
+      excessFructose_g: 0.853
       lactose_g: 0
-      sorbitol_g: 0.039
+      sorbitol_g: 0.09
       mannitol_g: 0.145
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

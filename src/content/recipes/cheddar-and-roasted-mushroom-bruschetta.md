@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: small white button mushrooms
     grams: 500
-    fdcId: 1999629
+    fdcId: 81008031
     matchConfidence: high
     cooking: fried
   - raw: 1 small onion
@@ -94,14 +94,14 @@ ingredients:
   - raw: a few drops balsamic vinegar
     item: a few drops balsamic vinegar
     grams: 3
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: fried
   - raw: salt, to taste
     item: salt
     note: to taste
     grams: 2
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -113,24 +113,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 341
-    energyKj: 1427
+    energyKcal: 328
+    energyKj: 1374
     protein_g: 14.8
     fat_g: 15.3
     satFat_g: 5.6
-    carbs_g: 38.6
-    fiber_g: 5.3
-    sugar_g: 3.6
-    sodium_mg: 593
-    availableCarb_g: 32.7
+    carbs_g: 36
+    fiber_g: 5.7
+    sugar_g: 1.2
+    sodium_mg: 589
+    availableCarb_g: 30.2
   glycemic:
-    gi: 61
-    gl: 20
+    gi: 64
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 3
@@ -145,20 +145,20 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.5
-    nr: 36.3
-    lim: 15.8
+    nrf: 20.7
+    nr: 37
+    lim: 16.3
     penalties:
-      satFat: 8.2
+      satFat: 8.5
       freeSugar: 0
-      sodium: 7.6
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
-        pct: 42
+        pct: 44
       - name: "cheddar cheese"
-        pct: 30
-      - name: "small white button mushrooms"
+        pct: 31
+      - name: "olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -175,11 +175,11 @@ nutrition:
     vitK: 17
     calcium: 17
     vitB6: 15
-    potassium: 14
     magnesium: 13
+    potassium: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 28.4
+    minimallyProcessedPct: 25.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -187,16 +187,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.968
+    load: 9.696
     ratios:
-      oligos: 7.77
-      fructose: 0.08
+      oligos: 7.496
+      fructose: 0.086
       polyols: 4.285
       lactose: 0.03
     perServing:
-      fructan_g: 1.48
-      gos_g: 0.163
-      excessFructose_g: 0.012
+      fructan_g: 1.428
+      gos_g: 0.16
+      excessFructose_g: 0.013
       lactose_g: 0.03
       sorbitol_g: 0.089
       mannitol_g: 1.625
@@ -204,6 +204,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

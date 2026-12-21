@@ -84,7 +84,7 @@ ingredients:
     item: ground coriander
     grams: 3.3
     milliliters: 9.85784
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: high
     cooking: boiled
   - raw: ½ tsp ground cumin
@@ -150,7 +150,7 @@ ingredients:
     item: pink Himalayan salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp honey
@@ -214,7 +214,7 @@ ingredients:
     item: peanuts
     note: finely chopped
     grams: 70
-    fdcId: 2515376
+    fdcId: 172430
     matchConfidence: high
     cooking: raw
   - raw: 20 g coriander, fresh, chopped
@@ -249,16 +249,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2602
-    protein_g: 25.4
-    fat_g: 30.8
-    satFat_g: 5.7
-    carbs_g: 72.9
-    fiber_g: 16.4
-    sugar_g: 23.5
-    sodium_mg: 828
-    availableCarb_g: 56.4
+    energyKcal: 631
+    energyKj: 2638
+    protein_g: 25.8
+    fat_g: 31
+    satFat_g: 6.1
+    carbs_g: 73.3
+    fiber_g: 16.3
+    sugar_g: 23.8
+    sodium_mg: 815
+    availableCarb_g: 56.9
   glycemic:
     gi: 41
     gl: 23
@@ -266,7 +266,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: 0
@@ -281,17 +281,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64
-    nr: 75.8
-    lim: 11.8
+    nrf: 61.4
+    nr: 73.3
+    lim: 11.9
     penalties:
-      satFat: 4.6
+      satFat: 4.9
       freeSugar: 1.4
-      sodium: 5.8
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 41
+        pct: 40
       - name: "peanuts"
         pct: 16
       - name: "red kidney beans"
@@ -299,28 +299,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 100
-    copper: 90
-    vitA: 87
-    vitC: 79
+    copper: 104
+    manganese: 102
+    vitC: 83
+    vitA: 74
     niacin: 71
     vitE: 60
     vitK: 59
     vitB6: 53
-    magnesium: 53
+    magnesium: 52
     thiamin: 48
     folate: 48
     pantothenicAcid: 37
+    iron: 35
     phosphorus: 35
-    iron: 34
     potassium: 34
-    zinc: 31
+    zinc: 32
     riboflavin: 27
     choline: 16
-    selenium: 16
-    calcium: 15
+    calcium: 14
+    selenium: 12
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -328,23 +328,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.197
+    load: 22.757
     ratios:
-      oligos: 17.537
-      fructose: 4.834
-      polyols: 6.486
+      oligos: 17.087
+      fructose: 4.856
+      polyols: 6.484
       lactose: 0
     perServing:
-      fructan_g: 3.337
-      gos_g: 0.459
-      excessFructose_g: 0.725
+      fructan_g: 3.254
+      gos_g: 0.452
+      excessFructose_g: 0.728
       lactose_g: 0
-      sorbitol_g: 0.01
+      sorbitol_g: 0.009
       mannitol_g: 1.288
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: fried
   - raw: 30 g pine nuts
@@ -96,7 +96,7 @@ ingredients:
     item: fine salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -110,19 +110,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 772
-    energyKj: 3228
-    protein_g: 33.6
-    fat_g: 38
-    satFat_g: 8.3
-    carbs_g: 85.5
-    fiber_g: 13.8
-    sugar_g: 17.9
+    energyKcal: 769
+    energyKj: 3218
+    protein_g: 33.4
+    fat_g: 37.7
+    satFat_g: 8.2
+    carbs_g: 85.7
+    fiber_g: 14.1
+    sugar_g: 17.8
     sodium_mg: 566
-    availableCarb_g: 71.8
+    availableCarb_g: 71.7
   glycemic:
-    gi: 49
-    gl: 35
+    gi: 50
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -140,19 +140,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
-    nr: 55.2
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 56.2
     lim: 8.7
     penalties:
-      satFat: 5.4
+      satFat: 5.3
       freeSugar: 0.1
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
-        pct: 36
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 16
       - name: "pine nuts"
@@ -160,26 +160,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 229
+    vitK: 227
     manganese: 210
     selenium: 154
     copper: 126
-    magnesium: 59
+    magnesium: 60
+    vitC: 58
     phosphorus: 56
     riboflavin: 54
     niacin: 53
     zinc: 51
-    vitC: 50
     folate: 48
-    iron: 47
-    vitA: 45
+    iron: 48
+    vitA: 43
     thiamin: 43
     pantothenicAcid: 43
-    vitE: 40
-    potassium: 39
+    potassium: 38
+    vitE: 37
     vitB6: 32
     choline: 31
-    calcium: 30
+    calcium: 31
     vitB12: 27
   processing:
     minimallyProcessedPct: 89.2
@@ -192,7 +192,7 @@ nutrition:
     lowFodmap: false
     load: 17.793
     ratios:
-      oligos: 1.319
+      oligos: 1.32
       fructose: 17.118
       polyols: 0
       lactose: 0.03
@@ -208,6 +208,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

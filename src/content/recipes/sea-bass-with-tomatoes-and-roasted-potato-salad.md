@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 80
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: fried
   - raw: 10 g fresh basil
@@ -106,7 +106,7 @@ ingredients:
     quantity: 0.5
     item: red onion
     grams: 50
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 10 g fresh parsley
@@ -122,7 +122,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -134,24 +134,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2189
-    protein_g: 32.5
-    fat_g: 28
-    satFat_g: 4.3
-    carbs_g: 36.1
-    fiber_g: 5.1
-    sugar_g: 5.8
-    sodium_mg: 839
-    availableCarb_g: 31
+    energyKcal: 519
+    energyKj: 2169
+    protein_g: 32.6
+    fat_g: 27.8
+    satFat_g: 4.2
+    carbs_g: 35.3
+    fiber_g: 5.3
+    sugar_g: 5.3
+    sodium_mg: 830
+    availableCarb_g: 30
   glycemic:
     gi: 57
-    gl: 18
+    gl: 17
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: 0
@@ -166,8 +166,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 48.1
+    nrf: 37.9
+    nr: 49
     lim: 11.2
     penalties:
       satFat: 4.1
@@ -184,12 +184,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 102
     selenium: 102
+    vitK: 101
     vitB6: 66
-    vitC: 47
+    vitC: 50
     vitD: 38
-    vitE: 35
+    vitE: 33
     phosphorus: 33
     copper: 32
     pantothenicAcid: 29
@@ -201,12 +201,12 @@ nutrition:
     choline: 21
     riboflavin: 19
     vitB12: 17
-    iron: 15
-    vitA: 13
+    iron: 16
+    vitA: 12
     folate: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,16 +214,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.087
+    load: 16.538
     ratios:
-      oligos: 16.38
-      fructose: 1.209
-      polyols: 0.206
+      oligos: 15.825
+      fructose: 1.222
+      polyols: 0.205
       lactose: 0
     perServing:
-      fructan_g: 3.171
-      gos_g: 0.105
-      excessFructose_g: 0.181
+      fructan_g: 3.062
+      gos_g: 0.103
+      excessFructose_g: 0.183
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.041
@@ -232,6 +232,16 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

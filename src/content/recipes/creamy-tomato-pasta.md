@@ -73,7 +73,7 @@ ingredients:
     unit: g
     item: tomato paste
     grams: 100
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: high
     cooking: fried
   - raw: 1 large onion
@@ -141,24 +141,24 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2909
+    energyKcal: 691
+    energyKj: 2892
     protein_g: 25.2
-    fat_g: 36.2
+    fat_g: 36.1
     satFat_g: 7.8
-    carbs_g: 74
-    fiber_g: 10.2
-    sugar_g: 9.5
-    sodium_mg: 409
-    availableCarb_g: 63.8
+    carbs_g: 73.3
+    fiber_g: 10.1
+    sugar_g: 9.6
+    sodium_mg: 406
+    availableCarb_g: 63.3
   glycemic:
     gi: 48
-    gl: 31
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -178,11 +178,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 38.7
+    nrf: 30.3
+    nr: 38.8
     lim: 8.5
     penalties:
-      satFat: 5.6
+      satFat: 5.7
       freeSugar: 0.3
       sodium: 2.6
     coverage: 1
@@ -190,20 +190,20 @@ nutrition:
       - name: "whole-wheat penne"
         pct: 41
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 128
-    manganese: 121
-    copper: 65
+    manganese: 120
+    copper: 67
     vitE: 55
     phosphorus: 41
     niacin: 36
     zinc: 34
-    magnesium: 33
+    magnesium: 32
     calcium: 29
     vitB6: 25
     vitK: 24
@@ -214,10 +214,10 @@ nutrition:
     vitA: 17
     folate: 16
     potassium: 14
+    vitC: 13
     vitB12: 13
-    vitC: 12
   processing:
-    minimallyProcessedPct: 66
+    minimallyProcessedPct: 66.3
     ultraProcessedPct: 14.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -225,16 +225,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.147
+    load: 13.139
     ratios:
-      oligos: 13.831
-      fructose: 0.578
-      polyols: 0.025
+      oligos: 12.814
+      fructose: 0.595
+      polyols: 0.024
       lactose: 0.029
     perServing:
-      fructan_g: 2.331
-      gos_g: 0.49
-      excessFructose_g: 0.087
+      fructan_g: 2.26
+      gos_g: 0.359
+      excessFructose_g: 0.089
       lactose_g: 0.029
       sorbitol_g: 0.005
       mannitol_g: 0
@@ -242,7 +242,16 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

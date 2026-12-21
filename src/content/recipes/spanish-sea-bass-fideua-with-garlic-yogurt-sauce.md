@@ -97,7 +97,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: ¼ tsp ground black pepper
@@ -138,19 +138,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 582
-    energyKj: 2437
-    protein_g: 38.7
-    fat_g: 18
+    energyKcal: 580
+    energyKj: 2428
+    protein_g: 38.6
+    fat_g: 17.8
     satFat_g: 3.3
-    carbs_g: 72
-    fiber_g: 9.6
-    sugar_g: 9.2
-    sodium_mg: 1304
-    availableCarb_g: 62.1
+    carbs_g: 71.8
+    fiber_g: 9.7
+    sugar_g: 9
+    sodium_mg: 1294
+    availableCarb_g: 61.8
   glycemic:
     gi: 43
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -163,7 +163,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
@@ -171,8 +171,8 @@ nutrition:
     score: 5
     band: moderate
     nrf: 39.3
-    nr: 52
-    lim: 12.7
+    nr: 52.1
+    lim: 12.8
     penalties:
       satFat: 2.8
       freeSugar: 0.2
@@ -180,7 +180,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 48
+        pct: 49
       - name: "sea bass fillet"
         pct: 21
       - name: "extra virgin olive oil"
@@ -218,23 +218,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.588
+    load: 9.189
     ratios:
-      oligos: 8.389
-      fructose: 1.476
+      oligos: 7.973
+      fructose: 1.509
       polyols: 0.269
-      lactose: 0.652
+      lactose: 0.653
     perServing:
-      fructan_g: 1.639
-      gos_g: 0.095
-      excessFructose_g: 0.221
-      lactose_g: 0.652
+      fructan_g: 1.557
+      gos_g: 0.093
+      excessFructose_g: 0.226
+      lactose_g: 0.653
       sorbitol_g: 0.013
       mannitol_g: 0.041
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

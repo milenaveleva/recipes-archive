@@ -63,7 +63,7 @@ ingredients:
     item: red onion
     note: chopped
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: boiled
   - raw: 2 medium carrots, peeled and sliced
@@ -157,7 +157,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: ground black pepper, to taste
@@ -169,24 +169,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 686
-    energyKj: 2868
-    protein_g: 24.2
+    energyKcal: 680
+    energyKj: 2843
+    protein_g: 24.3
     fat_g: 28.2
     satFat_g: 4.7
-    carbs_g: 91.5
-    fiber_g: 23.4
-    sugar_g: 18.1
-    sodium_mg: 841
-    availableCarb_g: 68.1
+    carbs_g: 90
+    fiber_g: 23.1
+    sugar_g: 17.3
+    sodium_mg: 829
+    availableCarb_g: 66.7
   glycemic:
     gi: 47
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -2
@@ -201,9 +201,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 57.9
-    lim: 8.8
+    nrf: 48.8
+    nr: 57.6
+    lim: 8.7
     penalties:
       satFat: 3.4
       freeSugar: 0
@@ -211,7 +211,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "potatoes"
         pct: 13
       - name: "borlotti beans"
@@ -224,23 +224,23 @@ nutrition:
     vitK: 101
     vitB6: 54
     folate: 53
-    vitC: 51
-    vitE: 45
+    vitC: 50
+    vitE: 44
     thiamin: 44
-    iron: 41
-    magnesium: 40
-    potassium: 39
+    iron: 40
+    magnesium: 39
+    potassium: 38
     niacin: 37
     selenium: 35
-    vitA: 32
     phosphorus: 32
+    vitA: 31
     zinc: 30
     pantothenicAcid: 29
     riboflavin: 24
     calcium: 18
     choline: 15
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -248,23 +248,38 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.492
+    load: 14.284
     ratios:
-      oligos: 11.593
-      fructose: 4.235
-      polyols: 1.563
+      oligos: 11.396
+      fructose: 4.239
+      polyols: 1.537
       lactose: 0
     perServing:
-      fructan_g: 1.976
+      fructan_g: 1.937
       gos_g: 0.745
-      excessFructose_g: 0.635
+      excessFructose_g: 0.636
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.313
+      mannitol_g: 0.307
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

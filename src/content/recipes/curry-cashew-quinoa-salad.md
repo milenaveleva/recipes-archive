@@ -22,7 +22,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 320
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
   - raw: 4 tbsp extra virgin olive oil
@@ -136,7 +136,7 @@ ingredients:
     item: red onion
     note: finely diced
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 100 g wood ear mushrooms, marinated, chopped
@@ -146,7 +146,7 @@ ingredients:
     item: wood ear mushrooms
     note: marinated, chopped
     grams: 100
-    fdcId: 169237
+    fdcId: 88761651
     matchConfidence: medium
     cooking: raw
   - raw: 200 g dried cherries, unsweetened
@@ -220,16 +220,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1050
-    energyKj: 4395
-    protein_g: 29.1
-    fat_g: 53.1
-    satFat_g: 8
-    carbs_g: 131.1
-    fiber_g: 24.2
-    sugar_g: 45.1
-    sodium_mg: 49
-    availableCarb_g: 106.6
+    energyKcal: 1027
+    energyKj: 4298
+    protein_g: 29.2
+    fat_g: 52.1
+    satFat_g: 8.5
+    carbs_g: 130.1
+    fiber_g: 23.4
+    sugar_g: 44.2
+    sodium_mg: 43
+    availableCarb_g: 106.4
   glycemic:
     gi: 50
     gl: 53
@@ -237,7 +237,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: 0
@@ -252,11 +252,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.4
-    nr: 51.9
-    lim: 4.5
+    nrf: 47.3
+    nr: 52
+    lim: 4.8
     penalties:
-      satFat: 3.8
+      satFat: 4.2
       freeSugar: 0.4
       sodium: 0.2
     coverage: 1
@@ -264,7 +264,7 @@ nutrition:
       - name: "quinoa"
         pct: 28
       - name: "raw cashews"
-        pct: 26
+        pct: 27
       - name: "dried cherries"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -273,23 +273,23 @@ nutrition:
     copper: 225
     vitK: 170
     manganese: 134
-    vitC: 124
-    magnesium: 90
+    vitC: 121
+    magnesium: 88
     vitB6: 64
     folate: 64
     zinc: 63
     phosphorus: 59
     thiamin: 58
     pantothenicAcid: 56
-    iron: 55
-    vitE: 51
+    iron: 52
+    vitE: 49
     riboflavin: 43
+    potassium: 40
     selenium: 39
-    potassium: 38
-    vitA: 32
+    vitA: 31
     niacin: 31
     choline: 17
-    calcium: 11
+    calcium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -299,23 +299,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.578
+    load: 24.552
     ratios:
-      oligos: 18.442
-      fructose: 1.831
-      polyols: 10.442
+      oligos: 18.381
+      fructose: 1.891
+      polyols: 10.45
       lactose: 0
     perServing:
-      fructan_g: 2.633
-      gos_g: 1.736
-      excessFructose_g: 0.275
+      fructan_g: 2.623
+      gos_g: 1.733
+      excessFructose_g: 0.284
       lactose_g: 0
-      sorbitol_g: 4.004
+      sorbitol_g: 4.007
       mannitol_g: 0.173
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

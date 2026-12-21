@@ -126,7 +126,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -141,16 +141,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 660
+    energyKcal: 157
+    energyKj: 658
     protein_g: 4.5
     fat_g: 9.5
     satFat_g: 1.4
-    carbs_g: 16.7
+    carbs_g: 16.5
     fiber_g: 2.8
     sugar_g: 6.4
-    sodium_mg: 1405
-    availableCarb_g: 13.9
+    sodium_mg: 1395
+    availableCarb_g: 13.5
   glycemic:
     gi: 39
     gl: 5
@@ -173,13 +173,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 80.2
-    lim: 43.4
+    nrf: 36.5
+    nr: 80.1
+    lim: 43.6
     penalties:
       satFat: 4.3
-      freeSugar: 0.3
-      sodium: 38.7
+      freeSugar: 0.7
+      sodium: 38.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -209,7 +209,7 @@ nutrition:
     zinc: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 91.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,16 +217,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.669
+    load: 15.392
     ratios:
-      oligos: 12.54
-      fructose: 1.027
+      oligos: 12.259
+      fructose: 1.033
       polyols: 5.232
       lactose: 0
     perServing:
-      fructan_g: 2.428
-      gos_g: 0.08
-      excessFructose_g: 0.154
+      fructan_g: 2.373
+      gos_g: 0.079
+      excessFructose_g: 0.155
       lactose_g: 0
       sorbitol_g: 0.092
       mannitol_g: 2.001
@@ -234,6 +234,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -66,7 +66,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract (optional)
@@ -133,11 +133,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.3
+    nrf: 4.4
     nr: 30.8
     lim: 26.5
     penalties:
-      satFat: 13.8
+      satFat: 13.9
       freeSugar: 12.2
       sodium: 0.4
     coverage: 1
@@ -164,15 +164,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.927
+    load: 5.825
     ratios:
-      oligos: 1.545
+      oligos: 1.341
       fructose: 4.902
       polyols: 0.253
       lactose: 0
     perServing:
-      fructan_g: 0.174
-      gos_g: 0.269
+      fructan_g: 0.147
+      gos_g: 0.255
       excessFructose_g: 0.735
       lactose_g: 0
       sorbitol_g: 0.051
@@ -181,6 +181,10 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

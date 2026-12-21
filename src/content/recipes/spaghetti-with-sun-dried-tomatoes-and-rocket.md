@@ -101,21 +101,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2825
-    protein_g: 24.9
+    energyKcal: 674
+    energyKj: 2821
+    protein_g: 24.8
     fat_g: 35.1
     satFat_g: 7.1
-    carbs_g: 74
-    fiber_g: 10.8
+    carbs_g: 73.7
+    fiber_g: 10.9
     sugar_g: 11
-    sodium_mg: 428
-    availableCarb_g: 63.2
+    sodium_mg: 425
+    availableCarb_g: 62.8
   glycemic:
     gi: 51
     gl: 32
@@ -123,7 +123,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 1
@@ -138,13 +138,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 41.8
+    nrf: 33.7
+    nr: 41.7
     lim: 8
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -164,7 +164,7 @@ nutrition:
     magnesium: 41
     zinc: 40
     niacin: 39
-    vitC: 38
+    vitC: 37
     riboflavin: 30
     calcium: 30
     vitE: 29
@@ -185,16 +185,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.192
+    load: 16.647
     ratios:
-      oligos: 14.75
-      fructose: 4.856
+      oligos: 14.2
+      fructose: 4.868
       polyols: 0
       lactose: 0.028
     perServing:
-      fructan_g: 2.908
-      gos_g: 0.128
-      excessFructose_g: 0.728
+      fructan_g: 2.801
+      gos_g: 0.126
+      excessFructose_g: 0.73
       lactose_g: 0.028
       sorbitol_g: 0
       mannitol_g: 0
@@ -202,6 +202,17 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: parsnips
     grams: 500
-    fdcId: 170417
+    fdcId: 84006328
     matchConfidence: high
     cooking: baked
   - raw: 80 g aged pecorino
@@ -81,7 +81,7 @@ ingredients:
     item: balsamic vinegar
     grams: 32
     milliliters: 29.5736
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: raw
   - raw: 3 cloves garlic
@@ -100,7 +100,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -115,19 +115,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2719
-    protein_g: 18.2
-    fat_g: 29.7
+    energyKcal: 631
+    energyKj: 2642
+    protein_g: 18.7
+    fat_g: 29.9
     satFat_g: 6.6
-    carbs_g: 84.5
-    fiber_g: 12.8
-    sugar_g: 13.4
-    sodium_mg: 1052
-    availableCarb_g: 71.7
+    carbs_g: 80
+    fiber_g: 11.8
+    sugar_g: 14.8
+    sodium_mg: 1050
+    availableCarb_g: 67.2
   glycemic:
     gi: 60
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
@@ -135,56 +135,56 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.6
-    nr: 38.7
-    lim: 12.1
+    nrf: 23.7
+    nr: 36.2
+    lim: 12.4
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 0
-      sodium: 7
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 42
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "parsnips"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 167
-    copper: 74
+    manganese: 144
+    copper: 68
     vitK: 52
-    magnesium: 42
-    zinc: 42
-    vitE: 38
-    niacin: 37
-    phosphorus: 34
-    thiamin: 32
-    pantothenicAcid: 29
-    vitB6: 28
+    niacin: 43
+    magnesium: 40
+    zinc: 39
+    phosphorus: 33
+    thiamin: 30
+    vitB6: 29
     folate: 28
-    iron: 23
+    vitE: 26
+    pantothenicAcid: 22
     calcium: 22
-    selenium: 22
-    vitC: 21
-    potassium: 20
-    riboflavin: 14
+    potassium: 22
+    iron: 21
+    selenium: 18
+    riboflavin: 16
+    vitC: 13
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 87.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,16 +192,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.327
+    load: 7.978
     ratios:
-      oligos: 8.037
-      fructose: 0.578
-      polyols: 0.002
+      oligos: 7.685
+      fructose: 0.585
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.618
-      gos_g: 0.381
-      excessFructose_g: 0.087
+      fructan_g: 1.545
+      gos_g: 0.379
+      excessFructose_g: 0.088
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -209,6 +209,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -111,29 +111,29 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2079
+    energyKcal: 490
+    energyKj: 2051
     protein_g: 7.7
-    fat_g: 41.7
-    satFat_g: 5.1
-    carbs_g: 28.5
-    fiber_g: 8.8
-    sugar_g: 12.2
-    sodium_mg: 104
-    availableCarb_g: 19.7
+    fat_g: 39.3
+    satFat_g: 4.8
+    carbs_g: 31.9
+    fiber_g: 8.9
+    sugar_g: 13.4
+    sodium_mg: 95
+    availableCarb_g: 22.8
   glycemic:
-    gi: 46
-    gl: 9
+    gi: 51
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 57
   nutriScore:
     grade: B
     points: 1
@@ -141,34 +141,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 4
     band: low
-    nrf: 27.5
-    nr: 33.5
-    lim: 6
+    nrf: 27.3
+    nr: 33
+    lim: 5.8
     penalties:
-      satFat: 5.1
+      satFat: 4.9
       freeSugar: 0
-      sodium: 0.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 45
       - name: "hazelnuts"
-        pct: 25
+        pct: 26
       - name: "oat milk"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 87
     copper: 65
-    vitE: 53
+    vitE: 51
     vitK: 47
     vitB6: 24
     thiamin: 22
@@ -176,31 +176,31 @@ nutrition:
     pantothenicAcid: 17
     folate: 16
     potassium: 16
-    vitC: 13
     phosphorus: 13
+    vitC: 12
     niacin: 12
-    iron: 12
     riboflavin: 11
+    iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 87.5
-    ultraProcessedPct: 12.5
+    minimallyProcessedPct: 88.3
+    ultraProcessedPct: 11.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.766
+    load: 9.096
     ratios:
-      oligos: 9.03
-      fructose: 0.067
+      oligos: 8.352
+      fructose: 0.082
       polyols: 1.177
       lactose: 0.228
     perServing:
-      fructan_g: 1.772
-      gos_g: 0.12
-      excessFructose_g: 0.01
+      fructan_g: 1.639
+      gos_g: 0.119
+      excessFructose_g: 0.012
       lactose_g: 0.228
       sorbitol_g: 0.22
       mannitol_g: 0.015
@@ -208,6 +208,21 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

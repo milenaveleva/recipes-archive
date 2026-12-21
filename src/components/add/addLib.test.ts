@@ -28,6 +28,7 @@ import {
   EMPTY_FORM,
 } from './addLib';
 import { validateRecipe } from '../../core/validate';
+import { NATIONAL_TABLE_CREDITS } from '../../core/recipeScore';
 import { toRecipeMarkdown } from '../../core/markdown';
 import type { MetricAmount, ParsedLine } from '../../core/types';
 
@@ -254,35 +255,38 @@ describe('buildDraft → markdown', () => {
     expect(draft.nutrition).toBeUndefined();
   });
 
-  it('credits the MEXT national table when a contributing ingredient draws on it', () => {
+  it('credits the national table a contributing ingredient draws on', () => {
     const rows = [buildRow('30 g mirin')];
-    expect(rows[0].selectedFdcId).toBe(81016025); // matched the JP-MEXT mirin record
+    expect(rows[0].selectedFdcId).toBe(88433061); // the TW-FDA mirin record, with AFCD values lent
     const draft = buildDraft({ ...EMPTY_FORM, title: 'Mirin test', servings: 2 }, rows, computeNutrition(rows, 2), '2026-06-27');
-    expect(draft.nutrition?.dataSources).toContain('MEXT Standard Tables of Food Composition in Japan 2020');
+    expect(draft.nutrition?.dataSources).toContain(NATIONAL_TABLE_CREDITS['TW-FDA']);
+    expect(draft.nutrition?.dataSources).toContain(NATIONAL_TABLE_CREDITS['AU-AFCD']);
   });
 
-  it('omits the MEXT source when no contributing ingredient draws on a national table', () => {
-    const rows = [buildRow('100 g spinach')];
-    const draft = buildDraft({ ...EMPTY_FORM, title: 'Spinach', servings: 2 }, rows, computeNutrition(rows, 2), '2026-06-27');
-    expect(draft.nutrition?.dataSources ?? []).not.toContain('MEXT Standard Tables of Food Composition in Japan 2020');
-    expect(draft.nutrition?.dataSources ?? []).not.toContain('ANSES Ciqual French food composition table 2020');
+  it('omits every national table when no contributing ingredient draws on one', () => {
+    const rows = [buildRow('200 g lentils')];
+    expect(rows[0].selectedFdcId).toBe(172420); // Lentils, raw: USDA values only
+    const draft = buildDraft({ ...EMPTY_FORM, title: 'Lentils', servings: 2 }, rows, computeNutrition(rows, 2), '2026-06-27');
+    const national = new Set(Object.values(NATIONAL_TABLE_CREDITS));
+    expect((draft.nutrition?.dataSources ?? []).filter((s) => national.has(s))).toEqual([]);
   });
 
   it('credits each national table used, once, in a stable order', () => {
     const rows = [buildRow('200 g gnocchi'), buildRow('30 g mirin'), buildRow('400 g gnocchi')];
-    expect(rows[0].selectedFdcId).toBe(82025510); // matched the FR-CIQUAL gnocchi record
+    expect(rows[0].selectedFdcId).toBe(94197661); // the DE-BLS gnocchi record
     const draft = buildDraft({ ...EMPTY_FORM, title: 'Gnocchi test', servings: 2 }, rows, computeNutrition(rows, 2), '2026-11-13');
-    const national = (draft.nutrition?.dataSources ?? []).filter((s) => /MEXT|Ciqual/.test(s));
-    expect(national).toEqual([
-      'MEXT Standard Tables of Food Composition in Japan 2020',
-      'ANSES Ciqual French food composition table 2020',
+    const national = new Set(Object.values(NATIONAL_TABLE_CREDITS));
+    expect((draft.nutrition?.dataSources ?? []).filter((s) => national.has(s))).toEqual([
+      NATIONAL_TABLE_CREDITS['AU-AFCD'],
+      NATIONAL_TABLE_CREDITS['DE-BLS'],
+      NATIONAL_TABLE_CREDITS['TW-FDA'],
     ]);
   });
 
   it('does not credit a national table for an excluded ingredient', () => {
-    const rows = [{ ...buildRow('200 g gnocchi'), excludeFromNutrition: true }, buildRow('100 g spinach')];
+    const rows = [{ ...buildRow('200 g gnocchi'), excludeFromNutrition: true }, buildRow('200 g lentils')];
     const draft = buildDraft({ ...EMPTY_FORM, title: 'Excluded', servings: 2 }, rows, computeNutrition(rows, 2), '2026-11-13');
-    expect(draft.nutrition?.dataSources ?? []).not.toContain('ANSES Ciqual French food composition table 2020');
+    expect(draft.nutrition?.dataSources ?? []).not.toContain(NATIONAL_TABLE_CREDITS['DE-BLS']);
   });
 });
 
@@ -730,12 +734,12 @@ describe('matcher traps: a plain line lands on the plain food', () => {
     ['1 tsp dried thyme', 170938], // not fresh thyme
     ['1 tsp dried basil', 171317],
     ['1 tsp dried oregano', 171328],
-    ['2 tbsp sesame seeds', 170150], // not sesame paste
+    ['2 tbsp sesame seeds', 169412], // not sesame paste
     ['¼ tsp black pepper (optional)', 170931], // not serrano
     ['1 tsp mustard powder', 170929], // ground mustard seed, not mustard greens
     ['1 tsp ground mustard', 170929],
     ['1 tsp ground ginger', 170926], // not ginger root
-    ['2 tsp ground coriander', 170922], // the seed
+    ['2 tsp ground coriander', 92006194], // the seed
     ['1 sweet potato', 168482], // not sweet potato leaves
     ['1 cup kidney beans', 173744], // not the bean liquid
     ['117 g black beans, dry', 173734],
@@ -743,7 +747,7 @@ describe('matcher traps: a plain line lands on the plain food', () => {
     ['1 cup ice', 174158], // not ice-cream cones
     ['1 cup sparkling water', 174158],
     ['2 tangerines', 169105], // not tangerine juice
-    ['4 figs', 173021], // not stewed dried figs
+    ['4 figs', 81007015], // not stewed dried figs
     ['1 bunch asparagus', 168389], // not boiled
     ['1 jalapeño', 168576], // accent folded
     ['2 portobello mushrooms', 169255],

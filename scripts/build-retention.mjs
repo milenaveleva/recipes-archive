@@ -12,7 +12,7 @@
  *     stay at 1.0.
  *   - src/data/cooking-yields.json — per cooking group × method, cooked mass / raw mass.
  *     Sources, in order: Bognár 2002 Part 1 weight-yield rows (mean when several rows are
- *     listed), USDA raw/cooked record pairs from src/data/usda-foods.json (yield =
+ *     listed), USDA raw/cooked record pairs from USDA FoodData Central (scripts/lib/fdc.mjs; yield =
  *     (100 − water_raw) / (100 − water_cooked), assuming no dry-matter loss), or an
  *     explicit 1.0 assumption.
  *
@@ -28,6 +28,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { loadFdc, fdcVector } from './lib/fdc.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = path.join(ROOT, 'scripts/data-raw/usda-retn06.txt');
@@ -138,7 +139,7 @@ function yieldOf(spec, foodById) {
     const cooked = foodById.get(cookedId);
     const wr = raw?.n?.water_g;
     const wc = cooked?.n?.water_g;
-    if (wr == null || wc == null) throw new Error(`USDA pair ${rawId}/${cookedId} missing from usda-foods.json or lacks water`);
+    if (wr == null || wc == null) throw new Error(`USDA pair ${rawId}/${cookedId} missing from USDA FDC or lacks water`);
     return {
       yield: round((100 - wr) / (100 - wc), 3),
       basis: 'usda-pair',
@@ -155,9 +156,10 @@ async function main() {
   const retn = parseRetn(readFileSync(RAW, 'utf8'));
   log(`  ${retn.size} retention codes`);
   const map = JSON.parse(readFileSync(path.join(ROOT, 'scripts/cooking-factor-map.json'), 'utf8'));
-  log('→ loading usda-foods.json (raw/cooked water pairs)…');
-  const foods = JSON.parse(readFileSync(path.join(ROOT, 'src/data/usda-foods.json'), 'utf8'));
-  const foodById = new Map(foods.map((f) => [f.fdcId, f]));
+  log('→ loading USDA FDC records (raw/cooked water pairs)…');
+  // Water to three significant figures, the precision USDA publishes it to.
+  const sig3 = (x) => (x == null ? x : Number(x.toPrecision(3)));
+  const foodById = new Map([...loadFdc({ log })].map(([id, r]) => [id, { description: r.description, n: { water_g: sig3(fdcVector(r).n.water_g) } }]));
 
   const retention = {};
   const yields = {};

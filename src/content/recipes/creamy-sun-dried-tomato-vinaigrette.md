@@ -88,18 +88,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 119
-    energyKj: 496
+    energyKcal: 117
+    energyKj: 491
     protein_g: 4.1
-    fat_g: 8.6
+    fat_g: 8.4
     satFat_g: 1.2
-    carbs_g: 8.8
+    carbs_g: 8.7
     fiber_g: 2.6
-    sugar_g: 2.6
-    sodium_mg: 194
-    availableCarb_g: 6.2
+    sugar_g: 2.5
+    sodium_mg: 125
+    availableCarb_g: 6.1
   glycemic:
-    gi: 33
+    gi: 32
     gl: 2
     giBand: low
     glBand: low
@@ -107,45 +107,43 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 56.5
-    nr: 69
-    lim: 12.5
+    nrf: 68.9
+    nr: 78.9
+    lim: 10
     penalties:
       satFat: 5
       freeSugar: 0.3
-      sodium: 7.1
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 72
+        pct: 73
       - name: "oil-packed sun-dried tomatoes"
         pct: 13
-      - name: "jarred roasted red bell pepper"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 47
     copper: 35
-    vitC: 34
     thiamin: 30
     manganese: 14
     phosphorus: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 92.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -153,15 +151,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.563
+    load: 3.477
     ratios:
-      oligos: 2.374
-      fructose: 2.34
+      oligos: 2.199
+      fructose: 2.343
       polyols: 0.035
       lactose: 0
     perServing:
-      fructan_g: 0.401
-      gos_g: 0.176
+      fructan_g: 0.367
+      gos_g: 0.175
       excessFructose_g: 0.351
       lactose_g: 0
       sorbitol_g: 0.007
@@ -170,7 +168,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

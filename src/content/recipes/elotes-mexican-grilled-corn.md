@@ -86,7 +86,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 6 tortilla chips (nachos)
@@ -110,16 +110,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 263
-    energyKj: 1100
-    protein_g: 11.6
-    fat_g: 11.1
-    satFat_g: 3.7
-    carbs_g: 34.8
-    fiber_g: 3.6
-    sugar_g: 11
-    sodium_mg: 166
-    availableCarb_g: 31.2
+    energyKcal: 261
+    energyKj: 1090
+    protein_g: 11.5
+    fat_g: 11
+    satFat_g: 3.6
+    carbs_g: 34.7
+    fiber_g: 3.7
+    sugar_g: 10.8
+    sodium_mg: 165
+    availableCarb_g: 31
   glycemic:
     gi: 49
     gl: 15
@@ -142,8 +142,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.4
-    nr: 41.2
+    nrf: 31.5
+    nr: 41.3
     lim: 9.8
     penalties:
       satFat: 7
@@ -156,7 +156,7 @@ nutrition:
       - name: "cheddar cheese"
         pct: 15
       - name: "Greek yogurt"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,32 +176,42 @@ nutrition:
     vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 71
-    ultraProcessedPct: 13.7
+    minimallyProcessedPct: 70.8
+    ultraProcessedPct: 13.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.207
+    load: 5.094
     ratios:
-      oligos: 2.574
-      fructose: 0.032
+      oligos: 2.33
+      fructose: 0.041
       polyols: 3.464
-      lactose: 0.848
+      lactose: 0.849
     perServing:
-      fructan_g: 0.418
-      gos_g: 0.122
-      excessFructose_g: 0.005
-      lactose_g: 0.848
+      fructan_g: 0.364
+      gos_g: 0.13
+      excessFructose_g: 0.006
+      lactose_g: 0.849
       sorbitol_g: 0.693
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

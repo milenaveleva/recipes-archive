@@ -57,7 +57,7 @@ ingredients:
     item: cold-pressed oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: baked
   - raw: 50 g dried fruit, finely chopped
@@ -82,16 +82,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1872
-    protein_g: 9.5
-    fat_g: 24.2
+    energyKcal: 455
+    energyKj: 1902
+    protein_g: 9.4
+    fat_g: 24.5
     satFat_g: 5.6
-    carbs_g: 53
+    carbs_g: 52.5
     fiber_g: 7.3
     sugar_g: 17.7
     sodium_mg: 6
-    availableCarb_g: 45.6
+    availableCarb_g: 45.2
   glycemic:
     gi: 57
     gl: 26
@@ -99,7 +99,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 10
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.9
-    nr: 22.9
-    lim: 9.9
+    nrf: 12.5
+    nr: 22.3
+    lim: 9.8
     penalties:
-      satFat: 6.2
-      freeSugar: 3.7
+      satFat: 6.1
+      freeSugar: 3.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 38
+        pct: 37
       - name: "walnuts"
-        pct: 26
+        pct: 27
       - name: "cold-pressed oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,16 +151,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.927
+    load: 7.843
     ratios:
-      oligos: 1.639
-      fructose: 6.938
+      oligos: 1.495
+      fructose: 6.927
       polyols: 0.169
       lactose: 0
     perServing:
-      fructan_g: 0.283
-      gos_g: 0.182
-      excessFructose_g: 1.041
+      fructan_g: 0.264
+      gos_g: 0.172
+      excessFructose_g: 1.039
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0
@@ -168,6 +168,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -40,7 +40,7 @@ ingredients:
     item: sunflower seeds
     grams: 17.5
     milliliters: 29.5736
-    fdcId: 170562
+    fdcId: 84008215
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp sliced almonds
@@ -69,7 +69,7 @@ ingredients:
     item: red onion
     note: thinly sliced
     grams: 30
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 2 mandarins, peeled and separated into segments
@@ -128,7 +128,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 10 g coriander, fresh
@@ -143,24 +143,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 658
-    energyKj: 2754
-    protein_g: 18.2
-    fat_g: 49.6
-    satFat_g: 6.5
-    carbs_g: 47.9
-    fiber_g: 15.4
-    sugar_g: 15.8
-    sodium_mg: 147
-    availableCarb_g: 32.6
+    energyKcal: 643
+    energyKj: 2689
+    protein_g: 18.6
+    fat_g: 48.1
+    satFat_g: 7
+    carbs_g: 45.9
+    fiber_g: 14.4
+    sugar_g: 15.3
+    sodium_mg: 138
+    availableCarb_g: 31.6
   glycemic:
     gi: 39
-    gl: 13
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 22
   nutriScore:
     grade: A
     points: -1
@@ -175,19 +175,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 50.5
-    lim: 6
+    nrf: 43.4
+    nr: 49.8
+    lim: 6.5
     penalties:
-      satFat: 4.9
+      satFat: 5.4
       freeSugar: 0.1
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 52
+        pct: 53
       - name: "avocado"
-        pct: 18
+        pct: 17
       - name: "sunflower seeds"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -195,23 +195,22 @@ nutrition:
   micronutrients:
     copper: 162
     vitK: 108
-    thiamin: 85
-    manganese: 75
-    vitC: 63
-    vitE: 55
-    phosphorus: 51
-    riboflavin: 50
+    thiamin: 83
+    manganese: 76
+    vitC: 56
+    vitE: 54
+    phosphorus: 52
+    riboflavin: 49
     folate: 42
-    niacin: 40
-    zinc: 39
     magnesium: 38
-    pantothenicAcid: 36
-    vitB6: 32
-    calcium: 31
-    potassium: 23
-    iron: 19
-    vitA: 12
-    selenium: 11
+    zinc: 38
+    niacin: 37
+    pantothenicAcid: 34
+    calcium: 30
+    vitB6: 28
+    potassium: 24
+    iron: 18
+    vitA: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -221,23 +220,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.861
+    load: 12.455
     ratios:
-      oligos: 10.545
-      fructose: 4.541
-      polyols: 0.091
+      oligos: 10.132
+      fructose: 4.543
+      polyols: 0.103
       lactose: 0
     perServing:
-      fructan_g: 1.834
-      gos_g: 0.674
+      fructan_g: 1.753
+      gos_g: 0.672
       excessFructose_g: 0.681
       lactose_g: 0
-      sorbitol_g: 0.018
+      sorbitol_g: 0.021
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

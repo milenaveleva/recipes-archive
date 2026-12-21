@@ -47,7 +47,7 @@ ingredients:
     quantity: 8
     item: cherry tomatoes
     grams: 120
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: fried
   - raw: 1 bunch fresh parsley
@@ -98,23 +98,23 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2094
-    protein_g: 22.1
-    fat_g: 13.8
+    energyKcal: 492
+    energyKj: 2058
+    protein_g: 21.5
+    fat_g: 13.6
     satFat_g: 2
-    carbs_g: 77.9
-    fiber_g: 11.9
-    sugar_g: 3.9
-    sodium_mg: 711
-    availableCarb_g: 66
+    carbs_g: 77.8
+    fiber_g: 12
+    sugar_g: 4.2
+    sodium_mg: 698
+    availableCarb_g: 65.8
   glycemic:
-    gi: 46
+    gi: 45
     gl: 30
     giBand: low
     glBand: medium
@@ -135,8 +135,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 43.6
+    nrf: 34.6
+    nr: 42.8
     lim: 8.2
     penalties:
       satFat: 2
@@ -145,11 +145,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (preferably cavatelli or fusilli)"
-        pct: 56
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 18
       - name: "white beans"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,19 +158,19 @@ nutrition:
     selenium: 150
     vitK: 110
     copper: 65
-    iron: 36
     zinc: 36
     niacin: 34
-    magnesium: 34
+    magnesium: 33
+    iron: 31
     phosphorus: 31
     thiamin: 29
     folate: 27
+    vitC: 21
     riboflavin: 19
     pantothenicAcid: 19
-    vitC: 17
     vitB6: 17
-    vitE: 16
-    potassium: 14
+    vitE: 15
+    potassium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -180,16 +180,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.235
+    load: 4.945
     ratios:
-      oligos: 4.607
-      fructose: 0.947
+      oligos: 4.315
+      fructose: 0.953
       polyols: 0.308
       lactose: 0
     perServing:
-      fructan_g: 0.859
-      gos_g: 0.312
-      excessFructose_g: 0.142
+      fructan_g: 0.802
+      gos_g: 0.309
+      excessFructose_g: 0.143
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.061
@@ -198,6 +198,19 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

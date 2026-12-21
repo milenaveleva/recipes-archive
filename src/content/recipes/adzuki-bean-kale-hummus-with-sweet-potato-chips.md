@@ -42,7 +42,7 @@ ingredients:
     item: sea salt
     grams: 12.2
     milliliters: 9.85784
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: freshly ground black pepper, to taste
@@ -70,7 +70,7 @@ ingredients:
     item: adzuki beans
     note: dry
     grams: 40
-    fdcId: 173727
+    fdcId: 81004001
     matchConfidence: high
     cooking: boiled
   - raw: 2 garlic cloves
@@ -98,7 +98,7 @@ ingredients:
     item: sea salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: pinch of ground black pepper
@@ -177,29 +177,29 @@ ingredients:
     item: sea salt flakes
     note: to taste
     grams: 0.5
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1583
-    protein_g: 7
-    fat_g: 26.5
-    satFat_g: 3.7
-    carbs_g: 32
-    fiber_g: 7.1
-    sugar_g: 4.7
-    sodium_mg: 1592
-    availableCarb_g: 24.9
+    energyKcal: 393
+    energyKj: 1643
+    protein_g: 6.9
+    fat_g: 26.6
+    satFat_g: 3.8
+    carbs_g: 36.8
+    fiber_g: 7.8
+    sugar_g: 5.4
+    sodium_mg: 1558
+    availableCarb_g: 29
   glycemic:
-    gi: 42
-    gl: 10
+    gi: 43
+    gl: 12
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 73
   nutriScore:
     grade: D
     points: 13
@@ -212,42 +212,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 5
-    band: moderate
-    nrf: 32
-    nr: 55.3
-    lim: 23.3
+    score: 3
+    band: low
+    nrf: 24.1
+    nr: 46.2
+    lim: 22.2
     penalties:
-      satFat: 4.9
+      satFat: 4.8
       freeSugar: 0.1
-      sodium: 18.3
+      sodium: 17.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
-      - name: "tahini"
-        pct: 23
+        pct: 42
       - name: "sweet potatoes"
-        pct: 20
+        pct: 24
+      - name: "tahini"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 76
     copper: 54
     vitK: 46
+    vitA: 37
     manganese: 36
-    vitE: 28
+    vitC: 28
+    vitE: 27
     thiamin: 26
     pantothenicAcid: 20
     vitB6: 20
     riboflavin: 17
     phosphorus: 17
-    vitC: 16
     folate: 15
     zinc: 15
-    magnesium: 14
     niacin: 13
     iron: 13
+    magnesium: 12
     potassium: 12
     calcium: 10
   processing:
@@ -259,23 +259,37 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.065
+    load: 4.887
     ratios:
-      oligos: 4.5
-      fructose: 1.028
-      polyols: 0.103
+      oligos: 4.317
+      fructose: 1.032
+      polyols: 0.108
       lactose: 0
     perServing:
-      fructan_g: 0.691
-      gos_g: 0.37
-      excessFructose_g: 0.154
+      fructan_g: 0.656
+      gos_g: 0.368
+      excessFructose_g: 0.155
       lactose_g: 0
-      sorbitol_g: 0.021
+      sorbitol_g: 0.022
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

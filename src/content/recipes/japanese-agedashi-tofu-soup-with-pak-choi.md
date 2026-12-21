@@ -40,7 +40,7 @@ ingredients:
     quantity: 2
     item: pak choi
     grams: 200
-    fdcId: 170390
+    fdcId: 2685572
     matchConfidence: medium
     cooking: boiled
   - raw: 1000 ml vegetable broth
@@ -79,7 +79,7 @@ ingredients:
     item: sunflower oil
     grams: 46
     milliliters: 50
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 10 ml sesame oil
@@ -106,21 +106,21 @@ ingredients:
     unit: g
     item: sesame seeds
     grams: 10
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2483
-    protein_g: 25.9
-    fat_g: 41.3
-    satFat_g: 5.4
-    carbs_g: 36.5
-    fiber_g: 4.5
-    sugar_g: 5.8
-    sodium_mg: 2238
-    availableCarb_g: 32
+    energyKcal: 600
+    energyKj: 2512
+    protein_g: 25.6
+    fat_g: 41.9
+    satFat_g: 5.5
+    carbs_g: 37.3
+    fiber_g: 4.8
+    sugar_g: 6
+    sodium_mg: 2191
+    availableCarb_g: 32.5
   glycemic:
     gi: 41
     gl: 13
@@ -136,20 +136,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 5
     band: moderate
-    nrf: 36.2
-    nr: 57.4
-    lim: 21.1
+    nrf: 33
+    nr: 53.7
+    lim: 20.8
     penalties:
-      satFat: 4.6
-      freeSugar: 0.2
-      sodium: 16.4
+      satFat: 4.5
+      freeSugar: 0.4
+      sodium: 15.9
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -161,28 +161,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 84
-    copper: 80
-    vitK: 73
+    manganese: 83
     vitE: 66
-    calcium: 57
-    selenium: 53
-    pantothenicAcid: 43
-    vitC: 36
-    iron: 36
-    vitA: 31
-    magnesium: 31
-    vitB6: 28
-    phosphorus: 28
-    zinc: 28
-    riboflavin: 26
-    thiamin: 24
-    folate: 21
-    potassium: 16
-    choline: 15
-    niacin: 13
+    copper: 66
+    selenium: 52
+    calcium: 51
+    pantothenicAcid: 42
+    vitK: 35
+    vitA: 34
+    iron: 32
+    magnesium: 30
+    zinc: 29
+    phosphorus: 27
+    vitC: 26
+    folate: 22
+    thiamin: 21
+    riboflavin: 20
+    vitB6: 17
+    potassium: 15
+    choline: 14
+    niacin: 10
   processing:
-    minimallyProcessedPct: 66
+    minimallyProcessedPct: 66.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,23 +190,27 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.709
+    load: 5.716
     ratios:
-      oligos: 5.581
+      oligos: 5.59
       fructose: 0.06
-      polyols: 0.196
+      polyols: 0.191
       lactose: 0
     perServing:
-      fructan_g: 0.976
+      fructan_g: 0.978
       gos_g: 0.316
       excessFructose_g: 0.009
       lactose_g: 0
-      sorbitol_g: 0.039
+      sorbitol_g: 0.038
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

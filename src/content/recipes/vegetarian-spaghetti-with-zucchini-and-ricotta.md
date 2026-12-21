@@ -60,7 +60,7 @@ ingredients:
   - raw: zest of 1 organic lemon
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 167749
+    fdcId: 169103
     matchConfidence: medium
     cooking: raw
   - raw: 1 bunch fresh parsley
@@ -104,21 +104,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2568
+    energyKcal: 615
+    energyKj: 2572
     protein_g: 23
-    fat_g: 23
-    satFat_g: 5.8
-    carbs_g: 87.3
+    fat_g: 22.9
+    satFat_g: 5.9
+    carbs_g: 87.4
     fiber_g: 13.6
-    sugar_g: 10.6
-    sodium_mg: 300
-    availableCarb_g: 73.7
+    sugar_g: 10.9
+    sodium_mg: 298
+    availableCarb_g: 73.8
   glycemic:
     gi: 48
     gl: 35
@@ -141,9 +141,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 52.8
-    lim: 7.3
+    nrf: 45.4
+    nr: 52.6
+    lim: 7.2
     penalties:
       satFat: 4.8
       freeSugar: 0.4
@@ -188,16 +188,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.715
+    load: 9.655
     ratios:
-      oligos: 4.518
-      fructose: 6.76
-      polyols: 0.627
+      oligos: 4.241
+      fructose: 6.84
+      polyols: 0.626
       lactose: 0.138
     perServing:
-      fructan_g: 0.909
-      gos_g: 0.096
-      excessFructose_g: 1.014
+      fructan_g: 0.855
+      gos_g: 0.093
+      excessFructose_g: 1.026
       lactose_g: 0.138
       sorbitol_g: 0.077
       mannitol_g: 0.174
@@ -205,6 +205,18 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

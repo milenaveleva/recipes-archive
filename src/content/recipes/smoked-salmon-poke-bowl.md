@@ -21,7 +21,7 @@ ingredients:
     item: red rice
     note: dry
     grams: 80
-    fdcId: 83110876
+    fdcId: 88935404
     matchConfidence: medium
     cooking: boiled
   - raw: 100 g smoked salmon, sliced
@@ -39,7 +39,7 @@ ingredients:
     item: shelled edamame
     note: frozen
     grams: 50
-    fdcId: 168410
+    fdcId: 81006017
     matchConfidence: high
     cooking: blanched
   - raw: 50 g avocado, diced
@@ -57,7 +57,7 @@ ingredients:
     item: pineapple
     note: diced
     grams: 50
-    fdcId: 2346398
+    fdcId: 169124
     matchConfidence: high
     cooking: raw
   - raw: 1 egg
@@ -73,7 +73,7 @@ ingredients:
     item: blue cheese
     note: sliced
     grams: 50
-    fdcId: 172175
+    fdcId: 83120354
     matchConfidence: high
     cooking: raw
   - raw: 50 g firm tofu, diced
@@ -101,7 +101,7 @@ ingredients:
     item: toasted sesame seeds
     grams: 9
     milliliters: 14.7868
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp flaxseeds
@@ -133,19 +133,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1047
-    energyKj: 4380
-    protein_g: 62
-    fat_g: 54.1
-    satFat_g: 15.8
-    carbs_g: 86.4
-    fiber_g: 14
-    sugar_g: 9.3
-    sodium_mg: 2304
-    availableCarb_g: 72.3
+    energyKcal: 1046
+    energyKj: 4375
+    protein_g: 63.2
+    fat_g: 54.7
+    satFat_g: 16.6
+    carbs_g: 81.3
+    fiber_g: 13
+    sugar_g: 8
+    sodium_mg: 2345
+    availableCarb_g: 68.3
   glycemic:
     gi: 47
-    gl: 33
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -164,48 +164,48 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.6
-    nr: 45.7
-    lim: 17.1
+    nrf: 26.5
+    nr: 44.2
+    lim: 17.7
     penalties:
-      satFat: 7.5
+      satFat: 8
       freeSugar: 0
-      sodium: 9.6
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "red rice"
         pct: 27
       - name: "blue cheese"
-        pct: 17
+        pct: 16
       - name: "smoked salmon"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 204
-    copper: 186
-    vitB12: 177
-    selenium: 128
-    phosphorus: 95
+    manganese: 202
+    vitB12: 179
+    copper: 158
+    selenium: 121
+    phosphorus: 93
     vitD: 92
     niacin: 92
-    pantothenicAcid: 90
-    magnesium: 82
+    magnesium: 83
+    pantothenicAcid: 79
     riboflavin: 71
-    zinc: 67
-    folate: 63
-    vitB6: 62
+    zinc: 68
+    folate: 64
     thiamin: 60
+    vitB6: 58
     choline: 52
-    iron: 49
-    calcium: 48
-    vitC: 43
-    potassium: 32
-    vitE: 26
-    vitA: 24
+    calcium: 40
+    iron: 40
+    vitC: 37
+    vitE: 31
+    potassium: 30
+    vitA: 28
     vitK: 24
   processing:
-    minimallyProcessedPct: 66.5
+    minimallyProcessedPct: 67
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -213,16 +213,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.75
+    load: 3.893
     ratios:
-      oligos: 2.709
-      fructose: 2.077
+      oligos: 2.796
+      fructose: 2.187
       polyols: 0
       lactose: 0.007
     perServing:
-      fructan_g: 0.321
-      gos_g: 0.491
-      excessFructose_g: 0.312
+      fructan_g: 0.323
+      gos_g: 0.516
+      excessFructose_g: 0.328
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
@@ -231,6 +231,17 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

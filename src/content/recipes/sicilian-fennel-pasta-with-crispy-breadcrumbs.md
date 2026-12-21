@@ -115,7 +115,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground black pepper
@@ -140,45 +140,45 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2243
-    protein_g: 16.7
+    energyKcal: 527
+    energyKj: 2203
+    protein_g: 16.5
     fat_g: 17.6
     satFat_g: 2.2
-    carbs_g: 86.3
-    fiber_g: 13
-    sugar_g: 13.8
-    sodium_mg: 807
-    availableCarb_g: 73.4
+    carbs_g: 84.1
+    fiber_g: 12.3
+    sugar_g: 12.2
+    sodium_mg: 771
+    availableCarb_g: 71.8
   glycemic:
     gi: 49
-    gl: 36
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 39.3
-    lim: 9.1
+    nrf: 27.8
+    nr: 36.7
+    lim: 8.9
     penalties:
       satFat: 2.1
       freeSugar: 0.4
-      sodium: 6.5
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -186,7 +186,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
       - name: "pine nuts"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -195,45 +195,58 @@ nutrition:
     copper: 69
     vitK: 64
     niacin: 40
-    magnesium: 35
+    magnesium: 33
     zinc: 32
     phosphorus: 30
     thiamin: 29
-    vitE: 24
-    iron: 23
+    vitE: 23
     pantothenicAcid: 22
     vitB6: 22
-    vitC: 19
+    iron: 21
     folate: 19
     riboflavin: 18
-    potassium: 16
-    calcium: 10
+    vitC: 17
+    potassium: 14
   processing:
-    minimallyProcessedPct: 90.8
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 90.6
+    ultraProcessedPct: 9.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.574
+    load: 10.126
     ratios:
-      oligos: 9.131
-      fructose: 2.55
-      polyols: 0.337
+      oligos: 8.718
+      fructose: 2.56
+      polyols: 0.255
       lactose: 0
     perServing:
-      fructan_g: 1.736
-      gos_g: 0.193
-      excessFructose_g: 0.383
+      fructan_g: 1.656
+      gos_g: 0.191
+      excessFructose_g: 0.384
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.067
+      mannitol_g: 0.051
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

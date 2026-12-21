@@ -76,7 +76,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp ground black pepper
@@ -90,24 +90,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1190
+    energyKcal: 282
+    energyKj: 1179
     protein_g: 9.7
     fat_g: 18.7
     satFat_g: 3.5
-    carbs_g: 20
-    fiber_g: 1.9
-    sugar_g: 0.4
-    sodium_mg: 778
-    availableCarb_g: 18
+    carbs_g: 19.2
+    fiber_g: 2.2
+    sugar_g: 0.5
+    sodium_mg: 767
+    availableCarb_g: 17
   glycemic:
-    gi: 67
-    gl: 12
+    gi: 66
+    gl: 11
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 81
   nutriScore:
     grade: D
     points: 15
@@ -115,20 +115,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 2
     band: poor
-    nrf: 11.5
-    nr: 29.5
+    nrf: 10.6
+    nr: 28.6
     lim: 18
     penalties:
-      satFat: 6.1
+      satFat: 6.2
       freeSugar: 0
-      sodium: 11.9
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -143,7 +143,7 @@ nutrition:
     selenium: 48
     riboflavin: 24
     choline: 22
-    vitE: 18
+    vitE: 17
     vitB6: 17
     thiamin: 16
     vitB12: 16
@@ -153,9 +153,8 @@ nutrition:
     pantothenicAcid: 13
     phosphorus: 13
     zinc: 11
-    iron: 10
   processing:
-    minimallyProcessedPct: 74.8
+    minimallyProcessedPct: 74.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -163,16 +162,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.088
+    load: 11.449
     ratios:
-      oligos: 13.008
-      fructose: 0.16
-      polyols: 0.001
+      oligos: 11.35
+      fructose: 0.197
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.54
-      gos_g: 0.107
-      excessFructose_g: 0.024
+      fructan_g: 2.216
+      gos_g: 0.098
+      excessFructose_g: 0.03
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -180,6 +179,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

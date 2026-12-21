@@ -64,7 +64,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp ground cinnamon
@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 742
-    protein_g: 8.5
-    fat_g: 9.7
+    energyKcal: 179
+    energyKj: 751
+    protein_g: 8.4
+    fat_g: 9.9
     satFat_g: 1.6
-    carbs_g: 16.7
+    carbs_g: 16.6
     fiber_g: 2.8
     sugar_g: 12.4
     sodium_mg: 70
-    availableCarb_g: 14
+    availableCarb_g: 13.8
   glycemic:
     gi: 44
     gl: 6
@@ -122,7 +122,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: D
     points: 13
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
-    nr: 43.4
-    lim: 7
+    nrf: 35.9
+    nr: 42.8
+    lim: 6.9
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 0.7
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 25
+        pct: 24
       - name: "walnuts"
-        pct: 18
+        pct: 19
       - name: "pumpkin seeds"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,35 +157,47 @@ nutrition:
     manganese: 40
     copper: 37
     magnesium: 23
-    iron: 16
+    iron: 15
     phosphorus: 15
     zinc: 11
   processing:
-    minimallyProcessedPct: 81.1
-    ultraProcessedPct: 18.9
+    minimallyProcessedPct: 81.4
+    ultraProcessedPct: 18.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.422
+    load: 1.461
     ratios:
-      oligos: 1.328
-      fructose: 0.055
-      polyols: 0.129
+      oligos: 1.285
+      fructose: 0.052
+      polyols: 0.297
       lactose: 0.004
     perServing:
-      fructan_g: 0.207
-      gos_g: 0.124
+      fructan_g: 0.202
+      gos_g: 0.121
       excessFructose_g: 0.008
       lactose_g: 0.004
-      sorbitol_g: 0.026
+      sorbitol_g: 0.059
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

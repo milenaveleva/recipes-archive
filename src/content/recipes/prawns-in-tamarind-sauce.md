@@ -85,7 +85,7 @@ ingredients:
     item: vegetable oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: fried
   - raw: 320 g brown rice, dry, for serving
@@ -100,15 +100,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 587
-    energyKj: 2457
+    energyKj: 2456
     protein_g: 47.9
     fat_g: 10.4
     satFat_g: 1.7
-    carbs_g: 76.4
+    carbs_g: 76.3
     fiber_g: 3.1
     sugar_g: 14.8
     sodium_mg: 2363
-    availableCarb_g: 73.3
+    availableCarb_g: 73.2
   glycemic:
     gi: 61
     gl: 45
@@ -162,8 +162,8 @@ nutrition:
     potassium: 18
     pantothenicAcid: 14
     iron: 13
-    calcium: 12
     vitK: 11
+    calcium: 11
   processing:
     minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
@@ -173,16 +173,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.567
+    load: 6.357
     ratios:
-      oligos: 2.038
-      fructose: 5.538
+      oligos: 1.601
+      fructose: 5.546
       polyols: 0.01
       lactose: 0
     perServing:
-      fructan_g: 0.346
-      gos_g: 0.078
-      excessFructose_g: 0.831
+      fructan_g: 0.275
+      gos_g: 0.062
+      excessFructose_g: 0.832
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
@@ -190,6 +190,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -49,7 +49,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp matcha powder
@@ -82,24 +82,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 125
-    energyKj: 523
+    energyKcal: 120
+    energyKj: 503
     protein_g: 2.4
-    fat_g: 3.6
-    satFat_g: 0.4
-    carbs_g: 22.4
+    fat_g: 1.4
+    satFat_g: 0.2
+    carbs_g: 26
     fiber_g: 1.8
-    sugar_g: 12
-    sodium_mg: 137
-    availableCarb_g: 20.7
+    sugar_g: 13.1
+    sodium_mg: 128
+    availableCarb_g: 24.3
   glycemic:
-    gi: 66
-    gl: 14
+    gi: 67
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 4
@@ -113,49 +113,49 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 58
-    lim: 20.5
+    nrf: 37.7
+    nr: 57.7
+    lim: 20
     penalties:
-      satFat: 1.7
-      freeSugar: 14
-      sodium: 4.8
+      satFat: 0.8
+      freeSugar: 14.6
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 48
+        pct: 46
       - name: "honey"
-        pct: 26
+        pct: 27
       - name: "agar powder"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 74
     manganese: 20
     folate: 17
-    magnesium: 17
-    vitE: 13
-    iron: 13
+    magnesium: 16
+    iron: 12
     copper: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 52.3
-    ultraProcessedPct: 47.7
+    minimallyProcessedPct: 54.4
+    ultraProcessedPct: 45.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.924
+    load: 3.853
     ratios:
-      oligos: 0.512
+      oligos: 0.371
       fructose: 3.668
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.077
-      gos_g: 0.053
+      fructan_g: 0.059
+      gos_g: 0.044
       excessFructose_g: 0.55
       lactose_g: 0
       sorbitol_g: 0
@@ -164,7 +164,15 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

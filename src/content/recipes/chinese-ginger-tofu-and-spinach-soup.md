@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: shiitake mushrooms
     grams: 150
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: boiled
   - raw: 30 g ginger
@@ -99,7 +99,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 3 spring onions
@@ -116,7 +116,7 @@ ingredients:
     unit: g
     item: sesame seeds
     grams: 10
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 1 red chilli pepper
@@ -129,19 +129,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 763
-    protein_g: 14.5
-    fat_g: 10.6
-    satFat_g: 1.7
-    carbs_g: 11.9
-    fiber_g: 3.9
+    energyKcal: 177
+    energyKj: 742
+    protein_g: 14.4
+    fat_g: 10.8
+    satFat_g: 1.8
+    carbs_g: 10.3
+    fiber_g: 4.3
     sugar_g: 3.7
-    sodium_mg: 1071
-    availableCarb_g: 8
+    sodium_mg: 1068
+    availableCarb_g: 6.1
   glycemic:
-    gi: 20
-    gl: 2
+    gi: 22
+    gl: 1
     giBand: low
     glBand: low
     glBasis: meal
@@ -154,41 +154,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 8
     band: high
-    nrf: 72.5
-    nr: 103
-    lim: 30.5
+    nrf: 72.4
+    nr: 104.1
+    lim: 31.7
     penalties:
-      satFat: 4.7
-      freeSugar: 0.3
-      sodium: 25.5
+      satFat: 5
+      freeSugar: 0.6
+      sodium: 26.2
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 46
+        pct: 47
       - name: "sesame oil"
         pct: 17
       - name: "sesame seeds"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 225
-    manganese: 60
-    copper: 53
+    manganese: 59
+    copper: 45
     selenium: 30
     vitA: 29
     pantothenicAcid: 29
-    calcium: 29
-    riboflavin: 24
-    iron: 24
+    calcium: 27
     magnesium: 24
+    riboflavin: 23
+    iron: 23
     vitB6: 22
     folate: 22
     zinc: 19
@@ -196,9 +196,9 @@ nutrition:
     phosphorus: 17
     niacin: 16
     thiamin: 14
-    potassium: 14
+    potassium: 13
   processing:
-    minimallyProcessedPct: 45.5
+    minimallyProcessedPct: 44
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -206,16 +206,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.229
+    load: 5.928
     ratios:
-      oligos: 5.942
-      fructose: 0.221
+      oligos: 5.636
+      fructose: 0.23
       polyols: 0.353
       lactose: 0
     perServing:
-      fructan_g: 1.113
-      gos_g: 0.132
-      excessFructose_g: 0.033
+      fructan_g: 1.053
+      gos_g: 0.131
+      excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0.01
       mannitol_g: 0.06
@@ -223,6 +223,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -71,7 +71,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp black pepper
@@ -96,18 +96,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1341
+    energyKcal: 320
+    energyKj: 1338
     protein_g: 6.7
     fat_g: 22.9
     satFat_g: 2.6
     carbs_g: 25.9
     fiber_g: 5.4
     sugar_g: 11.9
-    sodium_mg: 1134
+    sodium_mg: 1124
     availableCarb_g: 20.5
   glycemic:
-    gi: 59
+    gi: 60
     gl: 12
     giBand: medium
     glBand: low
@@ -129,12 +129,12 @@ nutrition:
     score: 2
     band: poor
     nrf: 20
-    nr: 39.5
+    nr: 39.6
     lim: 19.5
     penalties:
       satFat: 4
-      freeSugar: 0.1
-      sodium: 15.4
+      freeSugar: 0.2
+      sodium: 15.3
     coverage: 1
     energySources:
       - name: "shallots"
@@ -142,7 +142,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "hazelnuts"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,23 +160,23 @@ nutrition:
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 79.3
-    ultraProcessedPct: 18
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 17.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 62.091
+    load: 61.724
     ratios:
-      oligos: 60.841
+      oligos: 60.474
       fructose: 2.5
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 11.733
-      gos_g: 0.471
+      gos_g: 0.397
       excessFructose_g: 0.375
       lactose_g: 0
       sorbitol_g: 0
@@ -185,7 +185,12 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -5,11 +5,10 @@
  * review).
  *
  * Order: a hand decision in filter-overrides/<table>.json ("<source>:<code>" → { keep, reason })
- * wins;
- * then the data, dish and category rules; then the keep-list of named ingredients
- * (leavening, pectin, plain sweeteners, mayonnaise, whole-wheat buns, plain protein powder,
- * collagen and gelatine), which no later rule may remove; then the remaining drop rules, first
- * match wins; a food no rule drops is kept.
+ * wins; then the data rules and the land-animal meat categories; then the keep-list of named
+ * ingredients (leavening, pectin, plain sweeteners, mayonnaise, whole-wheat buns, plain protein
+ * powder, collagen and gelatine), which no later rule may remove; then the remaining drop rules
+ * (dish and category first), first match wins; a food no rule drops is kept.
  *
  * Drop rules:
  *   - data: no energy, or none of protein, fat and carbohydrate, or every core value zero (a
@@ -31,7 +30,7 @@
  *     reviewed drop list in scripts/usda-curation-drop.json), sweetened, flavoured, fortified, enriched, instant,
  *     imitation, substitute, carbonated, nectar, breaded or battered, drink mixes, margarine and
  *     shortening, processed potato products, frog legs, lemonade, meatless analogues, macaroni and
- *     cheese
+ *     cheese, restaurant and cafe/bakery products
  *   - drink: soft drinks, milk teas, coffee drinks, smoothies and other ready drinks (juices, plant
  *     drinks, tea, coffee, wine and water stay)
  *   - dish (by name): soups, pizzas, sandwiches, burgers, salads, dressings, stews, filled and
@@ -108,7 +107,7 @@ const MILK = /^((whole|skim(med)?|semi[- ]skim(med)?|low[- ]fat|full[- ]fat|fres
 const MILK_EXCEPT = /\b(cheese|yogh?urt|yogourt|quark|kefir|skyr|cream(?! of)|butter(?! ?milk)|bread|breads|rolls?|buns?|chocolate|curd|whey|ghee|tofu|dessert|pudding|soup|sauce|coffee|tea|dulce)\b/i;
 const PLANT_MILK = /\b(oat|almond|soy|soya|rice|coconut|cashew|hemp|pea|hazelnut|spelt|quinoa|macadamia|flax|plant[- ]based)\b/i;
 
-const PROCESSED = /(?<![a-z])sweetened\b|(?<![a-z])flavou?r(ed|s)?\b|(?<![a-z])fortified\b|(?<![a-z])enriched\b|(?<![a-z])instant\b|\bimitation\b|\bsubstitutes?\b|\bcarbonated\b|\bnectar\b|\bbreaded\b|\bbatter(ed|-dipped)?\b|\bpar[- ]fried\b|\bdrink mix|\bcocktail mix|\b(soft|energy|sports) drinks?\b|\bmargarine|^shortening|\bmeatless\b|\bfrog legs?\b|\blemonade\b|macaroni and cheese|\bfast food\b|\brestaurant\b|\bmicrowav|ultraviolet|\boverripe\b|with added (vitamins?|minerals?|calcium|iron|vitamin [a-z]|fib(re|er)|protein|omega)|(vitamins?|calcium|iron) added|\bdiet\b|low calorie|\bspread(s|able)?\b(?!.*\b(nut|peanut|almond|cashew|hazelnut|sesame|tahini|seed)\b)|\bfat spread|\b(high[- ]fructose|fructose-glucose|glucose-fructose|glucose|corn) syrup|\b(aspartame?|sucralose|saccharin|acesulfame|cyclamate|stevia|sweeteners?)\b|\bbreakfast cereals?\b|\bmuesli\b|\bgranola\b|\bgratin\b|\bquorn\b|\bspritzer\b|\bwith cola\b|\bshandy\b|\brusks?\b|\bcornets?\b|\bcandied\b|\bglazed\b|\b(apple|banana|fruit|vegetable|kale|potato|corn|tortilla) (chips|crisps)\b|\bin (light |heavy |extra light )?syrup\b|\bsyrup pack\b|\bwith sugars?\b|\bw\/ sugar\b|\bsugared\b|\b(added|with) sugar\b|\bpopcorn\b|\bpretzels?\b|\b(prawn|shrimp|fish|rice) crackers?\b(?!.*\bplain\b)|\b(peanut|corn|cheese|rice) puffs\b|\bcheese (doodles|curls|puffs|balls)\b|\bcorn snacks?\b|\bsnacks?\b|\(average\)|\baverage of\b/i;
+const PROCESSED = /(?<![a-z])sweetened\b|(?<![a-z])flavou?r(ed|s)?\b|(?<![a-z])fortified\b|(?<![a-z])enriched\b|(?<![a-z])instant\b|\bimitation\b|\bsubstitutes?\b|\bcarbonated\b|\bnectar\b|\bbreaded\b|\bbatter(ed|-dipped)?\b|\bpar[- ]fried\b|\bdrink mix|\bcocktail mix|\b(soft|energy|sports) drinks?\b|\bmargarine|^shortening|\bmeatless\b|\bfrog legs?\b|\blemonade\b|macaroni and cheese|\bfast food\b|\brestaurant\b|\bcaf[eé]\/bakery\b|\bmicrowav|ultraviolet|\boverripe\b|with added (vitamins?|minerals?|calcium|iron|vitamin [a-z]|fib(re|er)|protein|omega)|(vitamins?|calcium|iron) added|\bdiet\b|low calorie|\bspread(s|able)?\b(?!.*\b(nut|peanut|almond|cashew|hazelnut|sesame|tahini|seed)\b)|\bfat spread|\b(high[- ]fructose|fructose-glucose|glucose-fructose|glucose|corn) syrup|\b(aspartame?|sucralose|saccharin|acesulfame|cyclamate|stevia|sweeteners?)\b|\bbreakfast cereals?\b|\bmuesli\b|\bgranola\b|\bgratin\b|\bquorn\b|\bspritzer\b|\bwith cola\b|\bshandy\b|\brusks?\b|\bcornets?\b|\bcandied\b|\bglazed\b|\b(apple|banana|fruit|vegetable|kale|potato|corn|tortilla) (chips|crisps)\b|\bin (light |heavy |extra light )?syrup\b|\bsyrup pack\b|\bwith sugars?\b|\bw\/ sugar\b|\bsugared\b|\b(added|with) sugar\b|\bpopcorn\b|\bpretzels?\b|\b(prawn|shrimp|fish|rice) crackers?\b(?!.*\bplain\b)|\b(peanut|corn|cheese|rice) puffs\b|\bcheese (doodles|curls|puffs|balls)\b|\bcorn snacks?\b|\bsnacks?\b|\(average\)|\baverage of\b/i;
 // Phrases that negate a PROCESSED word; removed before PROCESSED is tested.
 const NEGATED = /\b(un|not |no added |non-?|no |without (added )?)(sweetened|flavou?red|fortified|enriched|sugars?)\b|\b(no|without) (added )?sugars?( added)?\b|\bfortified wines?\b/gi;
 const POTATO_PRODUCT = /\bpotato(es)?\b.*\b(hash browns?|o'?brien|au gratin|scalloped|puffs?|chips?|crisps|tots?|pancakes?|salad|french fr|fries|wedges|croquettes?|mashed, (dehydrated|granules|flakes))\b|\b(french fries|potato chips|potato crisps)\b/i;
@@ -168,12 +167,14 @@ export function filterFood(food) {
     if (CURATION_DROP_IDS.has(food.fdcId)) return { keep: false, rule: 'processed: USDA reviewed drop list' };
     if (EXCLUDE_IDS.has(food.fdcId) || (isBranded({ description: name }) && !KEEP_IDS.has(food.fdcId))) return { keep: false, rule: 'processed: brand' };
   }
+  // A land-animal meat category drops a food even when its name hits the keep-list ("Beer ham").
+  const category = categoryOf(food);
+  if (MEAT_CATEGORIES.has(category)) return { keep: false, rule: `category: ${category}` };
   if (KEEP.some((re) => re.test(name))) return { keep: true, rule: 'keep-list' };
 
   // A bread the table computes from a recipe is still a bread.
   if (food.kind === 'dish' && !(BREAD.test(name) && !COMPOSITE.test(name))) return { keep: false, rule: 'dish' };
-  const category = categoryOf(food);
-  if (MEAT_CATEGORIES.has(category) || DROP_CATEGORIES.has(category)) return { keep: false, rule: `category: ${category}` };
+  if (DROP_CATEGORIES.has(category)) return { keep: false, rule: `category: ${category}` };
   if (MEAT.test(name) && !MEAT_EXCEPT.test(name)) return { keep: false, rule: `meat: ${name.match(MEAT)[0]}` };
   if (OFFAL.test(name) && !OFFAL_EXCEPT.test(name)) return { keep: false, rule: `offal: ${name.match(OFFAL)[0]}` };
   if (SUPPLEMENT.test(name)) return { keep: false, rule: `supplement: ${name.match(SUPPLEMENT)[0]}` };

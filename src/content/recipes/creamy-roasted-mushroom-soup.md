@@ -117,24 +117,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1873
+    energyKcal: 446
+    energyKj: 1864
     protein_g: 17.1
     fat_g: 25.7
-    satFat_g: 4
-    carbs_g: 44.7
-    fiber_g: 8.1
-    sugar_g: 12.2
-    sodium_mg: 286
-    availableCarb_g: 36.6
+    satFat_g: 4.1
+    carbs_g: 44
+    fiber_g: 8.3
+    sugar_g: 12.3
+    sodium_mg: 285
+    availableCarb_g: 35.7
   glycemic:
-    gi: 38
-    gl: 14
+    gi: 37
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 20
   nutriScore:
     grade: A
     points: -1
@@ -149,17 +149,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
-    nr: 43
+    nrf: 34.8
+    nr: 42.6
     lim: 7.7
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0.4
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 32
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 27
       - name: "butter beans"
@@ -194,16 +194,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.425
+    load: 40.061
     ratios:
-      oligos: 35.987
-      fructose: 0.912
+      oligos: 34.608
+      fructose: 0.942
       polyols: 9.964
       lactose: 0
     perServing:
-      fructan_g: 5.994
-      gos_g: 1.896
-      excessFructose_g: 0.137
+      fructan_g: 5.725
+      gos_g: 1.89
+      excessFructose_g: 0.141
       lactose_g: 0
       sorbitol_g: 0.207
       mannitol_g: 3.778
@@ -211,8 +211,18 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

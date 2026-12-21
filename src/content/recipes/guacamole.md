@@ -75,21 +75,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 136
-    energyKj: 568
-    protein_g: 2.1
-    fat_g: 11.1
-    satFat_g: 1.6
-    carbs_g: 10.1
-    fiber_g: 5.8
-    sugar_g: 2.2
-    sodium_mg: 47
-    availableCarb_g: 4.3
+    energyKcal: 124
+    energyKj: 519
+    protein_g: 2
+    fat_g: 10.1
+    satFat_g: 2.1
+    carbs_g: 8.7
+    fiber_g: 4.3
+    sugar_g: 2.1
+    sodium_mg: 43
+    availableCarb_g: 4.4
   glycemic:
     gi: 34
     gl: 1
@@ -100,41 +100,41 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 50.7
-    nr: 58.3
-    lim: 7.6
+    nrf: 46.7
+    nr: 56.9
+    lim: 10.2
     penalties:
-      satFat: 5.9
+      satFat: 8.6
       freeSugar: 0.1
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 88
+        pct: 87
       - name: "shallot"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     pantothenicAcid: 22
     copper: 19
-    vitC: 18
+    vitC: 17
     folate: 17
     vitK: 16
     vitB6: 16
-    vitE: 12
+    vitE: 11
     niacin: 10
     potassium: 10
   processing:
@@ -146,16 +146,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.844
+    load: 5.742
     ratios:
-      oligos: 5.549
-      fructose: 0.588
+      oligos: 5.445
+      fructose: 0.59
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 1.087
+      fructan_g: 1.066
       gos_g: 0.023
-      excessFructose_g: 0.088
+      excessFructose_g: 0.089
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -163,6 +163,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -106,7 +106,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -138,24 +138,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1822
+    energyKcal: 434
+    energyKj: 1818
     protein_g: 12.4
     fat_g: 21.2
     satFat_g: 2.8
-    carbs_g: 52.9
-    fiber_g: 6.1
-    sugar_g: 7.3
-    sodium_mg: 1566
-    availableCarb_g: 46.7
+    carbs_g: 52.7
+    fiber_g: 6.2
+    sugar_g: 7.4
+    sodium_mg: 1556
+    availableCarb_g: 44.3
   glycemic:
-    gi: 52
+    gi: 54
     gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 63
   nutriScore:
     grade: B
     points: 2
@@ -170,12 +170,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.7
-    nr: 38.6
-    lim: 18.9
+    nrf: 19.6
+    nr: 38.5
+    lim: 19
     penalties:
       satFat: 3.2
-      freeSugar: 0.1
+      freeSugar: 0.2
       sodium: 15.6
     coverage: 1
     energySources:
@@ -203,27 +203,27 @@ nutrition:
     potassium: 23
     manganese: 22
     magnesium: 19
-    vitC: 17
+    vitC: 16
     iron: 15
   processing:
-    minimallyProcessedPct: 50
-    ultraProcessedPct: 13.2
+    minimallyProcessedPct: 50.1
+    ultraProcessedPct: 13.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.666
+    load: 20.984
     ratios:
-      oligos: 15.249
-      fructose: 1.147
+      oligos: 14.563
+      fructose: 1.154
       polyols: 11.688
       lactose: 0
     perServing:
-      fructan_g: 2.746
-      gos_g: 0.396
-      excessFructose_g: 0.172
+      fructan_g: 2.685
+      gos_g: 0.32
+      excessFructose_g: 0.173
       lactose_g: 0
       sorbitol_g: 0.335
       mannitol_g: 4.34
@@ -231,7 +231,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

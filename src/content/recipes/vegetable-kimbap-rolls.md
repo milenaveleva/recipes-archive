@@ -61,7 +61,7 @@ ingredients:
     item: sesame seeds
     grams: 3
     milliliters: 4.92892
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp sesame oil
@@ -79,7 +79,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp low-sodium soy sauce
@@ -102,18 +102,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1919
+    energyKcal: 460
+    energyKj: 1923
     protein_g: 11.5
-    fat_g: 8.4
+    fat_g: 8.6
     satFat_g: 1.4
-    carbs_g: 85.8
+    carbs_g: 85.7
     fiber_g: 6.4
-    sugar_g: 4
-    sodium_mg: 770
-    availableCarb_g: 79.4
+    sugar_g: 4.1
+    sodium_mg: 767
+    availableCarb_g: 79.2
   glycemic:
-    gi: 66
+    gi: 67
     gl: 53
     giBand: medium
     glBand: high
@@ -127,14 +127,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 42.2
+    nrf: 34.3
+    nr: 43
     lim: 8.8
     penalties:
       satFat: 1.5
@@ -149,22 +149,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 187
+    manganese: 186
     vitK: 79
-    copper: 49
     magnesium: 48
+    copper: 44
     vitA: 40
     vitB12: 40
     vitB6: 38
-    thiamin: 36
+    thiamin: 35
     niacin: 33
     pantothenicAcid: 31
-    phosphorus: 27
+    phosphorus: 28
     zinc: 25
-    iron: 22
-    riboflavin: 16
+    iron: 21
+    riboflavin: 15
     potassium: 15
     folate: 14
+    vitE: 12
+    vitC: 10
   processing:
     minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
@@ -174,14 +176,14 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.045
+    load: 2.039
     ratios:
-      oligos: 0.943
+      oligos: 0.931
       fructose: 0.773
-      polyols: 0.801
+      polyols: 0.8
       lactose: 0
     perServing:
-      fructan_g: 0.142
+      fructan_g: 0.14
       gos_g: 0.097
       excessFructose_g: 0.116
       lactose_g: 0
@@ -191,7 +193,9 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

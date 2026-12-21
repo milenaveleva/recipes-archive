@@ -117,7 +117,7 @@ ingredients:
     unit: medium
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp extra virgin olive oil
@@ -141,29 +141,29 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1163
-    energyKj: 4865
-    protein_g: 47.6
+    energyKcal: 1153
+    energyKj: 4823
+    protein_g: 47.7
     fat_g: 77.4
     satFat_g: 19.5
-    carbs_g: 78.1
-    fiber_g: 9.7
-    sugar_g: 6.9
-    sodium_mg: 1597
-    availableCarb_g: 68.4
+    carbs_g: 75.7
+    fiber_g: 10.2
+    sugar_g: 6.4
+    sodium_mg: 1587
+    availableCarb_g: 65.4
   glycemic:
-    gi: 46
-    gl: 31
+    gi: 45
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 78
   nutriScore:
     grade: D
     points: 11
@@ -178,11 +178,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.9
-    nr: 36.2
+    nrf: 21.6
+    nr: 36
     lim: 14.4
     penalties:
-      satFat: 8.4
+      satFat: 8.5
       freeSugar: 0
       sodium: 6
     coverage: 1
@@ -190,9 +190,9 @@ nutrition:
       - name: "whole-wheat pasta"
         pct: 24
       - name: "olive oil"
-        pct: 17
+        pct: 18
       - name: "pine nuts"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -201,8 +201,8 @@ nutrition:
     vitK: 123
     copper: 101
     phosphorus: 82
-    calcium: 80
-    vitE: 72
+    calcium: 77
+    vitE: 71
     zinc: 64
     magnesium: 51
     niacin: 38
@@ -214,10 +214,10 @@ nutrition:
     pantothenicAcid: 26
     vitB12: 24
     folate: 18
-    vitC: 17
     potassium: 13
+    vitC: 12
   processing:
-    minimallyProcessedPct: 63.3
+    minimallyProcessedPct: 63.1
     ultraProcessedPct: 9.9
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -225,16 +225,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.317
+    load: 32.97
     ratios:
-      oligos: 36.771
-      fructose: 0.673
+      oligos: 32.383
+      fructose: 0.755
       polyols: 0.307
       lactose: 0.112
     perServing:
-      fructan_g: 6.838
-      gos_g: 0.634
-      excessFructose_g: 0.101
+      fructan_g: 6.123
+      gos_g: 0.471
+      excessFructose_g: 0.113
       lactose_g: 0.112
       sorbitol_g: 0
       mannitol_g: 0.061
@@ -242,7 +242,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

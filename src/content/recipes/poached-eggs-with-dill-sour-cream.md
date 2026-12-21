@@ -89,7 +89,7 @@ ingredients:
     item: fine salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -111,8 +111,8 @@ nutrition:
     satFat_g: 5.5
     carbs_g: 44.7
     fiber_g: 4.9
-    sugar_g: 1.5
-    sodium_mg: 567
+    sugar_g: 1.7
+    sodium_mg: 566
     availableCarb_g: 39.8
   glycemic:
     gi: 62
@@ -184,15 +184,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.588
+    load: 2.71
     ratios:
-      oligos: 2.208
+      oligos: 2.329
       fructose: 0.513
-      polyols: 0.024
+      polyols: 0.023
       lactose: 0.225
     perServing:
       fructan_g: 0.221
-      gos_g: 0.441
+      gos_g: 0.477
       excessFructose_g: 0.077
       lactose_g: 0.225
       sorbitol_g: 0.005
@@ -201,7 +201,10 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -97,7 +97,7 @@ ingredients:
     item: sunflower oil
     note: for frying
     grams: 30
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 160 g brown jasmine rice, dry
@@ -138,19 +138,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 959
-    energyKj: 4013
+    energyKcal: 958
+    energyKj: 4009
     protein_g: 60.8
     fat_g: 26.1
     satFat_g: 3.9
-    carbs_g: 121.3
-    fiber_g: 8.4
+    carbs_g: 121
+    fiber_g: 8.5
     sugar_g: 20.4
     sodium_mg: 1235
-    availableCarb_g: 112.8
+    availableCarb_g: 112.4
   glycemic:
     gi: 64
-    gl: 72
+    gl: 71
     giBand: medium
     glBand: high
     glBasis: meal
@@ -171,7 +171,7 @@ nutrition:
     score: 4
     band: low
     nrf: 31
-    nr: 40.8
+    nr: 40.7
     lim: 9.8
     penalties:
       satFat: 2
@@ -203,13 +203,13 @@ nutrition:
     riboflavin: 29
     iron: 28
     potassium: 26
-    calcium: 24
+    calcium: 23
     choline: 20
     folate: 18
-    vitC: 17
+    vitC: 16
     vitA: 10
   processing:
-    minimallyProcessedPct: 72.5
+    minimallyProcessedPct: 72.4
     ultraProcessedPct: 27.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,16 +217,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.052
+    load: 6.428
     ratios:
-      oligos: 6.399
-      fructose: 0.805
+      oligos: 5.768
+      fructose: 0.819
       polyols: 0.5
       lactose: 0
     perServing:
-      fructan_g: 1.187
-      gos_g: 0.241
-      excessFructose_g: 0.121
+      fructan_g: 1.065
+      gos_g: 0.236
+      excessFructose_g: 0.123
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.1
@@ -234,6 +234,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

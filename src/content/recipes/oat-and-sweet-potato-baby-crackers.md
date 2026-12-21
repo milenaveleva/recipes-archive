@@ -29,7 +29,7 @@ ingredients:
   - raw: about 80-100 g ground rolled oats
     item: about 80-100 g ground rolled oats
     grams: 90
-    fdcId: 169705
+    fdcId: 84006136
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp baking oil
@@ -38,21 +38,21 @@ ingredients:
     item: baking oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 52
-    energyKj: 216
-    protein_g: 1.2
-    fat_g: 2.2
+    energyKcal: 54
+    energyKj: 225
+    protein_g: 0.9
+    fat_g: 2.4
     satFat_g: 0.4
-    carbs_g: 6.8
-    fiber_g: 1.1
-    sugar_g: 0.7
-    sodium_mg: 8
-    availableCarb_g: 5.8
+    carbs_g: 7.6
+    fiber_g: 0.9
+    sugar_g: 0.8
+    sodium_mg: 7
+    availableCarb_g: 6.7
   glycemic:
     gi: 51
     gl: 3
@@ -62,8 +62,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -72,28 +72,27 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.5
-    nr: 49.6
-    lim: 4.1
+    score: 4
+    band: low
+    nrf: 30.4
+    nr: 34.7
+    lim: 4.3
     penalties:
-      satFat: 3.4
+      satFat: 3.8
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "about 80-100 g ground rolled oats"
-        pct: 45
+        pct: 42
       - name: "baking oil"
-        pct: 31
+        pct: 30
       - name: "sweet potato"
-        pct: 24
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 14
-    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -103,14 +102,14 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.243
+    load: 0.263
     ratios:
-      oligos: 0.243
+      oligos: 0.263
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.046
+      fructan_g: 0.05
       gos_g: 0.019
       excessFructose_g: 0
       lactose_g: 0
@@ -120,6 +119,14 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

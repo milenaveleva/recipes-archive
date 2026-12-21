@@ -90,16 +90,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 450
+    energyKcal: 106
+    energyKj: 442
     protein_g: 3.7
     fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 24
-    fiber_g: 6.1
-    sugar_g: 8.9
-    sodium_mg: 464
-    availableCarb_g: 18
+    carbs_g: 23.4
+    fiber_g: 6.3
+    sugar_g: 9.1
+    sodium_mg: 463
+    availableCarb_g: 17.2
   glycemic:
     gi: 68
     gl: 12
@@ -115,28 +115,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 8
     band: high
-    nrf: 84.9
-    nr: 104.8
-    lim: 20
+    nrf: 83.8
+    nr: 104.1
+    lim: 20.3
     penalties:
       satFat: 0.8
       freeSugar: 0.4
-      sodium: 18.8
+      sodium: 19.1
     coverage: 1
     energySources:
       - name: "dried red chillies"
-        pct: 45
+        pct: 46
       - name: "lemongrass"
-        pct: 18
+        pct: 19
       - name: "shallot"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -147,10 +147,10 @@ nutrition:
     riboflavin: 18
     copper: 18
     iron: 17
-    vitC: 12
     potassium: 12
     niacin: 11
-    magnesium: 11
+    vitC: 10
+    magnesium: 10
   processing:
     minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
@@ -160,16 +160,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.416
+    load: 18.208
     ratios:
-      oligos: 18.983
-      fructose: 0.56
+      oligos: 17.705
+      fructose: 0.7
       polyols: 0.307
       lactose: 0
     perServing:
-      fructan_g: 3.714
-      gos_g: 0.082
-      excessFructose_g: 0.084
+      fructan_g: 3.465
+      gos_g: 0.076
+      excessFructose_g: 0.105
       lactose_g: 0
       sorbitol_g: 0.061
       mannitol_g: 0
@@ -177,7 +177,18 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

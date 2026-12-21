@@ -54,19 +54,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 93
-    energyKj: 388
-    protein_g: 1.8
-    fat_g: 4.4
-    satFat_g: 0.6
-    carbs_g: 12
+    energyKcal: 87
+    energyKj: 363
+    protein_g: 1.9
+    fat_g: 1.7
+    satFat_g: 0.3
+    carbs_g: 16.5
     fiber_g: 1.5
-    sugar_g: 5.2
-    sodium_mg: 68
-    availableCarb_g: 10.5
+    sugar_g: 6.7
+    sodium_mg: 58
+    availableCarb_g: 15.1
   glycemic:
     gi: 67
-    gl: 7
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
@@ -79,25 +79,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 78.7
-    nr: 86.1
-    lim: 7.3
+    nrf: 81.9
+    nr: 87.6
+    lim: 5.7
     penalties:
-      satFat: 3.2
-      freeSugar: 0.9
-      sodium: 3.2
+      satFat: 1.8
+      freeSugar: 1
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 81
+        pct: 79
       - name: "pumpkin purée"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -105,23 +105,23 @@ nutrition:
     manganese: 12
     copper: 11
   processing:
-    minimallyProcessedPct: 0.9
-    ultraProcessedPct: 80.8
+    minimallyProcessedPct: 1
+    ultraProcessedPct: 79.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.718
+    load: 2.735
     ratios:
-      oligos: 0.686
+      oligos: 0.718
       fructose: 0
       polyols: 2.376
       lactose: 0
     perServing:
-      fructan_g: 0.114
-      gos_g: 0.058
+      fructan_g: 0.12
+      gos_g: 0.06
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
@@ -130,6 +130,14 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

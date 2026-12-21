@@ -74,7 +74,7 @@ ingredients:
     item: sea salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: ½ tsp ground black pepper
@@ -103,22 +103,22 @@ nutrition:
     protein_g: 3.8
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 31.9
+    carbs_g: 31.8
     fiber_g: 4.7
     sugar_g: 3
-    sodium_mg: 1214
+    sodium_mg: 1194
     availableCarb_g: 27.2
   glycemic:
     gi: 73
-    gl: 20
+    gl: 19
     giBand: high
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -130,13 +130,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.2
-    nr: 88.7
-    lim: 38.5
+    nrf: 51
+    nr: 88.8
+    lim: 37.8
     penalties:
       satFat: 0.4
       freeSugar: 0.3
-      sodium: 37.8
+      sodium: 37.2
     coverage: 1
     energySources:
       - name: "potato"
@@ -168,14 +168,14 @@ nutrition:
     lowFodmap: false
     load: 2.463
     ratios:
-      oligos: 2.269
-      fructose: 0.077
-      polyols: 0.311
+      oligos: 2.268
+      fructose: 0.08
+      polyols: 0.31
       lactose: 0
     perServing:
       fructan_g: 0.444
       gos_g: 0.01
-      excessFructose_g: 0.011
+      excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.06
@@ -183,6 +183,10 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

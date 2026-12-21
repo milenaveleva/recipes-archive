@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: goat cheese
     grams: 80
-    fdcId: 173435
+    fdcId: 87000098
     matchConfidence: high
     cooking: raw
   - raw: 40 g arugula
@@ -107,7 +107,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 2
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -119,75 +119,76 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1777
-    protein_g: 13.5
-    fat_g: 35.6
-    satFat_g: 9.6
-    carbs_g: 16.6
-    fiber_g: 5.4
-    sugar_g: 7.9
-    sodium_mg: 639
-    availableCarb_g: 11.3
+    energyKcal: 441
+    energyKj: 1845
+    protein_g: 13
+    fat_g: 37.7
+    satFat_g: 9.9
+    carbs_g: 15.6
+    fiber_g: 5.1
+    sugar_g: 8.5
+    sodium_mg: 619
+    availableCarb_g: 10.3
   glycemic:
-    gi: 32
-    gl: 4
+    gi: 29
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 29
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 3
-    band: low
-    nrf: 21.5
-    nr: 40.7
-    lim: 19.2
+    score: 2
+    band: poor
+    nrf: 17.5
+    nr: 36.3
+    lim: 18.8
     penalties:
-      satFat: 11.2
-      freeSugar: 1.5
-      sodium: 6.5
+      satFat: 11.3
+      freeSugar: 1.4
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "pistachios"
-        pct: 26
+        pct: 27
       - name: "goat cheese"
-        pct: 25
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 75
-    vitB6: 36
+    copper: 44
     vitK: 34
-    vitC: 28
-    manganese: 26
-    vitE: 22
-    riboflavin: 21
-    thiamin: 20
-    phosphorus: 20
+    vitB6: 30
+    vitC: 27
+    manganese: 25
+    vitE: 21
+    thiamin: 18
     folate: 18
-    iron: 18
+    phosphorus: 18
     vitA: 17
-    pantothenicAcid: 15
-    potassium: 15
-    magnesium: 14
-    calcium: 13
-    zinc: 13
+    potassium: 16
+    riboflavin: 15
+    iron: 13
+    magnesium: 13
+    selenium: 13
+    zinc: 11
+    pantothenicAcid: 10
+    calcium: 10
   processing:
-    minimallyProcessedPct: 75.1
+    minimallyProcessedPct: 73.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -195,23 +196,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.112
+    load: 8.577
     ratios:
-      oligos: 7.679
-      fructose: 1.338
-      polyols: 0.912
+      oligos: 7.085
+      fructose: 1.457
+      polyols: 0.911
       lactose: 0.616
     perServing:
-      fructan_g: 0.95
-      gos_g: 0.916
-      excessFructose_g: 0.201
+      fructan_g: 0.836
+      gos_g: 0.912
+      excessFructose_g: 0.218
       lactose_g: 0.616
-      sorbitol_g: 0.215
+      sorbitol_g: 0.214
       mannitol_g: 0.15
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

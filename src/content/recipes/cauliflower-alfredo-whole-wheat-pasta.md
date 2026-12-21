@@ -98,7 +98,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -110,24 +110,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1715
-    protein_g: 16.1
-    fat_g: 10
-    satFat_g: 1.5
-    carbs_g: 71.3
-    fiber_g: 11.5
-    sugar_g: 6.1
-    sodium_mg: 362
-    availableCarb_g: 59.8
+    energyKcal: 406
+    energyKj: 1697
+    protein_g: 16.2
+    fat_g: 9.9
+    satFat_g: 1.4
+    carbs_g: 70.7
+    fiber_g: 11.7
+    sugar_g: 6.6
+    sodium_mg: 338
+    availableCarb_g: 57.5
   glycemic:
-    gi: 47
-    gl: 28
+    gi: 48
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
@@ -142,13 +142,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 50.2
-    lim: 5.7
+    nrf: 44.2
+    nr: 49.6
+    lim: 5.4
     penalties:
-      satFat: 1.8
+      satFat: 1.7
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -156,14 +156,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
       - name: "cauliflower"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 118
     selenium: 115
     thiamin: 72
-    vitC: 58
+    vitC: 53
     copper: 51
     niacin: 38
     folate: 34
@@ -174,8 +174,8 @@ nutrition:
     magnesium: 28
     phosphorus: 28
     riboflavin: 20
-    iron: 18
-    potassium: 13
+    iron: 17
+    potassium: 12
     vitE: 11
     choline: 10
   processing:
@@ -187,24 +187,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.813
+    load: 20.482
     ratios:
-      oligos: 9.711
-      fructose: 0.907
-      polyols: 17.051
+      oligos: 9.195
+      fructose: 0.679
+      polyols: 15.205
       lactose: 0
     perServing:
-      fructan_g: 1.883
-      gos_g: 0.119
-      excessFructose_g: 0.136
+      fructan_g: 1.784
+      gos_g: 0.115
+      excessFructose_g: 0.102
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 3.41
+      mannitol_g: 3.041
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

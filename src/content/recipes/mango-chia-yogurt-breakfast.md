@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: chia seeds
     grams: 40
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
   - raw: 30 g honey
@@ -65,16 +65,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1919
-    protein_g: 23.4
-    fat_g: 19.8
+    energyKcal: 441
+    energyKj: 1847
+    protein_g: 23.7
+    fat_g: 19.2
     satFat_g: 5.8
-    carbs_g: 52.2
-    fiber_g: 9.9
-    sugar_g: 41.4
-    sodium_mg: 76
-    availableCarb_g: 42.3
+    carbs_g: 51.2
+    fiber_g: 10.2
+    sugar_g: 39.7
+    sodium_mg: 70
+    availableCarb_g: 40.9
   glycemic:
     gi: 41
     gl: 17
@@ -82,7 +82,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 80
   nutriScore:
     grade: C
     points: 3
@@ -96,17 +96,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
-    nr: 54.1
-    lim: 12.4
+    nrf: 44.1
+    nr: 56.9
+    lim: 12.8
     penalties:
-      satFat: 6.4
-      freeSugar: 5.4
+      satFat: 6.5
+      freeSugar: 5.6
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 42
+        pct: 41
       - name: "chia seeds"
         pct: 21
       - name: "ripe mango"
@@ -114,23 +114,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    copper: 71
     vitB12: 63
-    vitC: 62
-    selenium: 57
-    copper: 54
-    riboflavin: 51
-    manganese: 43
+    vitC: 61
+    manganese: 57
+    riboflavin: 49
+    selenium: 42
     phosphorus: 38
-    calcium: 27
-    magnesium: 27
-    folate: 23
+    calcium: 28
+    magnesium: 26
+    folate: 24
     pantothenicAcid: 22
-    vitB6: 22
-    niacin: 21
-    zinc: 21
-    thiamin: 20
+    zinc: 22
+    vitB6: 21
+    niacin: 19
     vitE: 15
-    potassium: 14
+    potassium: 15
+    thiamin: 14
     iron: 12
     vitA: 10
   processing:
@@ -142,23 +142,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.224
+    load: 35.118
     ratios:
-      oligos: 1.452
+      oligos: 1.233
       fructose: 31.89
       polyols: 0
-      lactose: 5.216
+      lactose: 5.222
     perServing:
-      fructan_g: 0.214
-      gos_g: 0.2
+      fructan_g: 0.185
+      gos_g: 0.185
       excessFructose_g: 4.783
-      lactose_g: 5.216
+      lactose_g: 5.222
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
