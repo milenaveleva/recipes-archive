@@ -19,7 +19,7 @@
  *                  fallback family), times the species' processing factor.
  *   4. estimated — none by nature: lactose outside dairy foods, and every plant-only component
  *                  in animal foods, fats and oils, plain sugars and salt, water and spirits, and
- *                  purified isolates and starches (protein isolates, arrowroot, psyllium).
+ *                  purified isolates and starches (protein isolates, arrowroot and tapioca starch, psyllium).
  *   5. estimated — the median per gram of dry matter over the food's USDA category: every food
  *                  of the category with a measured or species value (the onion family and the
  *                  inulin roots left out as outliers); 0 when the category has none.
@@ -198,7 +198,7 @@ const isEgg = (f) => /\beggs?\b|\byolk|\balbumen/i.test(f.name) && /Dairy|Egg/.t
 const MILKY = /\b(milk|cream|cheese|butter|yog(h)?urt|yogourt|whey|ghee|kefir|curd|quark|skyr|lactose)\b/i;
 const INERT = /^((common|table|sea|kosher|rock|iodi[sz]ed|himalayan|flaky) )?salt\b|^(water|mineral water|beverages, water|sugar|white sugar|granulated sugar|cane sugar|caster sugar|icing sugar|powdered sugar|gelatin|baking soda|sodium bicarbonate|cream of tartar|vodka|gin|whisky|whiskey|rum|brandy|shochu|spirits?)\b/i;
 // Purified compounds and starches: the extraction leaves no oligosaccharides or polyols.
-const PURIFIED = /\b(protein isolate|collagen|creatine|liquid smoke|arrowroot (flour|starch|powder)|psyllium)\b/i;
+const PURIFIED = /\b(protein isolate|collagen|creatine|liquid smoke|(arrowroot|tapioca) (flour|starch|powder)|psyllium)\b/i;
 function zeroReason(f, field) {
   const cat = f.category ?? '';
   if (field === 'lactose_g' && !isDairy(f) && !MILKY.test(f.name)) return 'non-dairy';

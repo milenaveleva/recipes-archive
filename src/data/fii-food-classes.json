@@ -10948,6 +10948,148 @@
    "fsRule": "sweetener",
    "age": "starch"
   },
+  "9000148": {
+   "fs": 1,
+   "fsRule": "juice",
+   "age": "produce"
+  },
+  "9000149": {
+   "age": "starch"
+  },
+  "9000150": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true,
+   "age": "produce"
+  },
+  "9000151": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "age": "nut"
+  },
+  "9000152": {
+   "fs": 1,
+   "fsRule": "juice",
+   "age": "produce"
+  },
+  "9000153": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true,
+   "age": "produce"
+  },
+  "9000154": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true,
+   "age": "produce"
+  },
+  "9000155": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "age": "nut"
+  },
+  "9000156": {
+   "fv": true,
+   "age": "produce"
+  },
+  "9000157": {
+   "fv": true,
+   "age": "produce"
+  },
+  "9000158": {
+   "fv": true,
+   "age": "produce"
+  },
+  "9000160": {
+   "fv": true,
+   "age": "produce"
+  },
+  "9000161": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "age": "starch"
+  },
+  "9000162": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "age": "starch"
+  },
+  "9000163": {
+   "age": "starch"
+  },
+  "9000164": {
+   "age": "starch"
+  },
+  "9000166": {
+   "fs": 0,
+   "fsRule": "intact-plant"
+  },
+  "9000167": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true,
+   "age": "produce"
+  },
+  "9000168": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "age": "starch",
+   "ageCooked": "grilled"
+  },
+  "9000169": {
+   "fs": 1,
+   "fsRule": "sweetener"
+  },
+  "9000170": {
+   "fs": 0.5,
+   "fsRule": "last-resort",
+   "fv": true,
+   "age": "produce"
+  },
+  "9000171": {
+   "fs": 1,
+   "fsRule": "sweetener"
+  },
+  "9000172": {
+   "age": "starch"
+  },
+  "9000173": {
+   "fs": 0.5,
+   "fsRule": "last-resort",
+   "age": "starch",
+   "ageCooked": "baked"
+  },
+  "9000174": {
+   "fs": 0.5,
+   "fsRule": "last-resort",
+   "age": "starch",
+   "ageCooked": "baked"
+  },
+  "9000175": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true,
+   "age": "produce"
+  },
+  "9000176": {
+   "fv": true,
+   "age": "produce"
+  },
+  "9000177": {
+   "fs": 0.5,
+   "fsRule": "last-resort",
+   "fv": true,
+   "age": "produce"
+  },
+  "9000178": {
+   "fv": true,
+   "age": "produce"
+  },
+  "9000179": {
+   "fv": true,
+   "age": "produce"
+  },
   "81001001": {
    "fs": 0.42,
    "fsRule": "step5:grain",
