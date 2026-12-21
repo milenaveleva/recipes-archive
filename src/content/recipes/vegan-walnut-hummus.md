@@ -7,9 +7,9 @@ imageAlt: Vegan Walnut Hummus
 source:
   name: kifli.hu
   url: https://www.kifli.hu/sef/10405-vegan-dios-hummusz
-  kcalPerServing: 258
+  kcalPerServing: 516
 author: Pataky Péter
-servings: 8
+servings: 4
 prepTime: PT10M
 cookTime: PT1H35M
 totalTime: PT1H45M
@@ -116,21 +116,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1521
-    protein_g: 9.9
-    fat_g: 27.5
-    satFat_g: 3.4
-    carbs_g: 23.3
-    fiber_g: 5.7
-    sugar_g: 3.7
-    sodium_mg: 114
-    availableCarb_g: 17.6
+    energyKcal: 727
+    energyKj: 3042
+    protein_g: 19.8
+    fat_g: 54.9
+    satFat_g: 6.7
+    carbs_g: 46.6
+    fiber_g: 11.5
+    sugar_g: 7.3
+    sodium_mg: 229
+    availableCarb_g: 35.2
   glycemic:
     gi: 36
-    gl: 6
+    gl: 12
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
@@ -141,10 +141,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.05
+    aromaticAdjustment: -0.1
   balance:
     score: 3
     band: low
@@ -166,39 +166,44 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 79
-    copper: 66
-    folate: 44
-    thiamin: 29
-    phosphorus: 17
-    zinc: 16
-    vitE: 15
-    vitB6: 14
-    magnesium: 14
-    iron: 13
-    pantothenicAcid: 12
-    riboflavin: 11
+    manganese: 158
+    copper: 133
+    folate: 88
+    thiamin: 57
+    phosphorus: 34
+    zinc: 32
+    vitE: 31
+    vitB6: 29
+    magnesium: 27
+    iron: 26
+    pantothenicAcid: 24
+    riboflavin: 22
+    vitK: 18
+    niacin: 17
+    calcium: 14
+    potassium: 14
+    choline: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.417
+    load: 8.834
     ratios:
-      oligos: 4.365
-      fructose: 0.103
-      polyols: 0.001
+      oligos: 8.73
+      fructose: 0.205
+      polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.707
-      gos_g: 0.548
-      excessFructose_g: 0.015
+      fructan_g: 1.415
+      gos_g: 1.095
+      excessFructose_g: 0.031
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"

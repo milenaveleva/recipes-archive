@@ -8,7 +8,7 @@ source:
   name: kifli.hu
   url: https://www.kifli.hu/sef/14518-toszkan-csicseriborsos-farrosalata-gazdag-oszi-tal
 author: Kifli Kukták
-servings: 4
+servings: 2
 prepTime: PT15M
 cookTime: PT1H55M
 totalTime: PT2H10M
@@ -17,12 +17,12 @@ course: Main Course
 lists:
   - Kifli favourites
 ingredients:
-  - raw: 320 g farro, dry
-    quantity: 320
+  - raw: 160 g farro, dry
+    quantity: 160
     unit: g
     item: farro
     note: dry
-    grams: 320
+    grams: 160
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
@@ -113,77 +113,78 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2970
-    protein_g: 25.9
-    fat_g: 29.1
-    satFat_g: 5.9
-    carbs_g: 96.3
-    fiber_g: 13.8
-    sugar_g: 19.6
-    sodium_mg: 412
-    availableCarb_g: 82.4
+    energyKcal: 1145
+    energyKj: 4789
+    protein_g: 41.7
+    fat_g: 55.8
+    satFat_g: 11.3
+    carbs_g: 134.8
+    fiber_g: 21.8
+    sugar_g: 33.7
+    sodium_mg: 822
+    availableCarb_g: 113
   glycemic:
-    gi: 57
-    gl: 47
-    giBand: medium
+    gi: 54
+    gl: 61
+    giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 76
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.11
+    aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 41.2
-    lim: 6.7
+    nrf: 35.1
+    nr: 43.3
+    lim: 8.2
     penalties:
-      satFat: 4.1
+      satFat: 4.9
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 39
+        pct: 24
       - name: "chickpeas"
-        pct: 18
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 205
-    copper: 111
-    niacin: 48
-    magnesium: 48
-    vitK: 47
-    zinc: 47
-    thiamin: 43
-    phosphorus: 40
-    folate: 39
-    iron: 38
-    pantothenicAcid: 32
-    potassium: 32
-    vitE: 26
-    vitB6: 25
-    riboflavin: 23
-    vitC: 22
-    selenium: 20
-    calcium: 19
-    choline: 13
+    manganese: 320
+    copper: 182
+    vitK: 91
+    magnesium: 74
+    folate: 72
+    niacin: 67
+    thiamin: 65
+    zinc: 65
+    iron: 63
+    potassium: 58
+    phosphorus: 57
+    pantothenicAcid: 52
+    vitE: 47
+    vitC: 43
+    vitB6: 40
+    riboflavin: 39
+    calcium: 37
+    choline: 25
+    selenium: 23
+    vitA: 12
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,16 +192,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.277
+    load: 32.683
     ratios:
-      oligos: 9.273
-      fructose: 12.641
+      oligos: 14.875
+      fructose: 25.246
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.729
-      gos_g: 0.872
-      excessFructose_g: 1.896
+      fructan_g: 2.686
+      gos_g: 1.415
+      excessFructose_g: 3.787
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

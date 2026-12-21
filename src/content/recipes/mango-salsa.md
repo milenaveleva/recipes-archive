@@ -6,7 +6,7 @@ imageAlt: Mango Salsa
 source:
   name: medicalmedium.com
   url: https://www.medicalmedium.com/blog/mango-salsa
-servings: 4
+servings: 1
 cuisine: Mexican
 course: Appetizer
 lists:
@@ -119,21 +119,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 728
-    protein_g: 3.1
-    fat_g: 9.1
-    satFat_g: 1.3
-    carbs_g: 24.5
-    fiber_g: 6.8
-    sugar_g: 15.8
-    sodium_mg: 109
-    availableCarb_g: 17.7
+    energyKcal: 696
+    energyKj: 2912
+    protein_g: 12.3
+    fat_g: 36.5
+    satFat_g: 5.4
+    carbs_g: 98.1
+    fiber_g: 27.1
+    sugar_g: 63.1
+    sodium_mg: 435
+    availableCarb_g: 71
   glycemic:
     gi: 38
-    gl: 7
+    gl: 27
     giBand: low
-    glBand: low
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
@@ -144,10 +144,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.09
+    aromaticAdjustment: -0.19
   balance:
     score: 8
     band: high
@@ -169,20 +169,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 64
-    copper: 31
-    folate: 26
-    vitK: 22
-    pantothenicAcid: 22
-    vitB6: 21
-    vitE: 17
-    potassium: 15
-    niacin: 14
-    manganese: 13
-    riboflavin: 11
-    vitA: 10
-    thiamin: 10
-    magnesium: 10
+    vitC: 257
+    copper: 123
+    folate: 104
+    vitK: 88
+    pantothenicAcid: 88
+    vitB6: 85
+    vitE: 68
+    potassium: 60
+    niacin: 55
+    manganese: 51
+    riboflavin: 43
+    thiamin: 42
+    vitA: 41
+    magnesium: 39
+    iron: 25
+    phosphorus: 24
+    zinc: 24
+    choline: 17
+    calcium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -192,18 +197,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.392
+    load: 69.567
     ratios:
-      oligos: 3.427
-      fructose: 15.674
-      polyols: 0.004
+      oligos: 13.709
+      fructose: 62.698
+      polyols: 0.015
       lactose: 0
     perServing:
-      fructan_g: 0.645
-      gos_g: 0.041
-      excessFructose_g: 2.351
+      fructan_g: 2.579
+      gos_g: 0.163
+      excessFructose_g: 9.405
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"

@@ -7,9 +7,9 @@ imageAlt: High-Protein Wild Garlic Scones
 source:
   name: kifli.hu
   url: https://www.kifli.hu/sef/11017-magas-feherjetartalmu-medvehagymas-pogacsa
-  kcalPerServing: 60
+  kcalPerServing: 180
 author: Lőrincz Eszter
-servings: 12
+servings: 4
 prepTime: PT15M
 cookTime: PT25M
 totalTime: PT40M
@@ -87,19 +87,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 966
-    protein_g: 14.6
-    fat_g: 3.9
-    satFat_g: 1.5
-    carbs_g: 34.3
-    fiber_g: 4.6
-    sugar_g: 1.7
-    sodium_mg: 485
-    availableCarb_g: 29.7
+    energyKcal: 692
+    energyKj: 2897
+    protein_g: 43.8
+    fat_g: 11.7
+    satFat_g: 4.6
+    carbs_g: 102.8
+    fiber_g: 13.8
+    sugar_g: 5.1
+    sodium_mg: 1456
+    availableCarb_g: 89.1
   glycemic:
     gi: 67
-    gl: 20
+    gl: 59
     giBand: medium
     glBand: high
     glBasis: portion
@@ -137,19 +137,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 71
-    selenium: 36
-    copper: 26
-    phosphorus: 22
-    zinc: 19
-    riboflavin: 17
-    thiamin: 16
-    magnesium: 16
-    niacin: 14
-    vitB6: 14
-    vitB12: 14
-    iron: 11
-    calcium: 10
+    manganese: 213
+    selenium: 108
+    copper: 77
+    phosphorus: 67
+    zinc: 56
+    riboflavin: 50
+    thiamin: 48
+    magnesium: 47
+    vitB6: 43
+    niacin: 42
+    vitB12: 41
+    iron: 33
+    calcium: 30
+    pantothenicAcid: 27
+    choline: 22
+    potassium: 17
+    folate: 16
+    vitA: 12
   processing:
     minimallyProcessedPct: 82.8
     ultraProcessedPct: 0
@@ -159,17 +164,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.347
+    load: 34.041
     ratios:
-      oligos: 10.697
-      fructose: 0.111
+      oligos: 32.091
+      fructose: 0.333
       polyols: 0
-      lactose: 1.189
+      lactose: 3.568
     perServing:
-      fructan_g: 2.156
-      gos_g: 0.181
-      excessFructose_g: 0.017
-      lactose_g: 1.189
+      fructan_g: 6.467
+      gos_g: 0.544
+      excessFructose_g: 0.05
+      lactose_g: 3.568
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

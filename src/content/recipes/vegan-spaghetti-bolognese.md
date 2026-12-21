@@ -7,9 +7,9 @@ imageAlt: Vegan Spaghetti Bolognese
 source:
   name: kifli.hu
   url: https://www.kifli.hu/sef/10665-vegan-bolognai-spagetti
-  kcalPerServing: 435
+  kcalPerServing: 870
 author: Kifli Kukták
-servings: 4
+servings: 2
 prepTime: PT15M
 cookTime: PT1H
 totalTime: PT1H15M
@@ -97,12 +97,12 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 320 g dry whole-wheat spaghetti
-    quantity: 320
+  - raw: 160 g dry whole-wheat spaghetti
+    quantity: 160
     unit: g
     item: whole-wheat spaghetti
     note: dry
-    grams: 320
+    grams: 160
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
@@ -134,24 +134,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2008
-    protein_g: 20.1
-    fat_g: 10.4
-    satFat_g: 1.5
-    carbs_g: 85.2
-    fiber_g: 14.1
-    sugar_g: 10.8
-    sodium_mg: 338
-    availableCarb_g: 71
+    energyKcal: 678
+    energyKj: 2837
+    protein_g: 29.1
+    fat_g: 18.4
+    satFat_g: 2.6
+    carbs_g: 111.8
+    fiber_g: 20.9
+    sugar_g: 19.4
+    sodium_mg: 674
+    availableCarb_g: 90.7
   glycemic:
-    gi: 47
-    gl: 34
+    gi: 46
+    gl: 41
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -2
@@ -159,51 +159,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.31
+    aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 46.8
-    nr: 51.8
-    lim: 5
+    nrf: 53.6
+    nr: 60.4
+    lim: 6.8
     penalties:
-      satFat: 1.6
-      freeSugar: 0.4
-      sodium: 3.1
+      satFat: 1.9
+      freeSugar: 0.5
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 59
+        pct: 42
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 18
       - name: "red lentils"
-        pct: 9
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 134
-    selenium: 117
-    thiamin: 100
-    copper: 76
-    niacin: 49
-    zinc: 35
-    phosphorus: 34
-    vitC: 33
-    magnesium: 33
-    vitB6: 31
-    folate: 31
-    iron: 27
-    riboflavin: 25
-    pantothenicAcid: 25
-    vitE: 23
-    vitK: 21
-    potassium: 20
-    vitA: 16
+    thiamin: 183
+    manganese: 164
+    selenium: 121
+    copper: 113
+    niacin: 69
+    vitC: 66
+    folate: 53
+    vitB6: 51
+    phosphorus: 49
+    zinc: 49
+    magnesium: 45
+    vitE: 43
+    vitK: 41
+    iron: 41
+    riboflavin: 39
+    pantothenicAcid: 38
+    potassium: 38
+    vitA: 32
+    calcium: 10
   processing:
-    minimallyProcessedPct: 94.2
+    minimallyProcessedPct: 91.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,19 +212,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.229
+    load: 17.743
     ratios:
-      oligos: 8.166
-      fructose: 2.015
-      polyols: 0.111
+      oligos: 15.777
+      fructose: 3.709
+      polyols: 0.222
       lactose: 0
     perServing:
-      fructan_g: 1.543
-      gos_g: 0.204
-      excessFructose_g: 0.302
+      fructan_g: 2.945
+      gos_g: 0.38
+      excessFructose_g: 0.556
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.02
+      sorbitol_g: 0.004
+      mannitol_g: 0.04
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

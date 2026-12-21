@@ -8,7 +8,7 @@ source:
   name: kifli.hu
   url: https://www.kifli.hu/sef/12182-kokuszos-tejberizs-kokuszos-mandulavajjal
 author: Kifli Kukták
-servings: 4
+servings: 2
 prepTime: PT5M
 cookTime: PT15M
 totalTime: PT20M
@@ -80,19 +80,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1488
-    protein_g: 7.5
-    fat_g: 20.9
-    satFat_g: 10.6
-    carbs_g: 37.9
-    fiber_g: 4.1
-    sugar_g: 4.6
-    sodium_mg: 15
-    availableCarb_g: 33.8
+    energyKcal: 711
+    energyKj: 2975
+    protein_g: 15
+    fat_g: 41.8
+    satFat_g: 21.3
+    carbs_g: 75.8
+    fiber_g: 8.1
+    sugar_g: 9.3
+    sodium_mg: 30
+    availableCarb_g: 67.6
   glycemic:
     gi: 65
-    gl: 22
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: portion
@@ -129,40 +129,43 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 99
-    copper: 44
-    magnesium: 29
-    vitE: 21
-    phosphorus: 18
-    niacin: 17
-    iron: 16
-    zinc: 15
-    thiamin: 14
-    riboflavin: 14
-    vitB6: 14
-    pantothenicAcid: 12
-    vitC: 10
+    manganese: 198
+    copper: 88
+    magnesium: 58
+    vitE: 41
+    phosphorus: 37
+    niacin: 33
+    iron: 32
+    zinc: 29
+    thiamin: 27
+    riboflavin: 27
+    vitB6: 27
+    pantothenicAcid: 24
+    vitC: 21
+    potassium: 15
+    folate: 12
+    calcium: 10
   processing:
     minimallyProcessedPct: 48.7
     ultraProcessedPct: 2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.405
+    load: 2.809
     ratios:
-      oligos: 0.873
-      fructose: 0.465
-      polyols: 0.503
+      oligos: 1.745
+      fructose: 0.93
+      polyols: 1.007
       lactose: 0
     perServing:
-      fructan_g: 0.195
-      gos_g: 0.067
-      excessFructose_g: 0.07
+      fructan_g: 0.389
+      gos_g: 0.134
+      excessFructose_g: 0.139
       lactose_g: 0
-      sorbitol_g: 0.101
+      sorbitol_g: 0.201
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"

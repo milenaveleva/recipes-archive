@@ -7,9 +7,9 @@ imageAlt: Seared Salmon Bowl with Arugula, Rice, Edamame and Guacamole
 source:
   name: kifli.hu
   url: https://www.kifli.hu/sef/10480-roston-suelt-lazac-rukkolaval-rizzsel-edamame-babbal-es-guau-guacamole-val
-  kcalPerServing: 387
+  kcalPerServing: 774
 author: Kifli Kukták
-servings: 2
+servings: 1
 prepTime: PT15M
 cookTime: PT10M
 totalTime: PT25M
@@ -48,12 +48,12 @@ ingredients:
     matchConfidence: high
     cooking: raw
     proxyOk: true
-  - raw: 160 g brown rice, dry
-    quantity: 160
+  - raw: 80 g brown rice, dry
+    quantity: 80
     unit: g
     item: brown rice
     note: dry
-    grams: 160
+    grams: 80
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
@@ -82,96 +82,97 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 816
-    energyKj: 3413
-    protein_g: 44.8
-    fat_g: 39.7
-    satFat_g: 7.5
-    carbs_g: 70.6
-    fiber_g: 9.4
-    sugar_g: 2.7
-    sodium_mg: 493
-    availableCarb_g: 61.2
+    energyKcal: 1338
+    energyKj: 5597
+    protein_g: 83.5
+    fat_g: 76.9
+    satFat_g: 14.5
+    carbs_g: 80.2
+    fiber_g: 16
+    sugar_g: 4.9
+    sodium_mg: 982
+    availableCarb_g: 64.2
   glycemic:
-    gi: 60
-    gl: 37
-    giBand: medium
+    gi: 47
+    gl: 30
+    giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 91
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.03
+    aromaticAdjustment: -0.07
   balance:
-    score: 4
-    band: low
-    nrf: 29.8
-    nr: 37
-    lim: 7.2
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 40.8
+    lim: 8.6
     penalties:
-      satFat: 4.6
+      satFat: 5.4
       freeSugar: 0
-      sodium: 2.6
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 38
+        pct: 47
       - name: "brown rice"
-        pct: 36
+        pct: 22
       - name: "guacamole"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 151
-    manganese: 133
-    niacin: 123
-    selenium: 91
-    vitB6: 86
-    pantothenicAcid: 72
-    folate: 72
-    copper: 67
-    vitD: 66
-    thiamin: 62
-    phosphorus: 58
-    vitK: 54
-    vitE: 46
-    magnesium: 46
-    riboflavin: 43
-    choline: 32
-    zinc: 31
-    potassium: 28
-    vitC: 20
-    iron: 19
-    vitA: 12
+    vitB12: 303
+    niacin: 214
+    manganese: 167
+    selenium: 157
+    vitB6: 150
+    folate: 140
+    vitD: 132
+    pantothenicAcid: 131
+    copper: 109
+    vitK: 108
+    phosphorus: 98
+    thiamin: 95
+    vitE: 88
+    riboflavin: 80
+    magnesium: 70
+    choline: 62
+    potassium: 53
+    zinc: 47
+    vitC: 41
+    iron: 32
+    vitA: 24
+    calcium: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.517
+    load: 2.866
     ratios:
-      oligos: 1.104
-      fructose: 0.826
+      oligos: 2.04
+      fructose: 1.652
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.021
-      gos_g: 0.301
-      excessFructose_g: 0.124
+      fructan_g: 0.042
+      gos_g: 0.552
+      excessFructose_g: 0.248
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
