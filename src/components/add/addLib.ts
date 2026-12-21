@@ -20,7 +20,7 @@ import {
   fodmapFor,
 } from '../../core/recipeScore';
 import { PARAMS, type Prep } from '../../core/fii';
-import { recipePrep, takesPrep } from '../../core/prep';
+import { linePrep, recipePrep, takesPrep } from '../../core/prep';
 import { suggestCooking, isCookingMethod, type CookingMethod } from '../../core/cooking';
 import { validateRecipe, type ValidationResult } from '../../core/validate';
 import { normalizeRecipe, methodIssues, type NormalizableLine } from '../../core/houseRules';
@@ -145,11 +145,19 @@ export function buildRow(raw: string): IngredientRow {
   // all-token match (a descriptive "flour (all-purpose)"), else falls back to the
   // item alone — so a free-text note ("cream (for topping)") never mis-steers.
   const found = parsed.isGroupHeader ? [] : searchFoods(parsed.item, FOODS, 6, CURATED_IDS, parsed.note);
-  // A volume amount needs a food it can weigh: when the best match is a national-table record
-  // with no density and a weighable candidate is no weak guess, that one goes first.
-  const weighable = (m: FoodMatch) => !!m.food.per100g;
-  const alt = est.dimension === 'volume' && found[0] && !weighable(found[0]) && found[0].food.secondary
-    ? found.find((m) => weighable(m) && m.confidence !== 'low')
+  // An amount needs a food it can weigh: when the best match cannot weigh the line (no
+  // density for a volume, no portion for a count), a weighable candidate goes first — after a
+  // national-table record any candidate that is no weak guess, after any other record only one
+  // that ranks as well (the same form and state, not a flour or a cooked record).
+  const weighable = (m: FoodMatch) => initialGrams(est, parsed, m.food) != null;
+  const top0 = found[0];
+  const asGood = (m: FoodMatch) => m.score >= top0.score && (m.rank ?? 0) >= (top0.rank ?? 0) - 0.06;
+  const altOf = (list: FoodMatch[]) =>
+    list.find((m) => m.food !== top0.food && weighable(m) && m.confidence !== 'low' && (top0.food.secondary || asGood(m)));
+  // A note that narrowed the list to an unweighable record ("lemon juice, freshly squeezed")
+  // also looks among the item's own matches.
+  const alt = top0 && parsed.quantity != null && est.grams == null && !weighable(top0)
+    ? altOf(found) ?? (parsed.note ? altOf(searchFoods(parsed.item, FOODS, 6, CURATED_IDS)) : undefined)
     : undefined;
   const candidates = alt ? [alt, ...found.filter((m) => m !== alt)] : found;
   const top = candidates[0];
@@ -180,11 +188,15 @@ export function buildRow(raw: string): IngredientRow {
  */
 export function withInferredPrep(rows: IngredientRow[], course: string, method: string): IngredientRow[] {
   const r = recipePrep(course, method);
-  if (!r) return rows;
   return rows.map((row) => {
     if (row.prep || row.parsed.isGroupHeader || row.excludeFromNutrition || row.selectedFdcId == null) return row;
     const food = FOOD_BY_ID.get(row.selectedFdcId);
-    if (/\b(to serve|for serving|garnish|topping|to decorate)\b/i.test(`${row.raw} ${row.parsed.note ?? ''}`)) return row;
+    const text = `${row.raw} ${row.parsed.note ?? ''}`;
+    // A line that says it is juiced ("1 lemon, juiced"), in any course.
+    const own = linePrep(text);
+    if (own && /^(Fruits|Vegetables)/.test(food?.category ?? '')) return { ...row, prep: own };
+    if (!r) return row;
+    if (/\b(to serve|for serving|garnish|topping|to decorate)\b/i.test(text)) return row;
     return takesPrep(course, food?.category, row.parsed.item, r.steps) ? { ...row, prep: r.prep } : row;
   });
 }
@@ -311,7 +323,7 @@ export function rowsToResolved(rows: IngredientRow[]): ResolvedIngredient[] {
     .filter((r) => !r.parsed.isGroupHeader)
     .map((r) => {
       const food = r.selectedFdcId != null ? FOOD_BY_ID.get(r.selectedFdcId) : undefined;
-      const cooked = cookIngredient(safeGrams(r.grams), food?.n ?? null, food, r.cooking, r.excludeFromNutrition);
+      const cooked = cookIngredient(safeGrams(r.grams), food?.n ?? null, food, r.cooking, r.excludeFromNutrition, r.prep, rowRaw(r));
       return {
         grams: cooked.grams,
         excludeFromNutrition: r.excludeFromNutrition,
@@ -431,7 +443,7 @@ export function rowsToScored(rows: IngredientRow[]): ScoredIngredient[] {
       const food = r.selectedFdcId != null ? FOOD_BY_ID.get(r.selectedFdcId) : undefined;
       const s = scoringFor(r.selectedFdcId);
       // Same cooked view as the rescorer (recipeScore.toScored), so the authored block reproduces.
-      const cooked = cookIngredient(safeGrams(r.grams), nutrientsFor(food), food, r.cooking, r.excludeFromNutrition);
+      const cooked = cookIngredient(safeGrams(r.grams), nutrientsFor(food), food, r.cooking, r.excludeFromNutrition, r.prep, rowRaw(r));
       return {
         grams: cooked.grams,
         rawGrams: safeGrams(r.grams),
@@ -462,9 +474,10 @@ export function computeRecipeScores(
 ): ScoreResult {
   const scores = computeScores(rowsToScored(rows), clampServings(servings), options);
   const fodmap = fodmapFor(
-    rows.map((r) => ({ grams: safeGrams(r.grams), fdcId: r.selectedFdcId, cooking: r.cooking, excludeFromNutrition: r.excludeFromNutrition, liquid: r.liquid })),
+    rows.map((r) => ({ grams: safeGrams(r.grams), fdcId: r.selectedFdcId, cooking: r.cooking, excludeFromNutrition: r.excludeFromNutrition, liquid: r.liquid, prep: r.prep, raw: rowRaw(r) })),
     clampServings(servings),
     fodmapData as unknown as FodmapTable,
+    FOOD_BY_ID,
   );
   if (fodmap) scores.fodmap = fodmap;
   return scores;

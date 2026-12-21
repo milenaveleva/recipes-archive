@@ -55,6 +55,8 @@ export interface FoodMatch {
   food: FoodRecord;
   score: number;
   confidence: MatchConfidence;
+  /** The rank key the list is ordered by (score plus the rank-only adjustments). */
+  rank?: number;
 }
 
 // Preparation/quantity words that carry no identity — dropped before scoring so
@@ -68,7 +70,7 @@ const STOP = new Set([
   'shelled', 'thawed', 'shredded', 'skinless', 'boneless', 'pitted', 'seeded',
   'halved', 'quartered', 'softened', 'melted', 'beaten', 'packed', 'freshly',
   'trimmed', 'cubed', 'crumbled', 'blanched', 'steamed', 'cooled', 'divided',
-  'leaf', 'leaves',
+  'leaf', 'leaves', 'squeezed',
 ]);
 // Soft-optional tokens: kept (not stopped) so they still steer RANKING — "whole" is
 // identity for grains and dairy ("whole wheat" vs refined, "whole milk" vs skim) — but
@@ -112,6 +114,7 @@ const SYNONYMS = new Map<string, string>([
   ['groundnut', 'peanut'],
   ['yoghurt', 'yogurt'], // British spelling → USDA "Yogurt"
   ['chilli', 'chili'], // British spelling → USDA "chili"
+  ['portobello', 'portabella'], // USDA spells it "portabella"
 ]);
 
 // Whole-phrase query aliases, applied to the query text before tokenizing, for dishes
@@ -119,6 +122,24 @@ const SYNONYMS = new Map<string, string>([
 // plant-based sour cream or crème fraîche is, in the bundled data, plain soy yogurt.
 const QUERY_ALIASES: [RegExp, string][] = [
   [/\b(?:plant(?:[\s-]*based)?|vegan|dairy[\s-]*free|soy|soya|oat)\s+(?:sour\s+cream|cr[eè]me\s+fra[iî]che)\b/gi, 'plant-based soy yogurt'],
+  // Dry mustard is ground mustard seed; USDA names it "Spices, mustard seed, ground".
+  [/\b(?:mustard\s+powder|(?:ground|dry|powdered)\s+mustard)\b/gi, 'ground mustard seed'],
+  // Citrus zest is the peel ("Lemon peel, raw").
+  [/\bzest\b/gi, 'peel'],
+  // Ice and plain sparkling water are water ("Water, bottled, generic").
+  [/^\s*(?:ice(?:\s+cubes?)?|crushed\s+ice|(?:(?:sparkling|soda|mineral|still|filtered|cold|warm|hot|boiling|lukewarm|plain|tap)\s+)?water)\s*$/gi, 'water bottled'],
+  [/\b(?:butter|bibb|boston)\s+lettuce\b/gi, 'lettuce butterhead'],
+  // USDA's whole-grain buns are "Rolls, hamburger or hot dog (buns), wholemeal".
+  [/\bwhole[\s-]*(?:grain|wheat)\s+((?:hot\s*dog|hamburger|burger)\s+(?:buns?|rolls?))\b/gi, '$1 wholemeal'],
+  [/\b(?:mixed\s+(?:salad\s+)?greens|spring\s+mix|salad\s+greens|mixed\s+salad\s+leaves|mesclun)\b/gi, 'salad leaves mixed'],
+  [/\b(?:(?:red\s+pepper|chil(?:l)?i|chile)\s+flakes|(?:crushed|ground)\s+red\s+pepper)\b/gi, 'spices pepper red cayenne'],
+  // Ground coriander is the ground seed ("Spices, coriander seed").
+  [/\b(?:ground\s+coriander|coriander\s+powder)\b/gi, 'coriander seed'],
+  [/\b(?:unsweetened\s+)?(?:(?:shredded|desiccated|dried)\s+coconut|coconut\s+(?:flakes|chips))\b/gi, 'coconut meat dried desiccated'],
+  // Kelp noodles are made of kelp ("Seaweed, kelp, raw").
+  [/\bkelp\s+noodles?\b/gi, 'seaweed kelp'],
+  // Cauliflower or broccoli "rice" is the grated vegetable.
+  [/\b(cauliflower|broccoli)\s+rice\b/gi, '$1'],
 ];
 
 function aliasQuery(q: string): string {
@@ -127,6 +148,8 @@ function aliasQuery(q: string): string {
 
 function tokenize(s: string): string[] {
   return s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '') // jalapeño → jalapeno
     .toLowerCase()
     // Drop only PROVENANCE/processing parentheticals — those opening with "includes"
     // or "may contain" (e.g. "(Includes foods for USDA's Food Distribution Program)",
@@ -193,6 +216,57 @@ export const NATIONAL_SOURCES = new Set(['JP-MEXT', 'FR-CIQUAL', 'UK-COFID', 'AU
 /** Rank-only penalty on a supplementary national record (see `FoodRecord.secondary`). */
 export const SECONDARY_PENALTY = 0.2;
 
+/*
+ * Rank-only adjustments for the form and state a description names (none changes a match's
+ * score or confidence, only the order of the candidates). USDA lists many forms of one food
+ * under the same identity words — "Potato flour", "Apples, … cooked, boiled", "Thyme, fresh"
+ * — and the identity tokens alone cannot tell them apart, so the form or state the line does
+ * not ask for counts against the food:
+ *   - a processed form or another part of the plant (flour, starch, paste, butter, juice,
+ *     leaves, greens, chips, …), which outweighs a cooked state;
+ *   - a cooked or preserved state (cooked, boiled, canned, roasted, stewed, frozen, …);
+ *   - a fresh or raw plant record for a line that asks for a dried, ground or powdered one,
+ *     which instead favours the dried record ("dried thyme" → "Spices, thyme, dried").
+ */
+const FORM_WORDS = /\b(flour|starch|paste|butter|meal|powder|juices?|oil|sauce|chips|leaves|leaf|greens|tops|peel|sprouts?|concentrate|puree|jam|jelly|syrup|nectar|cones?|soup|liquid|pickled?|seeds?|bran|germ|crackers?|bread|cake|pie|muffins?)\b/g;
+/** A skin-only record ("Potatoes, raw, skin"), or one without the skin the plain food keeps. */
+const SKIN_PART = /(?<!\b(?:with|and|includes) )\bskins?\b/;
+const STATE_WORDS = /\b(cooked|boiled|canned|fried|roasted|toasted|baked|stewed|sauteed|steamed|drained|microwaved|frozen|dehydrated|dried|sweetened|candied|salted|with salt)\b/g;
+const DRY_QUERY = /(?<!sun[- ])\b(dried|ground|powder(?:ed)?)\b/;
+/** Phrases naming the whole food rather than a part of it ("with peel", "mature seeds"). */
+const WHOLE_FOOD_PHRASE = /\b(?:with(?:out)?|and) (?:peel|skin)\b|\bmature seeds\b|\bflesh and skin\b|\bskin on\b/g;
+const DRY_FOOD = /\b(dried|ground|powder(?:ed)?|dehydrated|spices)\b/;
+const PLANT_CATEGORY = /^(Vegetables|Fruits|Spices and Herbs)/;
+
+function words(text: string, re: RegExp): Set<string> {
+  return new Set([...text.matchAll(re)].map((m) => m[1].replace(/s$/, '')));
+}
+
+/** Rank adjustment of a food for a query (the line's item and note text, lowercase). */
+function formAdjust(queryText: string, food: FoodRecord): number {
+  const d = food.description.toLowerCase().replace(/\((?:includes|may contain)[^)]*\)/g, ' ');
+  const q = queryText;
+  let adj = 0;
+  const qForms = words(q.replace(WHOLE_FOOD_PHRASE, ' '), FORM_WORDS);
+  // A ground spice is usually the ground seed ("ground caraway" → "Spices, caraway seed").
+  if (DRY_QUERY.test(q) && /^spices\b/.test(d)) qForms.add('seed');
+  if ([...words(d.replace(WHOLE_FOOD_PHRASE, ' '), FORM_WORDS)].some((w) => !qForms.has(w))) adj -= 0.25;
+  // The line asks for the peel or skin ("lemon zest") and the record leaves it out.
+  if (/\bwithout (peel|skin)\b/.test(d) && (qForms.has('peel') || /\bskins?\b/.test(q))) adj -= 0.25;
+  if (SKIN_PART.test(d) && !SKIN_PART.test(q)) adj -= 0.1;
+  const qStates = words(q, STATE_WORDS);
+  // Dried is the plain state of seeds, nuts, spices, pulses and grains; only a dried fruit
+  // or vegetable is a distinct form.
+  const driedIsForm = /^(Fruits|Vegetables)/.test(food.category ?? '');
+  const extraStates = [...words(d.replace(/\b(?:not |un)sweetened\b|\bunsalted\b/g, ' '), STATE_WORDS)].filter((w) => !qStates.has(w) && !(w === 'dried' && (DRY_QUERY.test(q) || !driedIsForm)));
+  adj -= Math.min(0.2, extraStates.length * 0.1);
+  if (DRY_QUERY.test(q)) {
+    if (DRY_FOOD.test(d)) adj += 0.1;
+    else adj -= /\bfresh\b/.test(d) || (PLANT_CATEGORY.test(food.category ?? '') && /\b(raw|root)\b/.test(d)) ? 0.3 : 0.15;
+  }
+  return adj;
+}
+
 function confidenceFor(score: number): MatchConfidence {
   if (score >= 0.85) return 'high';
   if (score >= 0.55) return 'medium';
@@ -230,18 +304,25 @@ export function searchFoods(
   // substitute, while the full note is still retained on the ingredient.
   const matchNote = note ? note.replace(/\bor\b[\s\S]*$/i, '').trim() : '';
   const noteTokens = matchNote ? tokenize(matchNote) : [];
-  const rank = (tokens: string[], requireAll: boolean) =>
+  const queryText = `${aliasQuery(query)} ${matchNote}`.toLowerCase();
+  // `steer`: note tokens that only nudge the order (+0.05 each found in the description).
+  const rank = (tokens: string[], requireAll: boolean, steer: string[] = []) =>
     foods
       .map((food) => {
         const raw = scoreMatch(tokens, food, requireAll);
         const score = Math.min(1, raw); // displayed score + confidence basis, capped to 0..1
+        if (score === 0) return { food, score, raw, ranked: 0 };
         // Small rank-only tie-breaker toward foods we hold curated data for, so a
         // common ingredient lands on its better-documented food among equally-good
         // matches. Gated on a non-low score so a weak curated match can't leapfrog
         // a better one to the top (where it would block auto-selection); `score`/
         // confidence stay the textual match.
         const boosted = preferIds && food.fdcId != null && preferIds.has(food.fdcId) && score >= 0.55;
-        const ranked = (boosted ? score + 0.05 : score) - (food.secondary ? SECONDARY_PENALTY : 0);
+        let ranked = (boosted ? score + 0.05 : score) - (food.secondary ? SECONDARY_PENALTY : 0) + formAdjust(queryText, food);
+        if (steer.length) {
+          const desc = new Set(tokenize(food.description));
+          ranked += 0.05 * steer.filter((t) => desc.has(t)).length;
+        }
         return { food, score, raw, ranked };
       })
       .filter((m) => m.score > 0)
@@ -272,7 +353,13 @@ export function searchFoods(
   // dropping the note entirely, try a relaxed note+item match so that identity still
   // steers ranking ("soy" → "Soy milk" over plain dairy "Milk"). Only runs when the
   // strict note pass found nothing, so it can never override a clean full match.
-  if (!ranked.length && noteTokens.length) ranked = rank([...noteTokens, ...itemTokens], false);
+  if (!ranked.length && noteTokens.length) {
+    // When some food carries every item token, the item decides the match and the note only
+    // steers the order: a food that misses the item itself ("black pepper" → serrano on its
+    // "pepper" alone) is no match, and free-text note words never dilute the score.
+    const byItem = rank(itemTokens, true, noteTokens);
+    ranked = byItem.length ? byItem : rank([...noteTokens, ...itemTokens], false);
+  }
   if (!ranked.length) ranked = rank(itemTokens, true);
   // Soft-optional retry: a descriptor like "whole" ("whole onion") ranked in the passes
   // above (so "whole wheat" already preferred the whole-grain food) but no base food
@@ -283,7 +370,7 @@ export function searchFoods(
     if (required.length && required.length < itemTokens.length) ranked = rank(required, true);
   }
   if (!ranked.length) ranked = rank(itemTokens, false);
-  return ranked.slice(0, limit).map(({ food, score }) => ({ food, score, confidence: confidenceFor(score) }));
+  return ranked.slice(0, limit).map(({ food, score, ranked: rank }) => ({ food, score, confidence: confidenceFor(score), rank }));
 }
 
 /** The per-100g nutrient vector for a matched food. */

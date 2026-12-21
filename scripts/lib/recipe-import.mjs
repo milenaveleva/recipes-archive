@@ -137,11 +137,14 @@ const ORIGINAL_FIELDS = ['hu', 'orig'];
  * en ingredient entries: an untouched line keeps its entry (and its `food` / `grams` hints);
  * a changed one becomes a new entry with the pinned food (`fdcId`) and weight (`forceGrams`).
  */
-export function normalizeEn(en, house, foodById) {
+export function normalizeEn(en, house, foodById, addLib) {
+  // The rules see the food each line will match (its pin, else the matcher's pick with the
+  // `food` hint), as in /add, so a generic line's variant record is re-pointed too.
+  const matched = addLib ? buildRows(en, addLib, null) : null;
   const lines = en.ingredients.map((ing, src) => ({
     src, // origin entry, carried through the fixes
     raw: ing.en,
-    fdcId: ing.fdcId ?? null,
+    fdcId: ing.fdcId ?? matched?.[src]?.selectedFdcId ?? null,
     grams: ing.forceGrams ?? ing.grams ?? null,
     exclude: !!ing.exclude,
     cooking: ing.cooking ?? null,
@@ -184,6 +187,7 @@ export const HOUSE_CODES = new Set([
 
 /* ---- engine rows ---- */
 
+/** Engine rows for the en ingredient entries; without `units` only the food match is resolved. */
 export function buildRows(en, addLib, units) {
   const { buildRow, selectMatch } = addLib;
   return en.ingredients.map((ing, i) => {
@@ -198,6 +202,7 @@ export function buildRows(en, addLib, units) {
       }
     }
     if (ing.fdcId != null) Object.assign(row, selectMatch(row, ing.fdcId));
+    if (!units) return row;
     const dim = units.classifyUnit(row.parsed.unitId ?? row.parsed.unit);
     if (ing.grams != null && (row.grams == null || (dim !== 'mass' && dim !== 'volume'))) row.grams = ing.grams;
     if (ing.forceGrams != null) row.grams = ing.forceGrams;
@@ -218,11 +223,12 @@ export function buildRows(en, addLib, units) {
  */
 export function compileRecipe(enIn, form, engine, foodById, { createdAt, replaces, today }) {
   const { addLib, house, units } = engine;
-  const fixed = normalizeEn(enIn, house, foodById);
+  const fixed = normalizeEn(enIn, house, foodById, addLib);
   const en = fixed.en;
   if (!en.title) throw new Error('en JSON has no title');
   const servings = addLib.clampServings(Number(en.servings));
-  const rows = buildRows(en, addLib, units);
+  // The draft's inferred prep (a juiced line counts its juice share) feeds the macros too.
+  const rows = addLib.withInferredPrep(buildRows(en, addLib, units), en.course ?? '', (en.steps ?? []).join('\n'));
   const fullForm = {
     ...addLib.EMPTY_FORM,
     title: en.title,

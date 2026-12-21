@@ -54,18 +54,18 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 10
-    energyKj: 44
+    energyKcal: 8
+    energyKj: 34
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 2.5
-    fiber_g: 0.3
+    carbs_g: 1.9
+    fiber_g: 0.2
     sugar_g: 0.4
     sodium_mg: 3
-    availableCarb_g: 2.2
+    availableCarb_g: 1.8
   glycemic:
-    gi: 52
+    gi: 47
     gl: 1
     giBand: low
     glBand: low
@@ -86,21 +86,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 108
-    nr: 118.3
-    lim: 10.3
+    nrf: 123.8
+    nr: 135.5
+    lim: 11.7
     penalties:
-      satFat: 1.4
-      freeSugar: 7.7
-      sodium: 1.2
+      satFat: 1.5
+      freeSugar: 8.8
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "fresh ginger"
-        pct: 64
+        pct: 52
       - name: "lemon juice"
-        pct: 22
+        pct: 28
       - name: "ground turmeric"
-        pct: 15
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -112,16 +112,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.066
+    load: 0.057
     ratios:
-      oligos: 0.031
-      fructose: 0.05
+      oligos: 0.026
+      fructose: 0.043
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0.001
-      excessFructose_g: 0.02
+      excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

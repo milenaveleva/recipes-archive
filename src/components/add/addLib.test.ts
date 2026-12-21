@@ -24,6 +24,7 @@ import {
   validateRows,
   validateMethod,
   normalizeRows,
+  withInferredPrep,
   EMPTY_FORM,
 } from './addLib';
 import { validateRecipe } from '../../core/validate';
@@ -719,5 +720,67 @@ describe('normalizeRows keeps the method text when no step changed', () => {
     const fixed = normalizeRows(linesToRows('1 handful parsley'), f);
     expect(fixed.changes.length).toBeGreaterThan(0);
     expect(fixed.instructions).toBe('Chop.\n\nToss.');
+  });
+});
+
+describe('matcher traps: a plain line lands on the plain food', () => {
+  const cases: [string, number][] = [
+    ['2 potatoes', 170026], // not potato flour
+    ['3 apples', 171688], // not boiled apples
+    ['1 tsp dried thyme', 170938], // not fresh thyme
+    ['1 tsp dried basil', 171317],
+    ['1 tsp dried oregano', 171328],
+    ['2 tbsp sesame seeds', 170150], // not sesame paste
+    ['¼ tsp black pepper (optional)', 170931], // not serrano
+    ['1 tsp mustard powder', 170929], // ground mustard seed, not mustard greens
+    ['1 tsp ground mustard', 170929],
+    ['1 tsp ground ginger', 170926], // not ginger root
+    ['2 tsp ground coriander', 170922], // the seed
+    ['1 sweet potato', 168482], // not sweet potato leaves
+    ['1 cup kidney beans', 173744], // not the bean liquid
+    ['117 g black beans, dry', 173734],
+    ['1 cup water', 174158], // not water convolvulus
+    ['1 cup ice', 174158], // not ice-cream cones
+    ['1 cup sparkling water', 174158],
+    ['2 tangerines', 169105], // not tangerine juice
+    ['4 figs', 173021], // not stewed dried figs
+    ['1 bunch asparagus', 168389], // not boiled
+    ['1 jalapeño', 168576], // accent folded
+    ['2 portobello mushrooms', 169255],
+    ['½ tsp red pepper flakes', 170932],
+    ['4 cups mixed greens', 84009788],
+    ['1 head butter lettuce', 168429],
+    ['600 g cauliflower rice', 169986],
+    ['4 whole-grain hot dog buns', 82007262],
+    ['45 ml lemon juice, freshly squeezed', 167747], // the weighable record
+  ];
+  for (const [line, fdcId] of cases) {
+    it(line, () => expect(buildRow(line).selectedFdcId).toBe(fdcId));
+  }
+
+  it('weighs a note-narrowed juice line', () => {
+    expect(buildRow('45 ml lemon juice, freshly squeezed').grams).toBeCloseTo(46.4, 1);
+  });
+});
+
+describe('withInferredPrep: juiced lines', () => {
+  it('marks a fruit line that says it is juiced, in any course', () => {
+    const rows = withInferredPrep([buildRow('1 lemon, juiced'), buildRow('200 g spinach')], 'Main Course', 'Toss everything.');
+    expect(rows[0].prep).toBe('juiced');
+    expect(rows[1].prep).toBeNull();
+  });
+
+  it('marks a juicer drink and counts only the juice share in the macros', () => {
+    const rows = withInferredPrep([buildRow('500 g celery'), buildRow('300 g apples')], 'Drink', 'Run the celery and apples through a juicer.');
+    expect(rows.map((r) => r.prep)).toEqual(['juiced', 'juiced']);
+    const whole = computeNutrition([buildRow('500 g celery'), buildRow('300 g apples')], 1);
+    const juice = computeNutrition(rows, 1);
+    expect(juice.perServing.energyKcal!).toBeLessThan(whole.perServing.energyKcal! * 0.75);
+    expect(juice.perServing.fiber_g!).toBeLessThan(whole.perServing.fiber_g! * 0.15);
+  });
+
+  it('does not juice a recipe that names a juicer only as an alternative', () => {
+    const rows = withInferredPrep([buildRow('480 g peaches')], 'Dessert', 'Blend the peaches until smooth, or press them through a juicer.');
+    expect(rows[0].prep).toBe('blended');
   });
 });

@@ -178,6 +178,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
+    prep: juiced
 nutrition:
   perServing:
     energyKcal: 556

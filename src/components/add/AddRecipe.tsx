@@ -25,6 +25,7 @@ import {
   buildDraft,
   computeNutrition,
   rowsToResolved,
+  withInferredPrep,
   validateRows,
   validateMethod,
   normalizeRows,
@@ -209,8 +210,11 @@ export default function AddRecipe() {
     return () => clearTimeout(t);
   }, [publishState, editSlug]);
 
-  const resolved = useMemo(() => rowsToResolved(rows), [rows]);
-  const macro = useMemo(() => computeNutrition(rows, form.servings, resolved), [rows, form.servings, resolved]);
+  // Juiced produce counts its juice share in the macros too (core/juice.ts), so the macros read
+  // the prep the draft will store.
+  const prepped = useMemo(() => withInferredPrep(rows, form.course, form.instructions), [rows, form.course, form.instructions]);
+  const resolved = useMemo(() => rowsToResolved(prepped), [prepped]);
+  const macro = useMemo(() => computeNutrition(prepped, form.servings, resolved), [prepped, form.servings, resolved]);
   const today = useMemo(() => new Date().toISOString().slice(0, 10), []);
   const draft = useMemo(() => buildDraft(form, rows, macro, today), [form, rows, macro, today]);
   // Live validation gate (src/core/validate.ts). It reads only the rows and four form

@@ -50,24 +50,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1001
-    energyKj: 4190
-    protein_g: 32.7
+    energyKcal: 953
+    energyKj: 3985
+    protein_g: 32.4
     fat_g: 74.9
     satFat_g: 5.7
-    carbs_g: 68.4
-    fiber_g: 22
-    sugar_g: 38.4
+    carbs_g: 54.3
+    fiber_g: 19
+    sugar_g: 27.6
     sodium_mg: 214
-    availableCarb_g: 46.4
+    availableCarb_g: 35.3
   glycemic:
-    gi: 35
-    gl: 16
+    gi: 30
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 61
   nutriScore:
     grade: A
     points: 0
@@ -81,37 +81,37 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.7
-    nr: 60.8
-    lim: 10.2
+    nrf: 53.7
+    nr: 62.1
+    lim: 8.4
     penalties:
-      satFat: 2.8
-      freeSugar: 6.4
-      sodium: 0.9
+      satFat: 3
+      freeSugar: 4.4
+      sodium: 1
     coverage: 1
     energySources:
       - name: "raw almonds"
-        pct: 87
+        pct: 91
       - name: "Medjool dates"
-        pct: 13
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 256
-    copper: 212
-    manganese: 148
-    riboflavin: 134
-    magnesium: 107
-    phosphorus: 60
+    copper: 205
+    manganese: 146
+    riboflavin: 133
+    magnesium: 105
+    phosphorus: 59
     zinc: 44
-    niacin: 39
-    calcium: 38
+    niacin: 37
+    calcium: 37
     iron: 33
-    potassium: 31
     thiamin: 28
-    pantothenicAcid: 22
-    vitB6: 19
+    potassium: 28
+    pantothenicAcid: 19
     folate: 18
+    vitB6: 17
     choline: 15
     selenium: 11
   processing:
@@ -123,18 +123,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.21
+    load: 4.001
     ratios:
-      oligos: 4.015
+      oligos: 3.872
       fructose: 0
-      polyols: 0.391
+      polyols: 0.258
       lactose: 0
     perServing:
-      fructan_g: 0.958
-      gos_g: 0.204
+      fructan_g: 0.938
+      gos_g: 0.196
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.078
+      sorbitol_g: 0.052
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-07-05"

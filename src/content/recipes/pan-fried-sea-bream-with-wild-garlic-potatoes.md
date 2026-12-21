@@ -92,6 +92,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    prep: juiced
   - raw: ¾ tsp salt
     quantity: 0.75
     unit: tsp

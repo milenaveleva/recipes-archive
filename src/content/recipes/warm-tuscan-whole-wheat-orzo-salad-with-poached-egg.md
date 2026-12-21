@@ -89,6 +89,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
+    prep: juiced
   - raw: 1 pinch fine salt
     quantity: 1
     unit: pinch

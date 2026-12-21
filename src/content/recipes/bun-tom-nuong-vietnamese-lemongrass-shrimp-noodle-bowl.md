@@ -136,6 +136,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
+    prep: juiced
   - raw: 3 cloves garlic
     group: Nước chấm dressing and seasonings
     quantity: 3
