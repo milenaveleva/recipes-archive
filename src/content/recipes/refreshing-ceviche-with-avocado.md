@@ -32,6 +32,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
+    prep: juiced
   - raw: 1 lemon (juiced)
     quantity: 1
     item: lemon
@@ -40,6 +41,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
+    prep: juiced
   - raw: 1 tomato
     quantity: 1
     item: tomato

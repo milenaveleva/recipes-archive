@@ -87,6 +87,7 @@ ingredients:
     matchConfidence: high
     cooking: raw
     fdcId: 9000140
+    prep: blended
 nutrition:
   perServing:
     energyKcal: 328
@@ -120,12 +121,12 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.2
+    nrf: 72.1
     nr: 80.9
-    lim: 8.6
+    lim: 8.8
     penalties:
       satFat: 1.6
-      freeSugar: 3.7
+      freeSugar: 3.9
       sodium: 3.2
     coverage: 1
     energySources:

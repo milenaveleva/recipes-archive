@@ -82,6 +82,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
+    prep: juiced
   - raw: smoked salmon (optional)
     group: Alternatives
     item: smoked salmon

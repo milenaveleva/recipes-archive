@@ -70,24 +70,24 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1712
-    protein_g: 7.4
-    fat_g: 2
-    satFat_g: 0.3
-    carbs_g: 100.2
-    fiber_g: 22.7
-    sugar_g: 63.2
-    sodium_mg: 364
-    availableCarb_g: 77.5
+    energyKcal: 228
+    energyKj: 954
+    protein_g: 4.4
+    fat_g: 1.2
+    satFat_g: 0.2
+    carbs_g: 50.1
+    fiber_g: 1.7
+    sugar_g: 39.7
+    sodium_mg: 207
+    availableCarb_g: 48.3
   glycemic:
     gi: 44
-    gl: 34
+    gl: 21
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 3
@@ -95,50 +95,47 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 9
     band: excellent
-    nrf: 111.8
-    nr: 146.9
-    lim: 35.1
+    nrf: 89.2
+    nr: 128.4
+    lim: 39.2
     penalties:
       satFat: 0.4
-      freeSugar: 30.9
+      freeSugar: 34.8
       sodium: 3.9
     coverage: 1
     energySources:
-      - name: "carrots"
-        pct: 35
       - name: "apple"
-        pct: 32
+        pct: 35
+      - name: "carrots"
+        pct: 29
       - name: "beetroot"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 326
-    manganese: 64
-    folate: 62
-    vitC: 60
-    vitK: 59
-    copper: 52
-    vitB6: 46
-    potassium: 43
-    thiamin: 32
-    riboflavin: 30
-    pantothenicAcid: 30
-    niacin: 29
-    magnesium: 24
-    vitE: 23
-    phosphorus: 18
-    iron: 16
-    zinc: 15
-    calcium: 13
-    choline: 11
+    vitA: 170
+    folate: 39
+    manganese: 39
+    vitC: 38
+    vitK: 34
+    copper: 32
+    vitB6: 26
+    potassium: 25
+    thiamin: 18
+    riboflavin: 18
+    pantothenicAcid: 17
+    niacin: 16
+    magnesium: 15
+    vitE: 13
+    phosphorus: 11
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -148,19 +145,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 68.563
+    load: 45.336
     ratios:
-      oligos: 8.623
-      fructose: 60.627
-      polyols: 3.625
+      oligos: 5.105
+      fructose: 40.617
+      polyols: 2.166
       lactose: 0
     perServing:
-      fructan_g: 1.587
-      gos_g: 0.138
-      excessFructose_g: 9.094
+      fructan_g: 0.934
+      gos_g: 0.087
+      excessFructose_g: 6.093
       lactose_g: 0
-      sorbitol_g: 0.75
-      mannitol_g: 0.7
+      sorbitol_g: 0.502
+      mannitol_g: 0.364
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

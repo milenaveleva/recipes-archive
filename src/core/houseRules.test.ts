@@ -12,6 +12,8 @@ import {
   HOUSE_FOODS,
   SAME_FOOD_RECORDS,
   VARIANT_RECORDS,
+  isPortionGrain,
+  isStaple,
   type NormalizableLine,
   type NormalizableRecipe,
 } from './houseRules';
@@ -465,5 +467,38 @@ describe('one record per food', () => {
       for (const m of readFileSync(`src/content/recipes/${f}`, 'utf8').matchAll(/fdcId: (\d+)/g)) used.add(Number(m[1]));
     }
     expect(Object.keys(SAME_FOOD_RECORDS).map(Number).filter((id) => used.has(id))).toEqual([]);
+  });
+});
+
+describe('import-engine traps', () => {
+  it('does not count non-grain noodles toward the 80 g grain portion', () => {
+    for (const t of ['kelp noodles', 'zucchini noodles', 'zoodles', 'sweet potato noodles', 'konjac noodles', 'shirataki noodles']) {
+      expect(isPortionGrain(t), t).toBe(false);
+      expect(isStaple(t), t).toBe(false);
+    }
+    for (const t of ['rice noodles', 'mung bean noodles', 'glass noodles', 'brown rice noodles', 'soba noodles']) {
+      expect(isPortionGrain(t), t).toBe(true);
+    }
+  });
+
+  it('leaves a main course with kelp noodles at the source amount', () => {
+    const r = normalizeRecipe({ title: 'Kelp noodle bowl', course: 'Main Course', servings: 2, ingredients: [{ raw: '340 g kelp noodles', grams: 340 }], steps: [] });
+    expect(r.value.ingredients[0].raw).toBe('340 g kelp noodles');
+  });
+
+  it('allows hot dog buns and whole-grain noodles of a named grain', () => {
+    expect(forbiddenReason('whole-grain hot dog buns')).toBeNull();
+    expect(forbiddenReason('millet ramen')).toBeNull();
+    expect(forbiddenReason('quinoa spaghetti')).toBeNull();
+    expect(forbiddenReason('ramen')).not.toBeNull();
+    expect(forbiddenReason('hot dogs')).not.toBeNull();
+  });
+
+  it('re-points generic mushrooms on the maitake record to white mushrooms', () => {
+    const fix = (raw: string) => normalizeIngredient({ raw, fdcId: 169403, grams: 100 }, { foodById }).value.fdcId;
+    expect(fix('100 g mushrooms, sliced')).toBe(169251);
+    expect(fix('100 g maitake mushrooms')).toBe(169403);
+    expect(fix('100 g wild mushrooms')).toBe(169403);
+    expect(fix('100 g cremini mushrooms')).toBe(168434);
   });
 });

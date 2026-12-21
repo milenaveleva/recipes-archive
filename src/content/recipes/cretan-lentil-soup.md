@@ -98,6 +98,7 @@ ingredients:
     fdcId: 169098
     matchConfidence: medium
     cooking: raw
+    prep: juiced
   - raw: 60 g roasted tomatoes
     quantity: 60
     unit: g

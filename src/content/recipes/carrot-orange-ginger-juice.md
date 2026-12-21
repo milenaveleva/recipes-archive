@@ -47,16 +47,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 109
-    energyKj: 455
-    protein_g: 1.7
+    energyKcal: 107
+    energyKj: 449
+    protein_g: 1.6
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 25.2
-    fiber_g: 0.8
+    carbs_g: 24.9
+    fiber_g: 0.7
     sugar_g: 20.1
     sodium_mg: 45
-    availableCarb_g: 24.4
+    availableCarb_g: 24.2
   glycemic:
     gi: 52
     gl: 13
@@ -64,7 +64,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: C
     points: 3
@@ -79,17 +79,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 173.4
-    nr: 212.5
-    lim: 39.1
+    nrf: 175
+    nr: 214.6
+    lim: 39.6
     penalties:
       satFat: 0.4
-      freeSugar: 37
+      freeSugar: 37.4
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 69
+        pct: 70
       - name: "carrot juice"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
@@ -113,16 +113,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.887
+    load: 6.874
     ratios:
-      oligos: 1.574
-      fructose: 3.387
+      oligos: 1.572
+      fructose: 3.376
       polyols: 2.712
       lactose: 0
     perServing:
       fructan_g: 0.306
       gos_g: 0.008
-      excessFructose_g: 0.508
+      excessFructose_g: 0.506
       lactose_g: 0
       sorbitol_g: 0.102
       mannitol_g: 0.983

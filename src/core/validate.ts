@@ -625,14 +625,14 @@ export function validateRecipe(
       }
     }
 
-    // a1. a juiced fruit or vegetable should be matched to its juice: the whole-food record
-    // still carries the pulp's fibre, which straining removes.
-    if (food && !excluded && ing.prep === 'juiced' && /^(Fruits|Vegetables)/.test(food.category ?? '') && !/\bjuice\b/i.test(food.description)) {
-      const mapped = (JUICE_YIELDS as Record<string, unknown>)[String(ing.fdcId)] != null;
+    // a1. a juiced fruit with a USDA fresh-juice record should be matched to that record. A
+    // juiced whole-food record without one is scored as its juice share (juice.ts).
+    if (food && !excluded && ing.prep === 'juiced' && /^(Fruits|Vegetables)/.test(food.category ?? '') && !/\bjuice\b/i.test(food.description)
+      && (JUICE_YIELDS as Record<string, unknown>)[String(ing.fdcId)] != null) {
       push('warn', {
         code: 'JUICED_WHOLE_FOOD',
         ingredientIndex: idx,
-        message: `${label(ing)} → "${food.description}": juiced but matched to the whole food${mapped ? ' — re-point it to its fresh-juice record (scripts/set-produce-prep.mjs does this at the USDA juice yield)' : ' (no USDA fresh-juice record with a yield; the pulp fibre is still counted)'}`,
+        message: `${label(ing)} → "${food.description}": juiced but matched to the whole food — re-point it to its fresh-juice record (scripts/set-produce-prep.mjs does this at the USDA juice yield)`,
       });
     }
 

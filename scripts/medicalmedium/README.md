@@ -43,4 +43,5 @@ The kifli ingredient rules apply unchanged (`scripts/kifli/README.md` § Ingredi
 - "Gluten-free" grains keep their type and use the whole-grain form (gluten-free rolled oats stay rolled oats; rice is brown rice).
 - An "optional: sub …" or "… or …" alternative keeps the first-named ingredient only; the alternative may become a tip.
 - The "Brain Shot Therapy" juice shots (pages named "… Shifter", "… Stabilizer", "… Exposure", and the cilantro, parsley and turmeric-ginger shots) are imported as drinks titled by their main ingredients, e.g. "Mint, Sage & Mango Juice Shot"; the source's name and its claim of what the shot is for are left out.
+- Juices: a drink whose method runs the produce through a juicer, and any fruit or vegetable line noted "juiced", is marked `prep: juiced` by the build (`src/core/prep.ts`), so only the juice share of the produce is scored (`src/core/juice.ts`). A juicer named only as an alternative ("blend, or press through a juicer") does not count.
 - Supplements and powders sold by the source (e.g. "barley grass juice powder", "spirulina") stay when they are a real ingredient of the dish.

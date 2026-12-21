@@ -23,6 +23,7 @@ import { applyCooking, cookingApplies, isCookingMethod, type CookingMethod } fro
 import type { NutrientVector, ResolvedIngredient } from './types';
 import { PREPS, type Prep } from './fii';
 import { computeFodmap, type FodmapLine, type FodmapResult, type FodmapTable } from './fodmap';
+import { juiceIngredient, juicedGrams } from './juice';
 
 const isPrep = (v: unknown): v is Prep => typeof v === 'string' && (PREPS as readonly string[]).includes(v);
 
@@ -133,7 +134,9 @@ export function storedScoringFields(ing: Record<string, unknown>): StoredScoring
  * the Nutri-Score / NRF per-100 g basis is the summed cooked mass). The Food Inflammation
  * Index reads the same composition per 100 kcal, which cancels the water change, so it
  * sees the nutrient losses but never a dilution (boiled pasta scores as dry pasta less
- * its retention losses). Excluded, weightless or unmatched ingredients pass through.
+ * its retention losses). A juiced fruit or vegetable on its whole-food record is first taken
+ * as the juice it yields (juice.ts). Excluded, weightless or unmatched ingredients pass through.
+ * `line` is the ingredient text (a line naming the juice already weighs the juice).
  */
 export function cookIngredient(
   grams: number | null,
@@ -141,10 +144,12 @@ export function cookIngredient(
   food: FoodRecord | undefined,
   cooking: CookingMethod | null | undefined,
   excluded?: boolean,
+  prep?: Prep | null,
+  line?: string | null,
 ): { grams: number | null; nutrients: NutrientVector | null } {
-  if (excluded || grams == null || !(grams > 0) || !nutrients || !cooking || cooking === 'raw') {
-    return { grams, nutrients };
-  }
+  if (excluded || grams == null || !(grams > 0) || !nutrients) return { grams, nutrients };
+  ({ grams, nutrients } = juiceIngredient(grams, nutrients, food, prep, line));
+  if (grams == null || !nutrients || !cooking || cooking === 'raw') return { grams, nutrients };
   const c = applyCooking(grams, nutrients, food, cooking);
   return { grams: c.cookedGrams, nutrients: c.cookedPer100 };
 }
@@ -163,7 +168,7 @@ export function toScored(
 ): ScoredIngredient {
   const food = ing.fdcId != null ? foodById.get(ing.fdcId) : undefined;
   const s = ing.fdcId != null ? foodScoring[String(ing.fdcId)] : undefined;
-  const cooked = cookIngredient(ing.grams ?? null, nutrientsFor(food, polyphenols), food, ing.cooking, ing.excludeFromNutrition);
+  const cooked = cookIngredient(ing.grams ?? null, nutrientsFor(food, polyphenols), food, ing.cooking, ing.excludeFromNutrition, ing.prep, ing.raw || ing.item);
   const g = giFor(s, ing.starchForm);
   return {
     grams: cooked.grams,
@@ -188,7 +193,7 @@ export function toResolved(
   foodById: Map<number, FoodRecord>,
 ): ResolvedIngredient {
   const food = ing.fdcId != null ? foodById.get(ing.fdcId) : undefined;
-  const cooked = cookIngredient(ing.grams ?? null, food?.n ?? null, food, ing.cooking, ing.excludeFromNutrition);
+  const cooked = cookIngredient(ing.grams ?? null, food?.n ?? null, food, ing.cooking, ing.excludeFromNutrition, ing.prep, ing.raw || ing.item);
   return {
     grams: cooked.grams,
     excludeFromNutrition: ing.excludeFromNutrition,
@@ -202,11 +207,17 @@ export interface RecipeScore {
 }
 
 /**
- * The FODMAP estimate's ingredient lines: the raw grams with the food's FODMAP components
- * (src/data/fodmap.json), its class and how it is cooked. A matched food with no FODMAP entry
- * leaves the dish without an estimate (null), so a gap never reads as "low".
+ * The FODMAP estimate's ingredient lines: the raw grams (a juiced line's juice share, juice.ts)
+ * with the food's FODMAP components (src/data/fodmap.json), its class and how it is cooked. A
+ * matched food with no FODMAP entry leaves the dish without an estimate (null), so a gap never
+ * reads as "low".
  */
-export function fodmapFor(ingredients: StoredScoringIngredient[], servings: number, table: FodmapTable): FodmapResult | null {
+export function fodmapFor(
+  ingredients: StoredScoringIngredient[],
+  servings: number,
+  table: FodmapTable,
+  foodById?: Map<number, FoodRecord>,
+): FodmapResult | null {
   const lines: FodmapLine[] = [];
   for (const ing of ingredients) {
     if (ing.excludeFromNutrition || ing.fdcId == null || !(ing.grams && ing.grams > 0)) continue;
@@ -214,7 +225,7 @@ export function fodmapFor(ingredients: StoredScoringIngredient[], servings: numb
     if (!e) return null;
     const [fructan_g, gos_g, fructose_g, glucose_g, lactose_g, sorbitol_g, mannitol_g] = e.v;
     lines.push({
-      rawGrams: ing.grams,
+      rawGrams: juicedGrams(ing.grams, foodById?.get(ing.fdcId), ing.prep, ing.raw || ing.item),
       fodmap: { fructan_g, gos_g, fructose_g, glucose_g, lactose_g, sorbitol_g, mannitol_g },
       foodClass: e.c,
       cooking: ing.cooking ?? null,
@@ -246,7 +257,7 @@ export function scoreRecipe(
       )
     : {};
   if (fodmapTable && macro.contributingCount) {
-    const fodmap = fodmapFor(ingredients, servings, fodmapTable);
+    const fodmap = fodmapFor(ingredients, servings, fodmapTable, foodById);
     if (fodmap) scores.fodmap = fodmap;
   }
   return { macro, scores };

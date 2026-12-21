@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /**
- * Mark the fruit and vegetables of blended or juiced recipes with `prep: blended|juiced`
- * (src/core/prep.ts decides which recipes and lines), so the inflammation score counts
- * their sugars as the WHO free-sugar definition does. Idempotent: a line that already
+ * Mark the fruit and vegetables of blended or juiced recipes, and any line that says it is
+ * juiced ("1 lemon, juiced"), with `prep: blended|juiced` (src/core/prep.ts decides which
+ * recipes and lines), so the inflammation score counts their sugars as the WHO free-sugar
+ * definition does and a juiced line counts only its juice share (src/core/juice.ts). Idempotent: a line that already
  * carries a `prep` keeps it (a juiced one is still re-pointed to its juice record). Prints every line it marks, for review.
  *
  * A juiced citrus line is also re-pointed to its fresh-juice record at the USDA juice yield
@@ -34,7 +35,7 @@ try {
   rmSync(outDir, { recursive: true, force: true });
 }
 
-function run({ recipePrep, takesPrep }) {
+function run({ recipePrep, takesPrep, linePrep }) {
   const foods = new Map(['usda-foods', 'japan-foods', 'france-foods', 'custom-foods']
     .flatMap((n) => read(`src/data/${n}.json`)).map((f) => [f.fdcId, f]));
   const juiceYields = read('src/data/juice-yields.json');
@@ -61,6 +62,13 @@ function run({ recipePrep, takesPrep }) {
       if (!m) continue;
       let block = m[1];
       let prep = ing.prep ?? null;
+      // A fruit or vegetable line that says it is juiced ("1 lemon, juiced"), in any course.
+      const own = linePrep(`${ing.raw} ${ing.note ?? ''}`);
+      if (!prep && own && /^(Fruits|Vegetables)/.test(foods.get(ing.fdcId)?.category ?? '')) {
+        prep = own;
+        block += `    prep: ${prep}\n`;
+        log(`  ${file}: ${ing.raw} → prep: ${prep} (line)`);
+      }
       if (!prep) {
         if (!r) continue;
         // A garnish served whole on top is not blended.

@@ -131,6 +131,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
+    prep: juiced
   - raw: 1 clove garlic
     group: For the tahini yogurt cream
     quantity: 1

@@ -9,7 +9,8 @@
  * blends "everything"; in the other courses a fruit line takes it only when a blending step
  * names it. A blending step (or the step after it) that strains the mixture and keeps the
  * liquid, or any use of a juicer, makes a juice (`juiced`); a strain or sieve for texture
- * keeps it a purée (`blended`).
+ * keeps it a purée (`blended`). Separately, in any course, a fruit or vegetable line whose own
+ * text says it is juiced ("1 lemon, juiced", "4 celery stalks, juiced") is `juiced` (`linePrep`).
  */
 import { normalizeCourse } from './course';
 import type { Prep } from './fii';
@@ -18,6 +19,14 @@ const BLEND = /\bblend(ed|er|ing)?\b|\bpur[eé]e(d|ing)?\b|\bfood processor\b|\b
 const OPTIONAL = /\bif you (prefer|like|want|wish)\b|\byou can (also )?\b|\boptional(ly)?\b|\bfor a (smoother|creamier|really|silkier)\b|\btexture\b/i;
 const STRAIN = /\bstrain(ed|ing)?\b|\bsqueeze (out )?the (pulp|liquid|juice)\b|\bnut[- ]milk bag\b|\bcheesecloth\b/i;
 const JUICER = /\bjuicer\b|\bjuice extractor\b/i;
+const JUICER_ALTERNATIVE = /\bor\b[^.;]*?\b(?:juicer|juice extractor)\b/gi;
+/** A line that is itself juiced ("1 lemon, juiced", "celery, for juicing"). */
+const JUICED_LINE = /\bjuiced\b|\bfor juicing\b/i;
+
+/** The prep an ingredient line's own text states, or null. */
+export function linePrep(text: string | null | undefined): Prep | null {
+  return JUICED_LINE.test(text ?? '') ? 'juiced' : null;
+}
 const COURSES = new Set(['drink', 'breakfast', 'dessert', 'snack']);
 
 /** Split a method into its steps (one per line; numbering and bullets stripped). */
@@ -31,10 +40,13 @@ export function recipePrep(course: string | null | undefined, method: string): {
   if (!c || !COURSES.has(c)) return null;
   const all = methodSteps(method);
   const steps: string[] = [];
-  let juiced = JUICER.test(method);
+  // A juicer named only as an alternative ("blend …, or press them through a juicer") does
+  // not make the recipe a juice.
+  const usesJuicer = (t: string) => JUICER.test(t.replace(JUICER_ALTERNATIVE, ' '));
+  let juiced = usesJuicer(method);
   all.forEach((s, i) => {
-    if (!BLEND.test(s) && !JUICER.test(s)) return;
-    if (OPTIONAL.test(s) && !JUICER.test(s)) return;
+    if (!BLEND.test(s) && !usesJuicer(s)) return;
+    if (OPTIONAL.test(s) && !usesJuicer(s)) return;
     steps.push(s);
     const next = all[i + 1] ?? '';
     for (const t of [s, next]) if (STRAIN.test(t) && !OPTIONAL.test(t)) juiced = true;

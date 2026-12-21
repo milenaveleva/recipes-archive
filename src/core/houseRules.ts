@@ -74,7 +74,7 @@ const MEAT =
 const MEAT_ALLOWED = [
   /\b(chicken|beef|pork|lamb|veal|turkey|duck|goose|bone|meat|ham|game)\s+(broth|stock|bouillon|consomme|fat|dripping|drippings|lard|gelatine?|stock cubes?|cubes?|base|powder|jus)\b/g,
   /\b(vegan|vegetarian|plant[- ]based|meatless|meat[- ]free|soy|soya|tofu|seitan|veggie|vegetable|mushroom|jackfruit|imitation|faux|mock|lentil|bean|chickpea)\s+(\w+\s+)?(chicken|beef|pork|bacon|ham|sausages?|meatballs?|mince|meat|chorizo|salami|burgers?|steaks?|cutlets?)\b/g,
-  /\bchicken of the woods\b|\blamb'?s lettuce\b|\blambs lettuce\b|\bbeef(steak)? tomato(es)?\b|\bduck eggs?\b|\bquail eggs?\b/g,
+  /\bchicken of the woods\b|\blamb'?s lettuce\b|\blambs lettuce\b|\bbeef(steak)? tomato(es)?\b|\bduck eggs?\b|\bquail eggs?\b|\bhot ?dog (buns?|rolls?)\b/g,
   /\b(coconut|crab|lobster|nut|walnut|pecan|mussel|shrimp|prawn|clam|scallop|oyster|squid|octopus|fish|crayfish|langoustine|sea urchin) ?meat\b/g,
   /\bmeat[- ]free\b|\bmeatless\b|\bwithout (any )?meat\b|\bno meat\b|\bmeaty\b|\bmeat (substitutes?|alternatives?|analogues?|replacements?)\b|\bmeat-style\b|\bmeatball[- ]sized\b/g,
 ];
@@ -106,7 +106,7 @@ const VINEGAR_ALTERNATIVE = /\b(apple )?(cider|(red |white )?wine)\b(?=\s*(or|an
 
 const PASTA_SHAPE =
   /\b(pasta|spaghetti(ni)?|penne|fusilli|linguine|tagliatelle|orecchiette|macaroni|lasagne|lasagna|farfalle|rigatoni|orzo|fettuccine|conchiglie|pappardelle|tortiglioni|paccheri|ditalini|bucatini|casarecce|gemelli|cavatappi|strozzapreti|trofie|tagliolini|capellini|vermicelli|ziti|mafaldine|lumache|pipe rigate|radiatori|maccheroni)\b/;
-const WHOLE = /\bwhole[- ]?(wheat|meal|grain|spelt)\b|\bwholemeal\b|\bwholegrain\b|\bwholewheat\b|\bbrown\b|\bwild\b|\bblack\b|\bred rice\b|\bspelt\b|\bbuckwheat\b|\bsoba\b|\brye\b|\blentil\b|\bchickpea\b|\bbean\b|\bpea\b|\bedamame\b|\bkonjac\b|\bshirataki\b|\bzucchini\b|\bcourgette\b|\bglass\b|\bcellophane\b|\bmung\b|\bsweet potato\b|\bkelp\b|\btofu\b|\bgluten[- ]free\b/;
+const WHOLE = /\bwhole[- ]?(wheat|meal|grain|spelt)\b|\bwholemeal\b|\bwholegrain\b|\bwholewheat\b|\bbrown\b|\bwild\b|\bblack\b|\bred rice\b|\bspelt\b|\bbuckwheat\b|\bsoba\b|\brye\b|\blentil\b|\bchickpea\b|\bbean\b|\bpea\b|\bedamame\b|\bkonjac\b|\bshirataki\b|\bzucchini\b|\bcourgette\b|\bglass\b|\bcellophane\b|\bmung\b|\bsweet potato\b|\bkelp\b|\btofu\b|\bmillet\b|\bquinoa\b|\bteff\b|\bsorghum\b|\bamaranth\b|\boat\b|\bbarley\b|\bkamut\b|\bgluten[- ]free\b/;
 const NOT_GRAIN_RICE =
   /\brice (paper|vinegar|wine|flour|milk|drink|cakes?|crackers?|syrup|bran|noodle soup)\b|\b(cauliflower|broccoli|puffed) rice\b|\briced\b|\brice[- ]based\b|\bpasta (cooking )?water\b|\bpasta sauce\b|\bspaghetti squash\b/g;
 const FLOUR_OK =
@@ -195,14 +195,14 @@ function refinedGrain(t: string, d: string): string | null {
 
 /* -------------------------------------------------------------- staples --- */
 
-/** Grains and pasta weighed for a portion. */
+/** Grains and pasta weighed for a portion (starch noodles count: rice, mung bean / pea glass noodles). */
 const GRAIN =
   /\b(pasta|spaghetti(ni)?|penne|fusilli|linguine|tagliatelle|orecchiette|macaroni|lasagne|lasagna|farfalle|rigatoni|orzo|fettuccine|conchiglie|pappardelle|tortiglioni|paccheri|ditalini|bucatini|casarecce|gemelli|cavatappi|strozzapreti|trofie|tagliolini|capellini|maccheroni|noodles?|udon|soba|rice|couscous|bulgur|bulghur|quinoa|barley|farro|freekeh|buckwheat|millet|spelt)\b/;
 /** Dried pulses. */
 const LEGUME =
   /\b(chickpeas?|garbanzos?|lentils?|(kidney|black|white|cannellini|borlotti|pinto|navy|haricot|butter|adzuki|aduki|mung|cranberry|black-eyed|flageolet|great northern|black turtle) beans?|split peas|black-eyed peas|dal|dhal)\b/;
 const NOT_STAPLE =
-  /\b(broad beans?|fava beans?|lima beans?|edamame|soy ?beans?|wax beans?|yellow beans?|rice (paper|vinegar|wine|flour|milk|drink|cakes?|crackers?|syrup|bran)|(cauliflower|broccoli|puffed) rice|riced|flour|pasta sauce|noodle soup|bean sprouts?|bean paste|baked beans|green beans|runner beans|french beans|string beans|vanilla|coffee|cocoa|jelly|sauce|hummus|crisps|chips|flakes|crackers|tortillas?|lentil pasta|chickpea pasta|bean pasta|spaghetti squash)\b/;
+  /\b(broad beans?|fava beans?|lima beans?|edamame|soy ?beans?|wax beans?|yellow beans?|rice (paper|vinegar|wine|flour|milk|drink|cakes?|crackers?|syrup|bran)|(cauliflower|broccoli|puffed) rice|riced|flour|pasta sauce|noodle soup|bean sprouts?|bean paste|baked beans|green beans|runner beans|french beans|string beans|vanilla|coffee|cocoa|jelly|sauce|hummus|crisps|chips|flakes|crackers|tortillas?|lentil pasta|chickpea pasta|bean pasta|spaghetti squash|zoodles|(kelp|seaweed|zucchini|courgette|sweet potato|konjac|shirataki|cucumber|daikon|carrot|squash|butternut|beet|beetroot|vegetable|veggie|spiralized|spiralised|palm|hearts of palm|tofu) (noodles?|spaghetti|pasta|linguine|fettuccine|ribbons))\b/;
 
 /** Whether a line's item is a staple (grain, pasta, rice or dried pulse). */
 export function isStaple(item: string): boolean {
@@ -596,13 +596,15 @@ export const UNFORTIFIED_PLANT_MILK: Readonly<Record<number, number>> = {
 
 /**
  * Records the matcher tends to pick for a generic line, and the record the line means: a
- * variety or form USDA lists first (Florida avocado, grape tomatoes, baby zucchini, frozen sweet
+ * variety or form USDA lists first (Florida avocado, grape tomatoes, baby zucchini, the CoFID
+ * courgette, which carries no portion weights, frozen sweet
  * potato, nonfat yogurt), a cooked record for a line stored raw, or a near-namesake (grapeseed
  * for rapeseed oil, maitake for cremini, fresh herb for a dried one). `when` must match the line
  * for the swap, and `unless` must not; the line keeps its grams.
  */
 export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; when?: RegExp; unless?: RegExp }[]>> = {
   171707: [{ to: 171705, unless: /\bflorida\b/i }],
+  83130627: [{ to: 169291 }],
   321360: [{ to: 170457, unless: /\b(grape|cherry)\b/i }],
   168565: [{ to: 169291, unless: /\bbaby\b/i }],
   169306: [{ to: 168482, unless: /\bfrozen\b/i }],
@@ -611,10 +613,15 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   168411: [{ to: 168410, unless: /\b(cooked|prepared)\b/i }],
   172186: [{ to: 171287, when: /\beggs?\b/i, unless: /\b(yolks?|whites?)\b/i }],
   172185: [{ to: 171287, when: /\beggs?\b/i, unless: /\b(yolks?|whites?)\b/i }],
+  172184: [{ to: 171287, when: /\beggs?\b/i, unless: /\b(yolks?|whites?)\b/i }],
+  173428: [{ to: 171287, when: /\beggs?\b/i, unless: /\b(yolks?|whites?|dried|powder(ed)?)\b/i }],
   170004: [{ to: 790646, unless: /saut|caramel/i }],
   173928: [{ to: 171688, when: /\bapples?\b/i, unless: /\b(cooked|stewed|boiled)\b/i }],
   171028: [{ to: 172336, when: /\b(rapeseed|canola)\b/i }],
-  169403: [{ to: 168434, when: /\b(cremini|crimini|brown|chestnut) mushrooms?\b/i }],
+  169403: [
+    { to: 168434, when: /\b(cremini|crimini|brown|chestnut) mushrooms?\b/i },
+    { to: 169251, when: /\bmushrooms?\b/i, unless: /\b(maitake|hen[- ]of[- ]the[- ]woods|wild)\b/i },
+  ],
   170924: [{ to: 9000110, when: /\bgaram masala\b/i }],
   173470: [{ to: 170938, when: /\bdried\b/i }],
   9000119: [{ to: 171328, when: /\bdried\b/i }],
