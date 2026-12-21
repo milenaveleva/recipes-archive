@@ -97,7 +97,7 @@ ingredients:
     item: fine salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: ¾ tsp ground black pepper
@@ -111,16 +111,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 752
-    energyKj: 3146
+    energyKcal: 751
+    energyKj: 3143
     protein_g: 28.5
     fat_g: 39.8
     satFat_g: 11.4
-    carbs_g: 79.3
-    fiber_g: 10.3
-    sugar_g: 9.5
-    sodium_mg: 1397
-    availableCarb_g: 67.5
+    carbs_g: 79
+    fiber_g: 10.4
+    sugar_g: 9.6
+    sodium_mg: 1379
+    availableCarb_g: 67.2
   glycemic:
     gi: 43
     gl: 29
@@ -128,7 +128,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 4
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.5
-    nr: 67.1
+    nrf: 51.4
+    nr: 67
     lim: 15.6
     penalties:
       satFat: 7.6
       freeSugar: 0
-      sodium: 8.1
+      sodium: 8
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
@@ -161,7 +161,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 205
+    vitC: 204
     manganese: 184
     selenium: 131
     copper: 79
@@ -190,23 +190,34 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.557
+    load: 5.062
     ratios:
-      oligos: 5.115
-      fructose: 0.373
-      polyols: 0.278
+      oligos: 4.564
+      fructose: 0.487
+      polyols: 0.277
       lactose: 0.233
     perServing:
-      fructan_g: 1.053
-      gos_g: 0.063
-      excessFructose_g: 0.056
+      fructan_g: 0.945
+      gos_g: 0.061
+      excessFructose_g: 0.073
       lactose_g: 0.233
-      sorbitol_g: 0.056
+      sorbitol_g: 0.055
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -32,7 +32,7 @@ ingredients:
     item: French green lentils
     note: dry
     grams: 80
-    fdcId: 83130089
+    fdcId: 89000399
     matchConfidence: medium
     cooking: boiled
   - raw: 90 g small Brussels sprouts, trimmed and halved
@@ -69,7 +69,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: high
     cooking: baked
   - raw: 140 g butternut squash, diced
@@ -98,7 +98,7 @@ ingredients:
     item: red onion
     note: cut into 2.5 cm pieces
     grams: 35
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: baked
   - raw: 70 g mushrooms, halved or quartered
@@ -126,7 +126,7 @@ ingredients:
     item: salt and freshly ground black pepper
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp almond butter
@@ -187,21 +187,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 746
-    energyKj: 3120
-    protein_g: 31.2
-    fat_g: 30
+    energyKcal: 737
+    energyKj: 3085
+    protein_g: 31.3
+    fat_g: 29.6
     satFat_g: 3.3
     carbs_g: 100.2
     fiber_g: 23.2
-    sugar_g: 15.5
-    sodium_mg: 307
-    availableCarb_g: 77
+    sugar_g: 15.1
+    sodium_mg: 296
+    availableCarb_g: 76.9
   glycemic:
     gi: 44
     gl: 34
@@ -217,46 +217,46 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 8
     band: high
-    nrf: 71.9
-    nr: 75.9
+    nrf: 75.5
+    nr: 79.4
     lim: 4
     penalties:
       satFat: 2.2
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "red quinoa"
-        pct: 38
-      - name: "French green lentils"
-        pct: 16
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 16
+      - name: "French green lentils"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 193
-    vitC: 125
+    vitC: 148
     copper: 116
-    vitK: 90
+    vitK: 88
     selenium: 86
     folate: 76
-    vitE: 73
-    magnesium: 65
+    vitE: 69
+    magnesium: 66
     riboflavin: 55
     vitB6: 54
     phosphorus: 53
     iron: 51
-    vitA: 47
+    vitA: 46
     pantothenicAcid: 45
-    potassium: 44
+    potassium: 45
     zinc: 44
     thiamin: 40
     niacin: 32
@@ -270,25 +270,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.753
+    load: 12.61
     ratios:
-      oligos: 7.888
-      fructose: 4.403
-      polyols: 4.406
+      oligos: 7.853
+      fructose: 4.352
+      polyols: 4.332
       lactose: 0
     perServing:
-      fructan_g: 1.408
-      gos_g: 0.454
-      excessFructose_g: 0.66
+      fructan_g: 1.406
+      gos_g: 0.442
+      excessFructose_g: 0.653
       lactose_g: 0
-      sorbitol_g: 0.195
-      mannitol_g: 1.567
+      sorbitol_g: 0.183
+      mannitol_g: 1.55
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

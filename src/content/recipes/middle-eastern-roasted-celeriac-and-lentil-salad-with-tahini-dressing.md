@@ -80,7 +80,7 @@ ingredients:
     item: salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp ground black pepper
@@ -97,7 +97,7 @@ ingredients:
     unit: g
     item: feta cheese
     grams: 150
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: high
     cooking: raw
   - raw: 80 g pomegranate seeds
@@ -127,27 +127,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2267
-    protein_g: 22.6
-    fat_g: 29.7
-    satFat_g: 7.7
-    carbs_g: 52.3
+    energyKcal: 544
+    energyKj: 2276
+    protein_g: 23.6
+    fat_g: 30
+    satFat_g: 8.2
+    carbs_g: 50.8
     fiber_g: 10.7
-    sugar_g: 6.8
-    sodium_mg: 1080
-    availableCarb_g: 41.6
+    sugar_g: 6.9
+    sodium_mg: 1336
+    availableCarb_g: 36.8
   glycemic:
-    gi: 29
-    gl: 12
+    gi: 30
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 57
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -157,21 +157,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.1
-    nr: 48
-    lim: 15.9
+    score: 4
+    band: low
+    nrf: 28.9
+    nr: 47.2
+    lim: 18.3
     penalties:
-      satFat: 7.1
+      satFat: 7.5
       freeSugar: 0.1
-      sodium: 8.7
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "lentils"
         pct: 26
       - name: "feta cheese"
-        pct: 18
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,18 +187,18 @@ nutrition:
     vitB6: 41
     pantothenicAcid: 39
     zinc: 36
-    vitE: 34
+    vitE: 33
     iron: 33
-    calcium: 28
     vitC: 27
     vitB12: 26
+    calcium: 26
     magnesium: 25
     niacin: 23
     potassium: 21
     selenium: 14
     choline: 12
   processing:
-    minimallyProcessedPct: 81.7
+    minimallyProcessedPct: 81.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -206,16 +206,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.075
+    load: 14.938
     ratios:
-      oligos: 5.716
-      fructose: 3.033
+      oligos: 5.432
+      fructose: 3.039
       polyols: 9.178
       lactose: 0.011
     perServing:
-      fructan_g: 0.84
-      gos_g: 0.642
-      excessFructose_g: 0.455
+      fructan_g: 0.784
+      gos_g: 0.641
+      excessFructose_g: 0.456
       lactose_g: 0.011
       sorbitol_g: 0.33
       mannitol_g: 3.341
@@ -223,6 +223,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

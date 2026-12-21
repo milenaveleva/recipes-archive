@@ -54,7 +54,7 @@ ingredients:
     item: orange juice
     grams: 31.4
     milliliters: 30
-    fdcId: 169098
+    fdcId: 84004739
     matchConfidence: high
     cooking: raw
   - raw: 30 ml fresh lime juice
@@ -107,7 +107,7 @@ ingredients:
     item: sea salt, to taste
     note: optional
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste (optional)
@@ -119,24 +119,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 696
-    energyKj: 2912
-    protein_g: 12.3
-    fat_g: 36.5
-    satFat_g: 5.4
-    carbs_g: 98.1
-    fiber_g: 27.1
-    sugar_g: 63.1
-    sodium_mg: 435
-    availableCarb_g: 71
+    energyKcal: 658
+    energyKj: 2754
+    protein_g: 11.9
+    fat_g: 33.2
+    satFat_g: 6.9
+    carbs_g: 92.8
+    fiber_g: 22.4
+    sugar_g: 62
+    sodium_mg: 417
+    availableCarb_g: 70.4
   glycemic:
-    gi: 38
-    gl: 27
+    gi: 37
+    gl: 26
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: -4
@@ -144,28 +144,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 8
     band: high
-    nrf: 82
-    nr: 89.5
-    lim: 7.5
+    nrf: 82.1
+    nr: 91
+    lim: 8.8
     penalties:
-      satFat: 3.9
-      freeSugar: 0.9
-      sodium: 2.7
+      satFat: 5.3
+      freeSugar: 0.8
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "diced avocado"
-        pct: 53
+        pct: 51
       - name: "diced mango"
-        pct: 28
+        pct: 30
       - name: "diced tomatoes"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -175,19 +175,19 @@ nutrition:
     vitK: 88
     pantothenicAcid: 88
     vitB6: 85
-    vitE: 68
+    vitE: 65
     potassium: 60
     niacin: 55
     manganese: 51
     riboflavin: 43
     thiamin: 42
-    vitA: 41
-    magnesium: 39
-    iron: 25
+    vitA: 40
+    magnesium: 38
+    iron: 24
     phosphorus: 24
     zinc: 24
     choline: 17
-    calcium: 12
+    calcium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -197,11 +197,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 69.567
+    load: 69.565
     ratios:
-      oligos: 13.709
-      fructose: 62.698
-      polyols: 0.015
+      oligos: 13.707
+      fructose: 62.699
+      polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 2.579
@@ -214,6 +214,16 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

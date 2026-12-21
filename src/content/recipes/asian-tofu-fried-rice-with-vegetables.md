@@ -114,7 +114,7 @@ ingredients:
     item: sunflower oil
     grams: 27.6
     milliliters: 30
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 10 g sesame seeds
@@ -123,29 +123,29 @@ ingredients:
     unit: g
     item: sesame seeds
     grams: 10
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 807
-    energyKj: 3377
-    protein_g: 36.4
-    fat_g: 40.4
-    satFat_g: 6.5
-    carbs_g: 79.9
-    fiber_g: 9.9
-    sugar_g: 7
-    sodium_mg: 687
-    availableCarb_g: 70
+    energyKcal: 809
+    energyKj: 3386
+    protein_g: 36.5
+    fat_g: 41
+    satFat_g: 6.6
+    carbs_g: 79.1
+    fiber_g: 10
+    sugar_g: 7.1
+    sodium_mg: 688
+    availableCarb_g: 69.1
   glycemic:
     gi: 62
-    gl: 44
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: 0
@@ -160,11 +160,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39.4
-    nr: 47.2
-    lim: 7.7
+    nrf: 38.5
+    nr: 46.3
+    lim: 7.8
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0
       sodium: 3.7
     coverage: 1
@@ -172,28 +172,28 @@ nutrition:
       - name: "brown rice"
         pct: 36
       - name: "tofu"
-        pct: 19
+        pct: 18
       - name: "sunflower oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 181
-    copper: 110
+    manganese: 178
     selenium: 102
+    copper: 95
     pantothenicAcid: 60
     vitK: 59
-    phosphorus: 53
+    phosphorus: 54
     thiamin: 52
     magnesium: 52
     zinc: 51
-    calcium: 49
-    vitE: 48
-    vitB6: 48
+    vitE: 49
     niacin: 47
-    iron: 43
-    riboflavin: 41
+    vitB6: 47
+    calcium: 45
     choline: 41
+    iron: 41
+    riboflavin: 40
     vitA: 35
     vitC: 25
     folate: 23
@@ -208,16 +208,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.081
+    load: 13.552
     ratios:
-      oligos: 13.421
-      fructose: 1.019
+      oligos: 12.887
+      fructose: 1.031
       polyols: 0.3
       lactose: 0
     perServing:
-      fructan_g: 2.461
-      gos_g: 0.365
-      excessFructose_g: 0.153
+      fructan_g: 2.357
+      gos_g: 0.363
+      excessFructose_g: 0.155
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.06
@@ -225,6 +225,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -41,7 +41,7 @@ ingredients:
     item: rapeseed oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 172336
+    fdcId: 84006159
     matchConfidence: medium
     cooking: fried
   - raw: 50 g baby spinach
@@ -102,29 +102,29 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 484
-    energyKj: 2024
+    energyKcal: 482
+    energyKj: 2015
     protein_g: 17.2
-    fat_g: 16.6
-    satFat_g: 2.1
-    carbs_g: 73
-    fiber_g: 10.5
-    sugar_g: 6.4
-    sodium_mg: 85
-    availableCarb_g: 62.5
+    fat_g: 15.5
+    satFat_g: 1.9
+    carbs_g: 74.7
+    fiber_g: 10.6
+    sugar_g: 7
+    sodium_mg: 80
+    availableCarb_g: 64.1
   glycemic:
-    gi: 49
-    gl: 31
+    gi: 50
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: A
     points: -2
@@ -132,20 +132,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
-    nr: 37.5
-    lim: 2.9
+    nrf: 34.4
+    nr: 37.2
+    lim: 2.7
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -153,7 +153,7 @@ nutrition:
       - name: "cashews"
         pct: 14
       - name: "rapeseed oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,31 +166,31 @@ nutrition:
     magnesium: 36
     zinc: 35
     phosphorus: 31
-    iron: 23
     vitB6: 22
     folate: 22
+    iron: 22
     pantothenicAcid: 19
     riboflavin: 18
-    vitE: 16
-    vitC: 15
+    vitE: 15
+    vitC: 14
   processing:
-    minimallyProcessedPct: 93.6
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.118
+    load: 6.714
     ratios:
-      oligos: 6.559
-      fructose: 1.118
+      oligos: 6.153
+      fructose: 1.122
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.092
-      gos_g: 0.432
+      fructan_g: 1.013
+      gos_g: 0.431
       excessFructose_g: 0.168
       lactose_g: 0
       sorbitol_g: 0
@@ -199,7 +199,20 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

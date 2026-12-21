@@ -22,7 +22,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 240
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: high
     cooking: boiled
   - raw: 30 g mixed salad leaves
@@ -40,7 +40,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 255
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: high
     cooking: raw
   - raw: 100 g pecans
@@ -59,7 +59,7 @@ ingredients:
     item: frozen shelled edamame
     note: thawed
     grams: 60
-    fdcId: 168410
+    fdcId: 81006017
     matchConfidence: high
     cooking: raw
   - raw: 10 g chives, fresh, chopped
@@ -124,19 +124,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 704
-    energyKj: 2944
+    energyKcal: 695
+    energyKj: 2907
     protein_g: 19.3
-    fat_g: 43.9
+    fat_g: 43.6
     satFat_g: 4.7
-    carbs_g: 64.4
-    fiber_g: 11.6
-    sugar_g: 7.8
-    sodium_mg: 505
-    availableCarb_g: 52.8
+    carbs_g: 65.5
+    fiber_g: 12
+    sugar_g: 7.9
+    sodium_mg: 504
+    availableCarb_g: 53.4
   glycemic:
     gi: 48
-    gl: 25
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -144,7 +144,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -156,17 +156,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 38.9
+    nrf: 33.2
+    nr: 39.8
     lim: 6.6
     penalties:
       satFat: 3.4
       freeSugar: 0.1
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 42
+        pct: 41
       - name: "pecans"
         pct: 33
       - name: "extra virgin olive oil"
@@ -176,42 +176,41 @@ nutrition:
   micronutrients:
     manganese: 161
     copper: 110
-    magnesium: 58
+    magnesium: 57
     folate: 53
     thiamin: 45
     phosphorus: 42
     zinc: 42
-    vitE: 36
+    vitC: 36
     vitB6: 33
-    iron: 33
+    vitE: 32
+    iron: 32
     riboflavin: 31
-    vitC: 26
     pantothenicAcid: 23
-    potassium: 22
-    vitK: 21
+    potassium: 23
+    vitK: 19
     choline: 16
     niacin: 15
     selenium: 15
-    vitA: 11
   processing:
     minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.617
+    load: 4.692
     ratios:
-      oligos: 3.429
-      fructose: 2.116
-      polyols: 0.261
+      oligos: 3.453
+      fructose: 2.218
+      polyols: 0.26
       lactose: 0
     perServing:
-      fructan_g: 0.566
-      gos_g: 0.359
-      excessFructose_g: 0.317
+      fructan_g: 0.563
+      gos_g: 0.371
+      excessFructose_g: 0.333
       lactose_g: 0
       sorbitol_g: 0.029
       mannitol_g: 0.075
@@ -220,7 +219,18 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

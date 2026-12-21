@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 500
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: fried
   - raw: 200 g mascarpone
@@ -116,83 +116,83 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2818
-    protein_g: 18.9
-    fat_g: 37.4
+    energyKcal: 661
+    energyKj: 2766
+    protein_g: 19.4
+    fat_g: 35.8
     satFat_g: 16.5
-    carbs_g: 71.4
-    fiber_g: 9.7
-    sugar_g: 10.3
-    sodium_mg: 182
-    availableCarb_g: 61.7
+    carbs_g: 71.2
+    fiber_g: 10.3
+    sugar_g: 9.7
+    sodium_mg: 184
+    availableCarb_g: 60.9
   glycemic:
     gi: 45
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 2
-    band: poor
-    nrf: 19.9
-    nr: 33.3
-    lim: 13.4
+    score: 3
+    band: low
+    nrf: 22
+    nr: 35.7
+    lim: 13.7
     penalties:
-      satFat: 12.3
+      satFat: 12.5
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 42
+        pct: 43
       - name: "mascarpone"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 118
     manganese: 115
     copper: 51
+    vitC: 37
     phosphorus: 33
     niacin: 32
     zinc: 30
-    vitA: 29
-    magnesium: 28
+    magnesium: 29
+    vitA: 26
     thiamin: 26
-    vitE: 25
-    vitC: 23
     pantothenicAcid: 22
     riboflavin: 21
-    vitK: 20
+    vitE: 20
     vitB6: 20
     calcium: 18
+    iron: 18
+    vitK: 17
     folate: 17
-    iron: 17
     potassium: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 65.6
+    minimallyProcessedPct: 66.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -200,16 +200,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.164
+    load: 10.892
     ratios:
-      oligos: 8.988
-      fructose: 2.847
+      oligos: 8.713
+      fructose: 2.853
       polyols: 0
       lactose: 1.506
     perServing:
-      fructan_g: 1.746
-      gos_g: 0.107
-      excessFructose_g: 0.427
+      fructan_g: 1.692
+      gos_g: 0.106
+      excessFructose_g: 0.428
       lactose_g: 1.506
       sorbitol_g: 0
       mannitol_g: 0
@@ -217,8 +217,17 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

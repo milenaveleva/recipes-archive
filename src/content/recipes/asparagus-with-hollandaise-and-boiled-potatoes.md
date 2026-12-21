@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 500
-    fdcId: 2710823
+    fdcId: 84000155
     matchConfidence: high
     cooking: boiled
   - raw: 11 tbsp extra virgin olive oil
@@ -60,7 +60,7 @@ ingredients:
     item: white wine vinegar
     grams: 29.8
     milliliters: 29.5736
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: boiled
   - raw: 4 tbsp vegetable broth (with a squeeze of lemon juice)
@@ -99,7 +99,7 @@ ingredients:
     item: + 1 pinch salt
     grams: 18.3
     milliliters: 14.7868
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
@@ -114,24 +114,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 578
-    energyKj: 2417
-    protein_g: 14.7
-    fat_g: 42
+    energyKcal: 574
+    energyKj: 2402
+    protein_g: 16.1
+    fat_g: 41.9
     satFat_g: 6.6
-    carbs_g: 43.4
-    fiber_g: 12.9
-    sugar_g: 10.7
-    sodium_mg: 66
-    availableCarb_g: 30.5
+    carbs_g: 41.5
+    fiber_g: 13.3
+    sugar_g: 10.1
+    sodium_mg: 65
+    availableCarb_g: 27.8
   glycemic:
-    gi: 53
-    gl: 16
+    gi: 55
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -1
@@ -145,8 +145,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.1
-    nr: 60.4
+    nrf: 55.6
+    nr: 61.9
     lim: 6.3
     penalties:
       satFat: 5.7
@@ -155,7 +155,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 57
+        pct: 58
       - name: "potatoes"
         pct: 17
       - name: "white asparagus"
@@ -164,25 +164,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 177
-    copper: 108
-    vitE: 79
-    riboflavin: 59
-    iron: 54
+    copper: 100
+    vitE: 73
+    thiamin: 59
+    iron: 58
+    vitC: 57
+    riboflavin: 57
     folate: 53
-    thiamin: 52
-    vitC: 51
-    vitB6: 49
-    manganese: 39
+    vitB6: 48
+    manganese: 41
     niacin: 36
     choline: 33
-    selenium: 33
-    potassium: 32
-    pantothenicAcid: 31
-    zinc: 30
-    phosphorus: 28
-    vitA: 25
+    potassium: 33
+    pantothenicAcid: 28
+    selenium: 28
+    phosphorus: 27
+    zinc: 26
     magnesium: 23
-    calcium: 11
+    vitA: 21
+    calcium: 10
   processing:
     minimallyProcessedPct: 99.9
     ultraProcessedPct: 0
@@ -209,6 +209,12 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

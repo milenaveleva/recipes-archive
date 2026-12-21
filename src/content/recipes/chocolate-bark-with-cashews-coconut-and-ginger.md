@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: raw sesame seeds
     grams: 72
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: baked
   - raw: 80 g crystallised ginger, chopped
@@ -64,21 +64,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 640
-    protein_g: 3.1
-    fat_g: 11.6
+    energyKcal: 154
+    energyKj: 645
+    protein_g: 3.2
+    fat_g: 11.8
     satFat_g: 5.2
-    carbs_g: 10.5
+    carbs_g: 10.3
     fiber_g: 2.2
     sugar_g: 4.9
     sodium_mg: 9
-    availableCarb_g: 8.3
+    availableCarb_g: 8.1
   glycemic:
     gi: 42
     gl: 3
@@ -86,7 +86,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 74
   nutriScore:
     grade: D
     points: 17
@@ -98,10 +98,10 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.2
-    nr: 31.6
+    nrf: 7.6
+    nr: 30
     lim: 22.4
     penalties:
       satFat: 16.9
@@ -118,29 +118,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 55
-    manganese: 21
+    copper: 49
+    manganese: 20
     magnesium: 15
-    iron: 12
+    iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 58.6
-    ultraProcessedPct: 41.4
+    minimallyProcessedPct: 58.9
+    ultraProcessedPct: 41.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.597
+    load: 1.399
     ratios:
-      oligos: 1.539
+      oligos: 1.341
       fructose: 0
       polyols: 0.116
       lactose: 0
     perServing:
-      fructan_g: 0.122
-      gos_g: 0.32
+      fructan_g: 0.096
+      gos_g: 0.307
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.023
@@ -149,6 +149,8 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

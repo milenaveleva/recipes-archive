@@ -72,7 +72,7 @@ ingredients:
     item: sea salt, to taste
     note: optional
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp water
@@ -101,23 +101,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 316
-    energyKj: 1323
+    energyKj: 1321
     protein_g: 16.2
     fat_g: 4.7
     satFat_g: 0.5
-    carbs_g: 56.2
-    fiber_g: 10.5
+    carbs_g: 56
+    fiber_g: 10.6
     sugar_g: 13.4
-    sodium_mg: 212
-    availableCarb_g: 44.5
+    sodium_mg: 209
+    availableCarb_g: 44.2
   glycemic:
     gi: 35
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -6
@@ -125,15 +125,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 9
     band: excellent
-    nrf: 102.5
-    nr: 106.7
+    nrf: 102.3
+    nr: 106.4
     lim: 4.1
     penalties:
       satFat: 0.8
@@ -142,13 +142,13 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 85
+        pct: 86
       - name: "red peppers"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 175
+    vitC: 173
     manganese: 140
     folate: 58
     copper: 42
@@ -163,8 +163,8 @@ nutrition:
     phosphorus: 16
     choline: 15
     magnesium: 15
+    potassium: 15
     vitK: 14
-    potassium: 14
     niacin: 13
   processing:
     minimallyProcessedPct: 100
@@ -175,16 +175,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.176
+    load: 8.805
     ratios:
-      oligos: 8.884
-      fructose: 0.36
+      oligos: 8.47
+      fructose: 0.447
       polyols: 0.224
       lactose: 0
     perServing:
-      fructan_g: 1.536
-      gos_g: 0.81
-      excessFructose_g: 0.054
+      fructan_g: 1.455
+      gos_g: 0.808
+      excessFructose_g: 0.067
       lactose_g: 0
       sorbitol_g: 0.045
       mannitol_g: 0
@@ -192,6 +192,18 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -64,7 +64,7 @@ ingredients:
     item: tomato paste
     grams: 16
     milliliters: 14.7868
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: high
     cooking: raw
   - raw: 1/3 cup crushed tomatoes
@@ -89,7 +89,7 @@ ingredients:
     item: sea salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: 3 medium zucchini, spiralized
@@ -112,18 +112,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 750
+    energyKcal: 172
+    energyKj: 721
     protein_g: 6.7
-    fat_g: 8.6
-    satFat_g: 1.2
-    carbs_g: 24.3
-    fiber_g: 7.9
+    fat_g: 8.1
+    satFat_g: 1.5
+    carbs_g: 23.4
+    fiber_g: 7.1
     sugar_g: 12.8
-    sodium_mg: 434
-    availableCarb_g: 16.4
+    sodium_mg: 429
+    availableCarb_g: 16.3
   glycemic:
-    gi: 27
+    gi: 26
     gl: 4
     giBand: low
     glBand: low
@@ -137,33 +137,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 9
     band: excellent
-    nrf: 107.1
-    nr: 121.8
-    lim: 14.7
+    nrf: 107.9
+    nr: 123.9
+    lim: 15.9
     penalties:
-      satFat: 3.5
+      satFat: 4.4
       freeSugar: 0.7
-      sodium: 10.5
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "mashed avocado"
-        pct: 34
+        pct: 32
       - name: "zucchini"
-        pct: 28
+        pct: 30
       - name: "almond milk"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 78
-    copper: 43
+    copper: 44
     vitB6: 42
     manganese: 37
     riboflavin: 30
@@ -172,31 +172,31 @@ nutrition:
     potassium: 27
     vitK: 23
     magnesium: 22
-    vitE: 20
     thiamin: 20
+    vitE: 19
     niacin: 19
-    iron: 16
+    iron: 15
     phosphorus: 15
     zinc: 15
   processing:
-    minimallyProcessedPct: 73.8
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 73.1
+    ultraProcessedPct: 15.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.608
+    load: 12.403
     ratios:
-      oligos: 8.89
-      fructose: 7.436
-      polyols: 0.001
+      oligos: 8.682
+      fructose: 7.44
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.709
-      gos_g: 0.091
-      excessFructose_g: 1.115
+      fructan_g: 1.669
+      gos_g: 0.09
+      excessFructose_g: 1.116
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -204,6 +204,17 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

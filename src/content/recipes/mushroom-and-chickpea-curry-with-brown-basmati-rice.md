@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: brown button mushrooms
     grams: 250
-    fdcId: 1999629
+    fdcId: 81008031
     matchConfidence: high
     cooking: boiled
   - raw: 136 g chickpeas, dry
@@ -127,7 +127,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 320 g brown basmati rice, dry
@@ -160,24 +160,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2600
+    energyKcal: 615
+    energyKj: 2573
     protein_g: 17.4
     fat_g: 20.6
     satFat_g: 9.3
-    carbs_g: 96.2
-    fiber_g: 10.5
-    sugar_g: 10.1
-    sodium_mg: 710
-    availableCarb_g: 85.4
+    carbs_g: 94.9
+    fiber_g: 10.8
+    sugar_g: 8.9
+    sodium_mg: 700
+    availableCarb_g: 84
   glycemic:
-    gi: 58
-    gl: 50
+    gi: 59
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 1
@@ -193,16 +193,16 @@ nutrition:
     score: 2
     band: poor
     nrf: 20
-    nr: 32.5
+    nr: 32.6
     lim: 12.5
     penalties:
       satFat: 7.5
       freeSugar: 0.1
-      sodium: 5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 47
+        pct: 48
       - name: "chickpeas"
         pct: 21
       - name: "reduced-fat coconut milk"
@@ -226,10 +226,10 @@ nutrition:
     potassium: 20
     vitE: 19
     vitK: 16
-    vitC: 15
     choline: 14
+    vitC: 13
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -237,23 +237,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.907
+    load: 11.592
     ratios:
-      oligos: 10.187
-      fructose: 1.108
-      polyols: 2.333
+      oligos: 9.869
+      fructose: 1.114
+      polyols: 2.332
       lactose: 0
     perServing:
-      fructan_g: 1.844
-      gos_g: 0.508
-      excessFructose_g: 0.166
+      fructan_g: 1.782
+      gos_g: 0.506
+      excessFructose_g: 0.167
       lactose_g: 0
-      sorbitol_g: 0.121
+      sorbitol_g: 0.12
       mannitol_g: 0.813
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

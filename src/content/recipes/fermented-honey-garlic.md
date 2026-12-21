@@ -34,16 +34,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 322
+    energyKcal: 75
+    energyKj: 314
     protein_g: 0.6
     fat_g: 0
     satFat_g: 0
-    carbs_g: 20.2
-    fiber_g: 0.2
+    carbs_g: 19.7
+    fiber_g: 0.4
     sugar_g: 17.5
-    sodium_mg: 2
-    availableCarb_g: 20
+    sodium_mg: 1
+    availableCarb_g: 19.3
   glycemic:
     gi: 62
     gl: 12
@@ -51,7 +51,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 90
   nutriScore:
     grade: D
     points: 18
@@ -66,19 +66,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -33.5
-    nr: 11.9
-    lim: 45.4
+    nrf: -37.8
+    nr: 8.7
+    lim: 46.5
     penalties:
-      satFat: 0
-      freeSugar: 45.2
+      satFat: 0.1
+      freeSugar: 46.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 84
+        pct: 86
       - name: "whole garlic cloves"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -90,16 +90,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.819
+    load: 11.37
     ratios:
-      oligos: 9.097
-      fructose: 7.443
+      oligos: 7.636
+      fructose: 7.469
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.764
-      gos_g: 0.055
-      excessFructose_g: 1.116
+      fructan_g: 1.498
+      gos_g: 0.029
+      excessFructose_g: 1.12
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -107,6 +107,16 @@ nutrition:
   computedAt: "2026-07-03"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 120
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: raw
   - raw: 200 g Greek yogurt
@@ -83,20 +83,20 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 136
-    energyKj: 570
-    protein_g: 22.9
-    fat_g: 3.2
+    energyKcal: 132
+    energyKj: 553
+    protein_g: 22.8
+    fat_g: 2.7
     satFat_g: 1.3
     carbs_g: 4.6
-    fiber_g: 0.5
-    sugar_g: 3.5
-    sodium_mg: 165
+    fiber_g: 0.6
+    sugar_g: 3.1
+    sodium_mg: 164
     availableCarb_g: 4
   glycemic:
     gi: 10
@@ -113,36 +113,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 64
-    nr: 74.5
-    lim: 10.5
+    nrf: 68.4
+    nr: 79.1
+    lim: 10.7
     penalties:
       satFat: 4.9
       freeSugar: 0.4
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "cocktail shrimp"
-        pct: 56
+        pct: 57
       - name: "Greek yogurt"
-        pct: 36
+        pct: 34
       - name: "cherry tomatoes"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 42
     phosphorus: 22
     vitB12: 16
-    vitK: 15
+    vitC: 15
+    vitK: 14
     zinc: 14
-    vitC: 12
     riboflavin: 12
     magnesium: 10
   processing:
@@ -154,17 +154,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.037
+    load: 2.04
     ratios:
-      oligos: 0.781
+      oligos: 0.784
       fructose: 0.685
       polyols: 0
-      lactose: 1.304
+      lactose: 1.306
     perServing:
-      fructan_g: 0.151
+      fructan_g: 0.152
       gos_g: 0.005
       excessFructose_g: 0.103
-      lactose_g: 1.304
+      lactose_g: 1.306
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -172,6 +172,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

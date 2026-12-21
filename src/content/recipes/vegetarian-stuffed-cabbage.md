@@ -35,7 +35,7 @@ ingredients:
     unit: g
     item: white button mushrooms
     grams: 100
-    fdcId: 1999629
+    fdcId: 81008031
     matchConfidence: high
     cooking: boiled
   - raw: 400 g bean-based meat substitute
@@ -110,7 +110,7 @@ ingredients:
     item: oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: boiled
   - raw: 3 tsp sweet paprika
@@ -156,7 +156,7 @@ ingredients:
     item: tomato paste
     grams: 5.3
     milliliters: 4.92892
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tbsp sweet paprika
@@ -176,7 +176,7 @@ ingredients:
     item: oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp plant-based sour cream
@@ -248,7 +248,7 @@ ingredients:
     item: salt, to taste
     note: for the filling
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: black pepper, to taste
@@ -262,7 +262,7 @@ ingredients:
     item: salt, to taste
     note: for the cabbage base
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: freshly ground black pepper, to taste
@@ -274,24 +274,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2119
+    energyKcal: 503
+    energyKj: 2103
     protein_g: 23.4
     fat_g: 24
-    satFat_g: 4.2
-    carbs_g: 56.7
-    fiber_g: 16.2
-    sugar_g: 10.4
-    sodium_mg: 2976
-    availableCarb_g: 40.4
+    satFat_g: 4.3
+    carbs_g: 55.8
+    fiber_g: 16.4
+    sugar_g: 10
+    sodium_mg: 2966
+    availableCarb_g: 39.4
   glycemic:
     gi: 54
-    gl: 22
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 68
   nutriScore:
     grade: B
     points: 2
@@ -299,26 +299,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
-    nr: 70
-    lim: 29.7
+    nrf: 40.4
+    nr: 70.3
+    lim: 29.9
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 25.5
+      sodium: 25.7
     coverage: 1
     energySources:
       - name: "oil"
         pct: 24
       - name: "bean-based meat substitute"
-        pct: 16
+        pct: 17
       - name: "brown rice"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -328,14 +328,14 @@ nutrition:
     manganese: 93
     selenium: 73
     vitK: 64
-    vitC: 60
+    vitC: 59
     vitB6: 56
     iron: 52
     pantothenicAcid: 42
     riboflavin: 39
     folate: 37
     thiamin: 35
-    calcium: 35
+    calcium: 34
     magnesium: 34
     phosphorus: 33
     zinc: 31
@@ -345,7 +345,7 @@ nutrition:
     potassium: 25
     vitA: 19
   processing:
-    minimallyProcessedPct: 55.8
+    minimallyProcessedPct: 55.7
     ultraProcessedPct: 1.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -353,16 +353,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.893
+    load: 17.093
     ratios:
-      oligos: 16.584
-      fructose: 1.252
-      polyols: 1.333
+      oligos: 15.772
+      fructose: 1.276
+      polyols: 1.332
       lactose: 0.032
     perServing:
-      fructan_g: 3.067
-      gos_g: 0.34
-      excessFructose_g: 0.188
+      fructan_g: 2.905
+      gos_g: 0.341
+      excessFructose_g: 0.191
       lactose_g: 0.032
       sorbitol_g: 0.208
       mannitol_g: 0.325
@@ -370,7 +370,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

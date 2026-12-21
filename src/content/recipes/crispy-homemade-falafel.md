@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: red onion
     grams: 120
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: fried
   - raw: 40 g fresh parsley
@@ -62,7 +62,7 @@ ingredients:
     item: sunflower oil
     note: for frying
     grams: 60
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -80,29 +80,29 @@ ingredients:
     item: salt
     grams: 8
     milliliters: 6.161149999999999
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2250
-    protein_g: 21.5
+    energyKcal: 534
+    energyKj: 2234
+    protein_g: 21.7
     fat_g: 21.3
     satFat_g: 2.2
-    carbs_g: 68.7
+    carbs_g: 67.6
     fiber_g: 13.4
-    sugar_g: 12.7
-    sodium_mg: 807
-    availableCarb_g: 55.3
+    sugar_g: 12.1
+    sodium_mg: 794
+    availableCarb_g: 54.2
   glycemic:
-    gi: 40
-    gl: 22
+    gi: 39
+    gl: 21
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: -3
@@ -117,17 +117,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 42.8
-    lim: 8.6
+    nrf: 34.5
+    nr: 43
+    lim: 8.5
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0
       sodium: 6.5
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 70
+        pct: 71
       - name: "sunflower oil"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,7 +142,7 @@ nutrition:
     thiamin: 26
     vitB6: 26
     zinc: 25
-    vitC: 22
+    vitC: 21
     pantothenicAcid: 20
     phosphorus: 20
     choline: 19
@@ -158,16 +158,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.147
+    load: 21.46
     ratios:
-      oligos: 21.905
-      fructose: 0.067
+      oligos: 21.21
+      fructose: 0.084
       polyols: 0.417
       lactose: 0
     perServing:
-      fructan_g: 3.867
-      gos_g: 1.575
-      excessFructose_g: 0.01
+      fructan_g: 3.731
+      gos_g: 1.572
+      excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.082
@@ -175,6 +175,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

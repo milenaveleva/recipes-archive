@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: shiitake mushrooms
     grams: 150
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: boiled
   - raw: 1 carrot
@@ -130,16 +130,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 808
-    protein_g: 13.6
-    fat_g: 10.2
-    satFat_g: 2.1
-    carbs_g: 14
-    fiber_g: 2.7
-    sugar_g: 3.9
-    sodium_mg: 1178
-    availableCarb_g: 11.4
+    energyKcal: 187
+    energyKj: 783
+    protein_g: 13.4
+    fat_g: 10.1
+    satFat_g: 2
+    carbs_g: 12.9
+    fiber_g: 3
+    sugar_g: 4.2
+    sodium_mg: 1175
+    availableCarb_g: 9.9
   glycemic:
     gi: 27
     gl: 3
@@ -147,7 +147,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 9
+    measuredGiPct: 10
   nutriScore:
     grade: B
     points: 2
@@ -162,17 +162,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.5
-    nr: 61.6
-    lim: 32.1
+    nrf: 30.2
+    nr: 63.6
+    lim: 33.3
     penalties:
-      satFat: 5.3
-      freeSugar: 0.3
-      sodium: 26.5
+      satFat: 5.5
+      freeSugar: 0.6
+      sodium: 27.3
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 32
+        pct: 33
       - name: "eggs"
         pct: 19
       - name: "sesame oil"
@@ -194,10 +194,10 @@ nutrition:
     zinc: 16
     iron: 15
     niacin: 13
-    magnesium: 13
+    magnesium: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 58.2
+    minimallyProcessedPct: 56.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -205,11 +205,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.791
+    load: 2.795
     ratios:
-      oligos: 2.527
+      oligos: 2.531
       fructose: 0.03
-      polyols: 0.498
+      polyols: 0.497
       lactose: 0
     perServing:
       fructan_g: 0.467
@@ -222,7 +222,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

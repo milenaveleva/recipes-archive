@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: pineapple
     grams: 150
-    fdcId: 2346398
+    fdcId: 169124
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -66,7 +66,7 @@ ingredients:
     quantity: 2
     item: kiwis
     grams: 150
-    fdcId: 2710831
+    fdcId: 168153
     matchConfidence: medium
     cooking: raw
     prep: blended
@@ -81,24 +81,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 603
-    protein_g: 2.7
-    fat_g: 1.3
+    energyKcal: 143
+    energyKj: 596
+    protein_g: 2.9
+    fat_g: 1
     satFat_g: 0.1
-    carbs_g: 34.7
-    fiber_g: 4.6
-    sugar_g: 25.6
-    sodium_mg: 26
-    availableCarb_g: 30.1
+    carbs_g: 34.8
+    fiber_g: 5.7
+    sugar_g: 24.7
+    sodium_mg: 25
+    availableCarb_g: 29.1
   glycemic:
     gi: 56
-    gl: 17
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 65
   nutriScore:
     grade: C
     points: 4
@@ -113,27 +113,27 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 153.5
-    nr: 163.6
-    lim: 10.2
+    nrf: 158.7
+    nr: 168.6
+    lim: 9.9
     penalties:
       satFat: 0.5
-      freeSugar: 8.9
+      freeSugar: 8.7
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "mango"
-        pct: 31
+        pct: 32
       - name: "kiwis"
-        pct: 30
+        pct: 32
       - name: "pineapple"
-        pct: 28
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 149
+    vitC: 165
     vitK: 137
-    manganese: 45
+    manganese: 48
     copper: 35
     folate: 26
     vitA: 17
@@ -142,8 +142,8 @@ nutrition:
     potassium: 13
     riboflavin: 12
     magnesium: 12
-    pantothenicAcid: 11
-    thiamin: 10
+    thiamin: 11
+    pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -153,23 +153,32 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.319
+    load: 6.322
     ratios:
-      oligos: 0.079
-      fructose: 6.225
-      polyols: 0.054
+      oligos: 0.073
+      fructose: 6.223
+      polyols: 0.062
       lactose: 0
     perServing:
-      fructan_g: 0.013
+      fructan_g: 0.012
       gos_g: 0.003
-      excessFructose_g: 2.49
+      excessFructose_g: 2.489
       lactose_g: 0
-      sorbitol_g: 0.011
+      sorbitol_g: 0.012
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

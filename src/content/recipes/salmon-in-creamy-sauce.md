@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: fried
   - raw: 30 g baby spinach
@@ -90,7 +90,7 @@ ingredients:
     item: tomato paste
     grams: 16
     milliliters: 14.7868
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp canola oil
@@ -99,7 +99,7 @@ ingredients:
     item: canola oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 172336
+    fdcId: 84006159
     matchConfidence: high
     cooking: fried
   - raw: fresh basil, a little, to serve
@@ -113,7 +113,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -125,18 +125,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2725
+    energyKcal: 648
+    energyKj: 2712
     protein_g: 44.9
-    fat_g: 46.5
+    fat_g: 46.2
     satFat_g: 8.2
-    carbs_g: 12.4
-    fiber_g: 2.2
+    carbs_g: 12.1
+    fiber_g: 2.5
     sugar_g: 5.9
-    sodium_mg: 760
-    availableCarb_g: 10.2
+    sodium_mg: 757
+    availableCarb_g: 9.6
   glycemic:
-    gi: 22
+    gi: 21
     gl: 2
     giBand: low
     glBand: low
@@ -157,12 +157,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 44.4
-    lim: 11.5
+    nrf: 33.6
+    nr: 45.1
+    lim: 11.6
     penalties:
       satFat: 6.3
-      freeSugar: 0.1
+      freeSugar: 0.2
       sodium: 5.1
     coverage: 1
     energySources:
@@ -179,42 +179,42 @@ nutrition:
     niacin: 113
     selenium: 90
     vitD: 88
-    vitK: 82
+    vitK: 81
     vitB6: 81
-    vitE: 75
+    vitE: 73
     pantothenicAcid: 56
     phosphorus: 45
     thiamin: 38
     riboflavin: 32
-    copper: 31
+    copper: 32
     choline: 30
-    vitA: 27
+    vitC: 29
+    vitA: 26
     potassium: 25
-    vitC: 24
     manganese: 23
     folate: 22
     magnesium: 22
     iron: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 86
-    ultraProcessedPct: 11.8
+    minimallyProcessedPct: 86.2
+    ultraProcessedPct: 11.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.391
+    load: 13.085
     ratios:
-      oligos: 13.804
-      fructose: 1.173
+      oligos: 12.489
+      fructose: 1.192
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.4
-      gos_g: 0.361
-      excessFructose_g: 0.176
+      fructan_g: 2.238
+      gos_g: 0.26
+      excessFructose_g: 0.179
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -222,8 +222,17 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

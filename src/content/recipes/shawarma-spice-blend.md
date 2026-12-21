@@ -29,7 +29,7 @@ ingredients:
     item: ground coriander
     grams: 10
     milliliters: 29.5736
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: raw
   - raw: 2 tsp ground turmeric
@@ -97,16 +97,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 602
+    energyKcal: 157
+    energyKj: 659
     protein_g: 6.1
-    fat_g: 5.6
+    fat_g: 5.5
     satFat_g: 0.6
     carbs_g: 26
     fiber_g: 9.8
-    sugar_g: 1.3
+    sugar_g: 1.2
     sodium_mg: 35
-    availableCarb_g: 16.2
+    availableCarb_g: 16.3
   glycemic:
     gi: 53
     gl: 8
@@ -127,23 +127,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 148.6
-    nr: 151.8
-    lim: 3.2
+    nrf: 133.6
+    nr: 136.5
+    lim: 3
     penalties:
-      satFat: 2.2
+      satFat: 2
       freeSugar: 0
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "ground cumin"
-        pct: 33
+        pct: 34
       - name: "ground coriander"
-        pct: 21
+        pct: 22
       - name: "garlic powder"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,13 +151,13 @@ nutrition:
     iron: 83
     copper: 44
     magnesium: 27
-    calcium: 18
+    calcium: 19
     zinc: 16
-    vitE: 15
     vitB6: 15
     potassium: 15
     thiamin: 13
     phosphorus: 13
+    vitE: 12
     selenium: 12
     riboflavin: 10
   processing:
@@ -169,23 +169,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.344
+    load: 16.324
     ratios:
-      oligos: 15.885
-      fructose: 0.821
-      polyols: 0.098
+      oligos: 15.878
+      fructose: 0.824
+      polyols: 0.068
       lactose: 0
     perServing:
       fructan_g: 3.013
-      gos_g: 0.164
-      excessFructose_g: 0.123
+      gos_g: 0.163
+      excessFructose_g: 0.124
       lactose_g: 0
-      sorbitol_g: 0.02
+      sorbitol_g: 0.014
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

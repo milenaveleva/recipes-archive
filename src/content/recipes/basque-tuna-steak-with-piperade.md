@@ -93,7 +93,7 @@ ingredients:
     item: white wine vinegar
     grams: 14.9
     milliliters: 14.7868
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp fine salt
@@ -102,7 +102,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -126,19 +126,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2130
+    energyKcal: 507
+    energyKj: 2120
     protein_g: 53.3
     fat_g: 22.1
     satFat_g: 3.4
-    carbs_g: 25.7
-    fiber_g: 6.2
-    sugar_g: 12.9
-    sodium_mg: 1469
-    availableCarb_g: 18.5
+    carbs_g: 25.4
+    fiber_g: 6.3
+    sugar_g: 13
+    sodium_mg: 1449
+    availableCarb_g: 18.1
   glycemic:
-    gi: 14
-    gl: 3
+    gi: 13
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
@@ -158,13 +158,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.2
-    nr: 98
-    lim: 15.8
+    nrf: 82.5
+    nr: 98.3
+    lim: 15.7
     penalties:
       satFat: 3.3
       freeSugar: 0
-      sodium: 12.5
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "fresh tuna steak"
@@ -178,7 +178,7 @@ nutrition:
   micronutrients:
     selenium: 332
     niacin: 248
-    vitC: 202
+    vitC: 201
     vitB12: 156
     vitB6: 141
     vitK: 94
@@ -192,7 +192,7 @@ nutrition:
     choline: 29
     magnesium: 29
     vitA: 27
-    iron: 25
+    iron: 24
     pantothenicAcid: 22
     folate: 17
     vitD: 15
@@ -206,16 +206,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.183
+    load: 14.602
     ratios:
-      oligos: 13.993
-      fructose: 2.127
+      oligos: 13.369
+      fructose: 2.214
       polyols: 0.253
       lactose: 0
     perServing:
-      fructan_g: 2.674
-      gos_g: 0.124
-      excessFructose_g: 0.319
+      fructan_g: 2.552
+      gos_g: 0.121
+      excessFructose_g: 0.332
       lactose_g: 0
       sorbitol_g: 0.06
       mannitol_g: 0.041
@@ -223,6 +223,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

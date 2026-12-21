@@ -30,7 +30,7 @@ ingredients:
     item: shiitake mushrooms
     note: sliced
     grams: 70
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: baked
   - raw: 70 g button mushrooms, sliced
@@ -44,19 +44,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 257
-    protein_g: 5.9
-    fat_g: 0.9
+    energyKcal: 49
+    energyKj: 204
+    protein_g: 5.3
+    fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 10.5
-    fiber_g: 3.8
-    sugar_g: 4.2
-    sodium_mg: 13
-    availableCarb_g: 6.4
+    carbs_g: 7.8
+    fiber_g: 4.4
+    sugar_g: 2.9
+    sodium_mg: 19
+    availableCarb_g: 3
   glycemic:
-    gi: 13
-    gl: 1
+    gi: 10
+    gl: 0
     giBand: low
     glBand: low
     glBasis: portion
@@ -69,27 +69,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 95.1
-    nr: 96.9
-    lim: 1.9
+    nrf: 116.2
+    nr: 119.1
+    lim: 2.8
     penalties:
-      satFat: 0.9
+      satFat: 1.2
       freeSugar: 0
-      sodium: 0.9
+      sodium: 1.7
     coverage: 1
     energySources:
-      - name: "shiitake mushrooms"
-        pct: 39
       - name: "porcini mushrooms"
-        pct: 36
+        pct: 41
       - name: "button mushrooms"
-        pct: 25
+        pct: 33
+      - name: "shiitake mushrooms"
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -101,7 +101,7 @@ nutrition:
     selenium: 19
     phosphorus: 18
     thiamin: 16
-    potassium: 15
+    potassium: 14
     manganese: 14
     vitD: 13
     zinc: 12
@@ -115,24 +115,29 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.785
+    load: 4.275
     ratios:
       oligos: 0
-      fructose: 0
-      polyols: 3.785
+      fructose: 0.579
+      polyols: 3.696
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0
+      excessFructose_g: 0.087
       lactose_g: 0
-      sorbitol_g: 0.105
-      mannitol_g: 1.409
+      sorbitol_g: 0.103
+      mannitol_g: 1.376
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

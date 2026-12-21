@@ -31,7 +31,7 @@ ingredients:
     item: red onion
     note: finely chopped
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: fried
   - raw: 1 green pepper, thinly sliced
@@ -50,7 +50,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp cayenne pepper
@@ -158,24 +158,24 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1556
+    energyKcal: 374
+    energyKj: 1565
     protein_g: 9.4
-    fat_g: 13.6
-    satFat_g: 1.7
-    carbs_g: 56
-    fiber_g: 12.7
-    sugar_g: 8.4
-    sodium_mg: 774
-    availableCarb_g: 43.2
+    fat_g: 13.4
+    satFat_g: 2.2
+    carbs_g: 56.9
+    fiber_g: 12.2
+    sugar_g: 9.6
+    sodium_mg: 762
+    availableCarb_g: 44.6
   glycemic:
     gi: 57
-    gl: 24
+    gl: 25
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -188,44 +188,45 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    nr: 60.9
-    lim: 12.7
+    nrf: 46.7
+    nr: 60.6
+    lim: 13.9
     penalties:
-      satFat: 2.2
-      freeSugar: 1.5
-      sodium: 9
+      satFat: 2.9
+      freeSugar: 2.2
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "whole-wheat burger buns"
-        pct: 57
+        pct: 59
       - name: "avocado"
-        pct: 16
+        pct: 14
       - name: "canned young jackfruit"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 50
-    vitE: 40
-    vitC: 38
-    magnesium: 26
-    iron: 20
-    calcium: 16
-    potassium: 16
+    vitE: 41
+    vitC: 35
+    magnesium: 27
+    iron: 22
+    calcium: 17
+    potassium: 17
     copper: 16
-    pantothenicAcid: 13
+    pantothenicAcid: 14
     vitB6: 12
+    manganese: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -233,16 +234,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.536
+    load: 8.601
     ratios:
-      oligos: 6.887
-      fructose: 3.177
+      oligos: 6.897
+      fructose: 3.287
       polyols: 0.121
       lactose: 0
     perServing:
-      fructan_g: 1.279
+      fructan_g: 1.282
       gos_g: 0.216
-      excessFructose_g: 0.476
+      excessFructose_g: 0.493
       lactose_g: 0
       sorbitol_g: 0.028
       mannitol_g: 0.021
@@ -250,7 +251,19 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

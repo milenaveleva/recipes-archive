@@ -95,17 +95,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 74
-    energyKj: 310
+    energyKj: 308
     protein_g: 2.8
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 17.2
-    fiber_g: 3.8
+    carbs_g: 17.1
+    fiber_g: 3.9
     sugar_g: 9.7
     sodium_mg: 26
-    availableCarb_g: 12.2
+    availableCarb_g: 11.9
   glycemic:
-    gi: 18
+    gi: 17
     gl: 2
     giBand: low
     glBand: low
@@ -126,8 +126,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 228
-    nr: 230.5
+    nrf: 228.6
+    nr: 231.1
     lim: 2.5
     penalties:
       satFat: 0.9
@@ -136,7 +136,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red bell peppers"
-        pct: 41
+        pct: 42
       - name: "plum tomatoes"
         pct: 28
       - name: "onion"
@@ -166,16 +166,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.808
+    load: 9.539
     ratios:
-      oligos: 9.101
-      fructose: 0.937
+      oligos: 8.79
+      fructose: 1.02
       polyols: 0.478
       lactose: 0
     perServing:
-      fructan_g: 1.733
-      gos_g: 0.087
-      excessFructose_g: 0.141
+      fructan_g: 1.672
+      gos_g: 0.086
+      excessFructose_g: 0.153
       lactose_g: 0
       sorbitol_g: 0.041
       mannitol_g: 0.15
@@ -183,6 +183,16 @@ nutrition:
   computedAt: "2026-07-11"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

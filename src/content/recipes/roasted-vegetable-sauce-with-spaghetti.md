@@ -24,7 +24,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: baked
   - raw: 2 red bell peppers
@@ -49,7 +49,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: baked
   - raw: 10 g fresh basil
@@ -116,7 +116,7 @@ ingredients:
     item: salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp black pepper
@@ -131,24 +131,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 483
-    energyKj: 2023
+    energyKcal: 476
+    energyKj: 1991
     protein_g: 20
-    fat_g: 11.9
-    satFat_g: 4.1
-    carbs_g: 81.8
-    fiber_g: 11.4
-    sugar_g: 13.6
-    sodium_mg: 625
-    availableCarb_g: 69.6
+    fat_g: 11.5
+    satFat_g: 4
+    carbs_g: 80.7
+    fiber_g: 11.9
+    sugar_g: 12.9
+    sodium_mg: 618
+    availableCarb_g: 68
   glycemic:
-    gi: 48
-    gl: 33
+    gi: 47
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: 0
@@ -156,24 +156,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 7
     band: high
-    nrf: 60.2
-    nr: 70.1
+    nrf: 62.1
+    nr: 72
     lim: 9.9
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0
       sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 58
+        pct: 59
       - name: "ricotta"
         pct: 9
       - name: "extra virgin olive oil"
@@ -182,8 +182,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 133
+    vitC: 128
     selenium: 123
-    vitC: 122
     copper: 71
     niacin: 41
     vitB6: 38
@@ -193,16 +193,16 @@ nutrition:
     thiamin: 31
     zinc: 31
     pantothenicAcid: 29
-    vitA: 23
+    iron: 24
     folate: 23
-    iron: 23
-    vitK: 21
+    vitA: 21
     potassium: 21
-    vitE: 19
+    vitK: 19
     calcium: 17
+    vitE: 16
     vitB12: 14
   processing:
-    minimallyProcessedPct: 84.6
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,16 +210,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.223
+    load: 18.885
     ratios:
-      oligos: 16.635
-      fructose: 6.953
+      oligos: 15.257
+      fructose: 7.033
       polyols: 0.133
       lactose: 0.089
     perServing:
-      fructan_g: 3.251
-      gos_g: 0.132
-      excessFructose_g: 1.043
+      fructan_g: 2.982
+      gos_g: 0.125
+      excessFructose_g: 1.055
       lactose_g: 0.089
       sorbitol_g: 0.027
       mannitol_g: 0
@@ -228,6 +228,16 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

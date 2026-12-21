@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: plain skyr
     grams: 250
-    fdcId: 330137
+    fdcId: 170894
     matchConfidence: high
     cooking: baked
   - raw: 250 g plain cottage cheese
@@ -82,29 +82,29 @@ ingredients:
     item: salt
     grams: 10
     milliliters: 8.62561
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2897
-    protein_g: 43.8
+    energyKcal: 686
+    energyKj: 2869
+    protein_g: 43.7
     fat_g: 11.7
     satFat_g: 4.6
-    carbs_g: 102.8
-    fiber_g: 13.8
+    carbs_g: 101.2
+    fiber_g: 14.3
     sugar_g: 5.1
-    sodium_mg: 1456
-    availableCarb_g: 89.1
+    sodium_mg: 1438
+    availableCarb_g: 86.9
   glycemic:
-    gi: 67
-    gl: 59
+    gi: 66
+    gl: 58
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -119,8 +119,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.3
-    nr: 41.8
+    nrf: 28.8
+    nr: 41.3
     lim: 12.5
     penalties:
       satFat: 3.4
@@ -132,8 +132,8 @@ nutrition:
         pct: 67
       - name: "grated light cheese"
         pct: 11
-      - name: "plain skyr"
-        pct: 6
+      - name: "plain cottage cheese"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -147,16 +147,16 @@ nutrition:
     magnesium: 47
     vitB6: 43
     niacin: 42
-    vitB12: 41
-    iron: 33
-    calcium: 30
+    vitB12: 42
+    iron: 32
     pantothenicAcid: 27
+    calcium: 27
     choline: 22
     potassium: 17
     folate: 16
     vitA: 12
   processing:
-    minimallyProcessedPct: 82.8
+    minimallyProcessedPct: 82.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -164,16 +164,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.041
+    load: 30.634
     ratios:
-      oligos: 32.091
-      fructose: 0.333
+      oligos: 28.645
+      fructose: 0.41
       polyols: 0
       lactose: 3.568
     perServing:
-      fructan_g: 6.467
-      gos_g: 0.544
-      excessFructose_g: 0.05
+      fructan_g: 5.793
+      gos_g: 0.528
+      excessFructose_g: 0.062
       lactose_g: 3.568
       sorbitol_g: 0
       mannitol_g: 0
@@ -181,6 +181,15 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

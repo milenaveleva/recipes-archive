@@ -48,7 +48,7 @@ ingredients:
     item: kosher salt
     grams: 18.3
     milliliters: 14.78676
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
 nutrition:
@@ -61,7 +61,7 @@ nutrition:
     carbs_g: 8.7
     fiber_g: 0.6
     sugar_g: 5.7
-    sodium_mg: 907
+    sodium_mg: 892
     availableCarb_g: 8.1
   glycemic:
     gi: 44
@@ -84,13 +84,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -45.4
-    nr: 77.7
-    lim: 123.1
+    nrf: -43.4
+    nr: 78.1
+    lim: 121.4
     penalties:
       satFat: 0.1
       freeSugar: 22.2
-      sodium: 100.7
+      sodium: 99.1
     coverage: 1
     energySources:
       - name: "honey"
@@ -112,15 +112,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.237
+    load: 2.199
     ratios:
-      oligos: 0.357
+      oligos: 0.281
       fructose: 1.834
       polyols: 0.225
       lactose: 0
     perServing:
-      fructan_g: 0.063
-      gos_g: 0.01
+      fructan_g: 0.053
+      gos_g: 0.005
       excessFructose_g: 0.275
       lactose_g: 0
       sorbitol_g: 0
@@ -129,7 +129,11 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

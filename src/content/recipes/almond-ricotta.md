@@ -29,7 +29,7 @@ ingredients:
     item: salt
     grams: 9.1
     milliliters: 7.39338
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 1.5 l water
@@ -61,7 +61,7 @@ nutrition:
     carbs_g: 7.4
     fiber_g: 4.1
     sugar_g: 1.6
-    sodium_mg: 442
+    sodium_mg: 434
     availableCarb_g: 3.3
   glycemic:
     gi: 10
@@ -72,8 +72,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -84,13 +84,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.9
+    nrf: 53.2
     nr: 66.5
-    lim: 13.6
+    lim: 13.4
     penalties:
       satFat: 3.3
       freeSugar: 0.2
-      sodium: 10.1
+      sodium: 10
     coverage: 1
     energySources:
       - name: "almonds"
@@ -130,6 +130,8 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -31,7 +31,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 120
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: high
     cooking: baked
   - raw: 350 g unsalted almonds
@@ -83,21 +83,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
     energyKcal: 156
-    energyKj: 651
+    energyKj: 654
     protein_g: 5
-    fat_g: 9.9
+    fat_g: 10.1
     satFat_g: 1.3
-    carbs_g: 14.1
-    fiber_g: 2.6
+    carbs_g: 13.9
+    fiber_g: 2.5
     sugar_g: 8.1
     sodium_mg: 6
-    availableCarb_g: 11.5
+    availableCarb_g: 11.3
   glycemic:
     gi: 51
     gl: 6
@@ -105,7 +105,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 9
@@ -119,12 +119,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
-    nr: 46.7
-    lim: 13.4
+    nrf: 32.5
+    nr: 45.8
+    lim: 13.3
     penalties:
       satFat: 4.2
-      freeSugar: 9
+      freeSugar: 8.9
       sodium: 0.2
     coverage: 1
     energySources:
@@ -149,19 +149,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.457
+    load: 3.406
     ratios:
-      oligos: 1.227
-      fructose: 2.814
+      oligos: 1.089
+      fructose: 2.832
       polyols: 0.03
       lactose: 0
     perServing:
-      fructan_g: 0.141
-      gos_g: 0.213
-      excessFructose_g: 0.422
+      fructan_g: 0.123
+      gos_g: 0.204
+      excessFructose_g: 0.425
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.004
@@ -169,6 +169,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

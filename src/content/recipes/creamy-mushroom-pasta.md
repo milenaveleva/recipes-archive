@@ -71,7 +71,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -98,23 +98,23 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 540
-    energyKj: 2260
-    protein_g: 22.1
+    energyKj: 2258
+    protein_g: 22
     fat_g: 20.6
     satFat_g: 2.3
     carbs_g: 76
     fiber_g: 12.3
     sugar_g: 7.4
-    sodium_mg: 466
+    sodium_mg: 464
     availableCarb_g: 63.7
   glycemic:
-    gi: 48
+    gi: 47
     gl: 30
     giBand: low
     glBand: medium
@@ -137,10 +137,10 @@ nutrition:
     band: moderate
     nrf: 37.7
     nr: 43.6
-    lim: 5.9
+    lim: 6
     penalties:
       satFat: 2.1
-      freeSugar: 0
+      freeSugar: 0.1
       sodium: 3.7
     coverage: 1
     energySources:
@@ -170,24 +170,24 @@ nutrition:
     potassium: 23
     iron: 22
   processing:
-    minimallyProcessedPct: 91.8
-    ultraProcessedPct: 7.1
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.557
+    load: 14.297
     ratios:
-      oligos: 10.96
-      fructose: 1.556
+      oligos: 10.715
+      fructose: 1.528
       polyols: 5.638
       lactose: 0
     perServing:
-      fructan_g: 2.035
-      gos_g: 0.213
-      excessFructose_g: 0.233
+      fructan_g: 2.034
+      gos_g: 0.164
+      excessFructose_g: 0.229
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 2.14
@@ -195,7 +195,10 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

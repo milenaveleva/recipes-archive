@@ -30,7 +30,7 @@ ingredients:
     item: pearl barley
     note: dry
     grams: 320
-    fdcId: 170284
+    fdcId: 86001730
     matchConfidence: medium
     cooking: baked
   - raw: 350 g pumpkin
@@ -79,7 +79,7 @@ ingredients:
     item: sunflower oil
     grams: 40.8
     milliliters: 44.3604
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp sweet paprika
@@ -106,7 +106,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -139,16 +139,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1979
-    protein_g: 14.3
-    fat_g: 12.5
+    energyKcal: 458
+    energyKj: 1917
+    protein_g: 13.9
+    fat_g: 13.1
     satFat_g: 1.5
-    carbs_g: 82
-    fiber_g: 17.4
-    sugar_g: 7.9
-    sodium_mg: 989
-    availableCarb_g: 64.6
+    carbs_g: 80.6
+    fiber_g: 15.3
+    sugar_g: 8.4
+    sodium_mg: 973
+    availableCarb_g: 65.2
   glycemic:
     gi: 31
     gl: 20
@@ -156,7 +156,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 1
@@ -171,19 +171,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.4
-    nr: 65.1
-    lim: 10.7
+    nrf: 53.4
+    nr: 64.3
+    lim: 10.9
     penalties:
       satFat: 1.6
       freeSugar: 0.1
-      sodium: 9.1
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 60
+        pct: 58
       - name: "sunflower oil"
-        pct: 19
+        pct: 20
       - name: "pumpkin"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,33 +200,33 @@ nutrition:
     riboflavin: 37
     vitB6: 32
     pantothenicAcid: 28
-    magnesium: 28
     zinc: 28
+    magnesium: 27
     phosphorus: 27
     thiamin: 25
     folate: 25
-    iron: 24
-    potassium: 23
+    potassium: 24
+    iron: 21
     choline: 11
   processing:
-    minimallyProcessedPct: 95.2
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 3.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.042
+    load: 15.587
     ratios:
-      oligos: 13.387
-      fructose: 0.879
+      oligos: 13.06
+      fructose: 0.622
       polyols: 4.364
       lactose: 0.068
     perServing:
-      fructan_g: 2.86
-      gos_g: 0.328
-      excessFructose_g: 0.132
+      fructan_g: 2.791
+      gos_g: 0.338
+      excessFructose_g: 0.093
       lactose_g: 0.068
       sorbitol_g: 0.148
       mannitol_g: 1.597
@@ -234,7 +234,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

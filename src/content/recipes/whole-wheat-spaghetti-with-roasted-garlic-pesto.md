@@ -93,29 +93,29 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2171
+    energyKcal: 517
+    energyKj: 2163
     protein_g: 15.7
     fat_g: 25.4
     satFat_g: 4.9
-    carbs_g: 62.7
-    fiber_g: 7.7
-    sugar_g: 2.4
-    sodium_mg: 216
-    availableCarb_g: 55
+    carbs_g: 62
+    fiber_g: 8
+    sugar_g: 2.5
+    sodium_mg: 213
+    availableCarb_g: 54.1
   glycemic:
     gi: 51
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 1
@@ -130,8 +130,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.8
-    nr: 29.3
+    nrf: 22.3
+    nr: 28.9
     lim: 6.5
     penalties:
       satFat: 4.7
@@ -142,7 +142,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 54
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "Parmesan cheese"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,8 +162,8 @@ nutrition:
     iron: 16
     pantothenicAcid: 15
     riboflavin: 14
-    calcium: 13
     folate: 12
+    calcium: 12
   processing:
     minimallyProcessedPct: 92
     ultraProcessedPct: 0
@@ -173,16 +173,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.339
+    load: 9.974
     ratios:
-      oligos: 11.028
-      fructose: 0.453
+      oligos: 9.648
+      fructose: 0.484
       polyols: 0.154
       lactose: 0.015
     perServing:
-      fructan_g: 2.193
-      gos_g: 0.069
-      excessFructose_g: 0.068
+      fructan_g: 1.923
+      gos_g: 0.062
+      excessFructose_g: 0.073
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0.031
@@ -190,6 +190,17 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

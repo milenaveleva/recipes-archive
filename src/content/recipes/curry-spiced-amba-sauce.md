@@ -72,7 +72,7 @@ ingredients:
     item: ground fenugreek
     grams: 11.1
     milliliters: 14.7868
-    fdcId: 171324
+    fdcId: 82011077
     matchConfidence: medium
     cooking: boiled
   - raw: ½ tbsp salt
@@ -81,7 +81,7 @@ ingredients:
     item: salt
     grams: 9.1
     milliliters: 7.3934
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 240 ml water
@@ -106,14 +106,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 51
-    energyKj: 214
-    protein_g: 0.7
+    energyKj: 215
+    protein_g: 0.8
     fat_g: 2
     satFat_g: 0.3
-    carbs_g: 7.3
+    carbs_g: 7.2
     fiber_g: 1.2
-    sugar_g: 5.3
-    sodium_mg: 445
+    sugar_g: 5.4
+    sodium_mg: 437
     availableCarb_g: 6.1
   glycemic:
     gi: 48
@@ -122,7 +122,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 8
@@ -137,13 +137,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.5
-    nr: 64.2
-    lim: 40.7
+    nrf: 23.7
+    nr: 63.6
+    lim: 39.9
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 37.8
+      sodium: 37
     coverage: 1
     energySources:
       - name: "mango"
@@ -165,23 +165,33 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.538
+    load: 7.488
     ratios:
-      oligos: 0.887
-      fructose: 7.092
-      polyols: 0.003
+      oligos: 0.782
+      fructose: 7.095
+      polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.165
-      gos_g: 0.022
+      fructan_g: 0.145
+      gos_g: 0.021
       excessFructose_g: 1.064
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

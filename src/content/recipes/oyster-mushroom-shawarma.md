@@ -32,7 +32,7 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp ground black pepper
@@ -92,7 +92,7 @@ ingredients:
     item: ground coriander
     grams: 2.5
     milliliters: 7.39338
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: baked
   - raw: pinch of ground cinnamon
@@ -161,7 +161,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 12 large oyster mushroom clusters
@@ -198,7 +198,7 @@ ingredients:
     quantity: 4
     item: whole-wheat pitas
     grams: 240
-    fdcId: 174916
+    fdcId: 87003709
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp harissa
@@ -274,7 +274,7 @@ ingredients:
     item: red onion
     note: diced
     grams: 35
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 15 g parsley, fresh, finely chopped
@@ -299,16 +299,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 699
-    energyKj: 2925
-    protein_g: 22.9
-    fat_g: 35
-    satFat_g: 5.4
-    carbs_g: 84.4
-    fiber_g: 13.5
-    sugar_g: 24
-    sodium_mg: 785
-    availableCarb_g: 70.9
+    energyKcal: 698
+    energyKj: 2921
+    protein_g: 23.9
+    fat_g: 34.7
+    satFat_g: 5.5
+    carbs_g: 83.7
+    fiber_g: 13.6
+    sugar_g: 23.9
+    sodium_mg: 735
+    availableCarb_g: 69.5
   glycemic:
     gi: 47
     gl: 33
@@ -316,7 +316,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -324,26 +324,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 3
     band: low
-    nrf: 25.3
-    nr: 38.4
-    lim: 13.1
+    nrf: 26.1
+    nr: 39.1
+    lim: 13
     penalties:
-      satFat: 3.9
-      freeSugar: 4.4
-      sodium: 4.9
+      satFat: 4
+      freeSugar: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
       - name: "whole-wheat pitas"
-        pct: 22
+        pct: 23
       - name: "chickpeas, dry"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -359,18 +359,18 @@ nutrition:
     thiamin: 55
     folate: 41
     phosphorus: 41
-    vitE: 37
     iron: 37
+    vitE: 36
     vitB6: 34
     zinc: 34
-    magnesium: 29
+    magnesium: 28
     vitC: 27
     potassium: 27
     choline: 23
+    calcium: 15
     vitB12: 12
-    calcium: 12
   processing:
-    minimallyProcessedPct: 77.5
+    minimallyProcessedPct: 76.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -378,24 +378,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.865
+    load: 14.529
     ratios:
-      oligos: 9.787
-      fructose: 8.282
+      oligos: 9.446
+      fructose: 8.291
       polyols: 0.888
-      lactose: 0.986
+      lactose: 0.987
     perServing:
-      fructan_g: 1.742
-      gos_g: 0.584
-      excessFructose_g: 1.242
-      lactose_g: 0.986
+      fructan_g: 1.692
+      gos_g: 0.566
+      excessFructose_g: 1.244
+      lactose_g: 0.987
       sorbitol_g: 0.066
       mannitol_g: 0.29
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

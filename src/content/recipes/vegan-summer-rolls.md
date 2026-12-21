@@ -62,7 +62,7 @@ ingredients:
     item: salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -91,7 +91,7 @@ ingredients:
     unit: large
     item: English cucumber
     grams: 400
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 1 large bell pepper, seeded
@@ -138,7 +138,7 @@ ingredients:
     item: creamy peanut butter
     grams: 85.2
     milliliters: 78.783804
-    fdcId: 2262072
+    fdcId: 2758989
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp low-sodium soy sauce
@@ -213,24 +213,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 131
-    energyKj: 549
-    protein_g: 5
+    energyKcal: 135
+    energyKj: 565
+    protein_g: 5.1
     fat_g: 6.1
-    satFat_g: 1
-    carbs_g: 16.5
-    fiber_g: 1.8
+    satFat_g: 1.1
+    carbs_g: 16.7
+    fiber_g: 1.7
     sugar_g: 6.2
     sodium_mg: 161
-    availableCarb_g: 14.7
+    availableCarb_g: 15
   glycemic:
-    gi: 47
+    gi: 46
     gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 35
   nutriScore:
     grade: A
     points: -3
@@ -245,30 +245,31 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.8
-    nr: 69.8
+    nrf: 57.8
+    nr: 68.7
     lim: 11
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 1.8
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
-        pct: 24
+        pct: 25
       - name: "rice paper wrappers"
         pct: 23
       - name: "extra-firm tofu"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 32
     manganese: 18
-    copper: 17
-    vitK: 13
+    copper: 16
+    vitK: 15
+    selenium: 10
   processing:
-    minimallyProcessedPct: 57.2
+    minimallyProcessedPct: 56.4
     ultraProcessedPct: 0.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -276,16 +277,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.1
+    load: 6.087
     ratios:
-      oligos: 1.458
-      fructose: 5.22
+      oligos: 1.413
+      fructose: 5.23
       polyols: 0.151
       lactose: 0
     perServing:
-      fructan_g: 0.273
-      gos_g: 0.045
-      excessFructose_g: 0.783
+      fructan_g: 0.265
+      gos_g: 0.043
+      excessFructose_g: 0.785
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0.025
@@ -293,7 +294,17 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

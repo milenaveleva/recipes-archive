@@ -92,16 +92,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 286
+    energyKcal: 69
+    energyKj: 287
     protein_g: 0.6
     fat_g: 3.7
     satFat_g: 0.5
     carbs_g: 9.6
     fiber_g: 1.6
     sugar_g: 6.2
-    sodium_mg: 11
-    availableCarb_g: 7.9
+    sodium_mg: 9
+    availableCarb_g: 8
   glycemic:
     gi: 51
     gl: 4
@@ -125,18 +125,18 @@ nutrition:
     score: 5
     band: moderate
     nrf: 34
-    nr: 38.9
-    lim: 4.9
+    nr: 38.8
+    lim: 4.8
     penalties:
-      satFat: 3.7
+      satFat: 3.6
       freeSugar: 0.6
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "blueberries"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 43
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,7 +150,7 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.193
+    load: 0.192
     ratios:
       oligos: 0.02
       fructose: 0.176
@@ -167,6 +167,9 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

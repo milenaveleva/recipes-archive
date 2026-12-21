@@ -30,7 +30,7 @@ ingredients:
     unit: small
     item: red onion
     grams: 70
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -46,7 +46,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 2
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -64,19 +64,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 142
-    energyKj: 595
-    protein_g: 13.5
+    energyKcal: 135
+    energyKj: 565
+    protein_g: 13.9
     fat_g: 7
-    satFat_g: 1.3
-    carbs_g: 10
-    fiber_g: 3.7
-    sugar_g: 5.2
-    sodium_mg: 783
-    availableCarb_g: 6.3
+    satFat_g: 1.2
+    carbs_g: 8.2
+    fiber_g: 3.6
+    sugar_g: 3.6
+    sodium_mg: 772
+    availableCarb_g: 4.7
   glycemic:
     gi: 36
-    gl: 2
+    gl: 1
     giBand: low
     glBand: low
     glBasis: meal
@@ -84,7 +84,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -96,19 +96,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.9
-    nr: 87.4
-    lim: 28.5
+    nrf: 63.1
+    nr: 92.5
+    lim: 29.4
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 0
-      sodium: 23.9
+      sodium: 24.9
     coverage: 1
     energySources:
       - name: "plain tofu"
-        pct: 73
+        pct: 77
       - name: "red onion"
-        pct: 22
+        pct: 17
       - name: "sweet paprika"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -116,16 +116,16 @@ nutrition:
   micronutrients:
     manganese: 45
     copper: 35
+    calcium: 30
     selenium: 30
-    calcium: 29
     pantothenicAcid: 24
-    iron: 18
+    iron: 19
     phosphorus: 14
     zinc: 14
     magnesium: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 27.1
+    minimallyProcessedPct: 23.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -133,15 +133,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.954
+    load: 14.955
     ratios:
-      oligos: 14.618
+      oligos: 14.62
       fructose: 0.626
       polyols: 0.045
       lactose: 0
     perServing:
       fructan_g: 2.69
-      gos_g: 0.285
+      gos_g: 0.286
       excessFructose_g: 0.094
       lactose_g: 0
       sorbitol_g: 0.009
@@ -150,6 +150,10 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -82,7 +82,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: ground black pepper, 1 pinch
@@ -104,8 +104,8 @@ nutrition:
     carbs_g: 15.5
     fiber_g: 4.9
     sugar_g: 6.7
-    sodium_mg: 421
-    availableCarb_g: 10.6
+    sodium_mg: 420
+    availableCarb_g: 10.5
   glycemic:
     gi: 26
     gl: 3
@@ -121,15 +121,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
     nrf: 30.2
     nr: 50.4
-    lim: 20.2
+    lim: 20.1
     penalties:
       satFat: 13.8
       freeSugar: 0.3
@@ -158,10 +158,10 @@ nutrition:
     riboflavin: 17
     vitA: 16
     vitB6: 12
+    potassium: 12
     thiamin: 11
     niacin: 11
     magnesium: 11
-    potassium: 11
     pantothenicAcid: 10
     folate: 10
   processing:
@@ -173,15 +173,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.446
+    load: 1.445
     ratios:
-      oligos: 0.181
+      oligos: 0.18
       fructose: 0.8
       polyols: 0.55
       lactose: 0.01
     perServing:
       fructan_g: 0.032
-      gos_g: 0.02
+      gos_g: 0.019
       excessFructose_g: 0.12
       lactose_g: 0.01
       sorbitol_g: 0.11
@@ -190,6 +190,10 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

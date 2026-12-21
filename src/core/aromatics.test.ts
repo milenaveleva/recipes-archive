@@ -18,12 +18,12 @@ describe('aromaticAdjustment', () => {
     expect(aromaticOf(GARLIC)?.effect).toBe(-0.412);
     expect(aromaticOf(ONION)?.effect).toBe(-0.301);
     expect(aromaticOf(PEPPER)?.effect).toBe(-0.131);
-    expect(aromaticOf(173410)).toBeNull(); // butter is not an aromatic
+    expect(aromaticOf(84001973)).toBeNull(); // butter is not an aromatic
   });
 
   it('is 0 without aromatics, servings or weight', () => {
     expect(aromaticAdjustment([], 4)).toBe(0);
-    expect(aromaticAdjustment([{ fdcId: 173410, grams: 50 }], 4)).toBe(0);
+    expect(aromaticAdjustment([{ fdcId: 84001973, grams: 50 }], 4)).toBe(0);
     expect(aromaticAdjustment([{ fdcId: GINGER, grams: 20 }], 0)).toBe(0);
     expect(aromaticAdjustment([{ fdcId: GINGER, grams: null }], 4)).toBe(0);
   });

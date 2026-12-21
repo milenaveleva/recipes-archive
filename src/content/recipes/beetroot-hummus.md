@@ -80,7 +80,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -92,16 +92,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1660
+    energyKcal: 396
+    energyKj: 1657
     protein_g: 12.6
     fat_g: 21.1
     satFat_g: 2.8
-    carbs_g: 43.2
+    carbs_g: 43
     fiber_g: 9.9
-    sugar_g: 13.8
-    sodium_mg: 705
-    availableCarb_g: 33.3
+    sugar_g: 13.9
+    sodium_mg: 695
+    availableCarb_g: 33
   glycemic:
     gi: 45
     gl: 15
@@ -124,13 +124,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 38.4
-    lim: 11.4
+    nrf: 26.7
+    nr: 38
+    lim: 11.3
     penalties:
       satFat: 3.6
       freeSugar: 0.1
-      sodium: 7.7
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -152,10 +152,10 @@ nutrition:
     zinc: 19
     iron: 18
     magnesium: 18
-    vitE: 17
     potassium: 17
-    vitC: 15
+    vitE: 16
     riboflavin: 15
+    vitC: 14
     niacin: 11
     vitK: 10
   processing:
@@ -167,16 +167,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.982
+    load: 12.573
     ratios:
-      oligos: 12.013
-      fructose: 1.938
+      oligos: 11.6
+      fructose: 1.947
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.079
-      gos_g: 0.817
-      excessFructose_g: 0.291
+      fructan_g: 1.999
+      gos_g: 0.815
+      excessFructose_g: 0.292
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -184,6 +184,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

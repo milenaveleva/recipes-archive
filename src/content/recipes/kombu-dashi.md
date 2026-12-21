@@ -37,15 +37,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 22
-    energyKj: 94
+    energyKj: 93
     protein_g: 0.8
     fat_g: 0.3
     satFat_g: 0.1
     carbs_g: 5.9
-    fiber_g: 3.5
+    fiber_g: 3.4
     sugar_g: 0.3
-    sodium_mg: 243
-    availableCarb_g: 2.4
+    sodium_mg: 233
+    availableCarb_g: 2.5
   glycemic:
     gi: 71
     gl: 2
@@ -67,13 +67,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 281.8
-    nr: 330.7
-    lim: 48.9
+    nrf: 285.9
+    nr: 333.1
+    lim: 47.2
     penalties:
-      satFat: 1.7
+      satFat: 1.6
       freeSugar: 0
-      sodium: 47.2
+      sodium: 45.6
     coverage: 1
     energySources:
       - name: "kombu"
@@ -81,7 +81,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 24
+    magnesium: 23
     selenium: 22
     potassium: 20
   processing:
@@ -93,14 +93,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.069
+    load: 9.047
     ratios:
-      oligos: 0.062
+      oligos: 0.017
       fructose: 0
       polyols: 9.038
       lactose: 0
     perServing:
-      fructan_g: 0.009
+      fructan_g: 0
       gos_g: 0.003
       excessFructose_g: 0
       lactose_g: 0
@@ -110,7 +110,7 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

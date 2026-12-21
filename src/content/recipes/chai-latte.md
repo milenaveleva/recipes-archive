@@ -83,24 +83,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 97
-    energyKj: 405
+    energyKcal: 92
+    energyKj: 384
     protein_g: 1.1
-    fat_g: 3.4
-    satFat_g: 0.4
-    carbs_g: 16.4
+    fat_g: 1.3
+    satFat_g: 0.2
+    carbs_g: 20.1
     fiber_g: 0.4
-    sugar_g: 11.6
-    sodium_mg: 60
-    availableCarb_g: 16
+    sugar_g: 12.8
+    sodium_mg: 52
+    availableCarb_g: 19.6
   glycemic:
-    gi: 62
-    gl: 10
+    gi: 63
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 4
@@ -114,41 +114,41 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.3
-    nr: 19.4
-    lim: 22.8
+    nrf: -5.2
+    nr: 17.2
+    lim: 22.4
     penalties:
-      satFat: 2.1
-      freeSugar: 18
-      sodium: 2.7
+      satFat: 1
+      freeSugar: 18.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 62
+        pct: 60
       - name: "honey"
-        pct: 33
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 37
   processing:
-    minimallyProcessedPct: 38.1
-    ultraProcessedPct: 61.9
+    minimallyProcessedPct: 40.1
+    ultraProcessedPct: 59.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.899
+    load: 3.828
     ratios:
-      oligos: 0.455
+      oligos: 0.314
       fructose: 3.671
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.068
-      gos_g: 0.051
+      fructan_g: 0.049
+      gos_g: 0.042
       excessFructose_g: 0.551
       lactose_g: 0
       sorbitol_g: 0
@@ -157,6 +157,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

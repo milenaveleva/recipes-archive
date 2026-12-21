@@ -23,7 +23,7 @@ ingredients:
     item: pearl barley
     note: dry
     grams: 320
-    fdcId: 170284
+    fdcId: 86001730
     matchConfidence: high
     cooking: boiled
   - raw: 2 leeks
@@ -98,7 +98,7 @@ ingredients:
     item: balsamic vinegar
     grams: 21.6
     milliliters: 20
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp thyme
@@ -116,7 +116,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -130,16 +130,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 628
-    energyKj: 2629
-    protein_g: 17
-    fat_g: 29.6
+    energyKcal: 620
+    energyKj: 2596
+    protein_g: 16.4
+    fat_g: 30.6
     satFat_g: 5.4
-    carbs_g: 78.6
-    fiber_g: 15.2
-    sugar_g: 5.9
-    sodium_mg: 1180
-    availableCarb_g: 63.3
+    carbs_g: 77
+    fiber_g: 13.1
+    sugar_g: 6.7
+    sodium_mg: 1163
+    availableCarb_g: 63.9
   glycemic:
     gi: 36
     gl: 23
@@ -147,36 +147,36 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 3
     band: low
-    nrf: 23
-    nr: 35.5
-    lim: 12.5
+    nrf: 21.1
+    nr: 33.7
+    lim: 12.6
     penalties:
-      satFat: 4.3
-      freeSugar: 0
+      satFat: 4.4
+      freeSugar: 0.1
       sodium: 8.2
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 45
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 21
       - name: "walnuts"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,22 +185,22 @@ nutrition:
     selenium: 63
     vitK: 58
     vitB6: 35
-    magnesium: 30
+    magnesium: 28
     phosphorus: 28
     niacin: 27
     zinc: 26
-    iron: 25
-    calcium: 22
+    iron: 22
     vitE: 21
+    calcium: 21
     thiamin: 20
     folate: 20
     riboflavin: 16
     vitA: 13
     vitC: 12
     pantothenicAcid: 12
-    potassium: 11
+    potassium: 12
   processing:
-    minimallyProcessedPct: 90.8
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,16 +208,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.251
+    load: 27.933
     ratios:
-      oligos: 26.787
-      fructose: 2.909
-      polyols: 0.002
+      oligos: 26.605
+      fructose: 2.637
+      polyols: 0.001
       lactose: 0.019
     perServing:
-      fructan_g: 5.529
-      gos_g: 0.333
-      excessFructose_g: 0.436
+      fructan_g: 5.497
+      gos_g: 0.332
+      excessFructose_g: 0.396
       lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0
@@ -225,6 +225,21 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

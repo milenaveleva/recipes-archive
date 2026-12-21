@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 45
-    fdcId: 169705
+    fdcId: 84006136
     matchConfidence: high
     cooking: raw
   - raw: 100 g Greek yogurt or skyr
@@ -65,7 +65,7 @@ ingredients:
     item: chia seeds
     grams: 12
     milliliters: 14.7868
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp shredded coconut
@@ -95,24 +95,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1314
-    protein_g: 11.1
-    fat_g: 9
-    satFat_g: 3.6
-    carbs_g: 51.4
-    fiber_g: 7.8
-    sugar_g: 30.9
-    sodium_mg: 65
-    availableCarb_g: 43.6
+    energyKcal: 307
+    energyKj: 1285
+    protein_g: 10.2
+    fat_g: 9.6
+    satFat_g: 3.7
+    carbs_g: 50.7
+    fiber_g: 7.5
+    sugar_g: 30.4
+    sodium_mg: 64
+    availableCarb_g: 43.2
   glycemic:
     gi: 50
-    gl: 22
+    gl: 21
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 2
@@ -120,18 +120,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 45.9
-    nr: 59.5
-    lim: 13.6
+    nrf: 44.1
+    nr: 58.2
+    lim: 14
     penalties:
-      satFat: 5.7
-      freeSugar: 7
+      satFat: 6
+      freeSugar: 7.1
       sodium: 0.9
     coverage: 1
     energySources:
@@ -144,22 +144,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 66
+    manganese: 71
     vitC: 62
-    copper: 47
-    thiamin: 23
-    phosphorus: 22
+    copper: 52
     folate: 21
-    magnesium: 21
-    riboflavin: 20
-    selenium: 19
+    selenium: 20
+    magnesium: 18
+    phosphorus: 18
+    riboflavin: 17
     pantothenicAcid: 17
     vitB6: 16
     vitB12: 16
-    zinc: 15
-    vitE: 13
+    vitE: 12
+    thiamin: 12
     niacin: 12
-    iron: 12
+    zinc: 12
+    iron: 11
     potassium: 10
   processing:
     minimallyProcessedPct: 97.1
@@ -170,23 +170,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.574
+    load: 30.524
     ratios:
-      oligos: 1.184
+      oligos: 1.082
       fructose: 29.229
       polyols: 0.101
-      lactose: 1.304
+      lactose: 1.306
     perServing:
-      fructan_g: 0.202
-      gos_g: 0.143
+      fructan_g: 0.188
+      gos_g: 0.136
       excessFructose_g: 4.384
-      lactose_g: 1.304
+      lactose_g: 1.306
       sorbitol_g: 0.02
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: gnocchi
     grams: 500
-    fdcId: 82025510
+    fdcId: 82026264
     matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp extra virgin olive oil
@@ -74,24 +74,24 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 678
-    energyKj: 2835
-    protein_g: 18.5
-    fat_g: 28.2
-    satFat_g: 5.9
-    carbs_g: 90.6
-    fiber_g: 5.4
-    sugar_g: 2.9
-    sodium_mg: 1339
-    availableCarb_g: 85.2
+    energyKcal: 675
+    energyKj: 2823
+    protein_g: 17.7
+    fat_g: 26.8
+    satFat_g: 6
+    carbs_g: 94.5
+    fiber_g: 5.9
+    sugar_g: 8.1
+    sodium_mg: 917
+    availableCarb_g: 88.5
   glycemic:
     gi: 59
-    gl: 50
+    gl: 52
     giBand: medium
     glBand: high
     glBasis: meal
@@ -99,25 +99,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 7
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 11.6
-    nr: 24.5
-    lim: 12.9
+    nrf: 8.4
+    nr: 18.8
+    lim: 10.4
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 0
-      sodium: 8.6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "gnocchi"
@@ -129,26 +129,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 158
-    copper: 41
-    vitE: 34
-    selenium: 30
-    niacin: 25
-    vitB12: 24
-    vitB6: 20
-    thiamin: 19
-    folate: 18
-    vitC: 17
-    calcium: 17
-    phosphorus: 17
-    zinc: 16
-    pantothenicAcid: 15
-    magnesium: 14
-    iron: 13
+    vitE: 20
+    calcium: 16
     vitK: 12
-    potassium: 11
+    magnesium: 11
   processing:
-    minimallyProcessedPct: 25.5
+    minimallyProcessedPct: 25.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -156,16 +142,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.619
+    load: 9.346
     ratios:
-      oligos: 9.594
-      fructose: 0.027
-      polyols: 0.001
+      oligos: 9.318
+      fructose: 0.033
+      polyols: 0
       lactose: 0.023
     perServing:
-      fructan_g: 1.91
-      gos_g: 0.008
-      excessFructose_g: 0.004
+      fructan_g: 1.857
+      gos_g: 0.007
+      excessFructose_g: 0.005
       lactose_g: 0.023
       sorbitol_g: 0
       mannitol_g: 0
@@ -173,7 +159,16 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

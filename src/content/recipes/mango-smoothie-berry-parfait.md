@@ -30,7 +30,7 @@ ingredients:
     item: orange juice
     grams: 31.4
     milliliters: 30
-    fdcId: 169098
+    fdcId: 84004739
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -52,24 +52,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 125
-    energyKj: 522
+    energyKcal: 122
+    energyKj: 509
     protein_g: 1.9
     fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 31.4
-    fiber_g: 4.7
-    sugar_g: 26.7
-    sodium_mg: 3
-    availableCarb_g: 26.7
+    carbs_g: 30.2
+    fiber_g: 4.4
+    sugar_g: 26.2
+    sodium_mg: 4
+    availableCarb_g: 25.8
   glycemic:
-    gi: 50
+    gi: 49
     gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -2
@@ -77,31 +77,29 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 128.7
-    nr: 140.6
-    lim: 11.9
+    nrf: 128.5
+    nr: 140.2
+    lim: 11.8
     penalties:
       satFat: 0.6
-      freeSugar: 11.2
+      freeSugar: 11
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen mango"
-        pct: 79
+        pct: 81
       - name: "mixed berries"
-        pct: 15
-      - name: "orange juice"
-        pct: 6
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 112
+    vitC: 109
     copper: 25
     folate: 23
     vitB6: 13
@@ -134,7 +132,10 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

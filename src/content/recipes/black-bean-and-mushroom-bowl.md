@@ -30,7 +30,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: high
     cooking: raw
   - raw: 1 medium onion, diced
@@ -140,18 +140,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 367
-    energyKj: 1534
-    protein_g: 20
-    fat_g: 7.9
+    energyKcal: 365
+    energyKj: 1528
+    protein_g: 19.9
+    fat_g: 7.7
     satFat_g: 0.8
-    carbs_g: 60.8
-    fiber_g: 13.5
+    carbs_g: 60.9
+    fiber_g: 13.7
     sugar_g: 7.1
-    sodium_mg: 258
-    availableCarb_g: 47.3
+    sodium_mg: 259
+    availableCarb_g: 47.1
   glycemic:
-    gi: 40
+    gi: 41
     gl: 19
     giBand: low
     glBand: low
@@ -172,9 +172,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.2
-    nr: 64.4
-    lim: 4.2
+    nrf: 61.8
+    nr: 65.9
+    lim: 4.1
     penalties:
       satFat: 1.1
       freeSugar: 0
@@ -190,40 +190,40 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 61
+    vitK: 60
     copper: 47
     folate: 34
+    iron: 31
     manganese: 31
-    iron: 30
-    vitA: 28
+    vitA: 27
+    vitC: 27
     thiamin: 27
     magnesium: 25
     potassium: 22
-    vitC: 21
     phosphorus: 19
     riboflavin: 17
     pantothenicAcid: 16
     vitB6: 16
     niacin: 15
-    vitE: 13
     zinc: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 61.9
-    ultraProcessedPct: 37.1
+    minimallyProcessedPct: 61.7
+    ultraProcessedPct: 37.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.757
+    load: 14.75
     ratios:
-      oligos: 13.841
+      oligos: 13.835
       fructose: 1.48
       polyols: 0.351
       lactose: 0
     perServing:
-      fructan_g: 2.358
+      fructan_g: 2.357
       gos_g: 0.815
       excessFructose_g: 0.222
       lactose_g: 0
@@ -234,6 +234,14 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

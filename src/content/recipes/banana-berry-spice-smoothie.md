@@ -74,19 +74,19 @@ nutrition:
     protein_g: 3.9
     fat_g: 1.4
     satFat_g: 0.5
-    carbs_g: 47.1
+    carbs_g: 47.2
     fiber_g: 10.8
-    sugar_g: 25.5
+    sugar_g: 25.6
     sodium_mg: 192
-    availableCarb_g: 36.3
+    availableCarb_g: 35
   glycemic:
-    gi: 42
+    gi: 43
     gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 5
@@ -94,7 +94,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
@@ -102,9 +102,9 @@ nutrition:
     band: high
     nrf: 85.2
     nr: 100.8
-    lim: 15.6
+    lim: 15.5
     penalties:
-      satFat: 1.3
+      satFat: 1.2
       freeSugar: 10.1
       sodium: 4.2
     coverage: 1
@@ -138,7 +138,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.361
+    load: 8.36
     ratios:
       oligos: 2.228
       fructose: 6.933
@@ -155,6 +155,13 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

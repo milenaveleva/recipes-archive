@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: brown button mushrooms
     grams: 400
-    fdcId: 1999629
+    fdcId: 81008031
     matchConfidence: high
     cooking: boiled
   - raw: 150 g buckwheat groats, dry
@@ -109,7 +109,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp ground black pepper
@@ -134,27 +134,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1258
+    energyKcal: 290
+    energyKj: 1215
     protein_g: 9
-    fat_g: 13.8
-    satFat_g: 2.1
-    carbs_g: 40.5
-    fiber_g: 6.8
-    sugar_g: 5.8
-    sodium_mg: 1507
-    availableCarb_g: 33.3
+    fat_g: 13.7
+    satFat_g: 2
+    carbs_g: 38.4
+    fiber_g: 7.2
+    sugar_g: 4.8
+    sodium_mg: 1496
+    availableCarb_g: 31.1
   glycemic:
-    gi: 54
-    gl: 18
-    giBand: low
+    gi: 56
+    gl: 17
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -166,21 +166,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.3
-    nr: 43.7
-    lim: 25.4
+    nrf: 18.5
+    nr: 44.8
+    lim: 26.4
     penalties:
-      satFat: 3.4
-      freeSugar: 0.2
-      sodium: 21.8
+      satFat: 3.5
+      freeSugar: 0.5
+      sodium: 22.4
     coverage: 1
     energySources:
       - name: "buckwheat groats"
-        pct: 43
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 36
-      - name: "brown button mushrooms"
-        pct: 8
+        pct: 37
+      - name: "shallots"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -195,14 +195,14 @@ nutrition:
     vitB6: 20
     thiamin: 19
     phosphorus: 19
-    vitC: 15
     zinc: 15
+    vitC: 13
+    vitE: 13
     iron: 13
     potassium: 13
-    vitE: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 95
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,23 +210,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.382
+    load: 15.071
     ratios:
-      oligos: 13.312
-      fructose: 0.48
-      polyols: 3.66
+      oligos: 12.998
+      fructose: 0.487
+      polyols: 3.659
       lactose: 0
     perServing:
-      fructan_g: 2.623
-      gos_g: 0.062
-      excessFructose_g: 0.072
+      fructan_g: 2.562
+      gos_g: 0.06
+      excessFructose_g: 0.073
       lactose_g: 0
-      sorbitol_g: 0.086
+      sorbitol_g: 0.085
       mannitol_g: 1.378
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -89,20 +89,20 @@ ingredients:
     item: salt and black pepper
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 212
+    energyKcal: 50
+    energyKj: 207
     protein_g: 2.8
-    fat_g: 1.2
+    fat_g: 1
     satFat_g: 0.5
     carbs_g: 8.1
     fiber_g: 1.9
-    sugar_g: 5.5
-    sodium_mg: 96
+    sugar_g: 5.4
+    sodium_mg: 95
     availableCarb_g: 6.2
   glycemic:
     gi: 34
@@ -125,19 +125,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 124
-    nr: 144.8
-    lim: 20.9
+    nrf: 127.3
+    nr: 148.6
+    lim: 21.3
     penalties:
-      satFat: 5
-      freeSugar: 7.6
+      satFat: 5.1
+      freeSugar: 7.8
       sodium: 8.3
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 38
+        pct: 37
       - name: "green cabbage"
-        pct: 23
+        pct: 24
       - name: "carrot"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,15 +155,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.411
+    load: 1.394
     ratios:
-      oligos: 0.29
+      oligos: 0.256
       fructose: 0.83
       polyols: 0.175
       lactose: 0.522
     perServing:
-      fructan_g: 0.047
-      gos_g: 0.011
+      fructan_g: 0.043
+      gos_g: 0.008
       excessFructose_g: 0.124
       lactose_g: 0.522
       sorbitol_g: 0.033
@@ -172,6 +172,12 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -155,7 +155,7 @@ ingredients:
     unit: g
     item: unsalted peanuts
     grams: 30
-    fdcId: 2515376
+    fdcId: 172430
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp sesame seeds
@@ -165,29 +165,29 @@ ingredients:
     item: sesame seeds
     grams: 3
     milliliters: 4.92892
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 654
-    energyKj: 2736
-    protein_g: 34.7
-    fat_g: 24
-    satFat_g: 3.5
-    carbs_g: 84
+    energyKcal: 657
+    energyKj: 2747
+    protein_g: 35.1
+    fat_g: 24.3
+    satFat_g: 3.8
+    carbs_g: 82.6
     fiber_g: 11.4
     sugar_g: 16.5
     sodium_mg: 1698
-    availableCarb_g: 72.6
+    availableCarb_g: 71.1
   glycemic:
     gi: 48
-    gl: 35
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 3
@@ -195,20 +195,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 4
     band: low
-    nrf: 28.2
-    nr: 44.8
-    lim: 16.6
+    nrf: 27.7
+    nr: 44.5
+    lim: 16.8
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 2.7
-      sodium: 11.3
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
@@ -220,9 +220,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 139
-    selenium: 122
-    copper: 103
+    manganese: 140
+    selenium: 119
+    copper: 110
     vitK: 60
     niacin: 48
     magnesium: 48
@@ -238,7 +238,7 @@ nutrition:
     vitC: 21
     vitE: 21
     potassium: 18
-    calcium: 11
+    calcium: 10
   processing:
     minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
@@ -248,16 +248,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.965
+    load: 9.62
     ratios:
-      oligos: 7.206
-      fructose: 4.88
+      oligos: 6.856
+      fructose: 4.889
       polyols: 0.638
       lactose: 0
     perServing:
-      fructan_g: 1.454
-      gos_g: 0.117
-      excessFructose_g: 0.732
+      fructan_g: 1.395
+      gos_g: 0.106
+      excessFructose_g: 0.733
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0.125
@@ -265,7 +265,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

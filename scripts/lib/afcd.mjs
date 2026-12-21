@@ -3,7 +3,7 @@
  * git-ignored workbooks scripts/data-raw/afcd/AFCD_R3_{Food_Details,Nutrient_profiles}.xlsx,
  * mapped to the NutrientVector field names used by usda-foods.json. `loadAfcd` serves
  * fill-nutrient-gaps.mjs, which borrows missing values from it; `loadAfcdFoods` turns the
- * reviewed plain ingredients into primary food records for build-national-foods.mjs.
+ * reviewed plain ingredients into primary food records.
  *
  * AFCD gives each food one Derivation (Analysed, Recipe, Imputed, Label data, Borrowed —
  * "from international food composition databases" — or Estimated) and, in the free-text

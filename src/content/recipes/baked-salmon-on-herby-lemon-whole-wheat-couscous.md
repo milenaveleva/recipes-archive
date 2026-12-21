@@ -24,7 +24,7 @@ ingredients:
     item: couscous
     note: dry
     grams: 240
-    fdcId: 169699
+    fdcId: 84003239
     matchConfidence: high
     cooking: baked
   - raw: 10 g fresh mint
@@ -84,7 +84,7 @@ ingredients:
     item: salt
     grams: 2
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp black pepper
@@ -98,20 +98,20 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 657
-    energyKj: 2749
+    energyKcal: 640
+    energyKj: 2677
     protein_g: 42
-    fat_g: 24.2
+    fat_g: 24.6
     satFat_g: 5.1
-    carbs_g: 64.5
-    fiber_g: 4.6
-    sugar_g: 3
-    sodium_mg: 364
-    availableCarb_g: 59.9
+    carbs_g: 63.2
+    fiber_g: 4.2
+    sugar_g: 2.6
+    sodium_mg: 356
+    availableCarb_g: 59
   glycemic:
-    gi: 51
-    gl: 31
-    giBand: low
+    gi: 58
+    gl: 34
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -123,35 +123,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 4
     band: low
-    nrf: 27.2
-    nr: 33.6
-    lim: 6.4
+    nrf: 28.8
+    nr: 35.4
+    lim: 6.5
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 0.1
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 47
+        pct: 49
       - name: "couscous"
-        pct: 46
+        pct: 44
       - name: "plant-based cooking cream"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 172
     niacin: 99
+    selenium: 73
     vitD: 66
-    selenium: 66
     vitB6: 57
     vitK: 54
     pantothenicAcid: 54
@@ -162,13 +162,13 @@ nutrition:
     thiamin: 34
     riboflavin: 24
     choline: 22
-    magnesium: 21
+    magnesium: 22
+    potassium: 18
     vitC: 17
-    potassium: 16
+    iron: 16
     folate: 15
     zinc: 13
     vitA: 12
-    iron: 12
   processing:
     minimallyProcessedPct: 94.5
     ultraProcessedPct: 5.5
@@ -178,15 +178,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.643
+    load: 4.437
     ratios:
-      oligos: 4.513
+      oligos: 4.307
       fructose: 0.122
-      polyols: 0.138
+      polyols: 0.137
       lactose: 0
     perServing:
-      fructan_g: 0.874
-      gos_g: 0.405
+      fructan_g: 0.879
+      gos_g: 0.361
       excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0
@@ -195,7 +195,14 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

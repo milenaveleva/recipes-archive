@@ -126,7 +126,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 320 g brown basmati rice, dry
@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2815
+    energyKcal: 672
+    energyKj: 2813
     protein_g: 21.3
     fat_g: 19.2
     satFat_g: 9.2
-    carbs_g: 110
+    carbs_g: 109.8
     fiber_g: 11.7
     sugar_g: 11.1
-    sodium_mg: 815
-    availableCarb_g: 98.3
+    sodium_mg: 805
+    availableCarb_g: 98.1
   glycemic:
     gi: 55
     gl: 54
@@ -176,7 +176,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -191,13 +191,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.8
-    nr: 49.9
-    lim: 12.2
+    nrf: 37.9
+    nr: 50
+    lim: 12.1
     penalties:
       satFat: 6.8
       freeSugar: 0.1
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -217,7 +217,7 @@ nutrition:
     niacin: 52
     vitB6: 50
     iron: 48
-    magnesium: 45
+    magnesium: 46
     folate: 43
     phosphorus: 38
     pantothenicAcid: 36
@@ -238,16 +238,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.62
+    load: 12.331
     ratios:
-      oligos: 10.055
-      fructose: 2.951
-      polyols: 2.18
+      oligos: 9.763
+      fructose: 2.958
+      polyols: 2.179
       lactose: 0
     perServing:
-      fructan_g: 1.739
-      gos_g: 0.506
-      excessFructose_g: 0.443
+      fructan_g: 1.681
+      gos_g: 0.504
+      excessFructose_g: 0.444
       lactose_g: 0
       sorbitol_g: 0.076
       mannitol_g: 0.796
@@ -255,6 +255,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

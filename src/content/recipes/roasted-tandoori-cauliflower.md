@@ -73,7 +73,7 @@ ingredients:
     item: ground coriander
     grams: 1.7
     milliliters: 4.92892
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp ground cumin
@@ -134,7 +134,7 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -222,7 +222,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 10 g coriander, fresh, chopped
@@ -255,19 +255,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1621
-    protein_g: 12.9
-    fat_g: 27.2
-    satFat_g: 4
-    carbs_g: 29.6
-    fiber_g: 9.9
-    sugar_g: 9.8
-    sodium_mg: 937
-    availableCarb_g: 19.7
+    energyKcal: 378
+    energyKj: 1583
+    protein_g: 13.2
+    fat_g: 26.9
+    satFat_g: 3.7
+    carbs_g: 28.3
+    fiber_g: 10.3
+    sugar_g: 11
+    sodium_mg: 872
+    availableCarb_g: 13.9
   glycemic:
-    gi: 30
-    gl: 6
+    gi: 28
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
@@ -280,32 +280,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 8
     band: high
-    nrf: 75.5
-    nr: 91.4
-    lim: 15.9
+    nrf: 75.4
+    nr: 90.6
+    lim: 15.2
     penalties:
-      satFat: 5.1
+      satFat: 4.9
       freeSugar: 0.3
-      sodium: 10.5
+      sodium: 10
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 53
       - name: "cauliflower"
-        pct: 19
+        pct: 17
       - name: "plain soy yogurt"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 165
+    vitC: 155
     vitK: 73
     manganese: 55
     folate: 48
@@ -313,18 +313,18 @@ nutrition:
     copper: 42
     vitB6: 40
     vitE: 33
-    potassium: 28
-    iron: 27
+    potassium: 27
     choline: 26
-    magnesium: 22
+    iron: 25
+    magnesium: 21
     phosphorus: 19
     riboflavin: 18
     thiamin: 16
     zinc: 15
     niacin: 13
-    calcium: 11
+    calcium: 10
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -332,24 +332,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 51.202
+    load: 45.463
     ratios:
-      oligos: 8.928
-      fructose: 2.164
-      polyols: 44.448
+      oligos: 8.243
+      fructose: 1.587
+      polyols: 39.629
       lactose: 0.252
     perServing:
-      fructan_g: 1.501
-      gos_g: 0.399
-      excessFructose_g: 0.325
+      fructan_g: 1.341
+      gos_g: 0.436
+      excessFructose_g: 0.238
       lactose_g: 0.252
-      sorbitol_g: 0.01
-      mannitol_g: 8.88
+      sorbitol_g: 0.009
+      mannitol_g: 7.917
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

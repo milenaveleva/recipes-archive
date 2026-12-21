@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 40
-    fdcId: 169705
+    fdcId: 84006136
     matchConfidence: medium
     cooking: raw
   - raw: 2 tsp chia seeds
@@ -31,7 +31,7 @@ ingredients:
     item: chia seeds
     grams: 8
     milliliters: 9.85784
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp desiccated coconut
@@ -79,27 +79,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1808
-    protein_g: 12.9
-    fat_g: 23.8
+    energyKcal: 422
+    energyKj: 1764
+    protein_g: 11.4
+    fat_g: 23.4
     satFat_g: 5.9
-    carbs_g: 46.2
-    fiber_g: 11
-    sugar_g: 7.9
-    sodium_mg: 49
-    availableCarb_g: 35.2
+    carbs_g: 48.2
+    fiber_g: 10.3
+    sugar_g: 8.9
+    sodium_mg: 42
+    availableCarb_g: 37.8
   glycemic:
-    gi: 52
-    gl: 18
+    gi: 55
+    gl: 20
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 98
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -110,13 +110,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43
-    nr: 50.3
-    lim: 7.3
+    nrf: 39.9
+    nr: 47.3
+    lim: 7.4
     penalties:
-      satFat: 6.8
+      satFat: 7
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "fine rolled oats"
@@ -124,44 +124,43 @@ nutrition:
       - name: "a few nuts, finely chopped"
         pct: 15
       - name: "extra nuts and seeds"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 154
-    selenium: 90
-    copper: 88
+    manganese: 160
+    copper: 95
+    selenium: 94
     vitC: 50
-    thiamin: 44
-    magnesium: 38
-    phosphorus: 33
-    zinc: 27
-    vitE: 23
-    iron: 22
+    magnesium: 32
+    thiamin: 26
+    phosphorus: 25
+    zinc: 22
+    vitE: 21
     pantothenicAcid: 19
-    folate: 15
-    riboflavin: 12
+    iron: 19
+    folate: 16
+    vitB6: 13
     niacin: 12
-    vitB6: 12
-    potassium: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 11.5
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 10.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.803
+    load: 3.812
     ratios:
-      oligos: 2.577
+      oligos: 2.585
       fructose: 2.25
       polyols: 0.202
       lactose: 0
     perServing:
-      fructan_g: 0.48
-      gos_g: 0.293
+      fructan_g: 0.482
+      gos_g: 0.294
       excessFructose_g: 0.337
       lactose_g: 0
       sorbitol_g: 0.04
@@ -170,6 +169,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

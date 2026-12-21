@@ -110,29 +110,29 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2528
-    protein_g: 24
-    fat_g: 19
-    satFat_g: 10.6
-    carbs_g: 92.6
-    fiber_g: 13
-    sugar_g: 14
-    sodium_mg: 1464
-    availableCarb_g: 77.4
+    energyKcal: 596
+    energyKj: 2493
+    protein_g: 24.4
+    fat_g: 18.4
+    satFat_g: 10.7
+    carbs_g: 91.1
+    fiber_g: 13.4
+    sugar_g: 13.7
+    sodium_mg: 1442
+    availableCarb_g: 75.4
   glycemic:
     gi: 48
-    gl: 37
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 4
@@ -147,11 +147,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.8
-    nr: 101.3
-    lim: 19.6
+    nrf: 82.1
+    nr: 101.8
+    lim: 19.7
     penalties:
-      satFat: 8.8
+      satFat: 9
       freeSugar: 0.2
       sodium: 10.5
     coverage: 1
@@ -165,53 +165,64 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 318
+    vitC: 314
     manganese: 162
     selenium: 133
     vitB6: 68
     copper: 68
-    vitA: 55
+    vitA: 54
     niacin: 49
     riboflavin: 47
     phosphorus: 41
     thiamin: 39
-    magnesium: 37
     zinc: 37
+    magnesium: 36
     folate: 35
     vitE: 34
     pantothenicAcid: 34
     iron: 29
-    calcium: 28
-    potassium: 17
+    calcium: 25
+    potassium: 18
     vitK: 14
     vitB12: 11
   processing:
-    minimallyProcessedPct: 63.2
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 63.5
+    ultraProcessedPct: 8.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.735
+    load: 20.078
     ratios:
-      oligos: 21.783
-      fructose: 0.587
-      polyols: 0.403
+      oligos: 19.023
+      fructose: 0.795
+      polyols: 0.401
       lactose: 0.914
     perServing:
-      fructan_g: 4.294
-      gos_g: 0.147
-      excessFructose_g: 0.088
+      fructan_g: 3.756
+      gos_g: 0.133
+      excessFructose_g: 0.119
       lactose_g: 0.914
-      sorbitol_g: 0.081
+      sorbitol_g: 0.08
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

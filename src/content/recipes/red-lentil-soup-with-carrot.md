@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: red onion
     grams: 70
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: boiled
   - raw: 21 g garlic
@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: sunflower oil
     grams: 30
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: boiled
   - raw: 2 g bay leaves
@@ -98,7 +98,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -110,27 +110,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1269
-    protein_g: 10.6
+    energyKcal: 299
+    energyKj: 1253
+    protein_g: 10.7
     fat_g: 11
-    satFat_g: 1.3
-    carbs_g: 42.8
-    fiber_g: 7.3
-    sugar_g: 5.1
-    sodium_mg: 429
-    availableCarb_g: 35.5
+    satFat_g: 1.2
+    carbs_g: 41.8
+    fiber_g: 7.4
+    sugar_g: 4.6
+    sodium_mg: 423
+    availableCarb_g: 34.4
   glycemic:
-    gi: 50
-    gl: 18
+    gi: 49
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 91
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -142,19 +142,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.2
-    nr: 61.4
-    lim: 8.2
+    nrf: 53.6
+    nr: 61.7
+    lim: 8.1
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0
-      sodium: 6.2
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 39
+        pct: 40
       - name: "sunflower oil"
-        pct: 29
+        pct: 30
       - name: "potatoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,9 +164,9 @@ nutrition:
     vitA: 43
     manganese: 41
     vitK: 32
-    vitE: 31
+    vitE: 30
     vitB6: 26
-    vitC: 20
+    vitC: 18
     iron: 18
     thiamin: 16
     potassium: 14
@@ -184,16 +184,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.575
+    load: 13.62
     ratios:
-      oligos: 14.159
-      fructose: 0.262
+      oligos: 13.19
+      fructose: 0.291
       polyols: 0.569
       lactose: 0
     perServing:
-      fructan_g: 2.606
-      gos_g: 0.379
-      excessFructose_g: 0.039
+      fructan_g: 2.416
+      gos_g: 0.374
+      excessFructose_g: 0.044
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.114
@@ -201,6 +201,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

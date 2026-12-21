@@ -78,7 +78,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -93,19 +93,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2287
-    protein_g: 19.3
-    fat_g: 16.4
-    satFat_g: 5
-    carbs_g: 85.6
-    fiber_g: 11.1
-    sugar_g: 8.3
-    sodium_mg: 250
-    availableCarb_g: 74.4
+    energyKcal: 570
+    energyKj: 2386
+    protein_g: 18.9
+    fat_g: 16.6
+    satFat_g: 5.1
+    carbs_g: 92.8
+    fiber_g: 10.3
+    sugar_g: 9.5
+    sodium_mg: 240
+    availableCarb_g: 82.4
   glycemic:
     gi: 48
-    gl: 36
+    gl: 39
     giBand: low
     glBand: medium
     glBasis: meal
@@ -122,61 +122,62 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 43.9
-    nr: 50.4
-    lim: 6.5
+    nrf: 35.3
+    nr: 41.6
+    lim: 6.3
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 0
-      sodium: 2
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat elbow macaroni"
-        pct: 52
+        pct: 49
       - name: "sweet potato"
-        pct: 20
+        pct: 23
       - name: "cheddar"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 124
     manganese: 121
-    vitA: 95
     copper: 67
+    vitA: 44
     phosphorus: 33
     zinc: 33
     niacin: 32
-    magnesium: 31
+    magnesium: 30
     pantothenicAcid: 29
     vitB6: 27
     thiamin: 26
-    vitE: 23
+    vitE: 24
     riboflavin: 22
-    iron: 18
+    vitC: 21
+    iron: 17
     calcium: 16
     folate: 15
-    potassium: 12
+    potassium: 11
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 14.1
+    minimallyProcessedPct: 72.5
+    ultraProcessedPct: 13.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.982
+    load: 2.671
     ratios:
-      oligos: 2.81
+      oligos: 2.499
       fructose: 0.32
       polyols: 0
       lactose: 0.024
     perServing:
-      fructan_g: 0.323
-      gos_g: 0.295
+      fructan_g: 0.358
+      gos_g: 0.197
       excessFructose_g: 0.048
       lactose_g: 0.024
       sorbitol_g: 0
@@ -185,7 +186,15 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

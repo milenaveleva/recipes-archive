@@ -132,7 +132,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 4
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -144,18 +144,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 728
-    energyKj: 3047
+    energyKcal: 727
+    energyKj: 3043
     protein_g: 20.6
     fat_g: 41.6
     satFat_g: 7.3
-    carbs_g: 75.6
+    carbs_g: 75.5
     fiber_g: 10.4
     sugar_g: 7.4
-    sodium_mg: 788
-    availableCarb_g: 65.1
+    sodium_mg: 781
+    availableCarb_g: 64.8
   glycemic:
-    gi: 50
+    gi: 51
     gl: 33
     giBand: low
     glBand: medium
@@ -163,20 +163,20 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 4
     band: low
-    nrf: 31.2
+    nrf: 31.3
     nr: 41
     lim: 9.7
     penalties:
@@ -190,7 +190,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 34
       - name: "plant-based cooking cream"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -214,23 +214,23 @@ nutrition:
     vitA: 16
     potassium: 11
   processing:
-    minimallyProcessedPct: 82
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 82.1
+    ultraProcessedPct: 10.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.929
+    load: 24.442
     ratios:
-      oligos: 22.672
+      oligos: 22.185
       fructose: 3.114
       polyols: 1.25
       lactose: 0.15
     perServing:
       fructan_g: 4.074
-      gos_g: 0.516
+      gos_g: 0.419
       excessFructose_g: 0.467
       lactose_g: 0.15
       sorbitol_g: 0.25
@@ -239,8 +239,12 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

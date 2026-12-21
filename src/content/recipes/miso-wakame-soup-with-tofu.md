@@ -32,7 +32,7 @@ ingredients:
     item: dried wakame seaweed
     grams: 5.1
     milliliters: 15
-    fdcId: 82020984
+    fdcId: 81009040
     matchConfidence: high
     cooking: boiled
   - raw: 30 ml low-sodium soy sauce
@@ -74,7 +74,7 @@ ingredients:
     item: sesame seeds
     grams: 9.1
     milliliters: 15
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 600 ml water
@@ -89,18 +89,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 784
-    protein_g: 16.7
-    fat_g: 9.5
-    satFat_g: 1.6
-    carbs_g: 13.1
-    fiber_g: 4.8
+    energyKcal: 190
+    energyKj: 796
+    protein_g: 17.1
+    fat_g: 10
+    satFat_g: 1.7
+    carbs_g: 12.4
+    fiber_g: 4.6
     sugar_g: 3.1
-    sodium_mg: 1828
-    availableCarb_g: 8.4
+    sodium_mg: 1899
+    availableCarb_g: 7.8
   glycemic:
-    gi: 26
+    gi: 27
     gl: 2
     giBand: low
     glBand: low
@@ -109,7 +109,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 9
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -118,44 +118,42 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 31.4
-    nr: 77.9
-    lim: 46.6
+    nrf: 23.6
+    nr: 71.3
+    lim: 47.7
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0
-      sodium: 42.4
+      sodium: 43.4
     coverage: 1
     energySources:
       - name: "tofu"
         pct: 44
       - name: "miso paste"
-        pct: 32
+        pct: 31
       - name: "sesame seeds"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 60
-    manganese: 54
-    vitK: 53
-    selenium: 34
-    calcium: 30
-    magnesium: 25
-    iron: 24
-    zinc: 22
+    manganese: 51
+    copper: 46
+    vitK: 39
+    selenium: 31
+    calcium: 26
+    iron: 23
+    magnesium: 22
     pantothenicAcid: 21
+    zinc: 21
     phosphorus: 18
-    riboflavin: 15
-    vitB6: 13
-    thiamin: 12
+    riboflavin: 13
+    thiamin: 11
+    vitB6: 11
     choline: 11
-    folate: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 19.2
+    minimallyProcessedPct: 20.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -163,24 +161,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.198
+    load: 15.188
     ratios:
-      oligos: 6
+      oligos: 5.978
       fructose: 12.01
-      polyols: 0.187
+      polyols: 0.189
       lactose: 0
     perServing:
       fructan_g: 1.064
-      gos_g: 0.364
+      gos_g: 0.357
       excessFructose_g: 1.802
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.037
+      mannitol_g: 0.038
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

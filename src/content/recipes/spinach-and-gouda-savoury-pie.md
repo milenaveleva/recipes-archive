@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: Gouda cheese
     grams: 100
-    fdcId: 171241
+    fdcId: 87000109
     matchConfidence: high
     cooking: baked
   - raw: 1 medium onion
@@ -93,16 +93,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1533
-    protein_g: 11.1
-    fat_g: 26.5
-    satFat_g: 10.3
-    carbs_g: 21.4
-    fiber_g: 1.4
-    sugar_g: 2.2
-    sodium_mg: 305
-    availableCarb_g: 20
+    energyKcal: 370
+    energyKj: 1550
+    protein_g: 11.2
+    fat_g: 26.9
+    satFat_g: 10.7
+    carbs_g: 21
+    fiber_g: 1.5
+    sugar_g: 1.9
+    sodium_mg: 298
+    availableCarb_g: 19.6
   glycemic:
     gi: 47
     gl: 9
@@ -125,13 +125,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.1
+    nrf: 8.8
     nr: 26.8
-    lim: 17.7
+    lim: 18
     penalties:
-      satFat: 14
+      satFat: 14.5
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "puff pastry"
@@ -139,52 +139,61 @@ nutrition:
       - name: "cream cheese"
         pct: 18
       - name: "Gouda cheese"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 82
     selenium: 34
     riboflavin: 24
-    folate: 22
+    folate: 23
     vitA: 21
     manganese: 20
     thiamin: 15
     phosphorus: 14
     copper: 13
+    calcium: 12
+    iron: 12
     niacin: 11
     vitB12: 11
-    calcium: 11
-    iron: 11
     zinc: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 10.5
-    ultraProcessedPct: 59.4
+    minimallyProcessedPct: 10.3
+    ultraProcessedPct: 58.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.883
+    load: 4.748
     ratios:
-      oligos: 4.476
-      fructose: 0.063
+      oligos: 4.359
+      fructose: 0.066
       polyols: 0
-      lactose: 0.75
+      lactose: 0.713
     perServing:
-      fructan_g: 0.804
-      gos_g: 0.196
-      excessFructose_g: 0.009
-      lactose_g: 0.75
+      fructan_g: 0.777
+      gos_g: 0.202
+      excessFructose_g: 0.01
+      lactose_g: 0.713
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

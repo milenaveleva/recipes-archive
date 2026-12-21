@@ -57,7 +57,7 @@ ingredients:
     item: balsamic vinegar
     grams: 21.6
     milliliters: 20
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch fine salt
@@ -66,7 +66,7 @@ ingredients:
     item: fine salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -84,7 +84,7 @@ ingredients:
     unit: g
     item: feta cheese
     grams: 150
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: high
     cooking: raw
   - raw: 80 g rocket (arugula)
@@ -108,49 +108,49 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2373
-    protein_g: 19.7
-    fat_g: 25
-    satFat_g: 7
-    carbs_g: 72.9
+    energyKcal: 569
+    energyKj: 2381
+    protein_g: 20.6
+    fat_g: 25.3
+    satFat_g: 7.5
+    carbs_g: 71.6
     fiber_g: 10.8
-    sugar_g: 10.5
-    sodium_mg: 554
-    availableCarb_g: 62.1
+    sugar_g: 10.8
+    sodium_mg: 817
+    availableCarb_g: 60.8
   glycemic:
-    gi: 51
+    gi: 52
     gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 3
     band: low
-    nrf: 25
-    nr: 35.5
-    lim: 10.4
+    nrf: 22
+    nr: 34.9
+    lim: 12.8
     penalties:
-      satFat: 6.2
+      satFat: 6.6
       freeSugar: 0
-      sodium: 4.2
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
-        pct: 50
+        pct: 49
       - name: "feta cheese"
         pct: 18
       - name: "extra virgin olive oil"
@@ -166,18 +166,18 @@ nutrition:
     zinc: 40
     phosphorus: 36
     niacin: 35
-    magnesium: 35
+    magnesium: 34
     vitB6: 31
     vitK: 28
     thiamin: 28
     vitB12: 26
     pantothenicAcid: 25
     iron: 22
-    calcium: 20
     vitE: 17
+    calcium: 17
     potassium: 12
   processing:
-    minimallyProcessedPct: 82.5
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,16 +185,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.327
+    load: 6.122
     ratios:
-      oligos: 5.304
-      fructose: 2.032
-      polyols: 0.002
+      oligos: 5.098
+      fructose: 2.037
+      polyols: 0.001
       lactose: 0.011
     perServing:
-      fructan_g: 1.002
-      gos_g: 0.133
-      excessFructose_g: 0.305
+      fructan_g: 0.962
+      gos_g: 0.132
+      excessFructose_g: 0.306
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
@@ -202,6 +202,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

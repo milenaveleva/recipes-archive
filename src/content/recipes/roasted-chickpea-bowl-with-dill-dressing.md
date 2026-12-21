@@ -64,7 +64,7 @@ ingredients:
     quantity: 1
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 200 g cherry tomatoes
@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch salt
@@ -81,7 +81,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -95,16 +95,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2005
+    energyKcal: 473
+    energyKj: 1980
     protein_g: 19.6
-    fat_g: 5.2
-    satFat_g: 1.1
-    carbs_g: 89.4
-    fiber_g: 8.4
-    sugar_g: 10.5
-    sodium_mg: 273
-    availableCarb_g: 81
+    fat_g: 4.9
+    satFat_g: 1
+    carbs_g: 88.7
+    fiber_g: 8.6
+    sugar_g: 9.9
+    sodium_mg: 275
+    availableCarb_g: 80.1
   glycemic:
     gi: 60
     gl: 48
@@ -112,7 +112,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -1
@@ -127,17 +127,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 37.9
+    nrf: 36.1
+    nr: 39.7
     lim: 3.6
     penalties:
-      satFat: 1.2
+      satFat: 1.1
       freeSugar: 0
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 61
+        pct: 62
       - name: "chickpeas"
         pct: 22
       - name: "cottage cheese"
@@ -153,18 +153,18 @@ nutrition:
     phosphorus: 34
     selenium: 34
     magnesium: 33
+    vitC: 31
     folate: 31
     pantothenicAcid: 27
     zinc: 27
-    vitC: 24
     riboflavin: 19
-    iron: 17
+    iron: 18
     potassium: 17
-    vitK: 13
     vitB12: 13
+    vitK: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 92.5
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,11 +172,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.238
+    load: 12.237
     ratios:
-      oligos: 10.48
+      oligos: 10.479
       fructose: 1.822
-      polyols: 0.335
+      polyols: 0.334
       lactose: 1.36
     perServing:
       fructan_g: 1.862
@@ -190,6 +190,13 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

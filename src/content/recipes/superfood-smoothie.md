@@ -74,7 +74,7 @@ ingredients:
     quantity: 5
     item: macadamia nuts
     grams: 13
-    fdcId: 170178
+    fdcId: 84006099
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp chia seeds
@@ -83,7 +83,7 @@ ingredients:
     item: chia seeds
     grams: 4
     milliliters: 4.92892
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp cocoa powder, unsweetened
@@ -98,16 +98,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1540
-    protein_g: 7.4
-    fat_g: 18.2
+    energyKcal: 374
+    energyKj: 1565
+    protein_g: 7.3
+    fat_g: 18.6
     satFat_g: 2.5
-    carbs_g: 52.5
-    fiber_g: 13
-    sugar_g: 35.1
-    sodium_mg: 198
-    availableCarb_g: 39.4
+    carbs_g: 51.8
+    fiber_g: 12.8
+    sugar_g: 35
+    sodium_mg: 197
+    availableCarb_g: 39
   glycemic:
     gi: 54
     gl: 21
@@ -129,59 +129,58 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.8
-    nr: 60.8
-    lim: 10.1
+    nrf: 48.7
+    nr: 58.6
+    lim: 9.9
     penalties:
       satFat: 3.3
-      freeSugar: 4.4
+      freeSugar: 4.3
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "macadamia nuts"
-        pct: 25
+        pct: 26
       - name: "dark cherries"
         pct: 19
       - name: "blueberries"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 78
-    manganese: 74
-    copper: 64
-    thiamin: 34
-    magnesium: 28
+    manganese: 76
+    copper: 62
+    magnesium: 27
+    thiamin: 23
     vitK: 21
-    iron: 17
     phosphorus: 17
-    vitE: 16
-    pantothenicAcid: 16
+    vitE: 15
+    pantothenicAcid: 15
+    iron: 15
     potassium: 15
     vitB6: 14
     folate: 14
-    riboflavin: 13
-    niacin: 13
     zinc: 13
-    selenium: 10
+    riboflavin: 12
+    niacin: 11
   processing:
-    minimallyProcessedPct: 89.2
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 89.3
+    ultraProcessedPct: 10.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.686
+    load: 15.67
     ratios:
-      oligos: 2.831
+      oligos: 2.8
       fructose: 5.25
       polyols: 9.02
       lactose: 0
     perServing:
-      fructan_g: 0.555
-      gos_g: 0.127
+      fructan_g: 0.551
+      gos_g: 0.124
       excessFructose_g: 0.787
       lactose_g: 0
       sorbitol_g: 1.804
@@ -190,6 +189,17 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

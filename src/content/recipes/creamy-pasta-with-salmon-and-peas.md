@@ -91,7 +91,7 @@ ingredients:
     item: salt
     grams: 1
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp black pepper
@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 884
-    energyKj: 3698
-    protein_g: 46.6
-    fat_g: 43.7
-    satFat_g: 11.2
+    energyKcal: 882
+    energyKj: 3690
+    protein_g: 47.1
+    fat_g: 43.3
+    satFat_g: 11.1
     carbs_g: 80.2
     fiber_g: 13.9
     sugar_g: 11.7
-    sodium_mg: 375
-    availableCarb_g: 66.3
+    sodium_mg: 371
+    availableCarb_g: 66.2
   glycemic:
     gi: 42
     gl: 28
@@ -130,16 +130,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 42
-    lim: 8.2
+    nrf: 34
+    nr: 42.1
+    lim: 8.1
     penalties:
       satFat: 6.3
       freeSugar: 0
@@ -177,32 +177,38 @@ nutrition:
     choline: 24
     potassium: 21
   processing:
-    minimallyProcessedPct: 77
-    ultraProcessedPct: 13.1
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 12.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.937
+    load: 14.18
     ratios:
-      oligos: 13.355
+      oligos: 12.623
       fructose: 2.12
       polyols: 0.103
-      lactose: 0.94
+      lactose: 0.891
     perServing:
       fructan_g: 2.166
-      gos_g: 0.561
+      gos_g: 0.414
       excessFructose_g: 0.318
-      lactose_g: 0.94
+      lactose_g: 0.891
       sorbitol_g: 0
       mannitol_g: 0.021
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -124,7 +124,7 @@ ingredients:
     item: salt
     grams: 10
     milliliters: 8.62561
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: 2¼ tsp black pepper
@@ -139,18 +139,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 505
-    energyKj: 2114
+    energyKj: 2113
     protein_g: 72
     fat_g: 13.4
-    satFat_g: 2.3
-    carbs_g: 21.5
+    satFat_g: 2.4
+    carbs_g: 21.3
     fiber_g: 3.3
     sugar_g: 6.4
-    sodium_mg: 2342
-    availableCarb_g: 18.3
+    sodium_mg: 2325
+    availableCarb_g: 18
   glycemic:
     gi: 31
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
@@ -163,7 +163,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
@@ -171,12 +171,12 @@ nutrition:
     score: 7
     band: high
     nrf: 52.7
-    nr: 75.2
-    lim: 22.5
+    nr: 75.1
+    lim: 22.4
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 20.1
+      sodium: 20
     coverage: 1
     energySources:
       - name: "mixed sea fish"
@@ -219,23 +219,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.33
+    load: 20.916
     ratios:
-      oligos: 20.024
-      fructose: 2.507
-      polyols: 0.106
+      oligos: 19.606
+      fructose: 2.516
+      polyols: 0.104
       lactose: 0
     perServing:
-      fructan_g: 3.874
-      gos_g: 0.131
-      excessFructose_g: 0.376
+      fructan_g: 3.793
+      gos_g: 0.128
+      excessFructose_g: 0.377
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0.021
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

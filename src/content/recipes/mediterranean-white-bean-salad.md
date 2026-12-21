@@ -54,7 +54,7 @@ ingredients:
     item: red onion
     note: thinly sliced
     grams: 40
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -84,7 +84,7 @@ ingredients:
     item: salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp ground black pepper
@@ -128,18 +128,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 476
-    energyKj: 1993
-    protein_g: 21.4
+    energyKcal: 472
+    energyKj: 1977
+    protein_g: 21.6
     fat_g: 15.5
-    satFat_g: 2.3
-    carbs_g: 68.3
+    satFat_g: 2.2
+    carbs_g: 67.6
     fiber_g: 22.7
-    sugar_g: 7.9
-    sodium_mg: 832
-    availableCarb_g: 45.5
+    sugar_g: 7.1
+    sodium_mg: 824
+    availableCarb_g: 44.6
   glycemic:
-    gi: 40
+    gi: 39
     gl: 17
     giBand: low
     glBand: low
@@ -160,8 +160,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.2
-    nr: 69.5
+    nrf: 59.8
+    nr: 70.1
     lim: 10.3
     penalties:
       satFat: 2.4
@@ -170,7 +170,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "great northern beans"
-        pct: 61
+        pct: 62
       - name: "extra virgin olive oil"
         pct: 17
       - name: "Kalamata olives"
@@ -183,12 +183,12 @@ nutrition:
     manganese: 67
     folate: 57
     iron: 51
-    vitC: 40
+    vitC: 39
     magnesium: 38
     thiamin: 34
     phosphorus: 31
     potassium: 29
-    vitE: 26
+    vitE: 25
     selenium: 22
     vitB6: 21
     zinc: 19
@@ -197,7 +197,7 @@ nutrition:
     riboflavin: 16
     niacin: 12
   processing:
-    minimallyProcessedPct: 89.9
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -205,24 +205,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.627
+    load: 17.609
     ratios:
-      oligos: 14.932
+      oligos: 14.916
       fructose: 3.227
-      polyols: 2.163
+      polyols: 2.161
       lactose: 0
     perServing:
-      fructan_g: 2.605
+      fructan_g: 2.601
       gos_g: 1.053
       excessFructose_g: 0.484
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0.432
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

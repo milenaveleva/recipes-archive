@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: tomato paste
     grams: 125
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tomatoes
@@ -120,7 +120,7 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1¼ tsp black pepper
@@ -134,18 +134,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 678
-    energyKj: 2837
+    energyKcal: 673
+    energyKj: 2817
     protein_g: 29.1
-    fat_g: 18.4
+    fat_g: 18.2
     satFat_g: 2.6
-    carbs_g: 111.8
-    fiber_g: 20.9
-    sugar_g: 19.4
-    sodium_mg: 674
-    availableCarb_g: 90.7
+    carbs_g: 110.7
+    fiber_g: 20.6
+    sugar_g: 19.7
+    sodium_mg: 662
+    availableCarb_g: 89.9
   glycemic:
-    gi: 46
+    gi: 45
     gl: 41
     giBand: low
     glBand: high
@@ -166,12 +166,12 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.6
-    nr: 60.4
+    nrf: 53.8
+    nr: 60.6
     lim: 6.8
     penalties:
-      satFat: 1.9
-      freeSugar: 0.5
+      satFat: 2
+      freeSugar: 0.6
       sodium: 4.3
     coverage: 1
     energySources:
@@ -187,24 +187,24 @@ nutrition:
     thiamin: 183
     manganese: 164
     selenium: 121
-    copper: 113
+    copper: 118
     niacin: 69
-    vitC: 66
+    vitC: 68
     folate: 53
     vitB6: 51
-    phosphorus: 49
     zinc: 49
-    magnesium: 45
+    phosphorus: 48
+    magnesium: 44
     vitE: 43
     vitK: 41
-    iron: 41
+    iron: 40
     riboflavin: 39
+    potassium: 39
     pantothenicAcid: 38
-    potassium: 38
     vitA: 32
     calcium: 10
   processing:
-    minimallyProcessedPct: 91.8
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -212,15 +212,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.743
+    load: 17.188
     ratios:
-      oligos: 15.777
-      fructose: 3.709
+      oligos: 15.223
+      fructose: 3.707
       polyols: 0.222
       lactose: 0
     perServing:
-      fructan_g: 2.945
-      gos_g: 0.38
+      fructan_g: 2.837
+      gos_g: 0.377
       excessFructose_g: 0.556
       lactose_g: 0
       sorbitol_g: 0.004
@@ -229,7 +229,16 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

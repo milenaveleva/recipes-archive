@@ -24,7 +24,7 @@ ingredients:
     item: white button mushrooms
     note: or any mixed mushrooms
     grams: 300
-    fdcId: 1999629
+    fdcId: 81008031
     matchConfidence: high
     cooking: boiled
   - raw: 1 l vegetable broth
@@ -89,7 +89,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -101,16 +101,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1396
+    energyKcal: 325
+    energyKj: 1360
     protein_g: 9.4
-    fat_g: 30
+    fat_g: 29.9
     satFat_g: 5.7
-    carbs_g: 8.7
-    fiber_g: 1.7
-    sugar_g: 4.4
-    sodium_mg: 1213
-    availableCarb_g: 6.7
+    carbs_g: 7.2
+    fiber_g: 1.9
+    sugar_g: 3
+    sodium_mg: 1207
+    availableCarb_g: 5.2
   glycemic:
     gi: 12
     gl: 1
@@ -126,24 +126,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 1
     band: poor
-    nrf: 8
-    nr: 32.5
-    lim: 24.5
+    nrf: 7.8
+    nr: 33
+    lim: 25.2
     penalties:
-      satFat: 8.6
-      freeSugar: 0.1
-      sodium: 15.8
+      satFat: 8.7
+      freeSugar: 0.3
+      sodium: 16.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 50
+        pct: 51
       - name: "plant-based cooking cream"
         pct: 23
       - name: "parmesan cheese"
@@ -164,24 +164,24 @@ nutrition:
     thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 57.9
-    ultraProcessedPct: 23.1
+    minimallyProcessedPct: 57.1
+    ultraProcessedPct: 23.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.6
+    load: 6.01
     ratios:
-      oligos: 5.3
-      fructose: 0.01
+      oligos: 4.709
+      fructose: 0.012
       polyols: 2.571
       lactose: 0.019
     perServing:
-      fructan_g: 0.753
-      gos_g: 0.307
-      excessFructose_g: 0.001
+      fructan_g: 0.733
+      gos_g: 0.209
+      excessFructose_g: 0.002
       lactose_g: 0.019
       sorbitol_g: 0.053
       mannitol_g: 0.975
@@ -189,7 +189,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

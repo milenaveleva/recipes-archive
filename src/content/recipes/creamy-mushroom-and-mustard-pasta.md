@@ -23,7 +23,7 @@ ingredients:
     unit: package
     item: white button mushrooms
     grams: 250
-    fdcId: 1999629
+    fdcId: 81008031
     matchConfidence: high
     cooking: fried
   - raw: 1 carton plant-based cooking cream
@@ -73,7 +73,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -85,24 +85,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1925
+    energyKcal: 453
+    energyKj: 1894
     protein_g: 10
-    fat_g: 18
+    fat_g: 17.9
     satFat_g: 2.2
-    carbs_g: 67.6
-    fiber_g: 10.1
-    sugar_g: 3.6
-    sodium_mg: 356
-    availableCarb_g: 57.3
+    carbs_g: 66.4
+    fiber_g: 10.3
+    sugar_g: 2.3
+    sodium_mg: 351
+    availableCarb_g: 56
   glycemic:
-    gi: 56
+    gi: 57
     gl: 32
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 98
   nutriScore:
     grade: A
     points: 0
@@ -117,17 +117,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.5
-    nr: 29.3
+    nrf: 23.8
+    nr: 29.6
     lim: 5.8
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "gluten-free pasta"
-        pct: 62
+        pct: 63
       - name: "plant-based cooking cream"
         pct: 21
       - name: "olive oil"
@@ -149,23 +149,23 @@ nutrition:
     thiamin: 15
     vitB6: 13
   processing:
-    minimallyProcessedPct: 78.6
-    ultraProcessedPct: 20.9
+    minimallyProcessedPct: 78.5
+    ultraProcessedPct: 21
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.134
+    load: 2.828
     ratios:
-      oligos: 1.931
+      oligos: 1.32
       fructose: 0
-      polyols: 2.169
+      polyols: 2.168
       lactose: 0
     perServing:
       fructan_g: 0.051
-      gos_g: 0.336
+      gos_g: 0.214
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.045
@@ -174,7 +174,10 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

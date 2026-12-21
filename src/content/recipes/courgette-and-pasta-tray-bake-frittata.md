@@ -111,7 +111,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -128,10 +128,10 @@ nutrition:
   perServing:
     energyKcal: 399
     energyKj: 1668
-    protein_g: 23.9
+    protein_g: 23.8
     fat_g: 13.4
     satFat_g: 4
-    carbs_g: 49
+    carbs_g: 48.9
     fiber_g: 7
     sugar_g: 5.6
     sodium_mg: 207
@@ -159,7 +159,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 42.9
-    nr: 50.2
+    nr: 50.1
     lim: 7.2
     penalties:
       satFat: 5
@@ -206,14 +206,14 @@ nutrition:
     lowFodmap: false
     load: 6.027
     ratios:
-      oligos: 5.031
-      fructose: 1.849
+      oligos: 5.03
+      fructose: 1.851
       polyols: 0.129
       lactose: 0.014
     perServing:
       fructan_g: 1.002
       gos_g: 0.083
-      excessFructose_g: 0.277
+      excessFructose_g: 0.278
       lactose_g: 0.014
       sorbitol_g: 0.002
       mannitol_g: 0.023
@@ -221,7 +221,12 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

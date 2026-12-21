@@ -42,7 +42,7 @@ ingredients:
     item: salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp ground black pepper
@@ -99,7 +99,7 @@ ingredients:
     group: Tahini sauce
     item: zest of 1 Meyer lemon
     grams: 3
-    fdcId: 167749
+    fdcId: 169103
     matchConfidence: medium
     cooking: raw
   - raw: 45 ml Meyer lemon juice
@@ -149,7 +149,7 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 120 ml hot water
@@ -180,7 +180,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 240
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: high
     cooking: boiled
   - raw: 1 avocado, sliced
@@ -215,24 +215,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1091
-    energyKj: 4566
-    protein_g: 36.2
-    fat_g: 56.5
-    satFat_g: 7.8
-    carbs_g: 122
-    fiber_g: 25
-    sugar_g: 19.1
-    sodium_mg: 788
+    energyKcal: 1075
+    energyKj: 4497
+    protein_g: 35.9
+    fat_g: 55.9
+    satFat_g: 8.1
+    carbs_g: 121.7
+    fiber_g: 23.9
+    sugar_g: 19.2
+    sodium_mg: 769
     availableCarb_g: 97
   glycemic:
-    gi: 43
+    gi: 44
     gl: 42
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -1
@@ -240,18 +240,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 55.4
-    lim: 7.9
+    nrf: 47
+    nr: 55.1
+    lim: 8.1
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 1.2
       sodium: 3.1
     coverage: 1
@@ -261,7 +261,7 @@ nutrition:
       - name: "tahini"
         pct: 21
       - name: "chickpeas"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -272,15 +272,15 @@ nutrition:
     folate: 108
     thiamin: 89
     phosphorus: 74
-    magnesium: 69
     vitB6: 67
+    magnesium: 67
     riboflavin: 64
     zinc: 62
     pantothenicAcid: 60
-    vitE: 59
-    iron: 48
+    vitE: 56
+    iron: 45
     niacin: 40
-    potassium: 39
+    potassium: 40
     choline: 28
     calcium: 27
     selenium: 23
@@ -294,23 +294,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.471
+    load: 14.246
     ratios:
-      oligos: 10.438
-      fructose: 5.298
-      polyols: 2.348
+      oligos: 10.199
+      fructose: 5.326
+      polyols: 2.347
       lactose: 0.42
     perServing:
-      fructan_g: 1.335
-      gos_g: 1.52
-      excessFructose_g: 0.795
+      fructan_g: 1.294
+      gos_g: 1.513
+      excessFructose_g: 0.799
       lactose_g: 0.42
       sorbitol_g: 0.836
-      mannitol_g: 0.103
+      mannitol_g: 0.102
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

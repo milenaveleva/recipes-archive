@@ -98,29 +98,29 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1894
+    energyKcal: 452
+    energyKj: 1893
     protein_g: 19.2
     fat_g: 20.3
     satFat_g: 3.1
-    carbs_g: 53.2
+    carbs_g: 53.1
     fiber_g: 10.4
     sugar_g: 9.2
-    sodium_mg: 609
-    availableCarb_g: 42.1
+    sodium_mg: 599
+    availableCarb_g: 42
   glycemic:
-    gi: 38
+    gi: 37
     gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
@@ -137,7 +137,7 @@ nutrition:
     band: high
     nrf: 54
     nr: 63.3
-    lim: 9.4
+    lim: 9.3
     penalties:
       satFat: 3.5
       freeSugar: 0.1
@@ -179,16 +179,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.638
+    load: 7.521
     ratios:
-      oligos: 7.314
-      fructose: 0.531
+      oligos: 7.175
+      fructose: 0.576
       polyols: 0.118
       lactose: 0
     perServing:
-      fructan_g: 0.779
-      gos_g: 1.306
-      excessFructose_g: 0.08
+      fructan_g: 0.752
+      gos_g: 1.305
+      excessFructose_g: 0.086
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.021
@@ -196,7 +196,16 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -93,7 +93,7 @@ ingredients:
     item: tomato paste
     grams: 16
     milliliters: 14.7868
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: high
     cooking: boiled
   - raw: 340 g tomato sauce
@@ -101,7 +101,7 @@ ingredients:
     unit: g
     item: tomato sauce
     grams: 340
-    fdcId: 170054
+    fdcId: 169074
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tbsp low-sodium soy sauce
@@ -119,7 +119,7 @@ ingredients:
     item: balsamic vinegar
     grams: 32
     milliliters: 29.5736
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: boiled
   - raw: 1 medium spaghetti squash
@@ -141,18 +141,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2302
-    protein_g: 16
-    fat_g: 30.2
+    energyKcal: 562
+    energyKj: 2353
+    protein_g: 15.7
+    fat_g: 30.8
     satFat_g: 3.5
-    carbs_g: 67.5
-    fiber_g: 15.7
-    sugar_g: 28.3
-    sodium_mg: 1427
-    availableCarb_g: 51.9
+    carbs_g: 67
+    fiber_g: 15.5
+    sugar_g: 29.1
+    sodium_mg: 639
+    availableCarb_g: 51.2
   glycemic:
-    gi: 23
+    gi: 24
     gl: 12
     giBand: low
     glBand: low
@@ -161,7 +161,7 @@ nutrition:
     measuredGiPct: 3
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -171,19 +171,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.8
-    nr: 57.9
-    lim: 15.1
+    score: 7
+    band: high
+    nrf: 47.3
+    nr: 55.9
+    lim: 8.7
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0.6
-      sodium: 11.3
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 36
+        pct: 37
       - name: "spaghetti squash"
         pct: 28
       - name: "extra virgin olive oil"
@@ -191,7 +191,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 171
+    copper: 172
     manganese: 103
     pantothenicAcid: 82
     vitB6: 82
@@ -201,7 +201,7 @@ nutrition:
     potassium: 44
     magnesium: 41
     thiamin: 38
-    iron: 37
+    iron: 36
     zinc: 36
     vitE: 35
     phosphorus: 34
@@ -210,9 +210,9 @@ nutrition:
     vitA: 24
     vitK: 20
     choline: 20
-    calcium: 20
+    calcium: 19
   processing:
-    minimallyProcessedPct: 89.9
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,23 +220,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.144
+    load: 29.864
     ratios:
-      oligos: 21.771
-      fructose: 1.215
-      polyols: 15.533
+      oligos: 21.497
+      fructose: 1.204
+      polyols: 15.53
       lactose: 0
     perServing:
-      fructan_g: 4.199
-      gos_g: 0.223
-      excessFructose_g: 0.182
+      fructan_g: 4.147
+      gos_g: 0.22
+      excessFructose_g: 0.181
       lactose_g: 0
-      sorbitol_g: 0.105
+      sorbitol_g: 0.104
       mannitol_g: 6.108
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

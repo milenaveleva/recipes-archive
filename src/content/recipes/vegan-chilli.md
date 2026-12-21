@@ -107,7 +107,7 @@ ingredients:
     item: tomato purée
     grams: 16
     milliliters: 14.7868
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: medium
     cooking: boiled
   - raw: 1 red pepper, chopped
@@ -156,24 +156,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 552
-    energyKj: 2308
-    protein_g: 22
-    fat_g: 13.1
-    satFat_g: 1.9
-    carbs_g: 94.8
-    fiber_g: 22.3
-    sugar_g: 21.3
-    sodium_mg: 553
-    availableCarb_g: 72.1
+    energyKcal: 578
+    energyKj: 2419
+    protein_g: 21.8
+    fat_g: 13.2
+    satFat_g: 2
+    carbs_g: 102
+    fiber_g: 21.5
+    sugar_g: 22.5
+    sodium_mg: 536
+    availableCarb_g: 79.9
   glycemic:
-    gi: 36
-    gl: 26
+    gi: 37
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -1
@@ -181,43 +181,43 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 9
-    band: excellent
-    nrf: 94.7
-    nr: 100.8
-    lim: 6.1
+    score: 8
+    band: high
+    nrf: 83.3
+    nr: 89.1
+    lim: 5.8
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 4.4
+      sodium: 4
     coverage: 1
     energySources:
-      - name: "kidney beans"
-        pct: 22
       - name: "sweet potatoes"
-        pct: 19
+        pct: 23
+      - name: "kidney beans"
+        pct: 21
       - name: "black beans"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 134
     copper: 115
+    vitC: 97
+    vitA: 81
     manganese: 78
-    vitC: 77
     vitB6: 62
-    iron: 62
+    iron: 61
     thiamin: 52
     vitE: 50
     folate: 47
-    potassium: 46
-    magnesium: 43
+    potassium: 45
     pantothenicAcid: 42
+    magnesium: 41
     vitK: 37
     niacin: 35
     riboflavin: 34
@@ -227,7 +227,7 @@ nutrition:
     choline: 14
     selenium: 10
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,23 +235,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.669
+    load: 16.657
     ratios:
-      oligos: 14.066
-      fructose: 4.467
-      polyols: 0.739
+      oligos: 14.028
+      fructose: 4.52
+      polyols: 0.738
       lactose: 0
     perServing:
-      fructan_g: 2.507
-      gos_g: 0.8
-      excessFructose_g: 0.67
+      fructan_g: 2.499
+      gos_g: 0.799
+      excessFructose_g: 0.678
       lactose_g: 0
-      sorbitol_g: 0.036
+      sorbitol_g: 0.035
       mannitol_g: 0.26
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

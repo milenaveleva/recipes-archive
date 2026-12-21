@@ -41,7 +41,7 @@ ingredients:
     item: red onion
     note: 1 small
     grams: 130
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: baked
   - raw: 3.25 tbsp garlic (3 cloves)
@@ -95,7 +95,7 @@ ingredients:
     item: salt
     grams: 4
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp ground black pepper
@@ -109,24 +109,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 921
-    energyKj: 3855
-    protein_g: 55.7
+    energyKcal: 917
+    energyKj: 3837
+    protein_g: 56
     fat_g: 49.9
     satFat_g: 22.1
-    carbs_g: 68.2
+    carbs_g: 67.1
     fiber_g: 9.5
-    sugar_g: 6.3
-    sodium_mg: 561
-    availableCarb_g: 58.8
+    sugar_g: 5.7
+    sodium_mg: 555
+    availableCarb_g: 57.6
   glycemic:
     gi: 42
-    gl: 25
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 2
@@ -142,7 +142,7 @@ nutrition:
     score: 4
     band: low
     nrf: 28
-    nr: 42.6
+    nr: 42.7
     lim: 14.7
     penalties:
       satFat: 12
@@ -174,15 +174,14 @@ nutrition:
     vitE: 52
     folate: 44
     riboflavin: 43
-    iron: 40
+    iron: 41
     vitA: 37
     zinc: 36
     choline: 32
     potassium: 30
-    vitC: 25
-    calcium: 10
+    vitC: 23
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 82.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,16 +189,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.981
+    load: 13.265
     ratios:
-      oligos: 13.342
-      fructose: 0.523
-      polyols: 0.755
+      oligos: 12.618
+      fructose: 0.539
+      polyols: 0.754
       lactose: 0
     perServing:
-      fructan_g: 2.626
-      gos_g: 0.152
-      excessFructose_g: 0.078
+      fructan_g: 2.485
+      gos_g: 0.149
+      excessFructose_g: 0.081
       lactose_g: 0
       sorbitol_g: 0.151
       mannitol_g: 0
@@ -207,6 +206,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

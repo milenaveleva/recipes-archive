@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 350
-    fdcId: 2003587
+    fdcId: 84004004
     matchConfidence: high
     cooking: boiled
   - raw: 20 g Parmesan
@@ -73,21 +73,21 @@ ingredients:
     item: salt
     grams: 7
     milliliters: 6.161149999999999
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 409
     energyKj: 1710
-    protein_g: 17
-    fat_g: 8.5
+    protein_g: 16.8
+    fat_g: 8.4
     satFat_g: 1.9
-    carbs_g: 72.4
-    fiber_g: 10
-    sugar_g: 3.2
-    sodium_mg: 759
-    availableCarb_g: 62.4
+    carbs_g: 72
+    fiber_g: 9.9
+    sugar_g: 2.8
+    sodium_mg: 748
+    availableCarb_g: 62
   glycemic:
     gi: 67
     gl: 42
@@ -103,19 +103,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 47.7
-    nr: 58.2
-    lim: 10.5
+    score: 6
+    band: moderate
+    nrf: 45
+    nr: 55.4
+    lim: 10.3
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 8.1
+      sodium: 8
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -127,22 +127,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 120
-    copper: 60
+    manganese: 149
+    copper: 71
     vitA: 53
-    magnesium: 34
-    niacin: 33
-    zinc: 33
-    phosphorus: 32
-    thiamin: 25
-    selenium: 25
-    iron: 24
-    vitB6: 20
+    selenium: 51
+    thiamin: 30
+    niacin: 30
+    phosphorus: 30
+    zinc: 28
+    magnesium: 27
+    iron: 22
+    vitC: 19
     pantothenicAcid: 19
-    vitC: 17
-    vitE: 17
-    riboflavin: 15
+    vitB6: 15
     potassium: 14
+    vitE: 13
     folate: 12
     calcium: 10
   processing:
@@ -154,15 +153,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.921
+    load: 7.888
     ratios:
-      oligos: 4.491
+      oligos: 4.424
       fructose: 0.04
       polyols: 5.633
       lactose: 0.006
     perServing:
-      fructan_g: 0.925
-      gos_g: 0.376
+      fructan_g: 0.907
+      gos_g: 0.374
       excessFructose_g: 0.006
       lactose_g: 0.006
       sorbitol_g: 0
@@ -171,7 +170,11 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

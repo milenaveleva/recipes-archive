@@ -84,7 +84,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
@@ -97,7 +97,7 @@ nutrition:
     carbs_g: 15.4
     fiber_g: 3.2
     sugar_g: 7.2
-    sodium_mg: 508
+    sodium_mg: 507
     availableCarb_g: 12.2
   glycemic:
     gi: 30
@@ -114,19 +114,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 7
     band: high
-    nrf: 49.6
+    nrf: 49.4
     nr: 76.9
-    lim: 27.3
+    lim: 27.5
     penalties:
       satFat: 13.1
-      freeSugar: 0.2
+      freeSugar: 0.4
       sodium: 14
     coverage: 1
     energySources:
@@ -154,14 +154,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.53
+    load: 10.522
     ratios:
-      oligos: 10.279
+      oligos: 10.271
       fructose: 0.05
       polyols: 0.453
       lactose: 0
     perServing:
-      fructan_g: 1.947
+      fructan_g: 1.945
       gos_g: 0.12
       excessFructose_g: 0.007
       lactose_g: 0
@@ -171,6 +171,9 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

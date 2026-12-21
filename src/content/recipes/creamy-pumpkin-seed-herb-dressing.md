@@ -65,7 +65,7 @@ ingredients:
     item: tarragon leaves
     note: fresh
     grams: 8
-    fdcId: 82011092
+    fdcId: 83130857
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -97,15 +97,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 275
-    energyKj: 1151
+    energyKj: 1150
     protein_g: 11
     fat_g: 22.6
     satFat_g: 3.5
-    carbs_g: 12.3
-    fiber_g: 4.5
-    sugar_g: 0.9
-    sodium_mg: 225
-    availableCarb_g: 7.9
+    carbs_g: 12.2
+    fiber_g: 4.4
+    sugar_g: 1
+    sodium_mg: 224
+    availableCarb_g: 7.8
   glycemic:
     gi: 19
     gl: 1
@@ -121,20 +121,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 5
     band: moderate
-    nrf: 37.7
-    nr: 47.7
+    nrf: 34.4
+    nr: 44.4
     lim: 10
     penalties:
       satFat: 6.3
       freeSugar: 0.1
-      sodium: 3.6
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "tahini"
@@ -149,14 +149,14 @@ nutrition:
     manganese: 53
     thiamin: 37
     phosphorus: 35
-    magnesium: 33
+    magnesium: 31
     zinc: 25
     iron: 18
     niacin: 17
     riboflavin: 15
     folate: 13
-    calcium: 13
-    vitC: 12
+    vitC: 11
+    calcium: 11
   processing:
     minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
@@ -166,16 +166,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.336
+    load: 4.239
     ratios:
-      oligos: 4.196
-      fructose: 0.125
-      polyols: 0.155
+      oligos: 4.077
+      fructose: 0.17
+      polyols: 0.154
       lactose: 0
     perServing:
-      fructan_g: 0.654
+      fructan_g: 0.631
       gos_g: 0.451
-      excessFructose_g: 0.019
+      excessFructose_g: 0.025
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.031
@@ -183,8 +183,21 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

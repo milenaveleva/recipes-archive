@@ -90,7 +90,7 @@ ingredients:
     item: salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: ¾ tsp ground black pepper
@@ -105,27 +105,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1018
-    energyKj: 4258
+    energyKcal: 1032
+    energyKj: 4318
     protein_g: 39
-    fat_g: 66.9
-    satFat_g: 21
-    carbs_g: 74.4
-    fiber_g: 12.1
-    sugar_g: 5.5
-    sodium_mg: 1502
-    availableCarb_g: 62.4
+    fat_g: 68.9
+    satFat_g: 20.9
+    carbs_g: 71.4
+    fiber_g: 11.4
+    sugar_g: 5.3
+    sodium_mg: 1484
+    availableCarb_g: 60.1
   glycemic:
     gi: 45
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 86
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -137,21 +137,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.2
-    nr: 30
-    lim: 16.7
+    nrf: 12.2
+    nr: 28.6
+    lim: 16.4
     penalties:
-      satFat: 10.3
+      satFat: 10.1
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 28
+        pct: 27
       - name: "shelled"
-        pct: 22
+        pct: 23
       - name: "burrata cheese"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,20 +162,20 @@ nutrition:
     vitB6: 52
     thiamin: 44
     phosphorus: 44
-    magnesium: 40
     calcium: 39
+    magnesium: 37
     zinc: 36
-    vitE: 34
     niacin: 32
-    iron: 27
-    vitA: 24
+    vitE: 31
+    vitA: 27
+    iron: 26
     riboflavin: 21
     pantothenicAcid: 20
     folate: 16
     vitB12: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 70.3
+    minimallyProcessedPct: 70.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,16 +183,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.466
+    load: 9.317
     ratios:
-      oligos: 9.255
-      fructose: 0.347
-      polyols: 0.045
+      oligos: 8.997
+      fructose: 0.566
+      polyols: 0.044
       lactose: 0.03
     perServing:
-      fructan_g: 0.79
-      gos_g: 1.777
-      excessFructose_g: 0.052
+      fructan_g: 0.737
+      gos_g: 1.78
+      excessFructose_g: 0.085
       lactose_g: 0.03
       sorbitol_g: 0.009
       mannitol_g: 0
@@ -200,6 +200,18 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

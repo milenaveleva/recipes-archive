@@ -124,16 +124,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 680
+    energyKcal: 162
+    energyKj: 677
     protein_g: 6
-    fat_g: 11
+    fat_g: 10.9
     satFat_g: 4
     carbs_g: 13.7
     fiber_g: 4.4
-    sugar_g: 5.2
-    sodium_mg: 592
-    availableCarb_g: 9.3
+    sugar_g: 5.3
+    sodium_mg: 591
+    availableCarb_g: 9
   glycemic:
     gi: 21
     gl: 2
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.9
-    nr: 110.4
-    lim: 28.5
+    nrf: 80.9
+    nr: 109.8
+    lim: 28.8
     penalties:
-      satFat: 12.4
-      freeSugar: 0.2
-      sodium: 15.8
+      satFat: 12.5
+      freeSugar: 0.5
+      sodium: 15.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -175,7 +175,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 151
-    vitC: 76
+    vitC: 75
     thiamin: 48
     manganese: 29
     folate: 24
@@ -184,7 +184,7 @@ nutrition:
     copper: 18
     vitA: 16
     pantothenicAcid: 15
-    vitE: 13
+    vitE: 14
     magnesium: 13
     potassium: 13
     niacin: 12
@@ -192,7 +192,7 @@ nutrition:
     phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 76
+    minimallyProcessedPct: 75.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,24 +200,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.153
+    load: 7.947
     ratios:
-      oligos: 6.106
-      fructose: 2.422
-      polyols: 1.529
+      oligos: 5.9
+      fructose: 2.417
+      polyols: 1.534
       lactose: 0.142
     perServing:
-      fructan_g: 1.074
-      gos_g: 0.157
+      fructan_g: 1.034
+      gos_g: 0.156
       excessFructose_g: 0.363
       lactose_g: 0.142
-      sorbitol_g: 0.306
+      sorbitol_g: 0.307
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

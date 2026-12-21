@@ -61,7 +61,7 @@ ingredients:
     item: sunflower oil
     grams: 40.8
     milliliters: 44.3604
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 40 g grated Trappist cheese
@@ -69,7 +69,7 @@ ingredients:
     unit: g
     item: grated Trappist cheese
     grams: 40
-    fdcId: 173419
+    fdcId: 84002448
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch salt
@@ -78,21 +78,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 145
     energyKj: 605
-    protein_g: 5.6
-    fat_g: 6.8
-    satFat_g: 1.6
-    carbs_g: 15.6
+    protein_g: 5.7
+    fat_g: 6.7
+    satFat_g: 1.5
+    carbs_g: 15.5
     fiber_g: 2.5
     sugar_g: 0.9
-    sodium_mg: 75
-    availableCarb_g: 13.1
+    sodium_mg: 72
+    availableCarb_g: 13
   glycemic:
     gi: 67
     gl: 9
@@ -114,13 +114,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
-    nr: 46
-    lim: 7.7
+    nrf: 38.8
+    nr: 46.2
+    lim: 7.4
     penalties:
-      satFat: 5.5
+      satFat: 5.2
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -138,7 +138,7 @@ nutrition:
     copper: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 90.1
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -163,6 +163,10 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

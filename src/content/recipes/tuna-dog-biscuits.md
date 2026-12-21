@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 60
-    fdcId: 169705
+    fdcId: 84006136
     matchConfidence: medium
     cooking: baked
   - raw: 1 egg
@@ -61,16 +61,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 464
-    energyKj: 1939
-    protein_g: 46.7
-    fat_g: 10.6
-    satFat_g: 2.6
-    carbs_g: 45.8
-    fiber_g: 7.2
-    sugar_g: 0.8
-    sodium_mg: 443
-    availableCarb_g: 38.6
+    energyKcal: 457
+    energyKj: 1913
+    protein_g: 44.1
+    fat_g: 12.3
+    satFat_g: 3
+    carbs_g: 44.8
+    fiber_g: 6
+    sugar_g: 0.9
+    sodium_mg: 444
+    availableCarb_g: 38.8
   glycemic:
     gi: 46
     gl: 18
@@ -81,7 +81,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -90,13 +90,13 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 43.2
-    nr: 50.2
-    lim: 7
+    nrf: 38.2
+    nr: 45.7
+    lim: 7.5
     penalties:
-      satFat: 2.9
+      satFat: 3.3
       freeSugar: 0
       sodium: 4.2
     coverage: 1
@@ -106,30 +106,30 @@ nutrition:
       - name: "canned tuna in water"
         pct: 28
       - name: "egg"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 227
+    selenium: 242
     vitB12: 174
     manganese: 143
     niacin: 101
     copper: 56
-    phosphorus: 51
-    zinc: 39
-    thiamin: 38
-    vitB6: 38
-    magnesium: 38
-    iron: 35
-    riboflavin: 33
+    phosphorus: 41
+    vitB6: 40
+    iron: 33
     pantothenicAcid: 30
     choline: 30
+    zinc: 30
+    magnesium: 29
+    riboflavin: 27
+    thiamin: 20
     vitD: 14
-    potassium: 13
     vitA: 12
     folate: 12
+    potassium: 12
   processing:
-    minimallyProcessedPct: 72.2
+    minimallyProcessedPct: 71.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -154,6 +154,9 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

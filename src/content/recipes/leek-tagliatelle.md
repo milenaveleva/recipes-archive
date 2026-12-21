@@ -73,7 +73,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2174
+    energyKcal: 519
+    energyKj: 2171
     protein_g: 17.9
     fat_g: 20.7
     satFat_g: 4.6
-    carbs_g: 71.2
+    carbs_g: 71
     fiber_g: 8.9
     sugar_g: 5.3
-    sodium_mg: 305
-    availableCarb_g: 62.4
+    sodium_mg: 303
+    availableCarb_g: 62
   glycemic:
     gi: 53
     gl: 33
@@ -113,7 +113,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 1
@@ -128,8 +128,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.3
-    nr: 36.2
+    nrf: 29.1
+    nr: 36.1
     lim: 7
     penalties:
       satFat: 4.4
@@ -165,7 +165,7 @@ nutrition:
     vitC: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -173,16 +173,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.994
+    load: 24.585
     ratios:
-      oligos: 23.755
-      fructose: 2.36
+      oligos: 23.341
+      fructose: 2.369
       polyols: 0.103
       lactose: 0.017
     perServing:
-      fructan_g: 4.639
-      gos_g: 0.167
-      excessFructose_g: 0.354
+      fructan_g: 4.559
+      gos_g: 0.165
+      excessFructose_g: 0.355
       lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0.021
@@ -190,6 +190,17 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

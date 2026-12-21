@@ -74,14 +74,6 @@
   "flavonols_mg": 1.11,
   "source": "USDA Flavonoid R3.3 NDB 09442 (Juice, pomegranate, bottled)"
  },
- "167793": {
-  "anthocyanidins_mg": 0.81,
-  "flavan3ols_mg": 9.37,
-  "flavanones_mg": 0,
-  "flavones_mg": 0.01,
-  "flavonols_mg": 2.36,
-  "source": "USDA Flavonoid R3.3 NDB 09504 (Apples, Fuji, raw, with skin)"
- },
  "167808": {
   "anthocyanidins_mg": 17.69,
   "source": "USDA Flavonoid R3.3 NDB 09552 (Raspberries, puree, seedless)"
@@ -89,11 +81,6 @@
  "167809": {
   "anthocyanidins_mg": 19.98,
   "source": "USDA Flavonoid R3.3 NDB 09553 (Raspberries, puree, with seeds)"
- },
- "168151": {
-  "flavan3ols_mg": 3.52,
-  "flavonols_mg": 1.26,
-  "source": "USDA Flavonoid R3.3 NDB 09146 (Jujube, raw)"
  },
  "168153": {
   "anthocyanidins_mg": 0,
@@ -126,12 +113,6 @@
   "flavones_mg": 0.01,
   "flavonols_mg": 1.82,
   "source": "USDA Flavonoid R3.3 NDB 09291 (Plums, dried (prunes), uncooked)"
- },
- "168163": {
-  "flavan3ols_mg": 1.42,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 09296 (Quinces, raw)"
  },
  "168164": {
   "flavonols_mg": 5.11,
@@ -181,30 +162,6 @@
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 09430 (Pineapple, raw, extra sweet variety)"
  },
- "168201": {
-  "anthocyanidins_mg": 5,
-  "flavan3ols_mg": 12.33,
-  "flavanones_mg": 0,
-  "flavones_mg": 0.01,
-  "flavonols_mg": 3.87,
-  "source": "USDA Flavonoid R3.3 NDB 09500 (Apples, Red Delicious, raw. with skin)"
- },
- "168202": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 6.64,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 3.69,
-  "source": "USDA Flavonoid R3.3 NDB 09501 (Apples, Golden Delicious, raw, with skin)"
- },
- "168203": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 9.94,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 2.54,
-  "source": "USDA Flavonoid R3.3 NDB 09502 (Apples, Granny Smith, raw, with skin)"
- },
  "168204": {
   "anthocyanidins_mg": 1.22,
   "flavan3ols_mg": 8.21,
@@ -228,25 +185,9 @@
   "flavonols_mg": 1.7,
   "source": "USDA Flavonoid R3.3 NDB 11001 (Alfalfa seeds, sprouted, raw)"
  },
- "168386": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 99362 (Artichokes, Ocean Mist, boiled; reviewed: globe artichoke, boiled → artichokes, boiled)"
- },
  "168389": {
   "flavonols_mg": 21.07,
   "source": "USDA Flavonoid R3.3 NDB 11011 (Asparagus, raw)"
- },
- "168390": {
-  "flavonols_mg": 15.16,
-  "source": "USDA Flavonoid R3.3 NDB 11012 (Asparagus, cooked, boiled, drained)"
- },
- "168394": {
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 11025 (Balsam-pear (bitter gourd), pods, cooked, boiled, drained, without salt)"
  },
  "168396": {
   "flavonols_mg": 0,
@@ -257,10 +198,6 @@
   "flavones_mg": 0,
   "flavonols_mg": 14,
   "source": "USDA Flavonoid R3.3 NDB 11203 (Cress, garden, raw)"
- },
- "168408": {
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 11204 (Cress, garden, cooked, boiled, drained, without salt)"
  },
  "168409": {
   "flavan3ols_mg": 0,
@@ -339,23 +276,10 @@
   "flavonols_mg": 0.05,
   "source": "USDA Flavonoid R3.3 NDB 11507 (Sweet potato, raw, unprepared)"
  },
- "168484": {
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 11510 (Sweet potato, cooked, boiled, without skin)"
- },
- "168486": {
-  "flavonols_mg": 0.34,
-  "source": "USDA Flavonoid R3.3 NDB 11519 (Taro, cooked, without salt)"
- },
  "168487": {
   "flavones_mg": 0.03,
   "flavonols_mg": 0.05,
   "source": "USDA Flavonoid R3.3 NDB 11520 (Taro leaves, raw)"
- },
- "168488": {
-  "anthocyanidins_mg": 0.06,
-  "flavonols_mg": 0.42,
-  "source": "USDA Flavonoid R3.3 NDB 11521 (Taro leaves, cooked, steamed, without salt)"
  },
  "168556": {
   "flavonols_mg": 0.87,
@@ -409,13 +333,6 @@
   "flavonols_mg": 0.73,
   "source": "USDA Flavonoid R3.3 NDB 09200 (Oranges, raw, all commercial varieties)"
  },
- "169098": {
-  "anthocyanidins_mg": 0,
-  "flavanones_mg": 14.26,
-  "flavones_mg": 0,
-  "flavonols_mg": 0.3,
-  "source": "USDA Flavonoid R3.3 NDB 09206 (Juice, orange, raw)"
- },
  "169100": {
   "anthocyanidins_mg": 0,
   "flavanones_mg": 18.99,
@@ -459,11 +376,6 @@
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 09286 (Pomegranates, raw)"
  },
- "169141": {
-  "anthocyanidins_mg": 0.06,
-  "flavonols_mg": 2.92,
-  "source": "USDA Flavonoid R3.3 NDB 11053 (Beans, snap, green, cooked, boiled, drained, without salt)"
- },
  "169143": {
   "flavones_mg": 0,
   "flavonols_mg": 1.51,
@@ -475,14 +387,6 @@
   "flavonols_mg": 0.13,
   "source": "USDA Flavonoid R3.3 NDB 11080 (Beets, raw)"
  },
- "169202": {
-  "flavonols_mg": 1.43,
-  "source": "USDA Flavonoid R3.3 NDB 11004 (Amaranth leaves, cooked, boiled, drained, without salt)"
- },
- "169204": {
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 11006 (Arrowhead, cooked, boiled, drained, without salt)"
- },
  "169205": {
   "flavanones_mg": 12.5,
   "flavones_mg": 9.78,
@@ -491,12 +395,6 @@
  "169220": {
   "flavonols_mg": 5.5,
   "source": "USDA Flavonoid R3.3 NDB 11191 (Cowpeas (blackeyes), immature seeds, raw)"
- },
- "169223": {
-  "anthocyanidins_mg": 1.14,
-  "flavones_mg": 0.03,
-  "flavonols_mg": 5.83,
-  "source": "USDA Flavonoid R3.3 NDB 11200 (Yardlong bean, cooked, boiled, drained, without salt)"
  },
  "169228": {
   "anthocyanidins_mg": 85.69,
@@ -538,11 +436,6 @@
   "flavones_mg": 0.39,
   "flavonols_mg": 4.24,
   "source": "USDA Flavonoid R3.3 NDB 11253 (Lettuce, green leaf, raw)"
- },
- "169250": {
-  "flavones_mg": 0.36,
-  "flavonols_mg": 1.79,
-  "source": "USDA Flavonoid R3.3 NDB 11254 (Lotus root, raw)"
  },
  "169251": {
   "flavan3ols_mg": 0,
@@ -596,18 +489,10 @@
   "flavonols_mg": 0.66,
   "source": "USDA Flavonoid R3.3 NDB 11477 (Squash, summer, zucchini, includes skin, raw)"
  },
- "169292": {
-  "flavonols_mg": 0.47,
-  "source": "USDA Flavonoid R3.3 NDB 11478 (Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt)"
- },
  "169303": {
   "flavones_mg": 0.17,
   "flavonols_mg": 23.45,
   "source": "USDA Flavonoid R3.3 NDB 11505 (Sweet potato leaves, raw)"
- },
- "169304": {
-  "flavonols_mg": 13.64,
-  "source": "USDA Flavonoid R3.3 NDB 11506 (Sweet potato leaves, cooked, steamed, without salt)"
  },
  "169308": {
   "flavonols_mg": 2.87,
@@ -617,20 +502,10 @@
   "flavonols_mg": 3.45,
   "source": "USDA Flavonoid R3.3 NDB 11722 (Beans, snap, yellow, raw)"
  },
- "169322": {
-  "flavonols_mg": 0.2,
-  "source": "USDA Flavonoid R3.3 NDB 11724 (Beans, snap, yellow, cooked, boiled, drained, without salt)"
- },
  "169336": {
   "flavones_mg": 0.18,
   "flavonols_mg": 0.46,
   "source": "USDA Flavonoid R3.3 NDB 11109 (Cabbage, raw; reviewed: stored cabbage, raw → cabbage, raw)"
- },
- "169383": {
-  "anthocyanidins_mg": 0,
-  "flavones_mg": 1.02,
-  "flavonols_mg": 1.27,
-  "source": "USDA Flavonoid R3.3 NDB 11951 (Peppers, sweet, yellow, raw)"
  },
  "169385": {
   "flavanones_mg": 1.08,
@@ -652,11 +527,6 @@
   "flavan3ols_mg": 261.25,
   "flavonols_mg": 10,
   "source": "USDA Flavonoid R3.3 NDB 19165 (Cocoa, dry powder, unsweetened)"
- },
- "169594": {
-  "flavan3ols_mg": 93.31,
-  "flavonols_mg": 3.37,
-  "source": "USDA Flavonoid R3.3 NDB 19166 (Cocoa, dry powder, unsweetened, processed with alkali)"
  },
  "169910": {
   "anthocyanidins_mg": 0.14,
@@ -740,37 +610,14 @@
   "flavonols_mg": 1.54,
   "source": "USDA Flavonoid R3.3 NDB 11060 (Beans, snap, green, frozen, all styles, unprepared)"
  },
- "169963": {
-  "flavonols_mg": 1.51,
-  "source": "USDA Flavonoid R3.3 NDB 11061 (Beans, snap, green, frozen, cooked, boiled, drained without salt)"
- },
- "169967": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 2.39,
-  "source": "USDA Flavonoid R3.3 NDB 11091 (Broccoli, cooked, boiled, drained, without salt)"
- },
  "169968": {
   "flavonols_mg": 4.89,
   "source": "USDA Flavonoid R3.3 NDB 11092 (Broccoli, frozen, chopped, unprepared)"
- },
- "169971": {
-  "flavanones_mg": 1.94,
-  "flavones_mg": 0.5,
-  "flavonols_mg": 5.24,
-  "source": "USDA Flavonoid R3.3 NDB 11099 (Brussels sprouts, cooked, boiled, drained, without salt)"
  },
  "169975": {
   "flavones_mg": 0.18,
   "flavonols_mg": 0.46,
   "source": "USDA Flavonoid R3.3 NDB 11109 (Cabbage, raw)"
- },
- "169976": {
-  "flavones_mg": 0.03,
-  "flavonols_mg": 0.05,
-  "source": "USDA Flavonoid R3.3 NDB 11110 (Cabbage, cooked, boiled, drained, without salt)"
  },
  "169977": {
   "anthocyanidins_mg": 209.95,
@@ -778,10 +625,6 @@
   "flavones_mg": 0.16,
   "flavonols_mg": 0.56,
   "source": "USDA Flavonoid R3.3 NDB 11112 (Cabbage, red, raw)"
- },
- "169978": {
-  "anthocyanidins_mg": 39.38,
-  "source": "USDA Flavonoid R3.3 NDB 11113 (Cabbage, red, cooked, boiled, drained, without salt)"
  },
  "169979": {
   "flavones_mg": 0.03,
@@ -836,10 +679,6 @@
   "flavonols_mg": 25.99,
   "source": "USDA Flavonoid R3.3 NDB 11282 (Onions, raw)"
  },
- "170001": {
-  "flavonols_mg": 24.7,
-  "source": "USDA Flavonoid R3.3 NDB 11283 (Onions, cooked, boiled, drained, without salt)"
- },
  "170005": {
   "flavones_mg": 0,
   "flavonols_mg": 12.04,
@@ -876,12 +715,6 @@
   "flavonols_mg": 0.15,
   "source": "USDA Flavonoid R3.3 NDB 11312 (Peas, green, frozen, unprepared)"
  },
- "170017": {
-  "anthocyanidins_mg": 0.08,
-  "flavones_mg": 0.41,
-  "flavonols_mg": 0.22,
-  "source": "USDA Flavonoid R3.3 NDB 11313 (Peas, green, frozen, cooked, boiled, drained, without salt)"
- },
  "170026": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
@@ -914,22 +747,6 @@
   "flavonols_mg": 0.65,
   "source": "USDA Flavonoid R3.3 NDB 11355 (Potatoes, red, flesh and skin, raw)"
  },
- "170030": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0.73,
-  "source": "USDA Flavonoid R3.3 NDB 11356 (Potatoes, Russet, flesh and skin, baked)"
- },
- "170050": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0.01,
-  "flavonols_mg": 0.72,
-  "source": "USDA Flavonoid R3.3 NDB 11530 (Tomatoes, red, ripe, cooked)"
- },
  "170051": {
   "flavones_mg": 0.03,
   "flavonols_mg": 0.54,
@@ -945,10 +762,6 @@
   "flavones_mg": 0.03,
   "flavonols_mg": 53.22,
   "source": "USDA Flavonoid R3.3 NDB 11591 (Watercress, raw)"
- },
- "170072": {
-  "flavonols_mg": 0.25,
-  "source": "USDA Flavonoid R3.3 NDB 11602 (Yam, cooked, boiled, drained, or baked, without salt)"
  },
  "170076": {
   "flavones_mg": 0,
@@ -973,14 +786,6 @@
  "170174": {
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 12119 (Nuts, coconut water (liquid from coconuts))"
- },
- "170178": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 12131 (Nuts, macadamia nuts, raw)"
  },
  "170182": {
   "anthocyanidins_mg": 18.02,
@@ -1010,19 +815,11 @@
   "flavan3ols_mg": 2.39,
   "source": "USDA Flavonoid R3.3 NDB 20004 (Barley, hulled)"
  },
- "170286": {
-  "flavonols_mg": 15.38,
-  "source": "USDA Flavonoid R3.3 NDB 20008 (Buckwheat)"
- },
  "170377": {
   "flavan3ols_mg": 62.87,
   "flavones_mg": 0,
   "flavonols_mg": 4.6,
   "source": "USDA Flavonoid R3.3 NDB 11088 (Broadbeans, immature seeds, raw)"
- },
- "170378": {
-  "flavan3ols_mg": 20.63,
-  "source": "USDA Flavonoid R3.3 NDB 11089 (Broadbeans, immature seeds, cooked, boiled, drained, without salt)"
  },
  "170379": {
   "anthocyanidins_mg": 0,
@@ -1040,14 +837,6 @@
   "flavonols_mg": 2.25,
   "source": "USDA Flavonoid R3.3 NDB 11096 (Broccoli raab, raw)"
  },
- "170382": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 1.05,
-  "source": "USDA Flavonoid R3.3 NDB 11097 (Broccoli raab, cooked)"
- },
  "170383": {
   "flavan3ols_mg": 0,
   "flavanones_mg": 3.29,
@@ -1060,51 +849,21 @@
   "flavonols_mg": 1.23,
   "source": "USDA Flavonoid R3.3 NDB 11114 (Cabbage, savoy, raw)"
  },
- "170389": {
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 11115 (Cabbage, savoy, cooked, boiled, drained, without salt)"
- },
- "170390": {
-  "flavan3ols_mg": 0,
-  "flavones_mg": 0.33,
-  "flavonols_mg": 6.42,
-  "source": "USDA Flavonoid R3.3 NDB 11116 (Cabbage, chinese (pak-choi), raw)"
- },
- "170391": {
-  "anthocyanidins_mg": 0.06,
-  "flavones_mg": 0.03,
-  "flavonols_mg": 1.88,
-  "source": "USDA Flavonoid R3.3 NDB 11117 (Cabbage, chinese (pak-choi), cooked, boiled, drained, without salt)"
- },
  "170393": {
   "flavan3ols_mg": 0,
   "flavones_mg": 0.11,
   "flavonols_mg": 0.49,
   "source": "USDA Flavonoid R3.3 NDB 11124 (Carrots, raw)"
  },
- "170394": {
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 11125 (Carrots, cooked, boiled, drained, without salt)"
- },
  "170396": {
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 11128 (Carrots, canned, regular pack, drained solids)"
  },
- "170397": {
-  "flavones_mg": 0.27,
-  "flavonols_mg": 0.87,
-  "source": "USDA Flavonoid R3.3 NDB 11136 (Cauliflower, cooked, boiled, drained, without salt)"
- },
  "170398": {
   "flavones_mg": 0.29,
   "flavonols_mg": 0.85,
   "source": "USDA Flavonoid R3.3 NDB 11137 (Cauliflower, frozen, unprepared)"
- },
- "170399": {
-  "flavones_mg": 0.24,
-  "flavonols_mg": 0.58,
-  "source": "USDA Flavonoid R3.3 NDB 11138 (Cauliflower, frozen, cooked, boiled, drained, without salt)"
  },
  "170400": {
   "flavones_mg": 2.41,
@@ -1122,11 +881,6 @@
   "flavonols_mg": 16.61,
   "source": "USDA Flavonoid R3.3 NDB 11297 (Parsley, fresh)"
  },
- "170417": {
-  "flavones_mg": 0,
-  "flavonols_mg": 0.99,
-  "source": "USDA Flavonoid R3.3 NDB 11298 (Parsnips, raw)"
- },
  "170419": {
   "flavan3ols_mg": 0.02,
   "flavones_mg": 0,
@@ -1139,22 +893,6 @@
   "flavones_mg": 4.71,
   "flavonols_mg": 2.27,
   "source": "USDA Flavonoid R3.3 NDB 11333 (Peppers, sweet, green, raw)"
- },
- "170434": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 1.19,
-  "source": "USDA Flavonoid R3.3 NDB 11357 (Potatoes, white, flesh and skin, baked)"
- },
- "170435": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 1.43,
-  "source": "USDA Flavonoid R3.3 NDB 11358 (Potatoes, red, flesh and skin, baked)"
  },
  "170457": {
   "anthocyanidins_mg": 0,
@@ -1211,7 +949,7 @@
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 12086 (Nuts, cashew nuts, oil roasted, without salt added)"
  },
- "170575": {
+ "170576": {
   "flavan3ols_mg": 0.02,
   "source": "USDA Flavonoid R3.3 NDB 12098 (Nuts, chestnuts, european, raw, peeled)"
  },
@@ -1231,11 +969,6 @@
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 12149 (Nuts, pine nuts, pinyon, dried)"
  },
- "170645": {
-  "flavan3ols_mg": 0.59,
-  "flavonols_mg": 0.37,
-  "source": "USDA Flavonoid R3.3 NDB 19719 (Jams and preserves, apricot)"
- },
  "170685": {
   "flavones_mg": 0.28,
   "flavonols_mg": 7.09,
@@ -1247,15 +980,6 @@
   "source": "USDA Flavonoid R3.3 NDB 20011 (Buckwheat flour, whole-groat)"
  },
  "170845": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
- "170846": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
   "flavanones_mg": 0,
@@ -1300,6 +1024,15 @@
   "tyrosols_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
+ "170894": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
  "170920": {
   "flavones_mg": 841.05,
   "source": "USDA Flavonoid R3.3 NDB 02007 (Spices, celery seed)"
@@ -1319,14 +1052,9 @@
   "flavonols_mg": 205.48,
   "source": "USDA Flavonoid R3.3 NDB 02037 (Spices, saffron)"
  },
- "171241": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ "171192": {
+  "flavonols_mg": 0.92,
+  "source": "USDA Flavonoid R3.3 NDB 06931 (Sauce, pasta, spaghetti/marinara, ready-to-serve)"
  },
  "171244": {
   "anthocyanidins_mg": 0,
@@ -1337,25 +1065,7 @@
   "tyrosols_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
- "171249": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
  "171257": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
- "171284": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
   "flavanones_mg": 0,
@@ -1400,14 +1110,6 @@
   "flavonols_mg": 4.15,
   "source": "USDA Flavonoid R3.3 NDB 09003 (Apples, raw, with skin)"
  },
- "171689": {
-  "anthocyanidins_mg": 2.19,
-  "flavan3ols_mg": 7.65,
-  "flavanones_mg": 0,
-  "flavones_mg": 0.01,
-  "flavonols_mg": 1.07,
-  "source": "USDA Flavonoid R3.3 NDB 09004 (Apples, raw, without skin)"
- },
  "171695": {
   "flavan3ols_mg": 6.1,
   "flavones_mg": 0,
@@ -1419,6 +1121,11 @@
   "flavones_mg": 0,
   "flavonols_mg": 2.26,
   "source": "USDA Flavonoid R3.3 NDB 09021 (Apricots, raw)"
+ },
+ "171698": {
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 09023 (Apricots, canned, water pack, without skin, solids and liquids)"
  },
  "171705": {
   "anthocyanidins_mg": 0.33,
@@ -1505,34 +1212,16 @@
   "tyrosols_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
- "172175": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
- "172177": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
- "172178": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
  "172184": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "172202": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
   "flavanones_mg": 0,
@@ -1557,15 +1246,6 @@
   "flavonols_mg": 303.89,
   "source": "USDA Flavonoid R3.3 NDB 02054 (Capers, canned)"
  },
- "172240": {
-  "anthocyanidins_mg": 0.66,
-  "flavan3ols_mg": 2.2,
-  "source": "USDA Flavonoid R3.3 NDB 99109 (Vinegar, wine, red; reviewed: red wine vinegar)"
- },
- "172336": {
-  "tyrosols_mg": 0,
-  "source": "Phenol-Explorer tyrosols (Rape seed, oil)"
- },
  "172420": {
   "flavan3ols_mg": 0.49,
   "source": "USDA Flavonoid R3.3 NDB 16069 (Lentils, raw)"
@@ -1583,14 +1263,6 @@
  "172688": {
   "flavan3ols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 18075 (Bread, whole-wheat, commercially prepared)"
- },
- "173021": {
-  "anthocyanidins_mg": 0.51,
-  "flavan3ols_mg": 2.09,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 5.47,
-  "source": "USDA Flavonoid R3.3 NDB 09089 (Figs, raw)"
  },
  "173030": {
   "anthocyanidins_mg": 9.51,
@@ -1659,33 +1331,6 @@
   "tyrosols_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
- "173419": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
- "173420": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
- "173430": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
  "173431": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
@@ -1694,24 +1339,6 @@
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
- "173435": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
- "173468": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: mineral — no plant matter, so no polyphenols"
  },
  "173470": {
   "flavanones_mg": 0,
@@ -1783,11 +1410,6 @@
   "flavones_mg": 0,
   "flavonols_mg": 0.59,
   "source": "USDA Flavonoid R3.3 NDB 09016 (Juice, apple, canned or bottled, unsweetened, without added ascorbic acid)"
- },
- "173936": {
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 09023 (Apricots, canned, water pack, without skin, solids and liquids)"
  },
  "173944": {
   "anthocyanidins_mg": 0,
@@ -1917,12 +1539,6 @@
   "source": "USDA Flavonoid R3.3 NDB 14106 (Alcoholic beverage, wine, table, white); Phenol-Explorer tyrosols (Wine [White])",
   "tyrosols_mg": 0.42
  },
- "174871": {
-  "flavan3ols_mg": 52.68,
-  "flavones_mg": 0,
-  "flavonols_mg": 4.51,
-  "source": "USDA Flavonoid R3.3 NDB 14352 (Tea, black, brewed, prepared with tap water, decaffeinated)"
- },
  "175103": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
@@ -1931,15 +1547,6 @@
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
   "source": "Rule: mineral — no plant matter, so no polyphenols"
- },
- "175141": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "175142": {
   "anthocyanidins_mg": 0,
@@ -1994,10 +1601,6 @@
   "anthocyanidins_mg": 6.68,
   "source": "USDA Flavonoid R3.3 NDB 16032 (Beans, kidney, red, mature seeds, raw; reviewed: kidney beans, mature seeds, raw → red kidney beans, mature seeds, raw)"
  },
- "175194": {
-  "flavonols_mg": 7.26,
-  "source": "USDA Flavonoid R3.3 NDB 16033 (Beans, kidney, red, mature seeds, cooked, boiled, without salt)"
- },
  "175199": {
   "flavan3ols_mg": 5.26,
   "flavonols_mg": 2.58,
@@ -2014,24 +1617,6 @@
   "flavonols_mg": 2.86,
   "source": "USDA Flavonoid R3.3 NDB 99011 (Tomatoes, cherry, raw; reviewed: grape tomatoes → cherry tomatoes, raw (small-fruited cultivars))"
  },
- "323604": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
- "330137": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
  "332791": {
   "flavan3ols_mg": 0,
   "flavones_mg": 0.56,
@@ -2045,14 +1630,6 @@
   "flavonols_mg": 0,
   "tyrosols_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
- },
- "746771": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 28.97,
-  "flavones_mg": 0.7,
-  "flavonols_mg": 0.22,
-  "source": "USDA Flavonoid R3.3 NDB 09202 (Oranges, raw, navels)"
  },
  "748236": {
   "anthocyanidins_mg": 0,
@@ -2072,12 +1649,6 @@
   "tyrosols_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
- "790577": {
-  "anthocyanidins_mg": 9.56,
-  "flavones_mg": 0.45,
-  "flavonols_mg": 47.19,
-  "source": "USDA Flavonoid R3.3 NDB 99055 (identical description)"
- },
  "1104962": {
   "anthocyanidins_mg": 0,
   "flavones_mg": 0,
@@ -2092,29 +1663,13 @@
   "flavonols_mg": 0.18,
   "source": "USDA Flavonoid R3.3 NDB 09040 (Bananas, raw)"
  },
- "1750343": {
+ "1105547": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 6.64,
   "flavanones_mg": 0,
   "flavones_mg": 0,
   "flavonols_mg": 3.69,
   "source": "USDA Flavonoid R3.3 NDB 09501 (Apples, Golden Delicious, raw, with skin)"
- },
- "1999629": {
-  "flavan3ols_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 11260 (Mushrooms, white, raw)"
- },
- "1999632": {
-  "flavones_mg": 0.74,
-  "flavonols_mg": 10.7,
-  "source": "USDA Flavonoid R3.3 NDB 11457 (Spinach, raw; reviewed: baby spinach → spinach, raw)"
- },
- "1999633": {
-  "flavones_mg": 0.74,
-  "flavonols_mg": 10.7,
-  "source": "USDA Flavonoid R3.3 NDB 11457 (Spinach, raw)"
  },
  "2003591": {
   "anthocyanidins_mg": 0,
@@ -2128,12 +1683,6 @@
   "flavones_mg": 0,
   "flavonols_mg": 0.3,
   "source": "USDA Flavonoid R3.3 NDB 09206 (Juice, orange, raw)"
- },
- "2258586": {
-  "flavan3ols_mg": 0,
-  "flavones_mg": 0.11,
-  "flavonols_mg": 0.49,
-  "source": "USDA Flavonoid R3.3 NDB 11124 (Carrots, raw)"
  },
  "2258588": {
   "anthocyanidins_mg": 0,
@@ -2164,14 +1713,6 @@
   "tyrosols_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
- "2346393": {
-  "anthocyanidins_mg": 2.46,
-  "flavan3ols_mg": 4.47,
-  "flavanones_mg": 0.68,
-  "flavones_mg": 0,
-  "flavonols_mg": 3.39,
-  "source": "USDA Flavonoid R3.3 NDB 12061 (Nuts, almonds)"
- },
  "2346394": {
   "anthocyanidins_mg": 2.71,
   "flavan3ols_mg": 0,
@@ -2188,14 +1729,6 @@
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 12142 (Nuts, pecans)"
  },
- "2346398": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0.01,
-  "flavonols_mg": 0.15,
-  "source": "USDA Flavonoid R3.3 NDB 09266 (Pineapple, raw, all varieties)"
- },
  "2346399": {
   "anthocyanidins_mg": 31.98,
   "flavan3ols_mg": 9.75,
@@ -2203,47 +1736,6 @@
   "flavones_mg": 0,
   "flavonols_mg": 2.63,
   "source": "USDA Flavonoid R3.3 NDB 09070 (Cherries, sweet, raw)"
- },
- "2346407": {
-  "flavones_mg": 0.18,
-  "flavonols_mg": 0.46,
-  "source": "USDA Flavonoid R3.3 NDB 11109 (Cabbage, raw)"
- },
- "2346414": {
-  "flavan3ols_mg": 6.1,
-  "flavones_mg": 0,
-  "flavonols_mg": 2,
-  "source": "USDA Flavonoid R3.3 NDB 09019 (Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity); reviewed: unsweetened applesauce)"
- },
- "2512374": {
-  "flavan3ols_mg": 3.8,
-  "flavonols_mg": 3.47,
-  "source": "USDA Flavonoid R3.3 NDB 20011 (Buckwheat flour, whole-groat)"
- },
- "2512378": {
-  "flavonols_mg": 15.38,
-  "source": "USDA Flavonoid R3.3 NDB 20008 (Buckwheat)"
- },
- "2515375": {
-  "anthocyanidins_mg": 6.71,
-  "flavan3ols_mg": 5.25,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 12120 (Nuts, hazelnuts or filberts)"
- },
- "2644283": {
-  "flavan3ols_mg": 0.49,
-  "source": "USDA Flavonoid R3.3 NDB 16069 (Lentils, raw; reviewed: lentils, dry → lentils, raw)"
- },
- "2647437": {
-  "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0,
-  "flavanones_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "tyrosols_mg": 0,
-  "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
  "2685568": {
   "flavan3ols_mg": 0,
@@ -2261,27 +1753,323 @@
   "flavonols_mg": 0.54,
   "source": "USDA Flavonoid R3.3 NDB 11531 (Tomatoes, red, ripe, canned, packed in tomato juice; reviewed: whole canned tomatoes → canned tomatoes packed in tomato juice)"
  },
- "2685582": {
+ "9000119": {
+  "flavanones_mg": 0,
+  "flavones_mg": 3.57,
+  "flavonols_mg": 9.4,
+  "source": "USDA Flavonoid R3.3 NDB 99115 (identical description)"
+ },
+ "81006249": {
+  "anthocyanidins_mg": 0,
+  "flavones_mg": 1.02,
+  "flavonols_mg": 1.27,
+  "source": "USDA Flavonoid R3.3 NDB 11951 (Peppers, sweet, yellow, raw)"
+ },
+ "81007015": {
+  "anthocyanidins_mg": 0.51,
+  "flavan3ols_mg": 2.09,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 5.47,
+  "source": "USDA Flavonoid R3.3 NDB 09089 (Figs, raw)"
+ },
+ "81007131": {
+  "flavan3ols_mg": 1.42,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 09296 (Quinces, raw)"
+ },
+ "81007168": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0.64,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 09445 (identical description)"
+ },
+ "81008031": {
+  "flavan3ols_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 11260 (Mushrooms, white, raw)"
+ },
+ "81013025": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "81013054": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "82011069": {
+  "flavanones_mg": 0,
+  "flavones_mg": 17.9,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 99116 (identical description)"
+ },
+ "82020170": {
   "flavonols_mg": 4.2,
   "source": "USDA Flavonoid R3.3 NDB 11547 (Tomato products, canned, puree, without salt added; reviewed: tomato purée, canned)"
  },
- "2710815": {
-  "flavan3ols_mg": 8.41,
+ "83120354": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
   "flavones_mg": 0,
-  "flavonols_mg": 2.26,
-  "source": "USDA Flavonoid R3.3 NDB 09021 (Apricots, raw)"
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
- "2710823": {
+ "83130332": {
+  "flavonols_mg": 78.09,
+  "source": "USDA Flavonoid R3.3 NDB 99386 (identical description)"
+ },
+ "83130510": {
+  "flavones_mg": 0.18,
+  "flavonols_mg": 0.46,
+  "source": "USDA Flavonoid R3.3 NDB 11109 (Cabbage, raw)"
+ },
+ "83130853": {
+  "flavanones_mg": 0,
+  "flavones_mg": 17.9,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 99116 (identical description)"
+ },
+ "83130857": {
+  "flavanones_mg": 0,
+  "flavones_mg": 1,
+  "flavonols_mg": 26,
+  "source": "USDA Flavonoid R3.3 NDB 99117 (identical description)"
+ },
+ "83140122": {
+  "flavan3ols_mg": 3.52,
+  "flavonols_mg": 1.26,
+  "source": "USDA Flavonoid R3.3 NDB 09146 (Jujube, raw)"
+ },
+ "84000091": {
+  "anthocyanidins_mg": 0.81,
+  "flavan3ols_mg": 9.37,
+  "flavanones_mg": 0,
+  "flavones_mg": 0.01,
+  "flavonols_mg": 2.36,
+  "source": "USDA Flavonoid R3.3 NDB 09504 (Apples, Fuji, raw, with skin)"
+ },
+ "84000092": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 6.64,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 3.69,
+  "source": "USDA Flavonoid R3.3 NDB 09501 (Apples, Golden Delicious, raw, with skin)"
+ },
+ "84000095": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 9.94,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 2.54,
+  "source": "USDA Flavonoid R3.3 NDB 09502 (Apples, Granny Smith, raw, with skin)"
+ },
+ "84000107": {
+  "anthocyanidins_mg": 5,
+  "flavan3ols_mg": 12.33,
+  "flavanones_mg": 0,
+  "flavones_mg": 0.01,
+  "flavonols_mg": 3.87,
+  "source": "USDA Flavonoid R3.3 NDB 09500 (Apples, Red Delicious, raw. with skin)"
+ },
+ "84000155": {
   "flavonols_mg": 21.07,
   "source": "USDA Flavonoid R3.3 NDB 11011 (Asparagus, raw; reviewed: green asparagus, raw → asparagus, raw)"
  },
- "2710831": {
+ "84001971": {
   "anthocyanidins_mg": 0,
-  "flavan3ols_mg": 0.37,
+  "flavan3ols_mg": 0,
   "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "84002408": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "84002448": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "84004739": {
+  "anthocyanidins_mg": 0,
+  "flavanones_mg": 14.26,
+  "flavones_mg": 0,
+  "flavonols_mg": 0.3,
+  "source": "USDA Flavonoid R3.3 NDB 09206 (Juice, orange, raw)"
+ },
+ "84006099": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 12131 (Nuts, macadamia nuts, raw)"
+ },
+ "84006159": {
+  "tyrosols_mg": 0,
+  "source": "Phenol-Explorer tyrosols (Rape seed, oil)"
+ },
+ "84006328": {
+  "flavones_mg": 0,
+  "flavonols_mg": 0.99,
+  "source": "USDA Flavonoid R3.3 NDB 11298 (Parsnips, raw)"
+ },
+ "84008749": {
   "flavones_mg": 0.74,
-  "flavonols_mg": 1.07,
-  "source": "USDA Flavonoid R3.3 NDB 09148 (Kiwifruit, green, raw; reviewed: green kiwifruit, peeled, raw → kiwifruit, green, raw (SR flesh))"
+  "flavonols_mg": 10.7,
+  "source": "USDA Flavonoid R3.3 NDB 11457 (Spinach, raw; reviewed: baby spinach → spinach, raw)"
+ },
+ "86000040": {
+  "anthocyanidins_mg": 75.02,
+  "flavan3ols_mg": 2.78,
+  "flavones_mg": 0,
+  "flavonols_mg": 1.69,
+  "source": "USDA Flavonoid R3.3 NDB 99044 (identical description)"
+ },
+ "86000067": {
+  "flavonols_mg": 15.38,
+  "source": "USDA Flavonoid R3.3 NDB 20008 (Buckwheat)"
+ },
+ "86000880": {
+  "anthocyanidins_mg": 0.05,
+  "flavan3ols_mg": 0.52,
+  "flavanones_mg": 0,
+  "flavones_mg": 0.01,
+  "flavonols_mg": 0.27,
+  "source": "USDA Flavonoid R3.3 NDB 09298 (identical description)"
+ },
+ "86000957": {
+  "flavones_mg": 0,
+  "flavonols_mg": 22.9,
+  "source": "USDA Flavonoid R3.3 NDB 99054 (identical description)"
+ },
+ "86001198": {
+  "flavan3ols_mg": 3.8,
+  "flavonols_mg": 3.47,
+  "source": "USDA Flavonoid R3.3 NDB 20011 (Buckwheat flour, whole-groat)"
+ },
+ "87000020": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "87000098": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "87000108": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "87000109": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: animal-product — no plant matter, so no polyphenols"
+ },
+ "88589646": {
+  "flavones_mg": 0.36,
+  "flavonols_mg": 1.79,
+  "source": "USDA Flavonoid R3.3 NDB 11254 (Lotus root, raw)"
+ },
+ "88612640": {
+  "flavonols_mg": 78.09,
+  "source": "USDA Flavonoid R3.3 NDB 99386 (identical description)"
+ },
+ "89034234": {
+  "anthocyanidins_mg": 9.56,
+  "flavones_mg": 0.45,
+  "flavonols_mg": 47.19,
+  "source": "USDA Flavonoid R3.3 NDB 99055 (identical description)"
+ },
+ "91001963": {
+  "flavan3ols_mg": 52.68,
+  "flavones_mg": 0,
+  "flavonols_mg": 4.51,
+  "source": "USDA Flavonoid R3.3 NDB 14352 (Tea, black, brewed, prepared with tap water, decaffeinated)"
+ },
+ "92012119": {
+  "anthocyanidins_mg": 0.66,
+  "flavan3ols_mg": 2.2,
+  "source": "USDA Flavonoid R3.3 NDB 99109 (Vinegar, wine, red; reviewed: red wine vinegar)"
+ },
+ "94402918": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "tyrosols_mg": 0,
+  "source": "Rule: mineral — no plant matter, so no polyphenols"
+ },
+ "95009709": {
+  "flavanones_mg": 0,
+  "flavones_mg": 47.75,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 02049 (identical description)"
+ },
+ "95243015": {
+  "flavonols_mg": 3.61,
+  "source": "USDA Flavonoid R3.3 NDB 11215 (identical description)"
+ },
+ "95295322": {
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 99395 (identical description)"
+ },
+ "96005680": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 3.9,
+  "flavonols_mg": 0.61,
+  "source": "USDA Flavonoid R3.3 NDB 11143 (identical description)"
  },
  "_doc": "GENERATED by scripts/build-polyphenols.mjs — do not hand-edit. Polyphenol subclass contents (mg aglycone per 100 g) per USDA fdcId, merged into the nutrient vector and read by the inflammation score (src/core/fii.ts): anthocyanidins, flavan-3-ols, flavanones, flavones and flavonols from the USDA Flavonoid Database R3.3, tyrosols (olive phenolics) from Phenol-Explorer, and rule-based zeros for foods with no plant matter."
 }

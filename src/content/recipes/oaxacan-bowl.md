@@ -42,7 +42,7 @@ ingredients:
     item: kosher salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: ½ red onion, cut into 1 cm wedges
@@ -51,7 +51,7 @@ ingredients:
     item: red onion
     note: cut into 1 cm wedges
     grams: 75
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: baked
   - raw: 1 medium sweet potato, skin on, cut into 2 cm cubes
@@ -139,7 +139,7 @@ ingredients:
     item: ground coriander
     grams: 1.7
     milliliters: 4.92892
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: raw
   - raw: ⅛ tsp kosher salt
@@ -149,7 +149,7 @@ ingredients:
     item: kosher salt
     grams: 0.8
     milliliters: 0.616115
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: 15 ml lime juice
@@ -164,24 +164,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2709
+    energyKcal: 665
+    energyKj: 2781
     protein_g: 19.9
-    fat_g: 28.2
-    satFat_g: 2.9
-    carbs_g: 87.6
-    fiber_g: 19.7
-    sugar_g: 23.4
-    sodium_mg: 831
-    availableCarb_g: 67.9
+    fat_g: 28.3
+    satFat_g: 3
+    carbs_g: 92.4
+    fiber_g: 18.9
+    sugar_g: 23.5
+    sodium_mg: 812
+    availableCarb_g: 73.5
   glycemic:
-    gi: 38
-    gl: 26
+    gi: 39
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 40
   nutriScore:
     grade: A
     points: -1
@@ -196,41 +196,41 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.2
-    nr: 90.8
-    lim: 9.7
+    nrf: 74.4
+    nr: 83.7
+    lim: 9.3
     penalties:
-      satFat: 2.3
+      satFat: 2.2
       freeSugar: 1.8
-      sodium: 5.6
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 31
+        pct: 30
       - name: "pecans"
         pct: 29
       - name: "sweet potato"
-        pct: 13
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 222
+    vitC: 237
     manganese: 114
     copper: 109
-    vitA: 97
     thiamin: 57
+    vitA: 55
     vitB6: 55
     vitK: 46
     iron: 46
-    magnesium: 41
+    magnesium: 40
     folate: 39
-    potassium: 36
+    potassium: 35
     phosphorus: 33
     pantothenicAcid: 30
     zinc: 30
     riboflavin: 28
     niacin: 21
-    vitE: 20
+    vitE: 19
     calcium: 17
   processing:
     minimallyProcessedPct: 100
@@ -241,23 +241,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.079
+    load: 15.141
     ratios:
-      oligos: 13.596
-      fructose: 2.444
-      polyols: 0.52
+      oligos: 13.628
+      fructose: 2.51
+      polyols: 0.517
       lactose: 0
     perServing:
-      fructan_g: 2.439
-      gos_g: 0.803
-      excessFructose_g: 0.367
+      fructan_g: 2.451
+      gos_g: 0.796
+      excessFructose_g: 0.376
       lactose_g: 0
-      sorbitol_g: 0.104
+      sorbitol_g: 0.103
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

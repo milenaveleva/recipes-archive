@@ -70,7 +70,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -104,49 +104,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1982
-    protein_g: 17.9
+    energyKcal: 468
+    energyKj: 1957
+    protein_g: 17.7
     fat_g: 15.6
     satFat_g: 3.3
-    carbs_g: 73.1
-    fiber_g: 11.3
-    sugar_g: 10.4
-    sodium_mg: 763
-    availableCarb_g: 61.8
+    carbs_g: 71.7
+    fiber_g: 10.9
+    sugar_g: 9.3
+    sodium_mg: 736
+    availableCarb_g: 60.8
   glycemic:
-    gi: 50
+    gi: 51
     gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 85
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.8
-    nr: 43.4
-    lim: 10.5
+    score: 4
+    band: low
+    nrf: 31.1
+    nr: 41.5
+    lim: 10.4
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0
-      sodium: 7
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 59
+        pct: 60
       - name: "extra virgin olive oil"
         pct: 19
       - name: "sun-dried tomatoes"
@@ -159,21 +159,21 @@ nutrition:
     vitK: 78
     copper: 70
     niacin: 39
-    magnesium: 32
+    magnesium: 31
     phosphorus: 31
     zinc: 29
     thiamin: 25
-    iron: 24
     pantothenicAcid: 22
+    iron: 22
     riboflavin: 20
-    potassium: 19
     vitB6: 18
-    vitC: 17
+    potassium: 18
     folate: 16
-    vitE: 15
-    calcium: 15
+    vitC: 15
+    vitE: 14
+    calcium: 14
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 91.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,23 +181,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.136
+    load: 9.888
     ratios:
-      oligos: 3.918
-      fructose: 7.86
-      polyols: 0.312
+      oligos: 3.505
+      fructose: 7.869
+      polyols: 0.261
       lactose: 0.011
     perServing:
-      fructan_g: 0.769
-      gos_g: 0.071
-      excessFructose_g: 1.179
+      fructan_g: 0.688
+      gos_g: 0.069
+      excessFructose_g: 1.18
       lactose_g: 0.011
       sorbitol_g: 0
-      mannitol_g: 0.062
+      mannitol_g: 0.052
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -73,21 +73,21 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1376
-    protein_g: 18.7
+    energyKcal: 310
+    energyKj: 1296
+    protein_g: 17.4
     fat_g: 1
     satFat_g: 0.3
     carbs_g: 64.1
     fiber_g: 13.9
-    sugar_g: 5.1
-    sodium_mg: 988
-    availableCarb_g: 50.3
+    sugar_g: 5.7
+    sodium_mg: 974
+    availableCarb_g: 50.2
   glycemic:
     gi: 45
     gl: 22
@@ -107,21 +107,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 70.5
-    nr: 84.1
-    lim: 13.6
+    nrf: 66.4
+    nr: 80.8
+    lim: 14.4
     penalties:
       satFat: 0.4
-      freeSugar: 0.1
-      sodium: 13.1
+      freeSugar: 0.3
+      sodium: 13.7
     coverage: 1
     energySources:
       - name: "white beans (cannellini)"
-        pct: 67
+        pct: 65
       - name: "potatoes"
-        pct: 23
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -130,22 +130,22 @@ nutrition:
     vitK: 51
     vitA: 42
     folate: 39
-    iron: 38
     vitB6: 32
-    magnesium: 31
-    potassium: 30
     vitC: 27
+    magnesium: 27
+    potassium: 27
     thiamin: 26
+    iron: 24
     zinc: 23
     phosphorus: 20
     selenium: 17
-    calcium: 15
     riboflavin: 14
     pantothenicAcid: 14
     niacin: 12
+    calcium: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -153,16 +153,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.78
+    load: 5.746
     ratios:
-      oligos: 5.666
-      fructose: 0
+      oligos: 5.631
+      fructose: 0.004
       polyols: 0.227
       lactose: 0
     perServing:
-      fructan_g: 0.909
-      gos_g: 0.738
-      excessFructose_g: 0
+      fructan_g: 0.902
+      gos_g: 0.734
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0.031
       mannitol_g: 0.06
@@ -170,6 +170,14 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

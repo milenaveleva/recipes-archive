@@ -59,7 +59,7 @@ ingredients:
     item: applesauce
     note: unsweetened
     grams: 125
-    fdcId: 2346414
+    fdcId: 171695
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -96,64 +96,64 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1724
-    protein_g: 5.1
-    fat_g: 26.6
-    satFat_g: 8.8
-    carbs_g: 43.5
-    fiber_g: 10.4
-    sugar_g: 27.1
-    sodium_mg: 31
-    availableCarb_g: 33.1
+    energyKcal: 397
+    energyKj: 1660
+    protein_g: 4.9
+    fat_g: 24.8
+    satFat_g: 9.2
+    carbs_g: 42.9
+    fiber_g: 8.7
+    sugar_g: 27.2
+    sodium_mg: 25
+    availableCarb_g: 34.2
   glycemic:
     gi: 52
-    gl: 17
+    gl: 18
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 23.3
-    nr: 42.1
-    lim: 18.8
+    score: 2
+    band: poor
+    nrf: 17.1
+    nr: 37
+    lim: 20
     penalties:
-      satFat: 10.6
-      freeSugar: 7.8
+      satFat: 11.6
+      freeSugar: 8.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 36
+        pct: 38
       - name: "ripe medium avocados"
-        pct: 29
+        pct: 27
       - name: "pitted dates"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 88
+    copper: 87
     manganese: 46
-    vitC: 38
     pantothenicAcid: 27
-    magnesium: 25
     iron: 24
-    vitE: 18
+    magnesium: 24
+    vitC: 21
     folate: 18
     vitB6: 17
+    vitE: 16
     vitK: 16
     potassium: 16
     zinc: 15
@@ -162,32 +162,42 @@ nutrition:
     niacin: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 54.1
-    ultraProcessedPct: 45.9
+    minimallyProcessedPct: 49.5
+    ultraProcessedPct: 47.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.183
+    load: 11.017
     ratios:
-      oligos: 0.934
+      oligos: 0.346
       fructose: 10.619
-      polyols: 0.098
+      polyols: 0.225
       lactose: 0
     perServing:
-      fructan_g: 0.142
-      gos_g: 0.065
+      fructan_g: 0.065
+      gos_g: 0.026
       excessFructose_g: 1.593
       lactose_g: 0
-      sorbitol_g: 0.02
+      sorbitol_g: 0.045
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

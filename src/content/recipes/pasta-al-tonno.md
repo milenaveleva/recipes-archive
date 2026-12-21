@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: fried
   - raw: 240 g whole-wheat pasta, dry
@@ -49,7 +49,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 6 anchovy fillets
@@ -113,29 +113,29 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1908
-    protein_g: 24.3
-    fat_g: 13.1
-    satFat_g: 1.6
-    carbs_g: 66.4
-    fiber_g: 9
-    sugar_g: 5.6
-    sodium_mg: 481
-    availableCarb_g: 57.5
+    energyKcal: 452
+    energyKj: 1890
+    protein_g: 24.2
+    fat_g: 12.7
+    satFat_g: 1.5
+    carbs_g: 66.2
+    fiber_g: 9.5
+    sugar_g: 5.5
+    sodium_mg: 479
+    availableCarb_g: 56.8
   glycemic:
-    gi: 49
-    gl: 28
+    gi: 48
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: 0
@@ -143,18 +143,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 47.7
-    lim: 6.5
+    nrf: 42.9
+    nr: 49.4
+    lim: 6.4
     penalties:
-      satFat: 1.8
+      satFat: 1.7
       freeSugar: 0.1
       sodium: 4.6
     coverage: 1
@@ -164,7 +164,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 18
       - name: "canned tuna in its own juice"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -173,21 +173,21 @@ nutrition:
     niacin: 71
     copper: 57
     vitB12: 55
-    vitK: 39
-    vitE: 36
+    vitK: 37
+    vitE: 33
+    vitC: 30
     vitB6: 30
-    magnesium: 29
+    magnesium: 30
     phosphorus: 29
     zinc: 29
     thiamin: 24
-    iron: 23
-    vitC: 22
+    iron: 24
     pantothenicAcid: 19
     riboflavin: 18
     folate: 16
     potassium: 11
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -195,16 +195,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.667
+    load: 7.761
     ratios:
-      oligos: 7.586
-      fructose: 2.149
-      polyols: 0.015
+      oligos: 6.667
+      fructose: 2.174
+      polyols: 0.014
       lactose: 0
     perServing:
-      fructan_g: 1.518
-      gos_g: 0.055
-      excessFructose_g: 0.322
+      fructan_g: 1.339
+      gos_g: 0.05
+      excessFructose_g: 0.326
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
@@ -213,6 +213,16 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

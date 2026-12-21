@@ -107,32 +107,32 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 514
-    energyKj: 2149
-    protein_g: 22.8
-    fat_g: 17.4
-    satFat_g: 5.2
-    carbs_g: 73.6
-    fiber_g: 13.3
-    sugar_g: 6.5
-    sodium_mg: 444
-    availableCarb_g: 60.3
+    energyKcal: 503
+    energyKj: 2105
+    protein_g: 22.7
+    fat_g: 15.5
+    satFat_g: 5.4
+    carbs_g: 74.7
+    fiber_g: 12.3
+    sugar_g: 7
+    sodium_mg: 436
+    availableCarb_g: 62.4
   glycemic:
-    gi: 49
-    gl: 30
+    gi: 50
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 50.3
-    lim: 8.8
+    nrf: 40.7
+    nr: 49.9
+    lim: 9.2
     penalties:
-      satFat: 5
+      satFat: 5.3
       freeSugar: 0.1
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 55
-      - name: "ripe avocado"
-        pct: 16
+        pct: 56
       - name: "Parmesan cheese"
         pct: 16
+      - name: "ripe avocado"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,39 +167,39 @@ nutrition:
     copper: 64
     niacin: 40
     phosphorus: 38
-    vitC: 36
     folate: 36
     zinc: 36
+    vitC: 35
     magnesium: 34
     thiamin: 33
     pantothenicAcid: 31
     riboflavin: 28
     vitB6: 26
     calcium: 24
-    iron: 23
-    vitA: 20
-    vitE: 16
+    iron: 22
+    vitA: 19
+    vitE: 15
     potassium: 13
     vitB12: 12
   processing:
     minimallyProcessedPct: 77.4
-    ultraProcessedPct: 6.5
+    ultraProcessedPct: 6.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.672
+    load: 2.679
     ratios:
-      oligos: 2.048
-      fructose: 1.002
+      oligos: 2.052
+      fructose: 1.007
       polyols: 0.217
       lactose: 0.03
     perServing:
-      fructan_g: 0.413
-      gos_g: 0.068
-      excessFructose_g: 0.15
+      fructan_g: 0.414
+      gos_g: 0.069
+      excessFructose_g: 0.151
       lactose_g: 0.03
       sorbitol_g: 0.002
       mannitol_g: 0.041
@@ -207,6 +207,19 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

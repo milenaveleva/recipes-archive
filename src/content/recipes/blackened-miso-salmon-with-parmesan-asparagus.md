@@ -153,7 +153,7 @@ ingredients:
     item: sesame seeds
     grams: 9
     milliliters: 14.7868
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 30 g baby spinach
@@ -187,16 +187,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1507
-    energyKj: 6304
-    protein_g: 72.1
-    fat_g: 91.1
-    satFat_g: 17.7
-    carbs_g: 111.2
-    fiber_g: 20.1
-    sugar_g: 24.5
-    sodium_mg: 1562
-    availableCarb_g: 91.1
+    energyKcal: 1485
+    energyKj: 6215
+    protein_g: 72
+    fat_g: 89.6
+    satFat_g: 18.8
+    carbs_g: 107.8
+    fiber_g: 17
+    sugar_g: 24.3
+    sodium_mg: 1554
+    availableCarb_g: 90.6
   glycemic:
     gi: 45
     gl: 41
@@ -212,24 +212,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 4
     band: low
-    nrf: 28.9
-    nr: 41.6
-    lim: 12.8
+    nrf: 27.5
+    nr: 40.8
+    lim: 13.3
     penalties:
-      satFat: 5.9
+      satFat: 6.3
       freeSugar: 2.4
       sodium: 4.5
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 31
+        pct: 32
       - name: "black rice"
         pct: 19
       - name: "extra virgin olive oil"
@@ -238,29 +238,29 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 263
-    niacin: 199
-    manganese: 194
+    niacin: 200
+    manganese: 192
     vitK: 180
-    copper: 144
-    vitB6: 129
+    copper: 131
+    vitB6: 128
     selenium: 121
-    vitE: 114
     pantothenicAcid: 114
+    vitE: 112
     vitD: 99
     phosphorus: 99
     thiamin: 94
     folate: 82
-    riboflavin: 81
+    riboflavin: 80
     magnesium: 73
-    iron: 54
     potassium: 54
     zinc: 54
-    vitC: 51
+    iron: 51
+    vitC: 50
     choline: 46
     vitA: 34
-    calcium: 30
+    calcium: 27
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 93.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -268,15 +268,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.895
+    load: 30.386
     ratios:
-      oligos: 24.044
-      fructose: 12.671
+      oligos: 23.533
+      fructose: 12.675
       polyols: 1.013
       lactose: 0.019
     perServing:
-      fructan_g: 4.723
-      gos_g: 0.186
+      fructan_g: 4.642
+      gos_g: 0.165
       excessFructose_g: 1.901
       lactose_g: 0.019
       sorbitol_g: 0
@@ -285,7 +285,19 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

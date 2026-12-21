@@ -67,7 +67,7 @@ ingredients:
     quantity: 0.5
     item: red onion
     grams: 50
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 1 jalapeño pepper
@@ -92,23 +92,23 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1185
+    energyKcal: 269
+    energyKj: 1126
     protein_g: 25.7
-    fat_g: 12.3
-    satFat_g: 1.9
-    carbs_g: 22.2
-    fiber_g: 7.5
-    sugar_g: 7.1
-    sodium_mg: 161
-    availableCarb_g: 14.7
+    fat_g: 11.2
+    satFat_g: 2.4
+    carbs_g: 20.2
+    fiber_g: 5.9
+    sugar_g: 6.5
+    sodium_mg: 156
+    availableCarb_g: 14.2
   glycemic:
-    gi: 14
+    gi: 13
     gl: 2
     giBand: low
     glBand: low
@@ -129,26 +129,26 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.4
-    nr: 85.3
-    lim: 6.9
+    nrf: 78.6
+    nr: 86.7
+    lim: 8.1
     penalties:
-      satFat: 3.3
-      freeSugar: 1.1
+      satFat: 4.4
+      freeSugar: 1.2
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 42
+        pct: 40
       - name: "white sea fish fillet"
-        pct: 36
+        pct: 38
       - name: "limes"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 77
-    vitC: 66
+    vitC: 64
     vitK: 52
     vitB12: 47
     vitB6: 40
@@ -158,8 +158,8 @@ nutrition:
     phosphorus: 29
     potassium: 29
     folate: 26
-    vitE: 22
     magnesium: 22
+    vitE: 21
     thiamin: 20
     riboflavin: 20
     choline: 20
@@ -174,9 +174,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.474
+    load: 6.471
     ratios:
-      oligos: 5.221
+      oligos: 5.218
       fructose: 1.993
       polyols: 0.514
       lactose: 0
@@ -191,6 +191,15 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

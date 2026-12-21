@@ -22,7 +22,7 @@ ingredients:
     quantity: 6
     item: green asparagus spears
     grams: 120
-    fdcId: 2710823
+    fdcId: 84000155
     matchConfidence: medium
     cooking: boiled
   - raw: 320 g brown arborio rice, dry
@@ -87,29 +87,29 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 791
-    energyKj: 3308
-    protein_g: 14.3
+    energyKcal: 790
+    energyKj: 3306
+    protein_g: 14.6
     fat_g: 53.4
     satFat_g: 10.2
-    carbs_g: 64.7
-    fiber_g: 3.6
+    carbs_g: 64.2
+    fiber_g: 3.7
     sugar_g: 2
-    sodium_mg: 692
-    availableCarb_g: 61.1
+    sodium_mg: 686
+    availableCarb_g: 60.6
   glycemic:
-    gi: 68
+    gi: 69
     gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 6
@@ -117,15 +117,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: 0
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 2
     band: poor
-    nrf: 11.2
-    nr: 21.5
+    nrf: 12
+    nr: 22.3
     lim: 10.3
     penalties:
       satFat: 6.5
@@ -143,20 +143,19 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 134
-    vitE: 48
+    vitE: 51
     vitK: 34
     magnesium: 31
-    copper: 30
     phosphorus: 29
+    copper: 28
     vitB6: 27
-    thiamin: 24
+    thiamin: 26
     niacin: 24
     calcium: 22
-    zinc: 22
     pantothenicAcid: 21
+    zinc: 21
+    iron: 12
     riboflavin: 11
-    iron: 11
-    selenium: 10
   processing:
     minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
@@ -183,6 +182,10 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

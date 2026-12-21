@@ -30,7 +30,7 @@ ingredients:
     item: orange juice
     grams: 125.8
     milliliters: 120
-    fdcId: 169098
+    fdcId: 84004739
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: frozen mixed berries and mango
     grams: 280
-    fdcId: 86001831
+    fdcId: 9000167
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -58,24 +58,24 @@ ingredients:
     item: chia seeds
     grams: 4
     milliliters: 4.92892
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2019
-    protein_g: 8.5
-    fat_g: 4.2
-    satFat_g: 0.5
-    carbs_g: 113
-    fiber_g: 17.1
-    sugar_g: 72.1
-    sodium_mg: 35
-    availableCarb_g: 95.8
+    energyKcal: 460
+    energyKj: 1924
+    protein_g: 8.2
+    fat_g: 3.1
+    satFat_g: 0.4
+    carbs_g: 108
+    fiber_g: 18
+    sugar_g: 70.9
+    sodium_mg: 36
+    availableCarb_g: 90
   glycemic:
-    gi: 54
-    gl: 51
+    gi: 55
+    gl: 49
     giBand: low
     glBand: high
     glBasis: portion
@@ -88,45 +88,44 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 80.1
-    nr: 95.2
-    lim: 15.1
+    nrf: 64.3
+    nr: 79.3
+    lim: 15
     penalties:
-      satFat: 0.5
-      freeSugar: 14.3
+      satFat: 0.4
+      freeSugar: 14.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 44
+        pct: 46
       - name: "frozen mixed berries and mango"
-        pct: 31
-      - name: "orange juice"
-        pct: 12
+        pct: 30
+      - name: "beet juice"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 251
-    manganese: 130
+    vitC: 161
+    manganese: 133
     vitB6: 59
-    copper: 47
-    potassium: 43
+    copper: 51
     folate: 41
     magnesium: 37
+    potassium: 37
     pantothenicAcid: 34
     vitE: 23
-    thiamin: 22
-    niacin: 21
-    riboflavin: 19
-    iron: 15
+    thiamin: 20
+    niacin: 20
+    riboflavin: 18
+    iron: 16
     phosphorus: 13
-    calcium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -136,15 +135,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.13
+    load: 12.099
     ratios:
-      oligos: 7.929
-      fructose: 8.165
+      oligos: 7.871
+      fructose: 8.164
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.495
-      gos_g: 0.113
+      fructan_g: 1.485
+      gos_g: 0.111
       excessFructose_g: 1.225
       lactose_g: 0
       sorbitol_g: 0
@@ -153,7 +152,15 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -124,7 +124,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 2
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -136,19 +136,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1733
-    protein_g: 57.5
-    fat_g: 16.8
-    satFat_g: 2.7
-    carbs_g: 12.3
-    fiber_g: 6.2
-    sugar_g: 3.9
-    sodium_mg: 616
-    availableCarb_g: 6
+    energyKcal: 403
+    energyKj: 1685
+    protein_g: 57.4
+    fat_g: 15.7
+    satFat_g: 3.3
+    carbs_g: 10.6
+    fiber_g: 4.8
+    sugar_g: 3.6
+    sodium_mg: 618
+    availableCarb_g: 5.8
   glycemic:
-    gi: 26
-    gl: 2
+    gi: 24
+    gl: 1
     giBand: low
     glBand: low
     glBasis: portion
@@ -168,19 +168,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.2
-    nr: 72.9
-    lim: 10.6
+    nrf: 61.5
+    nr: 73.1
+    lim: 11.7
     penalties:
-      satFat: 3.3
+      satFat: 4
       freeSugar: 0.9
-      sodium: 6.5
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "king prawns (or shrimp)"
-        pct: 55
+        pct: 57
       - name: "ripe avocados"
-        pct: 29
+        pct: 27
       - name: "olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,12 +191,12 @@ nutrition:
     phosphorus: 52
     zinc: 39
     folate: 34
-    vitE: 33
+    vitE: 32
     magnesium: 30
     potassium: 27
     vitA: 26
     pantothenicAcid: 24
-    vitC: 18
+    vitC: 17
     calcium: 17
     vitB6: 16
     riboflavin: 15
@@ -204,32 +204,44 @@ nutrition:
     manganese: 13
     niacin: 10
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.206
+    load: 2.151
     ratios:
-      oligos: 0.972
-      fructose: 1.473
+      oligos: 0.855
+      fructose: 1.476
       polyols: 0.051
-      lactose: 0.391
+      lactose: 0.392
     perServing:
-      fructan_g: 0.161
-      gos_g: 0.034
+      fructan_g: 0.138
+      gos_g: 0.033
       excessFructose_g: 0.221
-      lactose_g: 0.391
+      lactose_g: 0.392
       sorbitol_g: 0
       mannitol_g: 0.01
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

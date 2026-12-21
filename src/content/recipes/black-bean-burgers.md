@@ -38,7 +38,7 @@ ingredients:
     item: red onion
     note: diced
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: baked
   - raw: 4 cloves garlic, roughly chopped
@@ -64,7 +64,7 @@ ingredients:
     item: chia seeds
     note: ground
     grams: 40
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: baked
   - raw: 15 g parsley, fresh
@@ -118,7 +118,7 @@ ingredients:
     item: sea salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 60 ml water, for sautéing
@@ -192,19 +192,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 677
-    energyKj: 2833
-    protein_g: 27.3
-    fat_g: 31.9
-    satFat_g: 3.7
-    carbs_g: 79.9
-    fiber_g: 27.1
-    sugar_g: 11.2
-    sodium_mg: 689
-    availableCarb_g: 52.7
+    energyKcal: 670
+    energyKj: 2802
+    protein_g: 28
+    fat_g: 32.6
+    satFat_g: 3.9
+    carbs_g: 75.9
+    fiber_g: 26.7
+    sugar_g: 9.7
+    sodium_mg: 675
+    availableCarb_g: 49.2
   glycemic:
     gi: 35
-    gl: 18
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -212,7 +212,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -8
+    points: -7
     category: general
     version: "2023"
     coverage: 1
@@ -224,11 +224,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53
+    nrf: 52.9
     nr: 60.2
-    lim: 7.2
+    lim: 7.3
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0
       sodium: 4.4
     coverage: 1
@@ -236,33 +236,33 @@ nutrition:
       - name: "black beans"
         pct: 35
       - name: "walnuts"
-        pct: 24
+        pct: 26
       - name: "chia seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    copper: 166
     vitK: 149
-    copper: 149
-    manganese: 126
-    folate: 64
-    thiamin: 61
-    magnesium: 61
+    manganese: 140
+    folate: 65
+    magnesium: 60
+    thiamin: 55
     iron: 55
     phosphorus: 49
-    vitB6: 45
-    vitC: 44
-    zinc: 39
-    potassium: 38
-    selenium: 35
+    vitB6: 44
+    vitC: 41
+    zinc: 40
+    potassium: 39
     pantothenicAcid: 31
-    niacin: 29
-    riboflavin: 27
-    calcium: 26
+    niacin: 28
+    riboflavin: 25
+    calcium: 25
+    selenium: 19
     vitA: 17
     vitE: 15
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -270,15 +270,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.011
+    load: 32.151
     ratios:
-      oligos: 31.489
-      fructose: 2.561
-      polyols: 0.482
+      oligos: 30.63
+      fructose: 2.562
+      polyols: 0.481
       lactose: 0
     perServing:
-      fructan_g: 5.743
-      gos_g: 1.333
+      fructan_g: 5.577
+      gos_g: 1.325
       excessFructose_g: 0.384
       lactose_g: 0
       sorbitol_g: 0.005
@@ -287,7 +287,21 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

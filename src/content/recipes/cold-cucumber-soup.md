@@ -55,7 +55,7 @@ ingredients:
     item: sherry vinegar
     grams: 14.9
     milliliters: 14.7868
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -72,7 +72,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: cucumber slices, fresh herbs and cracked black pepper, to garnish (optional)
@@ -83,16 +83,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1962
+    energyKcal: 468
+    energyKj: 1958
     protein_g: 7.9
     fat_g: 42.6
     satFat_g: 6.5
-    carbs_g: 19.2
+    carbs_g: 19.1
     fiber_g: 2.3
     sugar_g: 5.8
-    sodium_mg: 108
-    availableCarb_g: 16.9
+    sodium_mg: 106
+    availableCarb_g: 16.7
   glycemic:
     gi: 20
     gl: 3
@@ -116,7 +116,7 @@ nutrition:
     score: 2
     band: poor
     nrf: 19.2
-    nr: 27.2
+    nr: 27.1
     lim: 8
     penalties:
       satFat: 7
@@ -155,16 +155,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.948
+    load: 6.743
     ratios:
-      oligos: 5.55
-      fructose: 1.67
+      oligos: 5.343
+      fructose: 1.675
       polyols: 1.125
       lactose: 0
     perServing:
-      fructan_g: 0.516
-      gos_g: 0.992
-      excessFructose_g: 0.25
+      fructan_g: 0.475
+      gos_g: 0.991
+      excessFructose_g: 0.251
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.225
@@ -172,6 +172,17 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

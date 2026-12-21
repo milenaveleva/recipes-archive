@@ -60,7 +60,7 @@ ingredients:
     item: pak choi
     note: halved, white bases and green tops separated
     grams: 200
-    fdcId: 170390
+    fdcId: 2685572
     matchConfidence: high
     cooking: fried
   - raw: 15 g fresh ginger, finely chopped
@@ -138,7 +138,7 @@ ingredients:
     item: whole-wheat noodle nests
     note: dry
     grams: 120
-    fdcId: 82009870
+    fdcId: 169738
     matchConfidence: medium
     cooking: boiled
   - raw: 30 g spinach
@@ -174,29 +174,29 @@ ingredients:
     unit: g
     item: toasted sesame seeds
     grams: 10
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1901
-    protein_g: 16.3
-    fat_g: 12.3
-    satFat_g: 1.8
-    carbs_g: 76.8
-    fiber_g: 13.8
-    sugar_g: 16
-    sodium_mg: 865
-    availableCarb_g: 63
+    energyKcal: 460
+    energyKj: 1926
+    protein_g: 17.2
+    fat_g: 13.4
+    satFat_g: 1.9
+    carbs_g: 77.3
+    fiber_g: 15.9
+    sugar_g: 16.8
+    sodium_mg: 813
+    availableCarb_g: 61.2
   glycemic:
-    gi: 47
-    gl: 29
+    gi: 46
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: -2
@@ -204,24 +204,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 7
     band: high
-    nrf: 64.4
-    nr: 75.3
-    lim: 10.9
+    nrf: 62.4
+    nr: 72.8
+    lim: 10.4
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.7
-      sodium: 8.3
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "whole-wheat noodle nests"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 13
       - name: "white miso"
@@ -229,27 +229,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 124
-    manganese: 91
-    vitC: 81
-    copper: 77
-    selenium: 45
-    vitB6: 44
-    folate: 44
-    magnesium: 42
-    niacin: 38
+    selenium: 122
+    manganese: 122
+    copper: 93
+    vitK: 87
+    vitC: 67
+    niacin: 54
+    folate: 49
+    magnesium: 46
+    vitA: 36
+    pantothenicAcid: 36
+    vitB6: 36
+    phosphorus: 36
     potassium: 36
-    pantothenicAcid: 35
-    vitA: 32
-    riboflavin: 32
-    iron: 31
-    thiamin: 29
-    phosphorus: 29
-    zinc: 27
-    calcium: 21
-    vitE: 16
+    zinc: 33
+    riboflavin: 31
+    thiamin: 30
+    iron: 27
+    vitE: 17
+    calcium: 14
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -257,25 +257,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.809
+    load: 9.708
     ratios:
-      oligos: 5.015
-      fructose: 2.422
-      polyols: 4.88
+      oligos: 4.794
+      fructose: 2.434
+      polyols: 4.877
       lactose: 0
     perServing:
-      fructan_g: 0.98
-      gos_g: 0.103
-      excessFructose_g: 0.363
+      fructan_g: 0.937
+      gos_g: 0.102
+      excessFructose_g: 0.365
       lactose_g: 0
-      sorbitol_g: 0.262
+      sorbitol_g: 0.261
       mannitol_g: 1.69
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -22,11 +22,12 @@ describe('food-scoring.json integrity', () => {
     expect(orphans).toEqual([]);
   });
 
-  it('keeps GI in 0..110', () => {
+  // A measured GI can pass 100 (maltose-rich beer, Atkinson 2021: 119); scripts/match-gi.mjs caps every value at 120.
+  it('keeps GI in 0..120', () => {
     for (const [id, s] of Object.entries(SCORING)) {
       if (s.gi != null) {
         expect(s.gi, `gi ${id}`).toBeGreaterThanOrEqual(0);
-        expect(s.gi, `gi ${id}`).toBeLessThanOrEqual(110);
+        expect(s.gi, `gi ${id}`).toBeLessThanOrEqual(120);
       }
     }
   });

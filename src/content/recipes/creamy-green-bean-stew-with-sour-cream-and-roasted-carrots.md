@@ -88,7 +88,7 @@ ingredients:
     item: sunflower oil
     grams: 18.4
     milliliters: 20
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp fine salt
@@ -97,7 +97,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp sweet paprika
@@ -146,16 +146,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 952
+    energyKcal: 227
+    energyKj: 950
     protein_g: 7
     fat_g: 11.2
     satFat_g: 1.4
-    carbs_g: 28
+    carbs_g: 27.9
     fiber_g: 7.6
-    sugar_g: 10
-    sodium_mg: 1019
-    availableCarb_g: 20.4
+    sugar_g: 10.2
+    sodium_mg: 1008
+    availableCarb_g: 20.2
   glycemic:
     gi: 35
     gl: 7
@@ -171,20 +171,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 8
     band: high
-    nrf: 73.2
-    nr: 95.9
+    nrf: 73.6
+    nr: 96.2
     lim: 22.7
     penalties:
       satFat: 3.1
-      freeSugar: 0.1
-      sodium: 19.5
+      freeSugar: 0.2
+      sodium: 19.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -199,14 +199,14 @@ nutrition:
     vitA: 69
     vitK: 55
     manganese: 40
-    vitC: 28
+    vitC: 29
     vitE: 27
     copper: 27
     vitB6: 22
     thiamin: 17
     riboflavin: 17
+    folate: 16
     magnesium: 16
-    folate: 15
     iron: 15
     potassium: 15
     niacin: 14
@@ -221,24 +221,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.428
+    load: 9.16
     ratios:
-      oligos: 8.693
-      fructose: 0.203
+      oligos: 8.421
+      fructose: 0.21
       polyols: 1.177
       lactose: 0.09
     perServing:
-      fructan_g: 1.617
-      gos_g: 0.188
-      excessFructose_g: 0.03
+      fructan_g: 1.556
+      gos_g: 0.198
+      excessFructose_g: 0.031
       lactose_g: 0.09
-      sorbitol_g: 0.194
+      sorbitol_g: 0.193
       mannitol_g: 0.277
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

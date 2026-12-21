@@ -65,7 +65,7 @@ ingredients:
     item: sea salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -88,19 +88,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 926
+    energyKcal: 226
+    energyKj: 946
     protein_g: 9
-    fat_g: 7.4
-    satFat_g: 1
-    carbs_g: 37.3
-    fiber_g: 11
+    fat_g: 8
+    satFat_g: 0.9
+    carbs_g: 36.3
+    fiber_g: 10.8
     sugar_g: 21.9
-    sodium_mg: 225
-    availableCarb_g: 25.3
+    sodium_mg: 222
+    availableCarb_g: 23.4
   glycemic:
-    gi: 37
-    gl: 9
+    gi: 36
+    gl: 8
     giBand: low
     glBand: low
     glBasis: meal
@@ -113,26 +113,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 144.7
-    nr: 151.8
-    lim: 7.1
+    nrf: 140.4
+    nr: 147.2
+    lim: 6.8
     penalties:
-      satFat: 2.2
+      satFat: 2
       freeSugar: 0.5
-      sodium: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "nectarines"
-        pct: 42
+        pct: 41
       - name: "shelled pistachios"
-        pct: 32
+        pct: 33
       - name: "romaine heads"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,18 +142,18 @@ nutrition:
     vitA: 131
     folate: 100
     copper: 58
-    vitC: 43
+    vitC: 42
     manganese: 36
     thiamin: 31
     vitB6: 29
     potassium: 29
-    iron: 24
     riboflavin: 23
+    iron: 23
     niacin: 22
-    magnesium: 22
     pantothenicAcid: 21
-    vitE: 17
+    magnesium: 21
     phosphorus: 17
+    vitE: 16
     calcium: 14
     zinc: 13
   processing:
@@ -165,16 +165,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.875
+    load: 15.944
     ratios:
-      oligos: 5.114
-      fructose: 7.003
+      oligos: 5.12
+      fructose: 7.07
       polyols: 6.314
       lactose: 0
     perServing:
-      fructan_g: 0.502
-      gos_g: 0.727
-      excessFructose_g: 1.051
+      fructan_g: 0.503
+      gos_g: 0.728
+      excessFructose_g: 1.061
       lactose_g: 0
       sorbitol_g: 1.263
       mannitol_g: 0
@@ -182,6 +182,16 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

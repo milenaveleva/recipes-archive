@@ -20,7 +20,7 @@ ingredients:
     unit: medium
     item: kabocha squash
     grams: 560
-    fdcId: 170489
+    fdcId: 81006048
     matchConfidence: medium
     cooking: boiled
   - raw: 3 cups vegetable broth
@@ -69,7 +69,7 @@ ingredients:
     item: sea salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 15 ml lime juice
@@ -100,7 +100,7 @@ ingredients:
     item: sea salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: ½ cup water
@@ -116,71 +116,67 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 663
-    protein_g: 4.9
-    fat_g: 0.9
-    satFat_g: 0.2
-    carbs_g: 37.9
-    fiber_g: 6.3
-    sugar_g: 11.6
-    sodium_mg: 1870
-    availableCarb_g: 31.6
+    energyKcal: 280
+    energyKj: 1173
+    protein_g: 7.6
+    fat_g: 1.4
+    satFat_g: 0.3
+    carbs_g: 71.1
+    fiber_g: 12
+    sugar_g: 25.9
+    sodium_mg: 1846
+    availableCarb_g: 59.1
   glycemic:
-    gi: 18
-    gl: 6
-    giBand: low
-    glBand: low
+    gi: 60
+    gl: 35
+    giBand: medium
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 7
-    band: high
-    nrf: 47.7
-    nr: 100.4
-    lim: 52.7
+    score: 9
+    band: excellent
+    nrf: 104.8
+    nr: 134.5
+    lim: 29.7
     penalties:
-      satFat: 0.8
+      satFat: 0.5
       freeSugar: 0.6
-      sodium: 51.3
+      sodium: 28.6
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 60
+        pct: 78
       - name: "diced onion"
-        pct: 20
+        pct: 11
       - name: "vegetable broth"
-        pct: 10
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 41
-    vitB6: 36
-    copper: 31
-    manganese: 31
-    vitA: 24
-    potassium: 23
-    riboflavin: 20
-    thiamin: 16
-    folate: 15
-    pantothenicAcid: 13
-    magnesium: 13
-    iron: 12
-    niacin: 11
+    vitC: 116
+    vitE: 75
+    vitA: 64
+    potassium: 28
+    magnesium: 20
+    manganese: 13
+    vitB6: 12
+    copper: 11
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 94.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,23 +184,33 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.615
+    load: 43.479
     ratios:
-      oligos: 21.703
-      fructose: 3.818
-      polyols: 0.005
+      oligos: 23.607
+      fructose: 0.105
+      polyols: 31.57
       lactose: 0
     perServing:
-      fructan_g: 4.158
-      gos_g: 0.183
-      excessFructose_g: 0.573
+      fructan_g: 4.431
+      gos_g: 0.29
+      excessFructose_g: 0.016
       lactose_g: 0
       sorbitol_g: 0.001
-      mannitol_g: 0
+      mannitol_g: 6.313
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

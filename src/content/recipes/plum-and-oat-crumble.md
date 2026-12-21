@@ -73,7 +73,7 @@ ingredients:
     unit: g
     item: chia seeds
     grams: 10
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil
@@ -115,29 +115,29 @@ ingredients:
     item: salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 197
-    energyKj: 823
+    energyKj: 825
     protein_g: 4.7
-    fat_g: 9
+    fat_g: 9.2
     satFat_g: 1
-    carbs_g: 27.6
+    carbs_g: 27.4
     fiber_g: 7
     sugar_g: 12
-    sodium_mg: 487
-    availableCarb_g: 20.7
+    sodium_mg: 479
+    availableCarb_g: 19.1
   glycemic:
     gi: 60
-    gl: 12
+    gl: 11
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 46
   nutriScore:
     grade: B
     points: 1
@@ -149,32 +149,31 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 46.5
-    lim: 14.7
+    score: 5
+    band: moderate
+    nrf: 32.3
+    nr: 46.8
+    lim: 14.5
     penalties:
       satFat: 2.4
       freeSugar: 1.5
-      sodium: 10.8
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 24
       - name: "plums"
         pct: 23
-      - name: "extra virgin olive oil"
-        pct: 8
+      - name: "walnuts"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 67
-    copper: 31
+    manganese: 69
+    copper: 33
     magnesium: 14
-    thiamin: 12
     vitE: 11
-    selenium: 10
+    thiamin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -184,23 +183,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.489
+    load: 7.469
     ratios:
-      oligos: 0.7
-      fructose: 0.633
-      polyols: 6.505
+      oligos: 0.672
+      fructose: 0.632
+      polyols: 6.502
       lactose: 0
     perServing:
-      fructan_g: 0.125
-      gos_g: 0.082
+      fructan_g: 0.121
+      gos_g: 0.08
       excessFructose_g: 0.095
       lactose_g: 0
-      sorbitol_g: 1.301
+      sorbitol_g: 1.3
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

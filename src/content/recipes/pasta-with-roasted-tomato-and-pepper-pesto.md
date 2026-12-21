@@ -83,7 +83,7 @@ ingredients:
     item: rapeseed oil
     grams: 45
     milliliters: 44.3604
-    fdcId: 172336
+    fdcId: 84006159
     matchConfidence: high
     cooking: baked
   - raw: 10 g fresh parsley
@@ -101,7 +101,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -116,23 +116,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 441
-    energyKj: 1843
+    energyKj: 1845
     protein_g: 13.5
     fat_g: 14
     satFat_g: 1.3
-    carbs_g: 72.4
-    fiber_g: 10.4
+    carbs_g: 72
+    fiber_g: 10.6
     sugar_g: 8.4
-    sodium_mg: 50
-    availableCarb_g: 61.4
+    sodium_mg: 48
+    availableCarb_g: 60.8
   glycemic:
-    gi: 47
+    gi: 46
     gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -1
@@ -147,11 +147,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.6
-    nr: 62.6
+    nrf: 60.1
+    nr: 62
     lim: 1.9
     penalties:
-      satFat: 1.5
+      satFat: 1.4
       freeSugar: 0
       sodium: 0.5
     coverage: 1
@@ -165,7 +165,7 @@ nutrition:
   micronutrients:
     manganese: 123
     selenium: 115
-    vitC: 102
+    vitC: 101
     vitK: 64
     copper: 54
     niacin: 36
@@ -175,12 +175,12 @@ nutrition:
     thiamin: 26
     zinc: 26
     phosphorus: 23
-    iron: 22
     folate: 21
+    iron: 21
     riboflavin: 20
     pantothenicAcid: 19
     vitA: 15
-    potassium: 11
+    potassium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -190,23 +190,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.338
+    load: 13.402
     ratios:
-      oligos: 13.777
-      fructose: 1.013
-      polyols: 0.108
+      oligos: 12.811
+      fructose: 1.076
+      polyols: 0.107
       lactose: 0
     perServing:
-      fructan_g: 2.688
-      gos_g: 0.123
-      excessFructose_g: 0.152
+      fructan_g: 2.499
+      gos_g: 0.119
+      excessFructose_g: 0.161
       lactose_g: 0
-      sorbitol_g: 0.023
+      sorbitol_g: 0.022
       mannitol_g: 0.021
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

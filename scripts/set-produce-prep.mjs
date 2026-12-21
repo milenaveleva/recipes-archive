@@ -36,8 +36,7 @@ try {
 }
 
 function run({ recipePrep, takesPrep, linePrep }) {
-  const foods = new Map(['usda-foods', 'japan-foods', 'france-foods', 'custom-foods']
-    .flatMap((n) => read(`src/data/${n}.json`)).map((f) => [f.fdcId, f]));
+  const foods = new Map(read('src/data/usda-foods.json').map((f) => [f.fdcId, f]));
   const juiceYields = read('src/data/juice-yields.json');
   const dir = join(ROOT, 'src/content/recipes');
   let files = 0;

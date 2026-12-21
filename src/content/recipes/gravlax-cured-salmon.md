@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: coarse sea salt
     grams: 80
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     eatenFraction: 0.3
     cooking: raw
@@ -75,13 +75,13 @@ nutrition:
   perServing:
     energyKcal: 292
     energyKj: 1221
-    protein_g: 27.4
+    protein_g: 27.5
     fat_g: 18
     satFat_g: 4.1
     carbs_g: 3.7
     fiber_g: 0.2
-    sugar_g: 2.9
-    sodium_mg: 1634
+    sugar_g: 3
+    sodium_mg: 1608
     availableCarb_g: 3.5
   glycemic:
     gi: 35
@@ -98,20 +98,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 2
     band: poor
-    nrf: 14.7
-    nr: 48
-    lim: 33.3
+    nrf: 15.2
+    nr: 48.1
+    lim: 32.9
     penalties:
       satFat: 7
       freeSugar: 1.9
-      sodium: 24.3
+      sodium: 24
     coverage: 1
     energySources:
       - name: "skin-on salmon fillet"
@@ -131,9 +131,9 @@ nutrition:
     choline: 19
     riboflavin: 18
     vitC: 14
+    potassium: 12
     vitA: 11
     folate: 11
-    potassium: 11
     magnesium: 10
   processing:
     minimallyProcessedPct: 100
@@ -144,15 +144,15 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.464
+    load: 0.44
     ratios:
-      oligos: 0.059
+      oligos: 0.013
       fructose: 0.433
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.009
-      gos_g: 0.003
+      fructan_g: 0.003
+      gos_g: 0
       excessFructose_g: 0.173
       lactose_g: 0
       sorbitol_g: 0
@@ -161,6 +161,10 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

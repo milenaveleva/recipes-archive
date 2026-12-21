@@ -92,7 +92,7 @@ ingredients:
     item: ground coriander
     grams: 0.8
     milliliters: 2.46446
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: raw
   - raw: salt, to taste
@@ -100,7 +100,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -171,21 +171,21 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 204
-    energyKj: 853
-    protein_g: 8.2
-    fat_g: 5.1
-    satFat_g: 0.8
-    carbs_g: 35.5
-    fiber_g: 9.8
-    sugar_g: 10
-    sodium_mg: 174
-    availableCarb_g: 25.4
+    energyKcal: 198
+    energyKj: 829
+    protein_g: 8
+    fat_g: 4.5
+    satFat_g: 1
+    carbs_g: 35
+    fiber_g: 9.4
+    sugar_g: 9.9
+    sodium_mg: 172
+    availableCarb_g: 25
   glycemic:
     gi: 30
     gl: 7
@@ -201,35 +201,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 10
     band: excellent
-    nrf: 156.7
-    nr: 162.7
-    lim: 6
+    nrf: 161.1
+    nr: 167.6
+    lim: 6.5
     penalties:
-      satFat: 2
+      satFat: 2.4
       freeSugar: 0.3
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 39
+        pct: 41
       - name: "diced ripe avocado"
-        pct: 23
+        pct: 21
       - name: "carrots (orange and purple)"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 132
-    vitA: 66
+    vitC: 136
+    vitA: 65
     copper: 39
-    vitK: 35
+    vitK: 34
     folate: 34
     vitB6: 30
     manganese: 28
@@ -237,9 +237,9 @@ nutrition:
     pantothenicAcid: 24
     potassium: 23
     riboflavin: 19
-    vitE: 18
+    iron: 17
     magnesium: 17
-    iron: 16
+    vitE: 16
     niacin: 15
     phosphorus: 15
     zinc: 11
@@ -252,16 +252,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.173
+    load: 5.049
     ratios:
-      oligos: 3.759
-      fructose: 1.503
-      polyols: 1.326
+      oligos: 3.611
+      fructose: 1.55
+      polyols: 1.325
       lactose: 0
     perServing:
-      fructan_g: 0.659
-      gos_g: 0.278
-      excessFructose_g: 0.226
+      fructan_g: 0.63
+      gos_g: 0.277
+      excessFructose_g: 0.233
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0.496
@@ -270,6 +270,20 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

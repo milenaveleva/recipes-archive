@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: creamy peanut butter
     grams: 340
-    fdcId: 2262072
+    fdcId: 2758989
     matchConfidence: high
     cooking: raw
   - raw: 120 ml low-sodium soy sauce
@@ -125,24 +125,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 752
-    energyKj: 3146
-    protein_g: 23
-    fat_g: 38.7
-    satFat_g: 6.1
-    carbs_g: 86.9
-    fiber_g: 7.1
-    sugar_g: 10.7
-    sodium_mg: 927
-    availableCarb_g: 79.8
+    energyKcal: 779
+    energyKj: 3258
+    protein_g: 24
+    fat_g: 39.5
+    satFat_g: 7
+    carbs_g: 84.7
+    fiber_g: 6.6
+    sugar_g: 10.8
+    sodium_mg: 926
+    availableCarb_g: 78.2
   glycemic:
     gi: 48
-    gl: 38
+    gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 18
   nutriScore:
     grade: C
     points: 7
@@ -157,19 +157,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.8
-    nr: 24.9
-    lim: 11.1
+    nrf: 14.3
+    nr: 25.7
+    lim: 11.3
     penalties:
-      satFat: 4
+      satFat: 4.5
       freeSugar: 1.7
-      sodium: 5.4
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
-        pct: 44
+        pct: 46
       - name: "brown rice noodles"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,8 +178,8 @@ nutrition:
     niacin: 64
     manganese: 56
     magnesium: 49
+    vitE: 45
     copper: 38
-    vitE: 31
     selenium: 23
     vitB6: 22
     phosphorus: 22
@@ -189,7 +189,7 @@ nutrition:
     potassium: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 53.4
+    minimallyProcessedPct: 51.4
     ultraProcessedPct: 0.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -197,16 +197,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.455
+    load: 9.446
     ratios:
-      oligos: 8.856
-      fructose: 3.185
+      oligos: 7.835
+      fructose: 3.21
       polyols: 0.012
       lactose: 0
     perServing:
-      fructan_g: 1.789
-      gos_g: 0.159
-      excessFructose_g: 0.478
+      fructan_g: 1.595
+      gos_g: 0.148
+      excessFructose_g: 0.481
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
@@ -214,7 +214,17 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: red onion
     grams: 40
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: fried
   - raw: 15 g white button mushrooms
@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: white button mushrooms
     grams: 15
-    fdcId: 1999629
+    fdcId: 81008031
     matchConfidence: high
     cooking: fried
   - raw: 10 g rapeseed oil
@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: rapeseed oil
     grams: 10
-    fdcId: 172336
+    fdcId: 84006159
     matchConfidence: high
     cooking: fried
   - raw: 30 g baby spinach
@@ -88,7 +88,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -102,24 +102,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2095
-    protein_g: 16.2
+    energyKcal: 497
+    energyKj: 2078
+    protein_g: 16.4
     fat_g: 17.7
-    satFat_g: 2.9
-    carbs_g: 69.9
-    fiber_g: 5.6
-    sugar_g: 4
-    sodium_mg: 805
-    availableCarb_g: 64.2
+    satFat_g: 2.8
+    carbs_g: 68.6
+    fiber_g: 5.5
+    sugar_g: 2.9
+    sodium_mg: 803
+    availableCarb_g: 63
   glycemic:
-    gi: 67
-    gl: 43
+    gi: 68
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 2
@@ -134,8 +134,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
-    nr: 42.3
+    nrf: 32.7
+    nr: 42.6
     lim: 9.9
     penalties:
       satFat: 2.9
@@ -158,9 +158,9 @@ nutrition:
     copper: 45
     niacin: 40
     riboflavin: 37
-    vitC: 36
     thiamin: 36
     vitB6: 36
+    vitC: 35
     pantothenicAcid: 35
     magnesium: 35
     phosphorus: 34
@@ -169,7 +169,7 @@ nutrition:
     zinc: 26
     vitA: 24
     vitE: 24
-    iron: 18
+    iron: 19
     vitB12: 16
     potassium: 15
   processing:
@@ -198,6 +198,11 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

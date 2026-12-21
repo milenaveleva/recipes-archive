@@ -34,7 +34,7 @@ ingredients:
     item: artichoke hearts
     note: drained
     grams: 300
-    fdcId: 168386
+    fdcId: 82020155
     matchConfidence: medium
     cooking: fried
   - raw: 3 cloves fresh garlic
@@ -89,7 +89,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -114,24 +114,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2123
-    protein_g: 19
-    fat_g: 19.9
+    energyKcal: 485
+    energyKj: 2030
+    protein_g: 18.1
+    fat_g: 19.7
     satFat_g: 4.5
-    carbs_g: 70.2
-    fiber_g: 11.8
-    sugar_g: 3.3
-    sodium_mg: 818
-    availableCarb_g: 58.3
+    carbs_g: 65.1
+    fiber_g: 10
+    sugar_g: 3.5
+    sodium_mg: 995
+    availableCarb_g: 55.1
   glycemic:
-    gi: 47
+    gi: 48
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 2
@@ -139,50 +139,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 25.9
-    nr: 37.5
-    lim: 11.6
+    nrf: 24
+    nr: 37.6
+    lim: 13.6
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0.1
-      sodium: 7
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 55
+        pct: 58
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "Parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 120
-    manganese: 114
-    copper: 53
-    vitK: 51
-    niacin: 34
-    phosphorus: 32
-    magnesium: 30
-    zinc: 29
-    folate: 28
-    thiamin: 22
-    riboflavin: 20
-    pantothenicAcid: 18
-    vitE: 17
-    vitB6: 17
+    manganese: 111
+    copper: 48
+    vitK: 46
+    niacin: 31
+    phosphorus: 30
+    zinc: 28
+    magnesium: 26
+    folate: 22
+    vitE: 21
+    thiamin: 20
+    vitC: 19
+    pantothenicAcid: 17
     calcium: 17
-    iron: 17
-    vitC: 15
+    riboflavin: 16
+    iron: 16
+    vitB6: 15
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 84.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,16 +190,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 48.503
+    load: 31.664
     ratios:
-      oligos: 48.222
-      fructose: 0.443
+      oligos: 31.378
+      fructose: 0.452
       polyols: 0.103
       lactose: 0.017
     perServing:
-      fructan_g: 7.734
-      gos_g: 1.966
-      excessFructose_g: 0.066
+      fructan_g: 5.078
+      gos_g: 1.253
+      excessFructose_g: 0.068
       lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0.021
@@ -207,6 +207,17 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -8,7 +8,7 @@
  * The bread is already baked, so drying it into crumbs is treated as loss-free; the volume
  * portion is that of 174928 (108 g per cup).
  *
- * Writes the record into src/data/custom-foods.json (re-injected by scripts/usda-brands.mjs on
+ * Writes the record into src/data/custom-foods.json (merged as a custom record by scripts/merge-tables.mjs on
  * every rebuild), adds or replaces it in src/data/usda-foods.json, records its NOVA group (4,
  * as the bread) in food-nova-overrides.json and copies the bread's GI entry. Idempotent.
  *

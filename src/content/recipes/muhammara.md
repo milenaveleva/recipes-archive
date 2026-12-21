@@ -46,7 +46,7 @@ ingredients:
     item: tomato paste
     grams: 16
     milliliters: 14.7868
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp harissa
@@ -143,7 +143,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -155,18 +155,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1371
-    protein_g: 4.2
-    fat_g: 26.1
+    energyKcal: 333
+    energyKj: 1394
+    protein_g: 4.1
+    fat_g: 26.3
     satFat_g: 3.3
-    carbs_g: 23
-    fiber_g: 3.8
-    sugar_g: 13.4
-    sodium_mg: 163
-    availableCarb_g: 18.5
+    carbs_g: 22.6
+    fiber_g: 3.7
+    sugar_g: 13.3
+    sodium_mg: 161
+    availableCarb_g: 18.1
   glycemic:
-    gi: 48
+    gi: 49
     gl: 9
     giBand: low
     glBand: low
@@ -187,21 +187,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.9
-    nr: 68.5
-    lim: 11.6
+    nrf: 55.6
+    nr: 67
+    lim: 11.4
     penalties:
-      satFat: 5
-      freeSugar: 4.5
-      sodium: 2.2
+      satFat: 4.9
+      freeSugar: 4.4
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 45
       - name: "walnuts"
-        pct: 25
+        pct: 26
       - name: "pomegranate molasses"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -218,24 +218,24 @@ nutrition:
     magnesium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.386
+    load: 6.205
     ratios:
-      oligos: 4.908
-      fructose: 2.819
-      polyols: 0.136
+      oligos: 4.699
+      fructose: 2.876
+      polyols: 0.135
       lactose: 0
     perServing:
-      fructan_g: 0.937
-      gos_g: 0.069
-      excessFructose_g: 0.423
+      fructan_g: 0.896
+      gos_g: 0.068
+      excessFructose_g: 0.431
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0.021
@@ -243,7 +243,20 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

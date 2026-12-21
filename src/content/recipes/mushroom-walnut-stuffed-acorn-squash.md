@@ -89,24 +89,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 512
-    energyKj: 2143
-    protein_g: 11.5
-    fat_g: 20.9
+    energyKcal: 518
+    energyKj: 2169
+    protein_g: 11.1
+    fat_g: 21.1
     satFat_g: 2.6
-    carbs_g: 84.1
-    fiber_g: 14.6
-    sugar_g: 30.4
-    sodium_mg: 31
-    availableCarb_g: 69.5
+    carbs_g: 83.7
+    fiber_g: 11
+    sugar_g: 27.4
+    sodium_mg: 28
+    availableCarb_g: 72.8
   glycemic:
-    gi: 28
-    gl: 19
+    gi: 30
+    gl: 21
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 13
+    measuredGiPct: 12
   nutriScore:
     grade: A
     points: -4
@@ -114,19 +114,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 53.8
-    nr: 60
-    lim: 6.2
+    nrf: 48.6
+    nr: 54.7
+    lim: 6.1
     penalties:
       satFat: 2.5
       freeSugar: 3.4
-      sodium: 0.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "acorn squash"
@@ -145,16 +145,16 @@ nutrition:
     riboflavin: 87
     niacin: 68
     thiamin: 66
-    potassium: 58
     vitB6: 56
+    potassium: 56
     vitC: 47
-    magnesium: 45
+    magnesium: 43
     phosphorus: 38
     zinc: 32
-    vitE: 28
     folate: 28
-    iron: 27
-    calcium: 18
+    iron: 26
+    vitE: 24
+    calcium: 17
     vitK: 13
     choline: 10
   processing:
@@ -166,23 +166,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.661
+    load: 37.672
     ratios:
-      oligos: 3.977
-      fructose: 12.683
-      polyols: 22.989
+      oligos: 4.015
+      fructose: 12.677
+      polyols: 22.988
       lactose: 0
     perServing:
-      fructan_g: 0.697
-      gos_g: 0.116
-      excessFructose_g: 1.903
+      fructan_g: 0.715
+      gos_g: 0.105
+      excessFructose_g: 1.902
       lactose_g: 0
-      sorbitol_g: 0.208
+      sorbitol_g: 0.207
       mannitol_g: 8.988
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

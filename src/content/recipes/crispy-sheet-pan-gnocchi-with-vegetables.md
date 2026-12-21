@@ -23,7 +23,7 @@ ingredients:
     unit: medium
     item: red onion
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: baked
   - raw: 250 g cherry tomatoes
@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: baked
   - raw: 1 yellow bell pepper
@@ -55,7 +55,7 @@ ingredients:
     item: canola oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 172336
+    fdcId: 84006159
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried basil
@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: potato gnocchi
     grams: 250
-    fdcId: 82025510
+    fdcId: 82026264
     matchConfidence: high
     cooking: baked
   - raw: 125 g mozzarella cheese
@@ -93,15 +93,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2569
-    protein_g: 28.7
-    fat_g: 28
-    satFat_g: 12.4
-    carbs_g: 64.7
-    fiber_g: 6.4
-    sugar_g: 12.5
-    sodium_mg: 1068
+    energyKcal: 603
+    energyKj: 2523
+    protein_g: 28.3
+    fat_g: 26.7
+    satFat_g: 12.2
+    carbs_g: 65.4
+    fiber_g: 7.1
+    sugar_g: 13.7
+    sodium_mg: 861
     availableCarb_g: 58.3
   glycemic:
     gi: 50
@@ -113,7 +113,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -125,46 +125,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 58.8
-    lim: 17.6
+    nrf: 41.9
+    nr: 58.2
+    lim: 16.3
     penalties:
       satFat: 10.1
       freeSugar: 0
-      sodium: 7.6
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "potato gnocchi"
         pct: 36
       - name: "mozzarella cheese"
-        pct: 30
+        pct: 31
       - name: "canola oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 131
-    manganese: 96
-    vitB12: 45
-    calcium: 42
-    selenium: 39
-    copper: 38
-    phosphorus: 37
-    vitE: 33
-    vitB6: 32
-    zinc: 32
+    vitC: 138
+    calcium: 43
+    vitB12: 37
+    phosphorus: 34
+    selenium: 28
+    zinc: 26
     riboflavin: 25
-    vitA: 22
-    niacin: 21
-    thiamin: 20
-    folate: 20
-    potassium: 20
-    magnesium: 18
-    pantothenicAcid: 17
-    vitK: 14
-    iron: 14
+    vitB6: 23
+    vitA: 20
+    vitE: 20
+    manganese: 20
+    copper: 18
+    magnesium: 17
+    potassium: 17
+    iron: 13
+    folate: 12
+    vitK: 11
+    thiamin: 11
+    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 23.4
+    minimallyProcessedPct: 22.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -172,16 +171,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.943
+    load: 20.354
     ratios:
-      oligos: 19.586
-      fructose: 2.56
+      oligos: 18.966
+      fructose: 2.622
       polyols: 0.131
       lactose: 0.023
     perServing:
-      fructan_g: 3.772
-      gos_g: 0.145
-      excessFructose_g: 0.384
+      fructan_g: 3.651
+      gos_g: 0.142
+      excessFructose_g: 0.393
       lactose_g: 0.023
       sorbitol_g: 0.026
       mannitol_g: 0
@@ -189,8 +188,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: red onion
     grams: 10
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 30 g parmesan cheese
@@ -63,7 +63,7 @@ ingredients:
     item: red wine vinegar
     grams: 7.5
     milliliters: 7.3934
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -97,21 +97,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1978
+    energyKcal: 471
+    energyKj: 1971
     protein_g: 13.9
     fat_g: 33.7
     satFat_g: 6.8
-    carbs_g: 30.9
+    carbs_g: 30.6
     fiber_g: 5.6
-    sugar_g: 7.9
-    sodium_mg: 571
-    availableCarb_g: 25.3
+    sugar_g: 7.8
+    sodium_mg: 569
+    availableCarb_g: 25
   glycemic:
     gi: 57
     gl: 14
@@ -119,7 +119,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 2
@@ -155,7 +155,7 @@ nutrition:
     manganese: 60
     vitE: 43
     vitK: 36
-    vitC: 32
+    vitC: 31
     selenium: 30
     copper: 29
     thiamin: 24
@@ -172,24 +172,24 @@ nutrition:
     pantothenicAcid: 12
     iron: 12
   processing:
-    minimallyProcessedPct: 60.2
-    ultraProcessedPct: 26.6
+    minimallyProcessedPct: 60
+    ultraProcessedPct: 26.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.394
+    load: 7.26
     ratios:
-      oligos: 3.907
-      fructose: 5.427
+      oligos: 3.627
+      fructose: 5.433
       polyols: 0
       lactose: 0.028
     perServing:
-      fructan_g: 0.741
-      gos_g: 0.116
-      excessFructose_g: 0.814
+      fructan_g: 0.687
+      gos_g: 0.113
+      excessFructose_g: 0.815
       lactose_g: 0.028
       sorbitol_g: 0
       mannitol_g: 0
@@ -197,6 +197,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

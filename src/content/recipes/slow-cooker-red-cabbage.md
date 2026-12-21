@@ -94,14 +94,14 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
-    protein_g: 2.3
-    fat_g: 2.8
+    energyKcal: 158
+    energyKj: 660
+    protein_g: 2.5
+    fat_g: 3
     satFat_g: 0.4
-    carbs_g: 34.3
+    carbs_g: 34.4
     fiber_g: 5.3
-    sugar_g: 26
+    sugar_g: 25.9
     sodium_mg: 109
     availableCarb_g: 29
   glycemic:
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.2
-    nr: 71.4
-    lim: 17.2
+    nrf: 55.1
+    nr: 72.6
+    lim: 17.5
     penalties:
-      satFat: 1.3
-      freeSugar: 12.9
+      satFat: 1.4
+      freeSugar: 13.1
       sodium: 3
     coverage: 1
     energySources:
       - name: "Granny Smith apples"
-        pct: 27
+        pct: 26
       - name: "red cabbage"
-        pct: 24
+        pct: 25
       - name: "honey"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,24 +157,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.747
+    load: 29.491
     ratios:
-      oligos: 5.288
+      oligos: 5.108
       fructose: 25.212
-      polyols: 1.891
+      polyols: 1.724
       lactose: 0
     perServing:
-      fructan_g: 0.972
-      gos_g: 0.085
+      fructan_g: 0.949
+      gos_g: 0.073
       excessFructose_g: 3.782
       lactose_g: 0
-      sorbitol_g: 0.378
+      sorbitol_g: 0.345
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -92,7 +92,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -106,16 +106,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2392
-    protein_g: 25.1
-    fat_g: 19.1
-    satFat_g: 4.7
-    carbs_g: 81
-    fiber_g: 12.8
-    sugar_g: 3.1
-    sodium_mg: 855
-    availableCarb_g: 68.2
+    energyKcal: 561
+    energyKj: 2348
+    protein_g: 24.3
+    fat_g: 19.2
+    satFat_g: 4.8
+    carbs_g: 80.7
+    fiber_g: 12.9
+    sugar_g: 3.5
+    sodium_mg: 840
+    availableCarb_g: 67.9
   glycemic:
     gi: 46
     gl: 31
@@ -131,28 +131,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.7
-    nr: 38.4
-    lim: 10.7
+    nrf: 25.6
+    nr: 36.4
+    lim: 10.8
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 0
       sodium: 6.5
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 49
-      - name: "white beans"
-        pct: 20
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 19
+      - name: "white beans"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,21 +160,21 @@ nutrition:
     selenium: 128
     copper: 68
     zinc: 37
-    magnesium: 35
     phosphorus: 35
-    iron: 31
+    magnesium: 34
     niacin: 29
     thiamin: 27
     folate: 25
-    calcium: 23
+    iron: 24
+    calcium: 21
     pantothenicAcid: 18
     vitB6: 18
     riboflavin: 17
     vitE: 15
-    potassium: 13
+    potassium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 89.1
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,16 +182,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.387
+    load: 6.954
     ratios:
-      oligos: 7.19
-      fructose: 0.369
-      polyols: 0.001
+      oligos: 6.753
+      fructose: 0.379
+      polyols: 0
       lactose: 0.023
     perServing:
-      fructan_g: 1.306
-      gos_g: 0.537
-      excessFructose_g: 0.055
+      fructan_g: 1.221
+      gos_g: 0.533
+      excessFructose_g: 0.057
       lactose_g: 0.023
       sorbitol_g: 0
       mannitol_g: 0
@@ -199,7 +199,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

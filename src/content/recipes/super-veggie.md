@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: shiitake mushrooms
     grams: 50
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: boiled
   - raw: 1 clove garlic
@@ -120,24 +120,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2400
-    protein_g: 27.6
-    fat_g: 26.2
-    satFat_g: 5.4
-    carbs_g: 68.5
-    fiber_g: 18
-    sugar_g: 12.6
-    sodium_mg: 143
-    availableCarb_g: 50.5
+    energyKcal: 564
+    energyKj: 2358
+    protein_g: 27.5
+    fat_g: 25.9
+    satFat_g: 5.3
+    carbs_g: 66.3
+    fiber_g: 18.6
+    sugar_g: 13.2
+    sodium_mg: 115
+    availableCarb_g: 44.7
   glycemic:
-    gi: 28
-    gl: 14
+    gi: 29
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: -5
@@ -145,20 +145,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
     score: 9
     band: excellent
-    nrf: 98.8
-    nr: 105.7
-    lim: 6.8
+    nrf: 100
+    nr: 106.6
+    lim: 6.6
     penalties:
       satFat: 4.7
       freeSugar: 1
-      sodium: 1.1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "black lentils"
@@ -170,7 +170,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 276
+    vitC: 272
     vitK: 218
     manganese: 116
     copper: 98
@@ -179,42 +179,56 @@ nutrition:
     iron: 62
     pantothenicAcid: 57
     thiamin: 53
-    magnesium: 52
+    magnesium: 51
     phosphorus: 48
     riboflavin: 47
     zinc: 44
-    potassium: 39
     niacin: 38
+    potassium: 38
     vitE: 31
     choline: 29
-    calcium: 19
     selenium: 19
+    calcium: 18
   processing:
-    minimallyProcessedPct: 89.6
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 89.4
+    ultraProcessedPct: 10.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.122
+    load: 21.33
     ratios:
-      oligos: 8.781
-      fructose: 4.63
-      polyols: 13.836
+      oligos: 8.191
+      fructose: 4.34
+      polyols: 12.629
       lactose: 0.532
     perServing:
-      fructan_g: 1.088
-      gos_g: 0.928
-      excessFructose_g: 0.695
+      fructan_g: 0.984
+      gos_g: 0.913
+      excessFructose_g: 0.651
       lactose_g: 0.532
-      sorbitol_g: 1.014
-      mannitol_g: 4.52
+      sorbitol_g: 1.013
+      mannitol_g: 4.039
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

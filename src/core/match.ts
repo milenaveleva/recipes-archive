@@ -16,21 +16,13 @@ export interface FoodRecord {
   description: string;
   category?: string;
   /**
-   * Provenance of a non-USDA record (`'JP-MEXT'` for a Japanese, `'FR-CIQUAL'` for a
-   * French national-table food); absent on USDA generics. Read by the `searchFoods` tie-break to keep a
-   * national record from displacing a USDA generic on an exact score tie.
+   * The food table that leads a food USDA does not lead (`'JP-MEXT'`, `'UK-COFID'`, …), or a
+   * custom record's provenance line; absent on a USDA-led food. Read by the `searchFoods`
+   * tie-break, which prefers a USDA-led food on an exact tie.
    */
   source?: string;
-  /**
-   * A supplementary national-table record (scripts/build-national-foods.mjs: the plain
-   * ingredients of Ciqual, CoFID, AFCD, the Swiss table and Frida). These carry short,
-   * clean names that out-score the longer USDA descriptions on wording alone, while the
-   * USDA, custom and curated records carry the volume densities and the reviewed GI and
-   * polyphenol data, so `searchFoods` ranks a supplementary record SECONDARY_PENALTY lower:
-   * it wins when nothing established matches as well (mascarpone, halloumi) or when it
-   * matches clearly better.
-   */
-  secondary?: boolean;
+  /** Every food table that lent the food a value (credited by `dataSourcesFor`); absent when only its own table did. */
+  src?: string[];
   /** Per-100g nutrients. */
   n: NutrientVector;
   /** Named portion weights (e.g. "1 large" egg → 50 g) for count units. */
@@ -119,9 +111,12 @@ const SYNONYMS = new Map<string, string>([
 
 // Whole-phrase query aliases, applied to the query text before tokenizing, for dishes
 // whose name shares no identity word with the food that stands in for them: a
-// plant-based sour cream or crème fraîche is, in the bundled data, plain soy yogurt.
+// plant-based sour cream or crème fraîche is, in the bundled data, plain fermented soy dessert
+// (unsweetened soy yogurt).
 const QUERY_ALIASES: [RegExp, string][] = [
-  [/\b(?:plant(?:[\s-]*based)?|vegan|dairy[\s-]*free|soy|soya|oat)\s+(?:sour\s+cream|cr[eè]me\s+fra[iî]che)\b/gi, 'plant-based soy yogurt'],
+  [/\b(?:plant(?:[\s-]*based)?|vegan|dairy[\s-]*free|soy|soya|oat)\s+(?:sour\s+cream|cr[eè]me\s+fra[iî]che)\b/gi, 'soy dessert plain fermented'],
+  // A plant-based cooking cream is, in the bundled data, Ciqual's soy cream ('Soy "cream"').
+  [/\b(?:plant(?:[\s-]*based)?|vegan|dairy[\s-]*free|soy|soya)\s+(?:cooking\s+)?cream\b(?!\s+cheese)/gi, 'soy cream'],
   // Dry mustard is ground mustard seed; USDA names it "Spices, mustard seed, ground".
   [/\b(?:mustard\s+powder|(?:ground|dry|powdered)\s+mustard)\b/gi, 'ground mustard seed'],
   // Citrus zest is the peel ("Lemon peel, raw").
@@ -129,9 +124,9 @@ const QUERY_ALIASES: [RegExp, string][] = [
   // Ice and plain sparkling water are water ("Water, bottled, generic").
   [/^\s*(?:ice(?:\s+cubes?)?|crushed\s+ice|(?:(?:sparkling|soda|mineral|still|filtered|cold|warm|hot|boiling|lukewarm|plain|tap)\s+)?water)\s*$/gi, 'water bottled'],
   [/\b(?:butter|bibb|boston)\s+lettuce\b/gi, 'lettuce butterhead'],
-  // USDA's whole-grain buns are "Rolls, hamburger or hot dog (buns), wholemeal".
-  [/\bwhole[\s-]*(?:grain|wheat)\s+((?:hot\s*dog|hamburger|burger)\s+(?:buns?|rolls?))\b/gi, '$1 wholemeal'],
-  [/\b(?:mixed\s+(?:salad\s+)?greens|spring\s+mix|salad\s+greens|mixed\s+salad\s+leaves|mesclun)\b/gi, 'salad leaves mixed'],
+  // Whole-grain buns are "Rolls for burger/hotdog (buns), wholemeal".
+  [/\bwhole[\s-]*(?:grain|wheat)\s+(?:hot\s*dog|hamburger|burger)\s+(?:buns?|rolls?)\b/gi, 'rolls burger hotdog buns wholemeal'],
+  [/\b(?:mixed\s+(?:salad\s+)?greens|spring\s+mix|salad\s+greens|mixed\s+salad\s+leaves|mesclun)\b/gi, 'mixed leafy greens'],
   [/\b(?:(?:red\s+pepper|chil(?:l)?i|chile)\s+flakes|(?:crushed|ground)\s+red\s+pepper)\b/gi, 'spices pepper red cayenne'],
   // Ground coriander is the ground seed ("Spices, coriander seed").
   [/\b(?:ground\s+coriander|coriander\s+powder)\b/gi, 'coriander seed'],
@@ -210,12 +205,6 @@ function scoreMatch(queryTokens: string[], food: FoodRecord, requireAll: boolean
   return matched === 0 ? Math.min(raw, 0.5) : raw;
 }
 
-/** National-table source tags (a custom food's free-text `source` is not one). */
-export const NATIONAL_SOURCES = new Set(['JP-MEXT', 'FR-CIQUAL', 'UK-COFID', 'AU-AFCD', 'CH-SWISS', 'DK-FRIDA']);
-
-/** Rank-only penalty on a supplementary national record (see `FoodRecord.secondary`). */
-export const SECONDARY_PENALTY = 0.2;
-
 /*
  * Rank-only adjustments for the form and state a description names (none changes a match's
  * score or confidence, only the order of the candidates). USDA lists many forms of one food
@@ -266,6 +255,17 @@ function formAdjust(queryText: string, food: FoodRecord): number {
   }
   return adj;
 }
+
+/**
+ * Rank-only nudge toward a food a recipe line can weigh: one carrying a burnt-in volume density
+ * (`per100g`) or a household portion (not a bare "portion" or "serving"). Among foods that match a line about equally well, the
+ * documented one converts a cup, a spoon or a count to grams; most foods without either are
+ * short table names ("Cream", "Potato gnocchi, raw") that the precision term would otherwise
+ * favour over the fuller record of the plain food.
+ */
+const WEIGHABLE_BONUS = 0.1;
+const GENERIC_PORTION = /\b(portion|serving)\b/i;
+const weighable = (food: FoodRecord) => !!food.per100g || !!food.portions?.some((p) => !GENERIC_PORTION.test(p.label));
 
 function confidenceFor(score: number): MatchConfidence {
   if (score >= 0.85) return 'high';
@@ -318,7 +318,7 @@ export function searchFoods(
         // a better one to the top (where it would block auto-selection); `score`/
         // confidence stay the textual match.
         const boosted = preferIds && food.fdcId != null && preferIds.has(food.fdcId) && score >= 0.55;
-        let ranked = (boosted ? score + 0.05 : score) - (food.secondary ? SECONDARY_PENALTY : 0) + formAdjust(queryText, food);
+        let ranked = (boosted ? score + 0.05 : score) + formAdjust(queryText, food) + (weighable(food) ? WEIGHABLE_BONUS : 0);
         if (steer.length) {
           const desc = new Set(tokenize(food.description));
           ranked += 0.05 * steer.filter((t) => desc.has(t)).length;
@@ -331,8 +331,8 @@ export function searchFoods(
       // burnt-in density), so a volume amount always converts to grams; then the
       // higher TRUE (uncapped) score, so a focused name ("Beets") outranks one that
       // merely leads with the same noun ("Beet greens") once both saturate the
-      // displayed 1.0 cap; then, on an exact tie, a domestic (USDA) record over a
-      // national-table one, so a higher-band national fdcId (81_000_000+) never wins
+      // displayed 1.0 cap; then, on an exact tie, a USDA-led food over one another table
+      // or a custom record leads, so a higher-band national fdcId (81_000_000+) never wins
       // the id tie-break below and displaces the USDA generic (a regional food wins a
       // regional term by out-scoring, not by id); then the higher fdcId — Foundation
       // foods carry the larger ids and the fuller nutrient analyses.
@@ -341,13 +341,17 @@ export function searchFoods(
           b.ranked - a.ranked ||
           (b.food.per100g ? 1 : 0) - (a.food.per100g ? 1 : 0) ||
           b.raw - a.raw ||
-          (NATIONAL_SOURCES.has(b.food.source ?? '') ? 0 : 1) - (NATIONAL_SOURCES.has(a.food.source ?? '') ? 0 : 1) ||
+          (b.food.source ? 0 : 1) - (a.food.source ? 0 : 1) ||
           (b.food.fdcId ?? 0) - (a.food.fdcId ?? 0),
       );
   // Note tokens go BEFORE item tokens so the item's last word stays the overall
   // head-noun — the leads/head ranking then favours a food whose identity is the
   // item ("Cream, …") over one led by the note word ("Toppings, … cream").
   let ranked = noteTokens.length ? rank([...noteTokens, ...itemTokens], true) : [];
+  // A note pass that finds only weak guesses (a compound-word reach, "black beans, dry" →
+  // "Soybeans, black, … dry") gives way to the passes below, so the note never sinks a line
+  // whose item alone matches well.
+  if (ranked.every((m) => confidenceFor(m.score) === 'low')) ranked = [];
   // Soft re-rank: the note may carry identity ("milk", note "…I used soy") that no
   // single food satisfies together with the item under the strict AND rule. Before
   // dropping the note entirely, try a relaxed note+item match so that identity still

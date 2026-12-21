@@ -96,7 +96,7 @@ ingredients:
     item: fine salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -111,27 +111,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2396
-    protein_g: 18.8
-    fat_g: 25
+    energyKcal: 566
+    energyKj: 2370
+    protein_g: 18.6
+    fat_g: 25.6
     satFat_g: 5.7
-    carbs_g: 76.6
-    fiber_g: 12.6
-    sugar_g: 15.2
-    sodium_mg: 455
-    availableCarb_g: 63.9
+    carbs_g: 73.2
+    fiber_g: 11.5
+    sugar_g: 13.1
+    sodium_mg: 423
+    availableCarb_g: 61.7
   glycemic:
-    gi: 58
-    gl: 37
+    gi: 59
+    gl: 36
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -142,45 +142,45 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.6
-    nr: 47.2
-    lim: 8.6
+    nrf: 35
+    nr: 43.4
+    lim: 8.4
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 48
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 18
       - name: "shelled plain pistachios"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 180
     manganese: 119
     copper: 76
-    magnesium: 38
     niacin: 36
+    magnesium: 36
     zinc: 36
     phosphorus: 33
     thiamin: 32
     vitB6: 31
-    vitC: 29
     folate: 29
-    vitE: 28
-    iron: 26
-    potassium: 25
+    vitE: 26
+    vitC: 25
+    potassium: 23
     pantothenicAcid: 22
-    vitA: 21
+    iron: 22
     selenium: 21
-    calcium: 20
+    calcium: 19
+    vitA: 15
     riboflavin: 15
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,23 +188,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.263
+    load: 7.213
     ratios:
-      oligos: 6.204
-      fructose: 1.685
-      polyols: 0.433
+      oligos: 6.172
+      fructose: 1.752
+      polyols: 0.331
       lactose: 0
     perServing:
-      fructan_g: 0.879
-      gos_g: 0.936
-      excessFructose_g: 0.253
+      fructan_g: 0.867
+      gos_g: 0.938
+      excessFructose_g: 0.263
       lactose_g: 0
       sorbitol_g: 0.003
-      mannitol_g: 0.084
+      mannitol_g: 0.063
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

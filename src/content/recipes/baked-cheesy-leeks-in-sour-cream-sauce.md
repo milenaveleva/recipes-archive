@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: trappista cheese
     grams: 150
-    fdcId: 173419
+    fdcId: 84002448
     matchConfidence: medium
     cooking: baked
   - raw: 200 g plant-based sour cream
@@ -97,7 +97,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp ground black pepper
@@ -130,16 +130,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1486
-    protein_g: 16.2
-    fat_g: 18.3
-    satFat_g: 8.1
-    carbs_g: 34
-    fiber_g: 4.7
+    energyKcal: 356
+    energyKj: 1488
+    protein_g: 17.1
+    fat_g: 17.8
+    satFat_g: 7.5
+    carbs_g: 33.2
+    fiber_g: 4.8
     sugar_g: 7.2
-    sodium_mg: 1266
-    availableCarb_g: 29.3
+    sodium_mg: 1228
+    availableCarb_g: 28.3
   glycemic:
     gi: 63
     gl: 18
@@ -147,28 +147,28 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 25
+    measuredGiPct: 26
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 4
-    band: low
-    nrf: 30.5
-    nr: 57.7
-    lim: 27.2
+    score: 5
+    band: moderate
+    nrf: 32.3
+    nr: 58.3
+    lim: 26
     penalties:
-      satFat: 11.4
+      satFat: 10.6
       freeSugar: 0.3
-      sodium: 15.5
+      sodium: 15
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -183,24 +183,24 @@ nutrition:
     vitK: 101
     manganese: 60
     copper: 35
-    calcium: 31
-    vitA: 27
+    calcium: 33
+    vitA: 26
     vitB6: 26
     phosphorus: 26
     folate: 25
-    iron: 25
     vitC: 24
+    iron: 24
     selenium: 22
+    vitE: 20
+    magnesium: 20
     zinc: 20
-    vitE: 19
     riboflavin: 19
-    magnesium: 19
     thiamin: 15
     vitB12: 13
-    potassium: 11
     niacin: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 46.9
+    minimallyProcessedPct: 46.6
     ultraProcessedPct: 14.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -208,16 +208,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.276
+    load: 45.917
     ratios:
-      oligos: 44.076
-      fructose: 4.196
+      oligos: 43.712
+      fructose: 4.206
       polyols: 0.114
       lactose: 0.09
     perServing:
-      fructan_g: 8.474
-      gos_g: 0.423
-      excessFructose_g: 0.629
+      fructan_g: 8.393
+      gos_g: 0.437
+      excessFructose_g: 0.631
       lactose_g: 0.09
       sorbitol_g: 0.002
       mannitol_g: 0.021
@@ -225,7 +225,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

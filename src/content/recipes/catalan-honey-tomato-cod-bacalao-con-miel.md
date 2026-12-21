@@ -91,7 +91,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -115,18 +115,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1462
+    energyKcal: 349
+    energyKj: 1460
     protein_g: 30.1
     fat_g: 15.1
     satFat_g: 2.2
-    carbs_g: 24.9
+    carbs_g: 24.7
     fiber_g: 3.5
     sugar_g: 14.5
-    sodium_mg: 935
-    availableCarb_g: 21.4
+    sodium_mg: 924
+    availableCarb_g: 21.2
   glycemic:
-    gi: 33
+    gi: 32
     gl: 7
     giBand: low
     glBand: low
@@ -148,12 +148,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 36.9
-    nr: 56.6
-    lim: 19.7
+    nr: 56.5
+    lim: 19.6
     penalties:
       satFat: 3.1
       freeSugar: 5
-      sodium: 11.6
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "cod fillet"
@@ -193,16 +193,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.293
+    load: 10.727
     ratios:
-      oligos: 8.252
-      fructose: 5.774
+      oligos: 7.682
+      fructose: 5.783
       polyols: 0.307
       lactose: 0
     perServing:
-      fructan_g: 1.582
-      gos_g: 0.097
-      excessFructose_g: 0.866
+      fructan_g: 1.48
+      gos_g: 0.085
+      excessFructose_g: 0.868
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.061
@@ -210,6 +210,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

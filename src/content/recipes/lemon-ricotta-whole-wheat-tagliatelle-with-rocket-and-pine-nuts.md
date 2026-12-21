@@ -87,7 +87,7 @@ ingredients:
     item: fine salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: ¾ tsp ground black pepper
@@ -101,18 +101,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 760
-    energyKj: 3178
+    energyKcal: 759
+    energyKj: 3176
     protein_g: 29.9
     fat_g: 42.4
     satFat_g: 12.9
-    carbs_g: 73.3
+    carbs_g: 73.2
     fiber_g: 9.1
     sugar_g: 4.8
-    sodium_mg: 1437
-    availableCarb_g: 64.2
+    sodium_mg: 1420
+    availableCarb_g: 64
   glycemic:
-    gi: 43
+    gi: 44
     gl: 28
     giBand: low
     glBand: medium
@@ -134,12 +134,12 @@ nutrition:
     score: 3
     band: low
     nrf: 21.2
-    nr: 38.1
-    lim: 16.9
+    nr: 38
+    lim: 16.8
     penalties:
       satFat: 8.5
       freeSugar: 0.1
-      sodium: 8.2
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -169,7 +169,7 @@ nutrition:
     folate: 25
     iron: 24
     vitB6: 23
-    vitC: 19
+    vitC: 18
     potassium: 14
   processing:
     minimallyProcessedPct: 69.3
@@ -177,19 +177,19 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.692
+    load: 3.419
     ratios:
-      oligos: 3.286
-      fructose: 0.512
+      oligos: 3.011
+      fructose: 0.518
       polyols: 0
       lactose: 0.3
     perServing:
-      fructan_g: 0.65
-      gos_g: 0.1
-      excessFructose_g: 0.077
+      fructan_g: 0.596
+      gos_g: 0.099
+      excessFructose_g: 0.078
       lactose_g: 0.3
       sorbitol_g: 0
       mannitol_g: 0
@@ -197,6 +197,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

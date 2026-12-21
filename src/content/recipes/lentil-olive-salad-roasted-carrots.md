@@ -81,7 +81,7 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 200 g black lentils, dry
@@ -112,7 +112,7 @@ ingredients:
     item: red wine vinegar
     grams: 14.9
     milliliters: 14.7868
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp Dijon mustard
@@ -187,16 +187,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2711
-    protein_g: 25
+    energyKcal: 647
+    energyKj: 2708
+    protein_g: 25.1
     fat_g: 28.4
     satFat_g: 3.4
-    carbs_g: 81.5
-    fiber_g: 16.3
+    carbs_g: 81.4
+    fiber_g: 16.4
     sugar_g: 22.3
     sodium_mg: 1045
-    availableCarb_g: 65.1
+    availableCarb_g: 65
   glycemic:
     gi: 40
     gl: 26
@@ -207,7 +207,7 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -217,10 +217,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
-    nr: 57.9
+    score: 7
+    band: high
+    nrf: 46.7
+    nr: 58.1
     lim: 11.4
     penalties:
       satFat: 2.6
@@ -248,7 +248,7 @@ nutrition:
     vitB6: 33
     riboflavin: 32
     zinc: 31
-    magnesium: 29
+    magnesium: 30
     phosphorus: 29
     pantothenicAcid: 26
     potassium: 23
@@ -266,16 +266,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.122
+    load: 16.981
     ratios:
-      oligos: 13.146
-      fructose: 6.73
-      polyols: 1.222
+      oligos: 13.003
+      fructose: 6.735
+      polyols: 1.221
       lactose: 0
     perServing:
-      fructan_g: 2.235
-      gos_g: 0.926
-      excessFructose_g: 1.009
+      fructan_g: 2.219
+      gos_g: 0.91
+      excessFructose_g: 1.01
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0.241
@@ -283,7 +283,15 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

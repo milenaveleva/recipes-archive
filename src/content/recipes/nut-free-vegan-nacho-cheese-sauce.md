@@ -48,7 +48,7 @@ ingredients:
     item: balsamic vinegar
     grams: 16
     milliliters: 14.7868
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: raw
   - raw: 75 ml water
@@ -156,21 +156,21 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 128
-    energyKj: 534
+    energyKj: 535
     protein_g: 5.1
     fat_g: 2.3
-    satFat_g: 0.4
-    carbs_g: 23.4
+    satFat_g: 0.3
+    carbs_g: 23.5
     fiber_g: 3.6
-    sugar_g: 2.9
-    sodium_mg: 572
-    availableCarb_g: 19.8
+    sugar_g: 3.1
+    sodium_mg: 571
+    availableCarb_g: 19.9
   glycemic:
     gi: 64
     gl: 13
@@ -178,7 +178,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: C
     points: 4
@@ -186,24 +186,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 7
     band: high
-    nrf: 59.3
-    nr: 80.1
-    lim: 20.9
+    nrf: 58.8
+    nr: 79.5
+    lim: 20.8
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 19.5
+      sodium: 19.4
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 53
+        pct: 52
       - name: "tahini"
         pct: 17
       - name: "nutritional yeast"
@@ -224,7 +224,7 @@ nutrition:
     riboflavin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 93.8
+    minimallyProcessedPct: 93.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -232,16 +232,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.532
+    load: 3.54
     ratios:
-      oligos: 3.176
-      fructose: 0.518
-      polyols: 0.194
+      oligos: 3.175
+      fructose: 0.536
+      polyols: 0.193
       lactose: 0
     perServing:
       fructan_g: 0.6
-      gos_g: 0.062
-      excessFructose_g: 0.078
+      gos_g: 0.061
+      excessFructose_g: 0.08
       lactose_g: 0
       sorbitol_g: 0.014
       mannitol_g: 0.025
@@ -249,8 +249,11 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

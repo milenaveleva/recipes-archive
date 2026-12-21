@@ -62,16 +62,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 630
-    energyKj: 2638
-    protein_g: 42
-    fat_g: 47.1
-    satFat_g: 25
-    carbs_g: 9.4
+    energyKcal: 628
+    energyKj: 2627
+    protein_g: 44
+    fat_g: 45.3
+    satFat_g: 24.6
+    carbs_g: 9.1
     fiber_g: 0
-    sugar_g: 4
-    sodium_mg: 1545
-    availableCarb_g: 9.3
+    sugar_g: 3.8
+    sodium_mg: 1539
+    availableCarb_g: 9.1
   glycemic:
     gi: 10
     gl: 1
@@ -93,19 +93,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.7
-    nr: 32.3
-    lim: 30.5
+    nrf: 2.6
+    nr: 32.9
+    lim: 30.3
     penalties:
-      satFat: 19.9
+      satFat: 19.6
       freeSugar: 0
       sodium: 10.7
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 56
+        pct: 55
       - name: "smoked salmon slices"
-        pct: 32
+        pct: 33
       - name: "ricotta"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -116,13 +116,13 @@ nutrition:
     selenium: 124
     niacin: 53
     copper: 48
-    vitA: 46
     pantothenicAcid: 46
+    vitA: 44
     riboflavin: 43
     phosphorus: 38
     vitB6: 35
     choline: 35
-    vitE: 22
+    vitE: 23
     calcium: 17
     magnesium: 12
     potassium: 12
@@ -136,23 +136,28 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.907
+    load: 3.711
     ratios:
-      oligos: 0.005
+      oligos: 0.004
       fructose: 0.019
       polyols: 0
-      lactose: 3.895
+      lactose: 3.699
     perServing:
       fructan_g: 0.001
       gos_g: 0
       excessFructose_g: 0.003
-      lactose_g: 3.895
+      lactose_g: 3.699
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -38,7 +38,7 @@ ingredients:
     item: yellow onion
     note: cut into wedges
     grams: 150
-    fdcId: 790646
+    fdcId: 91000344
     matchConfidence: high
     cooking: baked
   - raw: 6 sage leaves, fresh, optional
@@ -103,24 +103,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1198
-    protein_g: 9.9
+    energyKcal: 284
+    energyKj: 1190
+    protein_g: 10
     fat_g: 6.1
     satFat_g: 0.9
-    carbs_g: 53.3
-    fiber_g: 11
-    sugar_g: 10.4
+    carbs_g: 52.8
+    fiber_g: 11.2
+    sugar_g: 10
     sodium_mg: 547
-    availableCarb_g: 42.3
+    availableCarb_g: 41.6
   glycemic:
     gi: 49
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -1
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 117
-    nr: 127.1
-    lim: 10
+    nrf: 116.9
+    nr: 127.2
+    lim: 10.3
     penalties:
       satFat: 1.6
-      freeSugar: 0.1
-      sodium: 8.3
+      freeSugar: 0.3
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "butternut squash (about 1.4 kg)"
@@ -155,7 +155,7 @@ nutrition:
   micronutrients:
     vitA: 132
     manganese: 52
-    vitC: 51
+    vitC: 49
     copper: 41
     vitB6: 33
     magnesium: 32
@@ -167,11 +167,11 @@ nutrition:
     iron: 21
     niacin: 20
     phosphorus: 16
-    calcium: 12
     zinc: 12
+    calcium: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 96.9
+    minimallyProcessedPct: 96.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,16 +179,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.813
+    load: 28.447
     ratios:
-      oligos: 22.333
-      fructose: 0.153
+      oligos: 20.951
+      fructose: 0.184
       polyols: 14.806
       lactose: 0
     perServing:
-      fructan_g: 3.511
-      gos_g: 1.511
-      excessFructose_g: 0.023
+      fructan_g: 3.241
+      gos_g: 1.505
+      excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 2.961
@@ -196,7 +196,19 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

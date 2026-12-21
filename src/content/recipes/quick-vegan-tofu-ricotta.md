@@ -29,7 +29,7 @@ ingredients:
     item: yellow onion
     note: chopped
     grams: 110
-    fdcId: 790646
+    fdcId: 91000344
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic, minced
@@ -82,23 +82,23 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 91
+    energyKcal: 90
     energyKj: 379
-    protein_g: 7
+    protein_g: 7.1
     fat_g: 5.5
     satFat_g: 0.9
-    carbs_g: 5.1
+    carbs_g: 5.2
     fiber_g: 1.5
-    sugar_g: 2
-    sodium_mg: 268
+    sugar_g: 1.7
+    sodium_mg: 265
     availableCarb_g: 3.6
   glycemic:
-    gi: 34
+    gi: 33
     gl: 1
     giBand: low
     glBand: low
@@ -119,17 +119,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.8
-    nr: 65.2
-    lim: 18.3
+    nrf: 47.1
+    nr: 65.3
+    lim: 18.2
     penalties:
       satFat: 4.9
       freeSugar: 0.6
-      sodium: 12.9
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 53
+        pct: 54
       - name: "extra virgin olive oil"
         pct: 22
       - name: "yellow onion"
@@ -140,8 +140,8 @@ nutrition:
     manganese: 20
     thiamin: 19
     copper: 16
+    calcium: 14
     selenium: 14
-    calcium: 13
     pantothenicAcid: 12
   processing:
     minimallyProcessedPct: 40
@@ -152,15 +152,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.494
+    load: 4.357
     ratios:
-      oligos: 4.403
+      oligos: 4.266
       fructose: 0.182
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.806
-      gos_g: 0.1
+      fructan_g: 0.779
+      gos_g: 0.099
       excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0
@@ -169,8 +169,15 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

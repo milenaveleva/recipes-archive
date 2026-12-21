@@ -107,29 +107,29 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2092
-    protein_g: 18.9
-    fat_g: 20.9
+    energyKcal: 504
+    energyKj: 2108
+    protein_g: 18.8
+    fat_g: 21.1
     satFat_g: 3.8
-    carbs_g: 67
+    carbs_g: 66.6
     fiber_g: 10.4
     sugar_g: 4
-    sodium_mg: 182
-    availableCarb_g: 56.6
+    sodium_mg: 181
+    availableCarb_g: 55.9
   glycemic:
-    gi: 47
+    gi: 48
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 49.2
+    nrf: 43.2
+    nr: 48.6
     lim: 5.4
     penalties:
       satFat: 3.8
@@ -158,7 +158,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 16
       - name: "walnuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,7 +178,7 @@ nutrition:
     pantothenicAcid: 22
     iron: 19
     vitE: 17
-    calcium: 16
+    calcium: 15
   processing:
     minimallyProcessedPct: 92.2
     ultraProcessedPct: 0
@@ -188,15 +188,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.664
+    load: 4.531
     ratios:
-      oligos: 3.064
-      fructose: 1.421
+      oligos: 2.843
+      fructose: 1.42
       polyols: 1.6
       lactose: 0.179
     perServing:
-      fructan_g: 0.518
-      gos_g: 0.167
+      fructan_g: 0.475
+      gos_g: 0.166
       excessFructose_g: 0.213
       lactose_g: 0.179
       sorbitol_g: 0.32
@@ -205,6 +205,20 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

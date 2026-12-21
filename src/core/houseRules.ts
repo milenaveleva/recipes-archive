@@ -552,7 +552,7 @@ export const HOUSE_FOODS = {
   wholeWheatBread: 172688,
   wholeWheatBreadcrumbs: 9000124,
   lemonJuice: 167747,
-  redWineVinegar: 172240,
+  redWineVinegar: 92012119,
   lowSodiumSoySauce: 172473,
   almondMilk: 9000101,
   soyMilk: 9000102,
@@ -560,7 +560,7 @@ export const HOUSE_FOODS = {
 } as const;
 
 /** USDA coconut-milk records the house rules move to reduced-fat coconut milk (canned, frozen, raw). */
-const FULL_FAT_COCONUT_MILK: ReadonlySet<number> = new Set([170173, 169409, 170172]);
+const FULL_FAT_COCONUT_MILK: ReadonlySet<number> = new Set([170173, 169409, 94383025]);
 
 /** Coconut products that are not coconut milk, even when matched to a coconut-milk record as a proxy. */
 const NOT_COCONUT_MILK = /\b(yogh?urt|cream|powder|water|beverage|drink)\b/i;
@@ -581,22 +581,27 @@ function isReducedFatCoconutMilk(item: string, fdcId?: number | null): boolean {
 }
 
 /**
- * Fortified USDA plant drinks → the unfortified record the house milks match: the house plant
- * milks carry no added vitamins or minerals (scripts/build-unfortified-plant-milks.mjs).
- * 82018905, the Ciqual oat drink, maps too: its record lacks protein and most micronutrients.
+ * Fortified plant drinks (USDA and the national tables) → the unfortified record the house milks
+ * match: the house plant milks carry no added vitamins or minerals
+ * (scripts/build-unfortified-plant-milks.mjs).
  */
 export const UNFORTIFIED_PLANT_MILK: Readonly<Record<number, number>> = {
-  174832: HOUSE_FOODS.almondMilk,
-  1999631: HOUSE_FOODS.almondMilk,
-  2257045: HOUSE_FOODS.almondMilk,
-  1999630: HOUSE_FOODS.soyMilk,
-  2257046: HOUSE_FOODS.oatMilk,
-  82018905: HOUSE_FOODS.oatMilk,
+  174832: HOUSE_FOODS.almondMilk, // Milk, almond, unsweetened, shelf stable
+  92013099: HOUSE_FOODS.almondMilk, // Almond based beverage, with calcium and vitamins
+  95327475: HOUSE_FOODS.almondMilk, // Almond drink, no sugars (calcium-fortified)
+  89034738: HOUSE_FOODS.almondMilk, // Almond drink, unsweetened (calcium-fortified)
+  92013123: HOUSE_FOODS.oatMilk, // Oat based beverage, with calcium and vitamin D
+  92013068: HOUSE_FOODS.oatMilk, // Oat based beverage, with calcium and vitamins
+  92013124: HOUSE_FOODS.oatMilk, // Oat based beverage, with iodine, calcium, vitamins
+  95353467: HOUSE_FOODS.oatMilk, // Oat drink, no sugars (calcium-fortified)
+  92013067: HOUSE_FOODS.soyMilk, // Soy based beverage, with calcium and vitamins
+  89030207: HOUSE_FOODS.soyMilk, // Soya drink, calcium
+  89031246: HOUSE_FOODS.soyMilk, // Soya drink, vitamins
 };
 
 /**
  * Records the matcher tends to pick for a generic line, and the record the line means: a
- * variety or form USDA lists first (Florida avocado, grape tomatoes, baby zucchini, the CoFID
+ * variety or form USDA lists first (Florida avocado, grape tomatoes, baby zucchini, the merged
  * courgette, which carries no portion weights, frozen sweet
  * potato, nonfat yogurt), a cooked record for a line stored raw, or a near-namesake (grapeseed
  * for rapeseed oil, maitake for cremini, fresh herb for a dried one). `when` must match the line
@@ -604,20 +609,16 @@ export const UNFORTIFIED_PLANT_MILK: Readonly<Record<number, number>> = {
  */
 export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; when?: RegExp; unless?: RegExp }[]>> = {
   171707: [{ to: 171705, unless: /\bflorida\b/i }],
-  83130627: [{ to: 169291 }],
+  81006116: [{ to: 169291 }],
   321360: [{ to: 170457, unless: /\b(grape|cherry)\b/i }],
   168565: [{ to: 169291, unless: /\bbaby\b/i }],
   169306: [{ to: 168482, unless: /\bfrozen\b/i }],
-  330137: [{ to: HOUSE_FOODS.greekYogurt, unless: /non-?fat|fat-free|\b0 ?%|skimmed|\bskyr\b/i }],
-  2647437: [{ to: 171284, unless: /non-?fat|fat-free|\b0 ?%|skimmed/i }],
-  168411: [{ to: 168410, unless: /\b(cooked|prepared)\b/i }],
-  172186: [{ to: 171287, when: /\beggs?\b/i, unless: /\b(yolks?|whites?)\b/i }],
-  172185: [{ to: 171287, when: /\beggs?\b/i, unless: /\b(yolks?|whites?)\b/i }],
+  170894: [{ to: HOUSE_FOODS.greekYogurt, unless: /non-?fat|fat-free|\b0 ?%|skimmed|\bskyr\b/i }],
+  81013054: [{ to: 81013025, unless: /non-?fat|fat-free|\b0 ?%|skimmed/i }],
+  168411: [{ to: 81006017, unless: /\b(cooked|prepared)\b/i }],
   172184: [{ to: 171287, when: /\beggs?\b/i, unless: /\b(yolks?|whites?)\b/i }],
   173428: [{ to: 171287, when: /\beggs?\b/i, unless: /\b(yolks?|whites?|dried|powder(ed)?)\b/i }],
-  170004: [{ to: 790646, unless: /saut|caramel/i }],
-  173928: [{ to: 171688, when: /\bapples?\b/i, unless: /\b(cooked|stewed|boiled)\b/i }],
-  171028: [{ to: 172336, when: /\b(rapeseed|canola)\b/i }],
+  171028: [{ to: 84006159, when: /\b(rapeseed|canola)\b/i }],
   169403: [
     { to: 168434, when: /\b(cremini|crimini|brown|chestnut) mushrooms?\b/i },
     { to: 169251, when: /\bmushrooms?\b/i, unless: /\b(maitake|hen[- ]of[- ]the[- ]woods|wild)\b/i },
@@ -627,10 +628,22 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   9000119: [{ to: 171328, when: /\bdried\b/i }],
   172232: [{ to: 171317, when: /\bdried\b/i }],
   167714: [{ to: 170148, when: /\bhemp\b/i }],
-  173430: [{ to: 172470, when: /\bpeanut butter\b/i }],
+  84001971: [{ to: 172470, when: /\bpeanut butter\b/i }],
   174294: [{ to: 172470, when: /\b(unsalted|no salt|without salt|salt-free)\b/i }],
   170053: [{ to: 168570, when: /\bdried (red )?chil/i }],
   170935: [{ to: 82011069, when: /\bfresh\b|\bleaves\b/i, unless: /\b(dried|ground|rubbed)\b/i }],
+  // Salt and plain yogurt: the plain record over a variant listed under the same name.
+  89035555: [{ to: 94402918 }],
+  89000036: [{ to: 94402918, unless: /\blow[- ]sodium\b|\breduced[- ]salt\b/i }],
+  9000159: [{ to: 94402918, unless: /\bblack salt\b|\bkala namak\b/i }],
+  170887: [{ to: 81013025, unless: /\bskim|non-?fat|fat-free|\b0 ?%/i }],
+  170886: [{ to: 81013025, unless: /\blow[- ]?fat\b|\blight\b|\b[12](\.\d)? ?%/i }],
+  // A form or variety the matcher prefers for a generic line: the plain record unless named.
+  168436: [{ to: 91007034, unless: /\bdried\b/i }],
+  94413228: [{ to: 170187, unless: /\bground\b/i }],
+  172338: [{ to: 171017, unless: /\bhigh[- ]oleic\b/i }],
+  86001725: [{ to: 81001167, unless: /\bred\b/i }],
+  89000119: [{ to: 169738, unless: /\bmacaroni\b/i }],
 };
 
 /**
@@ -640,73 +653,47 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
  * VARIANT_RECORDS; the line keeps its grams.
  */
 export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
-  169919: 169097, // Oranges, raw, with peel → Oranges, raw, all commercial varieties
   170108: 2258590, // Peppers, sweet, red, raw → Peppers, bell, red, raw
   168166: 168165, // Raisins, seeded → Raisins, dark, seedless
   168173: 167762, // Strawberries, frozen, unsweetened → Strawberries, raw
   168209: 167755, // Raspberries, frozen, red, unsweetened → Raspberries, raw
-  169383: 2258589, // Peppers, sweet, yellow, raw → Peppers, bell, yellow, raw
+  81006249: 2258589, // Peppers, sweet, yellow, raw → Peppers, bell, yellow, raw
   169968: 170379, // Broccoli, frozen, chopped, unprepared → Broccoli, raw
   170016: 170419, // Peas, green, frozen, unprepared → Peas, green, raw
   170028: 170026, // Potatoes, white, flesh and skin, raw → Potatoes, flesh and skin, raw
-  170152: 170150, // Seeds, sesame seed kernels, toasted, without  → Seeds, sesame seeds, whole, dried
+  170152: 169412, // Seeds, sesame seed kernels, toasted, without  → Seeds, sesame seeds, whole, dried
   170158: 170567, // Nuts, almonds, dry roasted, without salt adde → Nuts, almonds
   170185: 170184, // Nuts, pistachio nuts, dry roasted, without sa → Nuts, pistachio nuts, raw
   170189: 169410, // Seeds, sesame butter, tahini, from roasted an → Seeds, sesame butter, tahini, from raw and st
-  170459: 2685580, // Tomato products, canned, paste, without salt  → Tomato, paste, canned, without salt added
   170557: 170556, // Seeds, pumpkin and squash seed kernels, roast → Seeds, pumpkin and squash seed kernels, dried
   170568: 170567, // Nuts, almonds, blanched → Nuts, almonds
   170579: 170170, // Nuts, coconut meat, dried (desiccated), toast → Nuts, coconut meat, dried (desiccated), not s
-  171247: 170848, // Cheese, parmesan, grated → Cheese, parmesan, hard
   171706: 171705, // Avocados, raw, California → Avocados, raw, all commercial varieties
   171726: 168191, // Dates, deglet noor → Dates, medjool
   173734: 175186, // Beans, black, mature seeds, raw → Beans, black turtle, mature seeds, raw
-  173806: 2515376, // Peanuts, all types, dry-roasted, without salt → Peanuts, raw
-  174263: 2515376, // Peanuts, spanish, raw → Peanuts, raw
+  173806: 172430, // Peanuts, all types, dry-roasted, without salt → Peanuts, raw
+  174263: 172430, // Peanuts, spanish, raw → Peanuts, raw
   174928: 9000124, // Bread, crumbs, dry, grated, plain → Bread crumbs, whole-wheat, dry
   175193: 173744, // Beans, kidney, all types, mature seeds, raw → Beans, kidney, red, mature seeds, raw
-  323604: 171287, // Egg, whole, raw, frozen, pasteurized → Egg, whole, raw, fresh
+  172202: 171287, // Egg, whole, raw, frozen, pasteurized → Egg, whole, raw, fresh
   748967: 171287, // Eggs, Grade A, Large, egg whole → Egg, whole, raw, fresh
-  1999632: 168462, // Spinach, baby → Spinach, raw
-  2346392: 170591, // Nuts, pine nuts, raw → Nuts, pine nuts, dried
-  2346393: 170567, // Nuts, almonds, whole, raw → Nuts, almonds
-  2515375: 170581, // Nuts, hazelnuts or filberts, raw → Nuts, hazelnuts or filberts
-  2644282: 173756, // Chickpeas, (garbanzo beans, bengal gram), dry → Chickpeas (garbanzo beans, bengal gram), matu
-  2644283: 172420, // Lentils, dry → Lentils, raw
-  2685572: 170390, // Cabbage, bok choy, raw → Cabbage, chinese (pak-choi), raw
+  84008749: 168462, // Spinach, baby → Spinach, raw
   2685578: 170501, // Tomatoes, whole, canned, solids and liquids,  → Tomatoes, crushed, canned
-  82002013: 169098, // Orange juice, freshly squeezed → Orange juice, raw
-  82004101: 168482, // Sweet potato, raw → Sweet potato, raw, unprepared
-  82009340: 168874, // Quinoa, raw → Quinoa, uncooked
-  82011027: 173475, // Mint, fresh → Spearmint, fresh
-  82011052: 171321, // Spices, cloves → Spices, cloves, ground
-  82011083: 173468, // Salt, grey sea → Salt, table
-  82013018: 169134, // Pomegranate, arils, raw → Pomegranates, raw
-  82015026: 170182, // Pecans → Nuts, pecans
+  84005700: 173475, // Mint, fresh → Spearmint, fresh
+  82011083: 94402918, // Salt, grey sea → Salt, table
   82015044: 170184, // Pistachios, roasted → Nuts, pistachio nuts, raw
   82015054: 170162, // Cashews, roasted, unsalted → Nuts, cashew nuts, raw
-  82020023: 169988, // Celery, stalk, raw → Celery, raw
-  82020183: 169957, // Mung bean sprouts, raw → Mung beans, mature seeds, sprouted, raw
-  82020218: 168421, // Kale, curly, raw → Kale, raw
-  82020501: 175202, // Beans, white (haricot), mature seeds, dry → Beans, white, mature seeds, raw
-  82020525: 173744, // Beans, kidney, red, mature seeds, dry → Beans, kidney, red, mature seeds, raw
-  82020535: 174284, // Lentils, red, dry → Lentils, pink or red, raw
+  81006119: 169988, // Celery, stalk, raw → Celery, raw
+  83130234: 168421, // Kale, curly, raw → Kale, raw
   82025948: 9000130, // Broth, vegetable, from dehydrated, reconstitu → Broth, vegetable, low sodium, ready to serve
-  82031074: 170273, // Chocolate, dark, at least 70% cocoa → Chocolate, dark, 70-85% cacao solids
-  83120490: 82019584, // Cheese, Mascarpone → Cheese, mascarpone
-  83130336: 169279, // Sauerkraut, drained → Sauerkraut, canned, solids and liquids
-  83130627: 169291, // Courgette, raw → Squash, summer, zucchini, includes skin, raw
-  83140371: 2710831, // Kiwi fruit, flesh only, raw → Kiwifruit (kiwi), green, peeled, raw
-  83140811: 170162, // Cashew nuts, kernel only, plain → Nuts, cashew nuts, raw
+  88291462: 169279, // Sauerkraut, drained → Sauerkraut, canned, solids and liquids
+  81006116: 169291, // Courgette, raw → Squash, summer, zucchini, includes skin, raw
+  83140371: 168153, // Kiwi fruit, flesh only, raw → Kiwifruit (kiwi), green, peeled, raw
   84002896: 170497, // Chilli (chili), green, raw → Peppers, hot chili, green, raw
   84002901: 170106, // Chilli (chili), red, raw → Peppers, hot chili, red, raw
-  84005700: 173475, // Mint, fresh, raw → Spearmint, fresh
-  84007864: 173687, // Salmon, smoked, sliced → Fish, salmon, chinook, smoked
-  84008803: 168384, // Sprout, alfalfa, fresh, raw → Alfalfa seeds, sprouted, raw
+  81006286: 168384, // Sprout, alfalfa, fresh, raw → Alfalfa seeds, sprouted, raw
   84009076: 169410, // Tahini, sesame seed pulp → Seeds, sesame butter, tahini, from raw and st
-  86000035: 170567, // Almonds, raw → Nuts, almonds
-  86000647: 170187, // Walnuts, dried → Nuts, walnuts, english
-  86001828: 169910, // Mango, frozen → Mangos, raw
+  91005135: 169910, // Mango, frozen → Mangos, raw
 };
 
 /** Dry/raw record and its cooked or canned counterpart, for converting a cooked staple to dry by dry matter. */
@@ -714,7 +701,9 @@ interface StapleRecord {
   re: RegExp;
   name: string;
   dryId: number;
-  cookedId: number;
+  /** Bundled cooked or canned record, when there is one; otherwise `cookedDm` alone gives the
+   *  cooked dry matter (USDA SR's boiled record, which the bundle does not carry). */
+  cookedId?: number;
   /** Dry-matter fallback when no food lookup is passed: (100 − water) of cooked and dry. */
   cookedDm: number;
   dryDm: number;
@@ -725,35 +714,34 @@ interface StapleRecord {
    *  converted dry weight but is left unpinned, so the matcher resolves its own record. */
   otherVariety?: RegExp;
 }
-const STAPLES: StapleRecord[] = [
+export const STAPLES: readonly StapleRecord[] = [
   { re: /\bchickpeas?\b|\bgarbanzos?\b/, name: 'chickpeas', dryId: 173756, cookedId: 173801, cookedDm: 33.1, dryDm: 88.3, legume: true },
   { re: /\bkidney beans?\b/, name: 'kidney beans', dryId: 173744, cookedId: 174285, cookedDm: 31.9, dryDm: 88.2, legume: true },
   { re: /\bblack beans?\b|\bblack turtle beans?\b/, name: 'black beans', dryId: 175186, cookedId: 175188, cookedDm: 24.4, dryDm: 89, legume: true },
   { re: /\bpinto beans?\b/, name: 'pinto beans', dryId: 175199, cookedId: 173797, cookedDm: 30, dryDm: 88.7, legume: true },
-  { re: /\bborlotti beans?\b|\bcranberry beans?\b/, name: 'borlotti beans', dryId: 175189, cookedId: 173736, cookedDm: 35.4, dryDm: 87.6, legume: true },
+  { re: /\bborlotti beans?\b|\bcranberry beans?\b/, name: 'borlotti beans', dryId: 175189, cookedDm: 35.4, dryDm: 87.6, legume: true },
   { re: /\bnavy beans?\b|\bharicot beans?\b/, name: 'navy beans', dryId: 173745, cookedId: 173747, cookedDm: 29.6, dryDm: 87.9, legume: true },
   { re: /\bgreat northern beans?\b/, name: 'great northern beans', dryId: 175190, cookedId: 175192, cookedDm: 30.1, dryDm: 89.3, legume: true },
-  { re: /\bflageolet beans?\b|\bfrench beans?\b/, name: 'flageolet beans', dryId: 173738, cookedId: 173739, cookedDm: 33.4, dryDm: 89.2, legume: true },
-  { re: /\ba[dz]u?ki beans?\b/, name: 'adzuki beans', dryId: 173727, cookedId: 173728, cookedDm: 33.7, dryDm: 86.6, legume: true },
-  { re: /\bmung beans?\b/, name: 'mung beans', dryId: 174256, cookedId: 174257, cookedDm: 27.3, dryDm: 91, legume: true, noSoak: true },
+  { re: /\bflageolet beans?\b|\bfrench beans?\b/, name: 'flageolet beans', dryId: 173738, cookedDm: 33.4, dryDm: 89.2, legume: true },
+  { re: /\ba[dz]u?ki beans?\b/, name: 'adzuki beans', dryId: 81004001, cookedDm: 33.7, dryDm: 86.6, legume: true },
+  { re: /\bmung beans?\b/, name: 'mung beans', dryId: 174256, cookedDm: 27.3, dryDm: 91, legume: true, noSoak: true },
   { re: /\bblack-eyed (beans?|peas)\b/, name: 'black-eyed peas', dryId: 173758, cookedId: 173760, cookedDm: 20.4, dryDm: 88, legume: true },
-  { re: /\bsplit peas\b/, name: 'split peas', dryId: 172428, cookedId: 172429, cookedDm: 30.5, dryDm: 91.3, legume: true, noSoak: true },
+  { re: /\bsplit peas\b/, name: 'split peas', dryId: 172428, cookedDm: 30.5, dryDm: 91.3, legume: true, noSoak: true },
   { re: /\b(white|cannellini|butter) beans?\b|\bbeans\b/, name: 'white beans', dryId: 175202, cookedId: 175204, cookedDm: 29.9, dryDm: 88.7, legume: true, otherVariety: /\b(mixed|baked|refried)\b/ },
-  { re: /\blentils?\b|\bdh?al\b/, name: 'lentils', dryId: 172420, cookedId: 172421, cookedDm: 30.4, dryDm: 91.7, legume: true, noSoak: true, otherVariety: /\b(red|pink|yellow|beluga|black|puy|dh?al)\b/ },
-  { re: /\bquinoa\b/, name: 'quinoa', dryId: 168874, cookedId: 168917, cookedDm: 28.4, dryDm: 86.7, legume: false },
-  { re: /\bbulgu?h?r\b/, name: 'bulgur', dryId: 170688, cookedId: 170287, cookedDm: 22.2, dryDm: 91, legume: false },
-  { re: /\bcouscous\b/, name: 'couscous', dryId: 169699, cookedId: 169700, cookedDm: 27.4, dryDm: 91.4, legume: false },
-  { re: /\bbarley\b/, name: 'pearl barley', dryId: 170284, cookedId: 170285, cookedDm: 31.2, dryDm: 89.9, legume: false },
-  { re: /\bmillet\b/, name: 'millet', dryId: 169702, cookedId: 168871, cookedDm: 28.6, dryDm: 91.3, legume: false },
-  { re: /\bspelt\b|\bfarro\b/, name: 'spelt', dryId: 169745, cookedId: 169746, cookedDm: 33.4, dryDm: 89, legume: false, otherVariety: /\bfarro\b/ },
-  { re: /\bbuckwheat\b/, name: 'buckwheat groats', dryId: 170685, cookedId: 170686, cookedDm: 24.4, dryDm: 91.6, legume: false },
-  { re: /\bsoba\b/, name: 'soba noodles', dryId: 168906, cookedId: 168907, cookedDm: 27, dryDm: 93.1, legume: false },
-  { re: /\bwild rice\b/, name: 'wild rice', dryId: 169726, cookedId: 168897, cookedDm: 26.1, dryDm: 92.2, legume: false },
+  { re: /\blentils?\b|\bdh?al\b/, name: 'lentils', dryId: 172420, cookedDm: 30.4, dryDm: 91.7, legume: true, noSoak: true, otherVariety: /\b(red|pink|yellow|beluga|black|puy|dh?al)\b/ },
+  { re: /\bquinoa\b/, name: 'quinoa', dryId: 81001167, cookedDm: 28.4, dryDm: 86.7, legume: false },
+  { re: /\bbulgu?h?r\b/, name: 'bulgur', dryId: 84001929, cookedDm: 22.2, dryDm: 91, legume: false },
+  { re: /\bcouscous\b/, name: 'couscous', dryId: 84003239, cookedDm: 27.4, dryDm: 91.4, legume: false },
+  { re: /\bbarley\b/, name: 'pearl barley', dryId: 86001730, cookedDm: 31.2, dryDm: 89.9, legume: false },
+  { re: /\bmillet\b/, name: 'millet', dryId: 94704962, cookedDm: 28.6, dryDm: 91.3, legume: false },
+  { re: /\bspelt\b|\bfarro\b/, name: 'spelt', dryId: 169745, cookedDm: 33.4, dryDm: 89, legume: false, otherVariety: /\bfarro\b/ },
+  { re: /\bbuckwheat\b/, name: 'buckwheat groats', dryId: 170685, cookedDm: 24.4, dryDm: 91.6, legume: false },
+  { re: /\bsoba\b/, name: 'soba noodles', dryId: 168906, cookedDm: 27, dryDm: 93.1, legume: false },
+  { re: /\bwild rice\b/, name: 'wild rice', dryId: 169726, cookedDm: 26.1, dryDm: 92.2, legume: false },
   {
     re: /\brice\b/,
     name: 'brown rice',
     dryId: 169703,
-    cookedId: 169704,
     cookedDm: 29.7,
     dryDm: 88.2,
     legume: false,
@@ -763,7 +751,6 @@ const STAPLES: StapleRecord[] = [
     re: GRAIN,
     name: 'whole-wheat pasta',
     dryId: 169738,
-    cookedId: 168910,
     cookedDm: 38.2,
     dryDm: 91.8,
     legume: false,
@@ -939,7 +926,7 @@ export function normalizeIngredient(
       const dryG = approx
         ? Number(approx[1].replace(',', '.')) * (approx[2].toLowerCase() === 'kg' ? 1000 : 1)
         : cookedG != null
-          ? (cookedG * dmOf(c.foodById, rec.cookedId, rec.cookedDm)) / dmOf(c.foodById, rec.dryId, rec.dryDm)
+          ? (cookedG * (rec.cookedId != null ? dmOf(c.foodById, rec.cookedId, rec.cookedDm) : rec.cookedDm)) / dmOf(c.foodById, rec.dryId, rec.dryDm)
           : null;
       if (dryG != null) {
         const g = Math.round(dryG);

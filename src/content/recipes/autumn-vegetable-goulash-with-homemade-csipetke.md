@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: parsley root
     grams: 200
-    fdcId: 170417
+    fdcId: 84006328
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -78,7 +78,7 @@ ingredients:
     item: sunflower oil
     grams: 40.8
     milliliters: 44.3604
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp sweet paprika
@@ -98,7 +98,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 100 g whole-wheat flour
@@ -131,24 +131,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1667
-    protein_g: 10.6
-    fat_g: 13.1
-    satFat_g: 1.8
-    carbs_g: 63.1
-    fiber_g: 12.2
-    sugar_g: 10.3
-    sodium_mg: 712
-    availableCarb_g: 50.9
+    energyKcal: 390
+    energyKj: 1634
+    protein_g: 10.8
+    fat_g: 13.2
+    satFat_g: 1.7
+    carbs_g: 61.1
+    fiber_g: 11.9
+    sugar_g: 10.7
+    sodium_mg: 705
+    availableCarb_g: 48
   glycemic:
-    gi: 53
-    gl: 27
+    gi: 54
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: 0
@@ -163,8 +163,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.4
-    nr: 75.4
+    nrf: 64.5
+    nr: 74.6
     lim: 10
     penalties:
       satFat: 2.2
@@ -172,33 +172,33 @@ nutrition:
       sodium: 7.8
     coverage: 1
     energySources:
+      - name: "whole-wheat flour"
+        pct: 24
       - name: "sunflower oil"
         pct: 23
-      - name: "whole-wheat flour"
-        pct: 23
       - name: "potatoes"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 75
     vitK: 70
-    manganese: 69
-    vitE: 46
-    copper: 45
+    manganese: 61
     vitB6: 44
-    vitC: 36
-    thiamin: 26
-    niacin: 25
+    copper: 42
+    vitE: 41
+    vitC: 33
+    niacin: 27
+    thiamin: 25
     potassium: 25
-    magnesium: 24
+    magnesium: 23
     phosphorus: 23
-    selenium: 22
-    iron: 21
-    riboflavin: 20
-    pantothenicAcid: 20
-    zinc: 19
+    riboflavin: 21
+    iron: 20
+    selenium: 20
+    pantothenicAcid: 19
     folate: 18
+    zinc: 18
     choline: 12
   processing:
     minimallyProcessedPct: 100
@@ -209,16 +209,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.144
+    load: 16.733
     ratios:
-      oligos: 15.172
-      fructose: 1.215
+      oligos: 14.757
+      fructose: 1.224
       polyols: 2.728
       lactose: 0
     perServing:
-      fructan_g: 2.927
-      gos_g: 0.226
-      excessFructose_g: 0.182
+      fructan_g: 2.846
+      gos_g: 0.224
+      excessFructose_g: 0.184
       lactose_g: 0
       sorbitol_g: 0.096
       mannitol_g: 0.996
@@ -226,6 +226,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

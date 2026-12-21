@@ -85,7 +85,7 @@ ingredients:
     item: balsamic vinegar
     grams: 16
     milliliters: 14.7868
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: raw
   - raw: 6 leaves fresh mint
@@ -108,30 +108,30 @@ ingredients:
     cooking: raw
   - raw: A pinch of salt
     item: A pinch of salt
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1308
-    protein_g: 4.2
-    fat_g: 26
+    energyKcal: 317
+    energyKj: 1326
+    protein_g: 4.1
+    fat_g: 26.3
     satFat_g: 7
-    carbs_g: 19.7
+    carbs_g: 19.6
     fiber_g: 5.2
-    sugar_g: 10.1
-    sodium_mg: 257
+    sugar_g: 10.3
+    sodium_mg: 263
     availableCarb_g: 13.5
   glycemic:
-    gi: 45
+    gi: 47
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 34
   nutriScore:
     grade: C
     points: 4
@@ -139,26 +139,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 12
-    nr: 26.8
-    lim: 14.7
+    nrf: 11.7
+    nr: 26.3
+    lim: 14.6
     penalties:
-      satFat: 11.1
+      satFat: 11
       freeSugar: 0
       sodium: 3.6
     coverage: 1
     energySources:
+      - name: "walnuts"
+        pct: 22
       - name: "pecans"
         pct: 22
-      - name: "walnuts"
-        pct: 21
-      - name: "feta"
+      - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -173,24 +173,24 @@ nutrition:
     vitE: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 18.6
+    minimallyProcessedPct: 81.7
+    ultraProcessedPct: 18.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.485
+    load: 19.239
     ratios:
-      oligos: 3.818
-      fructose: 12.457
-      polyols: 5.119
+      oligos: 3.342
+      fructose: 12.45
+      polyols: 5.118
       lactose: 0
     perServing:
       fructan_g: 0.462
-      gos_g: 0.343
-      excessFructose_g: 1.869
+      gos_g: 0.247
+      excessFructose_g: 1.868
       lactose_g: 0
       sorbitol_g: 1.024
       mannitol_g: 0
@@ -198,7 +198,18 @@ nutrition:
   computedAt: "2026-06-28"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

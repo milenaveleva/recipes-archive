@@ -85,15 +85,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1015
-    protein_g: 17
-    fat_g: 17.1
+    energyKcal: 240
+    energyKj: 1002
+    protein_g: 16.9
+    fat_g: 16.8
     satFat_g: 3.4
     carbs_g: 5.8
     fiber_g: 1.7
-    sugar_g: 2.7
-    sodium_mg: 518
+    sugar_g: 2.3
+    sodium_mg: 517
     availableCarb_g: 4.1
   glycemic:
     gi: 10
@@ -114,15 +114,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 42.8
-    nr: 59.2
-    lim: 16.4
+    nrf: 35.5
+    nr: 52.1
+    lim: 16.6
     penalties:
-      satFat: 6.9
+      satFat: 7
       freeSugar: 0.2
-      sodium: 9.3
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -130,14 +130,13 @@ nutrition:
       - name: "smoked salmon"
         pct: 24
       - name: "Greek yogurt"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 84
     vitD: 45
     selenium: 39
-    vitA: 30
     copper: 26
     riboflavin: 19
     vitE: 18
@@ -147,38 +146,49 @@ nutrition:
     manganese: 16
     pantothenicAcid: 15
     magnesium: 15
-    vitC: 13
+    vitA: 12
+    vitC: 12
     vitB6: 12
     folate: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 66
-    ultraProcessedPct: 9.5
+    minimallyProcessedPct: 65.6
+    ultraProcessedPct: 9.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.646
+    load: 2.701
     ratios:
-      oligos: 1.927
-      fructose: 0.041
-      polyols: 0.001
-      lactose: 1.397
+      oligos: 1.939
+      fructose: 0.126
+      polyols: 0
+      lactose: 1.398
     perServing:
-      fructan_g: 0.307
-      gos_g: 0.12
-      excessFructose_g: 0.006
-      lactose_g: 1.397
+      fructan_g: 0.299
+      gos_g: 0.137
+      excessFructose_g: 0.019
+      lactose_g: 1.398
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: gorgonzola or other blue cheese
     grams: 120
-    fdcId: 172175
+    fdcId: 83120354
     matchConfidence: high
     cooking: raw
   - raw: 100 g arugula
@@ -88,7 +88,7 @@ ingredients:
     item: balsamic vinegar
     grams: 32
     milliliters: 29.5736
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp honey
@@ -108,7 +108,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -123,19 +123,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 631
-    energyKj: 2638
-    protein_g: 14.6
-    fat_g: 33.4
-    satFat_g: 8.6
-    carbs_g: 70.7
-    fiber_g: 6.5
-    sugar_g: 14
-    sodium_mg: 917
-    availableCarb_g: 62.3
+    energyKcal: 634
+    energyKj: 2653
+    protein_g: 14.1
+    fat_g: 33.8
+    satFat_g: 8.7
+    carbs_g: 69.9
+    fiber_g: 6.4
+    sugar_g: 14.2
+    sodium_mg: 937
+    availableCarb_g: 61.7
   glycemic:
     gi: 54
-    gl: 33
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -154,44 +154,43 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.2
-    nr: 22.9
-    lim: 13.7
+    nrf: 8.6
+    nr: 22.5
+    lim: 13.9
     penalties:
-      satFat: 6.8
-      freeSugar: 0.5
-      sodium: 6.3
+      satFat: 6.9
+      freeSugar: 0.6
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "cornmeal or polenta"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 19
       - name: "gorgonzola or other blue cheese"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 45
+    copper: 43
     vitK: 35
     manganese: 34
-    vitB6: 25
-    selenium: 21
-    pantothenicAcid: 20
-    phosphorus: 20
-    riboflavin: 19
-    calcium: 18
-    zinc: 18
-    magnesium: 17
-    vitE: 16
+    vitB6: 24
+    riboflavin: 20
+    phosphorus: 19
+    zinc: 19
+    vitE: 17
+    calcium: 17
+    selenium: 17
     folate: 16
+    vitB12: 16
+    magnesium: 16
+    vitA: 15
     thiamin: 15
-    vitB12: 15
-    vitA: 12
-    iron: 11
-    potassium: 10
+    pantothenicAcid: 13
+    iron: 10
   processing:
-    minimallyProcessedPct: 81.8
+    minimallyProcessedPct: 82.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -199,16 +198,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.774
+    load: 32.748
     ratios:
-      oligos: 0.427
-      fructose: 22.783
-      polyols: 9.777
+      oligos: 0.4
+      fructose: 22.773
+      polyols: 9.776
       lactose: 0
     perServing:
-      fructan_g: 0.062
-      gos_g: 0.049
-      excessFructose_g: 3.417
+      fructan_g: 0.059
+      gos_g: 0.047
+      excessFructose_g: 3.416
       lactose_g: 0
       sorbitol_g: 1.955
       mannitol_g: 0
@@ -216,6 +215,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

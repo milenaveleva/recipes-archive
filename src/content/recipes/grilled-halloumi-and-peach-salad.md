@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: mixed seeds
     grams: 25
-    fdcId: 170562
+    fdcId: 84008215
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp olive oil
@@ -66,7 +66,7 @@ ingredients:
     item: balsamic vinegar
     grams: 16
     milliliters: 14.7868
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
@@ -75,7 +75,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -89,19 +89,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2097
-    protein_g: 20.7
-    fat_g: 39.1
+    energyKcal: 500
+    energyKj: 2093
+    protein_g: 21.1
+    fat_g: 38.7
     satFat_g: 15.4
-    carbs_g: 20.8
-    fiber_g: 4.2
-    sugar_g: 15.9
-    sodium_mg: 919
-    availableCarb_g: 16.6
+    carbs_g: 20.5
+    fiber_g: 4.7
+    sugar_g: 16.2
+    sodium_mg: 917
+    availableCarb_g: 15.4
   glycemic:
-    gi: 42
-    gl: 7
+    gi: 41
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
@@ -114,15 +114,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.5
-    nr: 48.8
+    nrf: 27.2
+    nr: 50.5
     lim: 23.3
     penalties:
       satFat: 15.3
@@ -135,32 +135,32 @@ nutrition:
       - name: "olive oil"
         pct: 24
       - name: "mixed seeds"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 56
     vitK: 56
-    vitE: 51
     calcium: 48
     phosphorus: 44
     copper: 43
-    selenium: 41
+    selenium: 31
     zinc: 28
     vitA: 25
-    magnesium: 24
-    riboflavin: 23
-    vitB6: 23
-    manganese: 23
+    magnesium: 25
+    manganese: 24
+    riboflavin: 21
     folate: 20
-    thiamin: 19
+    vitB6: 18
     vitC: 17
-    niacin: 14
+    thiamin: 17
     vitB12: 14
-    pantothenicAcid: 13
     potassium: 12
+    pantothenicAcid: 11
     iron: 11
+    niacin: 10
   processing:
-    minimallyProcessedPct: 54
+    minimallyProcessedPct: 53.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -168,11 +168,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.75
+    load: 4.749
     ratios:
-      oligos: 3.324
+      oligos: 3.323
       fructose: 0.512
-      polyols: 1.59
+      polyols: 1.589
       lactose: 0.75
     perServing:
       fructan_g: 0.643
@@ -185,7 +185,12 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

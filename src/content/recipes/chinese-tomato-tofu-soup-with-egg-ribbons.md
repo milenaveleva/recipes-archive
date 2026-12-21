@@ -115,7 +115,7 @@ ingredients:
     item: salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: ¾ tsp ground black pepper
@@ -132,23 +132,23 @@ ingredients:
     item: vegetable oil
     note: for frying
     grams: 10
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
     energyKcal: 195
-    energyKj: 817
+    energyKj: 815
     protein_g: 12.9
     fat_g: 11.5
     satFat_g: 2.3
-    carbs_g: 12.7
-    fiber_g: 2.5
+    carbs_g: 12.6
+    fiber_g: 2.6
     sugar_g: 4.7
-    sodium_mg: 1279
-    availableCarb_g: 10.2
+    sodium_mg: 1270
+    availableCarb_g: 10
   glycemic:
-    gi: 28
+    gi: 27
     gl: 3
     giBand: low
     glBand: low
@@ -169,13 +169,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.5
+    nrf: 31.3
     nr: 66
-    lim: 34.5
+    lim: 34.6
     penalties:
       satFat: 5.9
-      freeSugar: 0.2
-      sodium: 28.5
+      freeSugar: 0.4
+      sodium: 28.3
     coverage: 1
     energySources:
       - name: "tofu"
@@ -205,7 +205,7 @@ nutrition:
     thiamin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 61.8
+    minimallyProcessedPct: 61.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -213,16 +213,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.195
+    load: 4.998
     ratios:
-      oligos: 4.768
-      fructose: 0.853
+      oligos: 4.569
+      fructose: 0.857
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.905
-      gos_g: 0.084
-      excessFructose_g: 0.128
+      fructan_g: 0.866
+      gos_g: 0.083
+      excessFructose_g: 0.129
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -230,6 +230,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

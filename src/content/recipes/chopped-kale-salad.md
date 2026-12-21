@@ -73,7 +73,7 @@ ingredients:
     note: freshly squeezed
     grams: 94.3
     milliliters: 90
-    fdcId: 169098
+    fdcId: 84004739
     matchConfidence: medium
     cooking: raw
   - raw: 1 clove garlic, finely minced (optional)
@@ -103,24 +103,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 701
-    protein_g: 7.5
-    fat_g: 2
-    satFat_g: 0.3
-    carbs_g: 36.5
-    fiber_g: 9.7
-    sugar_g: 22.7
-    sodium_mg: 106
-    availableCarb_g: 26.8
+    energyKcal: 160
+    energyKj: 669
+    protein_g: 7.8
+    fat_g: 1.3
+    satFat_g: 0.2
+    carbs_g: 35.7
+    fiber_g: 10.2
+    sugar_g: 22.1
+    sodium_mg: 98
+    availableCarb_g: 24.8
   glycemic:
-    gi: 34
-    gl: 9
+    gi: 33
+    gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: -4
@@ -135,40 +135,40 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 206.4
-    nr: 214.8
-    lim: 8.4
+    nrf: 209.1
+    nr: 216.5
+    lim: 7.4
     penalties:
-      satFat: 0.9
-      freeSugar: 4.7
-      sodium: 2.8
+      satFat: 0.7
+      freeSugar: 4
+      sodium: 2.7
     coverage: 1
     energySources:
+      - name: "Medjool date, pitted and finely chopped"
+        pct: 21
       - name: "tomatoes"
         pct: 20
-      - name: "Medjool date, pitted and finely chopped"
-        pct: 20
       - name: "kale"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 353
-    vitC: 159
+    vitC: 149
     manganese: 55
     copper: 47
     folate: 41
     riboflavin: 38
-    vitA: 35
+    vitA: 36
     vitB6: 31
     potassium: 31
     thiamin: 30
     pantothenicAcid: 27
-    calcium: 23
-    magnesium: 23
-    iron: 22
     niacin: 21
-    vitE: 16
+    magnesium: 21
+    iron: 20
+    calcium: 19
+    vitE: 18
     phosphorus: 15
     zinc: 13
   processing:
@@ -180,23 +180,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.255
+    load: 16.117
     ratios:
-      oligos: 12.785
-      fructose: 4.759
-      polyols: 2.183
+      oligos: 12.61
+      fructose: 4.75
+      polyols: 2.265
       lactose: 0
     perServing:
-      fructan_g: 2.505
+      fructan_g: 2.47
       gos_g: 0.052
-      excessFructose_g: 0.714
+      excessFructose_g: 0.713
       lactose_g: 0
-      sorbitol_g: 0.078
+      sorbitol_g: 0.111
       mannitol_g: 0.795
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

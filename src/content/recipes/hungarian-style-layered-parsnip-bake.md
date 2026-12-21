@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: parsnips
     grams: 800
-    fdcId: 170417
+    fdcId: 84006328
     matchConfidence: high
     cooking: baked
   - raw: 500 g potatoes
@@ -75,7 +75,7 @@ ingredients:
     unit: g
     item: grated Trappist cheese
     grams: 200
-    fdcId: 173419
+    fdcId: 84002448
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp extra virgin olive oil
@@ -95,7 +95,7 @@ ingredients:
     item: sunflower oil
     grams: 18.4
     milliliters: 20
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp fine salt
@@ -105,7 +105,7 @@ ingredients:
     item: fine salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: ¾ tsp ground black pepper
@@ -150,19 +150,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 626
-    energyKj: 2617
-    protein_g: 26.2
-    fat_g: 30.6
-    satFat_g: 12.1
-    carbs_g: 65.5
-    fiber_g: 14.2
-    sugar_g: 12.7
-    sodium_mg: 1086
-    availableCarb_g: 51.3
+    energyKcal: 597
+    energyKj: 2498
+    protein_g: 28.2
+    fat_g: 30.1
+    satFat_g: 11.3
+    carbs_g: 57.3
+    fiber_g: 12.7
+    sugar_g: 14.3
+    sodium_mg: 1055
+    availableCarb_g: 43
   glycemic:
     gi: 56
-    gl: 29
+    gl: 24
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -175,70 +175,70 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.6
-    nr: 57.8
-    lim: 17.2
+    nrf: 38.2
+    nr: 55.3
+    lim: 17.1
     penalties:
-      satFat: 9.7
+      satFat: 9.4
       freeSugar: 0
-      sodium: 7.5
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "grated Trappist cheese"
-        pct: 29
+        pct: 30
       - name: "parsnips"
-        pct: 24
+        pct: 20
       - name: "potatoes"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 100
-    manganese: 72
-    vitC: 65
-    copper: 60
-    phosphorus: 49
-    vitE: 44
-    selenium: 44
-    pantothenicAcid: 42
-    folate: 42
-    vitB6: 41
-    riboflavin: 40
-    calcium: 39
-    zinc: 39
-    potassium: 34
-    magnesium: 30
+    vitC: 54
+    copper: 50
+    phosphorus: 47
+    folate: 43
+    riboflavin: 42
+    vitB6: 42
+    calcium: 42
+    potassium: 37
+    selenium: 37
+    manganese: 37
+    zinc: 34
+    pantothenicAcid: 32
     vitB12: 29
-    thiamin: 25
-    vitA: 24
-    iron: 22
+    magnesium: 29
+    niacin: 27
+    vitE: 26
+    vitA: 22
+    thiamin: 21
     choline: 20
-    niacin: 18
+    iron: 18
   processing:
-    minimallyProcessedPct: 65.2
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 63.3
+    ultraProcessedPct: 6.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.893
+    load: 9.778
     ratios:
-      oligos: 9.618
-      fructose: 0.224
+      oligos: 9.5
+      fructose: 0.229
       polyols: 0.169
       lactose: 0.158
     perServing:
-      fructan_g: 1.708
-      gos_g: 0.287
+      fructan_g: 1.667
+      gos_g: 0.314
       excessFructose_g: 0.034
       lactose_g: 0.158
       sorbitol_g: 0.003
@@ -247,7 +247,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

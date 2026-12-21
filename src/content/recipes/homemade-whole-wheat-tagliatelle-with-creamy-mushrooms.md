@@ -108,7 +108,7 @@ ingredients:
     item: salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -133,19 +133,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 786
-    energyKj: 3290
-    protein_g: 35.4
-    fat_g: 34.7
-    satFat_g: 9.4
-    carbs_g: 85.6
-    fiber_g: 14.8
+    energyKcal: 785
+    energyKj: 3283
+    protein_g: 35.3
+    fat_g: 34.6
+    satFat_g: 8.8
+    carbs_g: 85.5
+    fiber_g: 14.9
     sugar_g: 4.8
-    sodium_mg: 1639
-    availableCarb_g: 70.9
+    sodium_mg: 1601
+    availableCarb_g: 70.7
   glycemic:
-    gi: 47
-    gl: 33
+    gi: 46
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -166,12 +166,12 @@ nutrition:
     score: 4
     band: low
     nrf: 27.1
-    nr: 42.1
-    lim: 15.1
+    nr: 41.6
+    lim: 14.5
     penalties:
-      satFat: 6
+      satFat: 5.6
       freeSugar: 0
-      sodium: 9.1
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -198,32 +198,32 @@ nutrition:
     choline: 38
     iron: 35
     pantothenicAcid: 33
-    calcium: 31
     vitB6: 30
-    vitA: 24
+    calcium: 28
+    vitA: 23
     folate: 22
-    potassium: 20
+    potassium: 19
     vitB12: 16
-    vitC: 12
+    vitC: 11
   processing:
     minimallyProcessedPct: 74.3
-    ultraProcessedPct: 12.7
+    ultraProcessedPct: 12.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.794
+    load: 12.339
     ratios:
-      oligos: 13.036
-      fructose: 0.08
-      polyols: 1.008
+      oligos: 11.572
+      fructose: 0.098
+      polyols: 1.007
       lactose: 0.429
     perServing:
-      fructan_g: 2.355
-      gos_g: 0.726
-      excessFructose_g: 0.012
+      fructan_g: 2.193
+      gos_g: 0.595
+      excessFructose_g: 0.015
       lactose_g: 0.429
       sorbitol_g: 0.048
       mannitol_g: 0.355
@@ -231,7 +231,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

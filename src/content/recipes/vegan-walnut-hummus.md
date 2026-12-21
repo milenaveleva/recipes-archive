@@ -41,7 +41,7 @@ ingredients:
     item: orange juice
     grams: 31.4
     milliliters: 30
-    fdcId: 169098
+    fdcId: 84004739
     matchConfidence: high
     cooking: raw
   - raw: 2½ tsp curry powder
@@ -102,7 +102,7 @@ ingredients:
     item: salt
     grams: 2
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp black pepper
@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 727
-    energyKj: 3042
-    protein_g: 19.8
-    fat_g: 54.9
-    satFat_g: 6.7
-    carbs_g: 46.6
-    fiber_g: 11.5
-    sugar_g: 7.3
-    sodium_mg: 229
-    availableCarb_g: 35.2
+    energyKcal: 737
+    energyKj: 3082
+    protein_g: 19.6
+    fat_g: 55.4
+    satFat_g: 6.8
+    carbs_g: 45.7
+    fiber_g: 11.4
+    sugar_g: 7.2
+    sodium_mg: 226
+    availableCarb_g: 34.2
   glycemic:
     gi: 36
     gl: 12
@@ -133,36 +133,36 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 3
     band: low
-    nrf: 21.4
-    nr: 27.6
-    lim: 6.2
+    nrf: 20.7
+    nr: 26.8
+    lim: 6.1
     penalties:
       satFat: 4.6
       freeSugar: 0.2
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 28
       - name: "olive oil"
-        pct: 28
+        pct: 27
       - name: "walnuts"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,10 +172,10 @@ nutrition:
     thiamin: 57
     phosphorus: 34
     zinc: 32
-    vitE: 31
+    vitE: 29
     vitB6: 29
     magnesium: 27
-    iron: 26
+    iron: 25
     pantothenicAcid: 24
     riboflavin: 22
     vitK: 18
@@ -192,23 +192,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.834
+    load: 8.686
     ratios:
-      oligos: 8.73
-      fructose: 0.205
-      polyols: 0.003
+      oligos: 8.589
+      fructose: 0.192
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.415
-      gos_g: 1.095
-      excessFructose_g: 0.031
+      fructan_g: 1.387
+      gos_g: 1.094
+      excessFructose_g: 0.029
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

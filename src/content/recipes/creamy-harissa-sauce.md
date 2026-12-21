@@ -79,16 +79,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 401
+    energyKcal: 95
+    energyKj: 400
     protein_g: 3.7
     fat_g: 5.1
     satFat_g: 0.7
-    carbs_g: 11.3
+    carbs_g: 11.1
     fiber_g: 2.6
-    sugar_g: 5
-    sodium_mg: 88
-    availableCarb_g: 8.7
+    sugar_g: 4.9
+    sodium_mg: 87
+    availableCarb_g: 8.5
   glycemic:
     gi: 44
     gl: 4
@@ -96,7 +96,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: 0
@@ -109,19 +109,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.4
-    nr: 49.7
-    lim: 17.3
+    score: 4
+    band: low
+    nrf: 31.2
+    nr: 48.4
+    lim: 17.2
     penalties:
       satFat: 3.8
-      freeSugar: 9.5
+      freeSugar: 9.4
       sodium: 4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 59
+        pct: 60
       - name: "honey"
         pct: 15
       - name: "nutritional yeast"
@@ -136,7 +136,7 @@ nutrition:
     phosphorus: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 93.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -144,15 +144,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.071
+    load: 8.728
     ratios:
-      oligos: 8.073
+      oligos: 7.729
       fructose: 1.996
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.33
-      gos_g: 0.343
+      fructan_g: 1.268
+      gos_g: 0.337
       excessFructose_g: 0.299
       lactose_g: 0
       sorbitol_g: 0
@@ -161,8 +161,17 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

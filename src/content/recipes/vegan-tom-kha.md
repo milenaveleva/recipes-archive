@@ -56,7 +56,7 @@ ingredients:
     item: red onions
     note: sliced
     grams: 220
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: boiled
   - raw: 4 parsley roots, peeled and sliced
@@ -108,7 +108,7 @@ ingredients:
     item: shiitake mushrooms
     note: sliced
     grams: 100
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: boiled
   - raw: 100 g cherry tomatoes, halved
@@ -117,7 +117,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 100
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: high
     cooking: boiled
   - raw: 50 g green peas
@@ -181,24 +181,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 864
-    protein_g: 11.4
-    fat_g: 9.7
-    satFat_g: 6
-    carbs_g: 22.6
-    fiber_g: 5.1
-    sugar_g: 10.8
+    energyKcal: 199
+    energyKj: 834
+    protein_g: 11.5
+    fat_g: 9.6
+    satFat_g: 5.9
+    carbs_g: 21.2
+    fiber_g: 5.2
+    sugar_g: 10
     sodium_mg: 1102
-    availableCarb_g: 17.1
+    availableCarb_g: 15.3
   glycemic:
     gi: 33
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 30
+    measuredGiPct: 32
   nutriScore:
     grade: B
     points: 1
@@ -213,32 +213,33 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62
-    nr: 101.2
-    lim: 39.1
+    nrf: 65.1
+    nr: 105.5
+    lim: 40.4
     penalties:
-      satFat: 14.5
-      freeSugar: 1.4
-      sodium: 23.2
+      satFat: 14.8
+      freeSugar: 1.6
+      sodium: 24
     coverage: 1
     energySources:
       - name: "marinated tofu"
-        pct: 30
+        pct: 31
       - name: "reduced-fat coconut milk"
-        pct: 26
+        pct: 27
       - name: "parsley roots"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 83
+    vitC: 84
     manganese: 43
     copper: 41
-    vitK: 23
+    vitK: 29
     vitB6: 20
     magnesium: 19
+    iron: 18
     riboflavin: 17
-    iron: 17
+    folate: 17
     phosphorus: 17
     selenium: 17
     calcium: 16
@@ -246,28 +247,27 @@ nutrition:
     thiamin: 14
     niacin: 14
     pantothenicAcid: 13
-    folate: 13
     zinc: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 38.4
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 36.2
+    ultraProcessedPct: 3.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.627
+    load: 9.62
     ratios:
-      oligos: 8.839
-      fructose: 1.131
+      oligos: 8.818
+      fructose: 1.159
       polyols: 0.41
       lactose: 0.035
     perServing:
-      fructan_g: 1.611
-      gos_g: 0.206
-      excessFructose_g: 0.17
+      fructan_g: 1.608
+      gos_g: 0.205
+      excessFructose_g: 0.174
       lactose_g: 0.035
       sorbitol_g: 0.137
       mannitol_g: 0.027
@@ -276,7 +276,12 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

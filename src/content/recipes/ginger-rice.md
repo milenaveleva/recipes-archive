@@ -81,7 +81,7 @@ ingredients:
     item: salt
     grams: 1.5
     milliliters: 1.23223
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
@@ -93,8 +93,8 @@ nutrition:
     satFat_g: 0.7
     carbs_g: 58
     fiber_g: 2.7
-    sugar_g: 1.9
-    sodium_mg: 313
+    sugar_g: 2.1
+    sodium_mg: 311
     availableCarb_g: 55.4
   glycemic:
     gi: 69
@@ -111,16 +111,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 2
     band: poor
-    nrf: 17.6
-    nr: 23.9
-    lim: 6.4
+    nrf: 19
+    nr: 25.3
+    lim: 6.3
     penalties:
       satFat: 1.1
       freeSugar: 0.8
@@ -152,14 +152,14 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.348
+    load: 0.34
     ratios:
-      oligos: 0.323
+      oligos: 0.315
       fructose: 0.05
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.023
+      fructan_g: 0.021
       gos_g: 0.071
       excessFructose_g: 0.007
       lactose_g: 0
@@ -169,7 +169,10 @@ nutrition:
   computedAt: "2026-06-28"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

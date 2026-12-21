@@ -63,7 +63,7 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: ½ small red onion, finely diced
@@ -72,7 +72,7 @@ ingredients:
     item: red onion
     note: finely diced
     grams: 35
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 2 medium tomatoes, diced
@@ -96,18 +96,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 559
-    protein_g: 2.1
-    fat_g: 11.2
-    satFat_g: 1.6
-    carbs_g: 9.5
-    fiber_g: 5.8
-    sugar_g: 2
-    sodium_mg: 208
+    energyKcal: 121
+    energyKj: 508
+    protein_g: 2
+    fat_g: 10.1
+    satFat_g: 2.1
+    carbs_g: 7.9
+    fiber_g: 4.3
+    sugar_g: 1.8
+    sodium_mg: 200
     availableCarb_g: 3.7
   glycemic:
-    gi: 23
+    gi: 22
     gl: 1
     giBand: low
     glBand: low
@@ -121,24 +121,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 7
-    band: high
-    nrf: 47.1
-    nr: 60.1
-    lim: 13
+    score: 6
+    band: moderate
+    nrf: 42.8
+    nr: 58.9
+    lim: 16.1
     penalties:
-      satFat: 6.1
+      satFat: 8.8
       freeSugar: 0.1
-      sodium: 6.8
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 90
+        pct: 89
       - name: "tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -146,11 +146,11 @@ nutrition:
   micronutrients:
     pantothenicAcid: 22
     copper: 20
-    vitC: 18
     vitK: 18
     folate: 17
+    vitC: 16
     vitB6: 15
-    vitE: 13
+    vitE: 12
     niacin: 10
     potassium: 10
   processing:
@@ -162,16 +162,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.73
+    load: 2.597
     ratios:
-      oligos: 2.536
-      fructose: 0.382
+      oligos: 2.393
+      fructose: 0.403
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.49
-      gos_g: 0.018
-      excessFructose_g: 0.057
+      fructan_g: 0.462
+      gos_g: 0.017
+      excessFructose_g: 0.06
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -179,6 +179,21 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

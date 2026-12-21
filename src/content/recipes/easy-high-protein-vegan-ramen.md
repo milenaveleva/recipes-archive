@@ -21,7 +21,7 @@ ingredients:
     item: whole-wheat ramen noodles
     note: dry
     grams: 70
-    fdcId: 82009870
+    fdcId: 169738
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -120,7 +120,7 @@ ingredients:
     item: shiitake mushrooms
     note: sliced
     grams: 227
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: boiled
   - raw: 140 g bok choy, chopped
@@ -129,7 +129,7 @@ ingredients:
     item: bok choy
     note: chopped
     grams: 140
-    fdcId: 170390
+    fdcId: 2685572
     matchConfidence: high
     cooking: boiled
   - raw: 75 g frozen shelled edamame
@@ -137,7 +137,7 @@ ingredients:
     unit: g
     item: frozen shelled edamame
     grams: 75
-    fdcId: 168410
+    fdcId: 81006017
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp mellow white miso
@@ -171,29 +171,29 @@ ingredients:
     item: sesame seeds
     grams: 3
     milliliters: 4.92892
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1466
-    protein_g: 22.2
-    fat_g: 8.6
+    energyKcal: 342
+    energyKj: 1432
+    protein_g: 22.8
+    fat_g: 9.1
     satFat_g: 1.3
-    carbs_g: 50.4
-    fiber_g: 10.7
-    sugar_g: 9.6
-    sodium_mg: 479
-    availableCarb_g: 39.7
+    carbs_g: 48.2
+    fiber_g: 13.2
+    sugar_g: 10.4
+    sodium_mg: 430
+    availableCarb_g: 35
   glycemic:
-    gi: 38
-    gl: 15
+    gi: 39
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -2
@@ -201,51 +201,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 7
     band: high
-    nrf: 63.2
-    nr: 71.5
-    lim: 8.3
+    nrf: 66.5
+    nr: 74.5
+    lim: 8
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 0.6
-      sodium: 5.9
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "whole-wheat ramen noodles"
-        pct: 35
+        pct: 36
       - name: "silken tofu"
         pct: 22
       - name: "frozen shelled edamame"
-        pct: 12
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 84
-    copper: 75
-    vitK: 72
-    thiamin: 68
-    folate: 53
-    magnesium: 47
-    pantothenicAcid: 44
-    vitB6: 41
-    riboflavin: 38
-    niacin: 38
-    zinc: 35
-    phosphorus: 33
-    vitC: 28
-    iron: 26
-    potassium: 25
-    vitA: 19
-    selenium: 17
-    calcium: 14
+    manganese: 102
+    copper: 89
+    thiamin: 69
+    selenium: 63
+    folate: 56
+    magnesium: 48
+    niacin: 47
+    vitK: 46
+    pantothenicAcid: 45
+    zinc: 39
+    riboflavin: 37
+    phosphorus: 37
+    vitB6: 36
+    iron: 25
+    vitC: 24
+    potassium: 24
+    vitA: 21
+    calcium: 11
   processing:
-    minimallyProcessedPct: 72.9
+    minimallyProcessedPct: 72.2
     ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -253,16 +253,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.69
+    load: 13.93
     ratios:
-      oligos: 12.296
-      fructose: 2.192
-      polyols: 0.597
+      oligos: 12.498
+      fructose: 2.269
+      polyols: 0.595
       lactose: 0
     perServing:
-      fructan_g: 2.058
-      gos_g: 0.599
-      excessFructose_g: 0.329
+      fructan_g: 2.062
+      gos_g: 0.653
+      excessFructose_g: 0.34
       lactose_g: 0
       sorbitol_g: 0.056
       mannitol_g: 0.182
@@ -270,8 +270,15 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

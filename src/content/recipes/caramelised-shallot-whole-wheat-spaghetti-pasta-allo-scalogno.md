@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: tomato paste
     grams: 70
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp chilli flakes
@@ -90,7 +90,7 @@ ingredients:
     item: fine salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: ¾ tsp ground black pepper
@@ -124,24 +124,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 562
-    energyKj: 2350
+    energyKcal: 560
+    energyKj: 2342
     protein_g: 20.2
     fat_g: 21.4
     satFat_g: 5
-    carbs_g: 79.6
-    fiber_g: 11.5
-    sugar_g: 11.4
-    sodium_mg: 767
-    availableCarb_g: 68.2
+    carbs_g: 79.1
+    fiber_g: 11.4
+    sugar_g: 11.5
+    sodium_mg: 757
+    availableCarb_g: 67.7
   glycemic:
     gi: 54
-    gl: 37
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 2
@@ -177,7 +177,7 @@ nutrition:
     selenium: 124
     manganese: 124
     vitK: 63
-    copper: 58
+    copper: 60
     vitB6: 35
     niacin: 34
     phosphorus: 34
@@ -193,7 +193,7 @@ nutrition:
     vitC: 16
     potassium: 14
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 86.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -201,16 +201,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.492
+    load: 46.947
     ratios:
-      oligos: 46.279
-      fructose: 2.24
+      oligos: 45.726
+      fructose: 2.256
       polyols: 0.164
       lactose: 0.023
     perServing:
-      fructan_g: 9.091
-      gos_g: 0.22
-      excessFructose_g: 0.336
+      fructan_g: 8.983
+      gos_g: 0.218
+      excessFructose_g: 0.338
       lactose_g: 0.023
       sorbitol_g: 0.002
       mannitol_g: 0.031
@@ -218,6 +218,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -10,7 +10,7 @@
  * analysed for stays blank, and so does one the source lacks (a blank is not a zero).
  *
  * Writes the records into src/data/custom-foods.json (the curated-foods file that
- * scripts/usda-brands.mjs re-injects on every food-database rebuild; each carries its `nova`
+ * scripts/merge-tables.mjs merges as a custom record on every food-database rebuild; each carries its `nova`
  * and a volume portion so a rebuild keeps both, and its NOVA group is also recorded in
  * food-nova-overrides.json) and appends them to src/data/usda-foods.json, so no rebuild is
  * needed now (the next one re-sorts them into place). Copies each base drink's GI entry in
@@ -23,6 +23,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { loadFdc, fdcVector } from './lib/fdc.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const log = (...a) => process.stderr.write(a.join(' ') + '\n');
@@ -42,11 +43,30 @@ const MILKS = [
 log('→ reading USDA foods…');
 const usdaText = readFileSync(path('usda-foods.json'), 'utf8');
 const byId = new Map(JSON.parse(usdaText).map((f) => [f.fdcId, f]));
+const customById = new Map(JSON.parse(readFileSync(path('custom-foods.json'), 'utf8')).map((c) => [c.fdcId, c]));
+const nova = JSON.parse(readFileSync(path('food-nova-overrides.json'), 'utf8'));
+// A base or source the bundle does not carry (folded into a merged food, or a drink the
+// filter drops as fortified) is read from USDA FoodData Central itself.
+let fdc = null;
+const usdaRecord = (id) => {
+  if (byId.has(id)) return byId.get(id);
+  fdc ??= loadFdc({ log });
+  const rec = fdc.get(id);
+  if (!rec) throw new Error(`USDA ${id} is in neither the bundle nor FoodData Central`);
+  const n = fdcVector(rec).n;
+  // Foundation records state energy under the Atwater factors (958 specific, 957 general).
+  n.energyKcal ??= rec.nutrients.get('958') ?? rec.nutrients.get('957');
+  return { fdcId: id, description: rec.description, category: rec.category, n };
+};
 
 const records = MILKS.map((m) => {
-  const base = byId.get(m.base);
-  const src = byId.get(m.source);
-  if (!base || !src) throw new Error(`missing record ${m.base} or ${m.source}`);
+  const base = usdaRecord(m.base);
+  const src = usdaRecord(m.source);
+  // NOVA: the base's own group when bundled, else the group recorded for the custom record.
+  base.nova ??= nova[m.fdcId]?.nova ?? 4;
+  // Volume: the base's density when bundled, else the custom record's cup portion.
+  const prior = customById.get(m.fdcId);
+  if (!base.per100g && prior?.portions?.[0]?.label === '1 cup') base.per100g = { cup: r(100 / prior.portions[0].grams, 4) };
   const share = base.n.protein_g / src.n.protein_g;
   const n = { ...base.n };
   for (const k of FORTIFICANTS) {
@@ -102,8 +122,7 @@ const fmt = (o) => JSON.stringify(o).replace(/,"/g, ', "').replace(/":/g, '": ')
 log('→ copying GI entries and NOVA overrides…');
 const scoring = JSON.parse(readFileSync(path('food-scoring.json'), 'utf8'));
 addEntries('food-scoring.json', MILKS.filter((m) => scoring[m.base] && scoring[m.fdcId] == null).map((m) => `  "${m.fdcId}": ${fmt(scoring[m.base])}`));
-const nova = JSON.parse(readFileSync(path('food-nova-overrides.json'), 'utf8'));
 addEntries('food-nova-overrides.json', MILKS.filter((m) => nova[m.fdcId] == null).map((m) =>
-  `  "${m.fdcId}": ${fmt({ nova: byId.get(m.base).nova, reason: `${m.kind} drink, unsweetened, unfortified — formulated plant-milk substitute (ultra-processed), as USDA ${m.base}` })}`));
+  `  "${m.fdcId}": ${fmt({ nova: records.find((x) => x.custom.fdcId === m.fdcId).custom.nova, reason: `${m.kind} drink, unsweetened, unfortified — formulated plant-milk substitute (ultra-processed), as USDA ${m.base}` })}`));
 
 log(`✓ ${MILKS.length} unfortified plant milks (fdcId ${MILKS.map((m) => m.fdcId).join(', ')})`);

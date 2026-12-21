@@ -77,7 +77,7 @@ ingredients:
     item: white wine vinegar
     grams: 29.8
     milliliters: 29.5736
-    fdcId: 172240
+    fdcId: 92012119
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp smoked paprika
@@ -107,7 +107,7 @@ ingredients:
     item: fine salt
     grams: 12.2
     milliliters: 9.85784
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -140,16 +140,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 661
-    energyKj: 2765
+    energyKcal: 658
+    energyKj: 2751
     protein_g: 44
     fat_g: 29.1
     satFat_g: 4.3
-    carbs_g: 57.7
-    fiber_g: 8
+    carbs_g: 57.4
+    fiber_g: 8.1
     sugar_g: 8.2
-    sodium_mg: 2460
-    availableCarb_g: 48.5
+    sodium_mg: 2420
+    availableCarb_g: 48
   glycemic:
     gi: 58
     gl: 28
@@ -170,15 +170,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 67
-    nr: 86.5
-    lim: 19.6
+    nrf: 67.3
+    nr: 86.8
+    lim: 19.4
     penalties:
       satFat: 3.2
       freeSugar: 0.2
-      sodium: 16.2
+      sodium: 16
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -190,7 +190,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 265
+    vitC: 263
     selenium: 250
     niacin: 199
     vitK: 163
@@ -217,19 +217,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.061
+    load: 4.486
     ratios:
-      oligos: 4.783
-      fructose: 0.225
+      oligos: 4.156
+      fructose: 0.33
       polyols: 0.33
       lactose: 0
     perServing:
-      fructan_g: 0.933
-      gos_g: 0.024
-      excessFructose_g: 0.034
+      fructan_g: 0.81
+      gos_g: 0.021
+      excessFructose_g: 0.05
       lactose_g: 0
       sorbitol_g: 0.05
       mannitol_g: 0.082
@@ -237,6 +237,20 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

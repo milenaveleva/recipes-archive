@@ -137,13 +137,13 @@ nutrition:
     protein_g: 4.4
     fat_g: 1.5
     satFat_g: 0.4
-    carbs_g: 85.6
+    carbs_g: 85.7
     fiber_g: 14.4
     sugar_g: 54.4
     sodium_mg: 26
-    availableCarb_g: 71.2
+    availableCarb_g: 71.1
   glycemic:
-    gi: 52
+    gi: 53
     gl: 37
     giBand: low
     glBand: high
@@ -205,16 +205,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.907
+    load: 26.029
     ratios:
-      oligos: 3.119
-      fructose: 23.348
+      oligos: 3.116
+      fructose: 23.471
       polyols: 1
       lactose: 0
     perServing:
-      fructan_g: 0.622
+      fructan_g: 0.621
       gos_g: 0.002
-      excessFructose_g: 3.502
+      excessFructose_g: 3.521
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.2
@@ -222,7 +222,9 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

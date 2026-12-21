@@ -109,7 +109,7 @@ ingredients:
     item: red onion
     note: sliced
     grams: 30
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 125 g edamame
@@ -118,7 +118,7 @@ ingredients:
     unit: g
     item: edamame
     grams: 125
-    fdcId: 168410
+    fdcId: 81006017
     matchConfidence: high
     cooking: raw
   - raw: 25 g Greek yogurt
@@ -144,7 +144,7 @@ ingredients:
     group: For assembling the bowl
     item: sesame seeds
     grams: 8
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: spring onions, sliced
@@ -161,7 +161,7 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: fried
   - raw: ¼ tsp black pepper
@@ -176,15 +176,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 583
-    energyKj: 2441
-    protein_g: 25
+    energyKj: 2440
+    protein_g: 25.6
     fat_g: 20.3
-    satFat_g: 3.7
-    carbs_g: 77.1
-    fiber_g: 8.7
-    sugar_g: 7.9
-    sodium_mg: 932
-    availableCarb_g: 68.4
+    satFat_g: 4.1
+    carbs_g: 76.5
+    fiber_g: 8.2
+    sugar_g: 7.7
+    sodium_mg: 926
+    availableCarb_g: 68.3
   glycemic:
     gi: 65
     gl: 44
@@ -200,18 +200,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 40.4
-    lim: 10.2
+    nrf: 29.8
+    nr: 40.2
+    lim: 10.4
     penalties:
-      satFat: 3.2
+      satFat: 3.5
       freeSugar: 0
       sodium: 6.9
     coverage: 1
@@ -221,27 +221,27 @@ nutrition:
       - name: "salmon"
         pct: 20
       - name: "avocado"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 129
-    niacin: 73
-    copper: 65
+    manganese: 128
+    niacin: 74
     vitB12: 59
-    vitB6: 57
+    copper: 59
+    vitB6: 56
     selenium: 53
     thiamin: 48
     pantothenicAcid: 46
     folate: 46
+    magnesium: 41
     phosphorus: 41
-    magnesium: 40
     vitK: 31
     riboflavin: 30
     zinc: 28
     vitC: 26
-    vitE: 26
     vitD: 25
+    vitE: 25
     potassium: 21
     vitA: 20
     choline: 18
@@ -255,16 +255,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.442
+    load: 9.552
     ratios:
-      oligos: 5.763
-      fructose: 6.205
+      oligos: 5.84
+      fructose: 6.275
       polyols: 0.275
       lactose: 0.163
     perServing:
-      fructan_g: 1.007
-      gos_g: 0.24
-      excessFructose_g: 0.931
+      fructan_g: 1.009
+      gos_g: 0.26
+      excessFructose_g: 0.941
       lactose_g: 0.163
       sorbitol_g: 0
       mannitol_g: 0.055
@@ -272,6 +272,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

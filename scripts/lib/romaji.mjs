@@ -1,8 +1,8 @@
 /**
  * Deterministic kana → Hepburn romanisation for MEXT food names. Hiragana and
  * katakana romanise exactly; kanji and other characters pass through unchanged
- * (MEXT ships no readings, so kanji-heavy names get partial romaji — the curated
- * English map in build-japan.mjs covers the foods recipes actually use). Handles
+ * (MEXT ships no readings, so kanji-heavy names get partial romaji — the hand-written
+ * English names of scripts/lib/tables/names/mext.json cover the table). Handles
  * youon (きゃ→kya), sokuon (っ→ gemination), and the katakana long mark (ー).
  */
 

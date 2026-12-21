@@ -54,7 +54,7 @@ ingredients:
     item: kosher salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: 45 ml lemon juice
@@ -94,16 +94,16 @@ ingredients:
     excludeFromNutrition: true
 nutrition:
   perServing:
-    energyKcal: 168
+    energyKcal: 167
     energyKj: 701
     protein_g: 6.9
     fat_g: 8
-    satFat_g: 1
-    carbs_g: 18.9
+    satFat_g: 1.1
+    carbs_g: 18.8
     fiber_g: 4
     sugar_g: 2.9
-    sodium_mg: 158
-    availableCarb_g: 14.9
+    sodium_mg: 156
+    availableCarb_g: 14.8
   glycemic:
     gi: 36
     gl: 5
@@ -111,7 +111,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -4
@@ -126,13 +126,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 33.1
+    nrf: 25.2
+    nr: 32.6
     lim: 7.4
     penalties:
       satFat: 3.1
       freeSugar: 0.2
-      sodium: 4.1
+      sodium: 4
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -159,14 +159,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3
+    load: 2.949
     ratios:
-      oligos: 2.973
-      fructose: 0.054
+      oligos: 2.921
+      fructose: 0.055
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.473
+      fructan_g: 0.463
       gos_g: 0.378
       excessFructose_g: 0.008
       lactose_g: 0
@@ -176,6 +176,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

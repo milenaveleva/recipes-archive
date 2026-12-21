@@ -108,17 +108,17 @@ nutrition:
   perServing:
     energyKcal: 504
     energyKj: 2107
-    protein_g: 24.9
+    protein_g: 24.8
     fat_g: 9.2
     satFat_g: 2.4
-    carbs_g: 87.9
+    carbs_g: 87.8
     fiber_g: 19.8
-    sugar_g: 23.3
+    sugar_g: 23.2
     sodium_mg: 112
     availableCarb_g: 68.1
   glycemic:
     gi: 36
-    gl: 25
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
@@ -131,7 +131,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
@@ -181,23 +181,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.936
+    load: 13.937
     ratios:
-      oligos: 8.616
-      fructose: 9.26
-      polyols: 0.278
+      oligos: 8.612
+      fructose: 9.265
+      polyols: 0.276
       lactose: 0.181
     perServing:
       fructan_g: 1.395
-      gos_g: 1.124
-      excessFructose_g: 1.389
+      gos_g: 1.123
+      excessFructose_g: 1.39
       lactose_g: 0.181
-      sorbitol_g: 0.051
+      sorbitol_g: 0.05
       mannitol_g: 0.06
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

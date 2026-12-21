@@ -45,7 +45,7 @@ ingredients:
     note: freshly squeezed
     grams: 83
     milliliters: 80
-    fdcId: 169098
+    fdcId: 84004739
     matchConfidence: high
     cooking: raw
   - raw: 120 g baby spinach
@@ -74,69 +74,69 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 662
+    energyKcal: 145
+    energyKj: 608
     protein_g: 4.5
-    fat_g: 8.7
-    satFat_g: 1.3
-    carbs_g: 20.1
-    fiber_g: 8.3
-    sugar_g: 11.6
-    sodium_mg: 77
-    availableCarb_g: 11.9
+    fat_g: 7.9
+    satFat_g: 1.6
+    carbs_g: 17.7
+    fiber_g: 7.3
+    sugar_g: 10.8
+    sodium_mg: 74
+    availableCarb_g: 10.2
   glycemic:
-    gi: 39
-    gl: 5
+    gi: 38
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 10
     band: excellent
-    nrf: 163.8
-    nr: 174.3
-    lim: 10.5
+    nrf: 174.8
+    nr: 186.4
+    lim: 11.6
     penalties:
-      satFat: 4
-      freeSugar: 4.4
-      sodium: 2.1
+      satFat: 5.5
+      freeSugar: 3.9
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 51
+        pct: 50
       - name: "grape tomatoes"
-        pct: 26
+        pct: 28
       - name: "orange juice"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 262
-    vitC: 94
-    vitA: 52
+    vitC: 96
+    vitA: 51
     folate: 48
     manganese: 37
     copper: 33
     vitE: 25
     riboflavin: 24
-    potassium: 24
     vitB6: 23
+    potassium: 23
     thiamin: 21
-    magnesium: 21
     pantothenicAcid: 20
+    magnesium: 20
     niacin: 17
     iron: 14
   processing:
@@ -148,15 +148,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.311
+    load: 6.213
     ratios:
-      oligos: 1.973
-      fructose: 4.325
+      oligos: 1.766
+      fructose: 4.33
       polyols: 1
       lactose: 0
     perServing:
-      fructan_g: 0.387
-      gos_g: 0.008
+      fructan_g: 0.346
+      gos_g: 0.007
       excessFructose_g: 0.649
       lactose_g: 0
       sorbitol_g: 0
@@ -165,6 +165,17 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

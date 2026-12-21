@@ -41,9 +41,9 @@ const F = {
   onions: 170000, // Onions, raw
   potatoes: 170028, // Potatoes, white, flesh and skin, raw
   celery: 169988, // Celery, raw
-  butter: 173430, // Butter, without salt
+  butter: 84001971, // Butter, without salt
   oliveOil: 171413, // Oil, olive, salad or cooking
-  salt: 173468, // Salt, table
+  salt: 94402918, // Salt, table
   wwPasta: 169738, // Pasta, whole-wheat, dry
   tomatoes: 170457, // Tomatoes, red, ripe, raw, year round average
   garlic: 169230, // Garlic, raw
@@ -52,10 +52,10 @@ const F = {
   spinach: 168462, // Spinach, raw
   cucumber: 168409, // Cucumber, with peel, raw
   lentils: 172420, // Lentils, raw
-  whiteToast: 174925, // Bread, white, commercially prepared, toasted
+  whiteBread: 87004066, // Bread, white, commercial
   cheddar: 173414, // Cheese, cheddar
   bananas: 173944, // Bananas, raw
-  yogurt: 171284, // Yogurt, plain, whole milk
+  yogurt: 81013025, // Yogurt, plain, whole milk
   vegBroth: 171583, // Soup, vegetable broth, ready to serve
   chickpeasDry: 173756, // Chickpeas, mature seeds, raw
   chickpeasCanned: 173801, // Chickpeas, mature seeds, canned, drained, rinsed in tap water
@@ -65,8 +65,8 @@ const F = {
   cumin: 170923, // Spices, cumin seed
   pepper: 170931, // Spices, pepper, black
   walnuts: 170187, // Nuts, walnuts, english
-  brie: 172177, // Cheese, brie
-  blueCheese: 172175, // Cheese, blue
+  brie: 87000020, // Cheese, brie
+  blueCheese: 83120354, // Cheese, blue
   matzo: 172740, // Crackers, matzo, plain
   grapes: 174683, // Grapes, red or green (European type), raw
   oats: 2346396, // Oats, whole grain, rolled, old fashioned
@@ -248,7 +248,7 @@ const CASES: GoldenCase[] = [
     // bread. White wheat bread carries its measured GI (mean ≈ 74, Atkinson 2021); the cheese's fat
     // and protein pull the meal GI only slightly below that, so it stays high.
     name: 'white-bread toast with cheddar (snack)',
-    ingredients: [ing(F.whiteToast, 60, '2 slices white bread, toasted'), ing(F.cheddar, 30, '30 g cheddar')],
+    ingredients: [ing(F.whiteBread, 60, '2 slices white bread, toasted'), ing(F.cheddar, 30, '30 g cheddar')],
     options: { servings: 1, course: 'Snack' },
     expected: {
       kcal: [260, 330], giBand: ['high'], gi: [70, 76], glBand: ['medium', 'high'], glBasis: 'portion',

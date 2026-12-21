@@ -115,7 +115,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -129,16 +129,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3237
+    energyKcal: 773
+    energyKj: 3235
     protein_g: 30.4
     fat_g: 33.9
-    satFat_g: 13.4
-    carbs_g: 91.4
-    fiber_g: 11.7
-    sugar_g: 16.8
-    sodium_mg: 1972
-    availableCarb_g: 79.7
+    satFat_g: 13.3
+    carbs_g: 91.3
+    fiber_g: 11.8
+    sugar_g: 17
+    sodium_mg: 1961
+    availableCarb_g: 79.3
   glycemic:
     gi: 56
     gl: 44
@@ -146,7 +146,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 2
@@ -154,20 +154,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 3
     band: low
-    nrf: 24.1
-    nr: 43.8
+    nrf: 24.7
+    nr: 44.4
     lim: 19.8
     penalties:
       satFat: 8.6
-      freeSugar: 0
-      sodium: 11.1
+      freeSugar: 0.1
+      sodium: 11
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -190,13 +190,13 @@ nutrition:
     zinc: 44
     vitK: 42
     pantothenicAcid: 42
+    vitE: 40
     vitB12: 37
-    vitE: 35
     riboflavin: 35
     iron: 29
     selenium: 29
-    vitC: 28
-    potassium: 27
+    potassium: 28
+    vitC: 27
     vitA: 22
     folate: 19
   processing:
@@ -208,16 +208,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.773
+    load: 9.466
     ratios:
-      oligos: 7.269
-      fructose: 4.163
-      polyols: 0.826
+      oligos: 6.959
+      fructose: 4.17
+      polyols: 0.825
       lactose: 0.019
     perServing:
-      fructan_g: 1.356
-      gos_g: 0.115
-      excessFructose_g: 0.625
+      fructan_g: 1.295
+      gos_g: 0.113
+      excessFructose_g: 0.626
       lactose_g: 0.019
       sorbitol_g: 0.165
       mannitol_g: 0
@@ -225,6 +225,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -2,7 +2,7 @@
 /**
  * Write src/data/fodmap.json, the FODMAP components the scoring engine reads (src/core/fodmap.ts),
  * for every food in the bundled food data (src/data/usda-foods.json): each bundled fdcId is
- * resolved to its merged food (scripts/merge-tables.mjs; the merged food itself, one of its
+ * resolved to its merged food (scripts/lib/tables/home.mjs: the merged food itself, one of its
  * `aliases`, or the explicit target in scripts/lib/tables/repoint-orphans.json) and takes that
  * food's values from scripts/build-fodmap.mjs; a bundled food with no merged food takes its own
  * (build-fodmap.mjs --bundled).
@@ -15,6 +15,7 @@
  */
 import { readFileSync, writeFileSync, writeSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { homeMap } from './lib/tables/home.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const log = (s) => writeSync(2, `${s}\n`);
@@ -26,15 +27,7 @@ const FIELDS = ['fructan_g', 'gos_g', 'fructose_g', 'glucose_g', 'lactose_g', 's
 log('reading merged foods and FODMAP values …');
 const merged = JSON.parse(readFileSync(`${dir}/merged.json`, 'utf8'));
 const fodmap = JSON.parse(readFileSync(`${dir}/fodmap.json`, 'utf8'));
-const orphans = JSON.parse(readFileSync(`${ROOT}scripts/lib/tables/repoint-orphans.json`, 'utf8'));
-const home = new Map();
-for (const f of merged) {
-  home.set(f.fdcId, f.fdcId);
-  for (const a of f.aliases ?? []) if (!home.has(a)) home.set(a, f.fdcId);
-}
-// An orphan that has since gained a merged home keeps it; an orphan's target may itself be folded
-// into another merged food: follow it to that food.
-for (const [id, o] of Object.entries(orphans)) if (id !== '_doc' && !home.has(Number(id))) home.set(Number(id), home.get(o.to) ?? o.to);
+const home = homeMap(merged);
 
 const bundled = JSON.parse(readFileSync(`${ROOT}src/data/usda-foods.json`, 'utf8'));
 const out = {};

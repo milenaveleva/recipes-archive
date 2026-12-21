@@ -90,7 +90,7 @@ nutrition:
     energyKcal: 434
     energyKj: 1816
     protein_g: 37.3
-    fat_g: 24.2
+    fat_g: 24.3
     satFat_g: 5.4
     carbs_g: 11.9
     fiber_g: 1.3
@@ -162,14 +162,14 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.059
+    load: 2.067
     ratios:
-      oligos: 2.056
+      oligos: 2.064
       fructose: 0.006
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.394
+      fructan_g: 0.396
       gos_g: 0.034
       excessFructose_g: 0.001
       lactose_g: 0
@@ -179,7 +179,8 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - Canadian Nutrient File 2026 (Health Canada)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -146,7 +146,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -181,24 +181,24 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2327
+    energyKcal: 554
+    energyKj: 2318
     protein_g: 19
-    fat_g: 9.6
+    fat_g: 9.5
     satFat_g: 1.5
-    carbs_g: 101
-    fiber_g: 11.9
-    sugar_g: 6.7
-    sodium_mg: 654
-    availableCarb_g: 89.1
+    carbs_g: 100.7
+    fiber_g: 12
+    sugar_g: 6.9
+    sodium_mg: 636
+    availableCarb_g: 88
   glycemic:
-    gi: 57
+    gi: 58
     gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: 0
@@ -214,12 +214,12 @@ nutrition:
     score: 6
     band: moderate
     nrf: 41.6
-    nr: 48.2
-    lim: 6.5
+    nr: 48
+    lim: 6.4
     penalties:
-      satFat: 1.4
-      freeSugar: 0
-      sodium: 5.1
+      satFat: 1.3
+      freeSugar: 0.1
+      sodium: 5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -237,8 +237,8 @@ nutrition:
     thiamin: 50
     vitB6: 44
     niacin: 43
-    vitA: 41
-    vitC: 41
+    vitA: 40
+    vitC: 39
     magnesium: 36
     phosphorus: 33
     zinc: 33
@@ -259,23 +259,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.679
+    load: 14.812
     ratios:
-      oligos: 11.345
-      fructose: 0.89
-      polyols: 7.778
+      oligos: 10.921
+      fructose: 0.808
+      polyols: 6.973
       lactose: 0
     perServing:
-      fructan_g: 1.987
-      gos_g: 0.471
-      excessFructose_g: 0.134
+      fructan_g: 1.904
+      gos_g: 0.468
+      excessFructose_g: 0.121
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 1.555
+      sorbitol_g: 0
+      mannitol_g: 1.394
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

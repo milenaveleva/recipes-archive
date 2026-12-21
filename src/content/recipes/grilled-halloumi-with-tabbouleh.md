@@ -41,7 +41,7 @@ ingredients:
     quantity: 7
     item: cherry tomatoes
     grams: 120
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: raw
   - raw: ½ long cucumber
@@ -49,7 +49,7 @@ ingredients:
     quantity: 0.5
     item: long cucumber
     grams: 150
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: ¼ red onion
@@ -57,7 +57,7 @@ ingredients:
     quantity: 0.25
     item: red onion
     grams: 30
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: juice of ½ lemon
@@ -84,7 +84,7 @@ ingredients:
     note: dry
     grams: 35
     milliliters: 59.1472
-    fdcId: 170688
+    fdcId: 84001929
     matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp olive oil
@@ -101,7 +101,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 709
-    energyKj: 2968
-    protein_g: 24.9
-    fat_g: 59.3
-    satFat_g: 22
-    carbs_g: 23.2
-    fiber_g: 4.9
-    sugar_g: 5.7
-    sodium_mg: 1707
-    availableCarb_g: 18.2
+    energyKcal: 710
+    energyKj: 2971
+    protein_g: 24.8
+    fat_g: 59.1
+    satFat_g: 21.9
+    carbs_g: 23.8
+    fiber_g: 4.2
+    sugar_g: 5.6
+    sodium_mg: 1697
+    availableCarb_g: 19.6
   glycemic:
     gi: 33
     gl: 6
@@ -146,12 +146,12 @@ nutrition:
     score: 2
     band: poor
     nrf: 18.5
-    nr: 44.6
-    lim: 26.1
+    nr: 44.4
+    lim: 25.9
     penalties:
       satFat: 15.5
       freeSugar: 0.1
-      sodium: 10.5
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "halloumi cheese"
@@ -159,32 +159,30 @@ nutrition:
       - name: "olive oil"
         pct: 42
       - name: "bulgur"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 433
-    vitC: 63
-    calcium: 59
+    vitK: 438
+    vitC: 70
+    calcium: 60
     phosphorus: 52
-    selenium: 39
-    vitA: 38
-    vitE: 38
-    manganese: 34
-    zinc: 32
-    copper: 26
-    riboflavin: 24
-    magnesium: 22
-    folate: 19
+    selenium: 40
+    vitA: 37
+    vitE: 35
+    zinc: 34
+    copper: 24
+    riboflavin: 22
+    manganese: 22
+    magnesium: 19
+    folate: 18
     vitB12: 18
-    iron: 17
-    pantothenicAcid: 13
+    iron: 18
     potassium: 13
-    vitB6: 11
-    thiamin: 10
-    niacin: 10
+    pantothenicAcid: 12
+    niacin: 11
   processing:
-    minimallyProcessedPct: 56.6
+    minimallyProcessedPct: 56.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,15 +190,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.121
+    load: 6.118
     ratios:
-      oligos: 3.903
+      oligos: 3.901
       fructose: 1.831
       polyols: 1.605
       lactose: 1
     perServing:
-      fructan_g: 0.765
-      gos_g: 0.096
+      fructan_g: 0.766
+      gos_g: 0.098
       excessFructose_g: 0.275
       lactose_g: 1
       sorbitol_g: 0
@@ -210,7 +208,14 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: sunflower seeds
     grams: 70
-    fdcId: 170562
+    fdcId: 84008215
     matchConfidence: high
     cooking: baked
   - raw: 60 g large unsweetened coconut flakes
@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: sesame seeds
     grams: 36
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: baked
   - raw: 40 g chia seeds
@@ -52,7 +52,7 @@ ingredients:
     unit: g
     item: chia seeds
     grams: 40
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: baked
   - raw: 42 g flax seeds
@@ -69,7 +69,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -94,41 +94,41 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 233
-    energyKj: 974
-    protein_g: 5.9
-    fat_g: 15.4
-    satFat_g: 4.8
-    carbs_g: 21.5
-    fiber_g: 5
+    energyKj: 975
+    protein_g: 6.4
+    fat_g: 15.8
+    satFat_g: 4.9
+    carbs_g: 20.6
+    fiber_g: 5.3
     sugar_g: 15
-    sodium_mg: 22
-    availableCarb_g: 16.5
+    sodium_mg: 21
+    availableCarb_g: 15.3
   glycemic:
-    gi: 56
+    gi: 57
     gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 93
   nutriScore:
     grade: E
-    points: 20
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 18.9
-    nr: 41.8
-    lim: 22.9
+    nrf: 19.4
+    nr: 42.5
+    lim: 23.1
     penalties:
-      satFat: 10.4
+      satFat: 10.5
       freeSugar: 12.1
       sodium: 0.4
     coverage: 1
@@ -136,23 +136,21 @@ nutrition:
       - name: "honey"
         pct: 22
       - name: "sunflower seeds"
-        pct: 18
+        pct: 17
       - name: "large unsweetened coconut flakes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 56
-    manganese: 40
-    magnesium: 26
-    vitE: 18
-    selenium: 18
-    thiamin: 17
+    copper: 49
+    manganese: 42
+    magnesium: 27
+    vitE: 21
+    thiamin: 15
     zinc: 15
     phosphorus: 14
-    iron: 13
-    niacin: 10
-    vitB6: 10
+    iron: 11
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -162,23 +160,33 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.927
+    load: 6.803
     ratios:
-      oligos: 1.537
+      oligos: 1.289
       fructose: 5.956
-      polyols: 0.203
+      polyols: 0.202
       lactose: 0
     perServing:
-      fructan_g: 0.257
-      gos_g: 0.179
+      fructan_g: 0.225
+      gos_g: 0.162
       excessFructose_g: 0.893
       lactose_g: 0
-      sorbitol_g: 0.041
+      sorbitol_g: 0.04
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -48,7 +48,7 @@ ingredients:
     unit: large
     item: red onion
     grams: 150
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: fried
   - raw: 12 g finely chopped fresh ginger
@@ -104,24 +104,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 888
-    energyKj: 3715
-    protein_g: 31.3
+    energyKcal: 879
+    energyKj: 3678
+    protein_g: 31.7
     fat_g: 52.1
-    satFat_g: 33.5
-    carbs_g: 80.2
+    satFat_g: 33.3
+    carbs_g: 78
     fiber_g: 7.3
-    sugar_g: 10.3
-    sodium_mg: 276
-    availableCarb_g: 72.9
+    sugar_g: 8.7
+    sodium_mg: 277
+    availableCarb_g: 70.7
   glycemic:
-    gi: 63
-    gl: 46
+    gi: 64
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 6
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.8
-    nr: 26
-    lim: 20.3
+    nrf: 6.3
+    nr: 26.7
+    lim: 20.4
     penalties:
-      satFat: 18.8
+      satFat: 19
       freeSugar: 0.1
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "coconut cream"
-        pct: 37
+        pct: 38
       - name: "brown rice"
         pct: 33
       - name: "olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,16 +162,16 @@ nutrition:
     zinc: 39
     thiamin: 34
     vitB6: 32
-    vitE: 29
+    vitE: 31
+    iron: 27
     selenium: 27
-    iron: 25
     potassium: 22
     pantothenicAcid: 21
-    vitC: 16
     vitK: 14
+    vitC: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 61.8
+    minimallyProcessedPct: 61.4
     ultraProcessedPct: 1
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,16 +179,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.969
+    load: 23.144
     ratios:
-      oligos: 22.783
-      fructose: 0.77
+      oligos: 21.948
+      fructose: 0.788
       polyols: 1.603
       lactose: 0
     perServing:
-      fructan_g: 4.379
-      gos_g: 0.311
-      excessFructose_g: 0.116
+      fructan_g: 4.216
+      gos_g: 0.307
+      excessFructose_g: 0.118
       lactose_g: 0
       sorbitol_g: 0.321
       mannitol_g: 0
@@ -196,7 +196,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

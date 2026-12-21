@@ -55,7 +55,7 @@ ingredients:
     item: salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: ¾ tsp black pepper
@@ -71,13 +71,13 @@ nutrition:
   perServing:
     energyKcal: 609
     energyKj: 2549
-    protein_g: 29.5
-    fat_g: 50.8
+    protein_g: 29.4
+    fat_g: 50.9
     satFat_g: 20.6
     carbs_g: 10.2
     fiber_g: 2.3
     sugar_g: 4.6
-    sodium_mg: 1102
+    sodium_mg: 1094
     availableCarb_g: 7.9
   glycemic:
     gi: 11
@@ -94,7 +94,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
@@ -102,12 +102,12 @@ nutrition:
     score: 2
     band: poor
     nrf: 14.5
-    nr: 39.3
-    lim: 24.8
+    nr: 39.2
+    lim: 24.7
     penalties:
       satFat: 16.9
       freeSugar: 0
-      sodium: 7.9
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "buffalo mozzarella balls"
@@ -143,9 +143,9 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.55
+    load: 0.549
     ratios:
-      oligos: 0.049
+      oligos: 0.048
       fructose: 0.525
       polyols: 0
       lactose: 0
@@ -160,6 +160,9 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

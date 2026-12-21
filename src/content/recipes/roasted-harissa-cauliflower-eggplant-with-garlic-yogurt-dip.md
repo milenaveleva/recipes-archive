@@ -103,7 +103,7 @@ ingredients:
     note: divided
     grams: 1.1
     milliliters: 0.9241725
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1 small cauliflower, cut into florets
@@ -169,24 +169,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2007
-    protein_g: 24.7
-    fat_g: 14.8
-    satFat_g: 2.3
-    carbs_g: 70.5
-    fiber_g: 19.1
-    sugar_g: 16
-    sodium_mg: 436
-    availableCarb_g: 51.4
+    energyKcal: 468
+    energyKj: 1958
+    protein_g: 25
+    fat_g: 14.5
+    satFat_g: 2
+    carbs_g: 68.3
+    fiber_g: 19.8
+    sugar_g: 16.8
+    sodium_mg: 388
+    availableCarb_g: 45
   glycemic:
     gi: 33
-    gl: 17
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 41
+    measuredGiPct: 47
   nutriScore:
     grade: A
     points: -3
@@ -194,52 +194,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 8
     band: high
-    nrf: 80.9
-    nr: 87.7
-    lim: 6.7
+    nrf: 80.8
+    nr: 86.9
+    lim: 6.1
     penalties:
-      satFat: 2.3
+      satFat: 2.2
       freeSugar: 0.4
-      sodium: 3.9
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 29
-      - name: "cauliflower"
-        pct: 13
+        pct: 30
       - name: "extra virgin olive oil"
+        pct: 13
+      - name: "thick soy yogurt"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 159
     vitK: 152
+    vitC: 148
     manganese: 103
     copper: 89
     folate: 74
     vitB6: 60
     pantothenicAcid: 57
     thiamin: 46
-    potassium: 39
-    iron: 35
+    potassium: 38
     phosphorus: 34
+    iron: 33
     choline: 31
     magnesium: 30
     riboflavin: 29
     zinc: 29
     niacin: 25
     vitE: 20
-    calcium: 15
+    calcium: 13
     selenium: 12
   processing:
-    minimallyProcessedPct: 88.6
+    minimallyProcessedPct: 87.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -247,24 +247,37 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.052
+    load: 32.195
     ratios:
-      oligos: 25.472
-      fructose: 1.665
-      polyols: 19.273
+      oligos: 22.838
+      fructose: 1.227
+      polyols: 17.267
       lactose: 0.221
     perServing:
-      fructan_g: 4.598
-      gos_g: 0.828
-      excessFructose_g: 0.25
+      fructan_g: 4.06
+      gos_g: 0.852
+      excessFructose_g: 0.184
       lactose_g: 0.221
       sorbitol_g: 0.248
-      mannitol_g: 7.462
+      mannitol_g: 6.659
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

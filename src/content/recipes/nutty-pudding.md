@@ -36,7 +36,7 @@ ingredients:
     note: ground
     grams: 25.1
     milliliters: 44.3604
-    fdcId: 170178
+    fdcId: 84006099
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp walnuts, ground
@@ -62,7 +62,7 @@ ingredients:
     item: chia seeds
     grams: 24
     milliliters: 29.5736
-    fdcId: 170554
+    fdcId: 84008209
     matchConfidence: high
     cooking: raw
   - raw: ½ tbsp ground flaxseed
@@ -156,24 +156,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 855
-    energyKj: 3577
-    protein_g: 55
-    fat_g: 54.9
-    satFat_g: 9.4
-    carbs_g: 45.4
-    fiber_g: 18
-    sugar_g: 20.4
-    sodium_mg: 424
-    availableCarb_g: 27.3
+    energyKcal: 856
+    energyKj: 3582
+    protein_g: 55.2
+    fat_g: 56.2
+    satFat_g: 9.2
+    carbs_g: 42.6
+    fiber_g: 17.8
+    sugar_g: 19.9
+    sodium_mg: 420
+    availableCarb_g: 24.8
   glycemic:
-    gi: 31
+    gi: 33
     gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -2
@@ -185,71 +185,83 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.6
-    nr: 50.6
-    lim: 10.1
+    nrf: 38.8
+    nr: 48.7
+    lim: 10
     penalties:
-      satFat: 5.5
+      satFat: 5.4
       freeSugar: 2.4
-      sodium: 2.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "macadamia nuts"
-        pct: 21
-      - name: "chia seeds"
-        pct: 14
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 14
+      - name: "chia seeds"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 125
-    copper: 92
-    iron: 72
-    vitC: 71
-    magnesium: 49
-    thiamin: 44
-    selenium: 42
+    manganese: 141
+    copper: 102
+    iron: 68
+    vitC: 62
+    magnesium: 47
     phosphorus: 37
-    calcium: 29
-    vitE: 22
-    niacin: 22
-    zinc: 22
-    folate: 16
-    potassium: 16
-    riboflavin: 15
-    pantothenicAcid: 15
-    vitB6: 15
+    calcium: 27
+    selenium: 27
+    zinc: 23
+    vitE: 21
+    thiamin: 18
+    niacin: 18
+    folate: 18
+    potassium: 17
     vitK: 14
+    pantothenicAcid: 13
+    vitB6: 13
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 65.7
-    ultraProcessedPct: 34.3
+    minimallyProcessedPct: 65.8
+    ultraProcessedPct: 34.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.804
+    load: 5.709
     ratios:
-      oligos: 3.074
-      fructose: 2.305
-      polyols: 1.963
+      oligos: 2.893
+      fructose: 2.301
+      polyols: 1.961
       lactose: 0
     perServing:
-      fructan_g: 0.565
-      gos_g: 0.299
-      excessFructose_g: 0.346
+      fructan_g: 0.54
+      gos_g: 0.286
+      excessFructose_g: 0.345
       lactose_g: 0
-      sorbitol_g: 0.393
+      sorbitol_g: 0.392
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

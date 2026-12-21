@@ -177,8 +177,10 @@ function serializeNutrition(macro, scores, computedAt, sources, nutriInputs = {}
   kv(2, 'computedAt', `"${computedAt ?? new Date().toISOString().slice(0, 10)}"`);
 
   // dataSources — the shared recipeScore.dataSourcesFor (same list the /add island emits).
+  // A credit holding ": " or " #" (a table's own wording, "Fonte: …") or a YAML indicator up front is
+  // double-quoted so it stays a string.
   L.push('  dataSources:');
-  for (const s of sources) L.push(`    - ${s}`);
+  for (const s of sources) L.push(`    - ${/: |\s#|^[-?:,[\]{}#&*!|>'"%@`]/.test(s) ? JSON.stringify(s) : s}`);
 
   return L.join('\n') + '\n';
 }

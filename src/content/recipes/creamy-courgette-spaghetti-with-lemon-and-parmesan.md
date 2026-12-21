@@ -82,7 +82,7 @@ ingredients:
     item: rapeseed or sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 172336
+    fdcId: 84006159
     matchConfidence: high
     cooking: fried
   - raw: 200 ml plant-based cooking cream
@@ -99,7 +99,7 @@ ingredients:
     group: Main ingredients
     item: grated zest of 1 medium lemon
     grams: 6
-    fdcId: 167749
+    fdcId: 169103
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -129,21 +129,21 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
     energyKcal: 476
-    energyKj: 1990
+    energyKj: 1992
     protein_g: 16.7
     fat_g: 18.2
     satFat_g: 2.5
-    carbs_g: 67.6
-    fiber_g: 9.4
-    sugar_g: 7.3
-    sodium_mg: 126
-    availableCarb_g: 58.2
+    carbs_g: 67.5
+    fiber_g: 9.5
+    sugar_g: 7.5
+    sodium_mg: 125
+    availableCarb_g: 58.1
   glycemic:
     gi: 47
     gl: 27
@@ -166,8 +166,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39.2
-    nr: 43
+    nrf: 39
+    nr: 42.8
     lim: 3.8
     penalties:
       satFat: 2.7
@@ -189,8 +189,8 @@ nutrition:
     copper: 57
     vitK: 55
     niacin: 32
-    vitC: 30
     magnesium: 30
+    vitC: 29
     vitE: 29
     phosphorus: 29
     zinc: 29
@@ -203,24 +203,24 @@ nutrition:
     potassium: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 79.7
-    ultraProcessedPct: 16.2
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 16
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.8
+    load: 10.926
     ratios:
-      oligos: 10.274
-      fructose: 2.943
+      oligos: 9.378
+      fructose: 2.989
       polyols: 0.103
       lactose: 0.006
     perServing:
-      fructan_g: 1.755
-      gos_g: 0.355
-      excessFructose_g: 0.441
+      fructan_g: 1.676
+      gos_g: 0.256
+      excessFructose_g: 0.448
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0.021
@@ -228,7 +228,18 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -74,7 +74,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 2
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -86,27 +86,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1277
-    protein_g: 17.3
-    fat_g: 17
+    energyKcal: 300
+    energyKj: 1257
+    protein_g: 17.2
+    fat_g: 16.6
     satFat_g: 6.4
-    carbs_g: 22
+    carbs_g: 21.8
     fiber_g: 5.3
-    sugar_g: 11.2
-    sodium_mg: 833
-    availableCarb_g: 16.7
+    sugar_g: 10.7
+    sodium_mg: 824
+    availableCarb_g: 16.4
   glycemic:
-    gi: 29
+    gi: 28
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -118,21 +118,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.7
-    nr: 105
-    lim: 22.3
+    nrf: 83.9
+    nr: 106.5
+    lim: 22.6
     penalties:
-      satFat: 10.5
+      satFat: 10.6
       freeSugar: 0
       sodium: 11.9
     coverage: 1
     energySources:
       - name: "Parmesan or Grana Padano cheese"
-        pct: 32
+        pct: 33
       - name: "carrots"
         pct: 24
       - name: "plain creamy or Greek yogurt"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,7 +143,7 @@ nutrition:
     vitB12: 29
     phosphorus: 27
     selenium: 24
-    vitC: 21
+    vitC: 20
     vitB6: 20
     pantothenicAcid: 16
     potassium: 16
@@ -156,7 +156,7 @@ nutrition:
     folate: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 67.9
+    minimallyProcessedPct: 67.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -164,23 +164,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.238
+    load: 6.825
     ratios:
-      oligos: 5.263
-      fructose: 0.04
+      oligos: 4.844
+      fructose: 0.049
       polyols: 2.058
-      lactose: 1.853
+      lactose: 1.855
     perServing:
-      fructan_g: 1.025
-      gos_g: 0.027
-      excessFructose_g: 0.006
-      lactose_g: 1.853
+      fructan_g: 0.943
+      gos_g: 0.026
+      excessFructose_g: 0.007
+      lactose_g: 1.855
       sorbitol_g: 0
       mannitol_g: 0.412
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

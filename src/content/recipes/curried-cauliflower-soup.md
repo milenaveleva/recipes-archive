@@ -30,7 +30,7 @@ ingredients:
     item: red onion
     note: sliced
     grams: 120
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves garlic, sliced
@@ -122,7 +122,7 @@ ingredients:
     item: white balsamic vinegar
     grams: 32
     milliliters: 29.5736
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: boiled
   - raw: 4 tbsp nutritional yeast
@@ -157,19 +157,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1258
-    protein_g: 9.9
-    fat_g: 20.8
-    satFat_g: 8.5
-    carbs_g: 24.5
-    fiber_g: 8.4
-    sugar_g: 8.4
-    sodium_mg: 81
-    availableCarb_g: 16.1
+    energyKcal: 291
+    energyKj: 1216
+    protein_g: 10.3
+    fat_g: 20.6
+    satFat_g: 8.2
+    carbs_g: 23.1
+    fiber_g: 8.6
+    sugar_g: 9
+    sodium_mg: 46
+    availableCarb_g: 11.5
   glycemic:
-    gi: 36
-    gl: 6
+    gi: 37
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
@@ -177,7 +177,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -189,25 +189,25 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.4
-    nr: 76.7
-    lim: 15.3
+    nrf: 61.7
+    nr: 76.5
+    lim: 14.9
     penalties:
-      satFat: 14.1
+      satFat: 14.2
       freeSugar: 0
-      sodium: 1.2
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "sesame oil"
-        pct: 30
+        pct: 31
       - name: "reduced-fat coconut milk"
-        pct: 21
+        pct: 22
       - name: "cauliflower"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 101
+    vitC: 93
     manganese: 72
     thiamin: 60
     vitB6: 39
@@ -215,16 +215,16 @@ nutrition:
     folate: 34
     vitK: 30
     pantothenicAcid: 30
-    magnesium: 24
+    magnesium: 23
     phosphorus: 22
-    iron: 21
     choline: 20
+    iron: 20
     potassium: 20
     niacin: 17
     zinc: 17
     riboflavin: 16
   processing:
-    minimallyProcessedPct: 78.7
+    minimallyProcessedPct: 78
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -232,24 +232,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.425
+    load: 24.033
     ratios:
-      oligos: 16.487
-      fructose: 1.375
-      polyols: 16.806
+      oligos: 16.072
+      fructose: 0.924
+      polyols: 14.998
       lactose: 0
     perServing:
-      fructan_g: 3.153
-      gos_g: 0.194
-      excessFructose_g: 0.206
+      fructan_g: 3.075
+      gos_g: 0.189
+      excessFructose_g: 0.139
       lactose_g: 0
-      sorbitol_g: 0.063
-      mannitol_g: 6.66
+      sorbitol_g: 0.062
+      mannitol_g: 5.938
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

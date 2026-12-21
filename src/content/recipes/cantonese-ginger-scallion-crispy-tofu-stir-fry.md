@@ -80,7 +80,7 @@ ingredients:
     item: sunflower oil
     grams: 27.6
     milliliters: 30
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 10 g sesame seeds
@@ -88,7 +88,7 @@ ingredients:
     unit: g
     item: sesame seeds
     grams: 10
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 160 g brown rice, dry
@@ -102,24 +102,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 773
-    energyKj: 3233
-    protein_g: 30.3
-    fat_g: 36.5
-    satFat_g: 5.1
-    carbs_g: 86.4
-    fiber_g: 7
+    energyKcal: 774
+    energyKj: 3239
+    protein_g: 30.4
+    fat_g: 37.1
+    satFat_g: 5.2
+    carbs_g: 85.4
+    fiber_g: 7.1
     sugar_g: 3.1
     sodium_mg: 886
-    availableCarb_g: 79.4
+    availableCarb_g: 78.3
   glycemic:
     gi: 65
-    gl: 52
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: 0
@@ -134,11 +134,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.5
-    nr: 37.8
+    nrf: 28.6
+    nr: 36.9
     lim: 8.3
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 0
       sodium: 5
     coverage: 1
@@ -152,26 +152,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 182
-    copper: 103
+    manganese: 179
+    copper: 88
     selenium: 78
     vitK: 58
-    calcium: 51
     pantothenicAcid: 50
     magnesium: 50
+    calcium: 47
     phosphorus: 45
     vitE: 44
-    thiamin: 44
-    vitB6: 42
+    thiamin: 43
     zinc: 42
-    niacin: 40
-    iron: 38
+    niacin: 41
+    vitB6: 41
+    iron: 35
     riboflavin: 21
     choline: 18
     folate: 15
     potassium: 15
   processing:
-    minimallyProcessedPct: 76.7
+    minimallyProcessedPct: 76.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,16 +179,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.621
+    load: 14.82
     ratios:
-      oligos: 15.521
-      fructose: 0.2
+      oligos: 14.711
+      fructose: 0.219
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.897
-      gos_g: 0.389
-      excessFructose_g: 0.03
+      fructan_g: 2.738
+      gos_g: 0.386
+      excessFructose_g: 0.033
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,6 +196,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

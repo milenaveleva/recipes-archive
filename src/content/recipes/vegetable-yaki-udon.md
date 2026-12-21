@@ -49,7 +49,7 @@ ingredients:
     item: vegetable oil
     grams: 91.5
     milliliters: 100
-    fdcId: 172370
+    fdcId: 171411
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -108,15 +108,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 765
-    energyKj: 3199
-    protein_g: 17.9
-    fat_g: 48.7
-    satFat_g: 7.4
-    carbs_g: 73.6
-    fiber_g: 9.5
-    sugar_g: 11.6
-    sodium_mg: 659
-    availableCarb_g: 64.1
+    energyKj: 3202
+    protein_g: 17
+    fat_g: 48.5
+    satFat_g: 7.6
+    carbs_g: 73.2
+    fiber_g: 9.4
+    sugar_g: 9.1
+    sodium_mg: 658
+    availableCarb_g: 63.8
   glycemic:
     gi: 49
     gl: 31
@@ -132,18 +132,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 2
     band: poor
-    nrf: 12.4
-    nr: 22.6
-    lim: 10.1
+    nrf: 11.6
+    nr: 21.9
+    lim: 10.2
     penalties:
-      satFat: 4.9
+      satFat: 5
       freeSugar: 1.5
       sodium: 3.7
     coverage: 1
@@ -152,6 +152,8 @@ nutrition:
         pct: 53
       - name: "whole-wheat udon noodles"
         pct: 37
+      - name: "mushrooms"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -164,13 +166,13 @@ nutrition:
     pantothenicAcid: 56
     phosphorus: 32
     zinc: 31
-    vitE: 29
+    vitE: 28
     thiamin: 28
     magnesium: 28
     vitB6: 24
-    iron: 19
     folate: 18
-    potassium: 15
+    iron: 17
+    potassium: 17
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
@@ -180,24 +182,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.585
+    load: 14.328
     ratios:
-      oligos: 8.763
-      fructose: 2.839
-      polyols: 6.364
+      oligos: 8.124
+      fructose: 4.092
+      polyols: 6.175
       lactose: 0
     perServing:
-      fructan_g: 1.747
-      gos_g: 0.082
-      excessFructose_g: 0.426
+      fructan_g: 1.629
+      gos_g: 0.073
+      excessFructose_g: 0.614
       lactose_g: 0
-      sorbitol_g: 0.132
-      mannitol_g: 2.414
+      sorbitol_g: 0.128
+      mannitol_g: 2.342
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

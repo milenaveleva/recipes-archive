@@ -13,8 +13,11 @@
  *     as aglycones. Exported from the release's Access file to CSV by
  *     scripts/export-usda-flavonoid.py into the git-ignored scripts/data-raw/usda-flavonoid/.
  *     Joined to our foods by NDB number — an SR Legacy record's own `ndbNumber`, or a
- *     Foundation record's 5-digit `ndbNumber` (the SR food it supersedes) — and otherwise by
- *     an identical USDA description (the same food in the same state), and finally by the
+ *     Foundation record's 5-digit `ndbNumber` (the SR food it supersedes), the record's own
+ *     merged food first, then the merged food a folded USDA record lives in
+ *     (scripts/lib/tables/id-map.json) — and otherwise by
+ *     an identical USDA description (the food's own, then a folded USDA record's: the same food
+ *     in the same state), and finally by the
  *     hand-reviewed src/data/flavonoid-crosswalk.json.
  *   - Phenol-Explorer (Neveu 2010) "Complete composition data": the tyrosols (hydroxytyrosol,
  *     tyrosol and their secoiridoid conjugates — the olive phenolics), summed per food from
@@ -100,9 +103,11 @@ const addNdb = (ndb, id) => {
   if (!byNdb.has(k)) return;
   ndbToFdc.set(k, [...(ndbToFdc.get(k) ?? []), id]);
 };
-for (const f of fdcFile('SRLegacyFoods')) if (f.ndbNumber != null) addNdb(f.ndbNumber, f.fdcId);
+const srFoods = fdcFile('SRLegacyFoods');
+const foundationFoods = fdcFile('FoundationFoods');
+for (const f of srFoods) if (f.ndbNumber != null) addNdb(f.ndbNumber, f.fdcId);
 // A Foundation record's 5-digit ndbNumber names the SR Legacy food it supersedes.
-for (const f of fdcFile('FoundationFoods')) if (f.ndbNumber != null && Number(f.ndbNumber) < 100000) addNdb(f.ndbNumber, f.fdcId);
+for (const f of foundationFoods) if (f.ndbNumber != null && Number(f.ndbNumber) < 100000) addNdb(f.ndbNumber, f.fdcId);
 
 const foods = read('src/data/usda-foods.json');
 const corpus = new Map(foods.map((f) => [f.fdcId, f]));
@@ -118,17 +123,31 @@ const place = (id, entry, label) => {
 };
 const round = (x) => Math.round(x * 100) / 100;
 const entryOf = (vals, source) => ({ ...Object.fromEntries(Object.entries(vals).map(([k, v]) => [k, round(v)])), source });
+// A USDA record folded into a merged food lends its values to that food
+// (scripts/lib/tables/id-map.json), after every food's own record has been joined.
+const idMap = read('scripts/lib/tables/id-map.json');
 let ndbJoined = 0;
-for (const [ndb, ids] of ndbToFdc) {
-  for (const id of ids) if (place(id, entryOf(byNdb.get(ndb), `USDA Flavonoid R3.3 NDB ${ndb} (${flavDesc.get(ndb)})`), `ndb:${ndb}`)) ndbJoined++;
+for (const pass of ['own', 'folded']) {
+  for (const [ndb, ids] of ndbToFdc) {
+    for (const id of ids) {
+      const to = pass === 'own' ? id : idMap[id];
+      if (to == null || (pass === 'folded' && corpus.has(id))) continue;
+      if (place(to, entryOf(byNdb.get(ndb), `USDA Flavonoid R3.3 NDB ${ndb} (${flavDesc.get(ndb)})`), `ndb:${ndb}`)) ndbJoined++;
+    }
+  }
 }
 // Identical-description twins: a corpus food whose description equals a flavonoid food's.
 const flavByDesc = new Map([...flavDesc].map(([ndb, d]) => [norm(d), ndb]));
+// A food's own description first, then the description of a USDA record folded into it.
 let twinJoined = 0;
-for (const f of foods) {
-  if (owner.has(f.fdcId)) continue;
-  const ndb = flavByDesc.get(norm(f.description));
-  if (ndb && byNdb.has(ndb) && place(f.fdcId, entryOf(byNdb.get(ndb), `USDA Flavonoid R3.3 NDB ${ndb} (identical description)`), `twin:${ndb}`)) twinJoined++;
+const twins = [
+  ...foods.map((f) => [f.fdcId, f.description]),
+  ...[...srFoods, ...foundationFoods].filter((f) => !corpus.has(f.fdcId) && idMap[f.fdcId] != null).map((f) => [idMap[f.fdcId], f.description]),
+];
+for (const [id, description] of twins) {
+  if (owner.has(id)) continue;
+  const ndb = flavByDesc.get(norm(description));
+  if (ndb && byNdb.has(ndb) && place(id, entryOf(byNdb.get(ndb), `USDA Flavonoid R3.3 NDB ${ndb} (identical description)`), `twin:${ndb}`)) twinJoined++;
 }
 // Reviewed same-food joins for recipe-used foods the automatic joins miss.
 const flavCrosswalk = read('src/data/flavonoid-crosswalk.json');

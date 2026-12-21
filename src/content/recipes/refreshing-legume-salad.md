@@ -74,7 +74,7 @@ ingredients:
     unit: g
     item: red onion
     grams: 70
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 60 ml lemon juice
@@ -133,21 +133,21 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1539
-    protein_g: 15.5
-    fat_g: 15.2
+    energyKcal: 362
+    energyKj: 1513
+    protein_g: 15.2
+    fat_g: 15.3
     satFat_g: 2.1
-    carbs_g: 45
+    carbs_g: 44.7
     fiber_g: 9.9
-    sugar_g: 5.3
-    sodium_mg: 209
-    availableCarb_g: 35.1
+    sugar_g: 5.2
+    sodium_mg: 204
+    availableCarb_g: 34.8
   glycemic:
     gi: 34
     gl: 12
@@ -155,7 +155,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -8
@@ -170,21 +170,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 49
+    nrf: 42
+    nr: 47.4
     lim: 5.5
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 32
+        pct: 33
       - name: "chickpeas"
-        pct: 18
-      - name: "white beans"
-        pct: 16
+        pct: 19
+      - name: "red kidney beans"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,11 +193,11 @@ nutrition:
     copper: 61
     vitK: 45
     thiamin: 34
-    iron: 29
+    iron: 24
     vitB6: 21
-    magnesium: 20
-    potassium: 20
     zinc: 20
+    magnesium: 19
+    potassium: 19
     vitC: 18
     pantothenicAcid: 18
     phosphorus: 18
@@ -213,16 +213,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.879
+    load: 12.785
     ratios:
-      oligos: 12.528
-      fructose: 0.676
+      oligos: 12.433
+      fructose: 0.678
       polyols: 0.026
       lactose: 0
     perServing:
-      fructan_g: 2.164
-      gos_g: 0.957
-      excessFructose_g: 0.101
+      fructan_g: 2.145
+      gos_g: 0.955
+      excessFructose_g: 0.102
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.005
@@ -230,6 +230,20 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

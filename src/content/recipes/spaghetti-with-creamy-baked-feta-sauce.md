@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 83130519
+    fdcId: 84009190
     matchConfidence: medium
     cooking: baked
   - raw: 200 g feta cheese
@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: feta cheese
     grams: 200
-    fdcId: 173420
+    fdcId: 87000108
     matchConfidence: high
     cooking: baked
   - raw: 200 g celery stalks
@@ -100,7 +100,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -116,49 +116,49 @@ nutrition:
   perServing:
     energyKcal: 550
     energyKj: 2299
-    protein_g: 20.2
-    fat_g: 23.8
-    satFat_g: 8.5
-    carbs_g: 70.2
-    fiber_g: 10.2
+    protein_g: 21.3
+    fat_g: 23.9
+    satFat_g: 9.1
+    carbs_g: 68.7
+    fiber_g: 10.5
     sugar_g: 7.8
-    sodium_mg: 703
-    availableCarb_g: 60.1
+    sodium_mg: 1056
+    availableCarb_g: 57.7
   glycemic:
-    gi: 45
+    gi: 46
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.3
-    nr: 39.6
-    lim: 13.3
+    nrf: 23.7
+    nr: 40.3
+    lim: 16.6
     penalties:
-      satFat: 7.7
+      satFat: 8.3
       freeSugar: 0
-      sodium: 5.6
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 51
       - name: "feta cheese"
-        pct: 24
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,26 +166,26 @@ nutrition:
   micronutrients:
     selenium: 127
     manganese: 115
-    vitK: 65
+    vitK: 63
     copper: 56
     riboflavin: 48
     zinc: 38
     niacin: 36
     phosphorus: 36
+    vitC: 30
     thiamin: 29
     vitB6: 29
-    magnesium: 29
+    magnesium: 28
     pantothenicAcid: 27
-    calcium: 24
     folate: 23
-    vitC: 21
-    vitE: 20
-    iron: 20
+    calcium: 21
+    iron: 21
     vitB12: 19
-    vitA: 14
-    potassium: 13
+    vitE: 17
+    vitA: 12
+    potassium: 12
   processing:
-    minimallyProcessedPct: 74.4
+    minimallyProcessedPct: 74
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,9 +193,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.353
+    load: 7.352
     ratios:
-      oligos: 4.812
+      oligos: 4.811
       fructose: 2.337
       polyols: 2.603
       lactose: 0.015
@@ -211,6 +211,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

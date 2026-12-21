@@ -21,7 +21,7 @@ ingredients:
     item: shiitake mushrooms
     note: sliced
     grams: 225
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: boiled
   - raw: 3 large cloves garlic, minced
@@ -99,19 +99,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 770
-    protein_g: 15.4
-    fat_g: 6.2
+    energyKcal: 164
+    energyKj: 688
+    protein_g: 14.9
+    fat_g: 6
     satFat_g: 1
-    carbs_g: 21.3
-    fiber_g: 5.4
-    sugar_g: 8.9
-    sodium_mg: 752
-    availableCarb_g: 15.8
+    carbs_g: 17.4
+    fiber_g: 6.5
+    sugar_g: 9.1
+    sodium_mg: 743
+    availableCarb_g: 10.9
   glycemic:
-    gi: 26
-    gl: 4
+    gi: 24
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
@@ -124,28 +124,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 7
     band: high
-    nrf: 58.6
-    nr: 81.4
-    lim: 22.7
+    nrf: 64.9
+    nr: 90
+    lim: 25.1
     penalties:
-      satFat: 2.8
-      freeSugar: 2.1
-      sodium: 17.8
+      satFat: 3
+      freeSugar: 2.4
+      sodium: 19.6
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 45
+        pct: 50
       - name: "shiitake mushrooms"
-        pct: 21
+        pct: 12
       - name: "low-sodium vegetable broth"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,17 +157,17 @@ nutrition:
     vitB6: 36
     niacin: 29
     riboflavin: 28
-    calcium: 27
+    calcium: 26
     zinc: 23
     phosphorus: 22
-    magnesium: 20
-    iron: 18
+    magnesium: 18
+    iron: 17
+    vitC: 16
     folate: 16
-    potassium: 16
-    vitC: 15
+    potassium: 14
     thiamin: 10
   processing:
-    minimallyProcessedPct: 36.4
+    minimallyProcessedPct: 28.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -175,16 +175,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.477
+    load: 13.465
     ratios:
-      oligos: 14.118
-      fructose: 0.144
+      oligos: 13.095
+      fructose: 0.167
       polyols: 0.574
       lactose: 0
     perServing:
-      fructan_g: 2.558
-      gos_g: 0.311
-      excessFructose_g: 0.022
+      fructan_g: 2.358
+      gos_g: 0.307
+      excessFructose_g: 0.025
       lactose_g: 0
       sorbitol_g: 0.049
       mannitol_g: 0.181
@@ -192,7 +192,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

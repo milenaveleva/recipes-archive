@@ -45,7 +45,7 @@ ingredients:
     item: red onion
     note: about 70 g
     grams: 70
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: boiled
   - raw: 1 medium onion (about 70 g)
@@ -113,7 +113,7 @@ ingredients:
     item: rapeseed or cooking oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 172336
+    fdcId: 84006159
     matchConfidence: medium
     cooking: fried
   - raw: juice of ½ lemon
@@ -128,7 +128,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -141,24 +141,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1105
-    protein_g: 13.9
+    energyKcal: 262
+    energyKj: 1098
+    protein_g: 14
     fat_g: 10.2
     satFat_g: 4
-    carbs_g: 32.2
+    carbs_g: 31.6
     fiber_g: 4.6
-    sugar_g: 6
-    sodium_mg: 1144
-    availableCarb_g: 27.6
+    sugar_g: 5.6
+    sodium_mg: 1142
+    availableCarb_g: 27
   glycemic:
     gi: 42
-    gl: 12
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: B
     points: 2
@@ -173,21 +173,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 55.1
-    lim: 26.7
+    nrf: 28.2
+    nr: 55.2
+    lim: 27
     penalties:
       satFat: 7.6
-      freeSugar: 0.3
-      sodium: 18.8
+      freeSugar: 0.5
+      sodium: 18.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 40
       - name: "grated Parmesan cheese"
-        pct: 31
+        pct: 32
       - name: "rapeseed or cooking oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -197,7 +197,7 @@ nutrition:
     copper: 27
     calcium: 23
     phosphorus: 23
-    vitC: 19
+    vitC: 18
     riboflavin: 18
     zinc: 17
     vitA: 16
@@ -210,7 +210,7 @@ nutrition:
     vitB12: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 64.2
+    minimallyProcessedPct: 63.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -218,16 +218,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.755
+    load: 9.483
     ratios:
-      oligos: 9.12
-      fructose: 1.241
+      oligos: 8.844
+      fructose: 1.247
       polyols: 0
       lactose: 0.03
     perServing:
-      fructan_g: 1.749
-      gos_g: 0.096
-      excessFructose_g: 0.186
+      fructan_g: 1.696
+      gos_g: 0.094
+      excessFructose_g: 0.187
       lactose_g: 0.03
       sorbitol_g: 0
       mannitol_g: 0
@@ -235,6 +235,16 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

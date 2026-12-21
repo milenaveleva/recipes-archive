@@ -98,7 +98,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -113,15 +113,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 530
-    energyKj: 2219
+    energyKj: 2216
     protein_g: 23.5
     fat_g: 22.8
     satFat_g: 7.8
-    carbs_g: 62.4
+    carbs_g: 62.1
     fiber_g: 7.7
     sugar_g: 2.9
-    sodium_mg: 614
-    availableCarb_g: 54.7
+    sodium_mg: 612
+    availableCarb_g: 54.3
   glycemic:
     gi: 49
     gl: 27
@@ -129,7 +129,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 3
@@ -144,8 +144,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 35.7
+    nrf: 22.9
+    nr: 35.5
     lim: 12.6
     penalties:
       satFat: 7.4
@@ -156,7 +156,7 @@ nutrition:
       - name: "whole-wheat tagliatelle"
         pct: 53
       - name: "Parmesan"
-        pct: 18
+        pct: 19
       - name: "olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,26 +179,26 @@ nutrition:
     vitE: 13
     folate: 13
     vitB12: 13
-    vitC: 12
+    vitC: 11
   processing:
-    minimallyProcessedPct: 72.3
+    minimallyProcessedPct: 72.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.051
+    load: 4.508
     ratios:
-      oligos: 4.792
-      fructose: 0.483
+      oligos: 4.242
+      fructose: 0.498
       polyols: 0.007
       lactose: 0.028
     perServing:
-      fructan_g: 0.966
-      gos_g: 0.048
-      excessFructose_g: 0.073
+      fructan_g: 0.858
+      gos_g: 0.046
+      excessFructose_g: 0.075
       lactose_g: 0.028
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -206,6 +206,17 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

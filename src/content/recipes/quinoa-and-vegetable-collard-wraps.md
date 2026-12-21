@@ -37,7 +37,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 320
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: high
     cooking: boiled
   - raw: 1 medium cucumber, cut into sticks
@@ -84,16 +84,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1933
-    protein_g: 16.5
-    fat_g: 16
-    satFat_g: 2.1
-    carbs_g: 67.1
-    fiber_g: 12.9
+    energyKcal: 447
+    energyKj: 1869
+    protein_g: 16.2
+    fat_g: 15.5
+    satFat_g: 2.3
+    carbs_g: 67
+    fiber_g: 12
     sugar_g: 6
-    sodium_mg: 168
-    availableCarb_g: 54.3
+    sodium_mg: 163
+    availableCarb_g: 55
   glycemic:
     gi: 48
     gl: 26
@@ -116,10 +116,10 @@ nutrition:
     score: 7
     band: high
     nrf: 57.7
-    nr: 61.5
-    lim: 3.9
+    nr: 62
+    lim: 4.2
     penalties:
-      satFat: 2.3
+      satFat: 2.6
       freeSugar: 0
       sodium: 1.6
     coverage: 1
@@ -129,15 +129,15 @@ nutrition:
       - name: "hummus"
         pct: 15
       - name: "avocado"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 170
     manganese: 102
     copper: 78
-    magnesium: 51
     folate: 49
+    magnesium: 49
     vitA: 41
     vitB6: 39
     phosphorus: 37
@@ -146,15 +146,15 @@ nutrition:
     riboflavin: 31
     vitE: 30
     pantothenicAcid: 28
-    iron: 27
+    iron: 25
+    potassium: 23
     selenium: 23
     vitC: 22
-    potassium: 22
     niacin: 18
     choline: 17
     calcium: 13
   processing:
-    minimallyProcessedPct: 85.1
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -162,15 +162,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.721
+    load: 3.693
     ratios:
-      oligos: 2.958
+      oligos: 2.931
       fructose: 0.917
-      polyols: 0.608
+      polyols: 0.607
       lactose: 0
     perServing:
-      fructan_g: 0.41
-      gos_g: 0.438
+      fructan_g: 0.408
+      gos_g: 0.431
       excessFructose_g: 0.138
       lactose_g: 0
       sorbitol_g: 0.058
@@ -179,6 +179,18 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

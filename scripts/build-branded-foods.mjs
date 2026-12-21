@@ -8,8 +8,8 @@
  *
  * Reads the compact Branded index scripts/data-raw/fdc/branded-index.jsonl, written once from
  * the bulk Branded Foods JSON (FoodData_Central_branded_food_json_2025-04-24.json) with
- * --index. Writes the records into src/data/custom-foods.json (re-injected by
- * scripts/usda-brands.mjs on every rebuild), adds or replaces them in src/data/usda-foods.json
+ * --index. Writes the records into src/data/custom-foods.json (merged as custom records by
+ * scripts/merge-tables.mjs on every rebuild), adds or replaces them in src/data/usda-foods.json
  * and records their NOVA group in food-nova-overrides.json. Idempotent.
  *
  * Usage:

@@ -85,7 +85,7 @@ ingredients:
     item: coriander seeds
     grams: 0.8
     milliliters: 2.46446
-    fdcId: 170922
+    fdcId: 92006194
     matchConfidence: medium
     cooking: raw
   - raw: 1 black cardamom pod
@@ -131,16 +131,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 479
+    energyKcal: 113
+    energyKj: 472
     protein_g: 3.9
     fat_g: 1.3
     satFat_g: 0.2
-    carbs_g: 25.7
-    fiber_g: 7
-    sugar_g: 8.9
+    carbs_g: 25.1
+    fiber_g: 7.2
+    sugar_g: 9.2
     sodium_mg: 465
-    availableCarb_g: 18.7
+    availableCarb_g: 17.9
   glycemic:
     gi: 68
     gl: 12
@@ -156,26 +156,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 88.3
-    nr: 107.3
-    lim: 18.9
+    nrf: 87.2
+    nr: 106.3
+    lim: 19.2
     penalties:
       satFat: 0.9
       freeSugar: 0.4
-      sodium: 17.7
+      sodium: 17.9
     coverage: 1
     energySources:
       - name: "dried red chillies"
-        pct: 42
+        pct: 43
       - name: "lemongrass"
-        pct: 17
+        pct: 18
       - name: "shallot"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -185,15 +185,15 @@ nutrition:
     vitA: 23
     vitK: 22
     vitB6: 20
-    iron: 20
+    iron: 19
     copper: 19
     riboflavin: 18
     potassium: 13
-    vitC: 12
     magnesium: 12
     niacin: 11
+    vitC: 10
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -201,16 +201,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.436
+    load: 18.226
     ratios:
-      oligos: 18.998
-      fructose: 0.565
-      polyols: 0.311
+      oligos: 17.719
+      fructose: 0.705
+      polyols: 0.308
       lactose: 0
     perServing:
-      fructan_g: 3.714
-      gos_g: 0.085
-      excessFructose_g: 0.085
+      fructan_g: 3.465
+      gos_g: 0.079
+      excessFructose_g: 0.106
       lactose_g: 0
       sorbitol_g: 0.062
       mannitol_g: 0
@@ -218,7 +218,20 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

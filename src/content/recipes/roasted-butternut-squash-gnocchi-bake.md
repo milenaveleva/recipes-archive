@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: gnocchi
     grams: 500
-    fdcId: 82025510
+    fdcId: 82026264
     matchConfidence: high
     cooking: baked
   - raw: 70 g plant-based cooking cream
@@ -98,7 +98,7 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -112,19 +112,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1933
-    protein_g: 15.8
-    fat_g: 14.2
-    satFat_g: 4.5
-    carbs_g: 72.8
-    fiber_g: 6.9
-    sugar_g: 6.4
-    sodium_mg: 860
-    availableCarb_g: 65.9
+    energyKcal: 458
+    energyKj: 1918
+    protein_g: 15.4
+    fat_g: 13.4
+    satFat_g: 4.6
+    carbs_g: 74.2
+    fiber_g: 7.4
+    sugar_g: 9.1
+    sodium_mg: 648
+    availableCarb_g: 66.8
   glycemic:
     gi: 56
-    gl: 37
+    gl: 38
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 29
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -144,45 +144,45 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.1
-    nr: 76.1
-    lim: 13
+    nrf: 60.6
+    nr: 71.8
+    lim: 11.2
     penalties:
-      satFat: 4.9
+      satFat: 5
       freeSugar: 0
-      sodium: 8.1
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "gnocchi"
         pct: 48
       - name: "butternut squash"
-        pct: 19
+        pct: 20
       - name: "mozzarella cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 119
-    manganese: 104
-    vitC: 53
-    copper: 42
-    vitE: 37
-    vitB6: 34
-    niacin: 28
-    thiamin: 27
-    magnesium: 25
-    selenium: 24
-    pantothenicAcid: 23
-    calcium: 23
-    potassium: 22
-    folate: 21
-    phosphorus: 20
-    vitB12: 18
-    zinc: 17
-    iron: 16
+    vitC: 45
+    vitE: 30
+    manganese: 28
+    vitB6: 25
+    magnesium: 24
+    copper: 23
+    calcium: 22
+    potassium: 20
+    thiamin: 18
+    pantothenicAcid: 17
+    phosphorus: 16
+    niacin: 15
+    folate: 13
+    iron: 12
+    selenium: 12
+    zinc: 11
     riboflavin: 10
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 29.5
+    minimallyProcessedPct: 29.2
     ultraProcessedPct: 5.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,16 +190,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.347
+    load: 20.813
     ratios:
-      oligos: 15.837
-      fructose: 0.133
-      polyols: 12.876
+      oligos: 14.287
+      fructose: 0.164
+      polyols: 12.875
       lactose: 0.011
     perServing:
-      fructan_g: 2.998
-      gos_g: 0.169
-      excessFructose_g: 0.02
+      fructan_g: 2.729
+      gos_g: 0.128
+      excessFructose_g: 0.025
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 2.575
@@ -207,7 +207,18 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

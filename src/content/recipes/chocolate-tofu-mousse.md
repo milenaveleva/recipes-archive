@@ -97,24 +97,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1288
-    protein_g: 13.9
-    fat_g: 12.1
-    satFat_g: 2.6
-    carbs_g: 42
-    fiber_g: 10.6
-    sugar_g: 26.4
-    sodium_mg: 54
-    availableCarb_g: 31.5
+    energyKcal: 314
+    energyKj: 1315
+    protein_g: 13.8
+    fat_g: 11.3
+    satFat_g: 2.8
+    carbs_g: 42.8
+    fiber_g: 9.7
+    sugar_g: 26.6
+    sodium_mg: 44
+    availableCarb_g: 33.1
   glycemic:
-    gi: 46
-    gl: 14
+    gi: 47
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: 0
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 52.4
+    nrf: 41
+    nr: 49.5
     lim: 8.5
     penalties:
-      satFat: 4.3
-      freeSugar: 3.5
-      sodium: 0.8
+      satFat: 4.5
+      freeSugar: 3.4
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 29
+        pct: 28
       - name: "silken tofu"
-        pct: 24
+        pct: 23
       - name: "ground flaxseed"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,7 +151,7 @@ nutrition:
     magnesium: 43
     selenium: 32
     phosphorus: 22
-    iron: 20
+    iron: 18
     zinc: 18
     potassium: 17
     pantothenicAcid: 16
@@ -162,33 +162,42 @@ nutrition:
     folate: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 66.8
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 68.3
+    ultraProcessedPct: 8.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.78
+    load: 3.002
     ratios:
-      oligos: 2.127
+      oligos: 2.179
       fructose: 0
-      polyols: 0.263
-      lactose: 1.043
+      polyols: 0.602
+      lactose: 1.044
     perServing:
-      fructan_g: 0.164
-      gos_g: 0.435
+      fructan_g: 0.15
+      gos_g: 0.476
       excessFructose_g: 0
-      lactose_g: 1.043
-      sorbitol_g: 0.053
+      lactose_g: 1.044
+      sorbitol_g: 0.12
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

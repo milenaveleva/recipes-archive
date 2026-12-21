@@ -19,7 +19,7 @@ ingredients:
     item: shiitake mushrooms, sliced
     note: about 3 cups sliced
     grams: 226.8
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: boiled
   - raw: ¼ cup low-sodium soy sauce
@@ -69,27 +69,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 31
-    energyKj: 129
-    protein_g: 1.5
-    fat_g: 0.2
+    energyKcal: 26
+    energyKj: 111
+    protein_g: 1.3
+    fat_g: 0.1
     satFat_g: 0
-    carbs_g: 6.4
-    fiber_g: 0.8
-    sugar_g: 4
-    sodium_mg: 319
-    availableCarb_g: 5.6
+    carbs_g: 5.6
+    fiber_g: 1
+    sugar_g: 4.1
+    sodium_mg: 317
+    availableCarb_g: 4.5
   glycemic:
-    gi: 43
+    gi: 49
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -101,25 +101,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -22.5
-    nr: 43.5
-    lim: 66
+    nrf: -25.7
+    nr: 51
+    lim: 76.7
     penalties:
-      satFat: 0.3
-      freeSugar: 20.9
-      sodium: 44.8
+      satFat: 0.1
+      freeSugar: 24.5
+      sodium: 52.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 39
+        pct: 45
       - name: "shiitake mushrooms, sliced"
-        pct: 31
+        pct: 19
       - name: "low-sodium soy sauce"
-        pct: 16
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 83.9
+    minimallyProcessedPct: 81.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -127,15 +127,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.719
+    load: 1.69
     ratios:
-      oligos: 0.174
+      oligos: 0.116
       fructose: 1.37
       polyols: 0.262
       lactose: 0
     perServing:
-      fructan_g: 0.033
-      gos_g: 0.013
+      fructan_g: 0.026
+      gos_g: 0.009
       excessFructose_g: 0.205
       lactose_g: 0
       sorbitol_g: 0.007
@@ -144,7 +144,11 @@ nutrition:
   computedAt: "2026-07-03"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

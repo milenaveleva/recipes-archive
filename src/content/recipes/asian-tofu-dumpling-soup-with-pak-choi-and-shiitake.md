@@ -40,7 +40,7 @@ ingredients:
     quantity: 2
     item: pak choi
     grams: 300
-    fdcId: 170390
+    fdcId: 2685572
     matchConfidence: medium
     cooking: boiled
   - raw: 150 g shiitake mushrooms
@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: shiitake mushrooms
     grams: 150
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: boiled
   - raw: 1 carrot
@@ -122,21 +122,21 @@ ingredients:
     unit: g
     item: sesame seeds
     grams: 10
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 879
-    protein_g: 14.2
-    fat_g: 10.6
+    energyKcal: 208
+    energyKj: 871
+    protein_g: 13.7
+    fat_g: 10.8
     satFat_g: 1.7
-    carbs_g: 18.8
-    fiber_g: 3.9
-    sugar_g: 4.8
-    sodium_mg: 1050
-    availableCarb_g: 14.9
+    carbs_g: 18.3
+    fiber_g: 4.4
+    sugar_g: 5
+    sodium_mg: 1012
+    availableCarb_g: 13.9
   glycemic:
     gi: 35
     gl: 5
@@ -152,20 +152,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 7
     band: high
-    nrf: 62.7
-    nr: 88.7
-    lim: 26.1
+    nrf: 57.7
+    nr: 83.6
+    lim: 25.8
     penalties:
-      satFat: 4.1
-      freeSugar: 0.2
-      sodium: 21.7
+      satFat: 4.2
+      freeSugar: 0.5
+      sodium: 21.1
     coverage: 1
     energySources:
       - name: "tofu"
@@ -177,26 +177,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 47
-    copper: 47
     manganese: 47
-    vitA: 34
-    calcium: 31
-    pantothenicAcid: 30
+    copper: 41
+    vitA: 37
     selenium: 30
-    vitC: 26
-    vitB6: 24
-    riboflavin: 21
-    iron: 20
-    magnesium: 19
-    phosphorus: 18
+    pantothenicAcid: 29
+    calcium: 27
+    vitC: 19
+    vitK: 19
     zinc: 18
-    niacin: 16
-    thiamin: 14
-    folate: 14
-    potassium: 12
+    iron: 17
+    magnesium: 17
+    phosphorus: 17
+    riboflavin: 16
+    vitB6: 16
+    folate: 15
+    niacin: 14
+    thiamin: 12
+    potassium: 11
   processing:
-    minimallyProcessedPct: 52.7
+    minimallyProcessedPct: 52.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -204,23 +204,35 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.534
+    load: 4.332
     ratios:
-      oligos: 4.344
-      fructose: 0.058
-      polyols: 0.322
+      oligos: 4.14
+      fructose: 0.063
+      polyols: 0.32
       lactose: 0
     perServing:
-      fructan_g: 0.799
-      gos_g: 0.136
+      fructan_g: 0.759
+      gos_g: 0.135
       excessFructose_g: 0.009
       lactose_g: 0
-      sorbitol_g: 0.039
+      sorbitol_g: 0.038
       mannitol_g: 0.09
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

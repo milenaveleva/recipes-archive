@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: shiitake mushrooms
     grams: 160
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: fried
   - raw: 3 large shallots
@@ -108,29 +108,29 @@ ingredients:
     item: salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2662
-    protein_g: 35.1
-    fat_g: 24.2
+    energyKcal: 629
+    energyKj: 2631
+    protein_g: 34.9
+    fat_g: 24.1
     satFat_g: 10.2
-    carbs_g: 77.2
-    fiber_g: 11.5
-    sugar_g: 8.2
-    sodium_mg: 1329
-    availableCarb_g: 65.7
+    carbs_g: 75.7
+    fiber_g: 12
+    sugar_g: 8.3
+    sodium_mg: 1322
+    availableCarb_g: 63.4
   glycemic:
-    gi: 47
-    gl: 31
+    gi: 48
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 3
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 42.9
-    lim: 17.1
+    nrf: 25.8
+    nr: 43.1
+    lim: 17.3
     penalties:
-      satFat: 8
-      freeSugar: 0
+      satFat: 8.1
+      freeSugar: 0.1
       sodium: 9.1
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 44
+        pct: 45
       - name: "Parmesan cheese"
         pct: 33
       - name: "extra virgin olive oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -173,16 +173,16 @@ nutrition:
     pantothenicAcid: 50
     zinc: 48
     vitB6: 35
-    magnesium: 35
+    magnesium: 34
     thiamin: 31
-    iron: 26
+    iron: 25
     folate: 19
     vitB12: 16
     potassium: 16
     vitA: 15
     vitE: 11
   processing:
-    minimallyProcessedPct: 66.3
+    minimallyProcessedPct: 65.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,16 +190,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.491
+    load: 23.81
     ratios:
-      oligos: 23.604
-      fructose: 1.137
-      polyols: 0.563
+      oligos: 22.915
+      fructose: 1.152
+      polyols: 0.562
       lactose: 0.075
     perServing:
-      fructan_g: 4.651
-      gos_g: 0.125
-      excessFructose_g: 0.171
+      fructan_g: 4.517
+      gos_g: 0.122
+      excessFructose_g: 0.173
       lactose_g: 0.075
       sorbitol_g: 0.041
       mannitol_g: 0.184
@@ -207,6 +207,18 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

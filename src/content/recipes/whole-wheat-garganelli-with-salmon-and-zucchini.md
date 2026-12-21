@@ -132,7 +132,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -145,17 +145,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 721
-    energyKj: 3016
+    energyKj: 3015
     protein_g: 37
     fat_g: 38.1
     satFat_g: 8.2
     carbs_g: 62
-    fiber_g: 7.9
+    fiber_g: 8
     sugar_g: 4
-    sodium_mg: 638
-    availableCarb_g: 54.1
+    sodium_mg: 633
+    availableCarb_g: 54
   glycemic:
-    gi: 46
+    gi: 45
     gl: 25
     giBand: low
     glBand: medium
@@ -169,7 +169,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
@@ -182,7 +182,7 @@ nutrition:
     penalties:
       satFat: 5.7
       freeSugar: 0.1
-      sodium: 3.9
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat garganelli or penne pasta"
@@ -209,13 +209,12 @@ nutrition:
     riboflavin: 30
     zinc: 30
     folate: 18
-    vitC: 17
+    vitC: 16
     choline: 16
     iron: 16
     calcium: 15
     vitK: 13
     potassium: 13
-    vitA: 10
   processing:
     minimallyProcessedPct: 92.6
     ultraProcessedPct: 0
@@ -225,15 +224,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.433
+    load: 2.331
     ratios:
-      oligos: 1.7
-      fructose: 1.446
+      oligos: 1.598
+      fructose: 1.448
       polyols: 0
       lactose: 0.019
     perServing:
-      fructan_g: 0.365
-      gos_g: 0.031
+      fructan_g: 0.345
+      gos_g: 0.03
       excessFructose_g: 0.217
       lactose_g: 0.019
       sorbitol_g: 0
@@ -242,6 +241,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

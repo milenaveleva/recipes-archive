@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: quince
     grams: 500
-    fdcId: 168163
+    fdcId: 81007131
     matchConfidence: high
     cooking: baked
   - raw: 2 onions
@@ -80,7 +80,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp ground black pepper
@@ -114,24 +114,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1830
-    protein_g: 8.6
+    energyKcal: 425
+    energyKj: 1779
+    protein_g: 8.5
     fat_g: 15
     satFat_g: 2.1
-    carbs_g: 71.4
-    fiber_g: 9.5
-    sugar_g: 12.7
-    sodium_mg: 635
-    availableCarb_g: 62
+    carbs_g: 70.9
+    fiber_g: 13.6
+    sugar_g: 16.6
+    sodium_mg: 621
+    availableCarb_g: 57.4
   glycemic:
-    gi: 67
-    gl: 41
+    gi: 68
+    gl: 39
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 67
   nutriScore:
     grade: B
     points: 2
@@ -139,66 +139,65 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.5
-    nr: 52.3
-    lim: 8.7
+    score: 7
+    band: high
+    nrf: 48.5
+    nr: 57.3
+    lim: 8.8
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0
       sodium: 6.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 44
+        pct: 45
       - name: "olive oil"
-        pct: 27
+        pct: 28
       - name: "quince"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 82
-    vitC: 77
+    vitC: 79
     copper: 57
     vitB6: 51
     potassium: 31
     manganese: 29
-    iron: 21
-    magnesium: 21
-    vitE: 19
-    thiamin: 19
-    niacin: 18
+    vitE: 23
+    niacin: 20
+    magnesium: 20
+    thiamin: 18
     pantothenicAcid: 18
+    iron: 17
     phosphorus: 17
+    zinc: 16
     folate: 15
-    zinc: 11
-    riboflavin: 10
   processing:
-    minimallyProcessedPct: 94.9
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 94.7
+    ultraProcessedPct: 5.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.754
+    load: 23.531
     ratios:
-      oligos: 13.574
-      fructose: 16.717
-      polyols: 0.206
+      oligos: 13.106
+      fructose: 16.728
+      polyols: 0.205
       lactose: 0.09
     perServing:
-      fructan_g: 2.516
-      gos_g: 0.239
-      excessFructose_g: 2.508
+      fructan_g: 2.415
+      gos_g: 0.252
+      excessFructose_g: 2.509
       lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0.041
@@ -206,7 +205,17 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

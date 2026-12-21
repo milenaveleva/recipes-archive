@@ -51,7 +51,7 @@ ingredients:
     item: plain yogurt
     note: 3.5%
     grams: 300
-    fdcId: 171284
+    fdcId: 81013025
     matchConfidence: high
     cooking: boiled
   - raw: 100 ml unsweetened oat milk
@@ -76,24 +76,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 758
-    protein_g: 4.7
-    fat_g: 4.4
-    satFat_g: 2.2
-    carbs_g: 34.3
-    fiber_g: 3.7
-    sugar_g: 27.9
-    sodium_mg: 65
-    availableCarb_g: 30.6
+    energyKcal: 186
+    energyKj: 777
+    protein_g: 4.9
+    fat_g: 4.5
+    satFat_g: 2.3
+    carbs_g: 34.5
+    fiber_g: 3.2
+    sugar_g: 27.5
+    sodium_mg: 67
+    availableCarb_g: 31.3
   glycemic:
     gi: 57
-    gl: 17
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 80
   nutriScore:
     grade: C
     points: 5
@@ -105,27 +105,27 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 35.6
-    nr: 62.5
-    lim: 26.9
+    score: 4
+    band: low
+    nrf: 31
+    nr: 57.5
+    lim: 26.5
     penalties:
-      satFat: 6.1
-      freeSugar: 19.2
+      satFat: 6.2
+      freeSugar: 18.7
       sodium: 1.6
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 36
       - name: "plain yogurt"
-        pct: 34
+        pct: 37
+      - name: "honey"
+        pct: 35
       - name: "frozen mixed berries"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 46
+    vitC: 41
     manganese: 18
     riboflavin: 16
     vitB12: 12
@@ -135,32 +135,41 @@ nutrition:
     phosphorus: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 90.8
-    ultraProcessedPct: 9.2
+    minimallyProcessedPct: 91.8
+    ultraProcessedPct: 8.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.798
+    load: 10.675
     ratios:
-      oligos: 0.381
+      oligos: 0.08
       fructose: 9.157
       polyols: 0
-      lactose: 2.9
+      lactose: 2.955
     perServing:
-      fructan_g: 0.052
-      gos_g: 0.032
+      fructan_g: 0.013
+      gos_g: 0.011
       excessFructose_g: 1.374
-      lactose_g: 2.9
+      lactose_g: 2.955
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -94,7 +94,7 @@ ingredients:
     item: red onion
     note: finely chopped
     grams: 110
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: boiled
   - raw: 2 cloves garlic, finely chopped
@@ -173,32 +173,32 @@ ingredients:
     note: or more to taste
     grams: 9.1
     milliliters: 7.39338
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1093
+    energyKcal: 267
+    energyKj: 1118
     protein_g: 5.9
     fat_g: 15
     satFat_g: 10.6
-    carbs_g: 29.9
-    fiber_g: 5.9
+    carbs_g: 31.8
+    fiber_g: 5.6
     sugar_g: 9.8
-    sodium_mg: 826
-    availableCarb_g: 23.8
+    sodium_mg: 814
+    availableCarb_g: 25.8
   glycemic:
-    gi: 41
-    gl: 10
+    gi: 42
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 69
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -208,30 +208,30 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
-    band: high
-    nrf: 48.9
-    nr: 84.5
-    lim: 35.6
+    score: 6
+    band: moderate
+    nrf: 43.2
+    nr: 77.8
+    lim: 34.6
     penalties:
-      satFat: 20.2
+      satFat: 19.8
       freeSugar: 1.6
-      sodium: 13.8
+      sodium: 13.2
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 40
+        pct: 39
       - name: "sweet potatoes"
-        pct: 14
+        pct: 16
       - name: "chickpeas"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 72
-    vitC: 63
+    vitC: 69
     manganese: 57
-    vitA: 55
+    vitA: 38
     copper: 34
     iron: 20
     vitB6: 19
@@ -245,24 +245,24 @@ nutrition:
     thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 57.1
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 58.1
+    ultraProcessedPct: 2.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.02
+    load: 7.868
     ratios:
-      oligos: 7.036
-      fructose: 1.239
-      polyols: 0.668
+      oligos: 6.874
+      fructose: 1.26
+      polyols: 0.667
       lactose: 0.062
     perServing:
-      fructan_g: 1.298
-      gos_g: 0.222
-      excessFructose_g: 0.186
+      fructan_g: 1.269
+      gos_g: 0.218
+      excessFructose_g: 0.189
       lactose_g: 0.062
       sorbitol_g: 0.227
       mannitol_g: 0.04
@@ -270,6 +270,19 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -96,7 +96,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 3
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1311
+    energyKcal: 311
+    energyKj: 1300
     protein_g: 15.6
-    fat_g: 17.7
-    satFat_g: 3.2
-    carbs_g: 25.2
+    fat_g: 17.5
+    satFat_g: 3.3
+    carbs_g: 25
     fiber_g: 3.7
     sugar_g: 4.4
-    sodium_mg: 423
-    availableCarb_g: 21.5
+    sodium_mg: 417
+    availableCarb_g: 21.2
   glycemic:
     gi: 57
     gl: 12
@@ -134,7 +134,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: 0
@@ -149,17 +149,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 51.8
-    lim: 11.1
+    nrf: 40.6
+    nr: 51.9
+    lim: 11.4
     penalties:
-      satFat: 5
+      satFat: 5.3
       freeSugar: 0.2
-      sodium: 5.9
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "sardines"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 32
       - name: "potatoes"
@@ -171,7 +171,7 @@ nutrition:
     selenium: 62
     copper: 49
     vitK: 47
-    vitC: 41
+    vitC: 40
     vitB6: 40
     niacin: 39
     vitD: 35
@@ -186,7 +186,7 @@ nutrition:
     iron: 13
     thiamin: 12
   processing:
-    minimallyProcessedPct: 67.2
+    minimallyProcessedPct: 67.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -194,16 +194,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.213
+    load: 7.802
     ratios:
-      oligos: 7.799
-      fructose: 0.725
+      oligos: 7.384
+      fructose: 0.734
       polyols: 0.103
       lactose: 0
     perServing:
-      fructan_g: 1.494
-      gos_g: 0.065
-      excessFructose_g: 0.109
+      fructan_g: 1.413
+      gos_g: 0.064
+      excessFructose_g: 0.11
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.021
@@ -211,7 +211,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

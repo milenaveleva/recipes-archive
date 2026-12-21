@@ -97,7 +97,7 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -112,15 +112,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 584
-    energyKj: 2443
+    energyKj: 2442
     protein_g: 24.9
     fat_g: 22.6
     satFat_g: 8
-    carbs_g: 76.1
+    carbs_g: 76
     fiber_g: 12
     sugar_g: 7
-    sodium_mg: 881
-    availableCarb_g: 64.1
+    sodium_mg: 870
+    availableCarb_g: 64
   glycemic:
     gi: 46
     gl: 29
@@ -128,7 +128,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 2
@@ -144,12 +144,12 @@ nutrition:
     score: 4
     band: low
     nrf: 28.6
-    nr: 42.1
-    lim: 13.5
+    nr: 42
+    lim: 13.4
     penalties:
       satFat: 6.8
       freeSugar: 0.1
-      sodium: 6.6
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -182,7 +182,7 @@ nutrition:
     vitE: 14
     potassium: 10
   processing:
-    minimallyProcessedPct: 75.1
+    minimallyProcessedPct: 75
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,16 +190,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.96
+    load: 5.756
     ratios:
-      oligos: 4.98
-      fructose: 1.773
-      polyols: 0.001
+      oligos: 4.774
+      fructose: 1.777
+      polyols: 0
       lactose: 0.188
     perServing:
-      fructan_g: 0.977
-      gos_g: 0.075
-      excessFructose_g: 0.266
+      fructan_g: 0.936
+      gos_g: 0.074
+      excessFructose_g: 0.267
       lactose_g: 0.188
       sorbitol_g: 0
       mannitol_g: 0
@@ -207,6 +207,16 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

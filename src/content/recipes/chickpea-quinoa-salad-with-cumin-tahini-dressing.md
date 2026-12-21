@@ -32,7 +32,7 @@ ingredients:
     item: quinoa
     note: dry
     grams: 160
-    fdcId: 168874
+    fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
   - raw: 180 g tomato, diced
@@ -62,7 +62,7 @@ ingredients:
     item: red onion
     note: finely diced
     grams: 80
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: raw
   - raw: 20 g parsley, fresh, minced
@@ -140,7 +140,7 @@ ingredients:
     item: sea salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp water
@@ -156,16 +156,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 945
-    energyKj: 3955
+    energyKcal: 930
+    energyKj: 3890
     protein_g: 35.6
-    fat_g: 38.1
-    satFat_g: 5.1
-    carbs_g: 123.8
-    fiber_g: 23.9
-    sugar_g: 18.6
-    sodium_mg: 630
-    availableCarb_g: 99.9
+    fat_g: 38.2
+    satFat_g: 5.3
+    carbs_g: 121.4
+    fiber_g: 22.5
+    sugar_g: 17.6
+    sodium_mg: 616
+    availableCarb_g: 98.9
   glycemic:
     gi: 43
     gl: 43
@@ -173,7 +173,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -186,23 +186,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.6
-    nr: 45.3
-    lim: 5.7
+    nrf: 38.7
+    nr: 44.6
+    lim: 5.9
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 0.1
       sodium: 2.9
     coverage: 1
     energySources:
+      - name: "chickpeas"
+        pct: 31
       - name: "quinoa"
         pct: 31
-      - name: "chickpeas"
-        pct: 30
       - name: "roasted pistachios"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -212,15 +212,15 @@ nutrition:
     folate: 100
     thiamin: 74
     vitB6: 70
-    magnesium: 67
+    magnesium: 65
     phosphorus: 63
     zinc: 56
-    vitC: 53
-    iron: 49
+    vitC: 50
     pantothenicAcid: 48
+    iron: 47
     riboflavin: 43
-    vitE: 39
-    potassium: 37
+    potassium: 39
+    vitE: 36
     niacin: 30
     choline: 28
     calcium: 16
@@ -235,16 +235,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.669
+    load: 19.708
     ratios:
       oligos: 18.662
-      fructose: 1.377
-      polyols: 0.637
+      fructose: 1.457
+      polyols: 0.636
       lactose: 0
     perServing:
-      fructan_g: 2.817
-      gos_g: 1.967
-      excessFructose_g: 0.206
+      fructan_g: 2.816
+      gos_g: 1.969
+      excessFructose_g: 0.218
       lactose_g: 0
       sorbitol_g: 0.032
       mannitol_g: 0.222
@@ -252,6 +252,20 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

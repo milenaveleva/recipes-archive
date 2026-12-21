@@ -79,15 +79,15 @@ nutrition:
     fiber_g: 1.7
     sugar_g: 39.7
     sodium_mg: 207
-    availableCarb_g: 48.3
+    availableCarb_g: 47.1
   glycemic:
-    gi: 44
+    gi: 45
     gl: 21
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 3
@@ -104,7 +104,7 @@ nutrition:
     band: excellent
     nrf: 89.2
     nr: 128.4
-    lim: 39.2
+    lim: 39.1
     penalties:
       satFat: 0.4
       freeSugar: 34.8
@@ -145,14 +145,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 45.336
+    load: 45.33
     ratios:
-      oligos: 5.105
+      oligos: 5.094
       fructose: 40.617
       polyols: 2.166
       lactose: 0
     perServing:
-      fructan_g: 0.934
+      fructan_g: 0.932
       gos_g: 0.087
       excessFructose_g: 6.093
       lactose_g: 0
@@ -162,6 +162,9 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

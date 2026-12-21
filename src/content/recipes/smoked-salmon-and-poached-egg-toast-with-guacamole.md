@@ -28,7 +28,7 @@ ingredients:
     quantity: 2
     item: slices rye bread
     grams: 80
-    fdcId: 172684
+    fdcId: 87004065
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -72,7 +72,7 @@ ingredients:
     item: salt
     note: to taste
     grams: 1
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -84,19 +84,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1346
-    protein_g: 20
-    fat_g: 15.6
-    satFat_g: 3.4
-    carbs_g: 26.1
-    fiber_g: 5.9
-    sugar_g: 2.4
-    sodium_mg: 847
-    availableCarb_g: 20.2
+    energyKcal: 308
+    energyKj: 1287
+    protein_g: 19.9
+    fat_g: 14.4
+    satFat_g: 3.6
+    carbs_g: 25.9
+    fiber_g: 4.5
+    sugar_g: 2.2
+    sodium_mg: 814
+    availableCarb_g: 21.3
   glycemic:
-    gi: 45
-    gl: 9
+    gi: 46
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
@@ -116,21 +116,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.2
-    nr: 46
-    lim: 17.7
+    nrf: 27.4
+    nr: 45.8
+    lim: 18.4
     penalties:
-      satFat: 5.2
-      freeSugar: 1.1
+      satFat: 5.9
+      freeSugar: 1
       sodium: 11.5
     coverage: 1
     energySources:
       - name: "slices rye bread"
         pct: 32
       - name: "guacamole"
-        pct: 25
+        pct: 24
       - name: "eggs"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -148,15 +148,15 @@ nutrition:
     phosphorus: 21
     thiamin: 20
     manganese: 20
-    vitE: 16
-    iron: 16
     vitC: 15
+    vitE: 15
+    iron: 15
     zinc: 15
-    magnesium: 12
     vitA: 11
+    magnesium: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 49.6
+    minimallyProcessedPct: 49.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -164,23 +164,33 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.448
+    load: 2.47
     ratios:
-      oligos: 2.208
-      fructose: 0.335
+      oligos: 2.225
+      fructose: 0.343
       polyols: 0.061
-      lactose: 0.084
+      lactose: 0.086
     perServing:
-      fructan_g: 0.541
-      gos_g: 0.116
-      excessFructose_g: 0.05
-      lactose_g: 0.084
+      fructan_g: 0.545
+      gos_g: 0.117
+      excessFructose_g: 0.051
+      lactose_g: 0.086
       sorbitol_g: 0
       mannitol_g: 0.012
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

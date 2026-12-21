@@ -64,7 +64,7 @@ ingredients:
     item: salt
     grams: 5
     milliliters: 3.69669
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp black pepper
@@ -86,7 +86,7 @@ nutrition:
     carbs_g: 2.2
     fiber_g: 1.2
     sugar_g: 1
-    sodium_mg: 629
+    sodium_mg: 621
     availableCarb_g: 1
   glycemic:
     gi: 16
@@ -110,13 +110,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.4
+    nrf: 26.5
     nr: 47.7
-    lim: 21.3
+    lim: 21.1
     penalties:
       satFat: 6.7
       freeSugar: 0.1
-      sodium: 14.5
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -144,9 +144,9 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.485
+    load: 0.484
     ratios:
-      oligos: 0.429
+      oligos: 0.428
       fructose: 0.009
       polyols: 0.103
       lactose: 0
@@ -161,6 +161,9 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

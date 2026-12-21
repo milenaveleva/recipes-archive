@@ -38,7 +38,7 @@ ingredients:
     item: salt
     grams: 3
     milliliters: 2.46446
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp ground black pepper
@@ -104,15 +104,15 @@ nutrition:
     protein_g: 3
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 19.3
+    carbs_g: 19.4
     fiber_g: 3.9
     sugar_g: 0.7
-    sodium_mg: 1199
-    availableCarb_g: 15.5
+    sodium_mg: 1178
+    availableCarb_g: 14.2
   glycemic:
-    gi: 70
-    gl: 10
-    giBand: high
+    gi: 69
+    gl: 9
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -124,20 +124,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 2
     band: poor
-    nrf: 10.4
-    nr: 77.1
-    lim: 66.6
+    nrf: 11.7
+    nr: 77.2
+    lim: 65.5
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 65.9
+      sodium: 64.8
     coverage: 1
     energySources:
       - name: "dried mushrooms"
@@ -169,16 +169,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.102
+    load: 6.098
     ratios:
-      oligos: 5.396
-      fructose: 0.095
+      oligos: 5.388
+      fructose: 0.101
       polyols: 1.318
       lactose: 0
     perServing:
-      fructan_g: 1.045
+      fructan_g: 1.044
       gos_g: 0.034
-      excessFructose_g: 0.014
+      excessFructose_g: 0.015
       lactose_g: 0
       sorbitol_g: 0.073
       mannitol_g: 0.455
@@ -186,7 +186,11 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

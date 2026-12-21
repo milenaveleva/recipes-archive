@@ -78,7 +78,7 @@ ingredients:
     item: shiitake mushrooms
     note: thinly sliced
     grams: 200
-    fdcId: 169242
+    fdcId: 91007034
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -96,7 +96,7 @@ ingredients:
     item: balsamic vinegar
     grams: 32
     milliliters: 29.5736
-    fdcId: 172241
+    fdcId: 94975471
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp sea salt
@@ -105,7 +105,7 @@ ingredients:
     item: sea salt
     grams: 12.2
     milliliters: 9.85784
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp cracked black pepper
@@ -145,24 +145,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 492
-    energyKj: 2060
-    protein_g: 17
+    energyKcal: 484
+    energyKj: 2026
+    protein_g: 16.8
     fat_g: 13.6
     satFat_g: 2.1
-    carbs_g: 84.7
-    fiber_g: 13
-    sugar_g: 9.8
-    sodium_mg: 1203
-    availableCarb_g: 71.8
+    carbs_g: 83.3
+    fiber_g: 13.4
+    sugar_g: 10.2
+    sodium_mg: 1179
+    availableCarb_g: 69.9
   glycemic:
-    gi: 49
+    gi: 50
     gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 1
@@ -170,15 +170,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 50.4
-    nr: 63.1
+    nrf: 51.1
+    nr: 63.9
     lim: 12.7
     penalties:
       satFat: 2.1
@@ -187,11 +187,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 57
+        pct: 58
+      - name: "butternut squash"
+        pct: 12
       - name: "extra virgin olive oil"
         pct: 12
-      - name: "butternut squash"
-        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -200,18 +200,18 @@ nutrition:
     copper: 78
     vitA: 72
     niacin: 53
-    magnesium: 48
+    magnesium: 47
     vitB6: 43
     pantothenicAcid: 39
     phosphorus: 37
     zinc: 35
     thiamin: 33
     vitC: 32
-    iron: 26
+    iron: 25
     vitE: 24
     riboflavin: 24
     folate: 21
-    potassium: 20
+    potassium: 19
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -221,16 +221,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.978
+    load: 14.834
     ratios:
-      oligos: 8.651
-      fructose: 2.123
-      polyols: 8.53
+      oligos: 8.34
+      fructose: 2.136
+      polyols: 8.528
       lactose: 0
     perServing:
-      fructan_g: 1.647
-      gos_g: 0.183
-      excessFructose_g: 0.318
+      fructan_g: 1.587
+      gos_g: 0.182
+      excessFructose_g: 0.32
       lactose_g: 0
       sorbitol_g: 0.016
       mannitol_g: 1.69
@@ -238,7 +238,16 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2020
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

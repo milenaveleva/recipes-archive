@@ -133,23 +133,26 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.376
+    load: 4.372
     ratios:
-      oligos: 3.155
+      oligos: 3.153
       fructose: 1.837
-      polyols: 0.605
+      polyols: 0.602
       lactose: 0
     perServing:
       fructan_g: 0.625
-      gos_g: 0.006
+      gos_g: 0.005
       excessFructose_g: 0.276
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0.12
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

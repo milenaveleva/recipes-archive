@@ -95,7 +95,7 @@ ingredients:
     item: sesame seeds
     grams: 18
     milliliters: 29.5736
-    fdcId: 170150
+    fdcId: 169412
     matchConfidence: high
     cooking: raw
   - raw: 85 g peanut butter
@@ -180,18 +180,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1841
+    energyKcal: 437
+    energyKj: 1828
     protein_g: 16.7
     fat_g: 25.4
-    satFat_g: 4.4
-    carbs_g: 44.5
-    fiber_g: 7.4
-    sugar_g: 13
-    sodium_mg: 700
-    availableCarb_g: 37.1
+    satFat_g: 4.8
+    carbs_g: 43.3
+    fiber_g: 6.6
+    sugar_g: 12.9
+    sodium_mg: 699
+    availableCarb_g: 36.7
   glycemic:
-    gi: 43
+    gi: 44
     gl: 16
     giBand: low
     glBand: low
@@ -200,25 +200,25 @@ nutrition:
     measuredGiPct: 21
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 54.2
-    lim: 12.1
+    nrf: 40
+    nr: 52.5
+    lim: 12.6
     penalties:
-      satFat: 5
+      satFat: 5.5
       freeSugar: 0.1
-      sodium: 6.9
+      sodium: 7
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -230,28 +230,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 69
-    manganese: 65
-    vitC: 43
+    manganese: 63
+    copper: 55
+    vitC: 42
     pantothenicAcid: 37
     vitK: 34
     niacin: 30
     magnesium: 30
-    vitB6: 29
+    vitB6: 28
     folate: 26
     selenium: 25
     vitE: 24
-    calcium: 24
-    iron: 22
     phosphorus: 22
-    zinc: 22
+    calcium: 21
+    zinc: 21
     vitA: 20
-    riboflavin: 19
+    iron: 19
+    riboflavin: 18
     thiamin: 17
     potassium: 17
     choline: 11
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 83.6
     ultraProcessedPct: 0.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -261,7 +261,7 @@ nutrition:
     lowFodmap: false
     load: 11.91
     ratios:
-      oligos: 3.362
+      oligos: 3.361
       fructose: 9.645
       polyols: 0.584
       lactose: 0
@@ -276,7 +276,15 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

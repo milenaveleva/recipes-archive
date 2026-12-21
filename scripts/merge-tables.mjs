@@ -5,7 +5,7 @@
  * into one de-duplicated food list.
  *
  * Two foods are the same food (twins) when their names reduce to the same identity key
- * (`nameKey` of scripts/build-national-foods.mjs after regional synonyms are unified, without the
+ * (`nameKey` of scripts/lib/tables/shared.mjs after regional synonyms are unified, without the
  * merge's filler words) and their water, protein and fat agree (water within 6 g or 12 %, protein
  * and fat within 1.5 g or 30 %, the spread between national samples of one food). Each group of twins becomes one merged food built from its most complete record (the
  * most nutrient values; ties go to USDA, then the table order below); every value that record
@@ -33,8 +33,8 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync, writeS
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { SOURCES, NUTRIENT_FIELDS } from './lib/tables/contract.mjs';
 import { filterFood, categoryOf, isBorrowed } from './lib/tables/filter.mjs';
-import { nameKey } from './build-national-foods.mjs';
 import { resolveFood } from './lib/tables/resolve.mjs';
+import { nameKey } from './lib/tables/shared.mjs';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
 const log = (s) => writeSync(2, `${s}\n`);

@@ -26,7 +26,7 @@ ingredients:
     item: red onions
     note: chopped
     grams: 300
-    fdcId: 790577
+    fdcId: 89034234
     matchConfidence: high
     cooking: boiled
   - raw: 10 cloves garlic, sliced
@@ -95,7 +95,7 @@ ingredients:
     item: oranges
     note: juiced
     grams: 170
-    fdcId: 169098
+    fdcId: 84004739
     matchConfidence: medium
     cooking: raw
     prep: juiced
@@ -109,24 +109,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 639
-    energyKj: 2673
-    protein_g: 26.4
+    energyKcal: 633
+    energyKj: 2650
+    protein_g: 26.6
     fat_g: 28.6
     satFat_g: 3.9
-    carbs_g: 73.4
+    carbs_g: 71.8
     fiber_g: 13.3
-    sugar_g: 7.5
-    sodium_mg: 303
-    availableCarb_g: 60.1
+    sugar_g: 6.6
+    sodium_mg: 304
+    availableCarb_g: 58.5
   glycemic:
     gi: 33
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -6
@@ -134,16 +134,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 37.9
-    lim: 5.6
+    nrf: 32.6
+    nr: 38.2
+    lim: 5.5
     penalties:
       satFat: 3.1
       freeSugar: 0.4
@@ -151,7 +151,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 55
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 32
       - name: "black olives"
@@ -164,7 +164,7 @@ nutrition:
     folate: 58
     thiamin: 49
     vitE: 39
-    iron: 35
+    iron: 36
     vitC: 28
     vitB6: 28
     zinc: 28
@@ -177,7 +177,7 @@ nutrition:
     riboflavin: 13
     magnesium: 13
   processing:
-    minimallyProcessedPct: 93.4
+    minimallyProcessedPct: 93.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,16 +185,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.289
+    load: 14.872
     ratios:
-      oligos: 13.855
-      fructose: 2.868
-      polyols: 0.001
+      oligos: 13.433
+      fructose: 2.877
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.274
-      gos_g: 0.953
-      excessFructose_g: 0.43
+      fructan_g: 2.19
+      gos_g: 0.951
+      excessFructose_g: 0.432
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -202,7 +202,15 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

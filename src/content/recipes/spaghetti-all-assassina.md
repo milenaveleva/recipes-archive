@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: tomato paste
     grams: 70
-    fdcId: 2685580
+    fdcId: 170459
     matchConfidence: high
     cooking: boiled
   - raw: 4 cloves fresh garlic
@@ -79,24 +79,24 @@ ingredients:
     item: fine salt
     grams: 6.1
     milliliters: 4.92892
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 464
-    energyKj: 1942
+    energyKcal: 462
+    energyKj: 1934
     protein_g: 13.9
     fat_g: 16.4
     satFat_g: 2.3
-    carbs_g: 73
+    carbs_g: 72.5
     fiber_g: 10.2
-    sugar_g: 9.4
-    sodium_mg: 634
-    availableCarb_g: 62.8
+    sugar_g: 9.5
+    sodium_mg: 624
+    availableCarb_g: 62.3
   glycemic:
     gi: 47
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
@@ -117,11 +117,11 @@ nutrition:
     score: 5
     band: moderate
     nrf: 34.2
-    nr: 43.4
+    nr: 43.3
     lim: 9.1
     penalties:
       satFat: 2.5
-      freeSugar: 0.7
+      freeSugar: 0.8
       sodium: 5.9
     coverage: 1
     energySources:
@@ -136,10 +136,10 @@ nutrition:
   micronutrients:
     selenium: 117
     manganese: 117
-    copper: 80
+    copper: 82
     niacin: 39
     vitE: 34
-    magnesium: 29
+    magnesium: 28
     iron: 26
     zinc: 26
     vitB6: 24
@@ -152,7 +152,7 @@ nutrition:
     vitK: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 88.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -160,16 +160,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.635
+    load: 5.094
     ratios:
-      oligos: 5.383
-      fructose: 0.49
+      oligos: 4.834
+      fructose: 0.507
       polyols: 0.013
       lactose: 0
     perServing:
-      fructan_g: 1.117
-      gos_g: 0.071
-      excessFructose_g: 0.073
+      fructan_g: 1.01
+      gos_g: 0.068
+      excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
@@ -177,6 +177,16 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

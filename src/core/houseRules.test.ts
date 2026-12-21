@@ -12,6 +12,8 @@ import {
   HOUSE_FOODS,
   SAME_FOOD_RECORDS,
   VARIANT_RECORDS,
+  UNFORTIFIED_PLANT_MILK,
+  STAPLES,
   isPortionGrain,
   isStaple,
   type NormalizableLine,
@@ -70,7 +72,7 @@ const main = (ingredients: NormalizableLine[], extra: Partial<NormalizableRecipe
 describe('house rules: each mistake the owner caught is flagged and auto-fixed', () => {
   it('butter in a stew → extra virgin olive oil at 75 % of the weight, in spoons', () => {
     const fixed = flagsAndFixes(
-      main([{ raw: '40 g butter', fdcId: 173430 }, { raw: '400 g potatoes' }], { steps: ['Melt the butter in a pot.'] }),
+      main([{ raw: '40 g butter', fdcId: 84001971 }, { raw: '400 g potatoes' }], { steps: ['Melt the butter in a pot.'] }),
       'FORBIDDEN_INGREDIENT',
     );
     const oil = fixed.value.ingredients[0];
@@ -329,7 +331,7 @@ describe('review regressions', () => {
 
   it('swaps spirits and beer in the method of a dish, and butter matched by its food', () => {
     const fixed = normalizeRecipe(
-      main([{ raw: '50 ml brandy' }, { raw: '30 g fat', fdcId: 173430 }], { steps: ['Flambé with the brandy.', 'Melt the butter.'] }),
+      main([{ raw: '50 ml brandy' }, { raw: '30 g fat', fdcId: 84001971 }], { steps: ['Flambé with the brandy.', 'Melt the butter.'] }),
       foodById,
     );
     expect(fixed.value.steps).toEqual(['Flambé with the broth.', 'Heat the olive oil.']);
@@ -402,9 +404,9 @@ describe('plant milks are unfortified', () => {
   it('re-points a fortified plant drink to its unfortified record', async () => {
     const { normalizeIngredient, HOUSE_FOODS } = await import('./houseRules');
     expect(normalizeIngredient({ raw: '250 ml unsweetened almond milk', fdcId: 174832, grams: 250 }).value.fdcId).toBe(HOUSE_FOODS.almondMilk);
-    expect(normalizeIngredient({ raw: '200 ml unsweetened oat milk', fdcId: 2257046, grams: 200 }).value.fdcId).toBe(HOUSE_FOODS.oatMilk);    expect(normalizeIngredient({ raw: '200 ml soy milk', fdcId: 1999630, grams: 200 }).value.fdcId).toBe(HOUSE_FOODS.soyMilk);
+    expect(normalizeIngredient({ raw: '200 ml unsweetened oat milk', fdcId: 9000103, grams: 200 }).value.fdcId).toBe(HOUSE_FOODS.oatMilk);    expect(normalizeIngredient({ raw: '200 ml soy milk', fdcId: 9000102, grams: 200 }).value.fdcId).toBe(HOUSE_FOODS.soyMilk);
     // The re-point keeps a reviewed proxy flag: the food is the same, only unfortified.
-    expect(normalizeIngredient({ raw: '100 ml plant-based cooking cream', fdcId: 1999630, grams: 100, proxyOk: true }).value.proxyOk).toBe(true);
+    expect(normalizeIngredient({ raw: '100 ml plant-based cooking cream', fdcId: 9000102, grams: 100, proxyOk: true }).value.proxyOk).toBe(true);
   });
 
   it('warns about a plant drink left on a fortified record', async () => {
@@ -422,13 +424,13 @@ describe('generic lines get the record they mean', () => {
     expect(to('1 Florida avocado', 171707)).toBe(171707);
     expect(to('400 g tomatoes', 321360)).toBe(170457);
     expect(to('200 g grape tomatoes', 321360)).toBe(321360);
-    expect(to('1 tbsp rapeseed oil', 171028)).toBe(172336);
+    expect(to('1 tbsp rapeseed oil', 171028)).toBe(84006159);
     expect(to('1 tbsp grapeseed oil', 171028)).toBe(171028);
     expect(to('1 tsp dried thyme', 173470)).toBe(170938);
-    expect(to('200 g Greek yogurt', 330137)).toBe(171304);
-    expect(to('200 g nonfat Greek yogurt', 330137)).toBe(330137);
+    expect(to('200 g Greek yogurt', 170894)).toBe(171304);
+    expect(to('200 g nonfat Greek yogurt', 170894)).toBe(170894);
     expect(to('80 g hemp hearts', 167714)).toBe(170148);
-    expect(to('125 g peanut butter', 173430)).toBe(172470);
+    expect(to('125 g peanut butter', 84001971)).toBe(172470);
     expect(to('170 g smooth peanut butter, unsalted', 174294)).toBe(172470);
     expect(to('5 g dried red chilies', 170053)).toBe(168570);
   });
@@ -451,6 +453,36 @@ describe('kitchen kit is not an ingredient', () => {
   });
   it.each(['parchment-baked salmon', 'jarred roasted peppers', 'nori sheets', 'rice paper', 'string beans'])('keeps %s', (item) => {
     expect(isKitchenKit(item)).toBe(false);
+  });
+});
+
+describe('every record a house rule names is bundled', () => {
+  const ids: [string, number][] = [
+    ...Object.entries(HOUSE_FOODS).map(([k, id]): [string, number] => [`HOUSE_FOODS.${k}`, id]),
+    ...STAPLES.flatMap((s): [string, number][] => [[`${s.name} dry`, s.dryId], ...(s.cookedId != null ? [[`${s.name} cooked`, s.cookedId] as [string, number]] : [])]),
+    ...Object.entries(SAME_FOOD_RECORDS).flatMap(([from, to]): [string, number][] => [[`same-food ${from}`, Number(from)], [`same-food → ${to}`, to]]),
+    ...Object.entries(VARIANT_RECORDS).flatMap(([from, vs]): [string, number][] => [[`variant ${from}`, Number(from)], ...vs.map((v): [string, number] => [`variant ${from} →`, v.to])]),
+    ...Object.entries(UNFORTIFIED_PLANT_MILK).flatMap(([from, to]): [string, number][] => [[`plant milk ${from}`, Number(from)], [`plant milk → ${to}`, to]]),
+  ];
+  it.each(ids)('%s (%i)', (_, id) => {
+    expect(foodById.has(id)).toBe(true);
+  });
+});
+
+describe('the plain record over a same-name variant', () => {
+  it.each([
+    ['1 tsp salt', 89035555, 94402918],
+    ['1 tsp salt', 9000159, 94402918],
+    ['1 tsp black salt (kala namak)', 9000159, 9000159],
+    ['1 cup plain yogurt', 170887, 81013025],
+    ['1 cup low-fat plain yogurt', 170886, 170886],
+    ['100 g shiitake mushrooms', 168436, 91007034],
+    ['2 dried shiitake mushrooms', 168436, 168436],
+    ['50 g walnuts', 94413228, 170187],
+    ['160 g red quinoa', 86001725, 86001725],
+    ['80 g quinoa', 86001725, 81001167],
+  ])('%s on %i → %i', (raw, from, to) => {
+    expect(normalizeIngredient({ raw, fdcId: from, grams: 10 }, { foodById }).value.fdcId).toBe(to);
   });
 });
 

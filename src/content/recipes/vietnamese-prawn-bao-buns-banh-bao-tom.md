@@ -64,7 +64,7 @@ ingredients:
     item: fine salt
     grams: 0.4
     milliliters: 0.3080575
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: medium
     cooking: steamed
   - raw: 400 g prawns
@@ -139,7 +139,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 171025
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 carrot
@@ -155,7 +155,7 @@ ingredients:
     quantity: 0.5
     item: long cucumber
     grams: 150
-    fdcId: 169225
+    fdcId: 168409
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp rice vinegar
@@ -209,23 +209,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 495
-    energyKj: 2070
+    energyKj: 2073
     protein_g: 34.1
-    fat_g: 11.3
+    fat_g: 11.2
     satFat_g: 1.6
-    carbs_g: 65.4
-    fiber_g: 9.4
+    carbs_g: 65.8
+    fiber_g: 9.3
     sugar_g: 7.9
-    sodium_mg: 781
-    availableCarb_g: 56.1
+    sodium_mg: 780
+    availableCarb_g: 56.5
   glycemic:
-    gi: 64
+    gi: 63
     gl: 36
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -1
@@ -240,13 +240,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 51.7
-    lim: 10.5
+    nrf: 41.1
+    nr: 51.5
+    lim: 10.4
     penalties:
       satFat: 1.6
       freeSugar: 2
-      sodium: 6.9
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -259,13 +259,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 137
-    copper: 91
+    copper: 89
     phosphorus: 43
     magnesium: 39
     zinc: 38
     selenium: 36
+    vitK: 35
     vitE: 33
-    vitK: 32
     thiamin: 29
     niacin: 27
     iron: 25
@@ -274,8 +274,8 @@ nutrition:
     potassium: 17
     riboflavin: 15
     pantothenicAcid: 14
-    vitC: 13
-    folate: 12
+    vitC: 12
+    folate: 11
     calcium: 10
   processing:
     minimallyProcessedPct: 98.3
@@ -286,24 +286,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.74
+    load: 9.358
     ratios:
-      oligos: 8.106
-      fructose: 2.628
+      oligos: 7.718
+      fructose: 2.639
       polyols: 0.347
-      lactose: 0.293
+      lactose: 0.294
     perServing:
-      fructan_g: 1.687
-      gos_g: 0.295
-      excessFructose_g: 0.394
-      lactose_g: 0.293
+      fructan_g: 1.616
+      gos_g: 0.288
+      excessFructose_g: 0.396
+      lactose_g: 0.294
       sorbitol_g: 0.002
       mannitol_g: 0.068
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - MEXT Standard Tables of Food Composition in Japan 2020
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

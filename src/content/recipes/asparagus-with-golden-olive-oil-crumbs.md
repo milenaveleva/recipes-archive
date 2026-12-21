@@ -48,7 +48,7 @@ ingredients:
     item: salt
     grams: 18.3
     milliliters: 14.7868
-    fdcId: 173468
+    fdcId: 94402918
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
@@ -63,15 +63,15 @@ nutrition:
     fiber_g: 13.9
     sugar_g: 11.9
     sodium_mg: 272
-    availableCarb_g: 30
+    availableCarb_g: 29.5
   glycemic:
     gi: 52
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: -4
@@ -90,7 +90,7 @@ nutrition:
     lim: 7.8
     penalties:
       satFat: 5.4
-      freeSugar: 0.7
+      freeSugar: 0.6
       sodium: 1.8
     coverage: 1
     energySources:
@@ -132,15 +132,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 54.58
+    load: 54.574
     ratios:
-      oligos: 47.622
+      oligos: 47.616
       fructose: 11.667
       polyols: 2.25
       lactose: 0
     perServing:
       fructan_g: 9.5
-      gos_g: 0.11
+      gos_g: 0.109
       excessFructose_g: 1.75
       lactose_g: 0
       sorbitol_g: 0
@@ -149,6 +149,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
