@@ -212,6 +212,7 @@ export function buildRows(en, addLib, units) {
     }
     if (ing.exclude) row.excludeFromNutrition = true;
     if (ing.proxyOk) row.proxyFdcId = row.selectedFdcId;
+    if (typeof ing.eatenFraction === 'number') row.eatenFraction = ing.eatenFraction;
     return row;
   });
 }

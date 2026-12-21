@@ -122,6 +122,8 @@ export interface IngredientRow {
    * still selects it.
    */
   proxyFdcId: number | null;
+  /** The eaten share of a mostly discarded ingredient (stored `eatenFraction`), or null for all of it. */
+  eatenFraction?: number | null;
   /** The fdcId the author picked by hand in the review row (a reviewed match), or null. */
   userPickedFdcId: number | null;
   /** 'dough': the flour is rolled into homemade pasta or noodles and boiled. */
@@ -317,13 +319,19 @@ export function selectedConfidence(row: IngredientRow): MatchConfidence | 'none'
   return auto === 'low' && row.userPickedFdcId === row.selectedFdcId ? 'medium' : auto;
 }
 
+/** The weight the scores count: `grams` × the eaten share (`eatenFraction`, default all). */
+function eatenGrams(r: IngredientRow): number | null {
+  const g = safeGrams(r.grams);
+  return g != null && r.eatenFraction != null ? g * r.eatenFraction : g;
+}
+
 /** Map review rows to the engine's resolved-ingredient shape. */
 export function rowsToResolved(rows: IngredientRow[]): ResolvedIngredient[] {
   return rows
     .filter((r) => !r.parsed.isGroupHeader)
     .map((r) => {
       const food = r.selectedFdcId != null ? FOOD_BY_ID.get(r.selectedFdcId) : undefined;
-      const cooked = cookIngredient(safeGrams(r.grams), food?.n ?? null, food, r.cooking, r.excludeFromNutrition, r.prep, rowRaw(r));
+      const cooked = cookIngredient(eatenGrams(r), food?.n ?? null, food, r.cooking, r.excludeFromNutrition, r.prep, rowRaw(r));
       return {
         grams: cooked.grams,
         excludeFromNutrition: r.excludeFromNutrition,
@@ -443,10 +451,10 @@ export function rowsToScored(rows: IngredientRow[]): ScoredIngredient[] {
       const food = r.selectedFdcId != null ? FOOD_BY_ID.get(r.selectedFdcId) : undefined;
       const s = scoringFor(r.selectedFdcId);
       // Same cooked view as the rescorer (recipeScore.toScored), so the authored block reproduces.
-      const cooked = cookIngredient(safeGrams(r.grams), nutrientsFor(food), food, r.cooking, r.excludeFromNutrition, r.prep, rowRaw(r));
+      const cooked = cookIngredient(eatenGrams(r), nutrientsFor(food), food, r.cooking, r.excludeFromNutrition, r.prep, rowRaw(r));
       return {
         grams: cooked.grams,
-        rawGrams: safeGrams(r.grams),
+        rawGrams: eatenGrams(r),
         excludeFromNutrition: r.excludeFromNutrition,
         fdcId: r.selectedFdcId,
         prep: r.prep,
@@ -474,7 +482,7 @@ export function computeRecipeScores(
 ): ScoreResult {
   const scores = computeScores(rowsToScored(rows), clampServings(servings), options);
   const fodmap = fodmapFor(
-    rows.map((r) => ({ grams: safeGrams(r.grams), fdcId: r.selectedFdcId, cooking: r.cooking, excludeFromNutrition: r.excludeFromNutrition, liquid: r.liquid, prep: r.prep, raw: rowRaw(r) })),
+    rows.map((r) => ({ grams: eatenGrams(r), fdcId: r.selectedFdcId, cooking: r.cooking, excludeFromNutrition: r.excludeFromNutrition, liquid: r.liquid, prep: r.prep, raw: rowRaw(r) })),
     clampServings(servings),
     fodmapData as unknown as FodmapTable,
     FOOD_BY_ID,
@@ -498,6 +506,7 @@ function rowToDraftIngredient(row: IngredientRow): DraftIngredient {
     excludeFromNutrition: row.excludeFromNutrition,
     cooking: row.cooking,
     proxyOk: row.proxyFdcId != null && row.proxyFdcId === row.selectedFdcId ? true : undefined,
+    eatenFraction: row.eatenFraction != null && row.eatenFraction < 1 ? row.eatenFraction : undefined,
     starchForm: row.starchForm ?? undefined,
     prep: row.prep ?? undefined,
     liquid: row.liquid ?? undefined,
@@ -597,6 +606,7 @@ export interface StoredIngredient {
   excludeFromNutrition?: boolean;
   cooking?: CookingMethod;
   proxyOk?: boolean;
+  eatenFraction?: number | null;
   starchForm?: string;
   prep?: string;
   liquid?: string;
@@ -682,6 +692,7 @@ export function rowsFromIngredients(ingredients: StoredIngredient[]): Ingredient
       cooking: isCookingMethod(ing.cooking) ? ing.cooking : 'raw',
       userSetCooking: true,
       proxyFdcId: ing.proxyOk && ing.fdcId != null ? ing.fdcId : null,
+      eatenFraction: typeof ing.eatenFraction === 'number' ? ing.eatenFraction : null,
       userPickedFdcId: null,
       starchForm: ing.starchForm === 'dough' ? 'dough' : null,
       prep: ing.prep === 'blended' || ing.prep === 'juiced' ? ing.prep : null,
@@ -888,7 +899,7 @@ function dataSourcesFor(scores: ScoreResult, rows: IngredientRow[]): string[] {
     rows
       .filter((r) => !r.parsed.isGroupHeader)
       .map((r) => ({
-        grams: safeGrams(r.grams),
+        grams: eatenGrams(r),
         fdcId: r.selectedFdcId,
         excludeFromNutrition: r.excludeFromNutrition,
         cooking: r.cooking,

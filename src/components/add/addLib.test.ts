@@ -310,6 +310,16 @@ describe('buildDraft dates (edit)', () => {
 });
 
 describe('edit round-trip keeps proxyOk and the source kcal', () => {
+  it('keeps a stored eatenFraction and scores only the eaten share', () => {
+    const stored = [{ raw: '80 g salt', item: 'salt', fdcId: 173468, grams: 80, eatenFraction: 0.3 }];
+    const rows = rowsFromIngredients(stored);
+    expect(rows[0].eatenFraction).toBe(0.3);
+    const whole = rowsFromIngredients([{ ...stored[0], eatenFraction: undefined }]);
+    expect(computeNutrition(rows, 1).perServing.sodium_mg).toBeCloseTo(computeNutrition(whole, 1).perServing.sodium_mg! * 0.3, 0);
+    const draft = buildDraft({ ...EMPTY_FORM, title: 'R' }, rows, computeNutrition(rows, 1), '2026-06-20');
+    expect(toRecipeMarkdown(draft)).toMatch(/eatenFraction: 0.3/);
+  });
+
   it('re-emits a stored proxyOk while the reviewed match stays selected', () => {
     // leeks (169246) as a reviewed stand-in for ramsons
     const stored = [{ raw: '100 g ramsons', item: 'ramsons', fdcId: 169246, grams: 100, proxyOk: true }];
