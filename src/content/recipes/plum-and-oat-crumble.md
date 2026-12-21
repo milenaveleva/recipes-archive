@@ -121,15 +121,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 197
-    energyKj: 825
+    energyKj: 826
     protein_g: 4.7
     fat_g: 9.2
     satFat_g: 1
-    carbs_g: 27.4
+    carbs_g: 27.5
     fiber_g: 7
     sugar_g: 12
     sodium_mg: 479
-    availableCarb_g: 19.1
+    availableCarb_g: 19.2
   glycemic:
     gi: 60
     gl: 11
@@ -153,11 +153,11 @@ nutrition:
     band: moderate
     nrf: 32.3
     nr: 46.8
-    lim: 14.5
+    lim: 14.4
     penalties:
       satFat: 2.4
       freeSugar: 1.5
-      sodium: 10.6
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "rolled oats"

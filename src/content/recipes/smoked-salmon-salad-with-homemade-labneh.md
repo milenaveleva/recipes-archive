@@ -85,15 +85,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1002
-    protein_g: 16.9
-    fat_g: 16.8
+    energyKcal: 243
+    energyKj: 1015
+    protein_g: 17
+    fat_g: 17.1
     satFat_g: 3.4
     carbs_g: 5.8
     fiber_g: 1.7
-    sugar_g: 2.3
-    sodium_mg: 517
+    sugar_g: 2.6
+    sodium_mg: 518
     availableCarb_g: 4.1
   glycemic:
     gi: 10
@@ -116,13 +116,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 52.1
-    lim: 16.6
+    nrf: 35
+    nr: 51.3
+    lim: 16.4
     penalties:
-      satFat: 7
+      satFat: 6.9
       freeSugar: 0.2
-      sodium: 9.4
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -130,7 +130,7 @@ nutrition:
       - name: "smoked salmon"
         pct: 24
       - name: "Greek yogurt"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,25 +152,25 @@ nutrition:
     folate: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 65.6
-    ultraProcessedPct: 9.6
+    minimallyProcessedPct: 66
+    ultraProcessedPct: 9.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.701
+    load: 2.7
     ratios:
       oligos: 1.939
       fructose: 0.126
       polyols: 0
-      lactose: 1.398
+      lactose: 1.397
     perServing:
       fructan_g: 0.299
       gos_g: 0.137
       excessFructose_g: 0.019
-      lactose_g: 1.398
+      lactose_g: 1.397
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -188,7 +188,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

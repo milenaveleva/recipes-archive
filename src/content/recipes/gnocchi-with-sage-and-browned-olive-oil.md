@@ -85,7 +85,7 @@ nutrition:
     fat_g: 26.8
     satFat_g: 6
     carbs_g: 94.5
-    fiber_g: 5.9
+    fiber_g: 6
     sugar_g: 8.1
     sodium_mg: 917
     availableCarb_g: 88.5
@@ -134,7 +134,7 @@ nutrition:
     vitK: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 25.6
+    minimallyProcessedPct: 25.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -142,14 +142,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.346
+    load: 9.319
     ratios:
-      oligos: 9.318
-      fructose: 0.033
+      oligos: 9.292
+      fructose: 0.032
       polyols: 0
       lactose: 0.023
     perServing:
-      fructan_g: 1.857
+      fructan_g: 1.851
       gos_g: 0.007
       excessFructose_g: 0.005
       lactose_g: 0.023

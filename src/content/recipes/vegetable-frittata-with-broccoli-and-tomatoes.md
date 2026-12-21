@@ -98,23 +98,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 315
-    energyKj: 1317
+    energyKj: 1316
     protein_g: 21.8
     fat_g: 20.4
     satFat_g: 8
-    carbs_g: 10.9
+    carbs_g: 10.8
     fiber_g: 2.2
-    sugar_g: 4.7
+    sugar_g: 4.9
     sodium_mg: 443
-    availableCarb_g: 8.5
+    availableCarb_g: 8.3
   glycemic:
-    gi: 29
+    gi: 28
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 48
   nutriScore:
     grade: C
     points: 3
@@ -168,23 +168,23 @@ nutrition:
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 64.1
-    ultraProcessedPct: 7.3
+    minimallyProcessedPct: 64.2
+    ultraProcessedPct: 7.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.371
+    load: 3.369
     ratios:
-      oligos: 1.251
+      oligos: 1.248
       fructose: 1.693
       polyols: 1
       lactose: 0.105
     perServing:
-      fructan_g: 0.171
-      gos_g: 0.092
+      fructan_g: 0.17
+      gos_g: 0.091
       excessFructose_g: 0.254
       lactose_g: 0.105
       sorbitol_g: 0.2

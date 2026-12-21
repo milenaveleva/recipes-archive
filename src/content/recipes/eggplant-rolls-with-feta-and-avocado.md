@@ -95,16 +95,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1688
+    energyKcal: 411
+    energyKj: 1720
     protein_g: 14.6
-    fat_g: 33.6
+    fat_g: 34.5
     satFat_g: 13.1
-    carbs_g: 14.5
-    fiber_g: 8.1
-    sugar_g: 6.3
+    carbs_g: 14.2
+    fiber_g: 8
+    sugar_g: 6.4
     sodium_mg: 1584
-    availableCarb_g: 6.2
+    availableCarb_g: 6
   glycemic:
     gi: 10
     gl: 1
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.9
-    nr: 41.3
-    lim: 33.3
+    nrf: 7.8
+    nr: 40.5
+    lim: 32.7
     penalties:
-      satFat: 16.2
+      satFat: 16
       freeSugar: 0
-      sodium: 17.1
+      sodium: 16.8
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 45
-      - name: "olive oil"
-        pct: 20
+        pct: 44
       - name: "avocado"
-        pct: 18
+        pct: 19
+      - name: "olive oil"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,32 +151,32 @@ nutrition:
     vitB6: 31
     copper: 30
     calcium: 26
+    vitE: 24
     phosphorus: 24
     zinc: 24
-    vitE: 23
     folate: 23
     manganese: 21
     selenium: 20
     thiamin: 17
     niacin: 16
     potassium: 15
-    vitC: 13
+    vitC: 14
     vitA: 12
-    magnesium: 12
+    magnesium: 11
   processing:
-    minimallyProcessedPct: 48.3
+    minimallyProcessedPct: 49.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.554
+    load: 0.944
     ratios:
       oligos: 0.031
       fructose: 0
-      polyols: 0.527
+      polyols: 0.917
       lactose: 0.022
     perServing:
       fructan_g: 0.006
@@ -184,7 +184,7 @@ nutrition:
       excessFructose_g: 0
       lactose_g: 0.022
       sorbitol_g: 0.183
-      mannitol_g: 0.027
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -195,9 +195,9 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

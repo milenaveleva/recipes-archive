@@ -71,16 +71,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1194
-    protein_g: 5.4
-    fat_g: 9.9
+    energyKcal: 286
+    energyKj: 1195
+    protein_g: 5.3
+    fat_g: 10.1
     satFat_g: 1.1
-    carbs_g: 46.9
+    carbs_g: 46.5
     fiber_g: 4.7
-    sugar_g: 22.7
-    sodium_mg: 103
-    availableCarb_g: 42.2
+    sugar_g: 23.6
+    sodium_mg: 100
+    availableCarb_g: 41.8
   glycemic:
     gi: 62
     gl: 26
@@ -88,7 +88,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: D
     points: 9
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.3
-    nr: 61.1
+    nrf: 55.1
+    nr: 61
     lim: 5.9
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 2.5
-      sodium: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "oat milk"
         pct: 40
       - name: "walnuts"
-        pct: 24
+        pct: 25
       - name: "ripe bananas"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,23 +133,23 @@ nutrition:
     phosphorus: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 59.9
-    ultraProcessedPct: 40.1
+    minimallyProcessedPct: 60.2
+    ultraProcessedPct: 39.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.438
+    load: 2.42
     ratios:
-      oligos: 1.824
+      oligos: 1.806
       fructose: 1.227
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.343
-      gos_g: 0.098
+      fructan_g: 0.341
+      gos_g: 0.096
       excessFructose_g: 0.184
       lactose_g: 0
       sorbitol_g: 0
@@ -165,6 +165,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

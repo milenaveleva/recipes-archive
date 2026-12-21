@@ -213,16 +213,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 836
-    energyKj: 3496
-    protein_g: 30.7
-    fat_g: 34.1
+    energyKcal: 847
+    energyKj: 3544
+    protein_g: 30.6
+    fat_g: 35.5
     satFat_g: 6
-    carbs_g: 113.6
-    fiber_g: 20.5
-    sugar_g: 25
+    carbs_g: 113.1
+    fiber_g: 20.4
+    sugar_g: 25.2
     sodium_mg: 663
-    availableCarb_g: 92.6
+    availableCarb_g: 92.2
   glycemic:
     gi: 59
     gl: 54
@@ -243,22 +243,22 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.4
-    nr: 42.1
-    lim: 9.7
+    score: 4
+    band: low
+    nrf: 31.9
+    nr: 41.5
+    lim: 9.6
     penalties:
       satFat: 3.6
-      freeSugar: 2.7
+      freeSugar: 2.6
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "brown rice"
         pct: 35
-      - name: "shelled frozen edamame"
-        pct: 13
       - name: "avocado"
+        pct: 14
+      - name: "shelled frozen edamame"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -283,7 +283,7 @@ nutrition:
     choline: 18
     calcium: 10
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 95.8
     ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -291,14 +291,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.454
+    load: 11.448
     ratios:
-      oligos: 4.824
+      oligos: 4.811
       fructose: 6.84
       polyols: 2.203
       lactose: 0
     perServing:
-      fructan_g: 0.678
+      fructan_g: 0.675
       gos_g: 0.502
       excessFructose_g: 1.026
       lactose_g: 0

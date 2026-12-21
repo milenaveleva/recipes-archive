@@ -77,15 +77,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 186
-    energyKj: 777
+    energyKj: 780
     protein_g: 4.9
     fat_g: 4.5
     satFat_g: 2.3
-    carbs_g: 34.5
+    carbs_g: 34.6
     fiber_g: 3.2
-    sugar_g: 27.5
+    sugar_g: 27.7
     sodium_mg: 67
-    availableCarb_g: 31.3
+    availableCarb_g: 31.4
   glycemic:
     gi: 57
     gl: 18
@@ -107,9 +107,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31
-    nr: 57.5
-    lim: 26.5
+    nrf: 30.9
+    nr: 57.4
+    lim: 26.4
     penalties:
       satFat: 6.2
       freeSugar: 18.7
@@ -117,7 +117,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plain yogurt"
-        pct: 37
+        pct: 38
       - name: "honey"
         pct: 35
       - name: "frozen mixed berries"
@@ -128,29 +128,29 @@ nutrition:
     vitC: 41
     manganese: 18
     riboflavin: 16
+    calcium: 13
     vitB12: 12
-    calcium: 12
     pantothenicAcid: 11
     magnesium: 10
     phosphorus: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 91.8
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 8.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.675
+    load: 10.674
     ratios:
-      oligos: 0.08
+      oligos: 0.078
       fructose: 9.157
       polyols: 0
       lactose: 2.955
     perServing:
-      fructan_g: 0.013
+      fructan_g: 0.012
       gos_g: 0.011
       excessFructose_g: 1.374
       lactose_g: 2.955

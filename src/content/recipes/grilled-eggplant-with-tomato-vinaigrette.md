@@ -74,7 +74,7 @@ ingredients:
     item: red wine vinegar
     grams: 14.9
     milliliters: 14.7868
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: raw
   - raw: black pepper, 1 pinch
@@ -97,12 +97,12 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 717
+    energyKcal: 173
+    energyKj: 723
     protein_g: 2.2
     fat_g: 13.8
     satFat_g: 1.9
-    carbs_g: 12
+    carbs_g: 11.9
     fiber_g: 5.3
     sugar_g: 7.1
     sodium_mg: 151
@@ -127,19 +127,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 7
-    band: high
-    nrf: 46.9
-    nr: 56.3
+    score: 6
+    band: moderate
+    nrf: 46.5
+    nr: 55.8
     lim: 9.4
     penalties:
-      satFat: 5.6
+      satFat: 5.5
       freeSugar: 0
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 70
+        pct: 69
       - name: "eggplant"
         pct: 18
       - name: "cherry tomatoes"
@@ -165,14 +165,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.909
+    load: 2.899
     ratios:
-      oligos: 1.393
-      fructose: 1.525
+      oligos: 1.373
+      fructose: 1.524
       polyols: 0.688
       lactose: 0
     perServing:
-      fructan_g: 0.273
+      fructan_g: 0.269
       gos_g: 0.005
       excessFructose_g: 0.229
       lactose_g: 0
@@ -188,7 +188,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

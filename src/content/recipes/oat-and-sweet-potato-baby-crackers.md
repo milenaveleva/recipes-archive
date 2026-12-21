@@ -43,16 +43,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 54
-    energyKj: 225
-    protein_g: 0.9
+    energyKcal: 51
+    energyKj: 213
+    protein_g: 1
     fat_g: 2.4
     satFat_g: 0.4
-    carbs_g: 7.6
-    fiber_g: 0.9
-    sugar_g: 0.8
-    sodium_mg: 7
-    availableCarb_g: 6.7
+    carbs_g: 6.8
+    fiber_g: 0.8
+    sugar_g: 0.7
+    sodium_mg: 5
+    availableCarb_g: 6
   glycemic:
     gi: 51
     gl: 3
@@ -62,8 +62,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -72,23 +72,23 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.4
-    nr: 34.7
+    score: 5
+    band: moderate
+    nrf: 33.7
+    nr: 38
     lim: 4.3
     penalties:
-      satFat: 3.8
+      satFat: 3.9
       freeSugar: 0
-      sodium: 0.6
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "about 80-100 g ground rolled oats"
-        pct: 42
+        pct: 45
       - name: "baking oil"
-        pct: 30
+        pct: 31
       - name: "sweet potato"
-        pct: 28
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -102,14 +102,14 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.263
+    load: 0.243
     ratios:
-      oligos: 0.263
+      oligos: 0.243
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.05
+      fructan_g: 0.046
       gos_g: 0.019
       excessFructose_g: 0
       lactose_g: 0
@@ -119,11 +119,13 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

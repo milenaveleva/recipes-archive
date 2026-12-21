@@ -93,19 +93,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 570
-    energyKj: 2386
-    protein_g: 18.9
-    fat_g: 16.6
-    satFat_g: 5.1
-    carbs_g: 92.8
-    fiber_g: 10.3
-    sugar_g: 9.5
-    sodium_mg: 240
-    availableCarb_g: 82.4
+    energyKcal: 546
+    energyKj: 2283
+    protein_g: 19.1
+    fat_g: 16.5
+    satFat_g: 5
+    carbs_g: 86.4
+    fiber_g: 9.8
+    sugar_g: 8.8
+    sodium_mg: 225
+    availableCarb_g: 76.6
   glycemic:
     gi: 48
-    gl: 39
+    gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
@@ -118,65 +118,65 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
-    nr: 41.6
+    nrf: 38.2
+    nr: 44.5
     lim: 6.3
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat elbow macaroni"
-        pct: 49
+        pct: 52
       - name: "sweet potato"
-        pct: 23
+        pct: 20
       - name: "cheddar"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 124
     manganese: 121
     copper: 67
-    vitA: 44
+    vitA: 55
     phosphorus: 33
     zinc: 33
     niacin: 32
-    magnesium: 30
     pantothenicAcid: 29
+    magnesium: 29
     vitB6: 27
     thiamin: 26
-    vitE: 24
+    vitE: 23
     riboflavin: 22
-    vitC: 21
-    iron: 17
-    calcium: 16
+    vitC: 20
+    iron: 16
     folate: 15
-    potassium: 11
+    calcium: 15
+    potassium: 12
   processing:
-    minimallyProcessedPct: 72.5
-    ultraProcessedPct: 13.3
+    minimallyProcessedPct: 71.3
+    ultraProcessedPct: 13.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.671
+    load: 2.495
     ratios:
-      oligos: 2.499
+      oligos: 2.323
       fructose: 0.32
       polyols: 0
       lactose: 0.024
     perServing:
-      fructan_g: 0.358
+      fructan_g: 0.323
       gos_g: 0.197
       excessFructose_g: 0.048
       lactose_g: 0.024
@@ -190,8 +190,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

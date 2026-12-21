@@ -111,18 +111,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 569
-    energyKj: 2381
-    protein_g: 19.6
+    energyKcal: 571
+    energyKj: 2390
+    protein_g: 19.7
     fat_g: 28.4
     satFat_g: 5.3
-    carbs_g: 67.2
-    fiber_g: 10.4
-    sugar_g: 5.6
-    sodium_mg: 813
-    availableCarb_g: 55.1
+    carbs_g: 67.5
+    fiber_g: 10.5
+    sugar_g: 5.3
+    sodium_mg: 805
+    availableCarb_g: 55.3
   glycemic:
-    gi: 49
+    gi: 48
     gl: 27
     giBand: low
     glBand: medium
@@ -136,20 +136,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 41
-    lim: 10.9
+    nrf: 30.9
+    nr: 41.8
+    lim: 10.8
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 6.2
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -163,8 +163,8 @@ nutrition:
   micronutrients:
     manganese: 143
     selenium: 120
+    vitC: 58
     copper: 58
-    vitC: 53
     niacin: 34
     phosphorus: 33
     zinc: 33
@@ -189,19 +189,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.946
+    load: 20.79
     ratios:
-      oligos: 4.054
-      fructose: 0.415
-      polyols: 16.494
+      oligos: 4.035
+      fructose: 1.156
+      polyols: 17.607
       lactose: 0.019
     perServing:
-      fructan_g: 0.823
-      gos_g: 0.062
-      excessFructose_g: 0.062
+      fructan_g: 0.818
+      gos_g: 0.063
+      excessFructose_g: 0.173
       lactose_g: 0.019
       sorbitol_g: 0
-      mannitol_g: 3.299
+      mannitol_g: 3.521
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -212,9 +212,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

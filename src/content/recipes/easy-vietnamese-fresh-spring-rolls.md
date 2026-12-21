@@ -62,12 +62,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 70
-    energyKj: 294
+    energyKcal: 72
+    energyKj: 302
     protein_g: 2.7
-    fat_g: 3.3
+    fat_g: 3.6
     satFat_g: 0.9
-    carbs_g: 7.9
+    carbs_g: 7.8
     fiber_g: 1.1
     sugar_g: 1
     sodium_mg: 74
@@ -93,21 +93,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.1
-    nr: 62
-    lim: 10.9
+    nrf: 49.8
+    nr: 60.4
+    lim: 10.7
     penalties:
-      satFat: 6.3
+      satFat: 6.2
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 34
+        pct: 33
       - name: "rice paper sheets"
-        pct: 29
+        pct: 28
       - name: "ripe avocado"
-        pct: 26
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -145,9 +145,9 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

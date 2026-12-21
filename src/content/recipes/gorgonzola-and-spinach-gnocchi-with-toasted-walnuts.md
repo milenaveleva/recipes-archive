@@ -105,16 +105,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1112
-    energyKj: 4654
+    energyKcal: 1114
+    energyKj: 4663
     protein_g: 36.2
     fat_g: 64.8
     satFat_g: 19.5
-    carbs_g: 102.1
-    fiber_g: 9.5
+    carbs_g: 102.7
+    fiber_g: 9.6
     sugar_g: 10.3
     sodium_mg: 2762
-    availableCarb_g: 92.6
+    availableCarb_g: 93.1
   glycemic:
     gi: 57
     gl: 53
@@ -138,16 +138,16 @@ nutrition:
     score: 2
     band: poor
     nrf: 16.5
-    nr: 36.1
-    lim: 19.6
+    nr: 36
+    lim: 19.5
     penalties:
-      satFat: 8.8
+      satFat: 8.7
       freeSugar: 0
       sodium: 10.8
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 40
+        pct: 39
       - name: "gorgonzola"
         pct: 23
       - name: "shelled walnuts"
@@ -161,7 +161,7 @@ nutrition:
     copper: 69
     vitE: 57
     folate: 55
-    magnesium: 44
+    magnesium: 43
     riboflavin: 41
     calcium: 40
     zinc: 35
@@ -175,7 +175,7 @@ nutrition:
     selenium: 15
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 27.1
+    minimallyProcessedPct: 27.3
     ultraProcessedPct: 10.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -183,14 +183,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.69
+    load: 13.637
     ratios:
-      oligos: 13.524
-      fructose: 0.332
+      oligos: 13.472
+      fructose: 0.331
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.444
+      fructan_g: 2.434
       gos_g: 0.302
       excessFructose_g: 0.05
       lactose_g: 0
@@ -208,7 +208,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

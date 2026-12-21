@@ -114,7 +114,7 @@ nutrition:
     fiber_g: 3.3
     sugar_g: 3.8
     sodium_mg: 246
-    availableCarb_g: 19.5
+    availableCarb_g: 19.4
   glycemic:
     gi: 60
     gl: 12
@@ -176,7 +176,7 @@ nutrition:
     iron: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 59.5
+    minimallyProcessedPct: 59.4
     ultraProcessedPct: 11.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -184,14 +184,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.065
+    load: 4.038
     ratios:
-      oligos: 3.015
+      oligos: 2.989
       fructose: 2.099
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.511
+      fructan_g: 0.506
       gos_g: 0.092
       excessFructose_g: 0.315
       lactose_g: 0

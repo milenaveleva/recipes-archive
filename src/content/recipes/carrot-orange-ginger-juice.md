@@ -32,7 +32,7 @@ ingredients:
     note: pressed from 2 peeled oranges
     grams: 167.7
     milliliters: 160
-    fdcId: 84004739
+    fdcId: 169098
     matchConfidence: medium
     cooking: raw
     prep: juiced
@@ -47,63 +47,63 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 88
-    energyKj: 370
-    protein_g: 1.8
-    fat_g: 0.1
-    satFat_g: 0
-    carbs_g: 19.3
-    fiber_g: 0.8
-    sugar_g: 17.4
-    sodium_mg: 46
-    availableCarb_g: 18.5
+    energyKcal: 107
+    energyKj: 449
+    protein_g: 1.6
+    fat_g: 0.5
+    satFat_g: 0.1
+    carbs_g: 24.8
+    fiber_g: 0.7
+    sugar_g: 20.1
+    sodium_mg: 45
+    availableCarb_g: 24.2
   glycemic:
-    gi: 53
-    gl: 10
+    gi: 52
+    gl: 13
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 71
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 10
     band: excellent
-    nrf: 196.1
-    nr: 238
-    lim: 41.9
+    nrf: 175
+    nr: 214.6
+    lim: 39.6
     penalties:
-      satFat: 0.2
-      freeSugar: 39.4
-      sodium: 2.3
+      satFat: 0.4
+      freeSugar: 37.4
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 64
+        pct: 70
       - name: "carrot juice"
-        pct: 33
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 114
-    vitA: 86
+    vitC: 103
+    vitA: 88
     thiamin: 20
     vitB6: 17
     folate: 14
     copper: 14
     vitK: 13
+    potassium: 12
     pantothenicAcid: 11
-    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -113,16 +113,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.872
+    load: 8.004
     ratios:
-      oligos: 1.568
-      fructose: 3.376
+      oligos: 1.595
+      fructose: 4.494
       polyols: 2.712
       lactose: 0
     perServing:
-      fructan_g: 0.305
+      fructan_g: 0.311
       gos_g: 0.008
-      excessFructose_g: 0.506
+      excessFructose_g: 0.674
       lactose_g: 0
       sorbitol_g: 0.102
       mannitol_g: 0.983
@@ -132,7 +132,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

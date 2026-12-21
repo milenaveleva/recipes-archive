@@ -84,16 +84,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1869
+    energyKcal: 453
+    energyKj: 1893
     protein_g: 16.2
-    fat_g: 15.5
-    satFat_g: 2.3
-    carbs_g: 67
-    fiber_g: 12
+    fat_g: 16.2
+    satFat_g: 2.4
+    carbs_g: 66.8
+    fiber_g: 11.9
     sugar_g: 6
     sodium_mg: 163
-    availableCarb_g: 55
+    availableCarb_g: 54.9
   glycemic:
     gi: 48
     gl: 26
@@ -115,8 +115,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.7
-    nr: 62
+    nrf: 57
+    nr: 61.2
     lim: 4.2
     penalties:
       satFat: 2.6
@@ -125,11 +125,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 64
+        pct: 63
       - name: "hummus"
         pct: 15
       - name: "avocado"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -154,7 +154,7 @@ nutrition:
     choline: 17
     calcium: 13
   processing:
-    minimallyProcessedPct: 84.6
+    minimallyProcessedPct: 84.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -162,7 +162,7 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.693
+    load: 3.692
     ratios:
       oligos: 2.931
       fructose: 0.917
@@ -190,7 +190,6 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

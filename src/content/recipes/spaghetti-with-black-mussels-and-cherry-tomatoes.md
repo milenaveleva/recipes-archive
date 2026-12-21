@@ -95,7 +95,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -1
@@ -154,14 +154,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.542
+    load: 3.515
     ratios:
-      oligos: 2.429
+      oligos: 2.402
       fructose: 2.226
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.507
+      fructan_g: 0.502
       gos_g: 0.034
       excessFructose_g: 0.334
       lactose_g: 0

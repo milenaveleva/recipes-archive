@@ -98,7 +98,7 @@ ingredients:
     item: red wine vinegar
     grams: 14.9
     milliliters: 14.7868
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1902
+    energyKcal: 467
+    energyKj: 1953
     protein_g: 10.6
-    fat_g: 27
+    fat_g: 28.4
     satFat_g: 4.4
-    carbs_g: 48.4
-    fiber_g: 9.6
-    sugar_g: 7.7
+    carbs_g: 48
+    fiber_g: 9.5
+    sugar_g: 7.8
     sodium_mg: 52
-    availableCarb_g: 38.8
+    availableCarb_g: 38.5
   glycemic:
     gi: 46
     gl: 18
@@ -138,7 +138,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -1
@@ -146,16 +146,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 48.9
-    lim: 5.4
+    nrf: 42.4
+    nr: 47.7
+    lim: 5.3
     penalties:
       satFat: 4.8
       freeSugar: 0.1
@@ -163,11 +163,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 39
+        pct: 38
+      - name: "avocados"
+        pct: 26
       - name: "olive oil"
         pct: 26
-      - name: "avocados"
-        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,7 +176,7 @@ nutrition:
     manganese: 61
     vitC: 40
     folate: 40
-    vitE: 35
+    vitE: 36
     vitB6: 35
     pantothenicAcid: 34
     magnesium: 34
@@ -197,19 +197,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.347
+    load: 9.243
     ratios:
-      oligos: 8.1
-      fructose: 1.639
-      polyols: 0.853
+      oligos: 8.074
+      fructose: 1.638
+      polyols: 0.699
       lactose: 0
     perServing:
-      fructan_g: 1.479
+      fructan_g: 1.474
       gos_g: 0.21
       excessFructose_g: 0.246
       lactose_g: 0
       sorbitol_g: 0.018
-      mannitol_g: 0.153
+      mannitol_g: 0.122
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

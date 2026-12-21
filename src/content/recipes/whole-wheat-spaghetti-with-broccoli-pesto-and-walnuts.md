@@ -112,16 +112,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2108
+    energyKcal: 505
+    energyKj: 2112
     protein_g: 18.8
     fat_g: 21.1
     satFat_g: 3.8
-    carbs_g: 66.6
+    carbs_g: 66.9
     fiber_g: 10.4
     sugar_g: 4
     sodium_mg: 181
-    availableCarb_g: 55.9
+    availableCarb_g: 56.1
   glycemic:
     gi: 48
     gl: 27
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -144,8 +144,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 48.6
+    nrf: 43.1
+    nr: 48.5
     lim: 5.4
     penalties:
       satFat: 3.8
@@ -188,14 +188,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.531
+    load: 4.52
     ratios:
-      oligos: 2.843
-      fructose: 1.42
+      oligos: 2.822
+      fructose: 1.419
       polyols: 1.6
       lactose: 0.179
     perServing:
-      fructan_g: 0.475
+      fructan_g: 0.471
       gos_g: 0.166
       excessFructose_g: 0.213
       lactose_g: 0.179
@@ -214,7 +214,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

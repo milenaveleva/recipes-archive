@@ -89,19 +89,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 518
-    energyKj: 2169
+    energyKcal: 519
+    energyKj: 2173
     protein_g: 11.1
     fat_g: 21.1
     satFat_g: 2.6
-    carbs_g: 83.7
+    carbs_g: 84
     fiber_g: 11
     sugar_g: 27.4
     sodium_mg: 28
-    availableCarb_g: 72.8
+    availableCarb_g: 73
   glycemic:
     gi: 30
-    gl: 21
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
@@ -134,7 +134,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "walnuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,6 +191,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

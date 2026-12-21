@@ -283,7 +283,7 @@ nutrition:
     fiber_g: 16.4
     sugar_g: 10
     sodium_mg: 2966
-    availableCarb_g: 39.4
+    availableCarb_g: 39.3
   glycemic:
     gi: 54
     gl: 21
@@ -353,15 +353,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.093
+    load: 17.012
     ratios:
-      oligos: 15.772
-      fructose: 1.276
+      oligos: 15.693
+      fructose: 1.275
       polyols: 1.332
       lactose: 0.032
     perServing:
-      fructan_g: 2.905
-      gos_g: 0.341
+      fructan_g: 2.89
+      gos_g: 0.34
       excessFructose_g: 0.191
       lactose_g: 0.032
       sorbitol_g: 0.208

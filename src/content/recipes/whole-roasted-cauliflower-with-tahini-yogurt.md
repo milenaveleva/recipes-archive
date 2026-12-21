@@ -171,18 +171,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1398
-    protein_g: 8.6
-    fat_g: 27.9
+    energyKcal: 337
+    energyKj: 1409
+    protein_g: 8.8
+    fat_g: 28
     satFat_g: 4.3
-    carbs_g: 17.7
+    carbs_g: 18.1
     fiber_g: 6.4
-    sugar_g: 7.6
-    sodium_mg: 639
-    availableCarb_g: 9
+    sugar_g: 7.1
+    sodium_mg: 627
+    availableCarb_g: 9.2
   glycemic:
-    gi: 28
+    gi: 27
     gl: 2
     giBand: low
     glBand: low
@@ -201,15 +201,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.9
-    nr: 59.7
-    lim: 14.9
+    score: 7
+    band: high
+    nrf: 47
+    nr: 61.6
+    lim: 14.6
     penalties:
-      satFat: 6.5
+      satFat: 6.4
       freeSugar: 0.1
-      sodium: 8.3
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -221,7 +221,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 82
+    vitC: 89
     vitK: 70
     copper: 42
     vitB6: 30
@@ -232,7 +232,7 @@ nutrition:
     vitE: 22
     phosphorus: 19
     riboflavin: 18
-    potassium: 16
+    potassium: 17
     choline: 15
     magnesium: 13
     zinc: 13
@@ -248,19 +248,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.692
+    load: 29.193
     ratios:
-      oligos: 4.521
-      fructose: 0.763
-      polyols: 23.226
+      oligos: 4.537
+      fructose: 1.801
+      polyols: 24.681
       lactose: 0.887
     perServing:
-      fructan_g: 0.63
-      gos_g: 0.457
-      excessFructose_g: 0.114
+      fructan_g: 0.632
+      gos_g: 0.458
+      excessFructose_g: 0.27
       lactose_g: 0.887
       sorbitol_g: 0.006
-      mannitol_g: 4.639
+      mannitol_g: 4.93
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

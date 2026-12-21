@@ -109,7 +109,7 @@ ingredients:
     item: white wine vinegar
     grams: 29.8
     milliliters: 29.5736
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: raw
   - raw: 6½ tbsp extra virgin olive oil
@@ -136,8 +136,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 724
-    energyKj: 3028
+    energyKcal: 725
+    energyKj: 3035
     protein_g: 14.7
     fat_g: 50.8
     satFat_g: 6.8
@@ -169,7 +169,7 @@ nutrition:
     score: 3
     band: low
     nrf: 24.1
-    nr: 33.2
+    nr: 33.1
     lim: 9.1
     penalties:
       satFat: 4.7
@@ -182,7 +182,7 @@ nutrition:
       - name: "slices whole-wheat sourdough bread"
         pct: 26
       - name: "plant-based cooking cream"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -206,7 +206,7 @@ nutrition:
     zinc: 18
     vitA: 12
   processing:
-    minimallyProcessedPct: 63.1
+    minimallyProcessedPct: 63.2
     ultraProcessedPct: 10.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -214,19 +214,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.249
+    load: 15.195
     ratios:
-      oligos: 14.274
+      oligos: 14.233
       fructose: 1.049
-      polyols: 0.902
+      polyols: 0.877
       lactose: 0
     perServing:
-      fructan_g: 2.526
+      fructan_g: 2.519
       gos_g: 0.446
       excessFructose_g: 0.157
       lactose_g: 0
       sorbitol_g: 0.046
-      mannitol_g: 0.315
+      mannitol_g: 0.305
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

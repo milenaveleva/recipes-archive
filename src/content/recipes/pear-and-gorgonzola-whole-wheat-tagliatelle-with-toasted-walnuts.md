@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 737
-    energyKj: 3084
+    energyKcal: 739
+    energyKj: 3090
     protein_g: 27.6
     fat_g: 39.8
     satFat_g: 14
-    carbs_g: 74
+    carbs_g: 74.3
     fiber_g: 11.1
     sugar_g: 11
     sodium_mg: 1260
-    availableCarb_g: 61.2
+    availableCarb_g: 61.5
   glycemic:
     gi: 48
     gl: 29
@@ -106,7 +106,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 6
@@ -190,8 +190,8 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -105,10 +105,10 @@ nutrition:
   perServing:
     energyKcal: 643
     energyKj: 2691
-    protein_g: 25.9
+    protein_g: 26
     fat_g: 24.7
     satFat_g: 7.1
-    carbs_g: 85
+    carbs_g: 84.9
     fiber_g: 16.8
     sugar_g: 12.3
     sodium_mg: 639
@@ -181,14 +181,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.091
+    load: 21.037
     ratios:
-      oligos: 19.348
-      fructose: 3.486
+      oligos: 19.295
+      fructose: 3.485
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.76
+      fructan_g: 3.75
       gos_g: 0.165
       excessFructose_g: 0.523
       lactose_g: 0

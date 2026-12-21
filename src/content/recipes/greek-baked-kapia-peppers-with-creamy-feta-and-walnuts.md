@@ -134,19 +134,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 715
-    energyKj: 2991
-    protein_g: 27.5
-    fat_g: 55.4
+    energyKcal: 720
+    energyKj: 3012
+    protein_g: 27.6
+    fat_g: 55.7
     satFat_g: 19.4
-    carbs_g: 31.7
-    fiber_g: 5.1
-    sugar_g: 21.4
-    sodium_mg: 1943
-    availableCarb_g: 24.2
+    carbs_g: 32.3
+    fiber_g: 5.2
+    sugar_g: 21.8
+    sodium_mg: 1944
+    availableCarb_g: 24.7
   glycemic:
     gi: 27
-    gl: 6
+    gl: 7
     giBand: low
     glBand: low
     glBasis: portion
@@ -166,13 +166,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.9
-    nr: 84.7
-    lim: 27.8
+    nrf: 56.5
+    nr: 84.1
+    lim: 27.6
     penalties:
-      satFat: 13.5
+      satFat: 13.4
       freeSugar: 2.4
-      sodium: 11.8
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -195,17 +195,17 @@ nutrition:
     phosphorus: 44
     vitE: 42
     zinc: 42
-    calcium: 40
     folate: 39
+    calcium: 39
     selenium: 39
     pantothenicAcid: 35
     thiamin: 28
     niacin: 24
-    magnesium: 21
+    magnesium: 20
     potassium: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 62.2
+    minimallyProcessedPct: 62.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -213,19 +213,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.534
+    load: 6.522
     ratios:
-      oligos: 3.147
-      fructose: 3.874
-      polyols: 0.419
-      lactose: 1.336
+      oligos: 3.108
+      fructose: 3.873
+      polyols: 0.427
+      lactose: 1.334
     perServing:
-      fructan_g: 0.627
+      fructan_g: 0.619
       gos_g: 0.044
       excessFructose_g: 0.581
-      lactose_g: 1.336
+      lactose_g: 1.334
       sorbitol_g: 0.085
-      mannitol_g: 0.082
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -239,7 +239,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

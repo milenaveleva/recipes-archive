@@ -227,16 +227,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 806
-    energyKj: 3372
+    energyKcal: 814
+    energyKj: 3404
     protein_g: 37.7
-    fat_g: 36.2
+    fat_g: 37.1
     satFat_g: 5.6
-    carbs_g: 96.9
-    fiber_g: 21.5
-    sugar_g: 17.1
-    sodium_mg: 597
-    availableCarb_g: 75.4
+    carbs_g: 96.7
+    fiber_g: 21.4
+    sugar_g: 17.2
+    sodium_mg: 598
+    availableCarb_g: 75.2
   glycemic:
     gi: 43
     gl: 32
@@ -259,11 +259,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.2
-    nr: 63.9
-    lim: 7.7
+    nrf: 55.7
+    nr: 63.4
+    lim: 7.6
     penalties:
-      satFat: 3.5
+      satFat: 3.4
       freeSugar: 1
       sodium: 3.2
     coverage: 1
@@ -299,7 +299,7 @@ nutrition:
     vitE: 31
     choline: 27
   processing:
-    minimallyProcessedPct: 92.1
+    minimallyProcessedPct: 92.2
     ultraProcessedPct: 0.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -307,14 +307,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.845
+    load: 13.862
     ratios:
-      oligos: 11.142
+      oligos: 11.159
       fructose: 4.474
       polyols: 0.932
       lactose: 0
     perServing:
-      fructan_g: 1.74
+      fructan_g: 1.743
       gos_g: 0.92
       excessFructose_g: 0.671
       lactose_g: 0

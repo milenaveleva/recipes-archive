@@ -64,18 +64,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1309
+    energyKcal: 321
+    energyKj: 1341
     protein_g: 13.3
-    fat_g: 24.9
+    fat_g: 25.8
     satFat_g: 3.2
-    carbs_g: 15.2
-    fiber_g: 6
+    carbs_g: 15
+    fiber_g: 5.9
     sugar_g: 4.7
-    sodium_mg: 275
-    availableCarb_g: 9.2
+    sodium_mg: 276
+    availableCarb_g: 9
   glycemic:
-    gi: 12
+    gi: 11
     gl: 1
     giBand: low
     glBand: low
@@ -84,30 +84,30 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 70.1
-    nr: 79.2
-    lim: 9.1
+    nrf: 68.4
+    nr: 77.3
+    lim: 8.9
     penalties:
       satFat: 5
       freeSugar: 0.2
-      sodium: 3.8
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 53
+        pct: 52
       - name: "avocado"
-        pct: 23
+        pct: 25
       - name: "walnut milk"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -128,12 +128,12 @@ nutrition:
     riboflavin: 25
     folate: 24
     vitA: 23
-    potassium: 19
+    potassium: 20
     pantothenicAcid: 17
     calcium: 10
   processing:
-    minimallyProcessedPct: 84.1
-    ultraProcessedPct: 15.9
+    minimallyProcessedPct: 84.5
+    ultraProcessedPct: 15.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -162,9 +162,9 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

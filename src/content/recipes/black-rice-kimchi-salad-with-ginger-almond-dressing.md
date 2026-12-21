@@ -173,16 +173,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 606
-    energyKj: 2534
+    energyKcal: 611
+    energyKj: 2558
     protein_g: 25.9
-    fat_g: 20.5
+    fat_g: 21.3
     satFat_g: 3.1
-    carbs_g: 88.5
-    fiber_g: 15
-    sugar_g: 10.9
+    carbs_g: 88.3
+    fiber_g: 14.9
+    sugar_g: 11
     sodium_mg: 269
-    availableCarb_g: 73.5
+    availableCarb_g: 73.3
   glycemic:
     gi: 49
     gl: 36
@@ -205,8 +205,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52
-    nr: 57.2
+    nrf: 51.5
+    nr: 56.7
     lim: 5.2
     penalties:
       satFat: 2.5
@@ -215,11 +215,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "black rice"
-        pct: 48
+        pct: 47
       - name: "frozen shelled edamame"
-        pct: 24
+        pct: 23
       - name: "avocado, diced"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -250,14 +250,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.196
+    load: 6.209
     ratios:
-      oligos: 4.378
+      oligos: 4.392
       fructose: 3.315
       polyols: 0.32
       lactose: 0
     perServing:
-      fructan_g: 0.495
+      fructan_g: 0.497
       gos_g: 0.627
       excessFructose_g: 0.497
       lactose_g: 0
@@ -273,6 +273,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

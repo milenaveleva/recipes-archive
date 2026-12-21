@@ -154,10 +154,10 @@ nutrition:
     thiamin: 23
     vitK: 21
     phosphorus: 17
+    potassium: 16
     vitE: 15
     pantothenicAcid: 15
     iron: 15
-    potassium: 15
     vitB6: 14
     folate: 14
     zinc: 13

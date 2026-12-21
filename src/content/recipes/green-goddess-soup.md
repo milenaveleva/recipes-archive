@@ -133,7 +133,7 @@ nutrition:
     fiber_g: 4.4
     sugar_g: 5.3
     sodium_mg: 591
-    availableCarb_g: 9
+    availableCarb_g: 8.9
   glycemic:
     gi: 21
     gl: 2
@@ -156,8 +156,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.9
-    nr: 109.8
+    nrf: 80.5
+    nr: 109.4
     lim: 28.8
     penalties:
       satFat: 12.5
@@ -175,7 +175,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 151
-    vitC: 75
+    vitC: 74
     thiamin: 48
     manganese: 29
     folate: 24
@@ -200,16 +200,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.947
+    load: 7.925
     ratios:
-      oligos: 5.9
-      fructose: 2.417
+      oligos: 5.881
+      fructose: 2.413
       polyols: 1.534
       lactose: 0.142
     perServing:
-      fructan_g: 1.034
+      fructan_g: 1.03
       gos_g: 0.156
-      excessFructose_g: 0.363
+      excessFructose_g: 0.362
       lactose_g: 0.142
       sorbitol_g: 0.307
       mannitol_g: 0
@@ -223,6 +223,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

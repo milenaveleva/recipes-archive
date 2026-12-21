@@ -82,27 +82,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2330
-    protein_g: 16.8
-    fat_g: 24.5
-    satFat_g: 10.6
-    carbs_g: 70.8
-    fiber_g: 6.5
-    sugar_g: 15
-    sodium_mg: 738
-    availableCarb_g: 64.3
+    energyKcal: 508
+    energyKj: 2125
+    protein_g: 17.2
+    fat_g: 24.3
+    satFat_g: 10.4
+    carbs_g: 58.1
+    fiber_g: 5.4
+    sugar_g: 13.6
+    sodium_mg: 709
+    availableCarb_g: 52.6
   glycemic:
-    gi: 44
-    gl: 28
+    gi: 43
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -112,60 +112,60 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.2
-    nr: 52.5
-    lim: 15.2
+    nrf: 43.6
+    nr: 59.8
+    lim: 16.3
     penalties:
-      satFat: 9.5
+      satFat: 10.2
       freeSugar: 0
-      sodium: 5.8
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 47
+        pct: 42
       - name: "aged cheese"
-        pct: 36
+        pct: 40
       - name: "plant-based cooking cream"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 88
+    vitA: 110
     copper: 50
-    vitC: 44
+    vitC: 42
     vitB6: 36
     pantothenicAcid: 34
-    calcium: 34
+    calcium: 33
     manganese: 33
     phosphorus: 30
     selenium: 29
     riboflavin: 28
-    vitE: 26
     zinc: 25
+    vitE: 24
     vitB12: 23
-    magnesium: 18
     potassium: 18
     thiamin: 17
+    magnesium: 15
     folate: 12
   processing:
-    minimallyProcessedPct: 50.2
-    ultraProcessedPct: 13.6
+    minimallyProcessedPct: 45.4
+    ultraProcessedPct: 15
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.769
+    load: 9.385
     ratios:
-      oligos: 9.716
+      oligos: 9.332
       fructose: 0.046
       polyols: 0
       lactose: 0.06
     perServing:
-      fructan_g: 1.712
+      fructan_g: 1.635
       gos_g: 0.231
       excessFructose_g: 0.007
       lactose_g: 0.06
@@ -179,10 +179,10 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

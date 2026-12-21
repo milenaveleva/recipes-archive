@@ -215,16 +215,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1075
-    energyKj: 4497
+    energyKcal: 1083
+    energyKj: 4529
     protein_g: 35.9
-    fat_g: 55.9
-    satFat_g: 8.1
-    carbs_g: 121.7
-    fiber_g: 23.9
-    sugar_g: 19.2
+    fat_g: 56.8
+    satFat_g: 8.2
+    carbs_g: 121.4
+    fiber_g: 23.8
+    sugar_g: 19.3
     sodium_mg: 769
-    availableCarb_g: 97
+    availableCarb_g: 96.8
   glycemic:
     gi: 44
     gl: 42
@@ -247,8 +247,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47
-    nr: 55.1
+    nrf: 46.7
+    nr: 54.8
     lim: 8.1
     penalties:
       satFat: 3.8
@@ -257,11 +257,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 27
+        pct: 26
       - name: "tahini"
         pct: 21
       - name: "chickpeas"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -294,19 +294,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.246
+    load: 14.198
     ratios:
-      oligos: 10.199
+      oligos: 10.186
       fructose: 5.326
-      polyols: 2.347
+      polyols: 2.278
       lactose: 0.42
     perServing:
-      fructan_g: 1.294
+      fructan_g: 1.292
       gos_g: 1.513
       excessFructose_g: 0.799
       lactose_g: 0.42
       sorbitol_g: 0.836
-      mannitol_g: 0.102
+      mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

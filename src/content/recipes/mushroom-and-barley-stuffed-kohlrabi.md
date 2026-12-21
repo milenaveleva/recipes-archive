@@ -128,7 +128,7 @@ nutrition:
     protein_g: 15.6
     fat_g: 9.5
     satFat_g: 1.1
-    carbs_g: 81.9
+    carbs_g: 81.8
     fiber_g: 16.2
     sugar_g: 10.3
     sodium_mg: 920
@@ -155,8 +155,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.7
-    nr: 69.1
+    nrf: 58.8
+    nr: 69.2
     lim: 10.4
     penalties:
       satFat: 1.2
@@ -200,19 +200,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.091
+    load: 13.984
     ratios:
-      oligos: 11.963
-      fructose: 0.517
-      polyols: 3.671
+      oligos: 11.933
+      fructose: 0.516
+      polyols: 3.518
       lactose: 0.068
     perServing:
-      fructan_g: 2.566
-      gos_g: 0.344
-      excessFructose_g: 0.078
+      fructan_g: 2.561
+      gos_g: 0.343
+      excessFructose_g: 0.077
       lactose_g: 0.068
       sorbitol_g: 0.358
-      mannitol_g: 1.111
+      mannitol_g: 1.05
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

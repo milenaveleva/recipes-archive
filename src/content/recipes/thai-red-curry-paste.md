@@ -90,8 +90,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 442
+    energyKcal: 105
+    energyKj: 441
     protein_g: 3.7
     fat_g: 1.1
     satFat_g: 0.2
@@ -99,7 +99,7 @@ nutrition:
     fiber_g: 6.3
     sugar_g: 9.1
     sodium_mg: 463
-    availableCarb_g: 17.2
+    availableCarb_g: 17.1
   glycemic:
     gi: 68
     gl: 12
@@ -122,8 +122,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.8
-    nr: 104.1
+    nrf: 84
+    nr: 104.3
     lim: 20.3
     penalties:
       satFat: 0.8
@@ -152,7 +152,7 @@ nutrition:
     vitC: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 96.2
+    minimallyProcessedPct: 96.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -160,14 +160,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.208
+    load: 18.089
     ratios:
-      oligos: 17.705
-      fructose: 0.7
+      oligos: 17.586
+      fructose: 0.698
       polyols: 0.307
       lactose: 0
     perServing:
-      fructan_g: 3.465
+      fructan_g: 3.441
       gos_g: 0.076
       excessFructose_g: 0.105
       lactose_g: 0

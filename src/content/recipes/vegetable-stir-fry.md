@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1932
-    protein_g: 24.2
-    fat_g: 14
+    energyKcal: 466
+    energyKj: 1952
+    protein_g: 24.3
+    fat_g: 14.1
     satFat_g: 2.2
-    carbs_g: 76.6
+    carbs_g: 77.5
     fiber_g: 23.7
-    sugar_g: 42.8
-    sodium_mg: 619
-    availableCarb_g: 48.5
+    sugar_g: 42.1
+    sodium_mg: 600
+    availableCarb_g: 49.1
   glycemic:
     gi: 35
     gl: 17
@@ -191,17 +191,17 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 139.3
-    nr: 149.9
-    lim: 10.6
+    nrf: 140.9
+    nr: 151.3
+    lim: 10.3
     penalties:
       satFat: 2.4
       freeSugar: 2.4
-      sodium: 5.8
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "cauliflower rice"
-        pct: 14
+        pct: 15
       - name: "pineapple chunks in juice"
         pct: 14
       - name: "extra virgin olive oil"
@@ -209,7 +209,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 357
+    vitC: 369
     vitK: 348
     manganese: 185
     copper: 108
@@ -219,7 +219,7 @@ nutrition:
     thiamin: 71
     riboflavin: 66
     niacin: 55
-    potassium: 53
+    potassium: 54
     magnesium: 52
     phosphorus: 49
     iron: 43
@@ -227,10 +227,10 @@ nutrition:
     choline: 34
     selenium: 32
     calcium: 21
-    vitE: 18
+    vitE: 19
     vitA: 14
   processing:
-    minimallyProcessedPct: 83.5
+    minimallyProcessedPct: 83.7
     ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,19 +238,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.939
+    load: 37.08
     ratios:
-      oligos: 17.783
-      fructose: 3.351
-      polyols: 21.591
+      oligos: 17.834
+      fructose: 5.131
+      polyols: 22.926
       lactose: 0.212
     perServing:
-      fructan_g: 3.082
-      gos_g: 0.605
-      excessFructose_g: 0.503
+      fructan_g: 3.089
+      gos_g: 0.608
+      excessFructose_g: 0.77
       lactose_g: 0.212
       sorbitol_g: 0.539
-      mannitol_g: 8.098
+      mannitol_g: 8.632
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -261,10 +261,11 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

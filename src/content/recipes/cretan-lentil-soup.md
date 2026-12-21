@@ -95,7 +95,7 @@ ingredients:
     item: oranges
     note: juiced
     grams: 170
-    fdcId: 84004739
+    fdcId: 169098
     matchConfidence: medium
     cooking: raw
     prep: juiced
@@ -109,16 +109,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 633
-    energyKj: 2650
+    energyKcal: 635
+    energyKj: 2657
     protein_g: 26.6
     fat_g: 28.6
     satFat_g: 3.9
-    carbs_g: 71.8
+    carbs_g: 72.4
     fiber_g: 13.3
-    sugar_g: 6.6
+    sugar_g: 6.8
     sodium_mg: 304
-    availableCarb_g: 58.5
+    availableCarb_g: 59.1
   glycemic:
     gi: 33
     gl: 19
@@ -134,16 +134,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 38.2
-    lim: 5.5
+    nrf: 32.4
+    nr: 38
+    lim: 5.6
     penalties:
       satFat: 3.1
       freeSugar: 0.4
@@ -151,7 +151,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 56
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 32
       - name: "black olives"
@@ -165,9 +165,9 @@ nutrition:
     thiamin: 49
     vitE: 39
     iron: 36
-    vitC: 28
     vitB6: 28
     zinc: 28
+    vitC: 27
     pantothenicAcid: 26
     vitK: 24
     phosphorus: 22
@@ -177,7 +177,7 @@ nutrition:
     riboflavin: 13
     magnesium: 13
   processing:
-    minimallyProcessedPct: 93.3
+    minimallyProcessedPct: 93.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,16 +185,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.872
+    load: 14.892
     ratios:
-      oligos: 13.433
-      fructose: 2.877
+      oligos: 13.397
+      fructose: 2.99
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.19
+      fructan_g: 2.183
       gos_g: 0.951
-      excessFructose_g: 0.432
+      excessFructose_g: 0.448
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -202,6 +202,7 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

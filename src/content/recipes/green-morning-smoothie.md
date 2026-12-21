@@ -107,16 +107,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1225
+    energyKcal: 304
+    energyKj: 1274
     protein_g: 6.4
-    fat_g: 12.5
-    satFat_g: 2.4
-    carbs_g: 46.8
-    fiber_g: 12.3
-    sugar_g: 24.6
+    fat_g: 13.9
+    satFat_g: 2.5
+    carbs_g: 46.4
+    fiber_g: 12.2
+    sugar_g: 24.7
     sodium_mg: 89
-    availableCarb_g: 33.4
+    availableCarb_g: 33.1
   glycemic:
     gi: 47
     gl: 16
@@ -136,37 +136,37 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 87.2
-    nr: 97
-    lim: 9.8
+    score: 8
+    band: high
+    nrf: 83.9
+    nr: 93.4
+    lim: 9.5
     penalties:
-      satFat: 4.2
-      freeSugar: 4.3
+      satFat: 4.1
+      freeSugar: 4.2
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 37
+        pct: 39
       - name: "banana"
-        pct: 18
+        pct: 17
       - name: "kiwis"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 171
-    vitC: 109
+    vitC: 110
     copper: 66
     folate: 43
     manganese: 39
     vitB6: 35
     pantothenicAcid: 33
     riboflavin: 28
-    potassium: 26
-    magnesium: 25
+    potassium: 27
     vitE: 24
+    magnesium: 24
     niacin: 19
     vitA: 18
     thiamin: 17
@@ -208,6 +208,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables

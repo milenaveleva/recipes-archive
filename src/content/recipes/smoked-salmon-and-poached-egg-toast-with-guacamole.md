@@ -84,16 +84,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1287
+    energyKcal: 315
+    energyKj: 1319
     protein_g: 19.9
-    fat_g: 14.4
-    satFat_g: 3.6
-    carbs_g: 25.9
+    fat_g: 15.4
+    satFat_g: 3.7
+    carbs_g: 25.6
     fiber_g: 4.5
     sugar_g: 2.2
     sodium_mg: 814
-    availableCarb_g: 21.3
+    availableCarb_g: 21.2
   glycemic:
     gi: 46
     gl: 10
@@ -101,7 +101,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 3
@@ -116,19 +116,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 45.8
-    lim: 18.4
+    nrf: 26.8
+    nr: 44.8
+    lim: 18
     penalties:
-      satFat: 5.9
-      freeSugar: 1
-      sodium: 11.5
+      satFat: 5.8
+      freeSugar: 0.9
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "slices rye bread"
-        pct: 32
+        pct: 31
       - name: "guacamole"
-        pct: 24
+        pct: 25
       - name: "eggs"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,7 +156,7 @@ nutrition:
     magnesium: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 49.4
+    minimallyProcessedPct: 50.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -164,11 +164,11 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.47
+    load: 2.439
     ratios:
       oligos: 2.225
       fructose: 0.343
-      polyols: 0.061
+      polyols: 0
       lactose: 0.086
     perServing:
       fructan_g: 0.545
@@ -176,7 +176,7 @@ nutrition:
       excessFructose_g: 0.051
       lactose_g: 0.086
       sorbitol_g: 0
-      mannitol_g: 0.012
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -187,10 +187,10 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

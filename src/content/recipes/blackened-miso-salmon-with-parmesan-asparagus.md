@@ -187,41 +187,41 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1485
-    energyKj: 6215
+    energyKcal: 1509
+    energyKj: 6312
     protein_g: 72
-    fat_g: 89.6
-    satFat_g: 18.8
-    carbs_g: 107.8
-    fiber_g: 17
-    sugar_g: 24.3
-    sodium_mg: 1554
-    availableCarb_g: 90.6
+    fat_g: 92.4
+    satFat_g: 18.9
+    carbs_g: 107
+    fiber_g: 16.8
+    sugar_g: 24.5
+    sodium_mg: 1555
+    availableCarb_g: 90
   glycemic:
     gi: 45
-    gl: 41
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 4
     band: low
-    nrf: 27.5
-    nr: 40.8
-    lim: 13.3
+    nrf: 27.1
+    nr: 40.2
+    lim: 13.1
     penalties:
       satFat: 6.3
       freeSugar: 2.4
@@ -229,7 +229,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 32
+        pct: 31
       - name: "black rice"
         pct: 19
       - name: "extra virgin olive oil"
@@ -245,7 +245,7 @@ nutrition:
     vitB6: 128
     selenium: 121
     pantothenicAcid: 114
-    vitE: 112
+    vitE: 113
     vitD: 99
     phosphorus: 99
     thiamin: 94
@@ -254,13 +254,13 @@ nutrition:
     magnesium: 73
     potassium: 54
     zinc: 54
-    iron: 51
+    iron: 52
     vitC: 50
     choline: 46
     vitA: 34
     calcium: 27
   processing:
-    minimallyProcessedPct: 93.1
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -268,14 +268,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.386
+    load: 30.367
     ratios:
-      oligos: 23.533
+      oligos: 23.513
       fructose: 12.675
       polyols: 1.013
       lactose: 0.019
     perServing:
-      fructan_g: 4.642
+      fructan_g: 4.639
       gos_g: 0.165
       excessFructose_g: 1.901
       lactose_g: 0.019
@@ -292,6 +292,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -142,7 +142,7 @@ nutrition:
     fiber_g: 14.9
     sugar_g: 4.8
     sodium_mg: 1601
-    availableCarb_g: 70.7
+    availableCarb_g: 70.6
   glycemic:
     gi: 46
     gl: 32
@@ -206,7 +206,7 @@ nutrition:
     vitB12: 16
     vitC: 11
   processing:
-    minimallyProcessedPct: 74.3
+    minimallyProcessedPct: 74.2
     ultraProcessedPct: 12.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,19 +214,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.339
+    load: 12.208
     ratios:
-      oligos: 11.572
-      fructose: 0.098
-      polyols: 1.007
+      oligos: 11.493
+      fructose: 0.097
+      polyols: 0.905
       lactose: 0.429
     perServing:
-      fructan_g: 2.193
+      fructan_g: 2.177
       gos_g: 0.595
       excessFructose_g: 0.015
       lactose_g: 0.429
       sorbitol_g: 0.048
-      mannitol_g: 0.355
+      mannitol_g: 0.314
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

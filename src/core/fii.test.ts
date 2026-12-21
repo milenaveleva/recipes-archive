@@ -95,7 +95,7 @@ describe('free sugar by food class (WHO definition, Louie/Wanselius tree)', () =
   it('counts honey, syrups and juice as wholly free sugar', () => {
     expect(freeSugarFraction(byDesc('Honey').fdcId)).toBe(1);
     expect(freeSugarFraction(byDesc('Sugars, granulated').fdcId)).toBe(1);
-    expect(freeSugarFraction(byDesc('Juice, orange, commercial').fdcId)).toBe(1);
+    expect(freeSugarFraction(byDesc('Orange juice, raw').fdcId)).toBe(1);
   });
 
   it('re-classifies blended and juiced fruit by the ingredient’s prep', () => {
@@ -156,7 +156,7 @@ describe('evidence-based orderings (face validity, the report’s golden pairs)'
     ['Blueberries, raw', 'Bananas, raw', 'berries < banana (anthocyanins)'],
     ['Bananas, raw', 'Honey', 'whole fruit < honey (free sugar)'],
     ['Dates, medjool', 'Sugars, granulated', 'dates (intact sugar) < table sugar'],
-    ['Juice, orange, commercial', 'Sugars, granulated', '100 % juice < sugar'],
+    ['Orange juice, raw', 'Sugars, granulated', '100 % juice < sugar'],
     ['Yogurt, whole milk, plain', 'Butter, plain, no added salt', 'yogurt < butter (fermented-dairy matrix)'],
     ['Spinach, raw', 'Bread, white, commercial', 'leafy greens < white bread'],
     ['Nuts, almonds', 'Sugars, granulated', 'almonds < sugar'],

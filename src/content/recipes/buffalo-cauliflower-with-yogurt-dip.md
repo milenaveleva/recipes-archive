@@ -138,24 +138,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1890
-    protein_g: 14.5
-    fat_g: 19.5
+    energyKcal: 454
+    energyKj: 1901
+    protein_g: 14.6
+    fat_g: 19.6
     satFat_g: 3.8
-    carbs_g: 59
+    carbs_g: 59.6
     fiber_g: 10.6
-    sugar_g: 14.1
-    sodium_mg: 864
-    availableCarb_g: 46.4
+    sugar_g: 13.7
+    sodium_mg: 855
+    availableCarb_g: 46.8
   glycemic:
-    gi: 63
+    gi: 62
     gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 3
@@ -163,20 +163,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 59.8
-    lim: 15.5
+    nrf: 45.6
+    nr: 61
+    lim: 15.4
     penalties:
       satFat: 4.2
       freeSugar: 3
-      sodium: 8.3
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -190,7 +190,7 @@ nutrition:
   micronutrients:
     vitK: 101
     manganese: 101
-    vitC: 79
+    vitC: 85
     copper: 41
     vitB6: 37
     pantothenicAcid: 32
@@ -217,19 +217,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.634
+    load: 33.643
     ratios:
-      oligos: 12.203
-      fructose: 4.6
-      polyols: 20.046
+      oligos: 12.183
+      fructose: 5.489
+      polyols: 21.176
       lactose: 1.773
     perServing:
-      fructan_g: 2.443
-      gos_g: 0.234
-      excessFructose_g: 0.69
+      fructan_g: 2.438
+      gos_g: 0.235
+      excessFructose_g: 0.823
       lactose_g: 1.773
       sorbitol_g: 0.01
-      mannitol_g: 4
+      mannitol_g: 4.226
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -239,9 +239,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

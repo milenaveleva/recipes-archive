@@ -121,16 +121,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 602
-    energyKj: 2518
-    protein_g: 27.7
-    fat_g: 22.1
+    energyKcal: 607
+    energyKj: 2538
+    protein_g: 27.9
+    fat_g: 22.2
     satFat_g: 3
-    carbs_g: 83.6
+    carbs_g: 84.5
     fiber_g: 21.1
-    sugar_g: 21.5
-    sodium_mg: 136
-    availableCarb_g: 58
+    sugar_g: 20.8
+    sodium_mg: 116
+    availableCarb_g: 58.5
   glycemic:
     gi: 38
     gl: 22
@@ -138,7 +138,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -6
@@ -146,20 +146,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 9
     band: excellent
-    nrf: 86.9
-    nr: 90.5
-    lim: 3.6
+    nrf: 88.7
+    nr: 92.1
+    lim: 3.4
     penalties:
       satFat: 2.5
       freeSugar: 0.2
-      sodium: 1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -167,22 +167,22 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 20
       - name: "cauliflower rice"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 216
+    vitC: 228
     manganese: 201
     folate: 93
     copper: 74
     vitB6: 71
     vitK: 59
     pantothenicAcid: 58
-    iron: 49
+    iron: 50
     vitE: 41
     choline: 41
     thiamin: 40
-    potassium: 38
+    potassium: 39
     riboflavin: 37
     magnesium: 32
     zinc: 32
@@ -199,19 +199,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.846
+    load: 31.936
     ratios:
-      oligos: 15.511
-      fructose: 1.202
-      polyols: 19.889
+      oligos: 15.464
+      fructose: 2.98
+      polyols: 21.224
       lactose: 0
     perServing:
-      fructan_g: 2.735
-      gos_g: 1.09
-      excessFructose_g: 0.18
+      fructan_g: 2.724
+      gos_g: 1.092
+      excessFructose_g: 0.447
       lactose_g: 0
       sorbitol_g: 0.039
-      mannitol_g: 7.917
+      mannitol_g: 8.451
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -222,7 +222,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

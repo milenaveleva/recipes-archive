@@ -85,7 +85,7 @@ ingredients:
     item: white wine vinegar
     grams: 14.9
     milliliters: 14.7868
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: raw
   - raw: salt, to taste
@@ -104,8 +104,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1114
+    energyKcal: 267
+    energyKj: 1117
     protein_g: 3.9
     fat_g: 23.4
     satFat_g: 3.2
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.5
-    nr: 71.2
+    nrf: 60.4
+    nr: 71
     lim: 10.7
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -176,14 +176,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.492
+    load: 4.505
     ratios:
-      oligos: 3.468
+      oligos: 3.482
       fructose: 1.747
       polyols: 0.3
       lactose: 0
     perServing:
-      fructan_g: 0.613
+      fructan_g: 0.616
       gos_g: 0.081
       excessFructose_g: 0.262
       lactose_g: 0
@@ -198,7 +198,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

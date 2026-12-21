@@ -156,16 +156,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 930
-    energyKj: 3890
+    energyKcal: 937
+    energyKj: 3919
     protein_g: 35.6
-    fat_g: 38.2
-    satFat_g: 5.3
-    carbs_g: 121.4
-    fiber_g: 22.5
+    fat_g: 39.1
+    satFat_g: 5.4
+    carbs_g: 120.8
+    fiber_g: 22.4
     sugar_g: 17.6
     sodium_mg: 616
-    availableCarb_g: 98.9
+    availableCarb_g: 98.4
   glycemic:
     gi: 43
     gl: 43
@@ -173,7 +173,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
@@ -188,9 +188,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.7
-    nr: 44.6
-    lim: 5.9
+    nrf: 38.4
+    nr: 44.3
+    lim: 5.8
     penalties:
       satFat: 2.9
       freeSugar: 0.1
@@ -200,9 +200,9 @@ nutrition:
       - name: "chickpeas"
         pct: 31
       - name: "quinoa"
-        pct: 31
-      - name: "roasted pistachios"
-        pct: 10
+        pct: 30
+      - name: "avocado"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -215,7 +215,7 @@ nutrition:
     magnesium: 65
     phosphorus: 63
     zinc: 56
-    vitC: 50
+    vitC: 51
     pantothenicAcid: 48
     iron: 47
     riboflavin: 43
@@ -235,11 +235,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.708
+    load: 19.605
     ratios:
       oligos: 18.662
       fructose: 1.457
-      polyols: 0.636
+      polyols: 0.43
       lactose: 0
     perServing:
       fructan_g: 2.816
@@ -247,7 +247,7 @@ nutrition:
       excessFructose_g: 0.218
       lactose_g: 0
       sorbitol_g: 0.032
-      mannitol_g: 0.222
+      mannitol_g: 0.14
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

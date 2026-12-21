@@ -70,7 +70,7 @@ ingredients:
     item: adzuki beans
     note: dry
     grams: 40
-    fdcId: 81004001
+    fdcId: 88969732
     matchConfidence: high
     cooking: boiled
   - raw: 2 garlic cloves
@@ -182,27 +182,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1643
-    protein_g: 6.9
-    fat_g: 26.6
-    satFat_g: 3.8
-    carbs_g: 36.8
-    fiber_g: 7.8
-    sugar_g: 5.4
-    sodium_mg: 1558
-    availableCarb_g: 29
+    energyKcal: 374
+    energyKj: 1563
+    protein_g: 7.1
+    fat_g: 26.4
+    satFat_g: 3.7
+    carbs_g: 32.4
+    fiber_g: 6.8
+    sugar_g: 4.9
+    sodium_mg: 1547
+    availableCarb_g: 25.6
   glycemic:
-    gi: 43
-    gl: 12
+    gi: 42
+    gl: 11
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 67
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -212,31 +212,31 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.1
-    nr: 46.2
-    lim: 22.2
+    nrf: 26.2
+    nr: 49.3
+    lim: 23.1
     penalties:
-      satFat: 4.8
+      satFat: 4.9
       freeSugar: 0.1
-      sodium: 17.3
+      sodium: 18
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
-      - name: "sweet potatoes"
-        pct: 24
+        pct: 44
       - name: "tahini"
-        pct: 22
+        pct: 23
+      - name: "sweet potatoes"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 54
+    vitA: 46
     vitK: 46
-    vitA: 37
     manganese: 36
-    vitC: 28
+    vitC: 27
     vitE: 27
     thiamin: 26
     pantothenicAcid: 20
@@ -249,7 +249,6 @@ nutrition:
     iron: 13
     magnesium: 12
     potassium: 12
-    calcium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -259,16 +258,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.887
+    load: 4.73
     ratios:
-      oligos: 4.317
-      fructose: 1.032
+      oligos: 4.162
+      fructose: 1.028
       polyols: 0.108
       lactose: 0
     perServing:
-      fructan_g: 0.656
-      gos_g: 0.368
-      excessFructose_g: 0.155
+      fructan_g: 0.625
+      gos_g: 0.369
+      excessFructose_g: 0.154
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0
@@ -276,6 +275,7 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -285,7 +285,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -107,16 +107,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2015
+    energyKcal: 481
+    energyKj: 2014
     protein_g: 17.2
-    fat_g: 15.5
-    satFat_g: 1.9
-    carbs_g: 74.7
+    fat_g: 15.6
+    satFat_g: 2
+    carbs_g: 74.5
     fiber_g: 10.6
-    sugar_g: 7
-    sodium_mg: 80
-    availableCarb_g: 64.1
+    sugar_g: 7.2
+    sodium_mg: 79
+    availableCarb_g: 63.9
   glycemic:
     gi: 50
     gl: 32
@@ -141,7 +141,7 @@ nutrition:
     band: moderate
     nrf: 34.4
     nr: 37.2
-    lim: 2.7
+    lim: 2.8
     penalties:
       satFat: 2
       freeSugar: 0
@@ -149,7 +149,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 58
+        pct: 59
       - name: "cashews"
         pct: 14
       - name: "rapeseed oil"
@@ -182,15 +182,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.714
+    load: 6.67
     ratios:
-      oligos: 6.153
+      oligos: 6.109
       fructose: 1.122
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.013
-      gos_g: 0.431
+      fructan_g: 1.004
+      gos_g: 0.43
       excessFructose_g: 0.168
       lactose_g: 0
       sorbitol_g: 0

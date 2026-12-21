@@ -77,7 +77,7 @@ ingredients:
     item: white wine vinegar
     grams: 29.8
     milliliters: 29.5736
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp smoked paprika
@@ -140,12 +140,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 658
-    energyKj: 2751
-    protein_g: 44
+    energyKcal: 661
+    energyKj: 2764
+    protein_g: 44.1
     fat_g: 29.1
     satFat_g: 4.3
-    carbs_g: 57.4
+    carbs_g: 57.3
     fiber_g: 8.1
     sugar_g: 8.2
     sodium_mg: 2420
@@ -157,7 +157,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 3
@@ -170,15 +170,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 67.3
-    nr: 86.8
-    lim: 19.4
+    nrf: 67.1
+    nr: 86.4
+    lim: 19.3
     penalties:
       satFat: 3.2
       freeSugar: 0.2
-      sodium: 16
+      sodium: 15.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -220,19 +220,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.486
+    load: 4.386
     ratios:
-      oligos: 4.156
-      fructose: 0.33
-      polyols: 0.33
+      oligos: 4.097
+      fructose: 0.329
+      polyols: 0.25
       lactose: 0
     perServing:
-      fructan_g: 0.81
+      fructan_g: 0.799
       gos_g: 0.021
-      excessFructose_g: 0.05
+      excessFructose_g: 0.049
       lactose_g: 0
       sorbitol_g: 0.05
-      mannitol_g: 0.082
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -243,7 +243,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

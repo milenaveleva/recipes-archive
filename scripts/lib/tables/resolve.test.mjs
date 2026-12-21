@@ -75,6 +75,18 @@ describe('resolveFood', () => {
     expect(r.resolved.protein_g.n).toBe(2);
     expect(r.per100g.protein_g).toBe(2.5);
   });
+  it('gives a table with several records of the food one vote', () => {
+    const r = resolveFood([
+      rec('A', { water_g: 70, protein_g: 1 }),
+      rec('A', { water_g: 70, protein_g: 1 }),
+      rec('A', { water_g: 70, protein_g: 1 }),
+      rec('B', { water_g: 80, protein_g: 2 }),
+      rec('C', { water_g: 80, protein_g: 2 }),
+    ]);
+    // three A records against one B and one C: A weighs as one table, so B and C carry the median
+    expect(r.per100g.water_g).toBe(80);
+    expect(r.per100g.protein_g).toBe(2);
+  });
   it('clamps the fatty-acid classes to total fat', () => {
     const r = resolveFood([
       rec('A', { fat_g: 4, satFat_g: 3, monoFat_g: 2, polyFat_g: 1 }),

@@ -156,16 +156,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 856
-    energyKj: 3582
+    energyKcal: 857
+    energyKj: 3584
     protein_g: 55.2
     fat_g: 56.2
     satFat_g: 9.2
-    carbs_g: 42.6
+    carbs_g: 42.7
     fiber_g: 17.8
     sugar_g: 19.9
     sodium_mg: 420
-    availableCarb_g: 24.8
+    availableCarb_g: 24.9
   glycemic:
     gi: 33
     gl: 8
@@ -208,8 +208,8 @@ nutrition:
     manganese: 141
     copper: 102
     iron: 68
-    vitC: 62
-    magnesium: 47
+    vitC: 63
+    magnesium: 46
     phosphorus: 37
     calcium: 27
     selenium: 27
@@ -218,7 +218,7 @@ nutrition:
     thiamin: 18
     niacin: 18
     folate: 18
-    potassium: 17
+    potassium: 18
     vitK: 14
     pantothenicAcid: 13
     vitB6: 13

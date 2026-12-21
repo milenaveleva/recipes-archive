@@ -134,7 +134,7 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 519
+    energyKcal: 518
     energyKj: 2169
     protein_g: 32.6
     fat_g: 27.8
@@ -167,7 +167,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 37.9
-    nr: 49
+    nr: 49.1
     lim: 11.2
     penalties:
       satFat: 4.1
@@ -214,19 +214,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.538
+    load: 16.383
     ratios:
-      oligos: 15.825
-      fructose: 1.222
-      polyols: 0.205
+      oligos: 15.772
+      fructose: 1.221
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.062
-      gos_g: 0.103
+      fructan_g: 3.052
+      gos_g: 0.102
       excessFructose_g: 0.183
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.041
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

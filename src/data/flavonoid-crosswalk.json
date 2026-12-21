@@ -19,9 +19,9 @@
   "332791": { "ndb": "09195", "note": "green olives, stuffed → green olives, pickled" },
   "2685568": { "ndb": "11477", "note": "zucchini with skin, raw" },
   "2685578": { "ndb": "11531", "note": "whole canned tomatoes → canned tomatoes packed in tomato juice" },
+  "82011220": { "ndb": "99109", "note": "red wine vinegar" },
   "82020170": { "ndb": "11547", "note": "tomato purée, canned" },
   "84000155": { "ndb": "11011", "note": "green asparagus, raw → asparagus, raw" },
   "84008749": { "ndb": "11457", "note": "baby spinach → spinach, raw" },
-  "92012119": { "ndb": "99109", "note": "red wine vinegar" },
   "_doc": "Hand-reviewed join from a recipe-used USDA fdcId to a USDA Flavonoid Database R3.3 NDB number, for foods the automatic joins in scripts/build-polyphenols.mjs (own NDB number, a Foundation record's superseded SR number, identical description) miss. Each pair is the same food in the same state; a different cultivar of the same fruit or vegetable is accepted (grape vs cherry tomato, Medjool vs Deglet Noor dates), a different state is not (peeled vs with peel, paste vs fresh, cooked vs raw), and no value is scaled or estimated."
 }

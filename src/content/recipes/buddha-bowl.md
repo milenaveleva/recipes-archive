@@ -134,16 +134,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 779
-    energyKj: 3260
+    energyKcal: 781
+    energyKj: 3268
     protein_g: 24.3
     fat_g: 19.1
     satFat_g: 2.1
-    carbs_g: 147.9
-    fiber_g: 28.5
+    carbs_g: 148.4
+    fiber_g: 28.6
     sugar_g: 30.4
     sodium_mg: 196
-    availableCarb_g: 118
+    availableCarb_g: 118.5
   glycemic:
     gi: 45
     gl: 52
@@ -165,8 +165,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 119
-    nr: 121.8
+    nrf: 117.7
+    nr: 120.5
     lim: 2.7
     penalties:
       satFat: 1.3
@@ -184,7 +184,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 421
-    vitC: 342
+    vitC: 335
     manganese: 173
     vitA: 172
     copper: 165
@@ -196,7 +196,7 @@ nutrition:
     iron: 64
     vitE: 63
     pantothenicAcid: 58
-    magnesium: 56
+    magnesium: 55
     niacin: 46
     zinc: 42
     phosphorus: 41
@@ -212,16 +212,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.727
+    load: 36.764
     ratios:
-      oligos: 33.397
-      fructose: 5.338
+      oligos: 33.45
+      fructose: 5.306
       polyols: 1.322
       lactose: 0
     perServing:
-      fructan_g: 6.497
+      fructan_g: 6.507
       gos_g: 0.524
-      excessFructose_g: 0.801
+      excessFructose_g: 0.796
       lactose_g: 0
       sorbitol_g: 0.109
       mannitol_g: 0.42

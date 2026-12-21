@@ -114,16 +114,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2787
+    energyKcal: 667
+    energyKj: 2792
     protein_g: 21.4
     fat_g: 33.7
     satFat_g: 10
-    carbs_g: 76.4
+    carbs_g: 76.8
     fiber_g: 12.5
     sugar_g: 14.4
-    sodium_mg: 1029
-    availableCarb_g: 64
+    sodium_mg: 1028
+    availableCarb_g: 64.3
   glycemic:
     gi: 59
     gl: 38
@@ -147,8 +147,8 @@ nutrition:
     score: 3
     band: low
     nrf: 20.6
-    nr: 35.8
-    lim: 15.2
+    nr: 35.7
+    lim: 15.1
     penalties:
       satFat: 7.5
       freeSugar: 0.9
@@ -156,7 +156,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "buckwheat groats"
-        pct: 42
+        pct: 41
       - name: "gorgonzola cheese"
         pct: 19
       - name: "walnuts"
@@ -185,7 +185,7 @@ nutrition:
     vitA: 14
     choline: 12
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -204,7 +204,7 @@ nutrition:
       gos_g: 0.115
       excessFructose_g: 0.448
       lactose_g: 0
-      sorbitol_g: 0.031
+      sorbitol_g: 0.03
       mannitol_g: 0.079
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
@@ -219,7 +219,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

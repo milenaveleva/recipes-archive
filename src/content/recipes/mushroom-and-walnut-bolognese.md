@@ -141,16 +141,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 562
-    energyKj: 2353
+    energyKcal: 565
+    energyKj: 2364
     protein_g: 15.7
     fat_g: 30.8
     satFat_g: 3.5
-    carbs_g: 67
-    fiber_g: 15.5
+    carbs_g: 67.7
+    fiber_g: 15.6
     sugar_g: 29.1
     sodium_mg: 639
-    availableCarb_g: 51.2
+    availableCarb_g: 51.8
   glycemic:
     gi: 24
     gl: 12
@@ -173,8 +173,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.3
-    nr: 55.9
+    nrf: 47.1
+    nr: 55.8
     lim: 8.7
     penalties:
       satFat: 3.1
@@ -185,7 +185,7 @@ nutrition:
       - name: "walnuts"
         pct: 37
       - name: "spaghetti squash"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,11 +199,11 @@ nutrition:
     riboflavin: 66
     selenium: 65
     potassium: 44
-    magnesium: 41
+    magnesium: 40
     thiamin: 38
+    vitE: 36
     iron: 36
     zinc: 36
-    vitE: 35
     phosphorus: 34
     folate: 32
     vitC: 29
@@ -212,7 +212,7 @@ nutrition:
     choline: 20
     calcium: 19
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,14 +220,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.864
+    load: 29.824
     ratios:
-      oligos: 21.497
+      oligos: 21.457
       fructose: 1.204
       polyols: 15.53
       lactose: 0
     perServing:
-      fructan_g: 4.147
+      fructan_g: 4.139
       gos_g: 0.22
       excessFructose_g: 0.181
       lactose_g: 0
@@ -246,7 +246,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

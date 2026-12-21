@@ -86,7 +86,7 @@ ingredients:
   - raw: a little lemon juice or wine vinegar
     item: a little lemon juice or wine vinegar
     grams: 10
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: boiled
   - raw: fresh herbs
@@ -113,8 +113,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 476
-    energyKj: 1993
+    energyKcal: 477
+    energyKj: 1995
     protein_g: 18.5
     fat_g: 38.8
     satFat_g: 7.4
@@ -194,11 +194,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.841
+    load: 4.816
     ratios:
       oligos: 1.226
       fructose: 1.853
-      polyols: 2.323
+      polyols: 2.297
       lactose: 0.105
     perServing:
       fructan_g: 0.156
@@ -206,7 +206,7 @@ nutrition:
       excessFructose_g: 0.278
       lactose_g: 0.105
       sorbitol_g: 0.275
-      mannitol_g: 0.654
+      mannitol_g: 0.644
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -217,7 +217,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

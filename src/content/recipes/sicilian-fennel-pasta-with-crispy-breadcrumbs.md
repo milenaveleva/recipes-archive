@@ -140,9 +140,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 527
-    energyKj: 2203
-    protein_g: 16.5
+    energyKcal: 528
+    energyKj: 2208
+    protein_g: 16.7
     fat_g: 17.6
     satFat_g: 2.2
     carbs_g: 84.1
@@ -209,22 +209,22 @@ nutrition:
     potassium: 14
   processing:
     minimallyProcessedPct: 90.6
-    ultraProcessedPct: 9.2
+    ultraProcessedPct: 9.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.126
+    load: 10.085
     ratios:
-      oligos: 8.718
-      fructose: 2.56
+      oligos: 8.678
+      fructose: 2.559
       polyols: 0.255
       lactose: 0
     perServing:
-      fructan_g: 1.656
-      gos_g: 0.191
+      fructan_g: 1.648
+      gos_g: 0.19
       excessFructose_g: 0.384
       lactose_g: 0
       sorbitol_g: 0

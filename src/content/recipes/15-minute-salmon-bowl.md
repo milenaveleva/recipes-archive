@@ -175,18 +175,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2440
+    energyKcal: 589
+    energyKj: 2466
     protein_g: 25.6
-    fat_g: 20.3
+    fat_g: 21
     satFat_g: 4.1
-    carbs_g: 76.5
-    fiber_g: 8.2
-    sugar_g: 7.7
+    carbs_g: 76.3
+    fiber_g: 8.1
+    sugar_g: 7.8
     sodium_mg: 926
-    availableCarb_g: 68.3
+    availableCarb_g: 68.2
   glycemic:
-    gi: 65
+    gi: 64
     gl: 44
     giBand: medium
     glBand: high
@@ -207,13 +207,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.8
-    nr: 40.2
-    lim: 10.4
+    nrf: 29.5
+    nr: 39.8
+    lim: 10.3
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 6.9
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -221,7 +221,7 @@ nutrition:
       - name: "salmon"
         pct: 20
       - name: "avocado"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -240,9 +240,9 @@ nutrition:
     riboflavin: 30
     zinc: 28
     vitC: 26
+    vitE: 26
     vitD: 25
-    vitE: 25
-    potassium: 21
+    potassium: 22
     vitA: 20
     choline: 18
     iron: 16
@@ -255,14 +255,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.552
+    load: 9.556
     ratios:
-      oligos: 5.84
+      oligos: 5.848
       fructose: 6.275
       polyols: 0.275
       lactose: 0.163
     perServing:
-      fructan_g: 1.009
+      fructan_g: 1.011
       gos_g: 0.26
       excessFructose_g: 0.941
       lactose_g: 0.163
@@ -278,11 +278,10 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

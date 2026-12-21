@@ -91,16 +91,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1974
-    protein_g: 16
-    fat_g: 10.2
+    energyKcal: 478
+    energyKj: 2001
+    protein_g: 16.2
+    fat_g: 10.9
     satFat_g: 1.9
-    carbs_g: 83.2
-    fiber_g: 10.2
-    sugar_g: 9.8
+    carbs_g: 83
+    fiber_g: 10.1
+    sugar_g: 9.9
     sodium_mg: 1005
-    availableCarb_g: 73
+    availableCarb_g: 72.9
   glycemic:
     gi: 70
     gl: 51
@@ -108,7 +108,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 2
@@ -122,21 +122,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.5
-    nr: 37.7
-    lim: 11.2
+    nrf: 26.2
+    nr: 37.3
+    lim: 11.1
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 9.3
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 60
+        pct: 59
       - name: "chickpeas"
         pct: 17
       - name: "avocado"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -153,7 +153,7 @@ nutrition:
     vitB6: 23
     phosphorus: 23
     selenium: 21
-    iron: 19
+    iron: 20
     potassium: 17
     riboflavin: 11
   processing:
@@ -189,6 +189,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

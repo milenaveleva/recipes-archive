@@ -80,16 +80,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 519
+    energyKcal: 135
+    energyKj: 567
     protein_g: 2
-    fat_g: 10.1
-    satFat_g: 2.1
-    carbs_g: 8.7
-    fiber_g: 4.3
-    sugar_g: 2.1
+    fat_g: 11.5
+    satFat_g: 2.2
+    carbs_g: 8.3
+    fiber_g: 4.2
+    sugar_g: 2.2
     sodium_mg: 43
-    availableCarb_g: 4.4
+    availableCarb_g: 4.1
   glycemic:
     gi: 34
     gl: 1
@@ -110,21 +110,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 7
-    band: high
-    nrf: 46.7
-    nr: 56.9
-    lim: 10.2
+    score: 6
+    band: moderate
+    nrf: 42.9
+    nr: 52.4
+    lim: 9.5
     penalties:
-      satFat: 8.6
+      satFat: 8
       freeSugar: 0.1
-      sodium: 1.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 87
+        pct: 89
       - name: "shallot"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,8 +135,8 @@ nutrition:
     vitK: 16
     vitB6: 16
     vitE: 11
+    potassium: 11
     niacin: 10
-    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -146,16 +146,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.742
+    load: 5.732
     ratios:
-      oligos: 5.445
+      oligos: 5.436
       fructose: 0.59
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 1.066
+      fructan_g: 1.064
       gos_g: 0.023
-      excessFructose_g: 0.089
+      excessFructose_g: 0.088
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -168,6 +168,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

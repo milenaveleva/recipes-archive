@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2186
+    energyKcal: 533
+    energyKj: 2231
     protein_g: 13.4
-    fat_g: 25.7
+    fat_g: 27.1
     satFat_g: 4.3
-    carbs_g: 70
-    fiber_g: 20
-    sugar_g: 42.4
+    carbs_g: 69.6
+    fiber_g: 19.9
+    sugar_g: 42.5
     sodium_mg: 685
-    availableCarb_g: 49.9
+    availableCarb_g: 49.7
   glycemic:
     gi: 53
     gl: 26
@@ -147,27 +147,27 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.9
-    nr: 80.7
-    lim: 10.8
+    nrf: 68.5
+    nr: 79.1
+    lim: 10.6
     penalties:
-      satFat: 4.1
+      satFat: 4
       freeSugar: 1
-      sodium: 5.7
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "beets"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "avocado"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 178
     folate: 122
-    vitC: 97
+    vitC: 98
     manganese: 85
     copper: 83
     potassium: 51
@@ -192,14 +192,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.487
+    load: 28.54
     ratios:
-      oligos: 19.707
+      oligos: 19.761
       fructose: 17.153
       polyols: 0.406
       lactose: 0
     perServing:
-      fructan_g: 3.605
+      fructan_g: 3.615
       gos_g: 0.359
       excessFructose_g: 2.573
       lactose_g: 0
@@ -214,9 +214,9 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

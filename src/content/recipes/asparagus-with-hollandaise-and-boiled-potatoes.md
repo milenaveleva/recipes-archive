@@ -60,7 +60,7 @@ ingredients:
     item: white wine vinegar
     grams: 29.8
     milliliters: 29.5736
-    fdcId: 92012119
+    fdcId: 82011220
     matchConfidence: high
     cooking: boiled
   - raw: 4 tbsp vegetable broth (with a squeeze of lemon juice)
@@ -114,8 +114,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2402
+    energyKcal: 576
+    energyKj: 2409
     protein_g: 16.1
     fat_g: 41.9
     satFat_g: 6.6
@@ -145,8 +145,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.6
-    nr: 61.9
+    nrf: 55.5
+    nr: 61.7
     lim: 6.3
     penalties:
       satFat: 5.7
@@ -167,8 +167,8 @@ nutrition:
     copper: 100
     vitE: 73
     thiamin: 59
+    vitC: 58
     iron: 58
-    vitC: 57
     riboflavin: 57
     folate: 53
     vitB6: 48
@@ -213,7 +213,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

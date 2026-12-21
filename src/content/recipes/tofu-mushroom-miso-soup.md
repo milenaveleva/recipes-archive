@@ -131,17 +131,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.9
-    nr: 90
+    nrf: 65
+    nr: 90.1
     lim: 25.1
     penalties:
       satFat: 3
       freeSugar: 2.4
-      sodium: 19.6
+      sodium: 19.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 50
+        pct: 51
       - name: "shiitake mushrooms"
         pct: 12
       - name: "low-sodium vegetable broth"
@@ -175,15 +175,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.465
+    load: 13.393
     ratios:
-      oligos: 13.095
-      fructose: 0.167
+      oligos: 13.023
+      fructose: 0.165
       polyols: 0.574
       lactose: 0
     perServing:
-      fructan_g: 2.358
-      gos_g: 0.307
+      fructan_g: 2.344
+      gos_g: 0.306
       excessFructose_g: 0.025
       lactose_g: 0
       sorbitol_g: 0.049

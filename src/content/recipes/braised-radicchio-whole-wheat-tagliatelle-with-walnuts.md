@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2321
+    energyKcal: 556
+    energyKj: 2325
     protein_g: 17.8
     fat_g: 27.9
     satFat_g: 4.9
-    carbs_g: 64.1
-    fiber_g: 8.8
+    carbs_g: 64.4
+    fiber_g: 8.9
     sugar_g: 3.2
     sodium_mg: 872
-    availableCarb_g: 55.3
+    availableCarb_g: 55.5
   glycemic:
     gi: 48
     gl: 27
@@ -120,7 +120,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 4
@@ -160,7 +160,7 @@ nutrition:
     zinc: 32
     niacin: 31
     phosphorus: 30
-    magnesium: 29
+    magnesium: 28
     vitE: 27
     thiamin: 23
     folate: 20
@@ -178,15 +178,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.69
+    load: 3.663
     ratios:
-      oligos: 3.222
+      oligos: 3.196
       fructose: 0.919
       polyols: 0
       lactose: 0.015
     perServing:
-      fructan_g: 0.614
-      gos_g: 0.108
+      fructan_g: 0.608
+      gos_g: 0.107
       excessFructose_g: 0.138
       lactose_g: 0.015
       sorbitol_g: 0
@@ -204,7 +204,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

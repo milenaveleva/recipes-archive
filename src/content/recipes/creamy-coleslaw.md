@@ -94,14 +94,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 50
-    energyKj: 207
+    energyKcal: 51
+    energyKj: 212
     protein_g: 2.8
-    fat_g: 1
+    fat_g: 1.2
     satFat_g: 0.5
     carbs_g: 8.1
     fiber_g: 1.9
-    sugar_g: 5.4
+    sugar_g: 5.5
     sodium_mg: 95
     availableCarb_g: 6.2
   glycemic:
@@ -125,19 +125,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 127.3
-    nr: 148.6
-    lim: 21.3
+    nrf: 124.1
+    nr: 144.9
+    lim: 20.8
     penalties:
-      satFat: 5.1
-      freeSugar: 7.8
-      sodium: 8.3
+      satFat: 5
+      freeSugar: 7.6
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 37
+        pct: 38
       - name: "green cabbage"
-        pct: 24
+        pct: 23
       - name: "carrot"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,7 +177,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

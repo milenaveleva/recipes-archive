@@ -117,15 +117,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 979
-    energyKj: 4097
-    protein_g: 41.2
+    energyKj: 4096
+    protein_g: 41.3
     fat_g: 21.7
     satFat_g: 6.2
     carbs_g: 158.9
     fiber_g: 28.8
     sugar_g: 9.5
     sodium_mg: 883
-    availableCarb_g: 130.1
+    availableCarb_g: 130
   glycemic:
     gi: 64
     gl: 83
@@ -141,7 +141,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
@@ -196,15 +196,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.163
+    load: 24.057
     ratios:
-      oligos: 17.96
-      fructose: 0.136
+      oligos: 17.854
+      fructose: 0.134
       polyols: 12.244
       lactose: 0.028
     perServing:
-      fructan_g: 3.748
-      gos_g: 0.732
+      fructan_g: 3.728
+      gos_g: 0.731
       excessFructose_g: 0.02
       lactose_g: 0.028
       sorbitol_g: 0.003

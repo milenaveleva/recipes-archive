@@ -19,6 +19,7 @@
   "E1500301": "Bamboo shoots, salad-type, chunks",
   "E1700204": "Asparagus, green, short spears, raw",
   "E1700301": "Asparagus tips (lu sun hua), raw",
+  "E2100201": "Garlic, green (young leafy plant), raw",
   "E2100301": "Garlic, green shoots (suan miao), raw",
   "E2800101": "Wheatgrass, raw",
   "E3000301": "Cabbage sprouts, raw",
@@ -78,6 +79,13 @@
   "G9000101": "Mushroom, song rong bai gu, raw",
   "G9000301": "Mushroom, xi lai gu, raw",
   "G9000401": "Mushroom, fu zhen rong, raw",
+  "H0405101": "Adzuki beans, mature seeds, raw",
+  "H0605101": "Soybeans, black, mature seeds, raw",
+  "H0605201": "Soybeans, black, yellow-kernel, mature seeds, raw",
+  "H0705101": "Mung beans, mature seeds, raw",
+  "H0705102": "Mung beans, mature seeds, raw",
+  "H0710101": "Mung beans, dehulled, raw",
+  "H0720101": "Mung bean flour",
   "H1120102": "Soybean powder, organic",
   "H1150201": "Soy milk, unsweetened",
   "I01001": "Beef, short rib, raw (average)",
@@ -439,6 +447,5 @@
   "R8100801": "Almond tea (apricot kernel drink) mix, powder",
   "R8101001": "Mixed nut and grain drink mix",
   "R8200101": "Agar seaweed noodles, crunchy (han tian cui zao)",
-  "R9901101": "Chicken essence",
-  "E2100201": "Garlic, green (young leafy plant), raw"
+  "R9901101": "Chicken essence"
 }

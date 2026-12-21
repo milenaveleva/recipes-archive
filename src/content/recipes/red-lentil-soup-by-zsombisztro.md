@@ -213,19 +213,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.152
+    load: 11.1
     ratios:
-      oligos: 10.686
-      fructose: 0.439
-      polyols: 0.049
+      oligos: 10.657
+      fructose: 0.438
+      polyols: 0.005
       lactose: 0.443
     perServing:
-      fructan_g: 1.845
+      fructan_g: 1.839
       gos_g: 0.521
       excessFructose_g: 0.066
       lactose_g: 0.443
       sorbitol_g: 0.001
-      mannitol_g: 0.009
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -236,7 +236,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

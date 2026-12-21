@@ -125,18 +125,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1939
+    energyKcal: 474
+    energyKj: 1984
     protein_g: 10.8
-    fat_g: 26.8
-    satFat_g: 4.3
-    carbs_g: 54.3
-    fiber_g: 14.6
+    fat_g: 28.1
+    satFat_g: 4.4
+    carbs_g: 54
+    fiber_g: 14.5
     sugar_g: 18.8
-    sodium_mg: 331
-    availableCarb_g: 39.4
+    sodium_mg: 332
+    availableCarb_g: 39.2
   glycemic:
-    gi: 52
+    gi: 53
     gl: 20
     giBand: low
     glBand: medium
@@ -157,21 +157,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.7
-    nr: 72.4
-    lim: 8.7
+    nrf: 62.3
+    nr: 70.8
+    lim: 8.5
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 0.9
-      sodium: 3.1
+      sodium: 3
     coverage: 1
     energySources:
       - name: "orange sweet potato"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "avocado"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,7 +196,7 @@ nutrition:
     selenium: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 96.2
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -204,14 +204,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.637
+    load: 4.597
     ratios:
-      oligos: 4.242
-      fructose: 0.135
+      oligos: 4.202
+      fructose: 0.134
       polyols: 0.655
       lactose: 0
     perServing:
-      fructan_g: 0.788
+      fructan_g: 0.78
       gos_g: 0.09
       excessFructose_g: 0.02
       lactose_g: 0

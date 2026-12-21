@@ -110,14 +110,14 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1090
-    protein_g: 11.5
-    fat_g: 11
+    energyKcal: 262
+    energyKj: 1098
+    protein_g: 11.6
+    fat_g: 11.1
     satFat_g: 3.6
     carbs_g: 34.7
     fiber_g: 3.7
-    sugar_g: 10.8
+    sugar_g: 11
     sodium_mg: 165
     availableCarb_g: 31
   glycemic:
@@ -142,11 +142,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.5
-    nr: 41.3
+    nrf: 31.2
+    nr: 41
     lim: 9.8
     penalties:
-      satFat: 7
+      satFat: 6.9
       freeSugar: 0.1
       sodium: 2.7
     coverage: 1
@@ -156,7 +156,7 @@ nutrition:
       - name: "cheddar cheese"
         pct: 15
       - name: "Greek yogurt"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,25 +176,25 @@ nutrition:
     vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 70.8
-    ultraProcessedPct: 13.8
+    minimallyProcessedPct: 71
+    ultraProcessedPct: 13.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.094
+    load: 5.08
     ratios:
-      oligos: 2.33
+      oligos: 2.304
       fructose: 0.041
       polyols: 3.464
-      lactose: 0.849
+      lactose: 0.848
     perServing:
-      fructan_g: 0.364
+      fructan_g: 0.359
       gos_g: 0.13
       excessFructose_g: 0.006
-      lactose_g: 0.849
+      lactose_g: 0.848
       sorbitol_g: 0.693
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

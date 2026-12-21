@@ -163,16 +163,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1565
+    energyKcal: 380
+    energyKj: 1589
     protein_g: 9.4
-    fat_g: 13.4
+    fat_g: 14.1
     satFat_g: 2.2
-    carbs_g: 56.9
+    carbs_g: 56.7
     fiber_g: 12.2
     sugar_g: 9.6
     sodium_mg: 762
-    availableCarb_g: 44.6
+    availableCarb_g: 44.5
   glycemic:
     gi: 57
     gl: 25
@@ -193,21 +193,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 7
-    band: high
-    nrf: 46.7
-    nr: 60.6
-    lim: 13.9
+    score: 6
+    band: moderate
+    nrf: 46
+    nr: 59.7
+    lim: 13.7
     penalties:
       satFat: 2.9
-      freeSugar: 2.2
-      sodium: 8.9
+      freeSugar: 2.1
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "whole-wheat burger buns"
-        pct: 59
+        pct: 58
       - name: "avocado"
-        pct: 14
+        pct: 16
       - name: "canned young jackfruit"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -226,7 +226,7 @@ nutrition:
     manganese: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -234,19 +234,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.601
+    load: 8.63
     ratios:
-      oligos: 6.897
-      fructose: 3.287
-      polyols: 0.121
+      oligos: 6.899
+      fructose: 3.323
+      polyols: 0.139
       lactose: 0
     perServing:
       fructan_g: 1.282
       gos_g: 0.216
-      excessFructose_g: 0.493
+      excessFructose_g: 0.498
       lactose_g: 0
       sorbitol_g: 0.028
-      mannitol_g: 0.021
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -263,7 +263,6 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

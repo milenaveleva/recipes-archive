@@ -130,16 +130,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2596
+    energyKcal: 622
+    energyKj: 2601
     protein_g: 16.4
     fat_g: 30.6
     satFat_g: 5.4
-    carbs_g: 77
-    fiber_g: 13.1
+    carbs_g: 77.4
+    fiber_g: 13.2
     sugar_g: 6.7
     sodium_mg: 1163
-    availableCarb_g: 63.9
+    availableCarb_g: 64.2
   glycemic:
     gi: 36
     gl: 23
@@ -168,7 +168,7 @@ nutrition:
     penalties:
       satFat: 4.4
       freeSugar: 0.1
-      sodium: 8.2
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -208,16 +208,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.933
+    load: 27.913
     ratios:
-      oligos: 26.605
+      oligos: 26.585
       fructose: 2.637
       polyols: 0.001
       lactose: 0.019
     perServing:
-      fructan_g: 5.497
+      fructan_g: 5.493
       gos_g: 0.332
-      excessFructose_g: 0.396
+      excessFructose_g: 0.395
       lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0
@@ -235,7 +235,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

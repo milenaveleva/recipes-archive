@@ -157,18 +157,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1216
-    protein_g: 10.3
-    fat_g: 20.6
+    energyKcal: 294
+    energyKj: 1230
+    protein_g: 10.4
+    fat_g: 20.7
     satFat_g: 8.2
-    carbs_g: 23.1
+    carbs_g: 23.7
     fiber_g: 8.6
-    sugar_g: 9
-    sodium_mg: 46
-    availableCarb_g: 11.5
+    sugar_g: 8.5
+    sodium_mg: 32
+    availableCarb_g: 11.9
   glycemic:
-    gi: 37
+    gi: 36
     gl: 4
     giBand: low
     glBand: low
@@ -182,20 +182,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 7
     band: high
-    nrf: 61.7
-    nr: 76.5
-    lim: 14.9
+    nrf: 64.4
+    nr: 78.9
+    lim: 14.5
     penalties:
-      satFat: 14.2
+      satFat: 14
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "sesame oil"
@@ -203,11 +203,11 @@ nutrition:
       - name: "reduced-fat coconut milk"
         pct: 22
       - name: "cauliflower"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 93
+    vitC: 101
     manganese: 72
     thiamin: 60
     vitB6: 39
@@ -217,14 +217,14 @@ nutrition:
     pantothenicAcid: 30
     magnesium: 23
     phosphorus: 22
+    potassium: 21
     choline: 20
     iron: 20
-    potassium: 20
     niacin: 17
     zinc: 17
     riboflavin: 16
   processing:
-    minimallyProcessedPct: 78
+    minimallyProcessedPct: 78.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -232,19 +232,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.033
+    load: 26.294
     ratios:
-      oligos: 16.072
-      fructose: 0.924
-      polyols: 14.998
+      oligos: 16.071
+      fructose: 2.259
+      polyols: 16
       lactose: 0
     perServing:
-      fructan_g: 3.075
-      gos_g: 0.189
-      excessFructose_g: 0.139
+      fructan_g: 3.073
+      gos_g: 0.191
+      excessFructose_g: 0.339
       lactose_g: 0
       sorbitol_g: 0.062
-      mannitol_g: 5.938
+      mannitol_g: 6.338
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -256,7 +256,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

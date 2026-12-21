@@ -83,13 +83,13 @@ nutrition:
     energyKcal: 710
     energyKj: 2970
     protein_g: 15
-    fat_g: 41.3
+    fat_g: 41.4
     satFat_g: 21.2
-    carbs_g: 76.6
+    carbs_g: 76.5
     fiber_g: 8.1
-    sugar_g: 9.7
-    sodium_mg: 28
-    availableCarb_g: 68.5
+    sugar_g: 9.8
+    sodium_mg: 27
+    availableCarb_g: 68.4
   glycemic:
     gi: 65
     gl: 44
@@ -154,15 +154,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.811
+    load: 2.809
     ratios:
-      oligos: 1.747
+      oligos: 1.745
       fructose: 0.93
       polyols: 1.007
       lactose: 0
     perServing:
-      fructan_g: 0.39
-      gos_g: 0.135
+      fructan_g: 0.389
+      gos_g: 0.134
       excessFructose_g: 0.139
       lactose_g: 0
       sorbitol_g: 0.201

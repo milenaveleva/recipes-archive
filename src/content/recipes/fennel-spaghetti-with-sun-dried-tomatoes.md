@@ -105,15 +105,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 468
-    energyKj: 1957
-    protein_g: 17.7
+    energyKj: 1960
+    protein_g: 17.9
     fat_g: 15.6
     satFat_g: 3.3
     carbs_g: 71.7
     fiber_g: 10.9
     sugar_g: 9.3
     sodium_mg: 736
-    availableCarb_g: 60.8
+    availableCarb_g: 60.7
   glycemic:
     gi: 51
     gl: 31
@@ -163,8 +163,8 @@ nutrition:
     phosphorus: 31
     zinc: 29
     thiamin: 25
+    iron: 23
     pantothenicAcid: 22
-    iron: 22
     riboflavin: 20
     vitB6: 18
     potassium: 18
@@ -181,19 +181,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.888
+    load: 9.765
     ratios:
-      oligos: 3.505
+      oligos: 3.465
       fructose: 7.869
-      polyols: 0.261
+      polyols: 0.158
       lactose: 0.011
     perServing:
-      fructan_g: 0.688
+      fructan_g: 0.68
       gos_g: 0.069
       excessFructose_g: 1.18
       lactose_g: 0.011
       sorbitol_g: 0
-      mannitol_g: 0.052
+      mannitol_g: 0.032
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

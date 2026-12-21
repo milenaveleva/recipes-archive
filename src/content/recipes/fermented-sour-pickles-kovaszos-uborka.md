@@ -62,17 +62,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 212
-    energyKj: 887
+    energyKj: 886
     protein_g: 9.8
     fat_g: 1.7
     satFat_g: 0.5
-    carbs_g: 49.7
+    carbs_g: 49.6
     fiber_g: 7.3
     sugar_g: 21.7
     sodium_mg: 13968
-    availableCarb_g: 41.9
+    availableCarb_g: 41.8
   glycemic:
-    gi: 20
+    gi: 19
     gl: 8
     giBand: low
     glBand: low
@@ -86,20 +86,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 1
     band: poor
-    nrf: -156.5
-    nr: 131
-    lim: 287.5
+    nrf: -156.7
+    nr: 131.2
+    lim: 287.9
     penalties:
       satFat: 1.1
       freeSugar: 0
-      sodium: 286.4
+      sodium: 286.8
     coverage: 1
     energySources:
       - name: "pickling cucumbers"
@@ -139,16 +139,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.866
+    load: 21.764
     ratios:
-      oligos: 13.635
-      fructose: 9.046
+      oligos: 13.438
+      fructose: 9.043
       polyols: 6.002
       lactose: 0
     perServing:
-      fructan_g: 2.674
-      gos_g: 0.053
-      excessFructose_g: 1.357
+      fructan_g: 2.636
+      gos_g: 0.052
+      excessFructose_g: 1.356
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 1.2

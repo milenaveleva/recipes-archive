@@ -132,16 +132,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 605
-    energyKj: 2530
-    protein_g: 43.6
-    fat_g: 4.8
+    energyKcal: 609
+    energyKj: 2550
+    protein_g: 43.8
+    fat_g: 4.9
     satFat_g: 0.8
-    carbs_g: 107
-    fiber_g: 27
-    sugar_g: 22.5
-    sodium_mg: 793
-    availableCarb_g: 75.9
+    carbs_g: 107.9
+    fiber_g: 27.1
+    sugar_g: 21.8
+    sodium_mg: 774
+    availableCarb_g: 76.4
   glycemic:
     gi: 33
     gl: 25
@@ -157,34 +157,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 8
     band: high
-    nrf: 84.2
-    nr: 90.8
-    lim: 6.6
+    nrf: 86
+    nr: 92.4
+    lim: 6.4
     penalties:
-      satFat: 0.6
-      freeSugar: 0.3
-      sodium: 5.7
+      satFat: 0.7
+      freeSugar: 0.2
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "lentils"
         pct: 38
       - name: "nutritional yeast"
-        pct: 17
+        pct: 16
       - name: "riced cauliflower"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     thiamin: 353
     copper: 165
-    vitC: 151
+    vitC: 163
     pantothenicAcid: 150
     folate: 138
     riboflavin: 124
@@ -192,7 +192,7 @@ nutrition:
     niacin: 106
     vitB6: 95
     phosphorus: 74
-    potassium: 70
+    potassium: 71
     zinc: 64
     iron: 51
     vitK: 45
@@ -203,7 +203,7 @@ nutrition:
     calcium: 17
     vitA: 14
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,19 +211,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 51.522
+    load: 54.251
     ratios:
-      oligos: 34.6
-      fructose: 4.763
-      polyols: 29.08
+      oligos: 34.586
+      fructose: 6.542
+      polyols: 30.415
       lactose: 0
     perServing:
-      fructan_g: 6.254
-      gos_g: 0.966
-      excessFructose_g: 0.714
+      fructan_g: 6.249
+      gos_g: 0.968
+      excessFructose_g: 0.981
       lactose_g: 0
       sorbitol_g: 0.203
-      mannitol_g: 11.429
+      mannitol_g: 11.963
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -234,7 +234,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

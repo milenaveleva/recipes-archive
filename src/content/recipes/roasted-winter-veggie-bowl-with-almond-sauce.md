@@ -192,16 +192,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 737
-    energyKj: 3085
-    protein_g: 31.3
-    fat_g: 29.6
-    satFat_g: 3.3
-    carbs_g: 100.2
-    fiber_g: 23.2
-    sugar_g: 15.1
+    energyKcal: 736
+    energyKj: 3080
+    protein_g: 31.2
+    fat_g: 29.5
+    satFat_g: 3.2
+    carbs_g: 100
+    fiber_g: 23.3
+    sugar_g: 15
     sodium_mg: 296
-    availableCarb_g: 76.9
+    availableCarb_g: 76.7
   glycemic:
     gi: 44
     gl: 34
@@ -209,7 +209,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -2
@@ -224,8 +224,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.5
-    nr: 79.4
+    nrf: 75.6
+    nr: 79.6
     lim: 4
     penalties:
       satFat: 2.2
@@ -243,18 +243,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 193
-    vitC: 148
+    vitC: 149
     copper: 116
     vitK: 88
     selenium: 86
     folate: 76
     vitE: 69
-    magnesium: 66
+    magnesium: 65
     riboflavin: 55
     vitB6: 54
     phosphorus: 53
     iron: 51
-    vitA: 46
+    vitA: 45
     pantothenicAcid: 45
     potassium: 45
     zinc: 44
@@ -270,18 +270,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.61
+    load: 12.6
     ratios:
-      oligos: 7.853
+      oligos: 7.846
       fructose: 4.352
-      polyols: 4.332
+      polyols: 4.325
       lactose: 0
     perServing:
-      fructan_g: 1.406
+      fructan_g: 1.405
       gos_g: 0.442
       excessFructose_g: 0.653
       lactose_g: 0
-      sorbitol_g: 0.183
+      sorbitol_g: 0.18
       mannitol_g: 1.55
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
@@ -293,7 +293,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

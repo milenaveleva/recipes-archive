@@ -120,19 +120,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 886
-    energyKj: 3706
+    energyKcal: 897
+    energyKj: 3751
     protein_g: 16.3
-    fat_g: 76.2
+    fat_g: 77.5
     satFat_g: 12
-    carbs_g: 45.9
-    fiber_g: 23.2
-    sugar_g: 14.8
+    carbs_g: 45.5
+    fiber_g: 23.1
+    sugar_g: 14.9
     sodium_mg: 99
-    availableCarb_g: 21.5
+    availableCarb_g: 21.2
   glycemic:
     gi: 17
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
@@ -151,21 +151,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.1
-    nr: 87.4
-    lim: 7.3
+    nrf: 79.2
+    nr: 86.3
+    lim: 7.2
     penalties:
-      satFat: 6.8
+      satFat: 6.7
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "macadamia nuts"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 13
       - name: "avocado"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -175,8 +175,8 @@ nutrition:
     vitA: 142
     folate: 90
     vitB6: 78
+    vitE: 77
     copper: 77
-    vitE: 76
     riboflavin: 56
     calcium: 51
     pantothenicAcid: 48
@@ -222,10 +222,10 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

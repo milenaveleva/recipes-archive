@@ -111,16 +111,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2370
-    protein_g: 18.6
+    energyKcal: 567
+    energyKj: 2373
+    protein_g: 19
     fat_g: 25.6
     satFat_g: 5.7
-    carbs_g: 73.2
+    carbs_g: 73
     fiber_g: 11.5
     sugar_g: 13.1
     sodium_mg: 423
-    availableCarb_g: 61.7
+    availableCarb_g: 61.5
   glycemic:
     gi: 59
     gl: 36
@@ -142,13 +142,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35
+    nrf: 35.1
     nr: 43.4
-    lim: 8.4
+    lim: 8.3
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "farro"
@@ -188,14 +188,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.213
+    load: 7.205
     ratios:
-      oligos: 6.172
+      oligos: 6.164
       fructose: 1.752
       polyols: 0.331
       lactose: 0
     perServing:
-      fructan_g: 0.867
+      fructan_g: 0.864
       gos_g: 0.938
       excessFructose_g: 0.263
       lactose_g: 0
@@ -212,7 +212,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -161,16 +161,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2660
+    energyKcal: 640
+    energyKj: 2676
     protein_g: 24.8
-    fat_g: 18.2
-    satFat_g: 2.8
-    carbs_g: 102.6
+    fat_g: 18.9
+    satFat_g: 2.7
+    carbs_g: 102.3
     fiber_g: 14
     sugar_g: 23.5
-    sodium_mg: 207
-    availableCarb_g: 88.2
+    sodium_mg: 208
+    availableCarb_g: 87.9
   glycemic:
     gi: 47
     gl: 41
@@ -192,11 +192,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.7
-    nr: 64.2
-    lim: 5.5
+    nrf: 58.6
+    nr: 64
+    lim: 5.4
     penalties:
-      satFat: 2.2
+      satFat: 2.1
       freeSugar: 1.9
       sodium: 1.4
     coverage: 1
@@ -220,7 +220,7 @@ nutrition:
     riboflavin: 36
     vitB6: 32
     pantothenicAcid: 29
-    iron: 28
+    iron: 29
     vitE: 27
     potassium: 26
     thiamin: 25
@@ -238,14 +238,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.596
+    load: 19.604
     ratios:
-      oligos: 4.608
+      oligos: 4.626
       fructose: 16.475
       polyols: 0.817
       lactose: 0
     perServing:
-      fructan_g: 0.666
+      fructan_g: 0.669
       gos_g: 0.417
       excessFructose_g: 2.471
       lactose_g: 0
@@ -257,17 +257,14 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

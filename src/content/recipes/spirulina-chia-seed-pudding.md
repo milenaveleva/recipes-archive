@@ -60,16 +60,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 835
+    energyKcal: 199
+    energyKj: 834
     protein_g: 5.6
-    fat_g: 7.7
+    fat_g: 7.8
     satFat_g: 0.8
-    carbs_g: 33
+    carbs_g: 32.8
     fiber_g: 9.4
-    sugar_g: 18.8
-    sodium_mg: 40
-    availableCarb_g: 23.6
+    sugar_g: 19.1
+    sodium_mg: 39
+    availableCarb_g: 23.4
   glycemic:
     gi: 55
     gl: 13
@@ -91,13 +91,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
+    nrf: 42.5
     nr: 49.3
-    lim: 6.7
+    lim: 6.8
     penalties:
       satFat: 1.9
       freeSugar: 4
-      sodium: 0.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "chia seeds"
@@ -119,17 +119,17 @@ nutrition:
     calcium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 81.7
-    ultraProcessedPct: 18.3
+    minimallyProcessedPct: 81.8
+    ultraProcessedPct: 18.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.72
+    load: 1.714
     ratios:
-      oligos: 1.493
+      oligos: 1.487
       fructose: 0.004
       polyols: 0.451
       lactose: 0
