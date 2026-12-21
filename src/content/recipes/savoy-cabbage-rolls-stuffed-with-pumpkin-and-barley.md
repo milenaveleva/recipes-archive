@@ -24,12 +24,12 @@ ingredients:
     fdcId: 170388
     matchConfidence: high
     cooking: baked
-  - raw: 320 g pearl barley, dry
-    quantity: 320
+  - raw: 200 g pearl barley, dry
+    quantity: 200
     unit: g
     item: pearl barley
     note: dry
-    grams: 320
+    grams: 200
     fdcId: 86001730
     matchConfidence: medium
     cooking: baked
@@ -139,24 +139,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1917
-    protein_g: 13.9
-    fat_g: 13.1
-    satFat_g: 1.5
-    carbs_g: 80.6
-    fiber_g: 15.3
-    sugar_g: 8.4
+    energyKcal: 358
+    energyKj: 1497
+    protein_g: 11.1
+    fat_g: 12.5
+    satFat_g: 1.4
+    carbs_g: 57.7
+    fiber_g: 11.4
+    sugar_g: 8
     sodium_mg: 973
-    availableCarb_g: 65.2
+    availableCarb_g: 46.2
   glycemic:
     gi: 31
-    gl: 20
+    gl: 15
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 1
@@ -164,69 +164,68 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 7
     band: high
-    nrf: 53.4
-    nr: 64.3
-    lim: 10.9
+    nrf: 60.1
+    nr: 74
+    lim: 13.9
     penalties:
-      satFat: 1.6
+      satFat: 1.9
       freeSugar: 0.1
-      sodium: 9.2
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 58
+        pct: 47
       - name: "sunflower oil"
-        pct: 20
-      - name: "pumpkin"
-        pct: 5
+        pct: 25
+      - name: "savoy cabbage leaves"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 152
-    copper: 92
-    selenium: 82
-    manganese: 72
+    copper: 78
+    selenium: 62
+    manganese: 55
     vitA: 52
     vitC: 43
-    niacin: 41
     vitE: 38
-    riboflavin: 37
-    vitB6: 32
-    pantothenicAcid: 28
-    zinc: 28
-    magnesium: 27
-    phosphorus: 27
-    thiamin: 25
-    folate: 25
-    potassium: 24
-    iron: 21
-    choline: 11
+    riboflavin: 35
+    niacin: 33
+    pantothenicAcid: 27
+    vitB6: 27
+    folate: 24
+    zinc: 23
+    phosphorus: 22
+    potassium: 22
+    thiamin: 21
+    magnesium: 21
+    iron: 18
   processing:
-    minimallyProcessedPct: 95.1
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 4.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.587
+    load: 13.726
     ratios:
-      oligos: 13.06
-      fructose: 0.622
+      oligos: 11.249
+      fructose: 0.522
       polyols: 4.364
       lactose: 0.068
     perServing:
-      fructan_g: 2.791
-      gos_g: 0.338
-      excessFructose_g: 0.093
+      fructan_g: 2.308
+      gos_g: 0.278
+      excessFructose_g: 0.078
       lactose_g: 0.068
       sorbitol_g: 0.148
       mannitol_g: 1.597

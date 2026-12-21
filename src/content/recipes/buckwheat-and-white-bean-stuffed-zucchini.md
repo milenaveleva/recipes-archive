@@ -7,7 +7,7 @@ imageAlt: Buckwheat and White Bean Stuffed Zucchini
 source:
   name: kifli.hu
   url: https://www.kifli.hu/sef/10464-hajdinas-babos-toeltoett-cukkini
-  kcalPerServing: 489
+  kcalPerServing: 385
 author: Báder Gabka
 servings: 2
 prepTime: PT20M
@@ -40,12 +40,12 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: baked
-  - raw: 160 g buckwheat groats, dry
-    quantity: 160
+  - raw: 100 g buckwheat groats, dry
+    quantity: 100
     unit: g
     item: buckwheat groats
     note: dry
-    grams: 160
+    grams: 100
     fdcId: 170685
     matchConfidence: medium
     cooking: baked
@@ -99,24 +99,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2362
-    protein_g: 24
-    fat_g: 10.4
-    satFat_g: 1.8
-    carbs_g: 106.4
-    fiber_g: 19.6
-    sugar_g: 18.2
-    sodium_mg: 597
-    availableCarb_g: 86.8
+    energyKcal: 461
+    energyKj: 1928
+    protein_g: 20.5
+    fat_g: 9.6
+    satFat_g: 1.6
+    carbs_g: 83.9
+    fiber_g: 16.5
+    sugar_g: 17.2
+    sodium_mg: 594
+    availableCarb_g: 67.4
   glycemic:
-    gi: 50
-    gl: 43
+    gi: 47
+    gl: 31
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 27
   nutriScore:
     grade: A
     points: -5
@@ -124,50 +124,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 56.3
-    nr: 62.5
-    lim: 6.2
+    nrf: 60.3
+    nr: 67.7
+    lim: 7.4
     penalties:
-      satFat: 1.6
+      satFat: 1.8
       freeSugar: 0
-      sodium: 4.6
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "buckwheat groats"
-        pct: 49
+        pct: 38
       - name: "white beans"
-        pct: 22
+        pct: 27
       - name: "olive oil"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 134
-    manganese: 128
-    magnesium: 74
-    vitB6: 55
+    copper: 113
+    manganese: 107
+    magnesium: 58
     vitC: 52
+    vitB6: 49
     vitK: 47
-    riboflavin: 46
-    folate: 45
-    phosphorus: 43
-    niacin: 42
-    potassium: 42
-    thiamin: 41
-    pantothenicAcid: 41
-    zinc: 41
-    iron: 35
-    selenium: 25
-    choline: 20
+    folate: 42
+    potassium: 40
+    riboflavin: 39
+    phosphorus: 36
+    thiamin: 35
+    zinc: 34
+    niacin: 33
+    pantothenicAcid: 33
+    iron: 31
+    selenium: 21
+    choline: 17
     calcium: 14
-    vitE: 12
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -177,19 +177,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.657
+    load: 26.51
     ratios:
-      oligos: 20.428
+      oligos: 20.247
       fructose: 12.183
-      polyols: 0.274
+      polyols: 0.343
       lactose: 0
     perServing:
-      fructan_g: 3.813
-      gos_g: 0.736
+      fructan_g: 3.761
+      gos_g: 0.734
       excessFructose_g: 1.827
       lactose_g: 0
-      sorbitol_g: 0.03
-      mannitol_g: 0.079
+      sorbitol_g: 0.019
+      mannitol_g: 0.05
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

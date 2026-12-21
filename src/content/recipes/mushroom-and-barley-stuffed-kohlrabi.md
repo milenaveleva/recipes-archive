@@ -32,12 +32,12 @@ ingredients:
     fdcId: 168434
     matchConfidence: high
     cooking: boiled
-  - raw: 320 g pearl barley, dry
-    quantity: 320
+  - raw: 120 g pearl barley, dry
+    quantity: 120
     unit: g
     item: pearl barley
     note: dry
-    grams: 320
+    grams: 120
     fdcId: 86001730
     matchConfidence: high
     cooking: boiled
@@ -123,93 +123,93 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1839
-    protein_g: 15.6
-    fat_g: 9.5
-    satFat_g: 1.1
-    carbs_g: 81.9
-    fiber_g: 16.2
-    sugar_g: 10.3
-    sodium_mg: 920
-    availableCarb_g: 65.4
+    energyKcal: 272
+    energyKj: 1139
+    protein_g: 10.9
+    fat_g: 8.5
+    satFat_g: 0.9
+    carbs_g: 43.8
+    fiber_g: 9.7
+    sugar_g: 9.6
+    sodium_mg: 919
+    availableCarb_g: 33.8
   glycemic:
-    gi: 27
-    gl: 18
+    gi: 24
+    gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 56
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 58.7
-    nr: 69.1
-    lim: 10.4
+    nrf: 76.7
+    nr: 93.2
+    lim: 16.5
     penalties:
-      satFat: 1.2
-      freeSugar: 0.1
-      sodium: 9.1
+      satFat: 1.7
+      freeSugar: 0.2
+      sodium: 14.7
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 61
-      - name: "sunflower oil"
-        pct: 14
+        pct: 37
       - name: "kohlrabi"
-        pct: 13
+        pct: 22
+      - name: "sunflower oil"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 110
-    vitK: 107
-    copper: 104
-    selenium: 85
-    manganese: 69
-    niacin: 43
-    vitB6: 36
-    riboflavin: 34
-    phosphorus: 28
-    magnesium: 27
-    potassium: 27
-    thiamin: 25
-    zinc: 25
-    pantothenicAcid: 23
+    vitK: 106
+    copper: 82
+    selenium: 51
+    manganese: 41
+    riboflavin: 30
+    vitB6: 29
+    niacin: 28
+    potassium: 24
     vitE: 21
-    iron: 18
-    folate: 17
-    choline: 13
+    pantothenicAcid: 21
+    phosphorus: 20
+    thiamin: 19
+    magnesium: 18
+    folate: 15
+    zinc: 15
+    iron: 13
+    choline: 10
   processing:
-    minimallyProcessedPct: 95.1
-    ultraProcessedPct: 3.8
+    minimallyProcessedPct: 92.1
+    ultraProcessedPct: 6.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.091
+    load: 10.989
     ratios:
-      oligos: 11.963
-      fructose: 0.517
+      oligos: 8.945
+      fructose: 0.35
       polyols: 3.671
       lactose: 0.068
     perServing:
-      fructan_g: 2.566
-      gos_g: 0.344
-      excessFructose_g: 0.078
+      fructan_g: 1.761
+      gos_g: 0.244
+      excessFructose_g: 0.053
       lactose_g: 0.068
       sorbitol_g: 0.358
       mannitol_g: 1.111
