@@ -357,7 +357,7 @@ export function computeNutrition(
  */
 export function validateRows(
   rows: IngredientRow[],
-  fields: Pick<FormState, 'title' | 'servings' | 'course' | 'sourceKcalPerServing'>,
+  fields: Pick<FormState, 'title' | 'servings' | 'course' | 'sourceKcalPerServing'> & Partial<Pick<FormState, 'lists'>>,
   resolved: ResolvedIngredient[],
   macro: MacroComputation,
 ): ValidationResult {
@@ -366,6 +366,7 @@ export function validateRows(
       title: fields.title.trim() || undefined,
       servings: clampServings(fields.servings),
       course: fields.course.trim() || undefined,
+      lists: (fields.lists ?? '').split(',').map((l) => l.trim()).filter(Boolean),
       source: { kcalPerServing: safeKcal(fields.sourceKcalPerServing) },
       ingredients: draftIngredients(rows),
     },

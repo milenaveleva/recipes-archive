@@ -336,3 +336,12 @@ describe('exclusions + completeness + duplicates', () => {
     expect(r.warnings.filter((w) => w.code === 'DUPLICATE_LINE').map((w) => w.ingredientIndex)).toEqual([1]);
   });
 });
+
+describe('dog treats', () => {
+  it('exempts a recipe on the dog list from the human kcal bounds', async () => {
+    const { DOG_LIST } = await import('./validate');
+    const tiny = { title: 'Treat', servings: 40, course: 'Snack', ingredients: [{ raw: '100 g carrots', fdcId: 15, grams: 100 }] };
+    expect(validateRecipe(tiny, foodById).errors.map((e) => e.code)).toContain('KCAL_PER_SERVING');
+    expect(validateRecipe({ ...tiny, lists: [DOG_LIST] }, foodById).errors.map((e) => e.code)).not.toContain('KCAL_PER_SERVING');
+  });
+});

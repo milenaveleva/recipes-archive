@@ -70,7 +70,7 @@ function buildRecipe(id, engine, existing, claimed, today, foodById) {
   const form = {
     prepMin: raw.prep ?? null,
     cookMin: raw.cook ?? null,
-    lists: LIST,
+    lists: [LIST, ...(Array.isArray(en.lists) ? en.lists : [])].join(', '),
     imageUrl: raw.image ?? '',
     sourceName: 'kifli.hu',
     sourceUrl: raw.link,

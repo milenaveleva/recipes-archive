@@ -110,6 +110,8 @@ export interface ValidatableRecipe {
   title?: string;
   servings?: number;
   course?: string;
+  /** Curated lists; a recipe on the dog-treat list is exempt from the human portion bounds. */
+  lists?: string[];
   source?: { name?: string; url?: string; kcalPerServing?: number } | null;
   ingredients?: ValidatableIngredient[];
   /** The markdown body (method + tips), read by the house rules' meat-suggestion check. */
@@ -499,6 +501,9 @@ const COURSE_KCAL: Record<CourseKey, Range> = {
 };
 const DEFAULT_KCAL: Range = [40, 1200];
 
+/** The curated list for dog treats. */
+export const DOG_LIST = 'For Dogs';
+
 /* ------------------------------------------------------- carb dominance --- */
 
 /**
@@ -683,7 +688,8 @@ export function validateRecipe(
     const courseKey = normalizeCourse(recipe.course);
     const range = courseKey ? COURSE_KCAL[courseKey] : DEFAULT_KCAL;
     if (kcal != null) {
-      const sev = rangeSeverity(kcal, range);
+      // Treats for dogs are not human portions, so the per-course kcal bounds do not apply.
+      const sev = recipe.lists?.includes(DOG_LIST) ? 'ok' : rangeSeverity(kcal, range);
       if (sev !== 'ok') {
         push(sev === 'error' ? 'error' : 'warn', {
           code: 'KCAL_PER_SERVING',

@@ -217,7 +217,7 @@ export default function AddRecipe() {
   const macro = useMemo(() => computeNutrition(prepped, form.servings, resolved), [prepped, form.servings, resolved]);
   const today = useMemo(() => new Date().toISOString().slice(0, 10), []);
   const draft = useMemo(() => buildDraft(form, rows, macro, today), [form, rows, macro, today]);
-  // Live validation gate (src/core/validate.ts). It reads only the rows and four form
+  // Live validation gate (src/core/validate.ts). It reads only the rows and five form
   // fields (the title decides which ingredient is expected to dominate), so typing a method
   // step never re-runs it, and it reuses the macros computed above instead of resolving the
   // recipe again.
@@ -225,11 +225,11 @@ export default function AddRecipe() {
     () =>
       validateRows(
         rows,
-        { title: form.title, servings: form.servings, course: form.course, sourceKcalPerServing: form.sourceKcalPerServing },
+        { title: form.title, servings: form.servings, course: form.course, sourceKcalPerServing: form.sourceKcalPerServing, lists: form.lists },
         resolved,
         macro,
       ),
-    [rows, form.title, form.servings, form.course, form.sourceKcalPerServing, resolved, macro],
+    [rows, form.title, form.servings, form.course, form.sourceKcalPerServing, form.lists, resolved, macro],
   );
   // House rules on the method and tips text (meat suggestions), merged into the gate's list.
   const methodValidation = useMemo(
