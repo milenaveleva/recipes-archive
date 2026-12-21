@@ -18,11 +18,14 @@
  * same core values under another name, and any other food led by a copy is dropped unless a recipe
  * uses it today.
  *
- * Foods with the same identity key whose water, protein or fat disagree are not merged: they are
- * written as conflicts for the owner's review, with every value side by side, as are names
- * flagged uncertain by the naming review.
+ * Foods with the same identity key whose water, protein or fat disagree are resolved into one food
+ * when they are one food in one form (sameForm below): each nutrient is the quality-weighted median
+ * of the members' values on a common water content (scripts/lib/tables/resolve.mjs). Foods still
+ * contested after resolution go to contested.json and src/data/contested-foods.json. Names flagged
+ * uncertain by the naming review, and same-name foods of a different form, stay separate foods and
+ * are written to conflicts.json.
  *
- *   node scripts/merge-tables.mjs --out <dir>   # writes <dir>/merged.json and <dir>/conflicts.json
+ *   node scripts/merge-tables.mjs --out <dir>   # writes <dir>/merged.json, conflicts.json, contested.json
  *
  * Progress and the summary go to stderr.
  */
@@ -31,6 +34,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { SOURCES, NUTRIENT_FIELDS } from './lib/tables/contract.mjs';
 import { filterFood, categoryOf, isBorrowed } from './lib/tables/filter.mjs';
 import { nameKey } from './build-national-foods.mjs';
+import { resolveFood } from './lib/tables/resolve.mjs';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
 const log = (s) => writeSync(2, `${s}\n`);
@@ -121,8 +125,60 @@ const UNSTATED = new Set(['PT-INSA']);
 const unstated = (f) => (UNSTATED.has(f.source) ? 1 : 0);
 const notMeasured = (f) => isBorrowed(f) || UNSTATED.has(f.source);
 const filled = (f) => Object.values(f.per100g ?? {}).filter((v) => v != null).length;
+/** One merged food from a cluster of twins: the lead's values, each gap filled from the twins in table order. */
+const buildCluster = (c) => {
+  const [lead, ...twins] = c;
+  const per100g = { ...lead.per100g };
+  const sources = Object.fromEntries(Object.entries(per100g).filter(([, v]) => v != null).map(([f]) => [f, tag(lead)]));
+  // The provenance a table states for a value it did not measure itself (copied or estimated).
+  const quality = {};
+  const note = (t, f) => { const q = t.quality?.[f]; if (q === 'borrowed' || q === 'estimated') quality[f] = q; };
+  for (const f of Object.keys(sources)) note(lead, f);
+  for (const t of [...twins].sort((a, b) => rank(a.source) - rank(b.source) || a.fdcId - b.fdcId)) {
+    for (const f of NUTRIENT_FIELDS) {
+      if (per100g[f] != null || t.per100g?.[f] == null) continue;
+      per100g[f] = t.per100g[f];
+      sources[f] = tag(t);
+      note(t, f);
+    }
+  }
+  return {
+    fdcId: lead.fdcId,
+    source: lead.source,
+    code: lead.code,
+    name: lead.name ?? lead.nameNative,
+    nameNative: lead.nameNative ?? null,
+    category: lead.category ?? c.find((t) => t.category)?.category ?? null,
+    per100g,
+    sources,
+    ...(Object.keys(quality).length ? { quality } : {}),
+    aliases: twins.map((t) => t.fdcId),
+    members: c.map(tag),
+    portions: c.flatMap((t) => t.portions ?? []).slice(0, 12),
+    ...(c.some((t) => UNCERTAIN[tag(t)]) ? { uncertainName: c.map((t) => UNCERTAIN[tag(t)]).filter(Boolean).join('; ') } : {}),
+  };
+};
+// Records sharing an identity key are sometimes different foods or forms: fresh and dried herbs,
+// a fruit and its seeds, a root and its flour. Two clusters are one food when their dry matter
+// (100 − water) is within a factor 2 and, moved to the same water, their protein, fat and
+// carbohydrate each agree within a factor 2 or 5 g; only such clusters are resolved together.
+const sameForm = (a, b) => {
+  const p = a[0].per100g ?? {};
+  const q = b[0].per100g ?? {};
+  const x = p.water_g == null ? null : 100 - p.water_g;
+  const y = q.water_g == null ? null : 100 - q.water_g;
+  if (x != null && y != null && Math.max(x, y) > 2 * Math.min(x, y)) return false;
+  const scale = x && y ? x / y : 1;
+  return ['protein_g', 'fat_g', 'carbs_g'].every((k) => {
+    if (p[k] == null || q[k] == null) return true;
+    const u = p[k];
+    const v = q[k] * scale;
+    return Math.abs(u - v) <= Math.max(5, Math.min(u, v));
+  });
+};
 const merged = [];
 const conflicts = [];
+const resolvedFoods = [];
 for (const [k, group] of byKey) {
   const custom = (f) => (f.source === 'CUSTOM' ? 0 : 1);
   const ranked = [...group].sort((a, b) => custom(a) - custom(b) || isBorrowed(a) - isBorrowed(b) || unstated(a) - unstated(b) || filled(b) - filled(a) || rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
@@ -134,52 +190,67 @@ for (const [k, group] of byKey) {
     for (const t of twins) pending.splice(pending.indexOf(t), 1);
     clusters.push([lead, ...twins]);
   }
-  if (clusters.length > 1) {
-    conflicts.push({
-      key: k,
-      kind: 'same name, different values',
-      options: clusters.map((c) => ({ lead: tag(c[0]), name: c[0].name, members: c.map(tag), per100g: c[0].per100g })),
-    });
+  // Clusters holding an uncertain name stay separate foods. The others of a same-name group with
+  // different values join the first form they match (sameForm), and each form held by two or more
+  // clusters is resolved into one food (scripts/lib/tables/resolve.mjs).
+  if (clusters.length === 1) {
+    merged.push(buildCluster(clusters[0]));
+    continue;
   }
+  // A cluster led by a copied record is never resolved: it folds into the measured food it copies,
+  // or is dropped, below.
+  const forms = [];
   for (const c of clusters) {
-    const [lead, ...twins] = c;
-    const per100g = { ...lead.per100g };
-    const sources = Object.fromEntries(Object.entries(per100g).filter(([, v]) => v != null).map(([f]) => [f, tag(lead)]));
-    // The provenance a table states for a value it did not measure itself (copied or estimated).
-    const quality = {};
-    const note = (t, f) => { const q = t.quality?.[f]; if (q === 'borrowed' || q === 'estimated') quality[f] = q; };
-    for (const f of Object.keys(sources)) note(lead, f);
-    for (const t of [...twins].sort((a, b) => rank(a.source) - rank(b.source) || a.fdcId - b.fdcId)) {
-      for (const f of NUTRIENT_FIELDS) {
-        if (per100g[f] != null || t.per100g?.[f] == null) continue;
-        per100g[f] = t.per100g[f];
-        sources[f] = tag(t);
-        note(t, f);
-      }
+    if (c.some((t) => UNCERTAIN[tag(t)]) || isBorrowed(c[0])) forms.push([c]);
+    else (forms.find((f) => !f[0].some((t) => UNCERTAIN[tag(t)]) && !isBorrowed(f[0][0]) && sameForm(f[0], c)) ?? forms[forms.push([]) - 1]).push(c);
+  }
+  for (const form of forms) {
+    if (form.length === 1) {
+      merged.push(buildCluster(form[0]));
+      continue;
     }
-    merged.push({
+    const all = form.flat();
+    const [lead] = all;
+    const r = resolveFood(all, { defaultQuality: (t) => (UNSTATED.has(t.source) ? 'borrowed' : 'calculated') });
+    const food = {
       fdcId: lead.fdcId,
       source: lead.source,
       code: lead.code,
       name: lead.name ?? lead.nameNative,
       nameNative: lead.nameNative ?? null,
-      category: lead.category ?? c.find((t) => t.category)?.category ?? null,
-      per100g,
-      sources,
-      ...(Object.keys(quality).length ? { quality } : {}),
-      aliases: twins.map((t) => t.fdcId),
-      members: c.map(tag),
-      portions: c.flatMap((t) => t.portions ?? []).slice(0, 12),
-      ...(c.some((t) => UNCERTAIN[tag(t)]) ? { uncertainName: c.map((t) => UNCERTAIN[tag(t)]).filter(Boolean).join('; ') } : {}),
+      category: lead.category ?? all.find((t) => t.category)?.category ?? null,
+      per100g: r.per100g,
+      sources: r.sources,
+      ...(Object.keys(r.quality).length ? { quality: r.quality } : {}),
+      aliases: all.slice(1).map((t) => t.fdcId),
+      members: all.map(tag),
+      portions: all.flatMap((t) => t.portions ?? []).slice(0, 12),
+      resolved: r.resolved,
+      ...(r.proximates != null && Math.abs(r.proximates - 100) > 5 ? { proximates_g: r.proximates } : {}),
+    };
+    merged.push(food);
+    resolvedFoods.push({ food, contested: r.contested, clusters: form.map(buildCluster) });
+  }
+  const measuredForms = forms.filter((f) => !isBorrowed(f[0][0]));
+  if (measuredForms.length > 1) {
+    conflicts.push({
+      key: k,
+      kind: measuredForms.some((f) => f[0].some((t) => UNCERTAIN[tag(t)])) ? 'same name, uncertain identity' : 'same name, different form',
+      options: measuredForms.map((f) => ({ lead: tag(f[0][0]), name: f[0][0].name, members: f.flat().map(tag), per100g: f[0][0].per100g })),
     });
   }
 }
+log(`→ ${resolvedFoods.length} same-name foods with different values resolved into one food each`);
 // A food whose lead is a copy from another table is folded into the measured food carrying the
 // same core values (the copy keeps the original's numbers under its own wording), whatever its name.
 const signature = (n) => ['energyKcal', 'water_g', 'protein_g', 'fat_g', 'carbs_g'].map((k) => (n[k] == null ? '' : Math.round(n[k] * 10))).join('|');
 const leadOf = new Map(foods.map((f) => [tag(f), f]));
 const measured = new Map();
 for (const m of merged) if (!notMeasured(leadOf.get(`${m.source}:${m.code}`)) && m.per100g.protein_g != null) measured.set(signature(m.per100g), m);
+// A resolved food also stands for each of its same-name clusters' published values.
+for (const { food, clusters } of resolvedFoods) {
+  for (const c of clusters) if (!notMeasured(leadOf.get(`${c.source}:${c.code}`)) && c.per100g.protein_g != null && !measured.has(signature(c.per100g))) measured.set(signature(c.per100g), food);
+}
 let copiesFolded = 0;
 for (let i = merged.length - 1; i >= 0; i--) {
   const m = merged[i];
@@ -193,8 +264,7 @@ for (let i = merged.length - 1; i >= 0; i--) {
 }
 log(`→ ${copiesFolded} copied records folded into the measured food with the same values`);
 // Any other food led by a copied record is dropped (the owner keeps no copied duplicates), unless a
-// recipe uses it today, so those lines keep a home until they are re-pointed. A copy with the same
-// name as a measured record but different values is one of the reviewed conflicts.
+// recipe uses it today, so those lines keep a home until they are re-pointed.
 const RECIPES_DIR = `${HERE}../src/content/recipes/`;
 const usedIds = new Set();
 for (const f of readdirSync(RECIPES_DIR).filter((x) => x.endsWith('.md'))) for (const mm of readFileSync(RECIPES_DIR + f, 'utf8').matchAll(/fdcId: (\d+)/g)) usedIds.add(Number(mm[1]));
@@ -208,13 +278,33 @@ for (let i = merged.length - 1; i >= 0; i--) {
 }
 log(`→ ${copiesDropped} foods known only from a copied record dropped`);
 
+// Resolved foods whose supporting values still spread widely for a core nutrient, for the
+// data-sources page (src/data/contested-foods.json) and beside merged.json.
+const kept = new Set(merged);
+const r1 = (x) => Math.round(x * 10) / 10;
+const contested = resolvedFoods
+  .filter((r) => kept.has(r.food) && Object.keys(r.contested).length)
+  .map(({ food, contested: cv }) => ({
+    fdcId: food.fdcId,
+    name: food.name,
+    tables: new Set(food.members.map((t) => t.split(':')[0])).size,
+    nutrients: Object.entries(cv).map(([field, c]) => ({ field, cv: c, value: r1(food.per100g[field]), lo: r1(food.resolved[field].lo), hi: r1(food.resolved[field].hi) })),
+  }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+const offProximates = merged.filter((m) => m.proximates_g != null);
+log(`→ ${contested.length} resolved foods still contested (a core nutrient's CV across tables above 30 %)`);
+log(`→ ${offProximates.length} resolved foods whose water + protein + fat + carbs is off 100 g by more than 5 g:`);
+for (const m of offProximates) log(`    ${m.name} (${m.fdcId}): ${m.proximates_g} g`);
+
 for (const m of merged.filter((x) => x.uncertainName)) conflicts.push({ key: key(m.name, m.category), kind: 'uncertain name', options: [{ lead: `${m.source}:${m.code}`, name: m.name, members: m.members, per100g: m.per100g, note: m.uncertainName }] });
 
 mkdirSync(outDir, { recursive: true });
 writeFileSync(`${outDir}/merged.json`, JSON.stringify(merged));
 writeFileSync(`${outDir}/conflicts.json`, JSON.stringify(conflicts, null, 1));
+writeFileSync(`${outDir}/contested.json`, JSON.stringify(contested, null, 1));
+writeFileSync(`${HERE}../src/data/contested-foods.json`, `${JSON.stringify(contested, null, 1)}\n`);
 const twinsMerged = merged.reduce((s, m) => s + m.aliases.length, 0);
 const bySource = {};
 for (const m of merged) bySource[m.source] = (bySource[m.source] ?? 0) + 1;
 log(`→ ${merged.length} merged foods (${twinsMerged} twins folded in); primary record by table: ${JSON.stringify(bySource)}`);
-log(`→ ${conflicts.length} conflicts for review (${conflicts.filter((c) => c.kind !== 'uncertain name').length} same-name value disagreements, ${conflicts.filter((c) => c.kind === 'uncertain name').length} uncertain names)`);
+log(`→ ${conflicts.length} same-name groups left as separate foods: ${conflicts.filter((c) => c.kind !== 'uncertain name').length} of a different form or an uncertain name, ${conflicts.filter((c) => c.kind === 'uncertain name').length} uncertain names`);
