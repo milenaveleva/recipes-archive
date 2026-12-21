@@ -149,6 +149,7 @@ export function normalizeEn(en, house, foodById, addLib) {
     exclude: !!ing.exclude,
     cooking: ing.cooking ?? null,
     proxyOk: !!ing.proxyOk,
+    eatenFraction: typeof ing.eatenFraction === 'number' ? ing.eatenFraction : null,
     group: ing.group,
   }));
   const { value, changes } = house.normalizeRecipe(
@@ -175,6 +176,7 @@ export function normalizeEn(en, house, foodById, addLib) {
     if (line.cooking) entry.cooking = line.cooking;
     if (line.exclude) entry.exclude = true;
     if (line.proxyOk) entry.proxyOk = true;
+    if (typeof line.eatenFraction === 'number') entry.eatenFraction = line.eatenFraction;
     return entry;
   });
   return { en: { ...en, course: value.course ?? en.course, ingredients, steps: value.steps ?? en.steps, tips: value.tips ?? en.tips }, changes };
@@ -204,7 +206,9 @@ export function buildRows(en, addLib, units) {
     if (ing.fdcId != null) Object.assign(row, selectMatch(row, ing.fdcId));
     if (!units) return row;
     const dim = units.classifyUnit(row.parsed.unitId ?? row.parsed.unit);
-    if (ing.grams != null && (row.grams == null || (dim !== 'mass' && dim !== 'volume'))) row.grams = ing.grams;
+    // A mass line weighs itself; a volume line (a juice, a brine) takes the entry's own weight
+    // over the engine's density estimate, and a count line takes it over the portion guess.
+    if (ing.grams != null && (row.grams == null || dim !== 'mass')) row.grams = ing.grams;
     if (ing.forceGrams != null) row.grams = ing.forceGrams;
     if (ing.cooking) {
       row.cooking = ing.cooking;

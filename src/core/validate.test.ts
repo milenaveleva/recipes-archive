@@ -142,6 +142,9 @@ describe('identity + false friends', () => {
 
   it('does not treat qualifiers as plant parts', () => {
     expect(falseFriend('spring onions', 'Onions, spring or scallions (includes tops and bulb), raw')).toBeNull();
+    expect(falseFriend('whole-grain sourdough bread', 'Wheat bread, with whole kernels')).toBeNull();
+    expect(falseFriend('canned sweet corn', 'Corn, sweet, yellow, canned, whole kernel, drained solids')).toBeNull();
+    expect(falseFriend('sweetcorn', 'Sweetcorn kernels, canned in water, drained')).toBeNull();
     expect(falseFriend('chickpeas', 'Chickpeas (garbanzo beans, bengal gram), mature seeds, raw')).toBeNull();
     expect(falseFriend('leeks', 'Leeks, (bulb and lower leaf-portion), raw')).toBeNull();
     expect(falseFriend('coriander', 'Coriander (cilantro) leaves, raw')).toBeNull();

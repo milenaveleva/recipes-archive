@@ -101,9 +101,9 @@ describe('house rules: each mistake the owner caught is flagged and auto-fixed',
     expect(fixed.value.ingredients[0].raw).toBe('320 g brown rice');
   });
 
-  it('sugar → honey, same amount', () => {
+  it('sugar → honey, by weight', () => {
     const fixed = flagsAndFixes(main([{ raw: '2 tbsp caster sugar' }]), 'FORBIDDEN_INGREDIENT');
-    expect(fixed.value.ingredients[0]).toMatchObject({ raw: '2 tbsp honey', fdcId: HOUSE_FOODS.honey });
+    expect(fixed.value.ingredients[0]).toMatchObject({ raw: '1 tbsp honey', fdcId: HOUSE_FOODS.honey });
   });
 
   it('"1 handful parsley" → grams', () => {
@@ -532,5 +532,210 @@ describe('import-engine traps', () => {
     expect(fix('100 g maitake mushrooms')).toBe(169403);
     expect(fix('100 g wild mushrooms')).toBe(169403);
     expect(fix('100 g cremini mushrooms')).toBe(168434);
+  });
+});
+
+describe('house rules read the ingredient, not its note or purpose', () => {
+  const fix = (raw: string, extra: Partial<NormalizableLine> = {}) => normalizeIngredient({ raw, ...extra }, { course: 'Main Course', foodById }).value;
+
+  it('never swaps on a cream, milk, syrup or caramel named in a note or purpose', () => {
+    for (const raw of [
+      '40 g dark chocolate (for the cream)',
+      '1 tbsp honey, for the chocolate cream',
+      '45 g plant-based cooking cream, for the cream',
+      '80 ml coconut milk, for the syrup',
+      '150 ml water, for the syrup',
+      '5½ tbsp olive oil, for the caramel',
+      '50 g honey, for the poaching syrup',
+      '2 tbsp almonds, for the butter crumble',
+    ]) {
+      const p = parseIngredientLine(raw);
+      expect(forbiddenReason(p.item), raw).toBeNull();
+      expect(fix(raw).fdcId ?? null, raw).not.toBe(HOUSE_FOODS.honey);
+      expect(fix(raw).fdcId ?? null, raw).not.toBe(HOUSE_FOODS.plantCream);
+    }
+    expect(fix('40 g dark chocolate (for the cream)').raw).toBe('40 g dark chocolate (for the cream)');
+    expect(fix('150 ml water, for the syrup').raw).toBe('150 ml water, for the syrup');
+  });
+
+  it('leaves the method alone when no line was swapped', () => {
+    const r = normalizeRecipe(main([{ raw: '80 ml coconut milk, for the syrup' }], { title: 'Rice pudding', course: 'Dessert', steps: ['Simmer the syrup until thick.'] }), foodById);
+    expect(r.value.steps).toEqual(['Simmer the syrup until thick.']);
+  });
+
+  it('allows yogurt and cheese made from milk', () => {
+    for (const t of ['plain whole-milk yogurt', 'whole-milk Greek yogurt', "sheep's milk feta", "goat's milk cheese", 'buffalo milk mozzarella', 'whole milk ricotta']) {
+      expect(forbiddenReason(t), t).toBeNull();
+    }
+    expect(forbiddenReason('whole milk')).not.toBeNull();
+    expect(fix('200 g plain whole-milk yogurt').raw).toBe('200 g plain whole-milk yogurt');
+  });
+
+  it('allows milk breads', () => {
+    for (const t of ['whole-wheat milk bread', 'whole-wheat braided milk loaf', 'whole-wheat milk rolls']) expect(forbiddenReason(t), t).toBeNull();
+  });
+
+  it('allows fruit butters', () => {
+    for (const t of ['plum butter', 'apricot butter', 'pear butter', 'pumpkin butter', 'apple butter']) expect(forbiddenReason(t), t).toBeNull();
+    expect(forbiddenReason('butter')).not.toBeNull();
+  });
+
+  it('counts caramel as a sweetener only when it is the caramel itself, and passes honey syrups', () => {
+    expect(forbiddenReason('caramel sauce')).not.toBeNull();
+    expect(forbiddenReason('salted caramel')).not.toBeNull();
+    expect(forbiddenReason('caramel-flavoured protein powder')).toBeNull();
+    expect(forbiddenReason('caramelised onions')).toBeNull();
+    for (const t of ['honey syrup for candying', 'honey caramel', 'honey glaze', 'syrup made with honey']) expect(forbiddenReason(t), t).toBeNull();
+    expect(forbiddenReason('maple syrup')).not.toBeNull();
+  });
+
+  it('turns vanilla sugar into vanilla extract and drops a dusting sugar', () => {
+    expect(fix('1 sachet (8 g) vanilla sugar')).toMatchObject({ raw: '1 tsp vanilla extract', fdcId: HOUSE_FOODS.vanillaExtract });
+    expect(fix('20 g vanilla sugar').raw).toBe('2½ tsp vanilla extract');
+    const r = normalizeRecipe(
+      main([{ raw: '200 g flour, whole-wheat' }, { raw: 'icing sugar, for dusting' }], { title: 'Plum cake', course: 'Dessert', steps: ['Bake for 40 minutes.', 'Dust with icing sugar and serve.'] }),
+      foodById,
+    );
+    expect(r.value.ingredients.map((l) => l.raw)).toEqual(['200 g flour, whole-wheat']);
+    expect(r.value.steps).toEqual(['Bake for 40 minutes.', 'Drizzle with a little honey and serve.']);
+  });
+
+  it('does not treat starches, corn or rice pasta as refined wheat', () => {
+    for (const t of ['potato starch', 'corn starch', 'tapioca starch', 'arrowroot', 'rice starch', 'corn spaghetti', 'corn breadcrumbs', 'gluten-free corn crumbs', 'maize pasta']) {
+      expect(forbiddenReason(t), t).toBeNull();
+    }
+    expect(fix('200 g corn spaghetti').raw).toBe('200 g corn spaghetti');
+    expect(fix('50 g corn breadcrumbs').raw).toBe('50 g corn breadcrumbs');
+    // A starch line on a noodle record is never rewritten as whole-wheat.
+    expect(fix('2 tbsp potato starch', { fdcId: 9000163 }).raw).toBe('2 tbsp potato starch');
+  });
+
+  it('keeps a greasing olive-oil line apart from a swapped butter', () => {
+    const r = normalizeRecipe(main([{ raw: '1 tsp olive oil, for greasing the tin' }, { raw: '50 g butter' }], { title: 'Apple cake', course: 'Dessert' }), foodById);
+    expect(r.value.ingredients.map((l) => l.raw)).toEqual(['1 tsp olive oil, for greasing the tin', '3 tbsp extra virgin olive oil']);
+  });
+
+  it('touches only a rice ingredient', () => {
+    expect(forbiddenReason('Parmesan', undefined, 'for the risotto')).toBeNull();
+    expect(fix('2 tbsp olive oil, for the risotto').raw).toBe('2 tbsp olive oil, for the risotto');
+    expect(forbiddenReason('water for cooking the rice')).toBeNull();
+    expect(fix('300 ml water for cooking the rice').raw).toBe('300 ml water for cooking the rice');
+    expect(isStaple('water for cooking the rice')).toBe(false);
+    expect(fix('100 g white rice').raw).toBe('100 g brown rice');
+  });
+});
+
+describe('auto-fixes keep the line fields', () => {
+  it('keeps eatenFraction, cooking, proxyOk and exclude through the olive-oil spoon fix', () => {
+    const v = normalizeIngredient({ raw: '60 ml olive oil, for frying', eatenFraction: 0.3, cooking: 'fried', proxyOk: true, exclude: false, fdcId: HOUSE_FOODS.oliveOil }, { foodById }).value;
+    expect(v).toMatchObject({ raw: '4 tbsp olive oil, for frying', grams: 54, eatenFraction: 0.3, cooking: 'fried', proxyOk: true, exclude: false });
+  });
+
+  it('keeps eatenFraction through a swap and the recipe-level fixes', () => {
+    const r = normalizeRecipe(main([{ raw: '100 g butter, for frying', eatenFraction: 0.25, cooking: 'fried' }], { title: 'Fried fish' }), foodById);
+    expect(r.value.ingredients[0]).toMatchObject({ fdcId: HOUSE_FOODS.oliveOil, eatenFraction: 0.25, cooking: 'fried' });
+  });
+
+  it('merges a butter swapped onto olive oil into the existing olive-oil line', () => {
+    const r = normalizeRecipe(
+      main([{ raw: '2 tbsp olive oil' }, { raw: '1 onion' }, { raw: '20 g butter' }], { title: 'Onion sauce', steps: ['Heat the olive oil and the butter, add the onion.'] }),
+      foodById,
+    );
+    const oils = r.value.ingredients.filter((l) => /olive oil/.test(l.raw));
+    expect(oils).toHaveLength(1);
+    expect(oils[0].raw).toBe('3 tbsp olive oil');
+    expect(r.value.steps).toEqual(['Heat the olive oil, add the onion.']);
+  });
+});
+
+describe('canned pulses convert by their drained weight', () => {
+  const fix = (raw: string) => normalizeIngredient({ raw }, { foodById }).value;
+  it('reads a weight under 320 g a can as drained and keeps the name intact', () => {
+    const v = fix('510 g canned red kidney beans (2 cans), drained');
+    expect(v.raw).toMatch(/^1[89]\d g red kidney beans, dry$/);
+    expect(v.grams).toBeGreaterThan(175);
+  });
+  it('reads a 400 g can as its gross contents (240 g drained)', () => {
+    expect(fix('1 can (400 g) chickpeas, drained').grams).toBeGreaterThan(80);
+    expect(fix('1 can (400 g) chickpeas, drained').grams).toBeLessThan(95);
+    expect(fix('800 g canned chickpeas (2 cans)').grams).toBeLessThan(190);
+  });
+});
+
+describe('the 80 g grain rule applies when the grain is the base of the dish', () => {
+  const recipe = (title: string, ingredients: NormalizableLine[]) => main(ingredients, { title });
+  it('scales a grain dish, a grain salad and a lasagne', () => {
+    expect(normalizeRecipe(recipe('Beetroot quinoa salad', [{ raw: '150 g quinoa, dry' }, { raw: '400 g beetroot' }]), foodById).value.ingredients[0].raw).toBe('320 g quinoa, dry');
+    expect(normalizeRecipe(recipe('Lasagne', [{ raw: '250 g whole-wheat lasagne sheets, dry' }, { raw: '500 g tomatoes' }]), foodById).value.ingredients[0].raw).toBe('320 g whole-wheat lasagne sheets, dry');
+    expect(normalizeRecipe(recipe('Mushroom stir-fry', [{ raw: '200 g brown rice, dry' }, { raw: '150 g mushrooms' }]), foodById).value.ingredients[0].raw).toBe('320 g brown rice, dry');
+  });
+  it('leaves a bake, fritters or a stuffed vegetable at the source amount', () => {
+    expect(normalizeRecipe(recipe('Green bean and rice bake', [{ raw: '150 g brown rice, dry' }, { raw: '500 g green beans' }]), foodById).value.ingredients[0].raw).toBe('150 g brown rice, dry');
+    expect(normalizeRecipe(recipe('Rice fritters', [{ raw: '150 g brown rice, dry' }]), foodById).value.ingredients[0].raw).toBe('150 g brown rice, dry');
+    expect(normalizeRecipe(recipe('Stuffed peppers', [{ raw: '150 g bulgur, dry' }, { raw: '600 g peppers' }]), foodById).value.ingredients[0].raw).toBe('150 g bulgur, dry');
+    expect(codes(recipeOf(recipe('Green bean and rice bake', [{ raw: '150 g brown rice, dry', fdcId: HOUSE_FOODS.brownRice }])))).not.toContain('PORTION_80');
+  });
+  it('counts bulgur, freekeh, farro and couscous as portion grains', () => {
+    for (const t of ['bulgur', 'bulgur wheat', 'freekeh', 'farro', 'couscous', 'pearl couscous']) expect(isPortionGrain(t), t).toBe(true);
+    expect(normalizeRecipe(recipe('Bulgur with roasted vegetables', [{ raw: '150 g bulgur, dry' }]), foodById).value.ingredients[0].raw).toBe('320 g bulgur, dry');
+  });
+});
+
+describe('one record per food keeps a distinct form', () => {
+  it('keeps pomegranate arils on their own record', () => {
+    for (const id of [83140226, 92006845]) {
+      expect(SAME_FOOD_RECORDS[id], String(id)).toBeUndefined();
+      expect(normalizeIngredient({ raw: '100 g pomegranate arils', fdcId: id, grams: 100 }, { foodById }).value.fdcId).toBe(id);
+    }
+  });
+});
+
+describe('the 80 g grain rule counts a separately cooked side grain', () => {
+  it('scales a rice side in its own group, and leaves rice mixed into a soup', () => {
+    const curry = normalizeRecipe(
+      main([{ raw: '400 g eggplant', group: 'For the curry base' }, { raw: '400 g chickpeas, cooked', group: 'For the curry base' }, { raw: '200 g brown basmati rice, dry', group: 'Side' }], { title: 'Indian eggplant and chickpea curry' }),
+      foodById,
+    );
+    expect(curry.value.ingredients.find((l) => /rice/.test(l.raw))!.raw).toBe('320 g brown basmati rice, dry');
+    const soup = normalizeRecipe(main([{ raw: '150 g brown rice, dry' }, { raw: '800 g tomatoes' }], { title: 'Tomato and rice soup' }), foodById);
+    expect(soup.value.ingredients[0].raw).toBe('150 g brown rice, dry');
+    const cakes = normalizeRecipe(main([{ raw: '300 g shrimp', group: 'For the shrimp cakes' }, { raw: '100 g brown jasmine rice, dry', group: 'For serving and sides' }], { title: 'Thai shrimp cakes', servings: 2 }), foodById);
+    expect(cakes.value.ingredients[1].raw).toBe('160 g brown jasmine rice, dry');
+  });
+});
+
+describe('canned pulses given as N x 400 g cans', () => {
+  it('convert to the dry weight at the drained share', () => {
+    const v = normalizeIngredient({ raw: '2 x 400 g cans chickpeas, drained' }, { foodById }).value;
+    expect(v.raw).toMatch(/^\d+ g chickpeas, dry$/);
+    expect(v.grams).toBeGreaterThan(160);
+    expect(v.grams).toBeLessThan(190);
+  });
+});
+
+describe('a butter swapped to olive oil drops the butter-only state words', () => {
+  it('keeps only the note words that fit oil', () => {
+    expect(normalizeIngredient({ raw: '40 g butter, cold, diced' }, { foodById }).value.raw).toBe('2 tbsp extra virgin olive oil');
+    const v = normalizeIngredient({ raw: '40 g butter, for the brown butter' }, { foodById }).value;
+    const p = parseIngredientLine(v.raw);
+    expect(forbiddenReason(p.item, foodById.get(v.fdcId!), p.note)).toBeNull();
+  });
+});
+
+describe('sugar becomes honey by weight', () => {
+  const fix = (raw: string) => normalizeIngredient({ raw }, { foodById }).value;
+  it('uses ¾ of the sugar weight', () => {
+    expect(fix('100 g sugar')).toMatchObject({ raw: '75 g honey', grams: 75 });
+    const spoon = fix('1 tbsp powdered sugar');
+    expect(spoon.raw).toBe('1 tsp honey');
+    expect(spoon.grams).toBeLessThan(8);
+    expect(fix('2 tbsp maple syrup').raw).toBe('2 tbsp honey');
+  });
+});
+
+describe('meat words in dish and shape names', () => {
+  it('does not read goose foot or Lúdláb as meat', () => {
+    expect(meatSuggestions('Cut into goose-foot shapes, as the Lúdláb cake is traditionally served. The goose foot pattern is the classic look.')).toEqual([]);
+    expect(meatSuggestions('Serve with roast goose.')).toEqual(['goose']);
   });
 });

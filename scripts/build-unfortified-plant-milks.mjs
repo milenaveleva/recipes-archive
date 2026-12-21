@@ -36,9 +36,11 @@ const FORTIFICANTS = ['calcium_mg', 'phosphorus_mg', 'potassium_mg', 'vitA_ug', 
 /** Unfortified record ← fortified USDA base drink, with the whole food it is made from. */
 const MILKS = [
   { fdcId: 9000101, base: 174832, source: 170567, description: 'Milk, almond, unsweetened, unfortified', kind: 'almond' },
-  { fdcId: 9000102, base: 1999630, source: 174270, description: 'Milk, soy, unsweetened, unfortified', kind: 'soy' },
-  { fdcId: 9000103, base: 2257046, source: 169705, description: 'Milk, oat, unsweetened, unfortified', kind: 'oat' },
+  { fdcId: 9000102, base: 1999630, source: 174270, description: 'Milk, soy, unsweetened, unfortified', kind: 'soy', gPerMl: 1.03 },
+  { fdcId: 9000103, base: 2257046, source: 169705, description: 'Milk, oat, unsweetened, unfortified', kind: 'oat', gPerMl: 1.03 },
 ];
+/** US cup in ml, for a density given as g/ml. */
+const CUP_ML = 236.588;
 
 log('→ reading USDA foods…');
 const usdaText = readFileSync(path('usda-foods.json'), 'utf8');
@@ -76,8 +78,11 @@ const records = MILKS.map((m) => {
   }
   log(`  ${m.description}: ${(share * 100).toFixed(1)} % ${src.description.toLowerCase()} by protein; ` +
     FORTIFICANTS.filter((k) => base.n[k] != null).map((k) => `${k} ${base.n[k]}→${n[k] ?? 'blank'}`).join(', '));
-  // One volume portion from the base drink's density (per100g.cup = cups per 100 g).
-  const gPerCup = base.per100g?.cup ? r(100 / base.per100g.cup, 1) : null;
+  // One volume portion from the base drink's density (per100g.cup = cups per 100 g), or from
+  // `gPerMl` when the base record carries no volume portion (the soy and oat drinks, ≈ 1.03 g/ml).
+  const gPerCup = base.per100g?.cup ? r(100 / base.per100g.cup, 1) : m.gPerMl ? r(m.gPerMl * CUP_ML, 1) : null;
+  const cup = gPerCup ? 100 / gPerCup : null;
+  const per100g = base.per100g ?? (cup ? { cup, flOz: cup * 8, tsp: cup * 48, tbsp: cup * 16 } : null);
   return {
     custom: {
       fdcId: m.fdcId,
@@ -88,7 +93,7 @@ const records = MILKS.map((m) => {
       n,
       source: `USDA ${m.base} with fortificants (${FORTIFICANTS.join(', ')}) replaced by USDA ${m.source} × ${r(share, 4)} (protein mass balance)`,
     },
-    usda: { fdcId: m.fdcId, description: m.description, n, category: base.category, nova: base.nova, ...(base.per100g ? { per100g: base.per100g } : {}) },
+    usda: { fdcId: m.fdcId, description: m.description, n, category: base.category, nova: base.nova, ...(per100g ? { per100g } : {}) },
   };
 });
 const ids = new Set(MILKS.map((m) => m.fdcId));

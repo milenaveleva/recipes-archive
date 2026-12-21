@@ -406,6 +406,7 @@ export function normalizeRows(
     exclude: r.excludeFromNutrition,
     cooking: r.userSetCooking ? r.cooking : null,
     proxyOk: r.proxyFdcId != null && r.proxyFdcId === r.selectedFdcId,
+    eatenFraction: r.eatenFraction ?? null,
   }));
   const steps = splitLines(form.instructions);
   const { value, changes } = normalizeRecipe(
@@ -430,6 +431,7 @@ export function normalizeRows(
       row.userSetCooking = true;
     }
     if (line.proxyOk) row.proxyFdcId = row.selectedFdcId;
+    if (line.eatenFraction != null) row.eatenFraction = line.eatenFraction;
     return row;
   });
   // The method is written back only when a step changed, so its own line structure survives.

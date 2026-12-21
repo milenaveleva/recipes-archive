@@ -272,7 +272,7 @@ const PART_RE = /\b(leaves|leaf|seeds?|kernels?|flowers?|blossoms?|greens|shoots
 const ITEM_PART_RE = /\b(leaves|leaf|seeds?|kernels?|flowers?|blossoms?|greens|shoots?|stems?|tops|sprouts?|peel|zest|rind|vine)\b/;
 /** Items whose usual food *is* a seed / leaf form, so a part word on the food is expected. */
 const PART_EXEMPT =
-  /\b(cumin|caraway|sesame|chia|flax|flaxseed|linseed|sunflower|poppy|hemp|fenugreek|nigella|anise|aniseed|fennel seed|mustard seed|cilantro|coriander|parsley|mint|basil|dill|sage|thyme|oregano|rosemary|tarragon|chive|bay|curry|kaffir|lime leaf|lime leaves|grape|vine|tea|lettuce|spinach|kale|chard|cabbage|bean sprout|alfalfa|mung|brussels|celery seed|cardamom|pomegranate|quinoa|buckwheat|amaranth|psyllium|pepita|lotus|cress|moringa|nettle|sorrel|purslane|perilla|shiso|turnip green|collard|beet green|dandelion|watercress|pea shoot|microgreen|herb|salad|endive|radicchio|frisee|mache|arugula|rocket|bok|choi|choy|pak|edamame|soybean|stevia|sweetener|erythritol|tahini|coconut|nut|almond|pistachio|cashew|walnut|pecan|hazelnut|peanut|macadamia|pine)s?\b/;
+  /\b(cumin|caraway|sesame|chia|flax|flaxseed|linseed|sunflower|poppy|hemp|fenugreek|nigella|anise|aniseed|fennel seed|mustard seed|cilantro|coriander|parsley|mint|basil|dill|sage|thyme|oregano|rosemary|tarragon|chive|bay|curry|kaffir|lime leaf|lime leaves|grape|vine|tea|lettuce|spinach|kale|chard|cabbage|bean sprout|alfalfa|mung|brussels|celery seed|cardamom|pomegranate|quinoa|buckwheat|amaranth|psyllium|pepita|lotus|cress|moringa|nettle|sorrel|purslane|perilla|shiso|turnip green|collard|beet green|dandelion|watercress|pea shoot|microgreen|herb|salad|endive|radicchio|frisee|mache|arugula|rocket|bok|choi|choy|pak|edamame|soybean|stevia|sweetener|erythritol|tahini|corn|sweetcorn|maize|coconut|nut|almond|pistachio|cashew|walnut|pecan|hazelnut|peanut|macadamia|pine)s?\b/;
 
 /** A specific false-friend match: the food is a different ingredient sharing a word. */
 export function falseFriend(item: string, description: string): string | null {
@@ -302,7 +302,9 @@ export function falseFriend(item: string, description: string): string | null {
   // the whole food, not a part, so they are removed first.
   const dPart = d
     .replace(/\([^)]*\)/g, ' ')
-    .replace(/\bmature seeds\b|\bwith(out)? (peel|skin|seeds)\b|\bseedless\b|\bleaf[- ]portion\b|\bgreen leaf\b|\bred leaf\b/g, ' ');
+    .replace(/\bmature seeds\b|\bwith(out)? (peel|skin|seeds)\b|\bseedless\b|\bleaf[- ]portion\b|\bgreen leaf\b|\bred leaf\b/g, ' ')
+    // Kernels or seeds a food is made with ("Wheat bread, with whole kernels") are an inclusion, not a part.
+    .replace(/\bwith (?:whole |\w+ )?(?:kernels?|seeds?)\b/g, ' ');
   const part = PART_RE.exec(dPart);
   if (part && !ITEM_PART_RE.test(i) && !PART_EXEMPT.test(i) && !PART_EXEMPT.test(dPart.split(',')[0])) {
     return `item matched to the ${part[1]} of the plant`;

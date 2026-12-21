@@ -69,7 +69,8 @@ const STOP = new Set([
 // NOT required in the all-tokens pass, so a quantity-descriptor use ("1 whole onion")
 // still resolves to the base food ("Onions, raw") at full confidence instead of dropping
 // to the relaxed pass. searchFoods retries requiring only the non-optional tokens.
-const OPTIONAL = new Set(['whole']);
+// "unsweetened" is the same kind of descriptor: most plain foods (gelatin, nuts) never say it.
+const OPTIONAL = new Set(['whole', 'unsweetened']);
 // NB: words that distinguish one food from another (e.g. "smoked", "toasted",
 // colours, "sweet") are NOT stopwords — they are identity, and under the
 // all-tokens-required rule they correctly steer "smoked salmon" to the smoked
@@ -107,6 +108,7 @@ const SYNONYMS = new Map<string, string>([
   ['yoghurt', 'yogurt'], // British spelling → USDA "Yogurt"
   ['chilli', 'chili'], // British spelling → USDA "chili"
   ['portobello', 'portabella'], // USDA spells it "portabella"
+  ['gelatine', 'gelatin'], // British spelling → USDA "Gelatin"
 ]);
 
 // Whole-phrase query aliases, applied to the query text before tokenizing, for dishes
@@ -133,6 +135,8 @@ const QUERY_ALIASES: [RegExp, string][] = [
   [/\b(?:unsweetened\s+)?(?:(?:shredded|desiccated|dried)\s+coconut|coconut\s+(?:flakes|chips))\b/gi, 'coconut meat dried desiccated'],
   // Kelp noodles are made of kelp ("Seaweed, kelp, raw").
   [/\bkelp\s+noodles?\b/gi, 'seaweed kelp'],
+  // USDA and the national tables call a vegetable stock a broth; "stock" alone is a veal or poultry fond.
+  [/\b(vegetable|veggie)\s+stock\b/gi, 'vegetable broth'],
   // Cauliflower or broccoli "rice" is the grated vegetable.
   [/\b(cauliflower|broccoli)\s+rice\b/gi, '$1'],
 ];
@@ -217,7 +221,7 @@ function scoreMatch(queryTokens: string[], food: FoodRecord, requireAll: boolean
  *   - a fresh or raw plant record for a line that asks for a dried, ground or powdered one,
  *     which instead favours the dried record ("dried thyme" → "Spices, thyme, dried").
  */
-const FORM_WORDS = /\b(flour|starch|paste|butter|meal|powder|juices?|oil|sauce|chips|leaves|leaf|greens|tops|peel|sprouts?|concentrate|puree|jam|jelly|syrup|nectar|cones?|soup|liquid|pickled?|seeds?|bran|germ|crackers?|bread|cake|pie|muffins?)\b/g;
+const FORM_WORDS = /\b(noodles?|flour|starch|paste|butter|meal|powder|juices?|oil|sauce|chips|leaves|leaf|greens|tops|peel|sprouts?|concentrate|puree|jam|jelly|syrup|glaze|nectar|cones?|soup|liquid|pickled?|seeds?|bran|germ|crackers?|bread|cake|pie|muffins?)\b/g;
 /** A skin-only record ("Potatoes, raw, skin"), or one without the skin the plain food keeps. */
 const SKIN_PART = /(?<!\b(?:with|and|includes) )\bskins?\b/;
 const STATE_WORDS = /\b(cooked|boiled|canned|fried|roasted|toasted|baked|stewed|sauteed|steamed|drained|microwaved|frozen|dehydrated|dried|sweetened|candied|salted|with salt)\b/g;
@@ -226,6 +230,10 @@ const DRY_QUERY = /(?<!sun[- ])\b(dried|ground|powder(?:ed)?)\b/;
 const WHOLE_FOOD_PHRASE = /\b(?:with(?:out)?|and) (?:peel|skin)\b|\bmature seeds\b|\bflesh and skin\b|\bskin on\b/g;
 const DRY_FOOD = /\b(dried|ground|powder(?:ed)?|dehydrated|spices)\b/;
 const PLANT_CATEGORY = /^(Vegetables|Fruits|Spices and Herbs)/;
+/** A flavour a record adds after its identity ("Yogurt, Greek, strawberry, nonfat"). */
+const FLAVOUR_WORDS = /\b(strawberry|strawberries|vanilla|chocolate|blueberry|raspberry|peach|cherry|banana|lemon|honey|coffee|caramel|mango|fruit|flavou?red)\b/g;
+/** A stand-in or a mix rather than the food itself ("Feta, plant-based (vegan)", "Juice, apple and grape blend"). */
+const STAND_IN_WORDS = /\b(plant-based|vegan|imitation|substitute|dairy-free|non-dairy|blend)\b/g;
 
 function words(text: string, re: RegExp): Set<string> {
   return new Set([...text.matchAll(re)].map((m) => m[1].replace(/s$/, '')));
@@ -243,11 +251,21 @@ function formAdjust(queryText: string, food: FoodRecord): number {
   // The line asks for the peel or skin ("lemon zest") and the record leaves it out.
   if (/\bwithout (peel|skin)\b/.test(d) && (qForms.has('peel') || /\bskins?\b/.test(q))) adj -= 0.25;
   if (SKIN_PART.test(d) && !SKIN_PART.test(q)) adj -= 0.1;
+  // A flavour or a stand-in the line does not name: the plain food is meant.
+  const afterIdentity = d.split(',').slice(1).join(',');
+  if ([...words(afterIdentity, FLAVOUR_WORDS)].some((w) => !q.includes(w))) adj -= 0.25;
+  if (words(d, STAND_IN_WORDS).size && !words(q, STAND_IN_WORDS).size) adj -= 0.35;
+  // A mix of two foods ("Juice, apple & blackcurrant") when the line names one.
+  if (/\s&\s/.test(d) && !/&|\band\b/.test(q)) adj -= 0.35;
+  // A sweet potato record for a plain potato line ("Starch, sweet potato" for "potato starch").
+  if (/\bsweet potato/.test(d) && !/\bsweet\b/.test(q)) adj -= 0.3;
   const qStates = words(q, STATE_WORDS);
   // Dried is the plain state of seeds, nuts, spices, pulses and grains; only a dried fruit
   // or vegetable is a distinct form.
   const driedIsForm = /^(Fruits|Vegetables)/.test(food.category ?? '');
-  const extraStates = [...words(d.replace(/\b(?:not |un)sweetened\b|\bunsalted\b/g, ' '), STATE_WORDS)].filter((w) => !qStates.has(w) && !(w === 'dried' && (DRY_QUERY.test(q) || !driedIsForm)));
+  // A shop juice is canned or bottled; that state names no other form of it.
+  const dStates = /\bjuice\b/.test(d) && /\bjuice\b/.test(q) ? d.replace(/\bcanned or bottled\b/g, ' ') : d;
+  const extraStates = [...words(dStates.replace(/\b(?:not |un)sweetened\b|\bunsalted\b/g, ' '), STATE_WORDS)].filter((w) => !qStates.has(w) && !(w === 'dried' && (DRY_QUERY.test(q) || !driedIsForm)));
   adj -= Math.min(0.2, extraStates.length * 0.1);
   if (DRY_QUERY.test(q)) {
     if (DRY_FOOD.test(d)) adj += 0.1;

@@ -324,6 +324,19 @@ describe('edit round-trip keeps proxyOk and the source kcal', () => {
     expect(toRecipeMarkdown(draft)).toMatch(/eatenFraction: 0.3/);
   });
 
+  it('keeps eatenFraction on a row the house-rule fixes rewrite', () => {
+    const rows = linesToRows('60 ml olive oil, for frying');
+    rows[0] = { ...rows[0], eatenFraction: 0.3 };
+    const fixed = normalizeRows(rows, { ...EMPTY_FORM, title: 'Fried fish', servings: 2, course: 'Main Course' });
+    expect(fixed.rows[0]).toMatchObject({ raw: '4 tbsp olive oil, for frying', grams: 54, eatenFraction: 0.3 });
+  });
+
+  it('weighs an oat-milk line given in ml', () => {
+    const row = buildRow('250 ml oat milk, unsweetened');
+    Object.assign(row, selectMatch(row, 9000103));
+    expect(row.grams).toBeCloseTo(257.5, 0);
+  });
+
   it('re-emits a stored proxyOk while the reviewed match stays selected', () => {
     // leeks (169246) as a reviewed stand-in for ramsons
     const stored = [{ raw: '100 g ramsons', item: 'ramsons', fdcId: 169246, grams: 100, proxyOk: true }];
@@ -655,7 +668,7 @@ describe('validateRows (the /add live validation gate)', () => {
 });
 
 describe('normalizeRows (house-rule auto-fixes on /add import, paste and manual entry)', () => {
-  const form = (extra: Partial<typeof EMPTY_FORM> = {}) => ({ ...EMPTY_FORM, title: 'Stew', servings: 4, course: 'Main Course', ...extra });
+  const form = (extra: Partial<typeof EMPTY_FORM> = {}) => ({ ...EMPTY_FORM, title: 'Pasta with greens', servings: 4, course: 'Main Course', ...extra });
   const gate = (rows: ReturnType<typeof linesToRows>, f: typeof EMPTY_FORM) => {
     const resolved = rowsToResolved(rows);
     return validateRows(rows, f, resolved, computeNutrition(rows, f.servings, resolved));

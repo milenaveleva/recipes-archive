@@ -9,8 +9,9 @@
  *     meat broth, stock, fat or gelatin is allowed), cow's milk, butter/ghee, coconut oil, dairy cream /
  *     sour cream / crème fraîche, mayonnaise, any alcohol (wine vinegar, mirin, sake and
  *     rice vinegar are not), refined grains (white rice, white pasta and noodles, white
- *     flour, white bread and breadcrumbs; plain couscous and gnocchi are allowed) and every
- *     sweetener but honey. Read from the line text and the matched food.
+ *     flour, white bread and breadcrumbs; plain couscous, gnocchi, starches and corn products
+ *     are allowed) and every sweetener but honey. Read from the ingredient item and the matched
+ *     food; a note can clear a line ("flour, whole-wheat") but never forbid one.
  *   - FORBIDDEN_WORDING [error]: "handful", "≈" conversion notes, substitution annotations
  *     ("in place of", "instead of", …), and "dried"/"uncooked" on a staple (the lists say "dry").
  *   - KITCHEN_EQUIPMENT [error]: baking paper, foil, cling film, string, jars listed as ingredients
@@ -18,7 +19,8 @@
  *   - NOT_DRY_STAPLE [error]: a grain, pasta or pulse listed canned/cooked instead of as the
  *     dry record, its note just "dry" and its soaking and cooking a method step
  *     ("82 g chickpeas, dry" + "Soak the chickpeas … simmer until tender").
- *   - PORTION_80 [error]: a main course's single pasta/grain line is not 80 g dry per serving.
+ *   - PORTION_80 [error]: a main course's single pasta/grain line is not 80 g dry per serving,
+ *     when the grain is the base of the dish (`grainIsBase`).
  *   - DRINK_WATER [error; warn for a drink with no liquid]: in a drink the water and ice
  *     that are drunk count, and tea leaves / coffee are the brewed record.
  *   - OLIVE_OIL_UNIT, GINGER_UNIT, SOY_SAUCE_SALT, FORTIFIED_PLANT_MILK, FULL_FAT_COCONUT_MILK, EGG_COUNT [warn]: olive oil stored in another unit than tbsp/tsp,
@@ -52,6 +54,21 @@ export function fold(text: string | null | undefined): string {
     .replace(/[’‘]/g, "'");
 }
 
+/**
+ * A line's ingredient itself, folded: the item without a parenthetical or a purpose clause
+ * ("water for cooking the rice" → "water", "honey (for the chocolate cream)" → "honey").
+ * A note or purpose names what the ingredient is used for, never what it is, so the house
+ * rules read only this.
+ */
+export function ingredientCore(item: string | null | undefined): string {
+  return fold(item)
+    .replace(/\([^)]*\)?/g, ' ')
+    .replace(/[,;].*$/, ' ')
+    .replace(/\s+(?:for|to (?:serve|taste|garnish|finish|decorate|sprinkle|drizzle|brush|grease|dust|top))\b.*$/, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 /** Plain drinking water (bottled / tap) — the only food a water line may match. */
 export function isPlainWater(description: string): boolean {
   return /^(water, (bottled|tap|municipal|well)|beverages, water\b)/i.test(description);
@@ -76,6 +93,8 @@ const MEAT_ALLOWED = [
   /\b(vegan|vegetarian|plant[- ]based|meatless|meat[- ]free|soy|soya|tofu|seitan|veggie|vegetable|mushroom|jackfruit|imitation|faux|mock|lentil|bean|chickpea)\s+(\w+\s+)?(chicken|beef|pork|bacon|ham|sausages?|meatballs?|mince|meat|chorizo|salami|burgers?|steaks?|cutlets?)\b/g,
   /\bchicken of the woods\b|\blamb'?s lettuce\b|\blambs lettuce\b|\bbeef(steak)? tomato(es)?\b|\bduck eggs?\b|\bquail eggs?\b|\bhot ?dog (buns?|rolls?)\b/g,
   /\b(coconut|crab|lobster|nut|walnut|pecan|mussel|shrimp|prawn|clam|scallop|oyster|squid|octopus|fish|crayfish|langoustine|sea urchin) ?meat\b/g,
+  // Dish and shape names: Lúdláb ("goose foot") cake, goosefoot (a leaf vegetable).
+  /\bgoose[- ]?f(oo|ee)t\b|\bludlab\b/g,
   /\bmeat[- ]free\b|\bmeatless\b|\bwithout (any )?meat\b|\bno meat\b|\bmeaty\b|\bmeat (substitutes?|alternatives?|analogues?|replacements?)\b|\bmeat-style\b|\bmeatball[- ]sized\b/g,
 ];
 const MEAT_CATEGORY = /^(Poultry Products|Beef Products|Pork Products|Lamb, Veal, and Game Products|Sausages and Luncheon Meats)$/;
@@ -92,9 +111,13 @@ export function meatWord(text: string): string | null {
 }
 
 const PLANT_MILK = /\b(oat|almond|soy|soya|coconut|rice|cashew|hazelnut|pea|hemp|plant[- ]based|vegan|macadamia|walnut|pistachio|quinoa|flax|spelt|nut|tiger ?nut|grain|chocolate oat)\s+(milk|drink)\b/g;
-const MILK_ALLOWED = /\bbutter ?milk\b|\bmilk chocolate\b|\bmilk kefir\b|\bkefir\b|\bmilk thistle\b|\bbreast ?milk\b/g;
+const MILK_ALLOWED = /\bmilk (bread|loaf|loaves|rolls?|buns?)\b|\bbutter ?milk\b|\bmilk chocolate\b|\bmilk kefir\b|\bkefir\b|\bmilk thistle\b|\bbreast ?milk\b/g;
+/** Allowed dairy made from milk: in a line naming one, "milk" only says what it is made of
+ *  ("whole-milk Greek yogurt", "sheep's milk feta", "buffalo milk mozzarella"). */
+const MILK_PRODUCT =
+  /\b(yogh?urts?|kefir|skyr|labneh|quark|cheeses?|feta|mozzarella|ricotta|burrata|halloumi|paneer|cottage|mascarpone|parmesan|pecorino|manchego|brie|camembert|gouda|cheddar|haloumi|tvarog|curd)\b/;
 const NUT_BUTTER =
-  /\b(peanut|almond|cashew|hazelnut|nut|seed|sesame|sunflower|pistachio|pumpkin seed|cocoa|cacao|shea|apple|coconut|soy|plant[- ]based|vegan|macadamia|walnut|pecan)\s+butter\b|\bbutter ?beans?\b|\bbutter ?nut\b|\bbutterhead\b|\bbutter lettuce\b|\bbutterbur\b/g;
+  /\b(peanut|almond|cashew|hazelnut|nut|seed|sesame|sunflower|pistachio|pumpkin seed|cocoa|cacao|shea|apple|coconut|soy|plant[- ]based|vegan|macadamia|walnut|pecan|plum|apricot|pear|pumpkin|prune|quince|peach|fig|cherry|damson|fruit|berry|mango|date)\s+butter\b|\bbutter ?beans?\b|\bbutter ?nut\b|\bbutterhead\b|\bbutter lettuce\b|\bbutterbur\b/g;
 const CREAM_ALLOWED =
   /\bice ?cream\b|\bcream cheese\b|\bcoconut cream\b|\bcream of\b|\bcashew cream\b|\b(plant[- ]based|vegan|soy|soya|oat|rice|almond|coconut|cashew)\s+([\w-]+\s+)?(cream|creme fraiche|sour cream)\b|\bcream crackers?\b|\bsalad cream\b|\bsour cream and onion\b/g;
 const ALCOHOL =
@@ -106,21 +129,41 @@ const VINEGAR_ALTERNATIVE = /\b(apple )?(cider|(red |white )?wine)\b(?=\s*(or|an
 
 const PASTA_SHAPE =
   /\b(pasta|spaghetti(ni)?|penne|fusilli|linguine|tagliatelle|orecchiette|macaroni|lasagne|lasagna|farfalle|rigatoni|orzo|fettuccine|conchiglie|pappardelle|tortiglioni|paccheri|ditalini|bucatini|casarecce|gemelli|cavatappi|strozzapreti|trofie|tagliolini|capellini|vermicelli|ziti|mafaldine|lumache|pipe rigate|radiatori|maccheroni)\b/;
-const WHOLE = /\bwhole[- ]?(wheat|meal|grain|spelt)\b|\bwholemeal\b|\bwholegrain\b|\bwholewheat\b|\bbrown\b|\bwild\b|\bblack\b|\bred rice\b|\bspelt\b|\bbuckwheat\b|\bsoba\b|\brye\b|\blentil\b|\bchickpea\b|\bbean\b|\bpea\b|\bedamame\b|\bkonjac\b|\bshirataki\b|\bzucchini\b|\bcourgette\b|\bglass\b|\bcellophane\b|\bmung\b|\bsweet potato\b|\bkelp\b|\btofu\b|\bmillet\b|\bquinoa\b|\bteff\b|\bsorghum\b|\bamaranth\b|\boat\b|\bbarley\b|\bkamut\b|\bgluten[- ]free\b/;
+const WHOLE = /\bwhole[- ]?(wheat|meal|grain|spelt)\b|\bwholemeal\b|\bwholegrain\b|\bwholewheat\b|\bbrown\b|\bwild\b|\bblack\b|\bred rice\b|\bspelt\b|\bbuckwheat\b|\bsoba\b|\brye\b|\blentil\b|\bchickpea\b|\bbean\b|\bpea\b|\bedamame\b|\bkonjac\b|\bshirataki\b|\bzucchini\b|\bcourgette\b|\bglass\b|\bcellophane\b|\bmung\b|\bsweet potato\b|\bkelp\b|\btofu\b|\bmillet\b|\bquinoa\b|\bteff\b|\bsorghum\b|\bamaranth\b|\boat\b|\bbarley\b|\bkamut\b|\bgluten[- ]free\b|\bcorn\b|\bmaize\b|\bpolenta\b|\bcornmeal\b/;
 const NOT_GRAIN_RICE =
-  /\brice (paper|vinegar|wine|flour|milk|drink|cakes?|crackers?|syrup|bran|noodle soup)\b|\b(cauliflower|broccoli|puffed) rice\b|\briced\b|\brice[- ]based\b|\bpasta (cooking )?water\b|\bpasta sauce\b|\bspaghetti squash\b/g;
+  /\brice (paper|vinegar|wine|flour|starch|milk|drink|cakes?|crackers?|syrup|bran|noodle soup)\b|\b(cauliflower|broccoli|puffed) rice\b|\briced\b|\brice[- ]based\b|\bpasta (cooking )?water\b|\bpasta sauce\b|\bspaghetti squash\b/g;
 const FLOUR_OK =
   /\b(whole[- ]?(wheat|meal|grain)|wholemeal|wholegrain|wholewheat|spelt|rye|buckwheat|chickpea|gram|besan|almond|coconut|oat|rice|corn|maize|potato|tapioca|cassava|arrowroot|chestnut|hazelnut|teff|quinoa|millet|sorghum|amaranth|barley|lentil|pea|banana|semolina|durum|cornflour|cornstarch|flaxseed|linseed|psyllium|soy|soya|tigernut|acorn|gluten[- ]free)\b/;
 const SWEETENER =
-  /\b(sugars?|syrups?|molasses|treacle|jaggery|agave|stevia|erythritol|xylitol|sweeteners?|dextrose|glucose|fructose|sucrose|caramel|panela|muscovado|demerara|piloncillo|condensed milk|dulce de leche|maltodextrin|sucralose|aspartame|saccharin|isomalt|maltitol|monk ?fruit)\b/;
+  /\b(sugars?|syrups?|molasses|treacle|jaggery|agave|stevia|erythritol|xylitol|sweeteners?|dextrose|glucose|fructose|sucrose|panela|muscovado|demerara|piloncillo|condensed milk|dulce de leche|maltodextrin|sucralose|aspartame|saccharin|isomalt|maltitol|monk ?fruit)\b|\b(caramels?)(?=\s*$|\s+(?:sauce|syrup|topping|drizzle|candies|candy|chips|bits|pieces|chews)\b)/;
+/** Allowed: sweetener words that name no sweetener, and a honey syrup / caramel / glaze (its sweetener is honey). */
 const SWEETENER_ALLOWED =
-  /\b(pomegranate|date|grape|carob) molasses\b|\bsugar[- ]?snap\b|\bsnap peas?\b|\bno[- ]added[- ]sugars?\b|\bsugar[- ]free\b|\bno sugar\b|\bwithout sugar\b|\bunsweetened\b|\bsugar beets?\b|\bsugar ?(pumpkin|loaf)\b|\bsugarloaf\b/g;
+  /\b(pomegranate|date|grape|carob) molasses\b|\bsugar[- ]?snap\b|\bsnap peas?\b|\bno[- ]added[- ]sugars?\b|\bsugar[- ]free\b|\bno sugar\b|\bwithout sugar\b|\bunsweetened\b|\bsugar beets?\b|\bsugar ?(pumpkin|loaf)\b|\bsugarloaf\b|\bhoney[- ](syrup|caramel|glaze|water|sauce|drizzle)s?\b|\b(syrup|caramel|glaze)s? (made )?(of|from|with) honey\b/g;
 
 const strip = (text: string, re: RegExp) => text.replace(re, ' ');
 
-/** Why a line is forbidden by the house rules, or null. */
-export function forbiddenReason(itemText: string, food?: FoodRecord): string | null {
-  const t = fold(itemText);
+/** A note's descriptive words, without its purpose clauses and amounts ("whole-wheat, for the base" → "whole-wheat"). */
+function noteWords(note: string | null | undefined): string {
+  return fold(note)
+    .split(/[,;()]/)
+    .map((seg) => seg.trim())
+    .filter((seg) => seg && !/^(for|to|plus|about|approx|optional|or|\d)/.test(seg))
+    .join(' ');
+}
+
+/**
+ * Why a line is forbidden by the house rules, or null. The line's item decides ("honey, for
+ * the chocolate cream" is honey); its note can only clear it, when it names the allowed form
+ * ("flour, whole-wheat"), never forbid it. Purpose clauses in the note are not read.
+ */
+export function forbiddenReason(itemText: string, food?: FoodRecord, note?: string | null): string | null {
+  const t = ingredientCore(itemText);
+  const why = itemReason(t, food);
+  const n = why ? noteWords(note) : '';
+  return why && n && !itemReason(`${t} ${n}`, food) ? null : why;
+}
+
+function itemReason(t: string, food?: FoodRecord): string | null {
   const d = fold(food?.description);
   const meat = meatWord(t);
   if (meat) return `meat ("${meat}")`;
@@ -128,7 +171,7 @@ export function forbiddenReason(itemText: string, food?: FoodRecord): string | n
     return `meat (matched "${food.description}")`;
   }
 
-  const milkText = strip(strip(t, PLANT_MILK), MILK_ALLOWED);
+  const milkText = MILK_PRODUCT.test(t) ? strip(t, /\bmilk\b/g) : strip(strip(t, PLANT_MILK), MILK_ALLOWED);
   if (/\bmilk\b/.test(milkText) && !/\b(coconut|condensed)\b/.test(milkText)) return "cow's milk (use unsweetened oat milk)";
   if (/^milk,/.test(d) && !/\b(oat|almond|soy|soya|rice|coconut|cashew|hemp|pea|buttermilk|plant)\b/.test(d) && milkText === t) {
     return `cow's milk (matched "${food!.description}")`;
@@ -161,7 +204,7 @@ export function forbiddenReason(itemText: string, food?: FoodRecord): string | n
 
   const sweetText = strip(t, SWEETENER_ALLOWED);
   const sweet = SWEETENER.exec(sweetText);
-  if (sweet) return `sweetener ("${sweet[1]}"; honey is the only sweetener)`;
+  if (sweet) return `sweetener ("${sweet[1] ?? sweet[2]}"; honey is the only sweetener)`;
   if (/^(sugars?|syrups?|sweeteners?|molasses)\b|^candies, caramel/.test(d) && sweetText === t && !/\bhoney\b/.test(t)) {
     return `sweetener (matched "${food!.description}")`;
   }
@@ -206,13 +249,13 @@ const NOT_STAPLE =
 
 /** Whether a line's item is a staple (grain, pasta, rice or dried pulse). */
 export function isStaple(item: string): boolean {
-  const t = fold(item);
+  const t = ingredientCore(item);
   if (NOT_STAPLE.test(t)) return false;
   return GRAIN.test(t) || LEGUME.test(t);
 }
 /** Whether a line's item is a grain or pasta weighed for the 80 g main-course portion. */
 export function isPortionGrain(item: string): boolean {
-  const t = fold(item);
+  const t = ingredientCore(item);
   return !NOT_STAPLE.test(t) && GRAIN.test(t);
 }
 
@@ -280,6 +323,43 @@ export function portionGrainLine<T extends ValidatableIngredient>(ings: T[], ser
 /** Main-course recipes exempt from the 80 g rule (a pasta frittata uses leftover pasta as a binder). */
 const PORTION_EXEMPT_TITLE = /\bfrittata\b/i;
 
+/** A title naming a grain, pasta or grain dish. */
+const GRAIN_DISH_TITLE = new RegExp(
+  `${GRAIN.source}|\\b(risotto|pilaf|pilau|plov|paella|biryani|jambalaya|fried rice|congee|tabbouleh|mac(aroni)? (and|&|n) cheese|ramen|pho|pad thai|lo mein|chow mein|gnocchi|polenta)\\b`,
+);
+/** A title naming a dish that only contains some grain: a bake, fritter, casserole, gratin, patty, croquette, stuffed vegetable or soup. */
+const GRAIN_INSIDE_TITLE =
+  /\b(bakes?|rakott|fritters?|casseroles?|gratins?|patt(y|ies)|croquettes?|cakes|burgers?|balls|stuffed|filled|soups?|chowders?|broth)\b/;
+
+/** An ingredient group holding a separately cooked side ("Side", "To serve", "For serving"). */
+const SIDE_GROUP = /\b(sides?|serv(e|ing)|accompaniments?)\b/;
+
+/**
+ * Whether the main course's grain line is the base of the dish, so the 80 g-per-serving rule
+ * applies. A separately cooked side grain (its own "Side" / "To serve" / "Rice" group, or a
+ * "to serve" note) always counts, whatever the dish. Otherwise the title must not name a dish
+ * that merely contains some grain (a bake, fritter, casserole, gratin, patty, croquette,
+ * stuffed vegetable or soup), and either names the grain, pasta or a grain dish, or the grain
+ * is the heaviest ingredient by dry weight. `dryGrams` gives each line's dry weight, or null
+ * when unknown.
+ */
+export function grainIsBase(title: string | undefined, grainIndex: number, dryGrams: (number | null)[], grainGroup?: string | null): boolean {
+  // `grainGroup`: the grain line's group name and note.
+  const t = fold(title);
+  if (SIDE_GROUP.test(fold(grainGroup)) || GRAIN.test(fold(grainGroup))) return true;
+  if (GRAIN_INSIDE_TITLE.test(t)) return false;
+  if (GRAIN_DISH_TITLE.test(t)) return true;
+  const g = dryGrams[grainIndex] ?? 0;
+  return dryGrams.every((d, i) => i === grainIndex || d == null || d <= g);
+}
+
+/** Dry weight of a line: its grams less the matched food's water (the grams themselves when the food is unknown). */
+function dryWeight(grams: number | null | undefined, food?: FoodRecord): number | null {
+  if (grams == null) return null;
+  const w = food?.n?.water_g;
+  return w != null ? grams * (1 - w / 100) : grams;
+}
+
 /** The house-rule findings for one recipe. `recipe.body` (method + tips markdown) feeds MEAT_SUGGESTION. */
 export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number, FoodRecord>): HouseIssue[] {
   const out: HouseIssue[] = [];
@@ -290,7 +370,7 @@ export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number,
   ings.forEach((ing, idx) => {
     const item = ing.item || ing.raw;
     const food = ing.fdcId != null ? foodById.get(ing.fdcId) : undefined;
-    const why = forbiddenReason(`${item} ${ing.note ?? ''}`, food);
+    const why = forbiddenReason(item, food, ing.note);
     if (why) out.push({ severity: 'error', code: 'FORBIDDEN_INGREDIENT', ingredientIndex: idx, message: `${label(ing)}: ${why}` });
     if (isKitchenKit(item)) out.push({ severity: 'error', code: 'KITCHEN_EQUIPMENT', ingredientIndex: idx, message: `${label(ing)}: kitchen kit, not an ingredient; drop the line` });
     for (const w of wordingProblems(ing)) out.push({ severity: 'error', code: 'FORBIDDEN_WORDING', ingredientIndex: idx, message: `${label(ing)}: ${w}` });
@@ -326,7 +406,8 @@ export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number,
   if (course === 'main' && !PORTION_EXEMPT_TITLE.test(recipe.title ?? '')) {
     const servings = recipe.servings ?? 4;
     const grain = portionGrainLine(ings, servings);
-    if (grain) {
+    const dry = ings.map((i) => (i.excludeFromNutrition ? null : dryWeight(i.grams, i.fdcId != null ? foodById.get(i.fdcId) : undefined)));
+    if (grain && grainIsBase(recipe.title, grain.index, dry, `${grain.ing.group ?? ''} ${grain.ing.note ?? ''}`)) {
       const want = servings * MAIN_GRAMS_PER_SERVING;
       if (Math.abs(grain.ing.grams! - want) > PORTION_TOLERANCE_G) {
         out.push({
@@ -513,6 +594,8 @@ export interface NormalizableLine {
   exclude?: boolean;
   cooking?: string | null;
   proxyOk?: boolean;
+  /** The eaten share of a mostly discarded ingredient (a brine, a frying oil); kept by every fix. */
+  eatenFraction?: number | null;
   group?: string;
 }
 
@@ -557,6 +640,7 @@ export const HOUSE_FOODS = {
   almondMilk: 9000101,
   soyMilk: 9000102,
   coconutMilk: 9000104,
+  vanillaExtract: 173471,
 } as const;
 
 /** USDA coconut-milk records the house rules move to reduced-fat coconut milk (canned, frozen, raw). */
@@ -754,15 +838,32 @@ export const STAPLES: readonly StapleRecord[] = [
     cookedDm: 38.2,
     dryDm: 91.8,
     legume: false,
-    otherVariety: /\b(noodles?|udon|ramen|somen|spelt|lentil|chickpea|gluten[- ]free)\b/,
+    otherVariety: /\b(noodles?|udon|ramen|somen|spelt|lentil|chickpea|bean|pea|gluten[- ]free|corn|maize|quinoa|millet|buckwheat|couscous|bulgu?h?r|freekeh|farro)\b/,
   },
 ];
 
 /** USDA "Pasta, fresh-refrigerated, plain, as purchased". */
 const FRESH_PASTA_ID = 169727;
 
-/** Drained weight of one standard 400 g can of pulses. */
+/** A standard can of pulses: 400 g of contents (solids and liquid), 240 g drained. */
+const CAN_GROSS_G = 400;
 const CAN_DRAINED_G = 240;
+/**
+ * A canned-pulse weight at or above this many grams per can is the can's gross contents and is
+ * converted at the drained share (240 / 400); below it the weight is already drained
+ * ("510 g canned kidney beans (2 cans)" is 255 g a can, so 510 g drained → ≈ 185 g dry).
+ * The cut sits between the drained (240 g) and the gross (400 g) weight of one can.
+ */
+const CAN_GROSS_MIN_G = 320;
+
+/** Cans or tins a line names ("2 cans", "(2 × 400 g tins)", "1 can"), or null. */
+function canCount(raw: string, p: ReturnType<typeof parseIngredientLine>): number | null {
+  const t = fold(raw);
+  if (!/\b(cans?|tins?)\b/.test(t)) return null;
+  if (/^(cans?|tins?)$/i.test(p.unit ?? '') && p.quantity != null) return p.quantity;
+  const n = /(\d+(?:[.,]\d+)?)\s*(?:x\s*[\d.,]+\s*g\s*)?(?:cans?|tins?)\b/.exec(t);
+  return n ? Number(n[1].replace(',', '.')) : 1;
+}
 
 /* ---- formatting ---- */
 
@@ -799,6 +900,28 @@ export function isFreshGinger(item?: string | null, note?: string | null, unit?:
 
 /** Lines whose missing amount is deliberate (to taste, optional, a garnish). */
 const NO_AMOUNT_LINE = /\b(to taste|optional|to serve|for serving|garnish|as needed|if needed|a little|a pinch)\b/i;
+
+/**
+ * Honey for a dry sugar, by weight: honey is about 80 % sugars, and its fructose tastes sweeter
+ * than sucrose, so ¾ of the sugar's weight sweetens about as much.
+ */
+const HONEY_PER_SUGAR = 0.75;
+const HONEY_G_PER_TBSP = 21;
+const SUGAR_G_PER_ML = 0.85;
+const POWDERED_SUGAR_G_PER_ML = 0.53;
+
+/** Honey in spoons: tbsp in ½ steps, tsp (½ steps) under ½ tbsp. */
+function honeyAmount(grams: number): string {
+  const tbsp = grams / HONEY_G_PER_TBSP;
+  if (tbsp < 0.5) return `${qty(Math.max(0.5, Math.round(tbsp * 3 * 2) / 2))} tsp`;
+  return `${qty(Math.round(tbsp * 2) / 2)} tbsp`;
+}
+
+/** A sugar line used only for dusting ("icing sugar, for dusting"). */
+const DUSTING = /\b(for|to) dust(ing)?\b|\bdusting\b/;
+/** One sachet of vanilla sugar and the vanilla extract that replaces it (1 tsp). */
+const VANILLA_SUGAR_SACHET_G = 8;
+const VANILLA_EXTRACT_G_PER_TSP = 4.2;
 
 /** Grams of olive oil per tablespoon. */
 export const OLIVE_OIL_G_PER_TBSP = 13.5;
@@ -846,6 +969,12 @@ function stripAnnotations(raw: string): string {
 /** Words of a butter note that make no sense on oil. */
 const BUTTER_NOTE = /^(melted|softened|cold|cubed|diced|chilled|at room temperature|room temperature|unsalted|salted|cut into (small )?(pieces|cubes)|grated|for greasing|plus extra for greasing)$/i;
 
+/** A butter line's note for its olive oil: the butter-only state words ("cold, diced") left out. */
+function oilNote(note: string | null): string | null {
+  const kept = (note ?? '').split(/\s*,\s*|\s+and\s+/).filter((seg) => seg && !BUTTER_NOTE.test(seg.trim()));
+  return kept.length ? kept.join(', ') : null;
+}
+
 interface LineContext {
   course: ReturnType<typeof normalizeCourse>;
   foodById?: Map<number, FoodRecord>;
@@ -890,12 +1019,19 @@ export function normalizeIngredient(
 
   const stripped = stripAnnotations(cur.raw);
   if (stripped !== cur.raw) set({ raw: stripped }, 'annotation removed');
+  // "2 x 400 g cans chickpeas" → "800 g canned chickpeas (2 cans)", which the dry conversion reads.
+  const multiCan = /^(\d+)\s*[x×]\s*(\d+(?:[.,]\d+)?)\s*g\s+(cans?|tins?)\s+(?:of\s+)?([^,(]+)(.*)$/i.exec(cur.raw);
+  if (multiCan && isStaple(multiCan[4])) {
+    const n = Number(multiCan[1]);
+    const each = Number(multiCan[2].replace(',', '.'));
+    set({ raw: `${roundG(n * each)} g canned ${multiCan[4].trim()} (${n} ${n === 1 ? 'can' : 'cans'})${multiCan[5]}` }, 'cans in grams');
+  }
 
   let p = parseIngredientLine(cur.raw);
   if (p.isGroupHeader || !p.item) return result();
-  const t = fold(`${p.item} ${p.note ?? ''}`);
+  const t = ingredientCore(p.item);
   const food = cur.fdcId != null ? c.foodById?.get(cur.fdcId) : undefined;
-  const why = forbiddenReason(t, food);
+  const why = forbiddenReason(p.item, food, p.note);
   if (why) {
     const swapped = swapForbidden(p, t, why, c);
     if (swapped) {
@@ -917,8 +1053,8 @@ export function normalizeIngredient(
       // Fresh pasta converts from its own as-purchased record (≈ 31 % water).
       const rec = fresh && !approx ? { ...rec0, cookedId: FRESH_PASTA_ID, cookedDm: 69 } : rec0;
       let cookedG = lineGrams(p, 1);
-      // "1 can (400 g) chickpeas" weighs the can's contents; the drained pulses are 60 % of it.
-      if (cookedG != null && /\b(cans?|tins?)\b/i.test(line.raw) && rec.legume) cookedG *= CAN_DRAINED_G / 400;
+      const cans = canCount(line.raw, p);
+      if (cookedG != null && cans != null && cans > 0 && rec.legume && cookedG / cans >= CAN_GROSS_MIN_G) cookedG *= CAN_DRAINED_G / CAN_GROSS_G;
       if (cookedG == null && p.quantity != null && (/^(cans?|tins?)$/i.test(p.unit ?? '') || /^(cans?|tins?)\b/i.test(p.item))) {
         cookedG = p.quantity * CAN_DRAINED_G;
       }
@@ -1031,6 +1167,7 @@ export function normalizeIngredient(
 /** The staple's name for a dry line ("canned chickpeas" → "chickpeas", "cooked rice" → "brown rice"). */
 function cleanStapleName(item: string, rec: StapleRecord): string {
   let name = item
+    .replace(/\s*\([^)]*\b(cans?|tins?|drained|cooked)\b[^)]*\)/gi, ' ')
     .replace(/\b(canned|tinned|cooked|pre-?cooked|precooked|leftover|drained|boiled|ready[- ]to[- ]eat|microwave(able)?|instant|dried|dry|uncooked|fresh|cans?|tins?|of)\b/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -1103,9 +1240,9 @@ function swapForbidden(
 
   if (why.startsWith('butter')) {
     const butterG = lineGrams(p, 0.959);
-    if (butterG == null) return { raw: lineText(null, 'extra virgin olive oil', note && !BUTTER_NOTE.test(note) ? note : null), fdcId: HOUSE_FOODS.oliveOil, grams: null };
+    if (butterG == null) return { raw: lineText(null, 'extra virgin olive oil', oilNote(note)), fdcId: HOUSE_FOODS.oliveOil, grams: null };
     const o = oliveOilAmount(butterG * 0.75);
-    return { raw: lineText(o.amount, 'extra virgin olive oil', note && !BUTTER_NOTE.test(note) ? note : null), fdcId: HOUSE_FOODS.oliveOil, grams: o.grams, proxyOk: undefined };
+    return { raw: lineText(o.amount, 'extra virgin olive oil', oilNote(note)), fdcId: HOUSE_FOODS.oliveOil, grams: o.grams, proxyOk: undefined };
   }
   if (why.startsWith('coconut oil')) {
     // Both are pure fat: the same weight of olive oil, in spoons, without a melted/solid note.
@@ -1125,8 +1262,9 @@ function swapForbidden(
   if (why.startsWith('mayonnaise')) return sameAmount('Greek yogurt', HOUSE_FOODS.greekYogurt, 1.03);
   if (why.startsWith('alcohol')) {
     if (c.course === 'drink') return { drop: true, raw: p.raw };
-    const wine = /\b(wines?|sherry|vermouth|marsala|madeira|port|prosecco|champagne|cava|shaoxing)\b/.test(t);
-    const red = /\bred\b|\bport\b|\bmarsala\b/.test(t);
+    const kind = fold(`${p.item} ${p.note ?? ''}`);
+    const wine = /\b(wines?|sherry|vermouth|marsala|madeira|port|prosecco|champagne|cava|shaoxing)\b/.test(kind);
+    const red = /\bred\b|\bport\b|\bmarsala\b/.test(kind);
     const base = sameAmount('vegetable broth', HOUSE_FOODS.vegetableBroth, 1.0);
     if (!wine || ml == null) return base;
     const tbsp = Math.max(0.5, Math.round((ml / 100) * 2) / 2);
@@ -1135,14 +1273,20 @@ function swapForbidden(
       : { raw: `${qty(tbsp)} tbsp lemon juice`, fdcId: HOUSE_FOODS.lemonJuice };
     return { ...base, extra: [{ ...extra, cooking: undefined }] };
   }
+  // A refined-grain swap rewrites a line whose item names the grain; a line flagged only by
+  // its matched record ("water" on a rice record) is left for the gate and the author.
+  const g = strip(t, NOT_GRAIN_RICE);
   if (why.startsWith('white rice')) {
-    const item = /\brice\b/i.test(p.item) ? p.item.replace(/\b(white\s+)?((?:\w+\s+)?rice)\b/i, (_m, _w, r) => `brown ${r}`) : `brown ${p.item}`;
+    if (!/\brice\b/.test(g)) return null;
+    const item = p.item.replace(/\b(white\s+)?((?:\w+\s+)?rice)\b/i, (_m, _w, r) => `brown ${r}`);
     return { raw: lineText(amount, item.replace(/\bbrown (long-grain|short-grain)\b/i, '$1 brown'), note), fdcId: null };
   }
   if (why.startsWith('refined pasta')) {
+    if (!PASTA_SHAPE.test(g)) return null;
     return { raw: lineText(amount, `whole-wheat ${p.item.replace(/\b(white|regular|durum wheat|semolina|egg)\s+/i, '')}`, note), fdcId: HOUSE_FOODS.wholeWheatPasta };
   }
   if (why.startsWith('refined noodles')) {
+    if (!/\b(noodles?|udon|ramen|lo mein|chow mein)\b/.test(g)) return null;
     if (/\brice\b/.test(t)) return { raw: lineText(amount, p.item.replace(/\b(white\s+)?rice\b/i, 'brown rice'), note), fdcId: HOUSE_FOODS.brownRice, proxyOk: true };
     return { raw: lineText(amount, `whole-wheat ${p.item.replace(/\b(egg|wheat|white)\s+/i, '')}`, note), fdcId: HOUSE_FOODS.wholeWheatPasta, proxyOk: true };
   }
@@ -1154,7 +1298,25 @@ function swapForbidden(
     return { raw: lineText(amount, p.item.replace(/\b(white|plain)\s+/i, 'whole-wheat '), note), fdcId: HOUSE_FOODS.wholeWheatBread };
   }
   if (why.startsWith('sweetener')) {
+    // Vanilla sugar is a flavouring: vanilla extract, 1 tsp per 8 g sachet.
+    if (/\bvanill(a|in) sugar\b/.test(t)) {
+      const sachet = /^(sachets?|packets?|packs?|bags?|envelopes?)$/i.test(p.unit ?? '');
+      const g = sachet ? null : estimateMetric(p).grams;
+      const tsp = sachet && p.quantity != null ? p.quantity : g != null ? Math.max(0.5, Math.round((g / VANILLA_SUGAR_SACHET_G) * 2) / 2) : 1;
+      return { raw: lineText(`${qty(tsp)} tsp`, 'vanilla extract', null), fdcId: HOUSE_FOODS.vanillaExtract, grams: round1(tsp * VANILLA_EXTRACT_G_PER_TSP), proxyOk: undefined };
+    }
+    // Sugar only for dusting has no honey counterpart: the line goes, the method drizzles honey.
+    if (/\bsugar\b/.test(t) && DUSTING.test(fold(p.raw))) return { drop: true, raw: p.raw };
     const honeyNote = note && !/\b(sifted|packed|granulated|caster|for dusting)\b/i.test(note) ? note : null;
+    // A dry sugar becomes honey by weight, not by the same spoon count.
+    if (/\bsugars?\b/.test(t) && !/\b(syrups?|molasses|treacle)\b/.test(t)) {
+      const mass = classifyUnit(p.unitId ?? p.unit) === 'mass';
+      const sugarG = lineGrams(p, /\b(powdered|icing|confectioners'?)\b/.test(t) ? POWDERED_SUGAR_G_PER_ML : SUGAR_G_PER_ML);
+      if (sugarG != null) {
+        const g = sugarG * HONEY_PER_SUGAR;
+        return { raw: lineText(mass ? `${roundG(g)} g` : honeyAmount(g), 'honey', honeyNote), fdcId: HOUSE_FOODS.honey, grams: roundG(g), proxyOk: undefined };
+      }
+    }
     return { raw: lineText(amount, 'honey', honeyNote), fdcId: HOUSE_FOODS.honey, grams: estimateMetric(p).grams ?? null };
   }
   // Meat: no automatic swap (a meat line needs a human decision).
@@ -1174,7 +1336,17 @@ function kindOf(why: string): string {
 }
 
 /** Method-step word swaps that follow an ingredient swap (only for words outside allowed phrases). */
-const STEP_SWAPS: [RegExp, string, RegExp, string][] = [
+type StepTo = string | ((m: string, ...groups: (string | undefined)[]) => string);
+const STEP_SWAPS: [RegExp, StepTo, RegExp, string][] = [
+  // A dropped dusting sugar: the dusting becomes a drizzle of honey.
+  [
+    /\b(dust|sprinkle|sift|dredge)(ed|s)?((?:\s+(?:it|them|everything|the top|the \w+))?)((?:\s+(?:generously|lightly))?)\s+with\s+(?:a little\s+|some\s+|the\s+)?(?:icing|powdered|confectioners'?)\s+sugar\b/gi,
+    (_m, _v, ed, obj) => `drizzle${ed === 'ed' ? 'd' : ed ?? ''}${obj ?? ''} with a little honey`,
+    /$^/,
+    'dusting',
+  ],
+  [/\b(?:dust|sprinkle|sift|dredge)\s+(?:a little\s+|some\s+|the\s+)?(?:icing|powdered|confectioners'?)\s+sugar\s+over\b/gi, 'drizzle a little honey over', /$^/, 'dusting'],
+  [/\b(?:icing|powdered|confectioners'?)\s+sugar\b/gi, 'honey', /$^/, 'dusting'],
   [/\bmelt the coconut oil\b/gi, 'heat the olive oil', /$^/, 'coconut oil'],
   [/\b(melted )?coconut oil\b/gi, 'olive oil', /$^/, 'coconut oil'],
   [/\bmelt the butter\b/gi, 'heat the olive oil', /$^/, 'butter'],
@@ -1188,7 +1360,8 @@ const STEP_SWAPS: [RegExp, string, RegExp, string][] = [
 
 /**
  * Auto-fix a whole recipe: every line through normalizeIngredient, plus the recipe-level rules —
- * a main course's single pasta/grain line set to servings × 80 g dry (servings never change),
+ * a main course's single pasta/grain line set to servings × 80 g dry when the grain is the base
+ * of the dish (servings never change),
  * and in a drink the water/ice counted, tea/coffee merged into its brewed record, and strained
  * infusers excluded. Method steps follow the swaps and gain the step a dry staple needs.
  */
@@ -1211,25 +1384,48 @@ export function normalizeRecipe(
   const newSteps: string[] = [];
   const swappedKinds = new Set<string>();
   const droppedWords: string[] = [];
+  const swappedFat = new Set<NormalizableLine>();
 
   for (const line of recipe.ingredients) {
     const r = normalizeIngredient(line, { course: recipe.course, foodById });
     changes.push(...r.changes);
     const { extra, drop, step, ...value } = r.value;
+    let fat = false;
     if (r.changes.length) {
       const p = parseIngredientLine(line.raw);
-      const why = forbiddenReason(`${p.item} ${p.note ?? ''}`, line.fdcId != null ? foodById?.get(line.fdcId) : undefined);
-      if (why && !drop) swappedKinds.add(kindOf(why));
-      const word = drop ? ALCOHOL.exec(fold(p.item))?.[1] : null;
+      const why = forbiddenReason(p.item, line.fdcId != null ? foodById?.get(line.fdcId) : undefined, p.note);
+      const kind = why ? kindOf(why) : null;
+      if (kind && !drop) swappedKinds.add(kind);
+      if (kind === 'sweetener' && drop) swappedKinds.add('dusting');
+      fat = !drop && (kind === 'butter' || kind === 'coconut oil') && value.fdcId === HOUSE_FOODS.oliveOil;
+      const word = drop && kind === 'alcohol' ? ALCOHOL.exec(fold(p.item))?.[1] : null;
       if (word) droppedWords.push(word);
     }
     if (drop) continue;
     if (step && !newSteps.includes(step)) newSteps.push(step);
+    if (fat) swappedFat.add(value);
     ings.push(value);
     for (const e of extra ?? []) {
       ings.push({ ...e, group: line.group, cooking: line.cooking });
       changes.push(`added "${e.raw}"`);
     }
+  }
+
+  // A butter or coconut oil swapped onto olive oil joins the group's own olive-oil line with the
+  // same note, so the list names olive oil once ("for greasing the tin" stays its own line).
+  for (const fatLine of swappedFat) {
+    const noteOf = (l: NormalizableLine) => fold(parseIngredientLine(l.raw).note).trim();
+    const into = ings.find(
+      (l) => l !== fatLine && !swappedFat.has(l) && l.group === fatLine.group && !l.exclude && /\bolive oil\b/i.test(l.raw) && noteOf(l) === noteOf(fatLine),
+    );
+    if (!into || fatLine.grams == null) continue;
+    const ip = parseIngredientLine(into.raw);
+    const intoG = lineGrams(ip, 0.91) ?? into.grams ?? null;
+    if (intoG == null) continue;
+    const o = oliveOilAmount(intoG + fatLine.grams);
+    const raw = lineText(o.amount, ip.item, ip.note);
+    ings = ings.filter((l) => l !== fatLine).map((l) => (l === into ? { ...into, raw, grams: o.grams } : l));
+    changes.push(`"${fatLine.raw}" merged into "${into.raw}" → "${raw}"`);
   }
 
   // Main-course pasta/grain portion: servings × 80 g dry.
@@ -1240,7 +1436,8 @@ export function normalizeRecipe(
     });
     const grain = portionGrainLine(parsed, servings);
     const want = servings * MAIN_GRAMS_PER_SERVING;
-    if (grain && Math.abs(grain.ing.grams! - want) > PORTION_TOLERANCE_G) {
+    const dry = ings.map((l, i) => (l.exclude ? null : dryWeight(parsed[i].grams ?? l.grams, l.fdcId != null ? foodById?.get(l.fdcId) : undefined)));
+    if (grain && grainIsBase(recipe.title, grain.index, dry, `${ings[grain.index].group ?? ''} ${parsed[grain.index].note ?? ''}`) && Math.abs(grain.ing.grams! - want) > PORTION_TOLERANCE_G) {
       const old = ings[grain.index];
       const p = parseIngredientLine(old.raw);
       const raw = lineText(`${want} g`, p.item, p.note);
@@ -1263,9 +1460,12 @@ export function normalizeRecipe(
         const window = fold(out.slice(Math.max(0, offset - 20), offset + m.length + 12));
         const a = new RegExp(allowed.source, allowed.flags.replace('g', ''));
         if (a.test(window)) return m;
-        return /^[A-Z]/.test(m) ? to[0].toUpperCase() + to.slice(1) : to;
+        const text = typeof to === 'function' ? to(m, ...(rest.slice(0, -2) as (string | undefined)[])) : to;
+        return /^[A-Z]/.test(m) ? text[0].toUpperCase() + text.slice(1) : text;
       });
     }
+    // A swap onto a food the method already names ("the oil and the butter" → olive oil twice).
+    out = out.replace(/\b(the )?(extra virgin )?olive oil,? (?:and|with|or|plus) (?:the )?(?:extra virgin )?olive oil\b/gi, (m, the) => `${the ?? ''}olive oil`);
     if (out !== s) changes.push(`method: "${s.slice(0, 60)}${s.length > 60 ? '…' : ''}" follows the swap`);
     return out;
   });

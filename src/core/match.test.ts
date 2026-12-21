@@ -217,3 +217,24 @@ describe('foodToNutrientVector / portionGrams', () => {
     expect(portionGrams(FOODS[0], '1 large')).toBeNull(); // no portions defined
   });
 });
+
+describe('searchFoods on the bundled foods: flavours, stand-ins and forms the line does not ask for rank down', async () => {
+  const usda = (await import('../data/usda-foods.json')).default as FoodRecord[];
+  const top = (q: string) => searchFoods(q, usda)[0].food.fdcId;
+  it('matches plain feta, Greek yogurt and apple juice to the plain food', () => {
+    expect(searchFoods('feta', usda)[0].food.description).toMatch(/^Cheese, feta/);
+    expect(top('vegan feta')).toBe(9000003);
+    expect(top('greek yogurt')).not.toBe(330415);
+    expect(searchFoods('greek yogurt', usda)[0].food.description).toMatch(/plain/);
+    expect(searchFoods('apple juice', usda)[0].food.description).toMatch(/^Apple juice\b/);
+  });
+  it('matches a vegetable stock to a vegetable broth and potato starch to the starch', () => {
+    expect(searchFoods('vegetable stock', usda)[0].food.description).toMatch(/^Broth, vegetable/);
+    expect(searchFoods('potato starch', usda)[0].food.description).toMatch(/^Potato starch$|potato starch, potato flour/);
+    expect(top('sweet potato starch noodles')).toBe(9000163);
+    expect(searchFoods('gelatin dry powder unsweetened', usda)[0].food.description).toMatch(/^Gelatine?, dry/);
+    expect(top('balsamic vinegar')).not.toBe(9000127);
+    expect(searchFoods('balsamic vinegar', usda)[0].food.description).toMatch(/vinegar/i);
+    expect(top('balsamic glaze')).toBe(9000127);
+  });
+});
