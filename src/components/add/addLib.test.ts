@@ -315,7 +315,7 @@ describe('buildDraft dates (edit)', () => {
 
 describe('edit round-trip keeps proxyOk and the source kcal', () => {
   it('keeps a stored eatenFraction and scores only the eaten share', () => {
-    const stored = [{ raw: '80 g salt', item: 'salt', fdcId: 173468, grams: 80, eatenFraction: 0.3 }];
+    const stored = [{ raw: '80 g salt', item: 'salt', fdcId: 94402918, grams: 80, eatenFraction: 0.3 }];
     const rows = rowsFromIngredients(stored);
     expect(rows[0].eatenFraction).toBe(0.3);
     const whole = rowsFromIngredients([{ ...stored[0], eatenFraction: undefined }]);
