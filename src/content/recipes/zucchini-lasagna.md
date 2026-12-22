@@ -40,7 +40,7 @@ ingredients:
     item: potatoes
     note: peeled and diced
     grams: 680
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: steamed
   - raw: 1 tbsp onion powder
@@ -147,24 +147,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1006
-    protein_g: 8.6
+    energyKcal: 237
+    energyKj: 991
+    protein_g: 8.5
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 53.3
-    fiber_g: 7.9
-    sugar_g: 12.8
-    sodium_mg: 37
-    availableCarb_g: 45.4
+    carbs_g: 52.3
+    fiber_g: 9.2
+    sugar_g: 13.1
+    sodium_mg: 39
+    availableCarb_g: 43.1
   glycemic:
-    gi: 56
+    gi: 58
     gl: 25
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 61
   nutriScore:
     grade: A
     points: -2
@@ -172,15 +172,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 9
     band: excellent
-    nrf: 94.7
-    nr: 96
+    nrf: 106.1
+    nr: 107.6
     lim: 1.4
     penalties:
       satFat: 0.6
@@ -189,7 +189,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 56
+        pct: 55
       - name: "fresh tomatoes"
         pct: 15
       - name: "zucchini"
@@ -197,20 +197,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 76
-    vitB6: 65
-    copper: 48
+    vitC: 96
+    vitB6: 60
+    copper: 49
     manganese: 43
     vitK: 38
     potassium: 37
     thiamin: 25
     magnesium: 25
     niacin: 24
-    folate: 23
+    folate: 24
     riboflavin: 21
     pantothenicAcid: 20
-    iron: 19
     phosphorus: 19
+    iron: 18
     zinc: 15
     vitA: 12
     vitE: 10

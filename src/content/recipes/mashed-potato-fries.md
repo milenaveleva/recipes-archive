@@ -65,7 +65,7 @@ ingredients:
     unit: g
     item: tomato paste
     grams: 170
-    fdcId: 81017035
+    fdcId: 170459
     matchConfidence: high
     cooking: raw
   - raw: 80 ml apple juice
@@ -151,24 +151,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2708
-    protein_g: 15.8
-    fat_g: 1
-    satFat_g: 0.2
-    carbs_g: 151.2
-    fiber_g: 16.9
-    sugar_g: 39.2
-    sodium_mg: 81
-    availableCarb_g: 134.3
+    energyKcal: 641
+    energyKj: 2680
+    protein_g: 16.1
+    fat_g: 1.2
+    satFat_g: 0.3
+    carbs_g: 149.4
+    fiber_g: 16.5
+    sugar_g: 38.7
+    sodium_mg: 83
+    availableCarb_g: 132.9
   glycemic:
-    gi: 72
-    gl: 97
+    gi: 73
+    gl: 96
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -183,44 +183,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.3
-    nr: 63.7
-    lim: 10.5
+    nrf: 54.3
+    nr: 63.8
+    lim: 9.5
     penalties:
       satFat: 0.2
-      freeSugar: 9.8
-      sodium: 0.5
+      freeSugar: 8.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 72
+        pct: 73
       - name: "raw honey"
         pct: 13
       - name: "tomato paste"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 121
-    vitB6: 108
-    copper: 81
-    potassium: 71
-    manganese: 47
-    magnesium: 45
-    niacin: 40
-    iron: 39
-    thiamin: 38
-    pantothenicAcid: 35
-    phosphorus: 30
-    vitE: 27
-    folate: 22
-    zinc: 20
-    riboflavin: 17
-    vitK: 16
-    choline: 14
-    calcium: 10
+    vitC: 126
+    vitB6: 116
+    copper: 104
+    potassium: 70
+    manganese: 54
+    niacin: 51
+    iron: 43
+    magnesium: 42
+    thiamin: 41
+    pantothenicAcid: 37
+    phosphorus: 34
+    folate: 24
+    riboflavin: 23
+    zinc: 23
+    vitK: 21
+    vitE: 19
+    choline: 18
+    selenium: 14
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -228,14 +228,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.054
+    load: 23.051
     ratios:
-      oligos: 12.294
+      oligos: 12.288
       fructose: 16.522
       polyols: 0.385
       lactose: 0
     perServing:
-      fructan_g: 2.375
+      fructan_g: 2.374
       gos_g: 0.084
       excessFructose_g: 2.478
       lactose_g: 0
@@ -247,7 +247,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

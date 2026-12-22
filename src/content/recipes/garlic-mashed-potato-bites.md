@@ -38,7 +38,7 @@ ingredients:
     item: vegetable broth
     grams: 60
     milliliters: 59.147
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: baked
     proxyOk: true
@@ -101,14 +101,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 95
-    energyKj: 396
-    protein_g: 2.1
+    energyKj: 397
+    protein_g: 2.2
     fat_g: 0.3
     satFat_g: 0
     carbs_g: 21.8
     fiber_g: 11.3
     sugar_g: 0.7
-    sodium_mg: 102
+    sodium_mg: 114
     availableCarb_g: 10.5
   glycemic:
     gi: 62
@@ -132,13 +132,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.5
-    nr: 85.6
-    lim: 5.1
+    nrf: 80
+    nr: 85.7
+    lim: 5.7
     penalties:
-      satFat: 0.4
+      satFat: 0.5
       freeSugar: 0
-      sodium: 4.7
+      sodium: 5.2
     coverage: 0.25
     energySources:
       - name: "yellow potatoes"
@@ -156,7 +156,7 @@ nutrition:
     manganese: 13
     vitK: 10
   processing:
-    minimallyProcessedPct: 99.8
+    minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -164,15 +164,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.258
+    load: 10.237
     ratios:
-      oligos: 9.932
+      oligos: 9.911
       fructose: 0.653
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.938
-      gos_g: 0.048
+      fructan_g: 1.936
+      gos_g: 0.047
       excessFructose_g: 0.098
       lactose_g: 0
       sorbitol_g: 0

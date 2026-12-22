@@ -32,7 +32,7 @@ ingredients:
     item: French green lentils
     note: dry
     grams: 80
-    fdcId: 89000399
+    fdcId: 172420
     matchConfidence: medium
     cooking: boiled
   - raw: 90 g small Brussels sprouts, trimmed and halved
@@ -192,27 +192,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 736
-    energyKj: 3080
-    protein_g: 31.2
-    fat_g: 29.5
+    energyKcal: 767
+    energyKj: 3210
+    protein_g: 31.4
+    fat_g: 29.2
     satFat_g: 3.2
-    carbs_g: 100
-    fiber_g: 23.3
-    sugar_g: 15
-    sodium_mg: 296
-    availableCarb_g: 76.7
+    carbs_g: 107.6
+    fiber_g: 24
+    sugar_g: 15.4
+    sodium_mg: 294
+    availableCarb_g: 83.6
   glycemic:
-    gi: 44
-    gl: 34
+    gi: 42
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -224,43 +224,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.6
-    nr: 79.6
-    lim: 4
+    nrf: 71.1
+    nr: 74.9
+    lim: 3.8
     penalties:
-      satFat: 2.2
+      satFat: 2.1
       freeSugar: 0
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "red quinoa"
-        pct: 39
+        pct: 37
+      - name: "French green lentils"
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 16
-      - name: "French green lentils"
-        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 193
-    vitC: 149
-    copper: 116
-    vitK: 88
-    selenium: 86
-    folate: 76
+    vitC: 150
+    copper: 108
+    folate: 93
+    vitK: 89
     vitE: 69
-    magnesium: 65
-    riboflavin: 55
-    vitB6: 54
-    phosphorus: 53
-    iron: 51
+    magnesium: 61
+    pantothenicAcid: 55
+    riboflavin: 53
+    phosphorus: 51
+    thiamin: 49
+    vitB6: 48
     vitA: 45
-    pantothenicAcid: 45
-    potassium: 45
-    zinc: 44
-    thiamin: 40
-    niacin: 32
-    calcium: 16
+    potassium: 44
+    iron: 42
+    zinc: 42
+    niacin: 33
+    calcium: 15
+    choline: 14
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -270,16 +271,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.618
+    load: 13.127
     ratios:
-      oligos: 7.883
-      fructose: 4.352
+      oligos: 7.993
+      fructose: 4.805
       polyols: 4.325
       lactose: 0
     perServing:
-      fructan_g: 1.412
-      gos_g: 0.442
-      excessFructose_g: 0.653
+      fructan_g: 1.424
+      gos_g: 0.464
+      excessFructose_g: 0.721
       lactose_g: 0
       sorbitol_g: 0.18
       mannitol_g: 1.55

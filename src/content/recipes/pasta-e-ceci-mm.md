@@ -77,7 +77,7 @@ ingredients:
     note: plus more as needed
     grams: 973.8
     milliliters: 960
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -131,69 +131,71 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1346
-    protein_g: 13.1
-    fat_g: 4
-    satFat_g: 0.3
-    carbs_g: 60.4
+    energyKcal: 324
+    energyKj: 1356
+    protein_g: 13.7
+    fat_g: 4.2
+    satFat_g: 0.4
+    carbs_g: 60.6
     fiber_g: 7.8
-    sugar_g: 11.6
-    sodium_mg: 344
-    availableCarb_g: 52.6
+    sugar_g: 10.9
+    sodium_mg: 933
+    availableCarb_g: 52.8
   glycemic:
     gi: 43
-    gl: 22
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 51
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.2
-    nr: 34.1
-    lim: 6.9
+    nrf: 21.5
+    nr: 36.1
+    lim: 14.6
     penalties:
-      satFat: 0.5
-      freeSugar: 1.8
-      sodium: 4.6
+      satFat: 0.6
+      freeSugar: 1.5
+      sodium: 12.5
     coverage: 0.89
     energySources:
       - name: "chickpeas"
-        pct: 59
+        pct: 58
       - name: "small brown rice pasta"
-        pct: 29
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 96
+    manganese: 97
+    vitK: 34
     folate: 34
-    vitK: 32
-    copper: 31
-    vitB6: 16
+    copper: 34
+    thiamin: 18
+    vitB6: 17
     iron: 15
-    thiamin: 14
-    zinc: 12
-    pantothenicAcid: 10
+    pantothenicAcid: 13
+    zinc: 13
+    riboflavin: 12
+    phosphorus: 11
+    potassium: 11
+    vitC: 10
     choline: 10
     magnesium: 10
-    phosphorus: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 93.9
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -201,15 +203,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.007
+    load: 12.979
     ratios:
-      oligos: 13.641
+      oligos: 12.612
       fructose: 0.731
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 2.392
-      gos_g: 0.739
+      fructan_g: 2.273
+      gos_g: 0.653
       excessFructose_g: 0.11
       lactose_g: 0
       sorbitol_g: 0

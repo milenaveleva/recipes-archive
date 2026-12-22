@@ -82,7 +82,7 @@ ingredients:
     item: vegetable broth
     grams: 360
     milliliters: 354.882
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: raw
     proxyOk: true
@@ -138,16 +138,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1674
-    protein_g: 13.9
-    fat_g: 2
-    satFat_g: 0.3
-    carbs_g: 89.5
+    energyKcal: 402
+    energyKj: 1682
+    protein_g: 14.3
+    fat_g: 2.1
+    satFat_g: 0.4
+    carbs_g: 89.7
     fiber_g: 16.4
-    sugar_g: 29.2
-    sodium_mg: 155
-    availableCarb_g: 73
+    sugar_g: 28.7
+    sodium_mg: 590
+    availableCarb_g: 73.2
   glycemic:
     gi: 58
     gl: 42
@@ -163,52 +163,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
     score: 9
     band: excellent
-    nrf: 107
-    nr: 111.5
-    lim: 4.5
+    nrf: 103.3
+    nr: 112.4
+    lim: 9.1
     penalties:
-      satFat: 0.4
-      freeSugar: 2.4
-      sodium: 1.7
+      satFat: 0.5
+      freeSugar: 2.2
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "potatoes"
         pct: 49
       - name: "plum tomatoes"
-        pct: 31
+        pct: 30
       - name: "shallots"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 150
-    vitK: 95
-    vitB6: 94
-    copper: 92
-    manganese: 72
+    vitC: 151
+    vitK: 96
+    vitB6: 95
+    copper: 94
+    manganese: 73
     potassium: 64
-    niacin: 43
-    thiamin: 41
+    thiamin: 44
+    niacin: 44
+    vitA: 40
     magnesium: 38
-    vitA: 37
+    pantothenicAcid: 32
     folate: 32
     iron: 30
     phosphorus: 30
     vitE: 29
-    pantothenicAcid: 29
-    zinc: 22
-    riboflavin: 19
+    zinc: 23
+    riboflavin: 22
     choline: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,15 +216,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.872
+    load: 39.111
     ratios:
-      oligos: 35.654
+      oligos: 34.894
       fructose: 8.406
       polyols: 0.03
       lactose: 0
     perServing:
-      fructan_g: 6.904
-      gos_g: 0.227
+      fructan_g: 6.815
+      gos_g: 0.163
       excessFructose_g: 1.261
       lactose_g: 0
       sorbitol_g: 0.006

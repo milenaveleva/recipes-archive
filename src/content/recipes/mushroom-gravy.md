@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 2.2
     milliliters: 2.46446
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: raw
   - raw: ¼ cup cauliflower mashed potatoes
@@ -110,11 +110,11 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 89.2
-    nr: 91.5
-    lim: 2.4
+    nrf: 89.3
+    nr: 91.6
+    lim: 2.3
     penalties:
-      satFat: 1.5
+      satFat: 1.4
       freeSugar: 0
       sodium: 0.8
     coverage: 1
@@ -141,8 +141,8 @@ nutrition:
     manganese: 17
     zinc: 13
     folate: 12
+    vitK: 11
     choline: 11
-    vitK: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 100

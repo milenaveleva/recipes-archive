@@ -758,6 +758,16 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   172338: [{ to: 171017, unless: /\bhigh[- ]oleic\b/i }],
   86001725: [{ to: 81001167, unless: /\bred\b/i }],
   89000119: [{ to: 169738, unless: /\bmacaroni\b/i }],
+  170027: [{ to: 170026, unless: /\brusset\b|\bbaking potato|\bidaho\b/i }], // russet → Potatoes, flesh and skin
+  2346403: [{ to: 170026, unless: /\b(gold|golden|yukon|yellow)\b/i }], // gold → Potatoes, flesh and skin
+  170489: [{ to: 81006048, when: /\bkabocha\b/i }], // Squash, winter, all varieties → kabocha
+  172469: [{ to: 172470, unless: /\bchunk|\bcrunch/i }], // chunky → smooth peanut butter
+  173474: [{ to: 173475, unless: /\bpeppermint\b/i }], // peppermint → spearmint, the plain mint
+  9000130: [{ to: 171583, unless: /\b(low|reduced)[- ](sodium|salt)\b|\bno[- ]salt\b|\bunsalted\b/i }], // → the house vegetable broth
+  // A near-namesake the matcher picks for a plain line.
+  87006298: [{ to: 169205, unless: /\bmarinated\b|\bjar(red)?\b/i }], // Artichoke, marinated → Artichokes, raw
+  9000123: [{ to: 173756, unless: /\brice\b|\bpasta\b|\borzo\b/i }], // Chickpea rice → Chickpeas
+  168556: [{ to: 9000121 }], // Catsup → Ketchup, unsweetened
 };
 
 /**
@@ -799,7 +809,7 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   82015054: 170162, // Cashews, roasted, unsalted → Nuts, cashew nuts, raw
   81006119: 169988, // Celery, stalk, raw → Celery, raw
   83130234: 168421, // Kale, curly, raw → Kale, raw
-  82025948: 9000130, // Broth, vegetable, from dehydrated, reconstitu → Broth, vegetable, low sodium, ready to serve
+  82025948: 171583, // Broth, vegetable, from dehydrated, reconstitu → Soup, vegetable broth, ready to serve
   88291462: 169279, // Sauerkraut, drained → Sauerkraut, canned, solids and liquids
   81006116: 169291, // Courgette, raw → Squash, summer, zucchini, includes skin, raw
   83140371: 168153, // Kiwi fruit, flesh only, raw → Kiwifruit (kiwi), green, peeled, raw
@@ -808,6 +818,25 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   81006286: 168384, // Sprout, alfalfa, fresh, raw → Alfalfa seeds, sprouted, raw
   84009076: 169410, // Tahini, sesame seed pulp → Seeds, sesame butter, tahini, from raw and st
   91005135: 169910, // Mango, frozen → Mangos, raw
+  167748: 167747, // Lemon juice from concentrate → Lemon juice, raw
+  81008059: 168434, // Mushrooms, brown (cremini) → crimini
+  2685569: 168464, // Squash, summer, yellow → crookneck and straightneck
+  83110718: 169738, // Pasta, wholewheat, spaghetti → Pasta, whole-wheat, dry
+  83130510: 169975, // Cabbage, green → Cabbage, raw
+  89034244: 170010, // Sugar snap peas → Peas, edible-podded
+  83140838: 170182, // Pecan nuts → Nuts, pecans
+  81017035: 170459, // Tomato paste → Tomato products, canned, paste
+  84006177: 171413, // Oil, olive → Oil, olive, salad or cooking
+  85000628: 171695, // Applesauce, unsweetened, canned → Applesauce, canned, unsweetened
+  89000399: 172420, // Lentils, green/brown, dried → Lentils, raw
+  82013997: 9000167, // Red berries → Berries, mixed, frozen
+  81009020: 82020990, // Kombu, shredded → Kombu
+  83130853: 82011069, // Sage, fresh → Sage, fresh
+  83110899: 87006184, // Flour, gari → Cassava (manioc), flour
+  92012022: 94402918, // Salt, table → Common salt/table salt
+  95579158: 169410, // Tahini (no density) → Seeds, sesame butter, tahini
+  89034236: 81006019, // Pea shoot → Pea shoots
+  89000433: 173933, // Apple juice, unsweetened, vitamin c (no density) → Apple juice, canned or bottled, unsweetened
 };
 
 /** Dry/raw record and its cooked or canned counterpart, for converting a cooked staple to dry by dry matter. */

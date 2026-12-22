@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: raw
   - raw: 1 medjool date, pitted
@@ -147,10 +147,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 373
-    energyKj: 1563
+    energyKj: 1561
     protein_g: 20.5
     fat_g: 7
-    satFat_g: 1.3
+    satFat_g: 1.2
     carbs_g: 72
     fiber_g: 17.9
     sugar_g: 49
@@ -178,9 +178,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 140.6
+    nrf: 140.7
     nr: 150.9
-    lim: 10.3
+    lim: 10.2
     penalties:
       satFat: 1.7
       freeSugar: 0

@@ -22,7 +22,7 @@ ingredients:
     item: potatoes
     note: peeled and roughly chopped
     grams: 900
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: baked
   - raw: ½ cup cassava flour, plus more as needed
@@ -122,24 +122,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 576
-    energyKj: 2410
-    protein_g: 11.2
-    fat_g: 0.7
+    energyKcal: 567
+    energyKj: 2372
+    protein_g: 10.8
+    fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 138.4
-    fiber_g: 9.2
-    sugar_g: 30.4
-    sodium_mg: 336
-    availableCarb_g: 129.2
+    carbs_g: 135.8
+    fiber_g: 12.8
+    sugar_g: 31.3
+    sodium_mg: 341
+    availableCarb_g: 123
   glycemic:
-    gi: 69
-    gl: 89
-    giBand: medium
+    gi: 71
+    gl: 88
+    giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 2
@@ -147,24 +147,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 4
-    band: low
-    nrf: 26.3
-    nr: 38.1
-    lim: 11.9
+    score: 5
+    band: moderate
+    nrf: 38.5
+    nr: 50.6
+    lim: 12.1
     penalties:
       satFat: 0.2
-      freeSugar: 9.2
-      sodium: 2.5
+      freeSugar: 9.3
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 62
+        pct: 61
       - name: "cassava flour"
         pct: 17
       - name: "raw honey"
@@ -172,19 +172,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 95
-    vitB6: 93
-    copper: 60
+    vitK: 96
+    vitC: 95
+    vitB6: 80
+    copper: 65
     potassium: 46
-    manganese: 42
-    vitC: 39
-    niacin: 31
+    manganese: 40
+    niacin: 32
     magnesium: 31
     thiamin: 30
-    iron: 30
+    iron: 28
     pantothenicAcid: 26
-    phosphorus: 23
-    folate: 22
+    phosphorus: 24
+    folate: 23
     riboflavin: 16
     zinc: 16
     choline: 11
@@ -215,6 +215,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

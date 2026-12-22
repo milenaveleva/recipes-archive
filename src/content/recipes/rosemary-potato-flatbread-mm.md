@@ -21,7 +21,7 @@ ingredients:
     item: potatoes
     note: peeled and roughly chopped
     grams: 900
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp onion powder
@@ -92,49 +92,49 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 776
-    protein_g: 3.5
+    energyKcal: 182
+    energyKj: 763
+    protein_g: 3.3
     fat_g: 0.2
     satFat_g: 0.1
-    carbs_g: 43.8
-    fiber_g: 2.7
-    sugar_g: 1
-    sodium_mg: 200
-    availableCarb_g: 41.1
+    carbs_g: 42.9
+    fiber_g: 3.9
+    sugar_g: 1.3
+    sodium_mg: 201
+    availableCarb_g: 39
   glycemic:
-    gi: 70
-    gl: 29
+    gi: 73
+    gl: 28
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 59
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 4
-    band: low
-    nrf: 27.7
-    nr: 32.6
-    lim: 4.9
+    score: 6
+    band: moderate
+    nrf: 40.4
+    nr: 45.4
+    lim: 5
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 64
+        pct: 63
       - name: "cassava flour"
         pct: 18
       - name: "potato starch"
@@ -142,9 +142,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 31
-    copper: 19
-    potassium: 14
+    vitC: 27
+    vitB6: 26
+    copper: 21
+    potassium: 15
     manganese: 13
     niacin: 10
     magnesium: 10
@@ -182,6 +183,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

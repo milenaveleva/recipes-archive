@@ -93,7 +93,7 @@ ingredients:
     item: applesauce
     grams: 46
     milliliters: 44.3604
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: ⅔ cup raw honey
@@ -116,12 +116,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 564
+    energyKcal: 134
+    energyKj: 562
     protein_g: 2.3
     fat_g: 1.3
     satFat_g: 0.2
-    carbs_g: 30
+    carbs_g: 29.9
     fiber_g: 1.3
     sugar_g: 16.2
     sodium_mg: 3
@@ -133,7 +133,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 69
   nutriScore:
     grade: D
     points: 14
@@ -148,8 +148,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.3
-    nr: 17.2
+    nrf: -7.5
+    nr: 17
     lim: 24.5
     penalties:
       satFat: 0.9
@@ -168,7 +168,7 @@ nutrition:
   micronutrients:
     manganese: 35
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -176,9 +176,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.577
+    load: 7.576
     ratios:
-      oligos: 0.314
+      oligos: 0.313
       fructose: 7.42
       polyols: 0
       lactose: 0
@@ -196,7 +196,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

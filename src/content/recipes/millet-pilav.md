@@ -111,7 +111,7 @@ ingredients:
     item: vegetable broth
     grams: 600
     milliliters: 600
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -153,16 +153,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 956
-    protein_g: 7.9
-    fat_g: 1.9
+    energyKcal: 230
+    energyKj: 962
+    protein_g: 8.2
+    fat_g: 2
     satFat_g: 0.4
-    carbs_g: 46.5
+    carbs_g: 46.6
     fiber_g: 4.4
-    sugar_g: 5.3
-    sodium_mg: 201
-    availableCarb_g: 41.9
+    sugar_g: 4.9
+    sodium_mg: 564
+    availableCarb_g: 42.1
   glycemic:
     gi: 70
     gl: 29
@@ -172,26 +172,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
     score: 5
     band: moderate
-    nrf: 39.1
-    nr: 44.4
-    lim: 5.3
+    nrf: 34.1
+    nr: 46.1
+    lim: 11.9
     penalties:
-      satFat: 0.8
-      freeSugar: 0.6
-      sodium: 3.8
+      satFat: 0.9
+      freeSugar: 0.4
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "millet"
@@ -203,22 +203,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 48
-    manganese: 48
-    vitK: 36
-    niacin: 20
-    thiamin: 17
+    copper: 50
+    manganese: 49
+    vitK: 37
+    niacin: 21
+    thiamin: 19
+    vitA: 17
     magnesium: 16
     zinc: 16
-    vitA: 15
     vitC: 15
     vitB6: 14
     selenium: 14
     folate: 13
     iron: 13
-    phosphorus: 12
+    phosphorus: 13
+    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 96.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -226,15 +227,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.033
+    load: 12.4
     ratios:
-      oligos: 12.448
+      oligos: 11.815
       fructose: 0.382
       polyols: 0.787
       lactose: 0
     perServing:
-      fructan_g: 2.415
-      gos_g: 0.172
+      fructan_g: 2.341
+      gos_g: 0.119
       excessFructose_g: 0.057
       lactose_g: 0
       sorbitol_g: 0

@@ -41,7 +41,7 @@ ingredients:
     item: mint
     note: fresh
     grams: 2
-    fdcId: 173474
+    fdcId: 173475
     matchConfidence: medium
     cooking: raw
   - raw: pinch of sea salt (optional)
@@ -67,15 +67,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 217
-    energyKj: 910
+    energyKj: 909
     protein_g: 3.2
     fat_g: 11.8
     satFat_g: 2.2
     carbs_g: 29.3
     fiber_g: 7.1
-    sugar_g: 16.4
+    sugar_g: 16.3
     sodium_mg: 78
-    availableCarb_g: 22.2
+    availableCarb_g: 22.1
   glycemic:
     gi: 51
     gl: 11

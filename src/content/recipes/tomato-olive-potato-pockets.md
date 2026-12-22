@@ -50,7 +50,7 @@ ingredients:
     group: Potato dough
     item: salt and black pepper
     note: to taste
-    fdcId: 81017063
+    fdcId: 170931
     matchConfidence: high
     excludeFromNutrition: true
     cooking: fried
@@ -132,7 +132,7 @@ ingredients:
     group: Tomato sauce
     item: sea salt and black pepper
     note: to taste
-    fdcId: 81017063
+    fdcId: 170931
     matchConfidence: high
     excludeFromNutrition: true
     cooking: fried
@@ -178,7 +178,7 @@ ingredients:
     group: Olive filling
     item: sea salt
     note: to taste
-    fdcId: 92012026
+    fdcId: 94402918
     matchConfidence: high
     excludeFromNutrition: true
     cooking: fried
@@ -186,7 +186,7 @@ ingredients:
     group: Olive filling
     item: black pepper
     note: to taste
-    fdcId: 81017063
+    fdcId: 170931
     matchConfidence: high
     excludeFromNutrition: true
     cooking: fried

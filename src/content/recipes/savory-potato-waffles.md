@@ -22,7 +22,7 @@ ingredients:
     item: potatoes
     note: peeled and roughly chopped
     grams: 900
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -83,7 +83,7 @@ ingredients:
     item: cremini mushrooms
     note: chopped
     grams: 140
-    fdcId: 81008059
+    fdcId: 168434
     matchConfidence: high
     cooking: boiled
   - raw: 8 g parsley, fresh, chopped
@@ -148,68 +148,69 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1641
-    protein_g: 13.1
-    fat_g: 0.9
+    energyKcal: 386
+    energyKj: 1615
+    protein_g: 12.2
+    fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 88.7
-    fiber_g: 9
-    sugar_g: 4.4
-    sodium_mg: 187
-    availableCarb_g: 79.4
+    carbs_g: 87.1
+    fiber_g: 11.3
+    sugar_g: 6.3
+    sodium_mg: 192
+    availableCarb_g: 75.8
   glycemic:
-    gi: 71
+    gi: 74
     gl: 56
     giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 53.2
-    nr: 55.5
-    lim: 2.3
+    nrf: 70.2
+    nr: 72.6
+    lim: 2.4
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2.2
     coverage: 0.99
     energySources:
       - name: "potatoes"
-        pct: 91
+        pct: 90
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 97
-    vitB6: 93
-    copper: 56
-    potassium: 49
-    vitC: 37
-    manganese: 36
-    niacin: 30
-    thiamin: 29
+    vitK: 98
+    copper: 98
+    vitC: 93
+    vitB6: 84
+    potassium: 51
+    niacin: 45
+    pantothenicAcid: 41
+    riboflavin: 38
+    manganese: 38
+    thiamin: 34
+    selenium: 34
     magnesium: 29
-    pantothenicAcid: 27
+    phosphorus: 29
     iron: 27
-    phosphorus: 22
-    folate: 20
-    zinc: 15
-    riboflavin: 13
-    choline: 11
+    folate: 24
+    zinc: 22
+    choline: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -219,19 +220,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.528
+    load: 11.954
     ratios:
       oligos: 10.119
       fructose: 0.527
-      polyols: 2.292
+      polyols: 3.143
       lactose: 0
     perServing:
       fructan_g: 1.969
       gos_g: 0.055
       excessFructose_g: 0.079
       lactose_g: 0
-      sorbitol_g: 0.062
-      mannitol_g: 0.855
+      sorbitol_g: 0.067
+      mannitol_g: 1.191
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -241,7 +242,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

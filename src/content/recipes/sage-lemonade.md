@@ -79,7 +79,8 @@ ingredients:
     quantity: 4
     item: lemon slices
     note: to serve
-    matchConfidence: none
+    fdcId: 167746
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
 nutrition:

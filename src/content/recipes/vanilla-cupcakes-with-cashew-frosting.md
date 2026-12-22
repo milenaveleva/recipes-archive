@@ -72,7 +72,7 @@ ingredients:
     note: unsweetened
     grams: 244
     milliliters: 236.588
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: ⅔ cup almond milk, unsweetened
@@ -199,16 +199,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1996
+    energyKcal: 475
+    energyKj: 1985
     protein_g: 8.4
-    fat_g: 23.4
+    fat_g: 23.3
     satFat_g: 7.1
-    carbs_g: 64
-    fiber_g: 5.1
-    sugar_g: 38.9
+    carbs_g: 63.5
+    fiber_g: 4.9
+    sugar_g: 38.4
     sodium_mg: 23
-    availableCarb_g: 58.9
+    availableCarb_g: 58.6
   glycemic:
     gi: 56
     gl: 33
@@ -216,10 +216,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -230,12 +230,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.2
-    nr: 23.1
+    nrf: 0.9
+    nr: 22.9
     lim: 21.9
     penalties:
-      satFat: 7.4
-      freeSugar: 14.2
+      satFat: 7.5
+      freeSugar: 14.3
       sodium: 0.2
     coverage: 1
     energySources:
@@ -248,7 +248,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 78
+    copper: 79
     manganese: 77
     phosphorus: 27
     magnesium: 26
@@ -256,12 +256,12 @@ nutrition:
     zinc: 21
     thiamin: 18
     iron: 18
-    vitE: 12
+    vitE: 11
     vitK: 10
     vitB6: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 97.2
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -269,14 +269,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.85
+    load: 20.847
     ratios:
-      oligos: 3.001
+      oligos: 2.996
       fructose: 18.999
       polyols: 0.35
       lactose: 0
     perServing:
-      fructan_g: 0.256
+      fructan_g: 0.255
       gos_g: 0.642
       excessFructose_g: 2.85
       lactose_g: 0
@@ -290,7 +290,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -38,7 +38,7 @@ ingredients:
     item: cabbage
     note: chopped
     grams: 450
-    fdcId: 83130510
+    fdcId: 169975
     matchConfidence: medium
     cooking: boiled
   - raw: 3 medium potatoes, chopped
@@ -56,7 +56,7 @@ ingredients:
     item: vegetable broth
     grams: 1200
     milliliters: 1200
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -101,96 +101,97 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 656
-    protein_g: 5.8
-    fat_g: 0.4
+    energyKcal: 151
+    energyKj: 630
+    protein_g: 5.4
+    fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 34.6
-    fiber_g: 7.9
-    sugar_g: 9.2
-    sodium_mg: 268
-    availableCarb_g: 26.8
+    carbs_g: 33
+    fiber_g: 6.7
+    sugar_g: 8
+    sodium_mg: 760
+    availableCarb_g: 26.4
   glycemic:
-    gi: 57
+    gi: 58
     gl: 15
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 9
-    band: excellent
-    nrf: 98.1
-    nr: 106.8
-    lim: 8.8
+    score: 8
+    band: high
+    nrf: 81.1
+    nr: 104.1
+    lim: 23
     penalties:
-      satFat: 0.3
-      freeSugar: 1.1
-      sodium: 7.4
+      satFat: 0.5
+      freeSugar: 0.6
+      sodium: 21.9
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 52
-      - name: "cabbage"
-        pct: 17
+        pct: 55
       - name: "green peas"
+        pct: 13
+      - name: "cabbage"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 161
-    vitC: 53
-    thiamin: 30
+    vitK: 58
+    vitC: 48
+    vitB6: 30
     vitA: 29
-    vitB6: 29
     copper: 23
+    thiamin: 19
     manganese: 19
-    potassium: 17
+    potassium: 16
     niacin: 14
     folate: 13
-    magnesium: 12
-    pantothenicAcid: 10
+    riboflavin: 12
+    pantothenicAcid: 11
+    magnesium: 11
+    iron: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 93.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.203
+    load: 6.315
     ratios:
-      oligos: 6.834
+      oligos: 5.971
       fructose: 0.435
-      polyols: 0.302
+      polyols: 0.253
       lactose: 0
     perServing:
-      fructan_g: 1.217
-      gos_g: 0.149
+      fructan_g: 1.119
+      gos_g: 0.075
       excessFructose_g: 0.065
       lactose_g: 0
-      sorbitol_g: 0.061
+      sorbitol_g: 0.041
       mannitol_g: 0.06
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

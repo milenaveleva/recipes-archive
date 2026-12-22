@@ -20,7 +20,7 @@ ingredients:
     unit: large
     item: artichokes
     grams: 970
-    fdcId: 87006298
+    fdcId: 169205
     matchConfidence: high
     cooking: steamed
   - raw: 1½ tbsp raw honey
@@ -76,60 +76,71 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1764
-    protein_g: 10.5
-    fat_g: 27.4
-    satFat_g: 2
-    carbs_g: 42.9
-    fiber_g: 11.6
-    sugar_g: 9
-    sodium_mg: 282
-    availableCarb_g: 31.3
+    energyKcal: 189
+    energyKj: 790
+    protein_g: 10.8
+    fat_g: 0.6
+    satFat_g: 0.1
+    carbs_g: 43.7
+    fiber_g: 17.6
+    sugar_g: 12.2
+    sodium_mg: 305
+    availableCarb_g: 26.2
   glycemic:
-    gi: 28
-    gl: 9
+    gi: 31
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 34
   nutriScore:
     grade: A
-    points: -5
+    points: -7
     category: general
     version: "2023"
-    coverage: 0.07
+    coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 1
-    band: poor
-    nrf: -12.2
-    nr: 56.5
-    lim: 68.7
+    score: 9
+    band: excellent
+    nrf: 108.9
+    nr: 125.8
+    lim: 16.9
     penalties:
-      satFat: 2.4
-      freeSugar: 63.4
-      sodium: 2.9
+      satFat: 0.3
+      freeSugar: 9.6
+      sodium: 7
     coverage: 1
     energySources:
       - name: "artichokes"
-        pct: 91
+        pct: 81
       - name: "raw honey"
-        pct: 8
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 43
-    vitE: 41
-    vitC: 33
-    potassium: 23
-    iron: 22
-    calcium: 10
+    copper: 84
+    folate: 47
+    magnesium: 47
+    vitC: 41
+    vitK: 36
+    manganese: 36
+    potassium: 26
+    iron: 24
+    phosphorus: 24
+    vitB6: 21
+    niacin: 20
+    choline: 20
+    pantothenicAcid: 19
+    thiamin: 17
+    riboflavin: 17
+    zinc: 15
+    calcium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -139,15 +150,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 295.162
+    load: 194.213
     ratios:
-      oligos: 293.275
+      oligos: 192.326
       fructose: 3.774
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 45.98
-      gos_g: 12.675
+      fructan_g: 30.16
+      gos_g: 8.306
       excessFructose_g: 0.566
       lactose_g: 0
       sorbitol_g: 0
@@ -159,7 +170,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

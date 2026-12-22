@@ -51,7 +51,7 @@ ingredients:
     note: optional
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp rosemary, chopped, fresh, optional
@@ -78,7 +78,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 177
-    energyKj: 741
+    energyKj: 740
     protein_g: 9.2
     fat_g: 4
     satFat_g: 0.5

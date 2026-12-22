@@ -73,7 +73,7 @@ ingredients:
     note: optional
     grams: 1.1
     milliliters: 1.23223
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: fried
   - raw: 30 g red onion, thinly sliced
@@ -147,7 +147,7 @@ nutrition:
     carbs_g: 54.1
     fiber_g: 10.2
     sugar_g: 6.3
-    sodium_mg: 212
+    sodium_mg: 213
     availableCarb_g: 43.8
   glycemic:
     gi: 70
@@ -181,7 +181,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 59
+        pct: 60
       - name: "avocado, mashed"
         pct: 19
       - name: "asparagus"
@@ -234,7 +234,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

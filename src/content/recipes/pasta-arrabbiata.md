@@ -81,7 +81,7 @@ ingredients:
     item: vegetable broth
     grams: 121.7
     milliliters: 120
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -239,14 +239,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 460
-    energyKj: 1925
+    energyKj: 1927
     protein_g: 13.3
     fat_g: 4.4
     satFat_g: 0.3
     carbs_g: 100.1
     fiber_g: 11.1
-    sugar_g: 19.5
-    sodium_mg: 977
+    sugar_g: 19.4
+    sodium_mg: 1051
     availableCarb_g: 88.5
   glycemic:
     gi: 47
@@ -263,20 +263,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
     score: 7
     band: high
-    nrf: 59.6
-    nr: 70.3
-    lim: 10.7
+    nrf: 59.1
+    nr: 70.4
+    lim: 11.3
     penalties:
       satFat: 0.3
       freeSugar: 1.1
-      sodium: 9.2
+      sodium: 9.9
     coverage: 0.71
     energySources:
       - name: "brown rice rotini"
@@ -288,18 +288,18 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 120
+    vitK: 121
     vitC: 90
-    copper: 66
+    copper: 67
     iron: 38
     vitB6: 37
     vitE: 35
     manganese: 34
-    vitA: 32
+    vitA: 33
     potassium: 29
     niacin: 28
-    thiamin: 21
-    riboflavin: 21
+    thiamin: 22
+    riboflavin: 22
     magnesium: 20
     pantothenicAcid: 18
     folate: 16
@@ -315,15 +315,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.853
+    load: 26.724
     ratios:
-      oligos: 24.053
+      oligos: 23.925
       fructose: 4.793
       polyols: 0.806
       lactose: 0
     perServing:
-      fructan_g: 4.531
-      gos_g: 0.297
+      fructan_g: 4.516
+      gos_g: 0.286
       excessFructose_g: 0.719
       lactose_g: 0
       sorbitol_g: 0.028

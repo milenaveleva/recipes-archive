@@ -27,7 +27,7 @@ ingredients:
     unit: g
     item: pea shoots
     grams: 20
-    fdcId: 89034236
+    fdcId: 81006019
     matchConfidence: high
     cooking: raw
   - raw: 20 g alfalfa sprouts
@@ -64,14 +64,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 43
-    energyKj: 180
-    protein_g: 3
-    fat_g: 0.5
+    energyKcal: 44
+    energyKj: 185
+    protein_g: 3.1
+    fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 8.3
-    fiber_g: 2.6
-    sugar_g: 4.1
+    carbs_g: 8.7
+    fiber_g: 2.9
+    sugar_g: 4.5
     sodium_mg: 20
     availableCarb_g: 5.5
   glycemic:
@@ -87,7 +87,7 @@ nutrition:
     points: -6
     category: beverage
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: -2
     band: anti-inflammatory
@@ -96,28 +96,33 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 158.3
-    nr: 161
-    lim: 2.8
+    nrf: 190.5
+    nr: 193.2
+    lim: 2.7
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "red dragon fruit"
-        pct: 48
+        pct: 47
       - name: "asparagus spears"
-        pct: 15
-      - name: "alfalfa sprouts"
-        pct: 11
+        pct: 14
+      - name: "pea shoots"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 21
-    copper: 14
-    folate: 12
-    iron: 12
+    vitK: 68
+    vitC: 25
+    folate: 17
+    copper: 16
+    manganese: 16
+    pantothenicAcid: 13
+    thiamin: 12
+    riboflavin: 12
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -127,16 +132,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.703
+    load: 4.755
     ratios:
-      oligos: 3.188
-      fructose: 1.885
+      oligos: 3.232
+      fructose: 1.902
       polyols: 1.144
       lactose: 0
     perServing:
-      fructan_g: 0.632
-      gos_g: 0.006
-      excessFructose_g: 0.283
+      fructan_g: 0.639
+      gos_g: 0.007
+      excessFructose_g: 0.285
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.229
@@ -147,7 +152,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

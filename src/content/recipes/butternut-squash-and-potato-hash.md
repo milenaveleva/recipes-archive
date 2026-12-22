@@ -84,7 +84,7 @@ ingredients:
     item: vegetable broth
     grams: 121.7
     milliliters: 120
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: fried
     proxyOk: true
@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1299
-    protein_g: 8.3
-    fat_g: 0.9
+    energyKcal: 311
+    energyKj: 1301
+    protein_g: 8.4
+    fat_g: 1
     satFat_g: 0.2
     carbs_g: 73.4
     fiber_g: 11.3
-    sugar_g: 9.3
-    sodium_mg: 62
-    availableCarb_g: 62
+    sugar_g: 9.1
+    sodium_mg: 209
+    availableCarb_g: 62.1
   glycemic:
     gi: 64
     gl: 39
@@ -140,13 +140,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 128.2
-    nr: 129.7
-    lim: 1.5
+    nrf: 126.5
+    nr: 130.1
+    lim: 3.5
     penalties:
       satFat: 0.4
-      freeSugar: 0.3
-      sodium: 0.9
+      freeSugar: 0.2
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -158,26 +158,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 113
+    vitA: 114
     vitC: 95
-    vitB6: 64
-    copper: 52
+    vitB6: 65
+    copper: 53
     manganese: 41
     potassium: 40
     vitK: 35
     magnesium: 33
-    thiamin: 31
+    thiamin: 32
     niacin: 31
     pantothenicAcid: 31
     vitE: 26
     iron: 26
     folate: 20
     phosphorus: 19
-    riboflavin: 13
+    riboflavin: 14
     calcium: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,15 +185,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.474
+    load: 23.217
     ratios:
-      oligos: 16.332
+      oligos: 16.075
       fructose: 0.721
       polyols: 13.563
       lactose: 0
     perServing:
-      fructan_g: 3.097
-      gos_g: 0.17
+      fructan_g: 3.067
+      gos_g: 0.148
       excessFructose_g: 0.108
       lactose_g: 0
       sorbitol_g: 0.009

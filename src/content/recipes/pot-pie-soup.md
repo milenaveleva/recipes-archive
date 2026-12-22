@@ -143,7 +143,7 @@ ingredients:
     item: vegetable broth
     grams: 1440
     milliliters: 1400
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -212,16 +212,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1330
-    protein_g: 8.5
-    fat_g: 2.9
-    satFat_g: 2
-    carbs_g: 66.8
+    energyKcal: 323
+    energyKj: 1350
+    protein_g: 9.7
+    fat_g: 3.2
+    satFat_g: 2.1
+    carbs_g: 67.3
     fiber_g: 10.9
-    sugar_g: 15.5
-    sodium_mg: 787
-    availableCarb_g: 55.6
+    sugar_g: 14.2
+    sodium_mg: 1948
+    availableCarb_g: 56.1
   glycemic:
     gi: 54
     gl: 30
@@ -232,25 +232,25 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
     score: 7
     band: high
-    nrf: 62.9
-    nr: 78.1
-    lim: 15.3
+    nrf: 51.1
+    nr: 81.5
+    lim: 30.3
     penalties:
-      satFat: 3.1
-      freeSugar: 1.4
-      sodium: 10.8
+      satFat: 3.2
+      freeSugar: 0.8
+      sodium: 26.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -262,40 +262,40 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 59
-    vitC: 58
-    vitB6: 47
-    copper: 43
-    manganese: 38
-    vitK: 32
-    thiamin: 26
-    potassium: 26
+    vitA: 65
+    vitC: 60
+    vitB6: 50
+    copper: 49
+    manganese: 40
+    vitK: 35
+    thiamin: 34
+    potassium: 27
+    niacin: 24
+    riboflavin: 23
     folate: 23
-    niacin: 21
     magnesium: 20
-    iron: 17
-    phosphorus: 17
-    riboflavin: 16
-    zinc: 14
-    pantothenicAcid: 13
+    pantothenicAcid: 19
+    iron: 18
+    phosphorus: 18
+    zinc: 16
   processing:
-    minimallyProcessedPct: 84.3
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 83
+    ultraProcessedPct: 9.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.814
+    load: 28.786
     ratios:
-      oligos: 29.481
+      oligos: 27.453
       fructose: 1.46
       polyols: 1.206
       lactose: 0
     perServing:
-      fructan_g: 5.491
-      gos_g: 0.427
+      fructan_g: 5.255
+      gos_g: 0.257
       excessFructose_g: 0.219
       lactose_g: 0
       sorbitol_g: 0.022

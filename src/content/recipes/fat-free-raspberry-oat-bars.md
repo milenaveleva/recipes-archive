@@ -61,7 +61,7 @@ ingredients:
     item: applesauce
     grams: 183
     milliliters: 177.441
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -105,24 +105,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2773
-    protein_g: 13
-    fat_g: 6.9
+    energyKcal: 657
+    energyKj: 2748
+    protein_g: 12.9
+    fat_g: 6.8
     satFat_g: 1.2
-    carbs_g: 144.2
-    fiber_g: 13.7
-    sugar_g: 62.3
-    sodium_mg: 16
-    availableCarb_g: 130.5
+    carbs_g: 143.1
+    fiber_g: 13.2
+    sugar_g: 61.3
+    sodium_mg: 15
+    availableCarb_g: 129.8
   glycemic:
-    gi: 60
-    gl: 78
+    gi: 59
+    gl: 77
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 67
   nutriScore:
     grade: C
     points: 4
@@ -130,48 +130,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.8
-    nr: 28
-    lim: 17.2
+    nrf: 10.5
+    nr: 27.7
+    lim: 17.3
     penalties:
       satFat: 0.9
-      freeSugar: 16.2
+      freeSugar: 16.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 29
+        pct: 30
       - name: "gluten-free oat flour"
         pct: 28
       - name: "brown rice flour"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 194
-    copper: 51
+    manganese: 195
+    copper: 53
     selenium: 39
-    thiamin: 37
+    thiamin: 38
     magnesium: 35
     phosphorus: 33
     zinc: 30
-    vitC: 23
     iron: 23
+    vitC: 22
+    vitB6: 21
     pantothenicAcid: 20
-    vitB6: 20
     niacin: 19
-    vitE: 12
-    riboflavin: 12
+    riboflavin: 13
+    vitE: 11
     potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 96.2
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,14 +179,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.232
+    load: 37.226
     ratios:
-      oligos: 1.535
+      oligos: 1.523
       fructose: 36.001
       polyols: 0.463
       lactose: 0
     perServing:
-      fructan_g: 0.236
+      fructan_g: 0.234
       gos_g: 0.219
       excessFructose_g: 5.4
       lactose_g: 0
@@ -201,7 +201,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

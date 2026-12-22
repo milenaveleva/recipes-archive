@@ -42,7 +42,7 @@ ingredients:
     item: applesauce
     grams: 61
     milliliters: 59.147
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: boiled
   - raw: ½ cup water
@@ -83,7 +83,7 @@ ingredients:
     item: applesauce
     grams: 61
     milliliters: 59.147
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: ½ cup raw honey
@@ -159,16 +159,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 459
+    energyKcal: 109
+    energyKj: 457
     protein_g: 1.3
     fat_g: 3
     satFat_g: 0.4
-    carbs_g: 20.8
+    carbs_g: 20.7
     fiber_g: 1.8
-    sugar_g: 13.6
-    sodium_mg: 13
-    availableCarb_g: 19
+    sugar_g: 13.5
+    sodium_mg: 12
+    availableCarb_g: 18.9
   glycemic:
     gi: 60
     gl: 11
@@ -176,10 +176,10 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -190,9 +190,9 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.9
-    nr: 22.2
-    lim: 15.3
+    nrf: 6.6
+    nr: 22
+    lim: 15.4
     penalties:
       satFat: 1.9
       freeSugar: 13
@@ -202,7 +202,7 @@ nutrition:
       - name: "dried figs"
         pct: 29
       - name: "raw honey"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -210,7 +210,7 @@ nutrition:
   micronutrients:
     manganese: 15
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,9 +218,9 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.241
+    load: 4.24
     ratios:
-      oligos: 0.222
+      oligos: 0.22
       fructose: 4.1
       polyols: 0.029
       lactose: 0

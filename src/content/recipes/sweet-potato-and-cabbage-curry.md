@@ -21,7 +21,7 @@ ingredients:
     item: cabbage
     note: shredded
     grams: 150
-    fdcId: 83130510
+    fdcId: 169975
     matchConfidence: medium
     cooking: boiled
   - raw: 180 g sweet potato, cut into 2.5 cm cubes
@@ -142,27 +142,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 612
-    energyKj: 2560
-    protein_g: 15.5
-    fat_g: 29.6
+    energyKcal: 596
+    energyKj: 2492
+    protein_g: 13.8
+    fat_g: 29.5
     satFat_g: 4.2
-    carbs_g: 84.3
-    fiber_g: 21.4
-    sugar_g: 27.4
-    sodium_mg: 2479
-    availableCarb_g: 58.6
+    carbs_g: 80.7
+    fiber_g: 19
+    sugar_g: 26.1
+    sodium_mg: 2495
+    availableCarb_g: 57.4
   glycemic:
     gi: 36
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -174,44 +174,43 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.8
-    nr: 97.9
-    lim: 21.1
+    nrf: 73.2
+    nr: 95
+    lim: 21.8
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0.1
-      sodium: 17.6
+      sodium: 18.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 40
       - name: "sweet potato"
-        pct: 25
+        pct: 26
       - name: "cauliflower rice"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 385
-    vitC: 233
-    manganese: 90
-    vitA: 80
-    vitB6: 74
-    copper: 68
-    pantothenicAcid: 67
-    thiamin: 63
-    folate: 58
-    potassium: 48
-    vitE: 40
-    iron: 39
+    vitC: 221
+    vitK: 177
+    manganese: 89
+    vitA: 75
+    vitB6: 73
+    copper: 65
+    pantothenicAcid: 64
+    folate: 57
+    potassium: 45
+    vitE: 41
+    iron: 38
+    thiamin: 35
     riboflavin: 35
-    choline: 31
-    magnesium: 31
-    phosphorus: 27
-    niacin: 26
-    zinc: 22
-    calcium: 21
-    selenium: 11
+    choline: 34
+    magnesium: 30
+    phosphorus: 26
+    niacin: 23
+    zinc: 21
+    calcium: 19
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -221,18 +220,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.181
+    load: 35.064
     ratios:
-      oligos: 23.23
+      oligos: 23.194
       fructose: 2.085
-      polyols: 21.482
+      polyols: 21.383
       lactose: 0
     perServing:
       fructan_g: 4.334
-      gos_g: 0.312
+      gos_g: 0.305
       excessFructose_g: 0.313
       lactose_g: 0
-      sorbitol_g: 0.142
+      sorbitol_g: 0.102
       mannitol_g: 8.451
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

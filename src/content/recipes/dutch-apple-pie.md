@@ -32,7 +32,7 @@ ingredients:
     item: applesauce
     grams: 81
     milliliters: 78.783804
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: ½ cup raw honey
@@ -177,16 +177,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 719
-    energyKj: 3009
-    protein_g: 8.6
-    fat_g: 22.7
+    energyKcal: 717
+    energyKj: 3002
+    protein_g: 8.5
+    fat_g: 22.6
     satFat_g: 3.3
-    carbs_g: 128.6
-    fiber_g: 8.3
-    sugar_g: 72.4
+    carbs_g: 128.2
+    fiber_g: 8.2
+    sugar_g: 72.1
     sodium_mg: 15
-    availableCarb_g: 119.2
+    availableCarb_g: 119
   glycemic:
     gi: 58
     gl: 69
@@ -208,8 +208,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.2
-    nr: 18
+    nrf: 0.1
+    nr: 17.9
     lim: 17.8
     penalties:
       satFat: 2.3
@@ -238,10 +238,10 @@ nutrition:
     iron: 15
     niacin: 13
     vitK: 12
-    riboflavin: 10
+    riboflavin: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -249,14 +249,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 63.136
+    load: 63.134
     ratios:
-      oligos: 1.05
+      oligos: 1.046
       fructose: 60.411
       polyols: 2.2
       lactose: 0
     perServing:
-      fructan_g: 0.164
+      fructan_g: 0.163
       gos_g: 0.149
       excessFructose_g: 9.062
       lactose_g: 0
@@ -271,7 +271,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

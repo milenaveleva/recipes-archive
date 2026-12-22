@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: mixed berries
     grams: 70
-    fdcId: 82013997
+    fdcId: 9000167
     matchConfidence: high
     cooking: raw
   - raw: 3 cherries
@@ -156,16 +156,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 857
-    energyKj: 3584
-    protein_g: 55.2
-    fat_g: 56.2
+    energyKcal: 860
+    energyKj: 3597
+    protein_g: 55
+    fat_g: 56.1
     satFat_g: 9.2
-    carbs_g: 42.7
-    fiber_g: 17.8
-    sugar_g: 19.9
-    sodium_mg: 420
-    availableCarb_g: 24.9
+    carbs_g: 43.1
+    fiber_g: 17.1
+    sugar_g: 20.5
+    sodium_mg: 417
+    availableCarb_g: 26
   glycemic:
     gi: 33
     gl: 8
@@ -173,7 +173,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: -2
@@ -187,9 +187,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.8
-    nr: 48.7
-    lim: 10
+    nrf: 32.6
+    nr: 42.5
+    lim: 9.9
     penalties:
       satFat: 5.4
       freeSugar: 2.4
@@ -205,43 +205,42 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 141
-    copper: 102
-    iron: 68
-    vitC: 63
+    manganese: 153
+    copper: 100
+    iron: 67
     magnesium: 46
-    phosphorus: 37
-    calcium: 27
-    selenium: 27
-    zinc: 23
-    vitE: 21
-    thiamin: 18
-    niacin: 18
-    folate: 18
-    potassium: 18
-    vitK: 14
+    phosphorus: 36
+    calcium: 26
+    selenium: 26
+    vitE: 23
+    zinc: 22
+    thiamin: 17
+    niacin: 17
+    vitC: 16
+    folate: 16
+    potassium: 16
+    vitK: 15
     pantothenicAcid: 13
-    vitB6: 13
-    riboflavin: 11
+    vitB6: 12
   processing:
-    minimallyProcessedPct: 65.8
-    ultraProcessedPct: 34.2
+    minimallyProcessedPct: 65.9
+    ultraProcessedPct: 34.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.709
+    load: 5.234
     ratios:
-      oligos: 2.893
-      fructose: 2.301
+      oligos: 2.969
+      fructose: 1.788
       polyols: 1.961
       lactose: 0
     perServing:
-      fructan_g: 0.54
+      fructan_g: 0.556
       gos_g: 0.286
-      excessFructose_g: 0.345
+      excessFructose_g: 0.268
       lactose_g: 0
       sorbitol_g: 0.392
       mannitol_g: 0

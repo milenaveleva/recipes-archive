@@ -39,7 +39,7 @@ ingredients:
     item: white cabbage
     note: shredded
     grams: 150
-    fdcId: 83130510
+    fdcId: 169975
     matchConfidence: medium
     cooking: fried
   - raw: 200 g mung bean sprouts
@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1952
-    protein_g: 24.3
-    fat_g: 14.1
+    energyKcal: 458
+    energyKj: 1918
+    protein_g: 23.5
+    fat_g: 14
     satFat_g: 2.2
-    carbs_g: 77.5
-    fiber_g: 23.7
-    sugar_g: 42.1
-    sodium_mg: 600
-    availableCarb_g: 49.1
+    carbs_g: 75.7
+    fiber_g: 22.5
+    sugar_g: 41.5
+    sodium_mg: 608
+    availableCarb_g: 48.5
   glycemic:
     gi: 35
     gl: 17
@@ -191,13 +191,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 140.9
-    nr: 151.3
-    lim: 10.3
+    nrf: 139.2
+    nr: 149.8
+    lim: 10.6
     penalties:
       satFat: 2.4
       freeSugar: 2.4
-      sodium: 5.6
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "cauliflower rice"
@@ -209,28 +209,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 369
-    vitK: 348
-    manganese: 185
-    copper: 108
-    pantothenicAcid: 107
-    vitB6: 96
-    folate: 76
-    thiamin: 71
+    vitC: 361
+    vitK: 244
+    manganese: 184
+    copper: 106
+    pantothenicAcid: 105
+    vitB6: 95
+    folate: 75
     riboflavin: 66
-    niacin: 55
-    potassium: 54
+    thiamin: 55
+    niacin: 53
     magnesium: 52
+    potassium: 52
     phosphorus: 49
     iron: 43
-    zinc: 42
-    choline: 34
-    selenium: 32
-    calcium: 21
+    zinc: 41
+    choline: 36
+    selenium: 31
+    calcium: 20
     vitE: 19
-    vitA: 14
+    vitA: 12
   processing:
-    minimallyProcessedPct: 83.7
+    minimallyProcessedPct: 83.4
     ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,18 +238,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.112
+    load: 37.054
     ratios:
-      oligos: 17.899
+      oligos: 17.881
       fructose: 5.131
-      polyols: 22.926
+      polyols: 22.877
       lactose: 0.212
     perServing:
       fructan_g: 3.101
-      gos_g: 0.609
+      gos_g: 0.605
       excessFructose_g: 0.77
       lactose_g: 0.212
-      sorbitol_g: 0.539
+      sorbitol_g: 0.519
       mannitol_g: 8.632
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

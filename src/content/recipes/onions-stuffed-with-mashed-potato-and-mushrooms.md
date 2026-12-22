@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp rosemary leaves, fresh
@@ -76,7 +76,7 @@ ingredients:
     note: for the mushrooms
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sea salt
@@ -108,7 +108,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 395
-    energyKj: 1654
+    energyKj: 1652
     protein_g: 12.6
     fat_g: 6
     satFat_g: 0.8
@@ -145,7 +145,7 @@ nutrition:
     penalties:
       satFat: 1
       freeSugar: 0
-      sodium: 6.6
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "potatoes"

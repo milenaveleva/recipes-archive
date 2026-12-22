@@ -67,7 +67,7 @@ ingredients:
     item: yellow squash
     note: chopped
     grams: 65
-    fdcId: 2685569
+    fdcId: 168464
     matchConfidence: high
     cooking: raw
     prep: juiced
@@ -85,16 +85,16 @@ nutrition:
   perServing:
     energyKcal: 26
     energyKj: 111
-    protein_g: 1.6
+    protein_g: 1.7
     fat_g: 0.5
-    satFat_g: 0.1
-    carbs_g: 4.9
+    satFat_g: 0.2
+    carbs_g: 4.7
     fiber_g: 1.5
-    sugar_g: 1.8
-    sodium_mg: 6
-    availableCarb_g: 3.4
+    sugar_g: 3
+    sodium_mg: 7
+    availableCarb_g: 3.1
   glycemic:
-    gi: 23
+    gi: 24
     gl: 1
     giBand: low
     glBand: low
@@ -103,25 +103,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: -5
+    points: -4
     category: beverage
     version: "2023"
-    coverage: 0.55
+    coverage: 1
   inflammation:
-    score: -1.8
+    score: -2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 201
-    nr: 229.8
-    lim: 28.7
+    nrf: 214.7
+    nr: 241.3
+    lim: 26.5
     penalties:
-      satFat: 4.4
-      freeSugar: 23.3
-      sodium: 1
-    coverage: 0.55
+      satFat: 3.2
+      freeSugar: 22.2
+      sodium: 1.1
+    coverage: 1
     energySources:
       - name: "blackberries"
         pct: 30
@@ -132,9 +132,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 29
-    vitC: 20
-    copper: 12
+    manganese: 28
+    vitC: 21
+    copper: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -144,16 +144,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.766
+    load: 5.786
     ratios:
-      oligos: 0.33
-      fructose: 1.296
+      oligos: 0.317
+      fructose: 1.323
       polyols: 4.304
       lactose: 0
     perServing:
-      fructan_g: 0.066
+      fructan_g: 0.063
       gos_g: 0
-      excessFructose_g: 0.194
+      excessFructose_g: 0.198
       lactose_g: 0
       sorbitol_g: 0.861
       mannitol_g: 0

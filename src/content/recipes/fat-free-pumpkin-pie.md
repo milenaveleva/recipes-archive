@@ -41,7 +41,7 @@ ingredients:
     item: applesauce
     grams: 122
     milliliters: 118.294
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp raw honey
@@ -128,16 +128,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1493
-    protein_g: 6.5
+    energyKcal: 354
+    energyKj: 1482
+    protein_g: 6.4
     fat_g: 3.6
     satFat_g: 0.8
-    carbs_g: 78.9
-    fiber_g: 6
-    sugar_g: 39
-    sodium_mg: 15
-    availableCarb_g: 73
+    carbs_g: 78.4
+    fiber_g: 5.8
+    sugar_g: 38.6
+    sodium_mg: 14
+    availableCarb_g: 72.7
   glycemic:
     gi: 60
     gl: 44
@@ -145,7 +145,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 53
   nutriScore:
     grade: C
     points: 5
@@ -159,17 +159,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 52.3
-    lim: 20
+    nrf: 32.1
+    nr: 52.2
+    lim: 20.1
     penalties:
       satFat: 1.1
-      freeSugar: 18.7
+      freeSugar: 18.8
       sodium: 0.2
     coverage: 0.95
     energySources:
       - name: "gluten-free oat flour"
-        pct: 39
+        pct: 40
       - name: "raw honey"
         pct: 34
       - name: "pumpkin purée"
@@ -179,7 +179,7 @@ nutrition:
   micronutrients:
     vitA: 88
     manganese: 76
-    copper: 32
+    copper: 33
     selenium: 23
     thiamin: 18
     iron: 18
@@ -187,10 +187,9 @@ nutrition:
     phosphorus: 16
     vitK: 15
     zinc: 13
-    vitE: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 87.1
+    minimallyProcessedPct: 87.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,14 +197,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.318
+    load: 24.315
     ratios:
-      oligos: 1.541
+      oligos: 1.536
       fructose: 18.693
       polyols: 4.855
       lactose: 0
     perServing:
-      fructan_g: 0.262
+      fructan_g: 0.261
       gos_g: 0.126
       excessFructose_g: 2.804
       lactose_g: 0
@@ -219,7 +218,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

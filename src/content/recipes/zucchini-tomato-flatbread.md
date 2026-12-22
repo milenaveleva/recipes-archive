@@ -62,7 +62,7 @@ ingredients:
     item: potatoes
     note: peeled and diced
     grams: 75
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: steamed
   - raw: 32 g carrot, finely chopped
@@ -156,7 +156,7 @@ ingredients:
     item: potatoes
     note: peeled and roughly chopped
     grams: 300
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: baked
   - raw: 96 g cassava flour
@@ -211,24 +211,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
-    protein_g: 8.4
+    energyKcal: 445
+    energyKj: 1862
+    protein_g: 8.2
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 106.7
-    fiber_g: 9.3
-    sugar_g: 7.2
-    sodium_mg: 894
-    availableCarb_g: 97.4
+    carbs_g: 105.6
+    fiber_g: 10.8
+    sugar_g: 7.6
+    sodium_mg: 896
+    availableCarb_g: 94.8
   glycemic:
-    gi: 66
-    gl: 64
+    gi: 67
+    gl: 63
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 32
   nutriScore:
     grade: B
     points: 2
@@ -236,46 +236,46 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36
-    nr: 44.9
-    lim: 8.9
+    nrf: 42.5
+    nr: 51.5
+    lim: 9
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 8.7
+      sodium: 8.8
     coverage: 0.96
     energySources:
       - name: "cassava flour"
         pct: 35
       - name: "potatoes"
-        pct: 33
+        pct: 32
       - name: "potato starch"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 51
-    vitC: 46
-    copper: 43
-    manganese: 40
+    vitC: 69
+    vitB6: 46
+    copper: 45
+    manganese: 39
     potassium: 31
     magnesium: 24
     thiamin: 21
     iron: 21
-    niacin: 18
+    niacin: 19
     phosphorus: 18
     vitA: 17
     pantothenicAcid: 17
     folate: 17
+    zinc: 14
     riboflavin: 13
-    zinc: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

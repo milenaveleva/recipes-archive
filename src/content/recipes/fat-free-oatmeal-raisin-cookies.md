@@ -75,7 +75,7 @@ ingredients:
     item: applesauce
     grams: 81
     milliliters: 78.783804
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: ⅓ cup raw honey
@@ -97,14 +97,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 440
+    energyKcal: 104
+    energyKj: 437
     protein_g: 2.3
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 22.4
-    fiber_g: 1.6
-    sugar_g: 11.7
+    carbs_g: 22.3
+    fiber_g: 1.5
+    sugar_g: 11.6
     sodium_mg: 4
     availableCarb_g: 20.8
   glycemic:
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7
-    nr: 23.6
+    nrf: 6.7
+    nr: 23.4
     lim: 16.7
     penalties:
       satFat: 1.1
-      freeSugar: 15.4
+      freeSugar: 15.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 37
+        pct: 38
       - name: "raw honey"
         pct: 28
       - name: "gluten-free rolled oats"
@@ -148,7 +148,7 @@ nutrition:
   micronutrients:
     manganese: 26
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -158,12 +158,12 @@ nutrition:
     lowFodmap: false
     load: 6.047
     ratios:
-      oligos: 0.373
+      oligos: 0.371
       fructose: 5.861
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.059
+      fructan_g: 0.058
       gos_g: 0.048
       excessFructose_g: 0.879
       lactose_g: 0
@@ -176,7 +176,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

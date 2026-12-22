@@ -48,7 +48,8 @@ ingredients:
     item: baking powder
     grams: 12
     milliliters: 12.322299999999998
-    matchConfidence: none
+    fdcId: 172805
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
   - raw: 2 eggs

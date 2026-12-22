@@ -41,7 +41,8 @@ ingredients:
     item: Chinese five-spice powder
     grams: 4
     milliliters: 9.85784
-    matchConfidence: none
+    fdcId: 9000180
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: fried
   - raw: 4 tbsp vegetable oil

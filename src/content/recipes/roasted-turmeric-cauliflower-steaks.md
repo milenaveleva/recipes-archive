@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp ground turmeric
@@ -85,14 +85,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 101
-    energyKj: 424
+    energyKj: 422
     protein_g: 6.2
     fat_g: 3.8
     satFat_g: 0.6
     carbs_g: 15.3
     fiber_g: 6.3
     sugar_g: 5.8
-    sodium_mg: 147
+    sodium_mg: 148
     availableCarb_g: 5
   glycemic:
     gi: 18
@@ -116,24 +116,24 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 176.7
+    nrf: 176.9
     nr: 186.1
-    lim: 9.4
+    lim: 9.2
     penalties:
-      satFat: 3.1
+      satFat: 2.9
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "head cauliflower"
         pct: 65
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 130
-    vitK: 41
+    vitK: 42
     pantothenicAcid: 34
     folate: 34
     vitB6: 30

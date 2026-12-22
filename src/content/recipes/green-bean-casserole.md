@@ -19,7 +19,7 @@ ingredients:
     item: chickpeas
     note: dry, soaked
     grams: 200
-    fdcId: 9000123
+    fdcId: 173756
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -140,7 +140,7 @@ ingredients:
     item: vegetable broth
     grams: 320
     milliliters: 320
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried thyme
@@ -221,24 +221,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2043
-    protein_g: 22.6
-    fat_g: 21.4
-    satFat_g: 3.1
-    carbs_g: 63.6
-    fiber_g: 13.7
-    sugar_g: 12.7
-    sodium_mg: 1074
-    availableCarb_g: 49.9
+    energyKcal: 508
+    energyKj: 2126
+    protein_g: 22
+    fat_g: 21.5
+    satFat_g: 3.4
+    carbs_g: 65.1
+    fiber_g: 14.8
+    sugar_g: 16.9
+    sodium_mg: 1244
+    availableCarb_g: 50.3
   glycemic:
-    gi: 36
-    gl: 18
+    gi: 29
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 70
   nutriScore:
     grade: B
     points: 1
@@ -251,62 +251,64 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.44
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.8
-    nr: 53.8
-    lim: 12.9
+    nrf: 39.4
+    nr: 53.6
+    lim: 14.1
     penalties:
-      satFat: 3.2
-      freeSugar: 0.2
-      sodium: 9.6
+      satFat: 3.4
+      freeSugar: 0.1
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 40
+        pct: 38
       - name: "chickpeas"
-        pct: 35
+        pct: 37
       - name: "green beans"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 112
-    vitK: 79
-    manganese: 56
-    magnesium: 50
-    iron: 39
-    vitB6: 30
-    vitC: 27
+    manganese: 146
+    copper: 138
+    vitK: 83
+    folate: 49
+    magnesium: 49
+    vitB6: 41
+    iron: 41
+    thiamin: 39
+    zinc: 38
+    phosphorus: 32
+    vitC: 28
     selenium: 27
-    thiamin: 26
-    zinc: 26
-    phosphorus: 23
-    potassium: 19
-    folate: 18
-    riboflavin: 17
-    pantothenicAcid: 16
+    pantothenicAcid: 26
+    riboflavin: 24
+    potassium: 23
+    niacin: 16
+    choline: 16
     vitE: 14
-    niacin: 12
     calcium: 11
+    vitA: 10
   processing:
-    minimallyProcessedPct: 63.6
-    ultraProcessedPct: 35.7
-    band: highly-processed
+    minimallyProcessedPct: 98.3
+    ultraProcessedPct: 0.9
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.448
+    load: 25.876
     ratios:
-      oligos: 22.754
+      oligos: 25.182
       fructose: 0.297
       polyols: 1.091
       lactose: 0
     perServing:
-      fructan_g: 3.329
-      gos_g: 1.894
+      fructan_g: 4.076
+      gos_g: 1.909
       excessFructose_g: 0.045
       lactose_g: 0
       sorbitol_g: 0.263

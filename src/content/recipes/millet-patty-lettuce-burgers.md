@@ -57,7 +57,7 @@ ingredients:
     item: vegetable broth
     grams: 811.5
     milliliters: 800
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1463
-    protein_g: 11
-    fat_g: 2.8
-    satFat_g: 0.5
-    carbs_g: 71.8
+    energyKcal: 352
+    energyKj: 1472
+    protein_g: 11.5
+    fat_g: 3
+    satFat_g: 0.6
+    carbs_g: 72
     fiber_g: 4.7
-    sugar_g: 7.2
-    sodium_mg: 227
-    availableCarb_g: 67.1
+    sugar_g: 6.7
+    sodium_mg: 718
+    availableCarb_g: 67.3
   glycemic:
     gi: 73
     gl: 49
@@ -142,54 +142,55 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.8
-    nr: 31.9
-    lim: 4.2
+    nrf: 23.4
+    nr: 33.5
+    lim: 10.1
     penalties:
       satFat: 0.8
-      freeSugar: 0.6
-      sodium: 2.8
+      freeSugar: 0.3
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 81
+        pct: 80
       - name: "potato starch"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 76
+    copper: 78
     manganese: 67
-    niacin: 30
+    niacin: 31
+    thiamin: 26
     magnesium: 23
-    thiamin: 22
-    zinc: 22
+    zinc: 23
     selenium: 20
     folate: 19
     phosphorus: 18
+    vitK: 17
+    vitB6: 17
     iron: 17
-    vitK: 16
-    vitB6: 16
-    pantothenicAcid: 14
-    potassium: 11
-    vitC: 10
+    pantothenicAcid: 16
+    potassium: 12
+    vitC: 11
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 94.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -197,15 +198,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.002
+    load: 9.145
     ratios:
-      oligos: 8.811
+      oligos: 7.954
       fructose: 2.377
       polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 1.74
-      gos_g: 0.179
+      fructan_g: 1.64
+      gos_g: 0.108
       excessFructose_g: 0.357
       lactose_g: 0
       sorbitol_g: 0.001

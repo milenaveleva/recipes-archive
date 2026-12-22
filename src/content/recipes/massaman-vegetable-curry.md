@@ -69,7 +69,7 @@ ingredients:
     item: vegetable broth
     grams: 240
     milliliters: 240
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -325,16 +325,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2569
-    protein_g: 14.7
-    fat_g: 17.6
+    energyKcal: 615
+    energyKj: 2571
+    protein_g: 14.9
+    fat_g: 17.7
     satFat_g: 8.5
-    carbs_g: 103.9
+    carbs_g: 104
     fiber_g: 9.8
-    sugar_g: 19.3
-    sodium_mg: 421
-    availableCarb_g: 93.1
+    sugar_g: 19.1
+    sodium_mg: 566
+    availableCarb_g: 93.2
   glycemic:
     gi: 63
     gl: 59
@@ -345,7 +345,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -357,13 +357,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.4
-    nr: 50.2
-    lim: 11.8
+    nrf: 37.6
+    nr: 50.5
+    lim: 12.8
     penalties:
       satFat: 6.9
       freeSugar: 1.9
-      sodium: 3
+      sodium: 4
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -376,27 +376,27 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 175
-    vitC: 87
-    copper: 73
-    vitB6: 57
+    vitC: 88
+    copper: 74
+    vitB6: 58
     niacin: 54
+    thiamin: 45
     magnesium: 45
-    thiamin: 44
     iron: 35
     phosphorus: 35
-    pantothenicAcid: 33
+    pantothenicAcid: 34
     selenium: 33
     zinc: 31
-    vitA: 25
+    vitA: 26
     vitK: 25
     potassium: 24
     folate: 22
-    riboflavin: 19
+    riboflavin: 20
     vitE: 18
     choline: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 77.4
+    minimallyProcessedPct: 77.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -404,15 +404,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.81
+    load: 32.556
     ratios:
-      oligos: 29.291
+      oligos: 29.038
       fructose: 3.261
       polyols: 3.776
       lactose: 0
     perServing:
-      fructan_g: 5.691
-      gos_g: 0.238
+      fructan_g: 5.662
+      gos_g: 0.217
       excessFructose_g: 0.489
       lactose_g: 0
       sorbitol_g: 0.102

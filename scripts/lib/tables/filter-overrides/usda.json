@@ -7,6 +7,14 @@
     "keep": false,
     "reason": "snack: fruit leather"
   },
+  "US-FDC:167571": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: white chocolate, a baking ingredient"
+  },
+  "US-FDC:167587": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: milk chocolate, a baking ingredient"
+  },
   "US-FDC:167602": {
     "keep": false,
     "reason": "brand: EMI-TSUNOMATA"
@@ -34,6 +42,10 @@
   "US-FDC:167636": {
     "keep": false,
     "reason": "dish: tamales"
+  },
+  "US-FDC:167706": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: reduced-sugar jam, a filling recipes use"
   },
   "US-FDC:167724": {
     "keep": true,
@@ -95,6 +107,10 @@
     "keep": false,
     "reason": "imitation: formulated nuts"
   },
+  "US-FDC:169641": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: plain jam, a filling and spread recipes use"
+  },
   "US-FDC:169660": {
     "keep": true,
     "reason": "plain sweetener like molasses"
@@ -118,6 +134,14 @@
   "US-FDC:169825": {
     "keep": false,
     "reason": "marine mammal: sea lion"
+  },
+  "US-FDC:170645": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: apricot jam, a filling recipes use"
+  },
+  "US-FDC:170874": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: cultured buttermilk, a baking ingredient"
   },
   "US-FDC:170908": {
     "keep": false,
@@ -191,6 +215,10 @@
     "keep": true,
     "reason": "wrongly matched 'biscuits': plain water crackers"
   },
+  "US-FDC:171893": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: instant coffee powder, a flavouring"
+  },
   "US-FDC:172342": {
     "keep": false,
     "reason": "industrial: fully hydrogenated fish oil"
@@ -223,6 +251,10 @@
     "keep": false,
     "reason": "dish mix: stuffing"
   },
+  "US-FDC:172706": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: sponge cake, a base recipes layer"
+  },
   "US-FDC:172798": {
     "keep": false,
     "reason": "sweet roll / pastry"
@@ -234,6 +266,10 @@
   "US-FDC:172810": {
     "keep": false,
     "reason": "homemade from recipe, not bought"
+  },
+  "US-FDC:172821": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: ladyfingers, a layer in tiramisu-type desserts"
   },
   "US-FDC:172880": {
     "keep": true,
@@ -314,6 +350,10 @@
   "US-FDC:174931": {
     "keep": false,
     "reason": "dish mix: stuffing"
+  },
+  "US-FDC:175000": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: wafer cones, a shell recipes fill"
   },
   "US-FDC:175033": {
     "keep": false,

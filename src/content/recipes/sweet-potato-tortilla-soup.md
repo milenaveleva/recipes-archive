@@ -48,7 +48,7 @@ ingredients:
     item: vegetable broth
     grams: 480
     milliliters: 480
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -135,16 +135,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 751
-    protein_g: 5.8
-    fat_g: 1.3
+    energyKcal: 182
+    energyKj: 761
+    protein_g: 6.4
+    fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 40.5
+    carbs_g: 40.8
     fiber_g: 7.6
-    sugar_g: 19.1
-    sodium_mg: 179
-    availableCarb_g: 33
+    sugar_g: 18.5
+    sodium_mg: 760
+    availableCarb_g: 33.2
   glycemic:
     gi: 42
     gl: 14
@@ -152,57 +152,58 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 46
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 9
     band: excellent
-    nrf: 108.9
-    nr: 118.8
-    lim: 9.9
+    nrf: 97.9
+    nr: 121.2
+    lim: 23.3
     penalties:
-      satFat: 0.5
-      freeSugar: 5.1
-      sodium: 4.3
+      satFat: 0.6
+      freeSugar: 4.5
+      sodium: 18.2
     coverage: 1
     energySources:
       - name: "sweet potato"
         pct: 31
       - name: "fresh tomatoes"
-        pct: 23
+        pct: 22
       - name: "red onion"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 55
-    copper: 43
-    vitA: 39
-    manganese: 30
-    vitB6: 28
+    vitC: 56
+    copper: 46
+    vitA: 42
+    manganese: 31
+    vitB6: 30
     potassium: 25
-    vitK: 22
+    vitK: 24
+    thiamin: 19
     vitE: 17
-    niacin: 16
-    iron: 16
-    thiamin: 15
+    niacin: 17
+    iron: 17
+    pantothenicAcid: 16
+    riboflavin: 15
     magnesium: 15
-    pantothenicAcid: 14
-    phosphorus: 12
-    riboflavin: 11
+    phosphorus: 13
     folate: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 87.3
+    minimallyProcessedPct: 86.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,15 +211,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.831
+    load: 25.817
     ratios:
-      oligos: 25.052
+      oligos: 24.038
       fructose: 3.535
       polyols: 0.024
       lactose: 0
     perServing:
-      fructan_g: 4.69
-      gos_g: 0.32
+      fructan_g: 4.572
+      gos_g: 0.236
       excessFructose_g: 0.53
       lactose_g: 0
       sorbitol_g: 0.005

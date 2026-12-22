@@ -75,7 +75,7 @@ ingredients:
     item: white cabbage
     note: shredded
     grams: 210
-    fdcId: 83130510
+    fdcId: 169975
     matchConfidence: medium
     cooking: fried
   - raw: 100 g sugar snap peas
@@ -170,22 +170,22 @@ ingredients:
     item: cold vegetable broth
     grams: 81.2
     milliliters: 80
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: medium
     cooking: fried
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1823
-    protein_g: 10.3
+    energyKcal: 430
+    energyKj: 1800
+    protein_g: 9.8
     fat_g: 5.9
     satFat_g: 0.5
-    carbs_g: 89.8
-    fiber_g: 7.3
-    sugar_g: 15.5
-    sodium_mg: 380
-    availableCarb_g: 82.2
+    carbs_g: 88.5
+    fiber_g: 6.5
+    sugar_g: 15
+    sodium_mg: 435
+    availableCarb_g: 81.8
   glycemic:
     gi: 50
     gl: 41
@@ -206,15 +206,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 41.3
-    nr: 48.4
-    lim: 7.1
+    nrf: 38.3
+    nr: 46
+    lim: 7.7
     penalties:
       satFat: 0.6
       freeSugar: 2.8
-      sodium: 3.8
+      sodium: 4.4
     coverage: 0.53
     energySources:
       - name: "brown rice spaghetti"
@@ -224,21 +224,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 138
-    vitC: 76
-    vitA: 32
-    thiamin: 23
-    copper: 22
+    vitC: 71
+    vitK: 65
+    vitA: 30
+    copper: 21
     vitB6: 20
     manganese: 19
     iron: 16
     folate: 14
-    potassium: 14
-    pantothenicAcid: 12
-    magnesium: 12
-    niacin: 10
+    thiamin: 13
+    potassium: 12
+    magnesium: 11
+    riboflavin: 10
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95
+    minimallyProcessedPct: 94.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -246,18 +246,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.398
+    load: 17.282
     ratios:
-      oligos: 16.05
+      oligos: 15.952
       fructose: 2.381
-      polyols: 0.314
+      polyols: 0.279
       lactose: 0
     perServing:
-      fructan_g: 3.074
-      gos_g: 0.185
+      fructan_g: 3.064
+      gos_g: 0.175
       excessFructose_g: 0.357
       lactose_g: 0
-      sorbitol_g: 0.066
+      sorbitol_g: 0.052
       mannitol_g: 0.06
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

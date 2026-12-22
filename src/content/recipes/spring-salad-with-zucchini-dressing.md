@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: pea shoots
     grams: 15
-    fdcId: 89034236
+    fdcId: 81006019
     matchConfidence: high
     cooking: raw
   - raw: 35 g green peas, fresh
@@ -209,13 +209,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 220
-    energyKj: 919
-    protein_g: 6.1
+    energyKj: 921
+    protein_g: 6.2
     fat_g: 8
     satFat_g: 1.4
-    carbs_g: 36.6
-    fiber_g: 7.2
-    sugar_g: 24.6
+    carbs_g: 36.7
+    fiber_g: 7.3
+    sugar_g: 24.8
     sodium_mg: 240
     availableCarb_g: 29.3
   glycemic:
@@ -231,7 +231,7 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
@@ -240,9 +240,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.2
-    nr: 106.5
-    lim: 24.3
+    nrf: 84.8
+    nr: 109
+    lim: 24.2
     penalties:
       satFat: 3.3
       freeSugar: 16.2
@@ -258,24 +258,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 182
-    vitC: 69
-    manganese: 50
-    folate: 49
-    vitA: 41
-    copper: 37
-    vitB6: 26
-    pantothenicAcid: 23
-    riboflavin: 22
-    iron: 22
+    vitK: 200
+    vitC: 75
+    manganese: 53
+    folate: 51
+    vitA: 42
+    copper: 38
+    vitB6: 27
+    riboflavin: 24
+    pantothenicAcid: 24
+    thiamin: 23
     potassium: 22
-    thiamin: 21
-    magnesium: 20
+    magnesium: 21
+    iron: 20
     niacin: 14
     zinc: 14
+    vitE: 13
     phosphorus: 13
-    vitE: 12
-    calcium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -285,16 +284,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.342
+    load: 13.356
     ratios:
-      oligos: 2.958
-      fructose: 11.593
+      oligos: 2.975
+      fructose: 11.599
       polyols: 0.269
       lactose: 0
     perServing:
-      fructan_g: 0.54
+      fructan_g: 0.543
       gos_g: 0.067
-      excessFructose_g: 1.739
+      excessFructose_g: 1.74
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0.085

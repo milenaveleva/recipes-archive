@@ -190,7 +190,7 @@ ingredients:
     item: black pepper
     note: to taste
     grams: 0.2
-    fdcId: 81017063
+    fdcId: 170931
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -223,7 +223,7 @@ nutrition:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.22
+    aromaticAdjustment: -0.23
   balance:
     score: 5
     band: moderate

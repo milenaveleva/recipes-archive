@@ -75,7 +75,7 @@ ingredients:
     item: vegetable broth
     grams: 1400
     milliliters: 1400
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -171,16 +171,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1675
-    protein_g: 12.4
-    fat_g: 15.9
+    energyKcal: 404
+    energyKj: 1689
+    protein_g: 13.2
+    fat_g: 16.2
     satFat_g: 2.9
-    carbs_g: 58
+    carbs_g: 58.3
     fiber_g: 10.6
-    sugar_g: 24.6
-    sodium_mg: 609
-    availableCarb_g: 47.4
+    sugar_g: 23.6
+    sodium_mg: 1456
+    availableCarb_g: 47.8
   glycemic:
     gi: 48
     gl: 23
@@ -188,28 +188,28 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 60
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 7
-    band: high
-    nrf: 49.4
-    nr: 62.6
-    lim: 13.2
+    score: 6
+    band: moderate
+    nrf: 42.7
+    nr: 64.7
+    lim: 22
     penalties:
-      satFat: 3.6
-      freeSugar: 3
-      sodium: 6.6
+      satFat: 3.7
+      freeSugar: 2.7
+      sodium: 15.7
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -221,25 +221,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 112
-    vitK: 86
-    manganese: 58
-    vitC: 55
-    vitB6: 42
+    copper: 116
+    vitK: 88
+    manganese: 60
+    vitC: 57
+    vitB6: 44
     magnesium: 41
     folate: 37
-    thiamin: 28
-    phosphorus: 28
+    thiamin: 33
+    vitA: 31
+    phosphorus: 29
+    potassium: 28
     zinc: 28
-    potassium: 27
-    vitA: 26
-    iron: 26
-    pantothenicAcid: 17
+    iron: 27
+    pantothenicAcid: 21
+    riboflavin: 18
     selenium: 17
-    niacin: 14
-    riboflavin: 13
+    niacin: 16
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 95.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -247,15 +247,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.804
+    load: 21.325
     ratios:
-      oligos: 20.919
+      oligos: 19.441
       fructose: 3.465
       polyols: 0.304
       lactose: 0
     perServing:
-      fructan_g: 3.266
-      gos_g: 1.315
+      fructan_g: 3.094
+      gos_g: 1.192
       excessFructose_g: 0.52
       lactose_g: 0
       sorbitol_g: 0.062

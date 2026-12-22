@@ -237,4 +237,33 @@ describe('searchFoods on the bundled foods: flavours, stand-ins and forms the li
     expect(searchFoods('balsamic vinegar', usda)[0].food.description).toMatch(/vinegar/i);
     expect(top('balsamic glaze')).toBe(9000127);
   });
+  it('matches a cut, a fillet or a shucked shellfish to the whole raw food', () => {
+    for (const q of ['squid tubes', 'squid tentacles', 'squid rings']) expect(searchFoods(q, usda)[0].food.description).toMatch(/squid/i);
+    expect(searchFoods('squid tubes', usda)[0].confidence).not.toBe('low');
+    expect(searchFoods('sea bass fillets', usda)[0].food.description).toMatch(/sea bass/i);
+    expect(searchFoods('pike-perch fillet', usda)[0].food.description).toMatch(/pike-perch/i);
+    const oyster = searchFoods('oysters, shucked', usda)[0];
+    expect(oyster.food.description).toMatch(/oyster/i);
+    expect(oyster.food.description).not.toMatch(/mushroom/i);
+  });
+  it('matches packaged ingredients by their common names', () => {
+    expect(searchFoods('Bergkäse', usda)[0].food.description).toMatch(/gruy[eè]re/i);
+    expect(searchFoods('instant coffee granules', usda)[0].food.description).toMatch(/coffee, instant/i);
+    expect(searchFoods('espresso powder', usda)[0].food.description).toMatch(/coffee, instant/i);
+    expect(searchFoods('plain chestnut purée', usda)[0].food.description).toMatch(/^Chestnut puree/);
+    expect(searchFoods('sugar-free wholemeal biscuits', usda)[0].food.description).toMatch(/digestive/i);
+    expect(searchFoods('sugar-free wholemeal oat biscuits', usda)[0].food.description).toMatch(/digestive, with oats/i);
+    expect(searchFoods('whole-wheat sponge base', usda)[0].food.description).toMatch(/sponge/i);
+    expect(searchFoods('apricot fruit spread', usda)[0].food.description).toMatch(/^Fruit spread/);
+    expect(searchFoods('soup stock vegetable', usda)[0].food.description).toMatch(/^Broth/);
+    for (const q of ['apricot jam', 'plum jam', 'lingonberry jam']) expect(searchFoods(q, usda)[0].confidence).not.toBe('low');
+  });
+  it('matches the first of two alternatives an item names', () => {
+    expect(searchFoods('mozzarella or cheddar', usda)[0].food.description).toMatch(/mozzarella/i);
+  });
+  it('prefers a fresh egg white over the dried powder', () => {
+    expect(searchFoods('egg white raw fresh', usda)[0].food.description).toMatch(/^Egg, white, raw/);
+    expect(searchFoods('egg white', usda)[0].food.description).not.toMatch(/dried/);
+    expect(searchFoods('dried egg white', usda)[0].food.description).toMatch(/dried/);
+  });
 });

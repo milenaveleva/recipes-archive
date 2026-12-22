@@ -230,7 +230,7 @@ ingredients:
     item: whole-wheat spaghetti
     note: dry
     grams: 320
-    fdcId: 83110718
+    fdcId: 169738
     matchConfidence: medium
     cooking: boiled
   - raw: 5 g basil, fresh, to garnish
@@ -245,24 +245,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 646
-    energyKj: 2702
-    protein_g: 26.9
-    fat_g: 4.7
-    satFat_g: 0.8
-    carbs_g: 138.2
-    fiber_g: 25.9
-    sugar_g: 36.1
-    sodium_mg: 906
-    availableCarb_g: 112.2
+    energyKcal: 651
+    energyKj: 2724
+    protein_g: 28
+    fat_g: 5.1
+    satFat_g: 0.9
+    carbs_g: 137.7
+    fiber_g: 23.9
+    sugar_g: 35.3
+    sodium_mg: 907
+    availableCarb_g: 113.7
   glycemic:
-    gi: 42
-    gl: 47
+    gi: 44
+    gl: 49
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 61
   nutriScore:
     grade: A
     points: -1
@@ -277,12 +277,12 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.6
-    nr: 68.4
+    nrf: 58.2
+    nr: 67.9
     lim: 9.8
     penalties:
       satFat: 0.7
-      freeSugar: 3.1
+      freeSugar: 3
       sodium: 6.1
     coverage: 1
     energySources:
@@ -295,28 +295,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 167
-    manganese: 167
-    iron: 65
-    vitB6: 64
-    thiamin: 60
-    niacin: 59
-    magnesium: 54
+    manganese: 183
+    copper: 164
+    selenium: 132
+    niacin: 69
+    iron: 66
+    thiamin: 64
+    vitB6: 63
+    magnesium: 58
     vitC: 52
-    vitE: 49
-    phosphorus: 45
+    vitE: 50
+    phosphorus: 46
     potassium: 44
-    zinc: 43
-    pantothenicAcid: 41
-    selenium: 41
-    vitK: 36
-    folate: 35
-    riboflavin: 30
-    calcium: 20
+    zinc: 44
+    pantothenicAcid: 42
+    folate: 41
+    vitK: 37
+    riboflavin: 37
+    calcium: 19
     choline: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 76.9
+    minimallyProcessedPct: 77.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -324,16 +324,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.265
+    load: 25.433
     ratios:
-      oligos: 19.359
-      fructose: 11.782
+      oligos: 19.367
+      fructose: 12.102
       polyols: 0.03
       lactose: 0
     perServing:
-      fructan_g: 3.649
-      gos_g: 0.514
-      excessFructose_g: 1.767
+      fructan_g: 3.651
+      gos_g: 0.515
+      excessFructose_g: 1.815
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0

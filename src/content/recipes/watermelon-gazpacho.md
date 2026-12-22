@@ -105,13 +105,13 @@ ingredients:
     item: black pepper
     note: to taste
     grams: 0.2
-    fdcId: 81017063
+    fdcId: 170931
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 162
-    energyKj: 678
+    energyKj: 677
     protein_g: 5.1
     fat_g: 1.1
     satFat_g: 0.2
@@ -138,12 +138,12 @@ nutrition:
     score: -1.8
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.1
+    aromaticAdjustment: -0.12
   balance:
     score: 9
     band: excellent
-    nrf: 120.5
-    nr: 124.7
+    nrf: 120.7
+    nr: 124.8
     lim: 4.1
     penalties:
       satFat: 0.5

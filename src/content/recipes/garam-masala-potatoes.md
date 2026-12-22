@@ -74,7 +74,7 @@ ingredients:
     item: vegetable broth
     grams: 240
     milliliters: 236.588
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -169,16 +169,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 416
-    energyKj: 1740
-    protein_g: 11.5
-    fat_g: 1.3
-    satFat_g: 0.3
-    carbs_g: 93.8
+    energyKcal: 417
+    energyKj: 1745
+    protein_g: 11.8
+    fat_g: 1.4
+    satFat_g: 0.4
+    carbs_g: 94
     fiber_g: 13
-    sugar_g: 11
-    sodium_mg: 107
-    availableCarb_g: 80.1
+    sugar_g: 10.6
+    sodium_mg: 398
+    availableCarb_g: 80.2
   glycemic:
     gi: 71
     gl: 56
@@ -194,20 +194,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.4
   balance:
     score: 9
     band: excellent
-    nrf: 91.4
-    nr: 93.2
-    lim: 1.8
+    nrf: 89
+    nr: 93.8
+    lim: 4.7
     penalties:
       satFat: 0.4
-      freeSugar: 0.3
-      sodium: 1.1
+      freeSugar: 0.2
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -218,25 +218,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 180
-    vitB6: 95
-    copper: 65
-    manganese: 57
+    vitB6: 96
+    copper: 67
+    manganese: 58
     potassium: 45
     niacin: 36
-    thiamin: 32
+    thiamin: 34
     magnesium: 30
-    iron: 28
-    pantothenicAcid: 24
+    iron: 29
+    pantothenicAcid: 26
     phosphorus: 24
+    riboflavin: 22
     folate: 22
-    riboflavin: 21
-    vitK: 19
-    zinc: 16
-    vitA: 15
+    vitK: 20
+    vitA: 17
+    zinc: 17
     vitE: 12
     choline: 12
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -244,15 +244,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.34
+    load: 10.833
     ratios:
-      oligos: 11.009
+      oligos: 10.502
       fructose: 0.52
       polyols: 0.142
       lactose: 0
     perServing:
-      fructan_g: 2.053
-      gos_g: 0.149
+      fructan_g: 1.994
+      gos_g: 0.107
       excessFructose_g: 0.078
       lactose_g: 0
       sorbitol_g: 0.028

@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: frozen mixed berries
     grams: 200
-    fdcId: 82013997
+    fdcId: 9000167
     matchConfidence: high
     cooking: boiled
   - raw: 6 g agar powder (divided)
@@ -76,16 +76,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 780
-    protein_g: 4.9
-    fat_g: 4.5
+    energyKcal: 189
+    energyKj: 792
+    protein_g: 4.7
+    fat_g: 4.4
     satFat_g: 2.3
-    carbs_g: 34.6
-    fiber_g: 3.2
-    sugar_g: 27.7
-    sodium_mg: 67
-    availableCarb_g: 31.4
+    carbs_g: 35
+    fiber_g: 2.6
+    sugar_g: 28.2
+    sodium_mg: 64
+    availableCarb_g: 32.4
   glycemic:
     gi: 57
     gl: 18
@@ -93,7 +93,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 5
@@ -105,54 +105,52 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.9
-    nr: 57.4
-    lim: 26.4
+    score: 2
+    band: poor
+    nrf: 11.6
+    nr: 37.5
+    lim: 26
     penalties:
-      satFat: 6.2
-      freeSugar: 18.7
-      sodium: 1.6
+      satFat: 6.1
+      freeSugar: 18.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "plain yogurt"
-        pct: 38
+        pct: 37
       - name: "honey"
-        pct: 35
+        pct: 34
       - name: "frozen mixed berries"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 41
-    manganese: 18
-    riboflavin: 16
-    calcium: 13
+    manganese: 29
+    riboflavin: 12
     vitB12: 12
+    calcium: 12
     pantothenicAcid: 11
-    magnesium: 10
+    vitC: 10
     phosphorus: 10
-    copper: 10
   processing:
-    minimallyProcessedPct: 91.9
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 92
+    ultraProcessedPct: 8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.674
+    load: 10.219
     ratios:
-      oligos: 0.078
-      fructose: 9.157
+      oligos: 0.146
+      fructose: 8.669
       polyols: 0
       lactose: 2.955
     perServing:
-      fructan_g: 0.012
+      fructan_g: 0.026
       gos_g: 0.011
-      excessFructose_g: 1.374
+      excessFructose_g: 1.3
       lactose_g: 2.955
       sorbitol_g: 0
       mannitol_g: 0

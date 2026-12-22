@@ -40,7 +40,7 @@ ingredients:
     item: mixed berries
     note: strawberries, raspberries, blueberries, blackberries
     grams: 75
-    fdcId: 82013997
+    fdcId: 9000167
     matchConfidence: high
     cooking: raw
   - raw: mint leaves, to garnish, fresh, optional
@@ -52,24 +52,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 516
-    protein_g: 1.9
+    energyKcal: 125
+    energyKj: 523
+    protein_g: 1.7
     fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 30.7
-    fiber_g: 4.4
-    sugar_g: 26.5
-    sodium_mg: 3
-    availableCarb_g: 26.3
+    carbs_g: 30.9
+    fiber_g: 4.1
+    sugar_g: 26.8
+    sodium_mg: 2
+    availableCarb_g: 26.9
   glycemic:
-    gi: 49
+    gi: 50
     gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -2
@@ -77,36 +77,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 125.8
-    nr: 137.8
-    lim: 12
+    nrf: 101.9
+    nr: 113.7
+    lim: 11.8
     penalties:
       satFat: 0.6
-      freeSugar: 11.3
+      freeSugar: 11.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen mango"
-        pct: 80
+        pct: 79
       - name: "mixed berries"
-        pct: 14
+        pct: 15
       - name: "orange juice"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 108
-    copper: 25
-    folate: 23
+    vitC: 83
+    copper: 23
+    folate: 22
+    manganese: 18
+    vitE: 13
     vitB6: 13
-    vitE: 12
-    manganese: 11
     vitA: 10
   processing:
     minimallyProcessedPct: 100
@@ -117,16 +117,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.576
+    load: 11.492
     ratios:
-      oligos: 0.042
-      fructose: 11.555
+      oligos: 0.08
+      fructose: 11.452
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.008
+      fructan_g: 0.016
       gos_g: 0
-      excessFructose_g: 4.622
+      excessFructose_g: 4.581
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -135,9 +135,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -57,7 +57,7 @@ ingredients:
     note: from 1 lemon
     grams: 45.6
     milliliters: 45
-    fdcId: 167748
+    fdcId: 167747
     matchConfidence: medium
     cooking: baked
   - raw: 80 g raisins
@@ -100,16 +100,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1336
+    energyKcal: 320
+    energyKj: 1338
     protein_g: 7.1
-    fat_g: 13.6
+    fat_g: 13.7
     satFat_g: 2.1
-    carbs_g: 47.3
+    carbs_g: 47.4
     fiber_g: 4.5
-    sugar_g: 17.6
-    sodium_mg: 244
-    availableCarb_g: 42.8
+    sugar_g: 17.7
+    sodium_mg: 242
+    availableCarb_g: 42.9
   glycemic:
     gi: 44
     gl: 19
@@ -132,9 +132,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 51.2
-    lim: 6.7
+    nrf: 45
+    nr: 51.7
+    lim: 6.8
     penalties:
       satFat: 3.3
       freeSugar: 0.1
@@ -153,7 +153,7 @@ nutrition:
     copper: 89
     vitA: 49
     manganese: 43
-    vitC: 24
+    vitC: 26
     pantothenicAcid: 24
     magnesium: 24
     vitB6: 23
@@ -164,7 +164,7 @@ nutrition:
     iron: 14
     selenium: 10
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,16 +172,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.979
+    load: 6.009
     ratios:
-      oligos: 4.107
-      fructose: 3.706
+      oligos: 4.11
+      fructose: 3.762
       polyols: 0.038
       lactose: 0
     perServing:
       fructan_g: 0.425
       gos_g: 0.673
-      excessFructose_g: 0.556
+      excessFructose_g: 0.564
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0

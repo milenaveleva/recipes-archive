@@ -134,7 +134,7 @@ ingredients:
     item: sugar snap peas
     note: finely chopped
     grams: 50
-    fdcId: 89034244
+    fdcId: 170010
     matchConfidence: high
     cooking: boiled
   - raw: 3½ tbsp raw honey
@@ -204,11 +204,11 @@ nutrition:
     protein_g: 14.1
     fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 86.1
-    fiber_g: 19.7
+    carbs_g: 85.9
+    fiber_g: 19.8
     sugar_g: 46.7
     sodium_mg: 713
-    availableCarb_g: 65
+    availableCarb_g: 64.7
   glycemic:
     gi: 50
     gl: 32
@@ -216,7 +216,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: -3
@@ -224,15 +224,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 9
     band: excellent
-    nrf: 119.6
-    nr: 145.7
+    nrf: 118.2
+    nr: 144.4
     lim: 26.1
     penalties:
       satFat: 0.3
@@ -249,25 +249,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 309
-    vitC: 251
-    folate: 90
-    vitB6: 84
-    manganese: 58
+    vitK: 313
+    vitC: 246
+    folate: 92
+    vitB6: 83
     copper: 57
-    magnesium: 42
-    thiamin: 38
+    manganese: 56
+    magnesium: 41
+    vitA: 38
     potassium: 38
-    vitA: 37
-    pantothenicAcid: 31
-    riboflavin: 29
+    thiamin: 37
+    pantothenicAcid: 34
+    riboflavin: 28
     phosphorus: 26
     niacin: 25
-    iron: 22
-    zinc: 21
-    calcium: 17
-    vitE: 16
-    choline: 16
+    iron: 23
+    zinc: 20
+    choline: 17
+    calcium: 16
+    vitE: 15
     selenium: 13
   processing:
     minimallyProcessedPct: 100
@@ -278,16 +278,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.729
+    load: 23.893
     ratios:
-      oligos: 13.687
-      fructose: 13.323
+      oligos: 13.964
+      fructose: 13.349
       polyols: 3.562
       lactose: 0
     perServing:
-      fructan_g: 2.68
-      gos_g: 0.057
-      excessFructose_g: 1.998
+      fructan_g: 2.728
+      gos_g: 0.065
+      excessFructose_g: 2.002
       lactose_g: 0
       sorbitol_g: 0.614
       mannitol_g: 0.811
@@ -301,7 +301,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

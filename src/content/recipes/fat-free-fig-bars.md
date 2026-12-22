@@ -42,7 +42,7 @@ ingredients:
     item: applesauce
     grams: 61
     milliliters: 59.147
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: boiled
     prep: blended
@@ -75,7 +75,7 @@ ingredients:
     item: applesauce
     grams: 61
     milliliters: 59.147
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
     prep: blended
@@ -142,16 +142,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2571
+    energyKcal: 611
+    energyKj: 2555
     protein_g: 9.1
     fat_g: 4.7
     satFat_g: 0.8
-    carbs_g: 141.6
-    fiber_g: 11.3
-    sugar_g: 85
-    sodium_mg: 79
-    availableCarb_g: 130.2
+    carbs_g: 140.8
+    fiber_g: 11
+    sugar_g: 84.3
+    sodium_mg: 78
+    availableCarb_g: 129.7
   glycemic:
     gi: 60
     gl: 78
@@ -159,10 +159,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -173,12 +173,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.7
-    nr: 23.4
-    lim: 18.7
+    nrf: 4.4
+    nr: 23.2
+    lim: 18.8
     penalties:
       satFat: 0.6
-      freeSugar: 17.5
+      freeSugar: 17.6
       sodium: 0.6
     coverage: 0.97
     energySources:
@@ -192,22 +192,22 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 114
-    copper: 46
+    copper: 47
     magnesium: 30
-    thiamin: 26
+    thiamin: 27
     phosphorus: 24
     selenium: 23
     zinc: 19
     iron: 17
     potassium: 17
-    vitB6: 15
+    vitB6: 16
     niacin: 13
     calcium: 13
     pantothenicAcid: 12
     vitK: 11
-    riboflavin: 10
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,14 +215,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.535
+    load: 26.531
     ratios:
-      oligos: 1.449
+      oligos: 1.441
       fructose: 25.627
       polyols: 0.184
       lactose: 0
     perServing:
-      fructan_g: 0.215
+      fructan_g: 0.213
       gos_g: 0.155
       excessFructose_g: 3.844
       lactose_g: 0

@@ -27,7 +27,7 @@ ingredients:
     quantity: 3
     item: sage leaves
     note: fresh
-    fdcId: 83130853
+    fdcId: 82011069
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw

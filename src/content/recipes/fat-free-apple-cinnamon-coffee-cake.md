@@ -31,7 +31,7 @@ ingredients:
     item: applesauce
     grams: 122
     milliliters: 118.294
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: ½ cup raw honey
@@ -168,19 +168,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 684
-    energyKj: 2863
+    energyKcal: 680
+    energyKj: 2847
     protein_g: 10
-    fat_g: 5.8
-    satFat_g: 1.1
-    carbs_g: 156.9
-    fiber_g: 6.5
-    sugar_g: 90
+    fat_g: 5.7
+    satFat_g: 1
+    carbs_g: 156.1
+    fiber_g: 6.2
+    sugar_g: 89.3
     sodium_mg: 18
-    availableCarb_g: 150.1
+    availableCarb_g: 149.7
   glycemic:
     gi: 60
-    gl: 91
+    gl: 90
     giBand: medium
     glBand: high
     glBasis: portion
@@ -199,12 +199,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.8
-    nr: 16.5
-    lim: 25.3
+    nrf: -9.1
+    nr: 16.3
+    lim: 25.4
     penalties:
       satFat: 0.8
-      freeSugar: 24.4
+      freeSugar: 24.5
       sodium: 0.1
     coverage: 0.94
     energySources:
@@ -218,19 +218,19 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 141
-    copper: 38
+    copper: 39
     selenium: 36
+    thiamin: 32
     phosphorus: 32
-    thiamin: 31
     magnesium: 25
     zinc: 23
     iron: 18
     vitB6: 13
     niacin: 12
-    riboflavin: 10
+    riboflavin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,14 +238,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 50.504
+    load: 50.5
     ratios:
-      oligos: 1.324
+      oligos: 1.316
       fructose: 49.373
       polyols: 0.469
       lactose: 0
     perServing:
-      fructan_g: 0.206
+      fructan_g: 0.205
       gos_g: 0.187
       excessFructose_g: 7.406
       lactose_g: 0
@@ -259,7 +259,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

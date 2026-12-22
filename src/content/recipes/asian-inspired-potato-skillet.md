@@ -73,7 +73,7 @@ ingredients:
     item: vegetable broth
     grams: 240
     milliliters: 236.588
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -94,7 +94,7 @@ ingredients:
     item: sugar snap peas
     note: chopped
     grams: 100
-    fdcId: 89034244
+    fdcId: 170010
     matchConfidence: high
     cooking: boiled
   - raw: 4 g cilantro leaves, fresh, roughly chopped, to serve
@@ -178,16 +178,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2010
-    protein_g: 13.4
-    fat_g: 0.9
+    energyKcal: 482
+    energyKj: 2016
+    protein_g: 13.7
+    fat_g: 1
     satFat_g: 0.2
-    carbs_g: 111.4
-    fiber_g: 14.3
-    sugar_g: 28.5
-    sodium_mg: 117
-    availableCarb_g: 97.1
+    carbs_g: 111.2
+    fiber_g: 14.5
+    sugar_g: 28.2
+    sodium_mg: 409
+    availableCarb_g: 96.7
   glycemic:
     gi: 70
     gl: 68
@@ -210,13 +210,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64
-    nr: 72.9
-    lim: 8.9
+    nrf: 60.1
+    nr: 71.5
+    lim: 11.5
     penalties:
       satFat: 0.2
-      freeSugar: 7.7
-      sodium: 1.1
+      freeSugar: 7.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -226,25 +226,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 135
+    vitC: 126
     vitB6: 97
     copper: 80
-    vitK: 60
-    manganese: 51
+    vitK: 70
     potassium: 49
     niacin: 48
-    pantothenicAcid: 36
+    manganese: 48
+    pantothenicAcid: 43
     thiamin: 35
-    magnesium: 34
-    iron: 31
-    riboflavin: 30
+    iron: 33
+    magnesium: 32
+    riboflavin: 29
     phosphorus: 29
-    zinc: 23
-    folate: 19
-    choline: 12
+    folate: 22
+    zinc: 21
+    choline: 14
     selenium: 12
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -252,16 +252,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.418
+    load: 14.492
     ratios:
-      oligos: 10.42
-      fructose: 7.466
+      oligos: 10.469
+      fructose: 7.517
       polyols: 0.529
       lactose: 0
     perServing:
-      fructan_g: 1.996
-      gos_g: 0.088
-      excessFructose_g: 1.12
+      fructan_g: 2.033
+      gos_g: 0.06
+      excessFructose_g: 1.128
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0.088
@@ -275,7 +275,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

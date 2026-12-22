@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 2.2
     milliliters: 2.46446
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp sea salt
@@ -60,7 +60,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 227
-    energyKj: 949
+    energyKj: 948
     protein_g: 11
     fat_g: 2
     satFat_g: 0.4
@@ -91,9 +91,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 140.8
-    nr: 147.7
-    lim: 7
+    nrf: 140.9
+    nr: 147.8
+    lim: 6.9
     penalties:
       satFat: 0.8
       freeSugar: 0
@@ -152,7 +152,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -118,7 +118,8 @@ ingredients:
     quantity: 1
     item: star anise
     grams: 1
-    matchConfidence: none
+    fdcId: 88713412
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
   - raw: 800 ml water

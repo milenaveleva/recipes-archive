@@ -19,7 +19,7 @@ ingredients:
     item: kabocha squash
     note: seeded and cut into wedges
     grams: 700
-    fdcId: 170489
+    fdcId: 81006048
     matchConfidence: medium
     cooking: baked
   - raw: ¼ cup raw honey
@@ -88,59 +88,58 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 535
-    protein_g: 1.9
-    fat_g: 0.3
+    energyKcal: 205
+    energyKj: 857
+    protein_g: 3.5
+    fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 33.4
-    fiber_g: 3
-    sugar_g: 21.4
-    sodium_mg: 17
-    availableCarb_g: 30.4
+    carbs_g: 54.4
+    fiber_g: 6.5
+    sugar_g: 30.3
+    sodium_mg: 12
+    availableCarb_g: 47.9
   glycemic:
-    gi: 42
-    gl: 13
-    giBand: low
-    glBand: medium
+    gi: 66
+    gl: 31
+    giBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 37
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
+    score: -1.5
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 38.1
-    nr: 66.4
-    lim: 28.2
+    score: 9
+    band: excellent
+    nrf: 93.1
+    nr: 110.7
+    lim: 17.6
     penalties:
       satFat: 0.2
-      freeSugar: 27.4
-      sodium: 0.6
+      freeSugar: 17.1
+      sodium: 0.2
     coverage: 1
     energySources:
-      - name: "raw honey"
-        pct: 51
       - name: "kabocha squash"
-        pct: 47
+        pct: 67
+      - name: "raw honey"
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 22
-    vitB6: 16
-    copper: 16
-    manganese: 15
-    vitA: 14
-    potassium: 14
+    vitC: 73
+    vitE: 47
+    vitA: 40
+    potassium: 17
+    magnesium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -150,19 +149,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.593
+    load: 28.663
     ratios:
-      oligos: 1.303
+      oligos: 2.964
       fructose: 7.443
-      polyols: 8.498
+      polyols: 19.738
       lactose: 0
     perServing:
-      fructan_g: 0.23
-      gos_g: 0.031
+      fructan_g: 0.522
+      gos_g: 0.07
       excessFructose_g: 1.116
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 1.698
+      mannitol_g: 3.946
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

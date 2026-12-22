@@ -44,7 +44,8 @@ ingredients:
     item: baking powder
     grams: 4
     milliliters: 4.92892
-    matchConfidence: none
+    fdcId: 172805
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: steamed
   - raw: 1 tbsp honey

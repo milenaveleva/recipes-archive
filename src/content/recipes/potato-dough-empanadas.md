@@ -21,7 +21,7 @@ ingredients:
     item: potatoes
     note: peeled and roughly chopped
     grams: 450
-    fdcId: 2346403
+    fdcId: 170026
     matchConfidence: medium
     cooking: baked
   - raw: ¾ cup potato starch, plus extra for rolling
@@ -137,80 +137,78 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 598
-    protein_g: 2.4
-    fat_g: 0.3
+    energyKcal: 147
+    energyKj: 615
+    protein_g: 2.6
+    fat_g: 0.2
     satFat_g: 0
-    carbs_g: 33.4
-    fiber_g: 11.4
-    sugar_g: 1.9
-    sodium_mg: 4
-    availableCarb_g: 21.9
+    carbs_g: 34.6
+    fiber_g: 2.6
+    sugar_g: 2.1
+    sodium_mg: 7
+    availableCarb_g: 31.8
   glycemic:
-    gi: 51
-    gl: 11
-    giBand: low
-    glBand: medium
+    gi: 63
+    gl: 20
+    giBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 37
   nutriScore:
-    grade: A
-    points: -4
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.49
+    coverage: 1
   inflammation:
-    score: -1.4
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 74.4
-    nr: 74.8
+    nrf: 50.9
+    nr: 51.3
     lim: 0.4
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 0.1
-    coverage: 0.49
+      sodium: 0.2
+    coverage: 1
     energySources:
       - name: "potato starch"
-        pct: 47
+        pct: 46
       - name: "potatoes"
-        pct: 38
+        pct: 39
       - name: "black beans, dry, soaked and cooked"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 35
-    copper: 17
-    vitB6: 10
-    potassium: 10
-    manganese: 10
+    vitC: 32
+    vitB6: 17
+    copper: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.491
+    load: 3.249
     ratios:
       oligos: 3.174
-      fructose: 0.608
+      fructose: 0.123
       polyols: 0.026
       lactose: 0
     perServing:
       fructan_g: 0.594
       gos_g: 0.069
-      excessFructose_g: 0.091
+      excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0

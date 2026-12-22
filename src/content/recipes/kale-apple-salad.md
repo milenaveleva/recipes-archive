@@ -73,7 +73,7 @@ ingredients:
     item: pecans
     note: roughly chopped
     grams: 55
-    fdcId: 83140838
+    fdcId: 170182
     matchConfidence: high
     cooking: raw
   - raw: 60 g dried cranberries
@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1276
-    protein_g: 5.2
-    fat_g: 12.9
-    satFat_g: 1.7
-    carbs_g: 48.4
-    fiber_g: 10.6
-    sugar_g: 30.3
+    energyKcal: 370
+    energyKj: 1547
+    protein_g: 6
+    fat_g: 19.8
+    satFat_g: 2.3
+    carbs_g: 50.4
+    fiber_g: 12.4
+    sugar_g: 30.7
     sodium_mg: 421
-    availableCarb_g: 36.6
+    availableCarb_g: 36.9
   glycemic:
     gi: 45
     gl: 16
@@ -112,13 +112,13 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: -2
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -127,40 +127,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 66.8
-    nr: 77.9
-    lim: 11.1
+    nrf: 58.1
+    nr: 68.1
+    lim: 10
     penalties:
-      satFat: 2.8
-      freeSugar: 2.2
-      sodium: 6
-    coverage: 0.95
+      satFat: 3.2
+      freeSugar: 1.9
+      sodium: 5
+    coverage: 1
     energySources:
-      - name: "red apples"
-        pct: 25
-      - name: "dried cranberries"
-        pct: 21
       - name: "pecans"
-        pct: 20
+        pct: 34
+      - name: "red apples"
+        pct: 21
+      - name: "dried cranberries"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 308
+    manganese: 95
     vitC: 90
-    manganese: 59
-    riboflavin: 34
-    copper: 28
-    pantothenicAcid: 27
+    copper: 52
+    riboflavin: 36
+    pantothenicAcid: 30
     vitA: 26
-    folate: 24
+    folate: 25
+    thiamin: 24
+    vitB6: 22
     vitE: 20
-    vitB6: 20
     potassium: 17
-    calcium: 15
-    thiamin: 14
-    magnesium: 13
-    niacin: 12
-    iron: 10
+    calcium: 16
+    magnesium: 15
+    zinc: 15
+    niacin: 14
+    phosphorus: 12
+    iron: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -170,14 +172,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.154
+    load: 38.15
     ratios:
-      oligos: 0.559
+      oligos: 0.551
       fructose: 35.303
       polyols: 2.571
       lactose: 0
     perServing:
-      fructan_g: 0.12
+      fructan_g: 0.118
       gos_g: 0.037
       excessFructose_g: 5.295
       lactose_g: 0

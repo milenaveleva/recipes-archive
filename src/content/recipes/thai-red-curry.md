@@ -56,7 +56,7 @@ ingredients:
     item: vegetable broth
     grams: 120
     milliliters: 120
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -146,14 +146,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 189
-    energyKj: 790
-    protein_g: 5
+    energyKj: 792
+    protein_g: 5.1
     fat_g: 12.1
     satFat_g: 7.4
     carbs_g: 19.4
     fiber_g: 4.2
-    sugar_g: 10.3
-    sodium_mg: 524
+    sugar_g: 10.2
+    sodium_mg: 597
     availableCarb_g: 13.6
   glycemic:
     gi: 43
@@ -165,7 +165,7 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -177,17 +177,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.4
-    nr: 80.6
-    lim: 34.3
+    nrf: 45.2
+    nr: 81
+    lim: 35.8
     penalties:
       satFat: 19.6
-      freeSugar: 2.6
-      sodium: 12.1
+      freeSugar: 2.5
+      sodium: 13.7
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 16
       - name: "cauliflower rice"
@@ -201,12 +201,13 @@ nutrition:
     vitK: 23
     copper: 22
     folate: 20
-    pantothenicAcid: 17
+    pantothenicAcid: 18
     iron: 15
     potassium: 15
     magnesium: 14
-    riboflavin: 11
+    riboflavin: 12
     choline: 11
+    thiamin: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 50.1
@@ -217,15 +218,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.761
+    load: 19.634
     ratios:
-      oligos: 14.089
+      oligos: 13.962
       fructose: 3.584
       polyols: 7.759
       lactose: 0
     perServing:
-      fructan_g: 2.749
-      gos_g: 0.096
+      fructan_g: 2.734
+      gos_g: 0.086
       excessFructose_g: 0.538
       lactose_g: 0
       sorbitol_g: 0.075

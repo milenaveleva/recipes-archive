@@ -89,7 +89,8 @@ ingredients:
     quantity: 4
     item: lemon slices
     note: to serve
-    matchConfidence: none
+    fdcId: 167746
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
 nutrition:
@@ -119,7 +120,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:

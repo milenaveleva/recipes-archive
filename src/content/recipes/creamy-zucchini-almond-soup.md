@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: raw
   - raw: ⅛ tsp dried sage
@@ -77,8 +77,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1107
+    energyKcal: 264
+    energyKj: 1106
     protein_g: 13.7
     fat_g: 13.8
     satFat_g: 1.7
@@ -109,9 +109,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 128.7
-    nr: 142.4
-    lim: 13.7
+    nrf: 128.9
+    nr: 142.5
+    lim: 13.6
     penalties:
       satFat: 3.2
       freeSugar: 0
@@ -135,7 +135,7 @@ nutrition:
     potassium: 48
     magnesium: 46
     folate: 43
-    vitE: 40
+    vitE: 39
     thiamin: 34
     phosphorus: 32
     vitK: 29

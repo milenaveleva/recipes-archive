@@ -83,6 +83,7 @@ const NO_INTRINSIC_SUGAR_CATS = /^(Meats|Beef Products|Pork Products|Poultry Pro
 const DAIRY_CATS = /^(Dairy and Egg Products|Dairy|Eggs|Dairy substitutes)$/;
 const SWEET_CATS = /^(Sweets|Sugars and Sweeteners|Confectionery)$/;
 const BAKERY_CATS = /^(Baked Products|Cereals and Cereal Products|Breakfast Cereals|Snacks|Prepared Foods)$/;
+const SWEET_BAKERY = /\b(biscuits?|cookies?|cakes?|wafers?|croissants?|pastr(y|ies))\b/;
 
 // ---- step 5/7 references: sugar per gram of dry matter of the plain foods of a class ----
 function medianOf(xs) {
@@ -214,7 +215,8 @@ function freeSugar(f) {
     if (ref === 'legume' && s >= 10 && !/\bflour\b|\bdried\b|\bmature seeds\b|\bpeanut butter\b|乾|粉/.test(t)) return step5(f, 'legume');
     return { fs: 0, rule: 'intact-plant' };
   }
-  if (BAKERY_CATS.test(c)) return UNSWEETENED.test(t) ? { fs: 0, rule: 'intact-plant' } : step5(f, 'grain');
+  // "Plain" names an unfilled, unflavoured biscuit or cake, not an unsweetened one.
+  if (BAKERY_CATS.test(c)) return UNSWEETENED.test(SWEET_BAKERY.test(t) ? t.replace(/\bplain\b/g, ' ') : t) ? { fs: 0, rule: 'intact-plant' } : step5(f, 'grain');
   if (c === 'Soups, Sauces, and Gravies' || c === 'Seasonings and Spices' || SAVOURY_SAUCE.test(t)) {
     if (/\bmirin\b|みりん/.test(t)) return { fs: 1, rule: 'sweetener' };
     return step5(f, 'vegetable');

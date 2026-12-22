@@ -91,23 +91,23 @@ ingredients:
     unit: g
     item: fresh berries
     grams: 50
-    fdcId: 82013997
+    fdcId: 9000167
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1683
-    protein_g: 15.1
-    fat_g: 31.4
+    energyKcal: 405
+    energyKj: 1692
+    protein_g: 14.9
+    fat_g: 31.3
     satFat_g: 2.9
-    carbs_g: 20.3
-    fiber_g: 11.7
-    sugar_g: 5.3
-    sodium_mg: 113
-    availableCarb_g: 8.6
+    carbs_g: 20.6
+    fiber_g: 11.3
+    sugar_g: 5.7
+    sodium_mg: 111
+    availableCarb_g: 9.4
   glycemic:
-    gi: 26
+    gi: 27
     gl: 2
     giBand: low
     glBand: low
@@ -121,15 +121,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 63.5
-    nr: 68.3
-    lim: 4.8
+    nrf: 54
+    nr: 58.8
+    lim: 4.7
     penalties:
       satFat: 3.5
       freeSugar: 0
@@ -145,41 +145,40 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 102
-    copper: 89
+    manganese: 110
+    copper: 87
+    vitE: 56
     magnesium: 56
-    vitE: 54
-    vitC: 43
     phosphorus: 38
     zinc: 27
-    riboflavin: 24
     niacin: 22
-    iron: 21
-    selenium: 21
+    riboflavin: 21
     thiamin: 20
-    calcium: 15
-    folate: 14
-    potassium: 13
-    vitB6: 10
+    iron: 20
+    selenium: 20
+    calcium: 14
+    folate: 13
+    potassium: 12
+    vitC: 10
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 10.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.686
+    load: 3.564
     ratios:
-      oligos: 2.962
-      fructose: 1.44
+      oligos: 3.024
+      fructose: 1.073
       polyols: 0.001
       lactose: 0.007
     perServing:
-      fructan_g: 0.585
-      gos_g: 0.304
-      excessFructose_g: 0.216
+      fructan_g: 0.597
+      gos_g: 0.305
+      excessFructose_g: 0.161
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0

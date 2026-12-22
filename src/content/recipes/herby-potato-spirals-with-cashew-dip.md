@@ -129,7 +129,7 @@ ingredients:
     item: sea salt and black pepper
     note: to taste
     grams: 1
-    fdcId: 92012022
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
   - raw: 30 ml water
@@ -153,7 +153,7 @@ nutrition:
     carbs_g: 39.7
     fiber_g: 6.2
     sugar_g: 3.1
-    sodium_mg: 685
+    sodium_mg: 682
     availableCarb_g: 33.4
   glycemic:
     gi: 67
@@ -179,11 +179,11 @@ nutrition:
     band: high
     nrf: 54.7
     nr: 70.2
-    lim: 15.5
+    lim: 15.4
     penalties:
       satFat: 3.1
       freeSugar: 0.3
-      sodium: 12.1
+      sodium: 12
     coverage: 1
     energySources:
       - name: "medium potatoes"

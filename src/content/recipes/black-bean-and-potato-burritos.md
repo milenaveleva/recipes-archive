@@ -21,7 +21,7 @@ ingredients:
     item: potatoes
     note: peeled and diced
     grams: 300
-    fdcId: 2346403
+    fdcId: 170026
     matchConfidence: medium
     cooking: steamed
   - raw: 4 g cilantro, fresh, chopped
@@ -179,72 +179,74 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2158
-    protein_g: 17.6
-    fat_g: 8.6
-    satFat_g: 1.9
-    carbs_g: 95.1
-    fiber_g: 35.6
-    sugar_g: 5.6
-    sodium_mg: 724
-    availableCarb_g: 59.5
+    energyKcal: 524
+    energyKj: 2192
+    protein_g: 18
+    fat_g: 8.3
+    satFat_g: 2
+    carbs_g: 97.4
+    fiber_g: 18
+    sugar_g: 5.9
+    sodium_mg: 729
+    availableCarb_g: 79.4
   glycemic:
-    gi: 46
-    gl: 27
-    giBand: low
-    glBand: medium
+    gi: 57
+    gl: 45
+    giBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 29
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
-    coverage: 0.66
+    coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 7
-    band: high
-    nrf: 53
-    nr: 62.5
-    lim: 9.5
+    score: 6
+    band: moderate
+    nrf: 41.1
+    nr: 49.5
+    lim: 8.5
     penalties:
-      satFat: 2.8
+      satFat: 1.9
       freeSugar: 0.5
       sodium: 6.1
-    coverage: 0.45
+    coverage: 0.79
     energySources:
       - name: "black beans"
-        pct: 35
+        pct: 34
       - name: "tortillas"
-        pct: 30
+        pct: 29
       - name: "potatoes"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 67
+    copper: 63
+    iron: 41
     manganese: 40
-    iron: 38
-    potassium: 36
-    vitC: 33
-    thiamin: 32
-    folate: 29
+    vitB6: 38
+    thiamin: 35
+    potassium: 35
+    folate: 34
+    vitC: 28
     magnesium: 27
-    vitB6: 25
     phosphorus: 25
-    niacin: 22
-    vitK: 18
-    zinc: 16
+    vitK: 20
+    niacin: 18
+    pantothenicAcid: 16
+    zinc: 15
+    riboflavin: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 59.8
+    minimallyProcessedPct: 60.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -252,16 +254,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.142
+    load: 13.657
     ratios:
-      oligos: 12.947
-      fructose: 2.364
+      oligos: 12.946
+      fructose: 1.394
       polyols: 0.026
       lactose: 0
     perServing:
       fructan_g: 2.298
       gos_g: 0.829
-      excessFructose_g: 0.355
+      excessFructose_g: 0.209
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0

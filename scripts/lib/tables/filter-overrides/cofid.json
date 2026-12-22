@@ -19,6 +19,14 @@
     "keep": false,
     "reason": "ready-made pasta dish or mix"
   },
+  "UK-COFID:11-799": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: digestive biscuit, crushed for bases"
+  },
+  "UK-COFID:11-803": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: oat digestive biscuit, crushed for bases"
+  },
   "UK-COFID:11-865": {
     "keep": true,
     "reason": "raw pudding rice"

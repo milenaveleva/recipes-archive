@@ -22,7 +22,7 @@ ingredients:
     item: kabocha squash
     note: halved and seeded
     grams: 1900
-    fdcId: 170489
+    fdcId: 81006048
     matchConfidence: medium
     cooking: baked
   - raw: 30 ml fresh lemon juice
@@ -91,7 +91,7 @@ ingredients:
     item: cremini mushrooms
     note: finely chopped
     grams: 140
-    fdcId: 81008059
+    fdcId: 168434
     matchConfidence: high
     cooking: boiled
   - raw: 8 cloves garlic, minced
@@ -162,7 +162,7 @@ ingredients:
     item: vegetable broth
     grams: 240
     milliliters: 236.588
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -200,77 +200,75 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2190
-    protein_g: 11.2
-    fat_g: 3.6
-    satFat_g: 0.7
-    carbs_g: 120.6
-    fiber_g: 17.2
-    sugar_g: 32.1
-    sodium_mg: 194
-    availableCarb_g: 102.7
+    energyKcal: 734
+    energyKj: 3073
+    protein_g: 15.6
+    fat_g: 4.3
+    satFat_g: 0.8
+    carbs_g: 178.2
+    fiber_g: 26.1
+    sugar_g: 56.7
+    sodium_mg: 325
+    availableCarb_g: 151.6
   glycemic:
-    gi: 28
-    gl: 28
+    gi: 53
+    gl: 80
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -2
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 8
-    band: high
-    nrf: 67.9
-    nr: 70.4
-    lim: 2.5
+    score: 9
+    band: excellent
+    nrf: 100
+    nr: 102.6
+    lim: 2.6
     penalties:
-      satFat: 0.7
-      freeSugar: 0.2
-      sodium: 1.6
+      satFat: 0.5
+      freeSugar: 0.1
+      sodium: 1.9
     coverage: 1
     energySources:
-      - name: "roasted chestnuts"
-        pct: 50
       - name: "kabocha squash"
-        pct: 31
-      - name: "onions"
-        pct: 6
+        pct: 50
+      - name: "roasted chestnuts"
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 113
-    manganese: 110
-    vitC: 104
-    vitB6: 87
-    potassium: 58
-    folate: 50
-    riboflavin: 43
-    thiamin: 38
-    vitA: 37
-    pantothenicAcid: 35
-    magnesium: 30
-    vitK: 27
-    niacin: 26
-    iron: 26
-    phosphorus: 22
-    zinc: 19
-    calcium: 17
-    vitE: 13
-    choline: 12
+    vitC: 242
+    vitE: 133
+    vitA: 109
+    copper: 94
+    manganese: 79
+    potassium: 67
+    vitB6: 48
+    magnesium: 42
+    riboflavin: 35
+    thiamin: 31
+    folate: 28
+    pantothenicAcid: 27
+    vitK: 23
+    iron: 22
+    niacin: 20
+    selenium: 20
+    phosphorus: 17
+    calcium: 15
+    zinc: 13
   processing:
-    minimallyProcessedPct: 99.5
+    minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -278,19 +276,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.194
+    load: 46.288
     ratios:
-      oligos: 27.103
+      oligos: 31.358
       fructose: 0.284
-      polyols: 13.897
+      polyols: 29.577
       lactose: 0
     perServing:
-      fructan_g: 5.053
-      gos_g: 0.599
+      fructan_g: 5.817
+      gos_g: 0.686
       excessFructose_g: 0.043
       lactose_g: 0
-      sorbitol_g: 0.031
-      mannitol_g: 5.528
+      sorbitol_g: 0.033
+      mannitol_g: 11.798
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

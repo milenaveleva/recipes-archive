@@ -29,7 +29,7 @@ ingredients:
     item: potatoes
     note: peeled and roughly chopped
     grams: 900
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: steamed
   - raw: 1 tsp garlic powder
@@ -81,24 +81,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1197
-    protein_g: 8.9
-    fat_g: 0.4
+    energyKcal: 280
+    energyKj: 1172
+    protein_g: 8.7
+    fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 64.5
-    fiber_g: 5.8
-    sugar_g: 2.4
-    sodium_mg: 400
-    availableCarb_g: 58.8
+    carbs_g: 62.8
+    fiber_g: 8.2
+    sugar_g: 3
+    sodium_mg: 403
+    availableCarb_g: 54.6
   glycemic:
-    gi: 72
-    gl: 43
+    gi: 77
+    gl: 42
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 1
@@ -106,41 +106,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 5
-    band: moderate
-    nrf: 37.7
-    nr: 44
-    lim: 6.3
+    score: 7
+    band: high
+    nrf: 53.6
+    nr: 60.1
+    lim: 6.5
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 6.1
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 83
+        pct: 82
       - name: "garlic"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 83
-    manganese: 45
-    copper: 44
+    vitB6: 75
+    vitC: 55
+    copper: 47
+    manganese: 44
     vitK: 28
     potassium: 28
     thiamin: 22
-    vitC: 20
     niacin: 20
     pantothenicAcid: 19
     magnesium: 18
-    iron: 17
-    phosphorus: 17
+    phosphorus: 18
+    iron: 16
     zinc: 12
     folate: 11
     selenium: 11

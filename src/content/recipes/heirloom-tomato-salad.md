@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: raw
   - raw: pinch of sea salt and black pepper
@@ -46,20 +46,20 @@ ingredients:
     item: sea salt and black pepper
     grams: 0.5
     milliliters: 0.3080575
-    fdcId: 92012022
+    fdcId: 94402918
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 57
-    energyKj: 238
+    energyKj: 237
     protein_g: 1.9
     fat_g: 2.7
     satFat_g: 0.4
     carbs_g: 7.9
     fiber_g: 2.4
     sugar_g: 5.3
-    sodium_mg: 108
+    sodium_mg: 106
     availableCarb_g: 5.4
   glycemic:
     gi: 15
@@ -82,19 +82,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 137.6
-    nr: 149.4
-    lim: 11.8
+    nrf: 138.4
+    nr: 149.8
+    lim: 11.4
     penalties:
-      satFat: 3.6
+      satFat: 3.3
       freeSugar: 0
-      sodium: 8.3
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "heirloom tomatoes"
-        pct: 63
+        pct: 64
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,10 +133,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

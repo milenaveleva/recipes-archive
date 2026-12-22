@@ -20,7 +20,7 @@ ingredients:
     item: vegetable broth
     grams: 2000
     milliliters: 2000
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -101,18 +101,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1240
-    protein_g: 16.6
-    fat_g: 1.3
-    satFat_g: 0.2
-    carbs_g: 58.3
+    energyKcal: 300
+    energyKj: 1254
+    protein_g: 17.4
+    fat_g: 1.5
+    satFat_g: 0.3
+    carbs_g: 58.6
     fiber_g: 9.3
-    sugar_g: 6.9
-    sodium_mg: 336
-    availableCarb_g: 48.8
+    sugar_g: 6
+    sodium_mg: 1143
+    availableCarb_g: 49.2
   glycemic:
-    gi: 44
+    gi: 43
     gl: 21
     giBand: low
     glBand: medium
@@ -120,54 +120,56 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 17
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 43.6
-    nr: 49.8
-    lim: 6.2
+    nrf: 35
+    nr: 52.6
+    lim: 17.6
     penalties:
-      satFat: 0.3
-      freeSugar: 0.9
-      sodium: 4.9
+      satFat: 0.5
+      freeSugar: 0.5
+      sodium: 16.6
     coverage: 1
     energySources:
       - name: "green split peas"
         pct: 74
       - name: "potato"
         pct: 13
+      - name: "vegetable broth"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 53
-    copper: 45
-    manganese: 42
-    thiamin: 30
-    zinc: 21
+    vitK: 55
+    copper: 49
+    manganese: 44
+    thiamin: 35
+    zinc: 22
+    pantothenicAcid: 21
     phosphorus: 20
-    pantothenicAcid: 17
+    vitB6: 18
+    vitA: 17
     folate: 17
+    iron: 17
     magnesium: 17
+    potassium: 17
     selenium: 17
-    vitB6: 16
-    iron: 16
-    potassium: 16
-    vitC: 14
-    vitA: 13
-    niacin: 12
-    riboflavin: 10
+    vitC: 15
+    riboflavin: 15
+    niacin: 14
   processing:
-    minimallyProcessedPct: 95.5
+    minimallyProcessedPct: 94.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -175,15 +177,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.667
+    load: 13.259
     ratios:
-      oligos: 13.857
+      oligos: 12.449
       fructose: 0.833
       polyols: 0.787
       lactose: 0
     perServing:
-      fructan_g: 2.401
-      gos_g: 0.63
+      fructan_g: 2.237
+      gos_g: 0.513
       excessFructose_g: 0.125
       lactose_g: 0
       sorbitol_g: 0

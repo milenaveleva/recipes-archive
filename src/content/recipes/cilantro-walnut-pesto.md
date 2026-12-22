@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: raw
   - raw: ⅛ tsp sea salt
@@ -69,15 +69,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1855
+    energyKcal: 439
+    energyKj: 1838
     protein_g: 5.1
-    fat_g: 44.1
-    satFat_g: 5.7
+    fat_g: 44.2
+    satFat_g: 5.3
     carbs_g: 8.5
     fiber_g: 3.4
     sugar_g: 1.8
-    sodium_mg: 329
+    sodium_mg: 330
     availableCarb_g: 5.1
   glycemic:
     gi: 29
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 9
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -102,16 +102,16 @@ nutrition:
     score: 3
     band: low
     nrf: 22.3
-    nr: 32.3
-    lim: 10
+    nr: 31.8
+    lim: 9.6
     penalties:
-      satFat: 6.5
+      satFat: 6
       freeSugar: 0.3
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 54
       - name: "walnuts"
         pct: 40
     version: NRF9.3 (vitamin E, free sugars)
@@ -120,7 +120,7 @@ nutrition:
     vitK: 143
     copper: 60
     manganese: 51
-    vitE: 40
+    vitE: 36
     vitC: 26
     vitA: 19
     vitB6: 17
@@ -129,6 +129,7 @@ nutrition:
     thiamin: 11
     riboflavin: 10
     pantothenicAcid: 10
+    iron: 10
     phosphorus: 10
     zinc: 10
   processing:
@@ -160,7 +161,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

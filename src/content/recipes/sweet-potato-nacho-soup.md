@@ -30,7 +30,7 @@ ingredients:
     item: hot vegetable broth
     grams: 530
     milliliters: 530
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -126,16 +126,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1842
-    protein_g: 8.2
-    fat_g: 0.8
+    energyKcal: 443
+    energyKj: 1853
+    protein_g: 8.9
+    fat_g: 1
     satFat_g: 0.2
-    carbs_g: 105.7
+    carbs_g: 106
     fiber_g: 11
-    sugar_g: 25
-    sodium_mg: 304
-    availableCarb_g: 94.7
+    sugar_g: 24.2
+    sodium_mg: 945
+    availableCarb_g: 95
   glycemic:
     gi: 45
     gl: 43
@@ -145,54 +145,54 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 9
-    band: excellent
-    nrf: 88.5
-    nr: 92.4
-    lim: 3.9
+    score: 8
+    band: high
+    nrf: 83.6
+    nr: 93.7
+    lim: 10
     penalties:
-      satFat: 0.2
-      freeSugar: 0.7
-      sodium: 3
+      satFat: 0.3
+      freeSugar: 0.5
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 88
+        pct: 87
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 165
-    vitC: 91
-    copper: 83
-    pantothenicAcid: 64
-    vitB6: 62
-    manganese: 58
-    vitK: 37
-    potassium: 33
-    thiamin: 29
-    riboflavin: 24
+    vitA: 168
+    vitC: 92
+    copper: 86
+    pantothenicAcid: 67
+    vitB6: 64
+    manganese: 59
+    vitK: 39
+    potassium: 34
+    thiamin: 33
+    riboflavin: 28
+    niacin: 21
     magnesium: 21
-    niacin: 19
-    phosphorus: 19
+    phosphorus: 20
     folate: 16
     iron: 16
     zinc: 16
     vitE: 14
     choline: 12
-    calcium: 11
+    calcium: 12
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,15 +200,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.653
+    load: 18.533
     ratios:
-      oligos: 19.251
+      oligos: 18.131
       fructose: 0.765
       polyols: 0.038
       lactose: 0
     perServing:
-      fructan_g: 3.624
-      gos_g: 0.226
+      fructan_g: 3.494
+      gos_g: 0.132
       excessFructose_g: 0.115
       lactose_g: 0
       sorbitol_g: 0.008

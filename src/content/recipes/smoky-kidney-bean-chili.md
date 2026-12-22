@@ -93,7 +93,7 @@ ingredients:
     item: vegetable broth
     grams: 365.2
     milliliters: 360
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -196,16 +196,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 270
-    energyKj: 1129
-    protein_g: 15.4
-    fat_g: 1.4
+    energyKcal: 271
+    energyKj: 1133
+    protein_g: 15.6
+    fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 52.8
+    carbs_g: 52.9
     fiber_g: 12.5
-    sugar_g: 12.2
-    sodium_mg: 463
-    availableCarb_g: 40.1
+    sugar_g: 12
+    sodium_mg: 683
+    availableCarb_g: 40.2
   glycemic:
     gi: 35
     gl: 14
@@ -216,7 +216,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -228,17 +228,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.5
-    nr: 86.6
-    lim: 9
+    nrf: 74.8
+    nr: 87.3
+    lim: 12.4
     penalties:
       satFat: 0.4
-      freeSugar: 1.2
-      sodium: 7.5
+      freeSugar: 1
+      sodium: 11
     coverage: 1
     energySources:
       - name: "kidney beans"
-        pct: 66
+        pct: 65
       - name: "crushed tomatoes"
         pct: 11
       - name: "onion"
@@ -246,26 +246,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 58
+    copper: 59
     manganese: 44
     vitC: 36
     iron: 32
     folate: 30
+    thiamin: 28
     vitB6: 28
-    thiamin: 27
     potassium: 25
     magnesium: 23
     phosphorus: 21
+    vitA: 18
+    riboflavin: 18
     niacin: 18
-    vitA: 17
     vitE: 17
     vitK: 17
     zinc: 17
-    riboflavin: 16
-    pantothenicAcid: 13
+    pantothenicAcid: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 80.2
+    minimallyProcessedPct: 79.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -273,15 +273,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.236
+    load: 15.85
     ratios:
-      oligos: 14.885
+      oligos: 14.499
       fructose: 2.202
       polyols: 0.499
       lactose: 0
     perServing:
-      fructan_g: 2.669
-      gos_g: 0.715
+      fructan_g: 2.625
+      gos_g: 0.683
       excessFructose_g: 0.33
       lactose_g: 0
       sorbitol_g: 0.015

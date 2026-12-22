@@ -131,7 +131,7 @@ ingredients:
     item: potatoes
     note: peeled and chopped
     grams: 300
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: baked
   - raw: 1 cup cassava flour, plus more as needed
@@ -188,24 +188,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1566
-    protein_g: 10.8
+    energyKcal: 373
+    energyKj: 1560
+    protein_g: 10.7
     fat_g: 8.5
     satFat_g: 1.4
-    carbs_g: 68.9
-    fiber_g: 10.7
-    sugar_g: 9.2
-    sodium_mg: 645
-    availableCarb_g: 57.7
+    carbs_g: 68.5
+    fiber_g: 11.3
+    sugar_g: 9.4
+    sodium_mg: 646
+    availableCarb_g: 56.6
   glycemic:
-    gi: 58
-    gl: 34
+    gi: 59
+    gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 43
   nutriScore:
     grade: A
     points: -1
@@ -220,9 +220,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.7
-    nr: 72.1
-    lim: 9.4
+    nrf: 66
+    nr: 75.4
+    lim: 9.5
     penalties:
       satFat: 1.9
       freeSugar: 0
@@ -233,15 +233,15 @@ nutrition:
         pct: 26
       - name: "chickpeas"
         pct: 25
-      - name: "potatoes"
+      - name: "avocado, thinly sliced"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 96
-    manganese: 72
-    copper: 56
-    vitB6: 48
+    vitC: 106
+    manganese: 71
+    copper: 57
+    vitB6: 46
     folate: 37
     pantothenicAcid: 34
     niacin: 30

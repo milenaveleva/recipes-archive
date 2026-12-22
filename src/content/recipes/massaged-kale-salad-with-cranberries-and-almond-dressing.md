@@ -29,7 +29,7 @@ ingredients:
     item: cabbage
     note: finely shredded
     grams: 70
-    fdcId: 83130510
+    fdcId: 169975
     matchConfidence: medium
     cooking: raw
   - raw: 4 green onions, chopped
@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1183
-    protein_g: 12.4
+    energyKcal: 279
+    energyKj: 1167
+    protein_g: 12
     fat_g: 14.5
     satFat_g: 1.3
-    carbs_g: 34.5
-    fiber_g: 14.7
-    sugar_g: 15.2
-    sodium_mg: 73
-    availableCarb_g: 19.8
+    carbs_g: 33.7
+    fiber_g: 14.1
+    sugar_g: 14.9
+    sodium_mg: 77
+    availableCarb_g: 19.5
   glycemic:
     gi: 38
     gl: 7
@@ -138,7 +138,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: -6
@@ -153,13 +153,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 155.8
-    nr: 159.4
-    lim: 3.6
+    nrf: 154.4
+    nr: 158.1
+    lim: 3.7
     penalties:
       satFat: 2.3
       freeSugar: 0.2
-      sodium: 1.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "almond butter"
@@ -171,23 +171,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 617
-    vitC: 155
+    vitK: 569
+    vitC: 151
     manganese: 97
-    vitE: 65
+    vitE: 66
     riboflavin: 58
-    copper: 57
-    vitA: 46
+    copper: 56
+    vitA: 44
     folate: 41
-    thiamin: 37
     magnesium: 32
     calcium: 31
+    thiamin: 29
     vitB6: 26
-    potassium: 23
-    pantothenicAcid: 22
+    potassium: 22
+    pantothenicAcid: 21
     phosphorus: 21
-    niacin: 20
     iron: 20
+    niacin: 19
     zinc: 17
   processing:
     minimallyProcessedPct: 100
@@ -198,18 +198,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.309
+    load: 10.278
     ratios:
-      oligos: 9.744
+      oligos: 9.735
       fructose: 0.146
-      polyols: 0.986
+      polyols: 0.94
       lactose: 0
     perServing:
       fructan_g: 1.916
-      gos_g: 0.097
+      gos_g: 0.096
       excessFructose_g: 0.022
       lactose_g: 0
-      sorbitol_g: 0.197
+      sorbitol_g: 0.188
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

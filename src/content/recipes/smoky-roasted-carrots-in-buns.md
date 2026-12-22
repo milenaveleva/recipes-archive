@@ -132,7 +132,7 @@ ingredients:
     item: ketchup
     grams: 60
     milliliters: 59.1472
-    fdcId: 168556
+    fdcId: 9000121
     matchConfidence: medium
     cooking: raw
   - raw: 40 g red onion, diced
@@ -177,16 +177,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1040
-    protein_g: 4.2
-    fat_g: 6.7
+    energyKcal: 244
+    energyKj: 1022
+    protein_g: 4.1
+    fat_g: 6.6
     satFat_g: 0.5
-    carbs_g: 48.1
-    fiber_g: 4.6
-    sugar_g: 13.3
-    sodium_mg: 666
-    availableCarb_g: 43.4
+    carbs_g: 46.9
+    fiber_g: 4.5
+    sugar_g: 11.9
+    sodium_mg: 635
+    availableCarb_g: 42.5
   glycemic:
     gi: 58
     gl: 25
@@ -197,31 +197,31 @@ nutrition:
     measuredGiPct: 15
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 56.4
-    lim: 17.2
+    nrf: 42
+    nr: 57.5
+    lim: 15.5
     penalties:
       satFat: 1
-      freeSugar: 4.5
-      sodium: 11.6
+      freeSugar: 3.2
+      sodium: 11.3
     coverage: 0.63
     energySources:
       - name: "gluten-free hot-dog buns"
-        pct: 73
+        pct: 74
       - name: "carrots"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -231,23 +231,23 @@ nutrition:
     vitB6: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 19
-    ultraProcessedPct: 77.1
+    minimallyProcessedPct: 19.3
+    ultraProcessedPct: 74
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.442
+    load: 6.464
     ratios:
-      oligos: 5.599
+      oligos: 5.62
       fructose: 0.813
       polyols: 0.873
       lactose: 0
     perServing:
-      fructan_g: 1.058
-      gos_g: 0.171
+      fructan_g: 1.061
+      gos_g: 0.173
       excessFructose_g: 0.122
       lactose_g: 0
       sorbitol_g: 0.011

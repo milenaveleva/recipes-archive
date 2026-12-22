@@ -227,6 +227,14 @@
     "keep": false,
     "reason": "omelette, a dish"
   },
+  "FR-CIQUAL:24009": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: speculoos biscuit, crushed for bases"
+  },
+  "FR-CIQUAL:24018": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: gluten-free butter biscuit, crushed for bases"
+  },
   "FR-CIQUAL:25433": {
     "keep": false,
     "reason": "battered fried fritter"
@@ -326,6 +334,10 @@
   "FR-CIQUAL:7225": {
     "keep": false,
     "reason": "sweet enriched bread (brioche)"
+  },
+  "FR-CIQUAL:7340": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: wholemeal rusk, crushed for bases and crumbs"
   },
   "FR-CIQUAL:7348": {
     "keep": false,
@@ -654,6 +666,10 @@
   "FR-CIQUAL:76097": {
     "keep": false,
     "reason": "brand-name mineral water"
+  },
+  "FR-CIQUAL:7615": {
+    "keep": true,
+    "reason": "packaged ingredient a recipe uses: plain croissant, an ingredient of bakes"
   },
   "FR-CIQUAL:7730": {
     "keep": false,

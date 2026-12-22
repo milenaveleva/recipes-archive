@@ -52,7 +52,7 @@ ingredients:
     item: vegetable broth
     grams: 1900
     milliliters: 1900
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -170,16 +170,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1267
-    protein_g: 13.1
-    fat_g: 3.6
-    satFat_g: 0.5
-    carbs_g: 54.4
+    energyKcal: 312
+    energyKj: 1307
+    protein_g: 15.4
+    fat_g: 4.3
+    satFat_g: 0.7
+    carbs_g: 55.3
     fiber_g: 10.3
-    sugar_g: 20.4
-    sodium_mg: 922
-    availableCarb_g: 43.5
+    sugar_g: 17.7
+    sodium_mg: 3221
+    availableCarb_g: 44.5
   glycemic:
     gi: 34
     gl: 15
@@ -189,56 +189,56 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 10
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 7
-    band: high
-    nrf: 64.4
-    nr: 81
-    lim: 16.6
+    score: 6
+    band: moderate
+    nrf: 40.4
+    nr: 87.7
+    lim: 47.4
     penalties:
-      satFat: 0.7
-      freeSugar: 2.6
-      sodium: 13.2
+      satFat: 1.1
+      freeSugar: 1.4
+      sodium: 44.8
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 59
+        pct: 57
       - name: "vegetable broth"
-        pct: 13
+        pct: 15
       - name: "onion"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 178
+    vitK: 183
+    vitA: 75
+    copper: 72
     folate: 63
-    vitA: 62
-    copper: 61
-    manganese: 52
-    vitB6: 30
-    thiamin: 28
+    manganese: 56
+    thiamin: 44
+    vitB6: 35
+    vitC: 29
     magnesium: 28
-    vitC: 25
-    iron: 24
-    potassium: 23
-    phosphorus: 21
-    zinc: 18
-    riboflavin: 13
-    niacin: 12
-    pantothenicAcid: 12
-    calcium: 11
+    riboflavin: 27
+    iron: 27
+    potassium: 25
+    pantothenicAcid: 24
+    phosphorus: 23
+    zinc: 20
+    niacin: 18
+    calcium: 13
   processing:
-    minimallyProcessedPct: 87.5
+    minimallyProcessedPct: 84.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -246,15 +246,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.458
+    load: 33.445
     ratios:
-      oligos: 35.733
+      oligos: 31.72
       fructose: 0.288
       polyols: 3.161
       lactose: 0
     perServing:
-      fructan_g: 6.388
-      gos_g: 1.121
+      fructan_g: 5.921
+      gos_g: 0.785
       excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0.002

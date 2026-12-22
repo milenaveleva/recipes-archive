@@ -62,15 +62,16 @@ const STOP = new Set([
   'shelled', 'thawed', 'shredded', 'skinless', 'boneless', 'pitted', 'seeded',
   'halved', 'quartered', 'softened', 'melted', 'beaten', 'packed', 'freshly',
   'trimmed', 'cubed', 'crumbled', 'blanched', 'steamed', 'cooled', 'divided',
-  'leaf', 'leaves', 'squeezed',
+  'leaf', 'leaves', 'squeezed', 'fillet', 'fillets', 'shucked',
 ]);
 // Soft-optional tokens: kept (not stopped) so they still steer RANKING — "whole" is
 // identity for grains and dairy ("whole wheat" vs refined, "whole milk" vs skim) — but
 // NOT required in the all-tokens pass, so a quantity-descriptor use ("1 whole onion")
 // still resolves to the base food ("Onions, raw") at full confidence instead of dropping
 // to the relaxed pass. searchFoods retries requiring only the non-optional tokens.
-// "unsweetened" is the same kind of descriptor: most plain foods (gelatin, nuts) never say it.
-const OPTIONAL = new Set(['whole', 'unsweetened']);
+// "unsweetened" and "plain" are the same kind of descriptor: most plain foods (gelatin, nuts,
+// chestnut purée) never say it.
+const OPTIONAL = new Set(['whole', 'unsweetened', 'plain']);
 // NB: words that distinguish one food from another (e.g. "smoked", "toasted",
 // colours, "sweet") are NOT stopwords — they are identity, and under the
 // all-tokens-required rule they correctly steer "smoked salmon" to the smoked
@@ -139,6 +140,23 @@ const QUERY_ALIASES: [RegExp, string][] = [
   [/\b(vegetable|veggie)\s+stock\b/gi, 'vegetable broth'],
   // Cauliflower or broccoli "rice" is the grated vegetable.
   [/\b(cauliflower|broccoli)\s+rice\b/gi, '$1'],
+  // A soup stock is a broth ("Broth, vegetable, …"), not a stock cube or powder.
+  [/\bsoup\s+stock\b/gi, 'broth'],
+  // Squid tubes, tentacles and rings are cuts of the whole squid.
+  [/\bsquid\s+(?:tubes?|tentacles?|rings?|bodies|body)\b/gi, 'squid'],
+  // Instant coffee granules and espresso powder are instant coffee powder.
+  [/\binstant\s+(?:coffee|espresso)(?:\s+(?:granules|powder|crystals))?\b|\bespresso\s+powder\b/gi, 'coffee instant powder'],
+  // "Sugar-free" names the same absence as "unsweetened" (an optional descriptor).
+  [/\bsugar[\s-]*free\b/gi, 'unsweetened'],
+  // A fruit spread is one food whatever fruit it is made of ("apricot fruit spread").
+  [/\b[a-z]+\s+fruit\s+spread\b/gi, 'fruit spread'],
+  // Wholemeal biscuits are digestives, oat biscuits the oat digestive.
+  [/\b(?:wholemeal|whole[\s-]*(?:wheat|grain))\s+(?:digestive\s+)?biscuits?\b|\bdigestive\s+biscuits?\b/gi, 'biscuits digestive plain'],
+  [/\b(?:(?:wholemeal|whole[\s-]*(?:wheat|grain))\s+)?oat\s+biscuits?\b/gi, 'biscuits digestive oats'],
+  // A sponge base or flan case is sponge cake.
+  [/\b(?:(?:wholemeal|whole[\s-]*(?:wheat|grain))\s+)?sponge\s+(?:cake\s+)?(?:base|flan|layer|case)s?\b/gi, 'cake sponge'],
+  // Bergkäse is an Alpine mountain cheese of the Gruyère kind.
+  [/\bberg\s*k(?:ä|ae|a)se\b|\bmountain\s+cheese\b/gi, 'cheese gruyere'],
 ];
 
 function aliasQuery(q: string): string {
@@ -261,8 +279,8 @@ function formAdjust(queryText: string, food: FoodRecord): number {
   if (/\bsweet potato/.test(d) && !/\bsweet\b/.test(q)) adj -= 0.3;
   const qStates = words(q, STATE_WORDS);
   // Dried is the plain state of seeds, nuts, spices, pulses and grains; only a dried fruit
-  // or vegetable is a distinct form.
-  const driedIsForm = /^(Fruits|Vegetables)/.test(food.category ?? '');
+  // or vegetable, or a dried egg or milk powder, is a distinct form.
+  const driedIsForm = /^(Fruits|Vegetables|Dairy and Egg)/.test(food.category ?? '');
   // A shop juice is canned or bottled; that state names no other form of it.
   const dStates = /\bjuice\b/.test(d) && /\bjuice\b/.test(q) ? d.replace(/\bcanned or bottled\b/g, ' ') : d;
   const extraStates = [...words(dStates.replace(/\b(?:not |un)sweetened\b|\bunsalted\b/g, ' '), STATE_WORDS)].filter((w) => !qStates.has(w) && !(w === 'dried' && (DRY_QUERY.test(q) || !driedIsForm)));
@@ -390,6 +408,12 @@ export function searchFoods(
   if (!ranked.length) {
     const required = itemTokens.filter((t) => !OPTIONAL.has(t));
     if (required.length && required.length < itemTokens.length) ranked = rank(required, true);
+  }
+  // An item naming alternatives ("mozzarella or cheddar") matches its first one.
+  if (!ranked.length) {
+    const [first, ...rest] = query.split(/\s+or\s+/i);
+    const firstTokens = rest.length ? tokenize(aliasQuery(first)) : [];
+    if (firstTokens.length) ranked = rank(firstTokens, true);
   }
   if (!ranked.length) ranked = rank(itemTokens, false);
   return ranked.slice(0, limit).map(({ food, score, ranked: rank }) => ({ food, score, confidence: confidenceFor(score), rank }));

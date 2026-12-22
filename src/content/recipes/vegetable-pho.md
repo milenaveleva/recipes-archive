@@ -115,7 +115,7 @@ ingredients:
     item: vegetable broth
     grams: 1900
     milliliters: 2000
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -231,16 +231,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 314
-    protein_g: 1.6
-    fat_g: 0.3
-    satFat_g: 0.1
-    carbs_g: 18.4
+    energyKcal: 80
+    energyKj: 334
+    protein_g: 2.7
+    fat_g: 0.7
+    satFat_g: 0.2
+    carbs_g: 18.9
     fiber_g: 2.4
-    sugar_g: 15.3
-    sodium_mg: 553
-    availableCarb_g: 16
+    sugar_g: 13.9
+    sodium_mg: 1703
+    availableCarb_g: 16.4
   glycemic:
     gi: 40
     gl: 6
@@ -248,48 +248,49 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 54
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 10.2
-    nr: 71.3
-    lim: 61.1
+    nrf: -33.7
+    nr: 85
+    lim: 118.7
     penalties:
-      satFat: 0.3
-      freeSugar: 28.8
-      sodium: 32
+      satFat: 1.1
+      freeSugar: 24.8
+      sodium: 92.7
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 43
+        pct: 40
       - name: "vegetable broth"
-        pct: 25
+        pct: 30
       - name: "zucchini"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 21
-    vitB6: 12
-    copper: 12
-    riboflavin: 11
-    pantothenicAcid: 11
-    vitK: 10
-    niacin: 10
-    manganese: 10
+    vitC: 23
+    riboflavin: 18
+    pantothenicAcid: 17
+    copper: 17
+    vitB6: 14
+    niacin: 13
+    vitK: 12
+    manganese: 12
+    thiamin: 11
   processing:
-    minimallyProcessedPct: 74.7
+    minimallyProcessedPct: 70.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -297,15 +298,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.612
+    load: 7.086
     ratios:
-      oligos: 6.09
+      oligos: 4.083
       fructose: 4.707
       polyols: 0.337
       lactose: 0
     perServing:
-      fructan_g: 1.012
-      gos_g: 0.206
+      fructan_g: 0.778
+      gos_g: 0.039
       excessFructose_g: 0.706
       lactose_g: 0
       sorbitol_g: 0.009

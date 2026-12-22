@@ -3,6 +3,10 @@
   "flavan3ols_mg": 206.16,
   "source": "USDA Flavonoid R3.3 NDB 19078 (Baking chocolate, unsweetened, squares)"
  },
+ "167587": {
+  "flavan3ols_mg": 15.04,
+  "source": "USDA Flavonoid R3.3 NDB 19120 (Candies, milk chocolate)"
+ },
  "167746": {
   "flavanones_mg": 49.81,
   "flavones_mg": 1.9,
@@ -975,6 +979,11 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 12149 (Nuts, pine nuts, pinyon, dried)"
+ },
+ "170645": {
+  "flavan3ols_mg": 0.59,
+  "flavonols_mg": 0.37,
+  "source": "USDA Flavonoid R3.3 NDB 19719 (Jams and preserves, apricot)"
  },
  "170685": {
   "flavones_mg": 0.28,

@@ -21,7 +21,7 @@ ingredients:
     item: potatoes
     note: peeled and roughly chopped
     grams: 900
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp onion powder
@@ -82,40 +82,40 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 552
-    energyKj: 2308
-    protein_g: 10.2
-    fat_g: 0.6
+    energyKcal: 543
+    energyKj: 2271
+    protein_g: 9.8
+    fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 130.3
-    fiber_g: 7.9
-    sugar_g: 3
-    sodium_mg: 26
-    availableCarb_g: 122.4
+    carbs_g: 127.6
+    fiber_g: 11.5
+    sugar_g: 3.9
+    sodium_mg: 31
+    availableCarb_g: 116.2
   glycemic:
-    gi: 70
-    gl: 86
+    gi: 73
+    gl: 85
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 60
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32
-    nr: 32.4
+    nrf: 44.9
+    nr: 45.3
     lim: 0.4
     penalties:
       satFat: 0.2
@@ -132,19 +132,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 91
-    copper: 57
-    potassium: 42
-    manganese: 39
+    vitC: 79
+    vitB6: 78
+    copper: 62
+    potassium: 43
+    manganese: 37
     niacin: 30
     magnesium: 28
     thiamin: 27
     pantothenicAcid: 25
-    iron: 25
-    vitC: 23
-    phosphorus: 22
-    folate: 19
-    zinc: 14
+    iron: 24
+    phosphorus: 23
+    folate: 20
+    zinc: 15
     riboflavin: 12
     choline: 10
   processing:
@@ -181,6 +181,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

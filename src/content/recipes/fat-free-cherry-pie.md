@@ -41,7 +41,7 @@ ingredients:
     item: applesauce
     grams: 122
     milliliters: 118.294
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp raw honey
@@ -106,16 +106,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1852
+    energyKcal: 440
+    energyKj: 1841
     protein_g: 7.2
     fat_g: 3.6
-    satFat_g: 0.7
-    carbs_g: 100.4
-    fiber_g: 6.8
-    sugar_g: 55.9
+    satFat_g: 0.6
+    carbs_g: 99.9
+    fiber_g: 6.6
+    sugar_g: 55.5
     sodium_mg: 9
-    availableCarb_g: 93.5
+    availableCarb_g: 93.2
   glycemic:
     gi: 55
     gl: 51
@@ -126,19 +126,19 @@ nutrition:
     measuredGiPct: 59
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 7.9
-    nr: 22.4
+    nrf: 7.6
+    nr: 22.2
     lim: 14.6
     penalties:
       satFat: 0.7
@@ -155,8 +155,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 69
-    copper: 30
+    manganese: 70
+    copper: 31
     selenium: 22
     thiamin: 20
     magnesium: 17
@@ -166,7 +166,7 @@ nutrition:
     zinc: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -174,14 +174,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.932
+    load: 33.929
     ratios:
-      oligos: 3.475
+      oligos: 3.47
       fructose: 17.424
       polyols: 14.77
       lactose: 0
     perServing:
-      fructan_g: 0.67
+      fructan_g: 0.669
       gos_g: 0.112
       excessFructose_g: 2.614
       lactose_g: 0
@@ -195,7 +195,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

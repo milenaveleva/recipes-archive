@@ -33,7 +33,8 @@ ingredients:
   - raw: 1 star anise
     quantity: 1
     item: star anise
-    matchConfidence: none
+    fdcId: 88713412
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
   - raw: 1 tsp freeze-dried ginger

@@ -104,7 +104,7 @@ ingredients:
     note: unsweetened
     grams: 30
     milliliters: 29.5736
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp lemon juice
@@ -128,11 +128,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 106
-    energyKj: 446
+    energyKj: 445
     protein_g: 1.4
     fat_g: 3.6
     satFat_g: 0.5
-    carbs_g: 18.3
+    carbs_g: 18.2
     fiber_g: 0.8
     sugar_g: 10.7
     sodium_mg: 3
@@ -159,8 +159,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.6
-    nr: 15.8
+    nrf: -6.7
+    nr: 15.7
     lim: 22.4
     penalties:
       satFat: 2.5
@@ -179,7 +179,7 @@ nutrition:
   micronutrients:
     manganese: 20
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,7 +187,7 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.888
+    load: 4.887
     ratios:
       oligos: 0.222
       fructose: 4.777
@@ -208,7 +208,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

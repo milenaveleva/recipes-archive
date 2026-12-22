@@ -32,6 +32,9 @@
   "168434": {
     "file": "File:2016-01 Agaricus bisporus 03.jpg"
   },
+  "168446": {
+    "file": "File:Potato flour.jpg"
+  },
   "168450": {
     "file": "File:Pumpkin Puree Drained (4107746280).jpg"
   },
@@ -263,6 +266,9 @@
   "173950": {
     "file": "File:Owoce Acai.jpg"
   },
+  "173964": {
+    "query": "redcurrants"
+  },
   "174102": {
     "file": "File:Fresh made bread 05.jpg"
   },
@@ -383,11 +389,29 @@
   "9000144": {
     "file": "File:Beta vulgaris, San Francisco farmers market.jpg"
   },
+  "9000150": {
+    "query": "dried mulberries"
+  },
   "9000151": {
     "file": "File:Coconut flour textureB.jpg"
   },
+  "9000154": {
+    "query": "dried blueberries"
+  },
+  "9000156": {
+    "file": "File:Suki kombu - Japan - may 24 2020.jpeg"
+  },
+  "9000159": {
+    "query": "kala namak"
+  },
+  "9000160": {
+    "file": "File:Chaga mushroom.jpg"
+  },
   "9000167": {
     "file": "File:Prague Praha 2014 Holmstad Mixed berries bær.JPG"
+  },
+  "9000180": {
+    "file": "File:Five spice powder.jpg"
   },
   "81001167": {
     "file": "File:Quinoa closeup.jpg"
@@ -479,6 +503,9 @@
   "84009035": {
     "file": "File:Sweet Potatos.jpg"
   },
+  "84009812": {
+    "file": "File:Coconut Non-Dairy Milk (5082424201).jpg"
+  },
   "86001725": {
     "file": "File:Red quinoa.png"
   },
@@ -512,8 +539,17 @@
   "94704962": {
     "file": "File:Millet Grains.jpg"
   },
+  "item:dropperful alcohol-free lemon balm tincture": {
+    "file": "File:Die Zitronenmelisse, Melissa officinalis 05.jpg"
+  },
+  "item:fresh lemon balm sprigs": {
+    "file": "File:Die Zitronenmelisse, Melissa officinalis 01.jpg"
+  },
   "item:oregano": {
     "file": "File:Oregano for sale.jpg"
+  },
+  "item:pitaya powder": {
+    "file": "File:A piece of red dragon fruit (pitahaya).jpg"
   },
   "item:sumac": {
     "file": "File:Sumac fruit.JPG"

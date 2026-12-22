@@ -71,7 +71,7 @@ ingredients:
     item: vegetable broth
     grams: 960
     milliliters: 960
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -186,16 +186,16 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1642
-    protein_g: 18.3
-    fat_g: 1
+    energyKcal: 394
+    energyKj: 1649
+    protein_g: 18.7
+    fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 80.4
+    carbs_g: 80.6
     fiber_g: 12.4
-    sugar_g: 7.9
-    sodium_mg: 137
-    availableCarb_g: 67.9
+    sugar_g: 7.4
+    sodium_mg: 524
+    availableCarb_g: 68.1
   glycemic:
     gi: 56
     gl: 38
@@ -203,28 +203,28 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 7
     band: high
-    nrf: 57.7
-    nr: 60
-    lim: 2.2
+    nrf: 54.5
+    nr: 60.9
+    lim: 6.4
     penalties:
       satFat: 0.3
-      freeSugar: 0.5
-      sodium: 1.5
+      freeSugar: 0.3
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "gold potatoes"
@@ -234,25 +234,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 62
-    vitB6: 55
-    manganese: 51
-    vitC: 48
-    thiamin: 38
+    copper: 64
+    vitB6: 56
+    manganese: 52
+    vitC: 49
+    thiamin: 41
     folate: 38
-    potassium: 29
+    potassium: 30
+    pantothenicAcid: 28
     iron: 28
-    pantothenicAcid: 26
-    niacin: 24
-    phosphorus: 22
-    zinc: 21
+    niacin: 25
+    phosphorus: 23
+    zinc: 22
+    vitA: 20
     magnesium: 20
-    vitA: 18
-    riboflavin: 15
-    choline: 15
-    vitK: 14
+    riboflavin: 17
+    choline: 16
+    vitK: 15
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.1
     ultraProcessedPct: 0.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -260,15 +260,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.275
+    load: 11.599
     ratios:
-      oligos: 11.211
+      oligos: 10.535
       fructose: 1.256
       polyols: 0.87
       lactose: 0
     perServing:
-      fructan_g: 1.905
-      gos_g: 0.558
+      fructan_g: 1.826
+      gos_g: 0.501
       excessFructose_g: 0.188
       lactose_g: 0
       sorbitol_g: 0.001

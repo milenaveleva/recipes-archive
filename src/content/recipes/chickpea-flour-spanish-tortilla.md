@@ -22,7 +22,7 @@ ingredients:
     note: divided
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: fried
   - raw: 1 medium yellow onion, thinly sliced
@@ -86,7 +86,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 262
-    energyKj: 1096
+    energyKj: 1095
     protein_g: 10.2
     fat_g: 4.5
     satFat_g: 0.6
@@ -110,20 +110,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 6
     band: moderate
     nrf: 45.3
-    nr: 50.1
-    lim: 4.8
+    nr: 50
+    lim: 4.7
     penalties:
-      satFat: 1.2
+      satFat: 1.1
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -176,7 +176,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

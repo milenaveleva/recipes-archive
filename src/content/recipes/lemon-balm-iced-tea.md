@@ -45,7 +45,8 @@ ingredients:
   - raw: 2 lemon slices
     quantity: 2
     item: lemon slices
-    matchConfidence: none
+    fdcId: 167746
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
   - raw: 140 g ice

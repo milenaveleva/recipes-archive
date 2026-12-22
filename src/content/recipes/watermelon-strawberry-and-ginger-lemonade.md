@@ -67,7 +67,8 @@ ingredients:
   - raw: lemon slices, to serve
     item: lemon slices
     note: to serve
-    matchConfidence: none
+    fdcId: 167746
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
   - raw: 400 g ice

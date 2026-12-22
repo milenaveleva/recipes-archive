@@ -75,7 +75,7 @@ ingredients:
     note: optional
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: baked
   - raw: 65 g black beans, dry
@@ -150,10 +150,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 367
-    energyKj: 1536
+    energyKj: 1535
     protein_g: 11.2
     fat_g: 15.4
-    satFat_g: 3
+    satFat_g: 2.9
     carbs_g: 50.5
     fiber_g: 12.3
     sugar_g: 10.5
@@ -182,10 +182,10 @@ nutrition:
     score: 9
     band: excellent
     nrf: 91
-    nr: 103.8
-    lim: 12.9
+    nr: 103.9
+    lim: 12.8
     penalties:
-      satFat: 4.1
+      satFat: 4
       freeSugar: 1
       sodium: 7.8
     coverage: 0.73
@@ -211,7 +211,7 @@ nutrition:
     thiamin: 29
     iron: 26
     riboflavin: 25
-    vitE: 24
+    vitE: 23
     magnesium: 21
     niacin: 19
     phosphorus: 18
@@ -243,7 +243,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

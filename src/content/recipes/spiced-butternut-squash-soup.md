@@ -93,7 +93,7 @@ ingredients:
     item: vegetable broth
     grams: 480
     milliliters: 480
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 998
-    protein_g: 5.6
-    fat_g: 1
+    energyKcal: 241
+    energyKj: 1008
+    protein_g: 6.2
+    fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 59.4
+    carbs_g: 59.7
     fiber_g: 10.2
-    sugar_g: 13.5
-    sodium_mg: 152
-    availableCarb_g: 49.3
+    sugar_g: 12.9
+    sodium_mg: 733
+    availableCarb_g: 49.5
   glycemic:
     gi: 48
     gl: 23
@@ -137,7 +137,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -149,40 +149,43 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 212.2
-    nr: 216.3
-    lim: 4
+    nrf: 202.9
+    nr: 217.1
+    lim: 14.3
     penalties:
-      satFat: 0.3
-      freeSugar: 0.9
-      sodium: 2.8
+      satFat: 0.5
+      freeSugar: 0.6
+      sodium: 13.2
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 79
+        pct: 78
       - name: "onion"
         pct: 7
+      - name: "vegetable broth"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 225
-    vitC: 93
-    vitB6: 43
+    vitA: 228
+    vitC: 94
+    vitB6: 44
+    manganese: 43
     vitE: 42
-    manganese: 42
-    copper: 39
+    copper: 42
+    thiamin: 37
     magnesium: 37
-    thiamin: 33
-    vitK: 32
-    potassium: 32
-    niacin: 30
-    pantothenicAcid: 25
+    vitK: 33
+    potassium: 33
+    niacin: 32
+    pantothenicAcid: 28
     folate: 23
-    iron: 22
-    calcium: 17
+    iron: 23
+    calcium: 18
     phosphorus: 13
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 95
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,15 +193,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.865
+    load: 35.358
     ratios:
-      oligos: 17.345
+      oligos: 16.331
       fructose: 0.138
       polyols: 27.054
       lactose: 0
     perServing:
-      fructan_g: 3.187
-      gos_g: 0.282
+      fructan_g: 3.069
+      gos_g: 0.197
       excessFructose_g: 0.021
       lactose_g: 0
       sorbitol_g: 0.003

@@ -75,7 +75,7 @@ ingredients:
     unit: g
     item: kombu
     grams: 14
-    fdcId: 81009020
+    fdcId: 82020990
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled

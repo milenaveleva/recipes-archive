@@ -249,6 +249,7 @@ function classOf(f) {
 // measured or species value (first pass below), leaving out the onion family and the inulin roots,
 // whose fructans are exceptional and would lift every unknown herb or vegetable.
 const OUTLIER_FAMILIES = new Set(['allium', 'inulin-root']);
+const JAM = /\b(jams?|preserves|marmalades?|fruit spreads?)\b/i;
 const categoryPool = new Map();
 
 // Water for a food that publishes none: its species' median (the dry class for a food named
@@ -320,7 +321,9 @@ for (const f of targets) {
     rec.v[field] = null; // category default, second pass
   }
   out[f.fdcId] = rec;
-  if (dmShare && !(f.sp && OUTLIER_FAMILIES.has(f.sp.family))) {
+  // A jam borrows its fruit's values over a dry matter that is mostly added sugar, so its
+  // borrowed values do not stand for the category's other sweets (sugar, honey, chocolate).
+  if (dmShare && !(f.sp && OUTLIER_FAMILIES.has(f.sp.family)) && !(f.sp && JAM.test(f.name))) {
     for (const field of FIELDS) {
       if (rec.v[field] == null || statedQuality(f, field) || rec.s[field]?.startsWith('none:') || rec.s[field]?.startsWith('family:') || rec.s[field]?.endsWith('lower bound)')) continue;
       push(categoryPool, f.category, field, { dm: rec.v[field] / (100 * dmShare), ref: rec.s[field].split(/[: ]/)[0], cooked: false });

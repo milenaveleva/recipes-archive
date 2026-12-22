@@ -20,7 +20,7 @@ ingredients:
     item: potatoes
     note: peeled and roughly chopped
     grams: 450
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: high
     cooking: steamed
   - raw: 1 tsp onion powder
@@ -71,24 +71,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 832
-    protein_g: 2.1
+    energyKcal: 197
+    energyKj: 825
+    protein_g: 2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 49.5
-    fiber_g: 1.3
-    sugar_g: 1.8
-    sodium_mg: 234
-    availableCarb_g: 48.2
+    carbs_g: 48.9
+    fiber_g: 2
+    sugar_g: 1.9
+    sodium_mg: 235
+    availableCarb_g: 46.9
   glycemic:
-    gi: 63
-    gl: 31
+    gi: 65
+    gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 32
   nutriScore:
     grade: C
     points: 3
@@ -96,31 +96,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 2
     band: poor
-    nrf: 9.4
-    nr: 15.7
-    lim: 6.3
+    nrf: 15.9
+    nr: 22.3
+    lim: 6.4
     penalties:
       satFat: 0.1
       freeSugar: 1.2
-      sodium: 5.1
+      sodium: 5.2
     coverage: 0.72
     energySources:
       - name: "tapioca starch"
-        pct: 60
+        pct: 61
       - name: "potatoes"
-        pct: 36
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 18
-    copper: 10
+    vitB6: 16
+    vitC: 15
+    copper: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -148,7 +149,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

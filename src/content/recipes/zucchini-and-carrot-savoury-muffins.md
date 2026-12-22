@@ -52,7 +52,8 @@ ingredients:
     item: baking powder
     grams: 6
     milliliters: 4.92892
-    matchConfidence: none
+    fdcId: 172805
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
   - raw: 3 tbsp sunflower oil

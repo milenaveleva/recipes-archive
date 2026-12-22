@@ -32,7 +32,7 @@ ingredients:
     item: cassava flour
     grams: 175
     milliliters: 315.371804
-    fdcId: 83110899
+    fdcId: 87006184
     matchConfidence: high
     cooking: baked
   - raw: 360 ml water
@@ -181,19 +181,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1839
-    protein_g: 5.5
+    energyKcal: 421
+    energyKj: 1764
+    protein_g: 5.6
     fat_g: 3.4
-    satFat_g: 0.5
-    carbs_g: 101.4
-    fiber_g: 7.8
+    satFat_g: 0.6
+    carbs_g: 96.8
+    fiber_g: 7.9
     sugar_g: 30.9
     sodium_mg: 1750
-    availableCarb_g: 90.9
+    availableCarb_g: 86.1
   glycemic:
-    gi: 58
-    gl: 53
+    gi: 65
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: meal
@@ -206,7 +206,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.3
@@ -214,39 +214,41 @@ nutrition:
     score: 3
     band: low
     nrf: 20.4
-    nr: 47
-    lim: 26.6
+    nr: 48.2
+    lim: 27.8
     penalties:
-      satFat: 0.6
-      freeSugar: 8.7
-      sodium: 17.3
+      satFat: 0.7
+      freeSugar: 9
+      sodium: 18
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 48
+        pct: 46
       - name: "coconut aminos"
-        pct: 19
+        pct: 20
       - name: "cauliflower"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 95
     vitK: 33
+    manganese: 30
+    vitB6: 25
     folate: 25
     pantothenicAcid: 24
-    vitB6: 24
-    potassium: 24
-    manganese: 20
-    magnesium: 18
-    copper: 17
+    copper: 22
+    potassium: 21
+    magnesium: 17
     choline: 16
-    iron: 14
-    calcium: 12
-    thiamin: 10
-    riboflavin: 10
+    riboflavin: 13
+    calcium: 13
+    thiamin: 12
+    iron: 11
+    phosphorus: 11
+    niacin: 10
   processing:
-    minimallyProcessedPct: 79.9
+    minimallyProcessedPct: 79
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -254,15 +256,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.425
+    load: 24.38
     ratios:
-      oligos: 9.231
+      oligos: 9.142
       fructose: 6.09
       polyols: 13.719
       lactose: 0
     perServing:
-      fructan_g: 1.775
-      gos_g: 0.122
+      fructan_g: 1.758
+      gos_g: 0.121
       excessFructose_g: 0.914
       lactose_g: 0
       sorbitol_g: 0.088

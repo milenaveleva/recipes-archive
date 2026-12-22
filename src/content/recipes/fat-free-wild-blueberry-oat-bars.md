@@ -71,7 +71,7 @@ ingredients:
     item: applesauce
     grams: 183
     milliliters: 177.441
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: 350 g frozen wild blueberries
@@ -105,16 +105,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 624
-    energyKj: 2609
+    energyKcal: 618
+    energyKj: 2584
     protein_g: 11.8
-    fat_g: 6.5
+    fat_g: 6.4
     satFat_g: 1.2
-    carbs_g: 134.3
-    fiber_g: 11.5
-    sugar_g: 57.3
-    sodium_mg: 17
-    availableCarb_g: 122.8
+    carbs_g: 133.2
+    fiber_g: 11.1
+    sugar_g: 56.3
+    sodium_mg: 16
+    availableCarb_g: 122.1
   glycemic:
     gi: 61
     gl: 75
@@ -122,10 +122,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 64
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.7
-    nr: 23.2
+    nrf: 7.3
+    nr: 22.9
     lim: 15.5
     penalties:
       satFat: 1
@@ -146,7 +146,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 29
+        pct: 30
       - name: "raw honey"
         pct: 26
       - name: "brown rice flour"
@@ -155,20 +155,19 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 276
-    copper: 42
+    copper: 44
+    thiamin: 38
     selenium: 38
-    thiamin: 37
     magnesium: 32
     phosphorus: 32
-    zinc: 31
+    zinc: 32
     iron: 22
     niacin: 19
-    vitB6: 18
-    pantothenicAcid: 13
-    riboflavin: 10
-    potassium: 10
+    vitB6: 19
+    pantothenicAcid: 14
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -176,14 +175,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.245
+    load: 32.239
     ratios:
-      oligos: 1.535
+      oligos: 1.523
       fructose: 31.477
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.236
+      fructan_g: 0.234
       gos_g: 0.219
       excessFructose_g: 4.722
       lactose_g: 0
@@ -198,7 +197,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

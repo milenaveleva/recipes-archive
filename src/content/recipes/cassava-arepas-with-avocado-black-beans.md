@@ -22,7 +22,7 @@ ingredients:
     item: cassava flour
     grams: 130
     milliliters: 236.588
-    fdcId: 83110899
+    fdcId: 87006184
     matchConfidence: high
     cooking: fried
   - raw: ⅓ cup almond flour
@@ -140,21 +140,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1638
+    energyKcal: 382
+    energyKj: 1596
     protein_g: 5.7
     fat_g: 23.6
-    satFat_g: 3.7
-    carbs_g: 43.3
-    fiber_g: 8.2
+    satFat_g: 3.8
+    carbs_g: 40.7
+    fiber_g: 8.3
     sugar_g: 2.2
     sodium_mg: 909
-    availableCarb_g: 35
+    availableCarb_g: 32.3
   glycemic:
-    gi: 52
-    gl: 18
-    giBand: low
-    glBand: low
+    gi: 62
+    gl: 20
+    giBand: medium
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
@@ -172,56 +172,56 @@ nutrition:
     score: 3
     band: low
     nrf: 22.1
-    nr: 37
-    lim: 14.9
+    nr: 37.5
+    lim: 15.3
     penalties:
-      satFat: 4.8
+      satFat: 4.9
       freeSugar: 0
-      sodium: 10.1
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 41
+        pct: 42
       - name: "cassava flour"
-        pct: 30
+        pct: 28
       - name: "almond flour"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 38
+    copper: 41
+    vitE: 34
     vitK: 34
-    vitE: 33
     pantothenicAcid: 29
     folate: 26
-    magnesium: 19
+    manganese: 23
+    riboflavin: 18
     vitB6: 18
-    potassium: 18
-    manganese: 18
+    magnesium: 18
     vitC: 16
-    riboflavin: 16
-    niacin: 14
-    iron: 12
-    thiamin: 10
-    phosphorus: 10
-    zinc: 10
+    niacin: 16
+    potassium: 16
+    thiamin: 11
+    phosphorus: 11
+    zinc: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 2.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.672
+    load: 4.622
     ratios:
-      oligos: 4.608
+      oligos: 4.558
       fructose: 0.127
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.879
+      fructan_g: 0.869
       gos_g: 0.118
       excessFructose_g: 0.019
       lactose_g: 0
@@ -231,14 +231,16 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -60,7 +60,8 @@ ingredients:
     unit: tsp
     item: Chinese five-spice powder
     milliliters: 4.92892
-    matchConfidence: none
+    fdcId: 9000180
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
   - raw: 1 tsp low-sodium soy sauce

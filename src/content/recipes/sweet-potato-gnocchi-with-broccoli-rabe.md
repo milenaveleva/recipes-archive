@@ -26,14 +26,14 @@ ingredients:
     cooking: baked
   - raw: ½ cup + 2 tbsp potato flour, plus extra for dusting
     group: Gnocchi
-    quantity: 0.5
+    quantity: 0.625
     unit: cup
-    item: + 2 tbsp potato flour
+    item: potato flour
     note: plus extra for dusting
     grams: 100
-    milliliters: 118.294
-    fdcId: 2003586
-    matchConfidence: medium
+    milliliters: 147.868
+    fdcId: 168446
+    matchConfidence: high
     cooking: boiled
   - raw: 170 g cauliflower
     group: Creamy sauce
@@ -102,19 +102,19 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1727
-    protein_g: 12.5
-    fat_g: 3.7
-    satFat_g: 0.4
-    carbs_g: 85.8
-    fiber_g: 8.8
-    sugar_g: 11.2
-    sodium_mg: 95
-    availableCarb_g: 75.7
+    energyKcal: 408
+    energyKj: 1709
+    protein_g: 10.3
+    fat_g: 3.1
+    satFat_g: 0.5
+    carbs_g: 90.1
+    fiber_g: 10.5
+    sugar_g: 12.9
+    sodium_mg: 121
+    availableCarb_g: 78.4
   glycemic:
     gi: 59
-    gl: 45
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
@@ -125,25 +125,25 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 8
     band: high
-    nrf: 73.9
-    nr: 75.5
-    lim: 1.6
+    nrf: 79
+    nr: 80.9
+    lim: 1.9
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 1
-    coverage: 0.87
+      sodium: 1.3
+    coverage: 1
     energySources:
-      - name: "+ 2 tbsp potato flour"
+      - name: "potato flour"
         pct: 44
       - name: "sweet potatoes"
         pct: 42
@@ -153,25 +153,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 114
-    vitC: 86
+    vitC: 88
     vitA: 83
-    manganese: 54
-    copper: 50
-    pantothenicAcid: 42
-    vitB6: 41
-    thiamin: 27
-    folate: 27
-    potassium: 23
-    riboflavin: 22
-    phosphorus: 19
-    niacin: 18
-    vitE: 17
-    iron: 17
-    magnesium: 17
-    zinc: 16
-    selenium: 14
-    choline: 13
-    calcium: 11
+    vitB6: 61
+    copper: 52
+    manganese: 48
+    pantothenicAcid: 46
+    potassium: 31
+    thiamin: 30
+    folate: 29
+    niacin: 24
+    magnesium: 21
+    phosphorus: 21
+    riboflavin: 20
+    vitE: 18
+    iron: 18
+    choline: 17
+    zinc: 14
+    calcium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -181,15 +180,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.84
+    load: 9.507
     ratios:
-      oligos: 5.233
+      oligos: 4.567
       fructose: 0.852
       polyols: 6.372
       lactose: 0
     perServing:
-      fructan_g: 0.997
-      gos_g: 0.116
+      fructan_g: 0.83
+      gos_g: 0.084
       excessFructose_g: 0.128
       lactose_g: 0
       sorbitol_g: 0.154

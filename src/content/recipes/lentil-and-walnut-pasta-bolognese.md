@@ -75,7 +75,7 @@ ingredients:
     item: brown lentils
     note: dry, rinsed
     grams: 145
-    fdcId: 89000399
+    fdcId: 172420
     matchConfidence: high
     cooking: boiled
   - raw: 720 ml vegetable broth
@@ -84,7 +84,7 @@ ingredients:
     item: vegetable broth
     grams: 730.4
     milliliters: 720
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -159,73 +159,73 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 553
-    energyKj: 2314
-    protein_g: 16.9
-    fat_g: 16.7
+    energyKcal: 573
+    energyKj: 2398
+    protein_g: 17.3
+    fat_g: 16.6
     satFat_g: 1.3
-    carbs_g: 88.3
-    fiber_g: 7.2
-    sugar_g: 7.3
-    sodium_mg: 305
-    availableCarb_g: 81
+    carbs_g: 93
+    fiber_g: 7.6
+    sugar_g: 7.2
+    sodium_mg: 598
+    availableCarb_g: 85.2
   glycemic:
-    gi: 48
-    gl: 39
+    gi: 47
+    gl: 40
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 2
+    measuredGiPct: 16
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 0.89
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 28.4
-    lim: 4
+    nrf: 20.9
+    nr: 26.9
+    lim: 6
     penalties:
       satFat: 1.3
-      freeSugar: 0.3
-      sodium: 2.4
+      freeSugar: 0.2
+      sodium: 4.5
     coverage: 0.57
     energySources:
       - name: "brown rice penne"
-        pct: 53
+        pct: 51
       - name: "walnuts"
         pct: 24
       - name: "brown lentils"
-        pct: 12
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 73
-    selenium: 54
+    copper: 69
     manganese: 54
-    iron: 26
-    vitB6: 22
-    vitK: 18
-    vitA: 17
-    magnesium: 17
-    zinc: 17
-    riboflavin: 16
-    phosphorus: 16
+    iron: 22
+    thiamin: 21
+    folate: 20
+    vitA: 19
+    vitK: 19
+    vitB6: 19
+    riboflavin: 17
+    pantothenicAcid: 16
     potassium: 16
-    thiamin: 13
-    niacin: 12
-    folate: 10
+    zinc: 16
+    magnesium: 15
+    phosphorus: 15
+    niacin: 13
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -233,16 +233,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.033
+    load: 12.722
     ratios:
-      oligos: 12.112
-      fructose: 0.476
+      oligos: 11.665
+      fructose: 0.75
       polyols: 1.365
       lactose: 0
     perServing:
-      fructan_g: 2.177
-      gos_g: 0.398
-      excessFructose_g: 0.071
+      fructan_g: 2.124
+      gos_g: 0.368
+      excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0.526

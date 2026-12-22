@@ -119,7 +119,7 @@ ingredients:
     note: plus more as needed
     grams: 730.4
     milliliters: 720
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -170,16 +170,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1703
-    protein_g: 10.1
-    fat_g: 4.9
-    satFat_g: 0.8
-    carbs_g: 83.5
+    energyKcal: 409
+    energyKj: 1711
+    protein_g: 10.6
+    fat_g: 5
+    satFat_g: 0.9
+    carbs_g: 83.7
     fiber_g: 6.5
-    sugar_g: 8.6
-    sodium_mg: 449
-    availableCarb_g: 76.6
+    sugar_g: 8.1
+    sodium_mg: 891
+    availableCarb_g: 76.8
   glycemic:
     gi: 61
     gl: 47
@@ -190,25 +190,25 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 49.9
-    lim: 6.3
+    nrf: 40.2
+    nr: 51
+    lim: 10.8
     penalties:
-      satFat: 1
-      freeSugar: 0.5
-      sodium: 4.8
+      satFat: 1.1
+      freeSugar: 0.3
+      sodium: 9.5
     coverage: 0.61
     energySources:
       - name: "short-grain brown rice"
@@ -218,22 +218,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 68
+    vitC: 69
     magnesium: 35
-    manganese: 31
-    vitK: 30
-    phosphorus: 25
-    vitB6: 20
-    copper: 20
-    iron: 18
+    manganese: 32
+    vitK: 31
+    phosphorus: 26
+    copper: 22
+    vitB6: 21
+    iron: 19
+    thiamin: 15
     folate: 14
+    vitA: 13
+    riboflavin: 13
     potassium: 13
-    thiamin: 12
     vitE: 11
-    vitA: 10
-    riboflavin: 10
+    niacin: 10
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95.8
+    minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -241,15 +243,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.301
+    load: 14.53
     ratios:
-      oligos: 14.556
+      oligos: 13.784
       fructose: 1.402
       polyols: 0.089
       lactose: 0
     perServing:
-      fructan_g: 2.667
-      gos_g: 0.331
+      fructan_g: 2.577
+      gos_g: 0.266
       excessFructose_g: 0.21
       lactose_g: 0
       sorbitol_g: 0.018

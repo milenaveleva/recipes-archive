@@ -93,7 +93,7 @@ ingredients:
     item: potato
     note: peeled and diced
     grams: 150
-    fdcId: 2346403
+    fdcId: 170026
     matchConfidence: medium
     cooking: steamed
   - raw: 32 g carrot, peeled and finely chopped
@@ -249,75 +249,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 742
-    energyKj: 3104
-    protein_g: 19.3
-    fat_g: 4.3
+    energyKcal: 746
+    energyKj: 3121
+    protein_g: 19.5
+    fat_g: 4.2
     satFat_g: 0.8
-    carbs_g: 161.9
-    fiber_g: 25.6
-    sugar_g: 14
-    sodium_mg: 1262
-    availableCarb_g: 136.4
+    carbs_g: 163.1
+    fiber_g: 16.8
+    sugar_g: 14.2
+    sodium_mg: 1264
+    availableCarb_g: 146.3
   glycemic:
-    gi: 67
-    gl: 91
+    gi: 69
+    gl: 100
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 2
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 7
-    band: high
-    nrf: 51
-    nr: 59
+    score: 6
+    band: moderate
+    nrf: 46.5
+    nr: 54.5
     lim: 8
     penalties:
-      satFat: 0.6
+      satFat: 0.5
       freeSugar: 0.1
       sodium: 7.4
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "red potatoes"
         pct: 42
       - name: "brown rice"
-        pct: 40
+        pct: 39
       - name: "potato"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 150
-    copper: 123
-    vitC: 91
-    vitB6: 88
-    niacin: 80
+    copper: 122
+    vitB6: 95
+    vitC: 88
+    niacin: 78
+    thiamin: 69
     potassium: 69
-    thiamin: 68
     magnesium: 59
     phosphorus: 52
-    vitK: 45
-    pantothenicAcid: 43
+    pantothenicAcid: 47
+    vitK: 46
+    iron: 39
     zinc: 38
-    iron: 37
-    folate: 32
+    folate: 35
     selenium: 32
     vitA: 28
-    riboflavin: 22
-    choline: 20
+    riboflavin: 24
+    choline: 22
     vitE: 15
+    calcium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -327,16 +328,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.817
+    load: 15.574
     ratios:
       oligos: 14.503
-      fructose: 2.438
+      fructose: 1.953
       polyols: 0.189
       lactose: 0
     perServing:
       fructan_g: 2.749
       gos_g: 0.168
-      excessFructose_g: 0.366
+      excessFructose_g: 0.293
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0.032

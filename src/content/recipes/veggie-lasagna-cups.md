@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 84006177
+    fdcId: 171413
     matchConfidence: high
     cooking: baked
   - raw: 4 cloves garlic, unpeeled
@@ -145,7 +145,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 344
-    energyKj: 1439
+    energyKj: 1437
     protein_g: 10.4
     fat_g: 18.1
     satFat_g: 3.2
@@ -178,7 +178,7 @@ nutrition:
     band: moderate
     nrf: 41.9
     nr: 52.2
-    lim: 10.3
+    lim: 10.2
     penalties:
       satFat: 4.6
       freeSugar: 1.8

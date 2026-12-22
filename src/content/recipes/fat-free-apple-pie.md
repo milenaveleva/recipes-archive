@@ -41,7 +41,7 @@ ingredients:
     item: applesauce
     grams: 122
     milliliters: 118.294
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp raw honey
@@ -126,16 +126,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2257
-    protein_g: 9
+    energyKcal: 537
+    energyKj: 2246
+    protein_g: 8.9
     fat_g: 5.2
     satFat_g: 0.9
-    carbs_g: 120.4
-    fiber_g: 7.7
-    sugar_g: 56.8
+    carbs_g: 119.9
+    fiber_g: 7.5
+    sugar_g: 56.3
     sodium_mg: 14
-    availableCarb_g: 111.7
+    availableCarb_g: 111.4
   glycemic:
     gi: 58
     gl: 65
@@ -157,8 +157,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.9
-    nr: 20.2
+    nrf: 3.6
+    nr: 19.9
     lim: 16.3
     penalties:
       satFat: 0.9
@@ -175,10 +175,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 125
-    copper: 35
+    manganese: 126
+    copper: 36
+    thiamin: 30
     selenium: 30
-    thiamin: 29
     magnesium: 24
     phosphorus: 24
     zinc: 20
@@ -187,7 +187,7 @@ nutrition:
     niacin: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -195,14 +195,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 54.147
+    load: 54.144
     ratios:
-      oligos: 1.104
+      oligos: 1.099
       fructose: 51.67
       polyols: 1.925
       lactose: 0
     perServing:
-      fructan_g: 0.17
+      fructan_g: 0.169
       gos_g: 0.159
       excessFructose_g: 7.75
       lactose_g: 0
@@ -217,7 +217,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

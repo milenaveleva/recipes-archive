@@ -65,7 +65,7 @@ ingredients:
     item: sage leaves
     note: fresh
     grams: 5
-    fdcId: 83130853
+    fdcId: 82011069
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -97,16 +97,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1165
+    energyKcal: 276
+    energyKj: 1157
     protein_g: 8.6
-    fat_g: 1.1
+    fat_g: 1
     satFat_g: 0.2
-    carbs_g: 66.8
-    fiber_g: 13.6
+    carbs_g: 66.6
+    fiber_g: 13.4
     sugar_g: 35.3
     sodium_mg: 1167
-    availableCarb_g: 53.1
+    availableCarb_g: 53.2
   glycemic:
     gi: 52
     gl: 28
@@ -122,19 +122,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 161.6
-    nr: 194.1
-    lim: 32.5
+    nrf: 162
+    nr: 194.7
+    lim: 32.7
     penalties:
-      satFat: 0.4
-      freeSugar: 13.9
-      sodium: 18.2
+      satFat: 0.3
+      freeSugar: 14
+      sodium: 18.4
     coverage: 0.9
     energySources:
       - name: "butternut squash"
@@ -146,26 +146,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 253
+    vitK: 254
     vitC: 196
     vitA: 157
-    folate: 53
-    manganese: 43
+    folate: 54
+    manganese: 45
     vitB6: 37
     thiamin: 34
     potassium: 33
-    copper: 31
+    copper: 32
     vitE: 29
-    magnesium: 28
+    magnesium: 27
     pantothenicAcid: 25
     niacin: 22
-    iron: 19
+    iron: 18
     riboflavin: 16
     phosphorus: 15
-    calcium: 14
+    calcium: 13
     zinc: 10
   processing:
-    minimallyProcessedPct: 79.2
+    minimallyProcessedPct: 79
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

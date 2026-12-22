@@ -20,7 +20,7 @@ ingredients:
     item: baby potatoes
     note: peeled
     grams: 480
-    fdcId: 170027
+    fdcId: 170026
     matchConfidence: medium
     cooking: boiled
   - raw: 1 cup onion, diced
@@ -136,24 +136,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 678
-    protein_g: 5.4
+    energyKcal: 160
+    energyKj: 668
+    protein_g: 5.3
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 36.3
-    fiber_g: 5.3
-    sugar_g: 8.7
-    sodium_mg: 23
-    availableCarb_g: 30.6
+    carbs_g: 35.6
+    fiber_g: 6.3
+    sugar_g: 9
+    sodium_mg: 25
+    availableCarb_g: 29
   glycemic:
-    gi: 57
+    gi: 59
     gl: 17
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: -2
@@ -168,13 +168,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 122.2
-    nr: 123.6
-    lim: 1.4
+    nrf: 134.6
+    nr: 136.1
+    lim: 1.5
     penalties:
       satFat: 0.5
       freeSugar: 0.3
-      sodium: 0.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "baby potatoes"
@@ -186,16 +186,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 83
+    vitC: 97
     vitK: 67
-    vitB6: 42
-    copper: 31
+    vitB6: 39
+    copper: 33
     potassium: 22
-    manganese: 22
+    manganese: 21
+    niacin: 18
     vitA: 17
-    niacin: 17
-    iron: 16
     thiamin: 15
+    iron: 15
     vitE: 14
     magnesium: 14
     folate: 13
@@ -203,7 +203,7 @@ nutrition:
     phosphorus: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 95.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

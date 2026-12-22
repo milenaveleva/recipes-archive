@@ -20,7 +20,7 @@ ingredients:
     item: vegetable broth
     grams: 730.4
     milliliters: 720
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -166,22 +166,22 @@ ingredients:
   - raw: sea salt, to taste (optional)
     item: sea salt, to taste
     note: optional
-    fdcId: 92012026
+    fdcId: 94402918
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 771
-    protein_g: 1.5
-    fat_g: 3.9
-    satFat_g: 3.1
-    carbs_g: 36.1
+    energyKcal: 188
+    energyKj: 786
+    protein_g: 2.4
+    fat_g: 4.1
+    satFat_g: 3.2
+    carbs_g: 36.4
     fiber_g: 1.6
-    sugar_g: 27.1
-    sodium_mg: 1525
-    availableCarb_g: 34.5
+    sugar_g: 26.1
+    sodium_mg: 2409
+    availableCarb_g: 34.9
   glycemic:
     gi: 50
     gl: 17
@@ -189,10 +189,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 28
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -204,13 +204,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -23.7
-    nr: 38.7
-    lim: 62.4
+    nrf: -37.4
+    nr: 43.8
+    lim: 81.2
     penalties:
-      satFat: 8.4
-      freeSugar: 18
-      sodium: 36
+      satFat: 8.5
+      freeSugar: 17
+      sodium: 55.7
     coverage: 1
     energySources:
       - name: "coconut aminos"
@@ -222,29 +222,32 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 19
-    vitA: 16
-    vitC: 14
-    copper: 12
-    manganese: 10
+    vitA: 21
+    vitK: 21
+    vitC: 16
+    copper: 16
+    riboflavin: 11
+    manganese: 11
+    thiamin: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 32.4
-    ultraProcessedPct: 3.8
+    minimallyProcessedPct: 31.8
+    ultraProcessedPct: 3.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.901
+    load: 11.358
     ratios:
-      oligos: 10.576
+      oligos: 9.033
       fructose: 3.938
       polyols: 0.712
       lactose: 0
     perServing:
-      fructan_g: 1.924
-      gos_g: 0.229
+      fructan_g: 1.744
+      gos_g: 0.1
       excessFructose_g: 0.591
       lactose_g: 0
       sorbitol_g: 0.112

@@ -52,7 +52,7 @@ ingredients:
     item: vegetable broth
     grams: 1200
     milliliters: 1200
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -218,16 +218,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1923
-    protein_g: 20.7
-    fat_g: 2.8
-    satFat_g: 0.6
-    carbs_g: 100.1
+    energyKcal: 466
+    energyKj: 1948
+    protein_g: 22.1
+    fat_g: 3.3
+    satFat_g: 0.7
+    carbs_g: 100.7
     fiber_g: 19.9
-    sugar_g: 38.6
-    sodium_mg: 1068
-    availableCarb_g: 80.2
+    sugar_g: 36.9
+    sodium_mg: 2520
+    availableCarb_g: 80.8
   glycemic:
     gi: 45
     gl: 36
@@ -237,59 +237,59 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 29
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
-    score: 9
-    band: excellent
-    nrf: 93.7
-    nr: 106
-    lim: 12.3
+    score: 8
+    band: high
+    nrf: 83.1
+    nr: 108.5
+    lim: 25.4
     penalties:
-      satFat: 0.6
-      freeSugar: 1.6
-      sodium: 10.1
+      satFat: 0.8
+      freeSugar: 1.1
+      sodium: 23.5
     coverage: 1
     energySources:
       - name: "crushed tomatoes"
         pct: 25
       - name: "potatoes"
         pct: 25
-      - name: "dry-packed sun-dried tomatoes"
-        pct: 8
+      - name: "onion"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 199
-    vitC: 104
-    vitB6: 102
-    manganese: 88
-    niacin: 84
-    riboflavin: 79
-    pantothenicAcid: 78
-    potassium: 77
-    vitK: 69
-    iron: 61
-    thiamin: 60
+    copper: 206
+    vitC: 107
+    vitB6: 105
+    manganese: 90
+    niacin: 89
+    riboflavin: 88
+    pantothenicAcid: 85
+    potassium: 78
+    vitK: 72
+    thiamin: 70
+    iron: 63
     magnesium: 52
     vitE: 45
-    phosphorus: 41
+    phosphorus: 42
     selenium: 40
+    zinc: 36
     folate: 35
-    zinc: 34
     choline: 25
-    calcium: 22
-    vitA: 13
+    calcium: 24
+    vitA: 21
   processing:
-    minimallyProcessedPct: 63.8
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -297,15 +297,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 62.502
+    load: 59.967
     ratios:
-      oligos: 50.328
+      oligos: 47.793
       fructose: 18.575
       polyols: 5.774
       lactose: 0
     perServing:
-      fructan_g: 9.455
-      gos_g: 0.61
+      fructan_g: 9.16
+      gos_g: 0.399
       excessFructose_g: 2.786
       lactose_g: 0
       sorbitol_g: 0.124

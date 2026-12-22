@@ -86,7 +86,7 @@ ingredients:
     unit: g
     item: mixed berries
     grams: 750
-    fdcId: 82013997
+    fdcId: 9000167
     matchConfidence: high
     cooking: boiled
   - raw: 2 apples
@@ -122,84 +122,80 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 996
-    protein_g: 3.8
-    fat_g: 7.1
+    energyKcal: 245
+    energyKj: 1024
+    protein_g: 3.3
+    fat_g: 6.8
     satFat_g: 0.8
-    carbs_g: 46.2
-    fiber_g: 10.3
-    sugar_g: 33.4
-    sodium_mg: 50
-    availableCarb_g: 35.4
+    carbs_g: 47.1
+    fiber_g: 9
+    sugar_g: 34.8
+    sodium_mg: 44
+    availableCarb_g: 37.6
   glycemic:
     gi: 53
-    gl: 19
+    gl: 20
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 50
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 85.4
-    nr: 95.5
-    lim: 10.1
+    nrf: 50.2
+    nr: 59.8
+    lim: 9.7
     penalties:
-      satFat: 1.7
-      freeSugar: 7.5
-      sodium: 0.9
+      satFat: 1.6
+      freeSugar: 7.3
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "mixed berries"
-        pct: 29
+        pct: 31
       - name: "plant-based whipping cream"
-        pct: 26
+        pct: 25
       - name: "apples"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 114
-    manganese: 46
-    copper: 27
-    vitE: 23
-    riboflavin: 13
-    potassium: 12
-    folate: 11
-    iron: 11
-    magnesium: 11
-    vitB6: 10
+    manganese: 71
+    vitC: 44
+    vitE: 27
+    copper: 22
+    pantothenicAcid: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 75.2
+    ultraProcessedPct: 24.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.165
+    load: 28.142
     ratios:
-      oligos: 1.383
-      fructose: 24.84
+      oligos: 1.537
+      fructose: 23.74
       polyols: 3.633
       lactose: 0
     perServing:
-      fructan_g: 0.141
+      fructan_g: 0.171
       gos_g: 0.136
-      excessFructose_g: 3.726
+      excessFructose_g: 3.561
       lactose_g: 0
       sorbitol_g: 0.727
       mannitol_g: 0
@@ -213,6 +209,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -74,7 +74,7 @@ ingredients:
     note: chopped, fresh, optional
     grams: 2
     milliliters: 14.7868
-    fdcId: 173474
+    fdcId: 173475
     matchConfidence: medium
     cooking: raw
   - raw: 2 cherries, to garnish
@@ -120,13 +120,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 414
-    energyKj: 1732
+    energyKj: 1731
     protein_g: 5
     fat_g: 20.2
     satFat_g: 15.7
     carbs_g: 61.2
     fiber_g: 5
-    sugar_g: 45.9
+    sugar_g: 45.8
     sodium_mg: 191
     availableCarb_g: 56.2
   glycemic:
@@ -150,12 +150,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.7
-    nr: 24.6
+    nrf: -10.8
+    nr: 24.5
     lim: 35.3
     penalties:
       satFat: 19
-      freeSugar: 14.2
+      freeSugar: 14.3
       sodium: 2
     coverage: 1
     energySources:
@@ -171,17 +171,17 @@ nutrition:
     manganese: 49
     copper: 48
     vitB6: 28
-    magnesium: 16
     iron: 15
+    magnesium: 15
     vitC: 14
     potassium: 14
     riboflavin: 13
     pantothenicAcid: 13
-    vitE: 12
+    vitE: 11
     niacin: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 51.5
+    minimallyProcessedPct: 51.4
     ultraProcessedPct: 8.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -209,7 +209,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

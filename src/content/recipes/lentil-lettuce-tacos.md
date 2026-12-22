@@ -29,7 +29,7 @@ ingredients:
     item: vegetable broth
     grams: 120
     milliliters: 120
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: fried
   - raw: 70 g mushrooms, diced (optional)
@@ -143,15 +143,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1458
-    protein_g: 23.1
+    energyKcal: 349
+    energyKj: 1459
+    protein_g: 23.2
     fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 64.1
+    carbs_g: 64.2
     fiber_g: 13.2
-    sugar_g: 6.7
-    sodium_mg: 434
+    sugar_g: 6.6
+    sodium_mg: 531
     availableCarb_g: 50.9
   glycemic:
     gi: 31
@@ -173,22 +173,22 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 67.9
-    nr: 74.1
-    lim: 6.2
+    nrf: 67
+    nr: 74.3
+    lim: 7.4
     penalties:
       satFat: 0.4
-      freeSugar: 0.4
-      sodium: 5.4
+      freeSugar: 0.3
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "brown lentils"
         pct: 81
-      - name: "romaine lettuce"
-        pct: 7
       - name: "onion"
+        pct: 6
+      - name: "romaine lettuce"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -196,22 +196,22 @@ nutrition:
     vitK: 121
     folate: 91
     vitA: 68
-    manganese: 67
+    manganese: 68
     copper: 65
-    thiamin: 47
+    thiamin: 48
     iron: 36
     vitB6: 32
     pantothenicAcid: 31
-    riboflavin: 26
+    riboflavin: 27
     zinc: 26
-    phosphorus: 22
+    phosphorus: 23
     potassium: 20
+    niacin: 18
     choline: 18
-    niacin: 17
     magnesium: 15
     vitC: 13
   processing:
-    minimallyProcessedPct: 99.5
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -219,15 +219,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.536
+    load: 20.367
     ratios:
-      oligos: 17.195
+      oligos: 17.026
       fructose: 5.713
       polyols: 0.97
       lactose: 0
     perServing:
-      fructan_g: 2.889
-      gos_g: 0.913
+      fructan_g: 2.87
+      gos_g: 0.899
       excessFructose_g: 0.857
       lactose_g: 0
       sorbitol_g: 0.024

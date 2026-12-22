@@ -100,7 +100,7 @@ ingredients:
     item: vegetable broth
     grams: 243.5
     milliliters: 240
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -143,7 +143,7 @@ ingredients:
   - raw: sea salt, to taste (optional)
     item: sea salt, to taste
     note: optional
-    fdcId: 92012026
+    fdcId: 94402918
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
@@ -168,15 +168,15 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1030
-    protein_g: 10.6
+    energyKcal: 247
+    energyKj: 1032
+    protein_g: 10.7
     fat_g: 9.3
-    satFat_g: 6
+    satFat_g: 6.1
     carbs_g: 35.2
     fiber_g: 7.6
-    sugar_g: 11.8
-    sodium_mg: 183
+    sugar_g: 11.6
+    sodium_mg: 330
     availableCarb_g: 26.1
   glycemic:
     gi: 32
@@ -200,13 +200,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.9
-    nr: 73.2
-    lim: 19.3
+    nrf: 52
+    nr: 73.7
+    lim: 21.8
     penalties:
       satFat: 15.7
-      freeSugar: 0.3
-      sodium: 3.2
+      freeSugar: 0.2
+      sodium: 5.8
     coverage: 0.78
     energySources:
       - name: "chickpeas"
@@ -218,23 +218,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 91
+    manganese: 92
     vitC: 57
-    copper: 40
+    copper: 41
     folate: 33
     iron: 25
-    vitB6: 23
+    vitB6: 24
     vitK: 22
-    pantothenicAcid: 20
-    potassium: 19
+    pantothenicAcid: 21
+    potassium: 20
     magnesium: 17
+    thiamin: 15
     choline: 15
     phosphorus: 15
-    thiamin: 14
-    zinc: 13
-    riboflavin: 10
+    zinc: 14
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 66
+    minimallyProcessedPct: 65.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -242,15 +242,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.055
+    load: 17.798
     ratios:
-      oligos: 13.825
+      oligos: 13.567
       fructose: 0.746
       polyols: 7.716
       lactose: 0
     perServing:
-      fructan_g: 2.554
-      gos_g: 0.451
+      fructan_g: 2.524
+      gos_g: 0.43
       excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0.058

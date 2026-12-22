@@ -52,7 +52,8 @@ ingredients:
   - raw: 2 star anise
     quantity: 2
     item: star anise
-    matchConfidence: none
+    fdcId: 88713412
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: fried
   - raw: 4 g fresh ginger, grated

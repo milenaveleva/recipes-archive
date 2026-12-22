@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: tahini
     grams: 45
-    fdcId: 95579158
+    fdcId: 169410
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice, freshly squeezed
@@ -63,7 +63,7 @@ ingredients:
     item: chickpeas
     note: dry, soaked and cooked
     grams: 100
-    fdcId: 9000123
+    fdcId: 173756
     matchConfidence: high
     cooking: boiled
   - raw: ½ tsp sea salt (optional)
@@ -169,27 +169,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1527
-    protein_g: 16.2
-    fat_g: 17.3
+    energyKcal: 363
+    energyKj: 1520
+    protein_g: 15.2
+    fat_g: 14.9
     satFat_g: 2
-    carbs_g: 43.6
-    fiber_g: 8.2
-    sugar_g: 8.4
-    sodium_mg: 652
-    availableCarb_g: 35.4
+    carbs_g: 47.1
+    fiber_g: 10.2
+    sugar_g: 11.5
+    sodium_mg: 640
+    availableCarb_g: 37
   glycemic:
-    gi: 47
-    gl: 17
+    gi: 37
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -201,55 +201,59 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.9
-    nr: 49.7
-    lim: 10.8
+    nrf: 33
+    nr: 43.6
+    lim: 10.6
     penalties:
-      satFat: 2.8
-      freeSugar: 0.2
-      sodium: 7.8
+      satFat: 2.7
+      freeSugar: 0.3
+      sodium: 7.7
     coverage: 0.98
     energySources:
       - name: "chickpeas"
-        pct: 47
+        pct: 52
       - name: "tahini"
-        pct: 41
+        pct: 35
       - name: "Medjool date"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 59
-    copper: 48
-    magnesium: 32
-    thiamin: 29
-    iron: 29
+    manganese: 110
+    copper: 72
+    vitK: 62
+    folate: 42
+    thiamin: 39
     vitC: 24
-    manganese: 20
-    calcium: 16
-    phosphorus: 16
-    zinc: 11
-    niacin: 10
-    folate: 10
-    potassium: 10
+    phosphorus: 24
+    zinc: 22
+    iron: 19
+    riboflavin: 17
+    vitB6: 17
+    pantothenicAcid: 16
+    magnesium: 16
+    niacin: 14
+    calcium: 12
+    potassium: 12
+    choline: 10
   processing:
-    minimallyProcessedPct: 51.1
-    ultraProcessedPct: 46.6
-    band: highly-processed
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 0
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.622
+    load: 9.332
     ratios:
-      oligos: 6.079
+      oligos: 8.79
       fructose: 0.874
       polyols: 0.211
       lactose: 0
     perServing:
-      fructan_g: 0.87
-      gos_g: 0.605
+      fructan_g: 1.475
+      gos_g: 0.813
       excessFructose_g: 0.131
       lactose_g: 0
       sorbitol_g: 0.025
@@ -267,7 +271,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

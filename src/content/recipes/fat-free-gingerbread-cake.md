@@ -122,7 +122,7 @@ ingredients:
     note: unsweetened
     grams: 122
     milliliters: 118.294
-    fdcId: 85000628
+    fdcId: 171695
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp raw honey, to glaze
@@ -146,19 +146,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1936
+    energyKcal: 460
+    energyKj: 1925
     protein_g: 7.4
     fat_g: 4.1
     satFat_g: 0.8
-    carbs_g: 104.7
-    fiber_g: 4.7
-    sugar_g: 58.7
+    carbs_g: 104.2
+    fiber_g: 4.5
+    sugar_g: 58.3
     sodium_mg: 13
-    availableCarb_g: 100
+    availableCarb_g: 99.7
   glycemic:
     gi: 62
-    gl: 62
+    gl: 61
     giBand: medium
     glBand: high
     glBasis: portion
@@ -166,7 +166,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -178,12 +178,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.7
-    nr: 18.3
-    lim: 25
+    nrf: -7
+    nr: 18.1
+    lim: 25.1
     penalties:
-      satFat: 0.9
-      freeSugar: 24
+      satFat: 0.8
+      freeSugar: 24.1
       sodium: 0.1
     coverage: 1
     energySources:
@@ -198,7 +198,7 @@ nutrition:
   micronutrients:
     manganese: 124
     copper: 29
-    thiamin: 24
+    thiamin: 25
     phosphorus: 24
     selenium: 23
     magnesium: 20
@@ -207,7 +207,7 @@ nutrition:
     niacin: 13
     iron: 13
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,14 +215,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.937
+    load: 28.935
     ratios:
-      oligos: 0.865
+      oligos: 0.86
       fructose: 28.504
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.13
+      fructan_g: 0.129
       gos_g: 0.125
       excessFructose_g: 4.276
       lactose_g: 0
@@ -236,7 +236,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

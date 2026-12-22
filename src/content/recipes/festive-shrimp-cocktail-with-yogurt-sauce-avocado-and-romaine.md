@@ -57,7 +57,7 @@ ingredients:
     item: ketchup
     grams: 34
     milliliters: 29.5736
-    fdcId: 168556
+    fdcId: 9000121
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp Tabasco sauce
@@ -136,18 +136,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1737
-    protein_g: 57.4
-    fat_g: 17.3
+    energyKcal: 411
+    energyKj: 1721
+    protein_g: 57.3
+    fat_g: 17.2
     satFat_g: 3.3
-    carbs_g: 10.2
-    fiber_g: 4.7
-    sugar_g: 3.8
-    sodium_mg: 619
-    availableCarb_g: 5.5
+    carbs_g: 9.3
+    fiber_g: 4.6
+    sugar_g: 2.6
+    sodium_mg: 593
+    availableCarb_g: 4.7
   glycemic:
-    gi: 24
+    gi: 19
     gl: 1
     giBand: low
     glBand: low
@@ -168,13 +168,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.7
-    nr: 71
-    lim: 11.4
+    nrf: 61.2
+    nr: 71.7
+    lim: 10.5
     penalties:
       satFat: 4
-      freeSugar: 0.9
-      sodium: 6.5
+      freeSugar: 0.2
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "king prawns (or shrimp)"
@@ -190,37 +190,37 @@ nutrition:
     vitK: 75
     phosphorus: 52
     zinc: 39
-    folate: 34
     vitE: 33
+    folate: 33
     magnesium: 30
-    potassium: 27
+    potassium: 28
     vitA: 26
     pantothenicAcid: 24
-    vitC: 17
+    vitC: 18
     calcium: 17
     vitB6: 16
-    riboflavin: 15
-    iron: 14
-    manganese: 13
+    riboflavin: 14
+    manganese: 14
+    iron: 13
     niacin: 10
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.132
+    load: 2.141
     ratios:
-      oligos: 0.92
+      oligos: 0.938
       fructose: 1.476
       polyols: 0
       lactose: 0.391
     perServing:
-      fructan_g: 0.15
-      gos_g: 0.034
+      fructan_g: 0.153
+      gos_g: 0.035
       excessFructose_g: 0.221
       lactose_g: 0.391
       sorbitol_g: 0

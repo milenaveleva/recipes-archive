@@ -29,7 +29,7 @@ ingredients:
     item: green cabbage
     note: shredded
     grams: 210
-    fdcId: 83130510
+    fdcId: 169975
     matchConfidence: high
     cooking: raw
   - raw: 220 g carrots, shredded
@@ -127,16 +127,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 669
-    protein_g: 6.2
+    energyKcal: 154
+    energyKj: 645
+    protein_g: 5.7
     fat_g: 5.9
     satFat_g: 1
-    carbs_g: 25.2
-    fiber_g: 5.9
-    sugar_g: 16.2
-    sodium_mg: 155
-    availableCarb_g: 19.3
+    carbs_g: 23.9
+    fiber_g: 5.1
+    sugar_g: 15.8
+    sodium_mg: 161
+    availableCarb_g: 18.8
   glycemic:
     gi: 41
     gl: 8
@@ -144,7 +144,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -4
@@ -159,40 +159,39 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 122.8
-    nr: 141.5
-    lim: 18.7
+    nrf: 117.7
+    nr: 137.3
+    lim: 19.6
     penalties:
-      satFat: 3.2
-      freeSugar: 11.3
-      sodium: 4.2
+      satFat: 3.4
+      freeSugar: 11.7
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 39
+        pct: 41
       - name: "raw honey"
-        pct: 20
+        pct: 21
       - name: "carrots"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 149
-    vitC: 76
-    vitA: 58
+    vitK: 77
+    vitC: 69
+    vitA: 56
     manganese: 37
-    copper: 26
-    thiamin: 24
+    copper: 24
     magnesium: 22
     vitB6: 18
     phosphorus: 16
     folate: 15
-    potassium: 13
-    iron: 12
+    thiamin: 12
+    potassium: 12
     zinc: 12
-    niacin: 11
-    pantothenicAcid: 11
+    iron: 11
     riboflavin: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -202,18 +201,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.31
+    load: 6.269
     ratios:
-      oligos: 3.77
+      oligos: 3.758
       fructose: 3.953
-      polyols: 0.473
+      polyols: 0.438
       lactose: 0
     perServing:
       fructan_g: 0.686
-      gos_g: 0.13
+      gos_g: 0.128
       excessFructose_g: 0.593
       lactose_g: 0
-      sorbitol_g: 0.079
+      sorbitol_g: 0.065
       mannitol_g: 0.11
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

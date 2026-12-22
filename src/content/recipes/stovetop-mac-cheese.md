@@ -93,7 +93,7 @@ ingredients:
     item: vegetable broth
     grams: 81.2
     milliliters: 80
-    fdcId: 9000130
+    fdcId: 171583
     matchConfidence: high
     cooking: raw
     proxyOk: true
@@ -128,14 +128,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 381
-    energyKj: 1594
-    protein_g: 8.1
+    energyKj: 1595
+    protein_g: 8.2
     fat_g: 3.1
     satFat_g: 0.1
-    carbs_g: 82.5
+    carbs_g: 82.6
     fiber_g: 4.5
     sugar_g: 1.9
-    sodium_mg: 33
+    sodium_mg: 82
     availableCarb_g: 78.1
   glycemic:
     gi: 55
@@ -157,15 +157,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.4
-    nr: 27
-    lim: 0.6
+    nrf: 26
+    nr: 27.1
+    lim: 1.1
     penalties:
       satFat: 0.1
       freeSugar: 0.1
-      sodium: 0.4
+      sodium: 0.9
     coverage: 0.43
     energySources:
       - name: "brown rice elbow pasta"
@@ -178,13 +178,13 @@ nutrition:
     vitK: 32
     vitC: 20
     vitB6: 18
-    vitA: 15
+    vitA: 16
     copper: 14
     iron: 12
     manganese: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 99.8
+    minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,15 +192,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.232
+    load: 5.147
     ratios:
-      oligos: 5.034
+      oligos: 4.948
       fructose: 0.229
       polyols: 0.167
       lactose: 0
     perServing:
-      fructan_g: 0.926
-      gos_g: 0.097
+      fructan_g: 0.916
+      gos_g: 0.09
       excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0.003

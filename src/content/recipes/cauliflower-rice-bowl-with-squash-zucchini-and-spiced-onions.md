@@ -32,7 +32,7 @@ ingredients:
     item: kabocha squash
     note: diced
     grams: 350
-    fdcId: 170489
+    fdcId: 81006048
     matchConfidence: medium
     cooking: steamed
   - raw: ½ tsp ground cumin
@@ -276,27 +276,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 988
-    protein_g: 12.7
-    fat_g: 2.3
+    energyKcal: 313
+    energyKj: 1310
+    protein_g: 14.3
+    fat_g: 2.6
     satFat_g: 0.5
-    carbs_g: 52
-    fiber_g: 14.3
-    sugar_g: 20.3
-    sodium_mg: 53
-    availableCarb_g: 33.4
+    carbs_g: 73
+    fiber_g: 17.8
+    sugar_g: 29.3
+    sodium_mg: 48
+    availableCarb_g: 51
   glycemic:
-    gi: 22
-    gl: 7
+    gi: 52
+    gl: 26
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 4
+    measuredGiPct: 3
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -308,42 +308,43 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 182.1
-    nr: 185.6
-    lim: 3.6
+    nrf: 182.6
+    nr: 185.3
+    lim: 2.6
     penalties:
-      satFat: 1
-      freeSugar: 1.5
-      sodium: 1
+      satFat: 0.8
+      freeSugar: 1.2
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 25
+        pct: 44
       - name: "cauliflower florets"
-        pct: 16
+        pct: 12
       - name: "cauliflower"
-        pct: 14
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 209
-    vitK: 82
-    manganese: 76
-    vitB6: 73
-    folate: 57
-    pantothenicAcid: 52
-    copper: 51
-    potassium: 49
-    riboflavin: 38
-    choline: 32
-    iron: 30
-    magnesium: 30
-    thiamin: 28
-    phosphorus: 24
-    niacin: 22
-    zinc: 21
-    vitA: 19
-    calcium: 16
+    vitC: 260
+    vitK: 81
+    manganese: 64
+    vitB6: 59
+    vitE: 52
+    potassium: 52
+    folate: 48
+    pantothenicAcid: 46
+    vitA: 45
+    copper: 37
+    magnesium: 35
+    riboflavin: 30
+    choline: 29
+    iron: 28
+    thiamin: 24
+    phosphorus: 21
+    zinc: 18
+    niacin: 17
+    calcium: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -353,19 +354,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 71.912
+    load: 83.982
     ratios:
-      oligos: 27.542
+      oligos: 29.203
       fructose: 6.671
-      polyols: 51.469
+      polyols: 62.71
       lactose: 0
     perServing:
-      fructan_g: 5.23
-      gos_g: 0.279
+      fructan_g: 5.522
+      gos_g: 0.318
       excessFructose_g: 1.001
       lactose_g: 0
       sorbitol_g: 0.004
-      mannitol_g: 10.29
+      mannitol_g: 12.538
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
