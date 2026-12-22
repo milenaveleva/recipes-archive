@@ -211,15 +211,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.874
+    load: 8.943
     ratios:
-      oligos: 8.124
+      oligos: 8.193
       fructose: 1.414
       polyols: 0.086
       lactose: 0
     perServing:
-      fructan_g: 1.538
-      gos_g: 0.087
+      fructan_g: 1.551
+      gos_g: 0.088
       excessFructose_g: 0.212
       lactose_g: 0
       sorbitol_g: 0.017
