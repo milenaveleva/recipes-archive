@@ -98,7 +98,7 @@ ingredients:
     item: sunflower oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 whole-wheat tortillas
@@ -157,10 +157,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 597
-    energyKj: 2500
+    energyKj: 2497
     protein_g: 20.8
     fat_g: 25.2
-    satFat_g: 5.9
+    satFat_g: 6
     carbs_g: 77.7
     fiber_g: 21
     sugar_g: 11.5
@@ -188,13 +188,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.3
-    nr: 60.7
-    lim: 9.4
+    nrf: 51.5
+    nr: 61
+    lim: 9.5
     penalties:
-      satFat: 4.9
+      satFat: 5
       freeSugar: 0.7
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -209,8 +209,8 @@ nutrition:
     copper: 79
     thiamin: 67
     folate: 65
+    vitE: 48
     selenium: 48
-    vitE: 47
     vitB6: 47
     manganese: 46
     niacin: 41
@@ -227,7 +227,7 @@ nutrition:
     calcium: 20
     choline: 13
   processing:
-    minimallyProcessedPct: 65.6
+    minimallyProcessedPct: 65.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

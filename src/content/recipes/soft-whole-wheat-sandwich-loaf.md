@@ -21,7 +21,7 @@ ingredients:
     item: whole-wheat flour
     note: plus a little for shaping
     grams: 750
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 30
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vegetable oil, for greasing the tin
@@ -48,7 +48,7 @@ ingredients:
     note: for greasing the tin
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 172338
+    fdcId: 171017
     matchConfidence: medium
     eatenFraction: 0.5
     cooking: baked
@@ -74,61 +74,62 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 191
-    energyKj: 799
-    protein_g: 6.9
-    fat_g: 3.2
+    energyKcal: 198
+    energyKj: 827
+    protein_g: 7.2
+    fat_g: 3.8
     satFat_g: 0.5
-    carbs_g: 34.5
-    fiber_g: 1.7
+    carbs_g: 33.7
+    fiber_g: 5.1
     sugar_g: 0.2
-    sodium_mg: 359
-    availableCarb_g: 32.8
+    sodium_mg: 360
+    availableCarb_g: 28.6
   glycemic:
     gi: 70
-    gl: 23
+    gl: 20
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 8
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 10
-    nr: 19.5
-    lim: 9.5
+    score: 3
+    band: low
+    nrf: 25.6
+    nr: 34.9
+    lim: 9.3
     penalties:
-      satFat: 1.3
+      satFat: 1.4
       freeSugar: 0
-      sodium: 8.2
-    coverage: 0.96
+      sodium: 7.9
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 87
+        pct: 88
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 83
-    selenium: 53
-    copper: 21
-    thiamin: 16
-    niacin: 13
-    phosphorus: 13
-    zinc: 11
-    vitB6: 10
+    manganese: 73
+    copper: 24
+    selenium: 20
+    thiamin: 19
+    niacin: 16
+    zinc: 16
+    magnesium: 15
+    phosphorus: 14
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -138,16 +139,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.209
+    load: 2.234
     ratios:
-      oligos: 2.13
-      fructose: 0.156
-      polyols: 0.001
+      oligos: 2.234
+      fructose: 0
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.481
-      gos_g: 0.158
-      excessFructose_g: 0.023
+      fructan_g: 0.503
+      gos_g: 0.167
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -155,11 +156,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

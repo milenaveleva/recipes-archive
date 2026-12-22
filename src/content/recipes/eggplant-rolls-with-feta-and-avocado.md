@@ -45,7 +45,7 @@ ingredients:
     unit: g
     item: pitted green olives
     grams: 50
-    fdcId: 332791
+    fdcId: 82013033
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp olive oil
@@ -95,15 +95,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1720
+    energyKcal: 412
+    energyKj: 1725
     protein_g: 14.6
-    fat_g: 34.5
+    fat_g: 34.7
     satFat_g: 13.1
-    carbs_g: 14.2
-    fiber_g: 8
+    carbs_g: 14.1
+    fiber_g: 7.9
     sugar_g: 6.4
-    sodium_mg: 1584
+    sodium_mg: 1498
     availableCarb_g: 6
   glycemic:
     gi: 10
@@ -115,7 +115,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -126,14 +126,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.8
-    nr: 40.5
-    lim: 32.7
+    nrf: 8.3
+    nr: 39.9
+    lim: 31.7
     penalties:
-      satFat: 16
+      satFat: 15.9
       freeSugar: 0
-      sodium: 16.8
-    coverage: 1
+      sodium: 15.8
+    coverage: 0.94
     energySources:
       - name: "feta cheese"
         pct: 44
@@ -148,23 +148,23 @@ nutrition:
     riboflavin: 54
     vitB12: 48
     pantothenicAcid: 36
-    vitB6: 31
+    vitB6: 32
     copper: 30
-    calcium: 26
-    vitE: 24
+    calcium: 25
     phosphorus: 24
     zinc: 24
+    vitE: 23
     folate: 23
     manganese: 21
     selenium: 20
-    thiamin: 17
+    thiamin: 16
     niacin: 16
     potassium: 15
     vitC: 14
     vitA: 12
-    magnesium: 11
+    magnesium: 12
   processing:
-    minimallyProcessedPct: 49.3
+    minimallyProcessedPct: 49.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -174,7 +174,7 @@ nutrition:
     lowFodmap: true
     load: 0.944
     ratios:
-      oligos: 0.031
+      oligos: 0.032
       fructose: 0
       polyols: 0.917
       lactose: 0.022
@@ -197,6 +197,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

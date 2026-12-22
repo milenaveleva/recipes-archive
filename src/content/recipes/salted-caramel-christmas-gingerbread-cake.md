@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 270
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp cocoa powder (Dutch-processed)
@@ -172,19 +172,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2878
-    protein_g: 9.8
-    fat_g: 39.7
+    energyKcal: 697
+    energyKj: 2915
+    protein_g: 10.5
+    fat_g: 39.8
     satFat_g: 11.9
-    carbs_g: 79
-    fiber_g: 3.6
-    sugar_g: 54.2
-    sodium_mg: 403
-    availableCarb_g: 75.3
+    carbs_g: 78.8
+    fiber_g: 3.9
+    sugar_g: 53.8
+    sodium_mg: 404
+    availableCarb_g: 74.9
   glycemic:
     gi: 62
-    gl: 47
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: portion
@@ -203,12 +203,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.5
-    nr: 20.6
-    lim: 26.1
+    nrf: -5.1
+    nr: 20.7
+    lim: 25.8
     penalties:
-      satFat: 8.6
-      freeSugar: 14.9
+      satFat: 8.5
+      freeSugar: 14.7
       sodium: 2.5
     coverage: 1
     energySources:
@@ -217,36 +217,42 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 20
       - name: "whole-wheat flour"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 64
     vitE: 46
+    copper: 32
+    phosphorus: 21
     vitA: 19
-    magnesium: 15
-    copper: 15
+    selenium: 19
+    magnesium: 17
+    zinc: 16
+    vitK: 13
+    thiamin: 13
     iron: 13
-    vitK: 12
-    manganese: 12
-    phosphorus: 11
+    riboflavin: 11
+    niacin: 11
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 66.7
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 67.1
+    ultraProcessedPct: 16.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.692
+    load: 23.688
     ratios:
-      oligos: 3.199
+      oligos: 3.191
       fructose: 21.625
       polyols: 0
       lactose: 0.934
     perServing:
-      fructan_g: 0.426
-      gos_g: 0.376
+      fructan_g: 0.424
+      gos_g: 0.375
       excessFructose_g: 3.244
       lactose_g: 0.934
       sorbitol_g: 0
@@ -259,7 +265,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -76,7 +76,7 @@ ingredients:
     item: sesame oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp low-sodium soy sauce
@@ -111,11 +111,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1455
+    energyKcal: 347
+    energyKj: 1451
     protein_g: 30.7
-    fat_g: 20.9
-    satFat_g: 3.1
+    fat_g: 21
+    satFat_g: 3
     carbs_g: 17.6
     fiber_g: 7.6
     sugar_g: 9.1
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49
-    nr: 79.5
-    lim: 30.5
+    nrf: 49.1
+    nr: 79.7
+    lim: 30.6
     penalties:
       satFat: 4.4
       freeSugar: 2
-      sodium: 24.1
+      sodium: 24.2
     coverage: 1
     energySources:
       - name: "firm tofu"
         pct: 62
       - name: "sesame oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,7 +176,7 @@ nutrition:
     pantothenicAcid: 20
     potassium: 17
   processing:
-    minimallyProcessedPct: 26.9
+    minimallyProcessedPct: 26.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

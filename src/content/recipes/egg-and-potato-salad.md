@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 200
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 1½ tbsp mustard
@@ -82,24 +82,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1565
-    protein_g: 31.4
-    fat_g: 16.7
-    satFat_g: 6
+    energyKcal: 398
+    energyKj: 1665
+    protein_g: 30.5
+    fat_g: 19.8
+    satFat_g: 7.1
     carbs_g: 23.8
     fiber_g: 2.8
-    sugar_g: 5.2
-    sodium_mg: 459
+    sugar_g: 5.7
+    sodium_mg: 460
     availableCarb_g: 21
   glycemic:
-    gi: 49
-    gl: 10
+    gi: 42
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: 0
@@ -112,49 +112,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 42.4
-    nr: 55.7
-    lim: 13.3
+    nrf: 34.8
+    nr: 48.8
+    lim: 14
     penalties:
-      satFat: 8
+      satFat: 9
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 57
-      - name: "waxy potatoes"
-        pct: 21
+        pct: 54
       - name: "Greek yogurt"
-        pct: 20
+        pct: 24
+      - name: "waxy potatoes"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 114
-    riboflavin: 71
+    selenium: 109
+    vitB12: 79
+    riboflavin: 75
     choline: 70
-    vitB12: 69
-    pantothenicAcid: 51
+    pantothenicAcid: 48
     phosphorus: 40
-    vitA: 37
     vitB6: 35
-    zinc: 27
+    vitA: 27
     copper: 27
+    zinc: 26
     iron: 21
-    folate: 20
-    vitC: 19
-    calcium: 17
+    folate: 19
+    vitC: 18
+    calcium: 16
     potassium: 16
     vitK: 15
-    thiamin: 15
     vitD: 14
     magnesium: 14
+    thiamin: 13
     vitE: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -162,17 +162,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.859
+    load: 3.547
     ratios:
       oligos: 1.872
       fructose: 0.005
       polyols: 0.001
-      lactose: 2.92
+      lactose: 2.608
     perServing:
       fructan_g: 0.367
       gos_g: 0.008
       excessFructose_g: 0.001
-      lactose_g: 2.92
+      lactose_g: 2.608
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

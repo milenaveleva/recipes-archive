@@ -20,7 +20,7 @@ ingredients:
     quantity: 4
     item: whole-wheat tortillas
     grams: 240
-    fdcId: 87007258
+    fdcId: 174081
     matchConfidence: high
     cooking: raw
   - raw: 200 g carrots
@@ -103,22 +103,22 @@ nutrition:
   perServing:
     energyKcal: 330
     energyKj: 1379
-    protein_g: 9.5
-    fat_g: 14.1
-    satFat_g: 2.5
-    carbs_g: 42.1
-    fiber_g: 8.3
-    sugar_g: 5.2
-    sodium_mg: 583
-    availableCarb_g: 33.7
+    protein_g: 9.6
+    fat_g: 15.9
+    satFat_g: 4.3
+    carbs_g: 39.3
+    fiber_g: 10
+    sugar_g: 4.6
+    sodium_mg: 618
+    availableCarb_g: 29.3
   glycemic:
-    gi: 54
-    gl: 18
+    gi: 53
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 10
+    measuredGiPct: 12
   nutriScore:
     grade: B
     points: 1
@@ -126,19 +126,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 41
-    nr: 53.5
-    lim: 12.5
+    nrf: 42.1
+    nr: 57.4
+    lim: 15.2
     penalties:
-      satFat: 3.8
-      freeSugar: 1
-      sodium: 7.7
+      satFat: 6.5
+      freeSugar: 0.6
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -150,16 +150,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    selenium: 52
+    thiamin: 49
     vitA: 47
+    copper: 38
+    folate: 31
+    vitK: 25
+    niacin: 24
+    phosphorus: 24
     manganese: 23
-    vitK: 22
-    magnesium: 21
-    copper: 20
-    iron: 16
+    magnesium: 22
+    riboflavin: 21
+    vitB6: 20
+    iron: 17
+    zinc: 17
     vitE: 15
-    potassium: 13
-    selenium: 11
-    folate: 10
+    calcium: 15
+    potassium: 11
   processing:
     minimallyProcessedPct: 17.5
     ultraProcessedPct: 0
@@ -169,15 +176,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.23
+    load: 4.236
     ratios:
-      oligos: 3.776
+      oligos: 3.782
       fructose: 0.531
       polyols: 0.376
       lactose: 0
     perServing:
-      fructan_g: 0.674
-      gos_g: 0.393
+      fructan_g: 0.675
+      gos_g: 0.394
       excessFructose_g: 0.08
       lactose_g: 0
       sorbitol_g: 0.03

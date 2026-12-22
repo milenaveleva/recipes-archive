@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp sweet paprika
@@ -110,7 +110,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 120
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -153,24 +153,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1857
-    protein_g: 17.9
-    fat_g: 17.8
-    satFat_g: 3.1
-    carbs_g: 58.7
-    fiber_g: 7.4
-    sugar_g: 12.7
-    sodium_mg: 618
-    availableCarb_g: 48.5
+    energyKcal: 466
+    energyKj: 1952
+    protein_g: 18.3
+    fat_g: 20.2
+    satFat_g: 3.9
+    carbs_g: 57.6
+    fiber_g: 10.9
+    sugar_g: 12.9
+    sodium_mg: 620
+    availableCarb_g: 43.8
   glycemic:
     gi: 62
-    gl: 30
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 1
@@ -178,72 +178,72 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 50.2
-    nr: 62.2
-    lim: 12
+    nrf: 53.2
+    nr: 65.5
+    lim: 12.2
     penalties:
-      satFat: 3.5
-      freeSugar: 2.4
-      sodium: 6.1
+      satFat: 4.2
+      freeSugar: 2.3
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 40
       - name: "extra virgin olive oil"
-        pct: 30
-      - name: "cauliflower"
-        pct: 11
+        pct: 28
+      - name: "Greek yogurt"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 139
-    vitC: 112
-    manganese: 108
-    selenium: 73
-    vitB6: 43
-    pantothenicAcid: 38
-    copper: 38
-    folate: 34
-    riboflavin: 31
+    vitC: 111
+    manganese: 97
+    copper: 41
+    vitB6: 40
+    pantothenicAcid: 36
+    selenium: 36
+    folate: 33
+    riboflavin: 32
     phosphorus: 30
-    thiamin: 29
+    thiamin: 28
     vitE: 27
-    niacin: 24
-    zinc: 22
+    magnesium: 27
+    niacin: 26
+    zinc: 25
+    iron: 22
+    potassium: 22
     choline: 21
-    potassium: 20
-    vitA: 16
-    magnesium: 15
-    iron: 14
-    vitB12: 13
+    vitB12: 19
     calcium: 11
+    vitA: 10
   processing:
-    minimallyProcessedPct: 95.8
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.785
+    load: 38.573
     ratios:
-      oligos: 9.552
-      fructose: 4.941
+      oligos: 9.648
+      fructose: 4.774
       polyols: 28.192
-      lactose: 1.752
+      lactose: 1.565
     perServing:
-      fructan_g: 1.914
-      gos_g: 0.224
-      excessFructose_g: 0.741
-      lactose_g: 1.752
+      fructan_g: 1.936
+      gos_g: 0.231
+      excessFructose_g: 0.716
+      lactose_g: 1.565
       sorbitol_g: 0.004
       mannitol_g: 5.634
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -255,7 +255,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

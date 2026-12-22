@@ -95,7 +95,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp low-sodium soy sauce
@@ -145,7 +145,7 @@ ingredients:
     item: whole-grain cornmeal
     note: dry
     grams: 150
-    fdcId: 169750
+    fdcId: 169697
     matchConfidence: high
     cooking: boiled
   - raw: 900 ml water
@@ -171,24 +171,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 527
-    energyKj: 2204
-    protein_g: 22.6
-    fat_g: 7.9
-    satFat_g: 0.9
-    carbs_g: 99.4
-    fiber_g: 19.6
-    sugar_g: 12.3
-    sodium_mg: 333
-    availableCarb_g: 78.4
+    energyKcal: 517
+    energyKj: 2164
+    protein_g: 22.7
+    fat_g: 8.1
+    satFat_g: 1.1
+    carbs_g: 97.3
+    fiber_g: 19.9
+    sugar_g: 12.7
+    sodium_mg: 316
+    availableCarb_g: 75.9
   glycemic:
     gi: 44
-    gl: 34
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 38
   nutriScore:
     grade: A
     points: -8
@@ -196,25 +196,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1.2
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 7
     band: high
-    nrf: 56.9
-    nr: 60.8
-    lim: 3.9
+    nrf: 57.7
+    nr: 61.7
+    lim: 4.1
     penalties:
-      satFat: 0.9
+      satFat: 1.1
       freeSugar: 0.3
       sodium: 2.7
     coverage: 1
     energySources:
-      - name: "whole-grain cornmeal"
-        pct: 34
       - name: "brown lentils"
+        pct: 34
+      - name: "whole-grain cornmeal"
         pct: 33
       - name: "sunflower oil"
         pct: 8
@@ -225,23 +225,23 @@ nutrition:
     copper: 61
     thiamin: 46
     vitK: 43
+    vitA: 39
     vitB6: 39
-    vitA: 38
     folate: 37
-    iron: 37
+    iron: 36
     vitC: 34
-    magnesium: 33
     phosphorus: 31
     potassium: 31
+    magnesium: 30
     zinc: 28
     niacin: 27
-    vitE: 25
+    vitE: 26
     pantothenicAcid: 25
     riboflavin: 22
     selenium: 17
     choline: 15
   processing:
-    minimallyProcessedPct: 93.3
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

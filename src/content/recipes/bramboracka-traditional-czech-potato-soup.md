@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: parsley root
     grams: 100
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     cooking: fried
     proxyOk: true
@@ -96,7 +96,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 40
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp chopped fresh parsley
@@ -147,24 +147,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1473
-    protein_g: 5.6
-    fat_g: 19.5
-    satFat_g: 2.7
-    carbs_g: 42
-    fiber_g: 7.1
-    sugar_g: 6.8
+    energyKcal: 355
+    energyKj: 1484
+    protein_g: 6
+    fat_g: 19.6
+    satFat_g: 2.8
+    carbs_g: 41.5
+    fiber_g: 6.6
+    sugar_g: 6.2
     sodium_mg: 343
     availableCarb_g: 34
   glycemic:
-    gi: 61
+    gi: 62
     gl: 21
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 68
   nutriScore:
     grade: B
     points: 2
@@ -179,8 +179,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.3
-    nr: 44.4
+    nrf: 39.3
+    nr: 47.4
     lim: 8.1
     penalties:
       satFat: 3.9
@@ -197,22 +197,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 43
-    copper: 35
+    vitK: 39
+    copper: 38
+    vitC: 35
+    manganese: 33
     vitB6: 30
-    vitC: 27
-    vitE: 21
+    vitE: 23
     vitA: 20
-    manganese: 19
-    pantothenicAcid: 18
-    potassium: 18
-    magnesium: 15
-    niacin: 14
-    iron: 13
-    thiamin: 12
-    folate: 11
-    phosphorus: 11
-    riboflavin: 10
+    potassium: 19
+    pantothenicAcid: 17
+    magnesium: 16
+    niacin: 15
+    thiamin: 14
+    iron: 14
+    phosphorus: 13
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -222,19 +221,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.18
+    load: 15.186
     ratios:
-      oligos: 14.177
-      fructose: 0.203
-      polyols: 1.801
+      oligos: 13.844
+      fructose: 0.37
+      polyols: 2.314
       lactose: 0
     perServing:
-      fructan_g: 2.702
-      gos_g: 0.181
-      excessFructose_g: 0.03
+      fructan_g: 2.637
+      gos_g: 0.179
+      excessFructose_g: 0.055
       lactose_g: 0
       sorbitol_g: 0.064
-      mannitol_g: 0.657
+      mannitol_g: 0.862
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -245,6 +244,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -132,7 +132,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 2 pinches salt, divided
@@ -148,16 +148,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2051
+    energyKcal: 491
+    energyKj: 2055
     protein_g: 10.4
-    fat_g: 33.2
+    fat_g: 33.3
     satFat_g: 5.5
     carbs_g: 42.7
     fiber_g: 8.7
     sugar_g: 9.3
-    sodium_mg: 236
-    availableCarb_g: 34
+    sodium_mg: 251
+    availableCarb_g: 33.9
   glycemic:
     gi: 44
     gl: 15
@@ -180,13 +180,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.2
-    nr: 45.9
-    lim: 7.7
+    nrf: 38.1
+    nr: 46
+    lim: 7.8
     penalties:
       satFat: 5.6
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 2.2
     coverage: 0.74
     energySources:
       - name: "taco shells"
@@ -208,7 +208,7 @@ nutrition:
     manganese: 23
     vitE: 22
     potassium: 21
-    magnesium: 18
+    magnesium: 19
     thiamin: 14
     vitB12: 14
     iron: 14
@@ -217,9 +217,9 @@ nutrition:
     calcium: 12
     vitA: 11
     zinc: 11
-    selenium: 11
+    selenium: 10
   processing:
-    minimallyProcessedPct: 99.8
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

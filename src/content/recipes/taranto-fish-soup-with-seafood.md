@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: white sea fish fillet
     grams: 500
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: high
     cooking: boiled
   - raw: 300 g prawns, peeled
@@ -138,15 +138,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 552
-    energyKj: 2311
+    energyKcal: 537
+    energyKj: 2248
     protein_g: 69.9
-    fat_g: 23.6
-    satFat_g: 3.8
+    fat_g: 23.2
+    satFat_g: 3.7
     carbs_g: 13.3
     fiber_g: 2.1
     sugar_g: 8.5
-    sodium_mg: 516
+    sodium_mg: 541
     availableCarb_g: 11.2
   glycemic:
     gi: 10
@@ -163,54 +163,45 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 56.4
-    nr: 65.5
-    lim: 9.1
+    nrf: 55.8
+    nr: 65.4
+    lim: 9.5
     penalties:
       satFat: 3.4
       freeSugar: 1.7
-      sodium: 4.1
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "white sea fish fillet"
-        pct: 37
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "prawns"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 174
-    selenium: 159
-    vitE: 52
-    manganese: 50
-    phosphorus: 43
-    vitB6: 36
-    magnesium: 36
-    potassium: 36
-    vitC: 35
-    niacin: 34
-    choline: 34
-    iron: 30
-    thiamin: 23
+    vitB12: 94
+    vitE: 51
+    manganese: 48
+    potassium: 34
+    vitC: 33
+    magnesium: 33
+    iron: 29
+    selenium: 23
     vitK: 21
-    copper: 21
-    riboflavin: 18
     calcium: 17
-    zinc: 17
-    pantothenicAcid: 11
-    folate: 11
-    vitD: 10
+    copper: 13
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 500
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp Dijon mustard
@@ -145,19 +145,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 697
-    energyKj: 2917
-    protein_g: 59.4
-    fat_g: 36.5
-    satFat_g: 15.2
+    energyKcal: 583
+    energyKj: 2439
+    protein_g: 25.9
+    fat_g: 38.1
+    satFat_g: 15.6
     carbs_g: 33.6
     fiber_g: 2.3
     sugar_g: 3.4
-    sodium_mg: 894
+    sodium_mg: 900
     availableCarb_g: 31.4
   glycemic:
-    gi: 37
-    gl: 12
+    gi: 47
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
@@ -165,7 +165,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: D
-    points: 13
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -175,50 +175,50 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
-    band: low
-    nrf: 21.9
-    nr: 38.7
-    lim: 16.8
+    score: 2
+    band: poor
+    nrf: 12.7
+    nr: 33.1
+    lim: 20.4
     penalties:
-      satFat: 10.9
-      freeSugar: 0.3
-      sodium: 5.6
-    coverage: 0.71
+      satFat: 13.3
+      freeSugar: 0.4
+      sodium: 6.7
+    coverage: 0.68
     energySources:
-      - name: "salmon fillet"
-        pct: 41
       - name: "sheets puff pastry"
-        pct: 38
+        pct: 45
+      - name: "salmon fillet"
+        pct: 30
       - name: "cream cheese"
-        pct: 12
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 634
     vitK: 153
-    selenium: 128
-    niacin: 125
-    phosphorus: 54
-    pantothenicAcid: 52
-    vitB6: 51
-    riboflavin: 50
-    thiamin: 46
-    choline: 43
-    vitA: 32
-    vitE: 26
-    potassium: 25
-    copper: 22
-    folate: 21
-    magnesium: 20
-    manganese: 20
-    iron: 18
-    zinc: 17
-    vitC: 13
-    calcium: 10
+    vitB12: 101
+    niacin: 52
+    selenium: 49
+    vitD: 44
+    vitB6: 39
+    vitE: 35
+    vitA: 33
+    pantothenicAcid: 27
+    thiamin: 26
+    phosphorus: 26
+    riboflavin: 25
+    folate: 24
+    choline: 21
+    manganese: 18
+    vitC: 15
+    iron: 15
+    magnesium: 14
+    potassium: 14
+    copper: 13
+    zinc: 11
   processing:
-    minimallyProcessedPct: 8.4
-    ultraProcessedPct: 37.9
+    minimallyProcessedPct: 39.8
+    ultraProcessedPct: 45.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

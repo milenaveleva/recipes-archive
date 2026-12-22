@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: basil pesto
     grams: 15
-    fdcId: 84008029
+    fdcId: 86001958
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch salt
@@ -82,15 +82,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1177
-    energyKj: 4925
-    protein_g: 35.2
-    fat_g: 81.7
-    satFat_g: 28.2
+    energyKcal: 1178
+    energyKj: 4930
+    protein_g: 35.1
+    fat_g: 81.9
+    satFat_g: 28.1
     carbs_g: 78.7
-    fiber_g: 7.6
-    sugar_g: 6.1
-    sodium_mg: 1088
+    fiber_g: 7.7
+    sugar_g: 6.2
+    sodium_mg: 1069
     availableCarb_g: 70.8
   glycemic:
     gi: 51
@@ -113,13 +113,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.8
-    nr: 25.8
-    lim: 16
+    nrf: 10.8
+    nr: 26.7
+    lim: 15.9
     penalties:
-      satFat: 12
+      satFat: 11.9
       freeSugar: 0
-      sodium: 4
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "puff pastry"
@@ -129,47 +129,47 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 108
+    vitK: 115
     selenium: 108
     riboflavin: 82
-    thiamin: 79
     folate: 79
-    copper: 76
+    copper: 79
+    thiamin: 78
     iron: 57
     niacin: 54
-    manganese: 51
-    phosphorus: 49
+    manganese: 52
+    phosphorus: 50
     calcium: 45
     zinc: 43
-    vitE: 29
+    vitE: 35
     vitB12: 28
-    vitA: 26
-    pantothenicAcid: 21
+    vitA: 27
+    pantothenicAcid: 22
     choline: 21
     magnesium: 20
     vitB6: 19
+    vitC: 17
     potassium: 15
-    vitC: 13
   processing:
     minimallyProcessedPct: 7.3
-    ultraProcessedPct: 70.2
+    ultraProcessedPct: 70.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.368
+    load: 30.457
     ratios:
-      oligos: 26.883
-      fructose: 5.833
+      oligos: 26.902
+      fructose: 5.883
       polyols: 1.125
-      lactose: 0.011
+      lactose: 0.101
     perServing:
-      fructan_g: 5.3
+      fructan_g: 5.289
       gos_g: 0.427
-      excessFructose_g: 0.875
-      lactose_g: 0.011
+      excessFructose_g: 0.883
+      lactose_g: 0.101
       sorbitol_g: 0
       mannitol_g: 0.225
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -177,9 +177,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

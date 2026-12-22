@@ -119,7 +119,7 @@ ingredients:
     item: sesame oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: 30 ml lime juice
@@ -153,11 +153,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 789
-    energyKj: 3301
+    energyKcal: 787
+    energyKj: 3293
     protein_g: 41.5
-    fat_g: 31.5
-    satFat_g: 4.8
+    fat_g: 31.6
+    satFat_g: 4.7
     carbs_g: 95.1
     fiber_g: 12
     sugar_g: 19.1
@@ -185,9 +185,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.9
-    nr: 64
-    lim: 16
+    nrf: 48.1
+    nr: 64.1
+    lim: 16.1
     penalties:
       satFat: 3
       freeSugar: 3.4
@@ -221,7 +221,7 @@ nutrition:
     pantothenicAcid: 32
     potassium: 29
     vitA: 21
-    vitE: 18
+    vitE: 19
     choline: 12
   processing:
     minimallyProcessedPct: 69.5
@@ -252,7 +252,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

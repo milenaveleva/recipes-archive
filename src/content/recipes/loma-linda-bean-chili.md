@@ -35,7 +35,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 180
-    fdcId: 82020066
+    fdcId: 169214
     matchConfidence: medium
     cooking: boiled
   - raw: 350 g canned diced tomatoes
@@ -114,7 +114,7 @@ ingredients:
     item: red wine vinegar
     grams: 45
     milliliters: 44.3604
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp dried oregano
@@ -193,24 +193,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1443
-    protein_g: 13.2
-    fat_g: 12.2
+    energyKcal: 327
+    energyKj: 1369
+    protein_g: 13.1
+    fat_g: 12
     satFat_g: 1.7
-    carbs_g: 50.2
-    fiber_g: 10.4
-    sugar_g: 10.4
-    sodium_mg: 599
-    availableCarb_g: 39.8
+    carbs_g: 47.1
+    fiber_g: 9.9
+    sugar_g: 11.4
+    sodium_mg: 541
+    availableCarb_g: 37.2
   glycemic:
-    gi: 38
-    gl: 15
+    gi: 36
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -4
@@ -218,48 +218,47 @@ nutrition:
     version: "2023"
     coverage: 0.77
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.9
-    nr: 57.9
-    lim: 12
+    score: 7
+    band: high
+    nrf: 47.8
+    nr: 59.7
+    lim: 11.9
     penalties:
-      satFat: 3.2
-      freeSugar: 1.3
-      sodium: 7.5
+      satFat: 3.3
+      freeSugar: 1.4
+      sodium: 7.2
     coverage: 0.77
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "red kidney beans"
-        pct: 22
+        pct: 23
       - name: "white beans"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 45
-    manganese: 45
+    vitC: 44
     copper: 44
-    folate: 30
-    vitB6: 24
+    manganese: 43
+    folate: 26
     iron: 23
-    magnesium: 21
-    potassium: 21
+    vitB6: 21
+    potassium: 20
+    magnesium: 19
     thiamin: 18
     phosphorus: 17
     zinc: 16
     vitE: 15
     vitK: 15
-    riboflavin: 11
-    pantothenicAcid: 10
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 80.1
+    minimallyProcessedPct: 84.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -267,18 +266,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.971
+    load: 14.823
     ratios:
-      oligos: 13.828
-      fructose: 1.137
-      polyols: 1.148
+      oligos: 13.812
+      fructose: 1.134
+      polyols: 0.889
       lactose: 0
     perServing:
       fructan_g: 2.522
-      gos_g: 0.581
-      excessFructose_g: 0.171
+      gos_g: 0.578
+      excessFructose_g: 0.17
       lactose_g: 0
-      sorbitol_g: 0.23
+      sorbitol_g: 0.178
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

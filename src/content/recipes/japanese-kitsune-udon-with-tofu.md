@@ -88,7 +88,7 @@ ingredients:
     item: mirin
     grams: 36
     milliliters: 29.5736
-    fdcId: 88433061
+    fdcId: 81016025
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tsp honey
@@ -108,29 +108,29 @@ ingredients:
     item: sesame oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 770
-    energyKj: 3223
-    protein_g: 46.9
+    energyKcal: 774
+    energyKj: 3237
+    protein_g: 46.8
     fat_g: 19.4
     satFat_g: 2.9
-    carbs_g: 116.2
+    carbs_g: 114.2
     fiber_g: 16
-    sugar_g: 20.8
-    sodium_mg: 1988
-    availableCarb_g: 100.2
+    sugar_g: 16.5
+    sodium_mg: 1969
+    availableCarb_g: 98.2
   glycemic:
-    gi: 49
-    gl: 49
+    gi: 48
+    gl: 47
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 1
@@ -144,13 +144,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35
-    nr: 49.3
-    lim: 14.3
+    nrf: 33.7
+    nr: 49.1
+    lim: 15.4
     penalties:
       satFat: 1.9
-      freeSugar: 1.2
-      sodium: 11.2
+      freeSugar: 2.5
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "whole-wheat udon noodles"
@@ -158,13 +158,13 @@ nutrition:
       - name: "firm tofu"
         pct: 28
       - name: "mirin"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 253
+    manganese: 254
     selenium: 226
-    copper: 135
+    copper: 136
     calcium: 84
     magnesium: 60
     zinc: 59
@@ -180,7 +180,7 @@ nutrition:
     vitB12: 24
     potassium: 16
   processing:
-    minimallyProcessedPct: 67.9
+    minimallyProcessedPct: 62.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -188,18 +188,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.982
+    load: 10.143
     ratios:
-      oligos: 9.052
-      fructose: 5.856
-      polyols: 0.005
+      oligos: 9.074
+      fructose: 2.136
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.665
-      gos_g: 0.365
-      excessFructose_g: 0.878
+      gos_g: 0.372
+      excessFructose_g: 0.32
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -207,9 +207,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Taiwan FDA Food Nutrition Database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: pitted olives
     grams: 50
-    fdcId: 332791
+    fdcId: 82013033
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -121,15 +121,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1588
+    energyKcal: 381
+    energyKj: 1592
     protein_g: 21.4
-    fat_g: 28.6
-    satFat_g: 10.8
-    carbs_g: 10.1
-    fiber_g: 1.9
-    sugar_g: 5.5
-    sodium_mg: 1696
+    fat_g: 28.7
+    satFat_g: 10.7
+    carbs_g: 10
+    fiber_g: 1.8
+    sugar_g: 5.6
+    sodium_mg: 1631
     availableCarb_g: 7
   glycemic:
     gi: 12
@@ -153,14 +153,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.9
-    nr: 87.5
-    lim: 33.6
+    nrf: 54.2
+    nr: 86.9
+    lim: 32.8
     penalties:
-      satFat: 14.2
+      satFat: 14.1
       freeSugar: 0
-      sodium: 19.4
-    coverage: 1
+      sodium: 18.6
+    coverage: 0.95
     energySources:
       - name: "eggs"
         pct: 28
@@ -183,15 +183,14 @@ nutrition:
     phosphorus: 32
     calcium: 26
     zinc: 24
-    vitK: 20
     folate: 20
+    vitK: 19
     copper: 19
     iron: 13
     manganese: 13
-    thiamin: 12
-    niacin: 10
+    thiamin: 11
   processing:
-    minimallyProcessedPct: 48.7
+    minimallyProcessedPct: 48.6
     ultraProcessedPct: 10
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -201,7 +200,7 @@ nutrition:
     lowFodmap: false
     load: 2.053
     ratios:
-      oligos: 1.893
+      oligos: 1.894
       fructose: 0.098
       polyols: 0.2
       lactose: 0.022

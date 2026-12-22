@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 100 g whole-wheat flour
@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 10 g fresh yeast
@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 10
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp honey
@@ -98,7 +98,7 @@ ingredients:
     item: plum jam
     note: to serve
     grams: 80
-    fdcId: 167706
+    fdcId: 169641
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -132,27 +132,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1816
-    protein_g: 17.3
-    fat_g: 7.5
-    satFat_g: 1.2
-    carbs_g: 77.8
-    fiber_g: 8.3
-    sugar_g: 17.3
-    sodium_mg: 122
-    availableCarb_g: 69.6
+    energyKcal: 479
+    energyKj: 2004
+    protein_g: 18.8
+    fat_g: 7.7
+    satFat_g: 1.3
+    carbs_g: 83.9
+    fiber_g: 8.6
+    sugar_g: 20.2
+    sodium_mg: 130
+    availableCarb_g: 75.3
   glycemic:
     gi: 67
-    gl: 47
+    gl: 50
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 80
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -163,52 +163,57 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.9
-    nr: 33.3
-    lim: 7.4
+    nrf: 22.7
+    nr: 31.2
+    lim: 8.4
     penalties:
       satFat: 1.4
-      freeSugar: 4.7
+      freeSugar: 5.9
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 59
+        pct: 58
       - name: "oat milk"
-        pct: 13
+        pct: 12
       - name: "plum jam"
-        pct: 7
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 25
+    manganese: 127
+    copper: 50
+    selenium: 41
+    thiamin: 33
+    phosphorus: 32
+    zinc: 30
+    magnesium: 28
+    niacin: 27
+    riboflavin: 21
     iron: 19
-    folate: 18
-    riboflavin: 15
-    manganese: 13
-    vitE: 12
-    copper: 12
+    pantothenicAcid: 17
+    folate: 16
+    vitB6: 15
     vitB12: 11
-    thiamin: 10
-    phosphorus: 10
-    potassium: 10
+    vitE: 10
+    choline: 10
   processing:
-    minimallyProcessedPct: 73.1
-    ultraProcessedPct: 15.7
+    minimallyProcessedPct: 70.4
+    ultraProcessedPct: 14.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.523
+    load: 5.517
     ratios:
-      oligos: 4.101
+      oligos: 4.096
       fructose: 1.846
       polyols: 0
       lactose: 0.997
     perServing:
-      fructan_g: 0.856
+      fructan_g: 0.855
       gos_g: 0.373
       excessFructose_g: 0.277
       lactose_g: 0.997
@@ -221,13 +226,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

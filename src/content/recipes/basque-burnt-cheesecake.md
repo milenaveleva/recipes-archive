@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 50
-    fdcId: 87004500
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 2 vanilla pods
@@ -100,24 +100,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1957
-    protein_g: 11.4
+    energyKcal: 470
+    energyKj: 1965
+    protein_g: 11.5
     fat_g: 35.7
     satFat_g: 19.1
-    carbs_g: 26.4
-    fiber_g: 0.8
-    sugar_g: 22.2
+    carbs_g: 26.5
+    fiber_g: 0.9
+    sugar_g: 22.1
     sodium_mg: 175
     availableCarb_g: 25.6
   glycemic:
-    gi: 50
+    gi: 51
     gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 82
   nutriScore:
     grade: D
     points: 17
@@ -131,11 +131,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6
-    nr: 24.1
-    lim: 30
+    nrf: -5.7
+    nr: 24.2
+    lim: 29.9
     penalties:
-      satFat: 20.5
+      satFat: 20.4
       freeSugar: 7.9
       sodium: 1.6
     coverage: 1
@@ -150,18 +150,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 36
-    selenium: 25
+    selenium: 26
+    vitE: 23
     riboflavin: 23
-    vitE: 22
     vitB12: 16
     choline: 16
     pantothenicAcid: 15
     phosphorus: 15
+    manganese: 13
     copper: 12
-    zinc: 10
-    manganese: 10
+    zinc: 11
   processing:
-    minimallyProcessedPct: 28.8
+    minimallyProcessedPct: 29.1
     ultraProcessedPct: 13.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -169,14 +169,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.785
+    load: 9.788
     ratios:
-      oligos: 1.068
+      oligos: 1.075
       fructose: 8.004
       polyols: 0.029
       lactose: 2.434
     perServing:
-      fructan_g: 0.077
+      fructan_g: 0.078
       gos_g: 0.156
       excessFructose_g: 1.201
       lactose_g: 2.434
@@ -190,10 +190,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

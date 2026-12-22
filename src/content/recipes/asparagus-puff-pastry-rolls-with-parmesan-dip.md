@@ -45,7 +45,7 @@ ingredients:
     item: sunflower oil, for deep-frying
     note: about 40 g absorbed
     grams: 40
-    fdcId: 172338
+    fdcId: 171017
     matchConfidence: medium
     cooking: fried
   - raw: 100 g Greek yogurt
@@ -152,7 +152,7 @@ nutrition:
     band: poor
     nrf: 8.9
     nr: 21.2
-    lim: 12.2
+    lim: 12.3
     penalties:
       satFat: 9.2
       freeSugar: 0

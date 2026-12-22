@@ -55,7 +55,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp whole-wheat flour
@@ -113,11 +113,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1082
+    energyKcal: 258
+    energyKj: 1078
     protein_g: 8.1
     fat_g: 11.4
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 35.2
     fiber_g: 9.9
     sugar_g: 5.8
@@ -145,11 +145,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.3
-    nr: 85.1
-    lim: 12.9
+    nrf: 72.8
+    nr: 85.9
+    lim: 13.1
     penalties:
-      satFat: 2.1
+      satFat: 2.3
       freeSugar: 0
       sodium: 10.8
     coverage: 1
@@ -166,7 +166,7 @@ nutrition:
     vitK: 119
     vitC: 60
     vitB6: 42
-    vitE: 33
+    vitE: 34
     copper: 32
     manganese: 32
     folate: 30

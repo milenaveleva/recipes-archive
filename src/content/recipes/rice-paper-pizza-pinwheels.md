@@ -40,7 +40,7 @@ ingredients:
     item: mozzarella
     note: grated
     grams: 60
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -65,16 +65,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 693
+    energyKcal: 167
+    energyKj: 698
     protein_g: 6.2
-    fat_g: 8.2
-    satFat_g: 0.3
-    carbs_g: 17
+    fat_g: 8.5
+    satFat_g: 4.5
+    carbs_g: 16.8
     fiber_g: 0.8
-    sugar_g: 1.2
-    sodium_mg: 218
-    availableCarb_g: 16.2
+    sugar_g: 1
+    sodium_mg: 276
+    availableCarb_g: 16
   glycemic:
     gi: 45
     gl: 7
@@ -84,27 +84,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 6
     category: general
     version: "2023"
-    coverage: 0.72
+    coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 3
-    band: low
-    nrf: 22.7
-    nr: 30.2
-    lim: 7.5
+    score: 2
+    band: poor
+    nrf: 14.4
+    nr: 35.3
+    lim: 20.9
     penalties:
-      satFat: 1.5
+      satFat: 13.4
       freeSugar: 0.3
-      sodium: 5.7
-    coverage: 0.72
+      sodium: 7.2
+    coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 46
@@ -114,8 +114,13 @@ nutrition:
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 14
+    riboflavin: 11
+    vitA: 10
+    calcium: 10
   processing:
-    minimallyProcessedPct: 45.6
+    minimallyProcessedPct: 45.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -123,26 +128,26 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.211
+    load: 0.022
     ratios:
       oligos: 0.022
       fructose: 0
       polyols: 0
-      lactose: 0.2
+      lactose: 0
     perServing:
       fructan_g: 0.004
       gos_g: 0
       excessFructose_g: 0
-      lactose_g: 0.2
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -62,13 +62,13 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 353
-    energyKj: 1477
+    energyKj: 1476
     protein_g: 9.4
     fat_g: 9.9
     satFat_g: 2.4
@@ -98,9 +98,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 27.2
-    lim: 12.8
+    nrf: 14.5
+    nr: 27.4
+    lim: 12.9
     penalties:
       satFat: 3.4
       freeSugar: 0
@@ -122,7 +122,7 @@ nutrition:
     selenium: 20
     copper: 19
     magnesium: 18
-    vitE: 15
+    vitE: 16
     niacin: 14
     zinc: 14
     riboflavin: 11
@@ -130,7 +130,7 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 67
-    ultraProcessedPct: 24.1
+    ultraProcessedPct: 24.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

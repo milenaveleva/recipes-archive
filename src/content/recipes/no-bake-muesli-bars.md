@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: smooth peanut butter
     grams: 230
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: high
     cooking: raw
   - raw: 110 g honey
@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: pumpkin seeds
     grams: 50
-    fdcId: 84008212
+    fdcId: 170556
     matchConfidence: high
     cooking: raw
   - raw: 50 g almonds
@@ -74,44 +74,44 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1162
+    energyKcal: 280
+    energyKj: 1173
     protein_g: 8.8
-    fat_g: 15.3
-    satFat_g: 2.6
-    carbs_g: 30.4
-    fiber_g: 3.8
-    sugar_g: 12.6
-    sodium_mg: 105
+    fat_g: 15.8
+    satFat_g: 2.8
+    carbs_g: 30.3
+    fiber_g: 3.7
+    sugar_g: 13.3
+    sodium_mg: 17
     availableCarb_g: 26.6
   glycemic:
-    gi: 55
+    gi: 56
     gl: 15
-    giBand: low
+    giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:
     grade: D
-    points: 14
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.6
-    nr: 31.4
-    lim: 11.8
+    score: 3
+    band: low
+    nrf: 21.8
+    nr: 32.5
+    lim: 10.7
     penalties:
-      satFat: 4.7
+      satFat: 5
       freeSugar: 5.4
-      sodium: 1.6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
@@ -123,37 +123,36 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 68
-    copper: 39
+    manganese: 71
+    copper: 36
+    vitE: 22
     magnesium: 21
-    selenium: 21
-    niacin: 19
-    vitE: 18
-    phosphorus: 15
+    niacin: 20
+    phosphorus: 16
+    pantothenicAcid: 13
     zinc: 13
-    pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 59.4
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.674
+    load: 3.817
     ratios:
-      oligos: 1.321
-      fructose: 3.172
-      polyols: 1.841
+      oligos: 1.28
+      fructose: 3.177
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.283
-      gos_g: 0.086
-      excessFructose_g: 0.476
+      fructan_g: 0.266
+      gos_g: 0.118
+      excessFructose_g: 0.477
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.368
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

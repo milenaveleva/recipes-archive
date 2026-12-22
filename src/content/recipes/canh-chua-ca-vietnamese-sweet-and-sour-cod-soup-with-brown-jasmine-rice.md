@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 400
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: boiled
   - raw: 150 g pineapple
@@ -129,15 +129,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2725
+    energyKcal: 639
+    energyKj: 2675
     protein_g: 46.9
-    fat_g: 11.2
-    satFat_g: 1.5
+    fat_g: 10.9
+    satFat_g: 1.4
     carbs_g: 92.3
     fiber_g: 7.6
     sugar_g: 26.1
-    sodium_mg: 2271
+    sodium_mg: 2291
     availableCarb_g: 84.8
   glycemic:
     gi: 59
@@ -154,51 +154,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 36.7
-    nr: 55.5
-    lim: 18.8
+    nrf: 35.9
+    nr: 55.2
+    lim: 19.3
     penalties:
       satFat: 1.1
-      freeSugar: 2.5
-      sodium: 15.2
+      freeSugar: 2.6
+      sodium: 15.6
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 42
+        pct: 43
       - name: "cod fillet"
-        pct: 25
+        pct: 24
       - name: "sunflower oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 144
-    selenium: 139
-    vitK: 74
-    vitC: 72
-    vitB6: 70
-    vitB12: 70
-    niacin: 68
-    copper: 65
-    magnesium: 57
-    phosphorus: 54
-    thiamin: 53
-    vitE: 38
-    potassium: 33
-    choline: 32
-    zinc: 30
-    riboflavin: 28
-    pantothenicAcid: 26
-    folate: 24
-    iron: 20
-    vitA: 13
+    manganese: 143
+    vitK: 73
+    vitC: 70
+    copper: 58
+    magnesium: 55
+    vitB6: 47
+    niacin: 46
+    thiamin: 43
+    vitE: 37
+    potassium: 32
+    selenium: 31
+    phosphorus: 25
+    pantothenicAcid: 22
+    folate: 21
+    zinc: 21
+    iron: 19
+    riboflavin: 18
+    vitA: 12
   processing:
     minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
@@ -228,12 +226,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

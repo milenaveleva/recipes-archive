@@ -79,7 +79,7 @@ ingredients:
     item: white wine vinegar
     grams: 37
     milliliters: 36.967
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: fried
   - raw: 3 tbsp grated Parmesan
@@ -123,15 +123,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2053
-    protein_g: 15.7
+    energyKcal: 490
+    energyKj: 2050
+    protein_g: 15.8
     fat_g: 27.9
     satFat_g: 4.5
     carbs_g: 48.7
     fiber_g: 10.4
     sugar_g: 6.7
-    sodium_mg: 1387
+    sodium_mg: 1351
     availableCarb_g: 38.3
   glycemic:
     gi: 41
@@ -148,24 +148,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 2
     band: poor
-    nrf: 19.8
-    nr: 37.1
-    lim: 17.3
+    nrf: 20.2
+    nr: 37.2
+    lim: 17
     penalties:
       satFat: 4.6
       freeSugar: 0.5
-      sodium: 12.3
+      sodium: 12
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "white beans"
         pct: 26
       - name: "slices whole-wheat ciabatta"
@@ -173,7 +173,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 77
+    manganese: 76
     copper: 47
     vitE: 31
     selenium: 28
@@ -183,8 +183,8 @@ nutrition:
     vitK: 20
     zinc: 20
     vitB6: 19
+    iron: 19
     phosphorus: 19
-    iron: 18
     potassium: 16
     calcium: 14
     riboflavin: 11
@@ -200,10 +200,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.224
+    load: 22.223
     ratios:
       oligos: 20.918
-      fructose: 2.603
+      fructose: 2.601
       polyols: 0
       lactose: 0.009
     perServing:

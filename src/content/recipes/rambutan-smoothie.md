@@ -25,7 +25,7 @@ ingredients:
     unit: g
     item: pineapple
     grams: 100
-    fdcId: 89028923
+    fdcId: 169124
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -49,78 +49,79 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 136
-    energyKj: 569
-    protein_g: 2
+    energyKcal: 146
+    energyKj: 612
+    protein_g: 2.2
     fat_g: 6.6
-    satFat_g: 5.5
-    carbs_g: 19
-    fiber_g: 3.2
-    sugar_g: 15.7
+    satFat_g: 5.6
+    carbs_g: 22.2
+    fiber_g: 3.5
+    sugar_g: 17.7
     sodium_mg: 112
-    availableCarb_g: 15.1
+    availableCarb_g: 18
   glycemic:
-    gi: 56
-    gl: 8
-    giBand: medium
+    gi: 55
+    gl: 10
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 33
   nutriScore:
-    grade: D
-    points: 8
+    grade: E
+    points: 10
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 47
-    nr: 79.4
-    lim: 32.4
+    nrf: 57.1
+    nr: 87.9
+    lim: 30.8
     penalties:
-      satFat: 20.4
-      freeSugar: 8.4
-      sodium: 3.6
+      satFat: 19
+      freeSugar: 8.5
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 41
+        pct: 38
       - name: "rambutans"
-        pct: 34
-      - name: "coconut water"
-        pct: 14
+        pct: 32
+      - name: "pineapple"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 59
-    manganese: 16
-    magnesium: 11
-    copper: 11
+    vitC: 76
+    manganese: 36
+    copper: 18
+    magnesium: 12
+    potassium: 10
   processing:
-    minimallyProcessedPct: 58.9
+    minimallyProcessedPct: 61.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.942
+    load: 4.242
     ratios:
       oligos: 0.42
-      fructose: 2.288
+      fructose: 3.588
       polyols: 0.444
       lactose: 0
     perServing:
       fructan_g: 0.099
       gos_g: 0.017
-      excessFructose_g: 0.343
+      excessFructose_g: 0.538
       lactose_g: 0
       sorbitol_g: 0.089
       mannitol_g: 0
@@ -131,7 +132,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

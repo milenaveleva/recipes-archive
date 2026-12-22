@@ -67,7 +67,7 @@ ingredients:
     quantity: 1
     item: packet (12 g) baking powder
     grams: 12
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: medium
     cooking: fried
   - raw: 150 g whole-grain corn flour
@@ -86,7 +86,7 @@ ingredients:
     item: sunflower oil
     grams: 46.1
     milliliters: 50
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp salt
@@ -111,16 +111,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1146
-    protein_g: 6.4
+    energyKcal: 271
+    energyKj: 1132
+    protein_g: 6.3
     fat_g: 12.5
-    satFat_g: 1.6
-    carbs_g: 37.4
+    satFat_g: 1.7
+    carbs_g: 37.1
     fiber_g: 4.1
     sugar_g: 5.9
-    sodium_mg: 778
-    availableCarb_g: 33.3
+    sodium_mg: 685
+    availableCarb_g: 33
   glycemic:
     gi: 58
     gl: 19
@@ -131,7 +131,7 @@ nutrition:
     measuredGiPct: 35
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -141,15 +141,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.2
-    nr: 37.5
-    lim: 15.3
+    nrf: 29.1
+    nr: 43.2
+    lim: 14.2
     penalties:
-      satFat: 2.9
+      satFat: 3.2
       freeSugar: 0
-      sodium: 12.4
+      sodium: 11
     coverage: 1
     energySources:
       - name: "whole-grain corn flour"
@@ -161,36 +161,36 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 55
-    phosphorus: 29
-    vitE: 27
+    vitK: 56
+    phosphorus: 32
+    vitE: 28
     thiamin: 16
+    calcium: 15
     selenium: 15
     manganese: 15
     magnesium: 14
     copper: 14
     pantothenicAcid: 13
     niacin: 12
+    iron: 11
     riboflavin: 10
-    iron: 10
-    zinc: 10
   processing:
-    minimallyProcessedPct: 94.7
-    ultraProcessedPct: 5.3
+    minimallyProcessedPct: 94.6
+    ultraProcessedPct: 5.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.311
+    load: 5.312
     ratios:
-      oligos: 4.689
+      oligos: 4.691
       fructose: 0
       polyols: 1.244
       lactose: 0
     perServing:
-      fructan_g: 0.865
+      fructan_g: 0.866
       gos_g: 0.086
       excessFructose_g: 0
       lactose_g: 0
@@ -202,7 +202,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

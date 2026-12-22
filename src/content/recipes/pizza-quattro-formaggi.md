@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 80 g gorgonzola
@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: gorgonzola
     grams: 80
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: baked
   - raw: 70 g gouda
@@ -132,78 +132,77 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1230
-    energyKj: 5148
-    protein_g: 63.5
-    fat_g: 58.6
-    satFat_g: 21.1
-    carbs_g: 113
+    energyKcal: 1224
+    energyKj: 5120
+    protein_g: 63
+    fat_g: 58.4
+    satFat_g: 30.3
+    carbs_g: 112.5
     fiber_g: 17.2
-    sugar_g: 4.1
-    sodium_mg: 2356
-    availableCarb_g: 95.8
+    sugar_g: 3.6
+    sodium_mg: 2298
+    availableCarb_g: 95.3
   glycemic:
-    gi: 65
+    gi: 66
     gl: 62
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 16
+    points: 18
     category: general
     version: "2023"
-    coverage: 0.79
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 35.4
-    lim: 19.7
+    nrf: 16.1
+    nr: 37.2
+    lim: 21
     penalties:
-      satFat: 10.9
+      satFat: 12.4
       freeSugar: 0.5
-      sodium: 8.3
-    coverage: 0.79
+      sodium: 8.2
+    coverage: 0.89
     energySources:
       - name: "whole-wheat flour"
         pct: 45
       - name: "mozzarella"
-        pct: 15
-      - name: "gorgonzola"
+        pct: 16
+      - name: "gouda"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 238
-    selenium: 89
-    phosphorus: 85
-    calcium: 83
-    copper: 81
-    thiamin: 78
-    zinc: 75
-    magnesium: 59
-    niacin: 54
-    riboflavin: 52
-    folate: 50
-    iron: 41
-    vitB12: 31
-    vitB6: 29
-    vitK: 28
-    vitA: 26
-    pantothenicAcid: 25
+    phosphorus: 100
+    selenium: 92
+    zinc: 90
+    copper: 82
+    calcium: 81
+    thiamin: 80
+    riboflavin: 72
+    niacin: 60
+    magnesium: 60
+    vitB12: 55
+    folate: 54
+    vitA: 50
+    iron: 40
+    vitB6: 32
+    pantothenicAcid: 29
+    vitK: 26
     vitE: 20
-    potassium: 18
-    choline: 10
+    potassium: 16
   processing:
-    minimallyProcessedPct: 54.3
+    minimallyProcessedPct: 54.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,17 +210,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.009
+    load: 7.759
     ratios:
       oligos: 7.131
       fructose: 1.228
       polyols: 0
-      lactose: 0.528
+      lactose: 0.028
     perServing:
       fructan_g: 1.606
       gos_g: 0.531
       excessFructose_g: 0.184
-      lactose_g: 0.528
+      lactose_g: 0.028
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -232,7 +231,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

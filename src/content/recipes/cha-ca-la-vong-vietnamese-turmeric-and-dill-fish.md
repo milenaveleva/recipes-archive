@@ -79,7 +79,7 @@ ingredients:
     item: sunflower oil
     grams: 54.5
     milliliters: 59.1472
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 30 g dill, fresh
@@ -140,11 +140,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2774
+    energyKcal: 662
+    energyKj: 2770
     protein_g: 37.1
     fat_g: 25.8
-    satFat_g: 3.1
+    satFat_g: 3.3
     carbs_g: 72.6
     fiber_g: 5.1
     sugar_g: 7.1
@@ -165,18 +165,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 38.9
-    lim: 11.3
+    nrf: 27.8
+    nr: 39.3
+    lim: 11.5
     penalties:
-      satFat: 2.3
+      satFat: 2.5
       freeSugar: 1.3
       sodium: 7.7
     coverage: 1
@@ -191,7 +191,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 124
-    vitE: 55
+    vitE: 57
     copper: 46
     vitK: 44
     niacin: 44

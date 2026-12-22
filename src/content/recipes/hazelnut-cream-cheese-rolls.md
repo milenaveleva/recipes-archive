@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 42
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 300 g whole-wheat flour
@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 300
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -124,15 +124,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1435
-    protein_g: 9.4
-    fat_g: 22.5
-    satFat_g: 5.6
-    carbs_g: 29.8
-    fiber_g: 5.1
-    sugar_g: 8.1
-    sodium_mg: 89
+    energyKcal: 350
+    energyKj: 1463
+    protein_g: 9.7
+    fat_g: 22.6
+    satFat_g: 5.7
+    carbs_g: 29.9
+    fiber_g: 5.2
+    sugar_g: 7.7
+    sodium_mg: 90
     availableCarb_g: 24.7
   glycemic:
     gi: 63
@@ -141,7 +141,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 9
@@ -153,52 +153,58 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.4
-    nr: 32.9
-    lim: 12.5
+    score: 2
+    band: poor
+    nrf: 20.3
+    nr: 32.7
+    lim: 12.3
     penalties:
-      satFat: 8.2
-      freeSugar: 3.2
+      satFat: 8.1
+      freeSugar: 3.1
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "plain hazelnut butter"
-        pct: 38
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 26
       - name: "cream cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 59
-    copper: 46
+    manganese: 97
+    copper: 58
     vitE: 26
-    folate: 22
-    thiamin: 17
-    magnesium: 17
+    thiamin: 24
+    magnesium: 18
+    selenium: 18
+    zinc: 17
+    phosphorus: 15
+    folate: 14
+    niacin: 13
     iron: 13
     riboflavin: 12
+    pantothenicAcid: 12
+    vitB6: 12
   processing:
-    minimallyProcessedPct: 77.2
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.59
+    load: 3.595
     ratios:
-      oligos: 1.824
+      oligos: 1.835
       fructose: 2.307
       polyols: 0
       lactose: 0.743
     perServing:
-      fructan_g: 0.427
-      gos_g: 0.119
+      fructan_g: 0.429
+      gos_g: 0.122
       excessFructose_g: 0.346
       lactose_g: 0.743
       sorbitol_g: 0
@@ -214,7 +220,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

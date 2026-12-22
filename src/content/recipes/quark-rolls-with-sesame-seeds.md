@@ -68,7 +68,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp herbes de Provence
@@ -93,16 +93,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 493
+    energyKcal: 117
+    energyKj: 490
     protein_g: 8.3
     fat_g: 3.7
     satFat_g: 0.7
-    carbs_g: 14.9
+    carbs_g: 14.8
     fiber_g: 3.8
     sugar_g: 1.6
-    sodium_mg: 145
-    availableCarb_g: 11.1
+    sodium_mg: 115
+    availableCarb_g: 11
   glycemic:
     gi: 48
     gl: 5
@@ -124,17 +124,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 48.3
-    lim: 8.2
+    nrf: 45
+    nr: 52.2
+    lim: 7.2
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 5.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "whole-grain rye flour"
-        pct: 44
+        pct: 45
       - name: "sesame seeds"
         pct: 22
       - name: "quark"
@@ -142,11 +142,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    phosphorus: 14
+    phosphorus: 15
     riboflavin: 11
     copper: 10
   processing:
-    minimallyProcessedPct: 79.2
+    minimallyProcessedPct: 79.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -154,9 +154,9 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.299
+    load: 3.3
     ratios:
-      oligos: 2.664
+      oligos: 2.665
       fructose: 0
       polyols: 0
       lactose: 1.27

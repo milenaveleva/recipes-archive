@@ -127,7 +127,7 @@ ingredients:
     item: whole-wheat baguette
     note: about 250 g
     grams: 250
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: baked
   - raw: 150 g Emmental, grated
@@ -142,24 +142,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2307
-    protein_g: 22.8
-    fat_g: 29.9
-    satFat_g: 9.8
-    carbs_g: 51.2
-    fiber_g: 9.5
-    sugar_g: 13.6
-    sodium_mg: 1838
-    availableCarb_g: 41.7
+    energyKcal: 543
+    energyKj: 2273
+    protein_g: 20.2
+    fat_g: 28.4
+    satFat_g: 9.4
+    carbs_g: 55.2
+    fiber_g: 8.4
+    sugar_g: 10.9
+    sodium_mg: 1788
+    availableCarb_g: 46.8
   glycemic:
-    gi: 46
-    gl: 19
+    gi: 49
+    gl: 23
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 60
   nutriScore:
     grade: C
     points: 4
@@ -172,65 +172,64 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 3
-    band: low
-    nrf: 20.9
-    nr: 45.5
-    lim: 24.5
+    score: 2
+    band: poor
+    nrf: 16.4
+    nr: 39.7
+    lim: 23.2
     penalties:
-      satFat: 8.9
-      freeSugar: 1.1
-      sodium: 14.5
+      satFat: 8.7
+      freeSugar: 0.3
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 29
-      - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "Emmental"
+        pct: 27
+      - name: "extra virgin olive oil"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 83
-    vitK: 80
-    calcium: 46
-    copper: 37
-    selenium: 33
-    thiamin: 32
-    vitE: 31
-    vitB6: 26
-    niacin: 25
+    vitK: 76
+    calcium: 40
+    selenium: 39
+    thiamin: 38
+    copper: 34
+    folate: 32
+    manganese: 24
     vitC: 23
-    magnesium: 22
-    pantothenicAcid: 20
-    phosphorus: 20
-    riboflavin: 19
-    potassium: 19
-    folate: 18
-    zinc: 16
-    iron: 15
+    riboflavin: 23
+    niacin: 23
+    vitB6: 23
+    vitE: 22
+    magnesium: 19
+    phosphorus: 18
+    potassium: 18
     vitA: 14
+    pantothenicAcid: 12
+    zinc: 12
   processing:
-    minimallyProcessedPct: 42.9
-    ultraProcessedPct: 28.6
+    minimallyProcessedPct: 43.5
+    ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.025
+    load: 31.634
     ratios:
-      oligos: 31.443
-      fructose: 4.841
+      oligos: 31.431
+      fructose: 0.091
       polyols: 0.317
-      lactose: 0.006
+      lactose: 0
     perServing:
-      fructan_g: 5.878
-      gos_g: 0.504
-      excessFructose_g: 0.726
-      lactose_g: 0.006
+      fructan_g: 5.876
+      gos_g: 0.502
+      excessFructose_g: 0.014
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.063
     method: FODMAP v1 (Varney 2017 cut-offs)

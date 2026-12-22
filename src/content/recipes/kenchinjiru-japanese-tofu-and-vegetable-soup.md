@@ -97,7 +97,7 @@ ingredients:
     item: mirin
     grams: 22
     milliliters: 20
-    fdcId: 88433061
+    fdcId: 81016025
     matchConfidence: high
     cooking: boiled
   - raw: 2 spring onions
@@ -110,24 +110,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1858
+    energyKcal: 446
+    energyKj: 1867
     protein_g: 28.4
     fat_g: 21
     satFat_g: 3.1
-    carbs_g: 43.4
+    carbs_g: 42.1
     fiber_g: 9.7
-    sugar_g: 15.6
-    sodium_mg: 1851
-    availableCarb_g: 33.6
+    sugar_g: 12.9
+    sodium_mg: 1839
+    availableCarb_g: 32.4
   glycemic:
-    gi: 50
-    gl: 17
+    gi: 49
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 63
   nutriScore:
     grade: B
     points: 1
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 78.6
-    lim: 22
+    nrf: 55.2
+    nr: 78.2
+    lim: 23
     penalties:
       satFat: 3.4
-      freeSugar: 0.4
-      sodium: 18.1
+      freeSugar: 1.7
+      sodium: 17.9
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 41
+        pct: 40
       - name: "sesame oil"
         pct: 18
       - name: "potatoes"
@@ -179,7 +179,7 @@ nutrition:
     potassium: 26
     folate: 20
   processing:
-    minimallyProcessedPct: 52.9
+    minimallyProcessedPct: 47.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -187,16 +187,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.501
+    load: 9.377
     ratios:
-      oligos: 8.68
-      fructose: 2.334
-      polyols: 1.308
+      oligos: 8.694
+      fructose: 0.06
+      polyols: 1.305
       lactose: 0
     perServing:
       fructan_g: 1.566
-      gos_g: 0.283
-      excessFructose_g: 0.35
+      gos_g: 0.287
+      excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0.015
       mannitol_g: 0.246
@@ -206,12 +206,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

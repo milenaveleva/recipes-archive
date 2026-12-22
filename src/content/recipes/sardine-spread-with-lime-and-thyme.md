@@ -38,7 +38,7 @@ ingredients:
     item: low-fat quark
     note: túró
     grams: 100
-    fdcId: 85000071
+    fdcId: 95583803
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp fresh lime juice
@@ -65,7 +65,7 @@ ingredients:
     item: dried thyme
     grams: 0.5
     milliliters: 2.46446
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic, crushed
@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 560
-    protein_g: 15.9
-    fat_g: 5
-    satFat_g: 0.7
-    carbs_g: 6.1
+    energyKcal: 133
+    energyKj: 557
+    protein_g: 15.7
+    fat_g: 5.1
+    satFat_g: 0.8
+    carbs_g: 6
     fiber_g: 0.8
-    sugar_g: 3.1
-    sodium_mg: 275
-    availableCarb_g: 5.3
+    sugar_g: 3.4
+    sodium_mg: 279
+    availableCarb_g: 5.2
   glycemic:
     gi: 28
     gl: 1
@@ -133,20 +133,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.2
+    aromaticAdjustment: -0.23
   balance:
     score: 7
     band: high
-    nrf: 53.1
-    nr: 64.9
-    lim: 11.8
+    nrf: 53.8
+    nr: 65.9
+    lim: 12.1
     penalties:
-      satFat: 2.6
+      satFat: 2.8
       freeSugar: 0.2
-      sodium: 8.9
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "boneless sardines in their own juice"
@@ -158,18 +158,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 158
+    vitB12: 149
     selenium: 39
-    riboflavin: 23
-    phosphorus: 23
-    calcium: 17
-    niacin: 15
+    calcium: 18
+    phosphorus: 17
+    niacin: 14
     copper: 11
     vitD: 10
-    vitB6: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 37.8
+    minimallyProcessedPct: 15
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -177,31 +175,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.968
+    load: 10.093
     ratios:
       oligos: 8.923
       fructose: 0.338
       polyols: 0.002
-      lactose: 1.75
+      lactose: 2
     perServing:
       fructan_g: 1.748
       gos_g: 0.037
       excessFructose_g: 0.051
-      lactose_g: 1.75
+      lactose_g: 2
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: parsley root
     grams: 250
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     cooking: baked
     proxyOk: true
@@ -133,23 +133,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 443
-    energyKj: 1853
-    protein_g: 12.6
-    fat_g: 27.7
-    satFat_g: 7.7
-    carbs_g: 40.3
-    fiber_g: 10.2
-    sugar_g: 22.4
+    energyKj: 1855
+    protein_g: 13.1
+    fat_g: 27.8
+    satFat_g: 7.8
+    carbs_g: 39
+    fiber_g: 8.7
+    sugar_g: 21.2
     sodium_mg: 1426
-    availableCarb_g: 29.5
+    availableCarb_g: 29.8
   glycemic:
-    gi: 49
-    gl: 15
+    gi: 53
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 32
   nutriScore:
     grade: C
     points: 6
@@ -162,13 +162,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
-    score: 4
-    band: low
-    nrf: 30.2
-    nr: 54.9
+    score: 5
+    band: moderate
+    nrf: 36.4
+    nr: 61.1
     lim: 24.7
     penalties:
-      satFat: 8.7
+      satFat: 8.8
       freeSugar: 2
       sodium: 14
     coverage: 1
@@ -183,27 +183,27 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 72
-    manganese: 55
-    copper: 48
-    folate: 45
-    riboflavin: 37
-    vitK: 31
-    vitB6: 31
-    phosphorus: 24
-    potassium: 24
-    zinc: 22
-    magnesium: 20
-    thiamin: 19
-    pantothenicAcid: 19
-    calcium: 19
-    vitC: 18
-    niacin: 16
-    vitE: 15
+    manganese: 51
+    copper: 43
+    vitC: 37
+    folate: 37
+    riboflavin: 34
+    vitB6: 27
+    potassium: 25
+    vitE: 22
+    magnesium: 21
+    phosphorus: 21
+    calcium: 20
+    zinc: 20
+    vitK: 19
+    iron: 17
+    thiamin: 16
+    pantothenicAcid: 16
     vitB12: 15
-    iron: 14
     selenium: 14
+    niacin: 11
   processing:
-    minimallyProcessedPct: 77.1
+    minimallyProcessedPct: 77.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,19 +211,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.914
+    load: 19.576
     ratios:
-      oligos: 16.75
-      fructose: 3.566
-      polyols: 0.75
+      oligos: 15.922
+      fructose: 3.982
+      polyols: 3.313
       lactose: 0.011
     perServing:
-      fructan_g: 3.143
-      gos_g: 0.228
-      excessFructose_g: 0.535
+      fructan_g: 2.981
+      gos_g: 0.224
+      excessFructose_g: 0.597
       lactose_g: 0.011
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.663
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -235,6 +235,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

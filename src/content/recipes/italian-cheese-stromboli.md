@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 100 g Gouda, grated
@@ -142,24 +142,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 711
-    energyKj: 2973
-    protein_g: 36.1
-    fat_g: 31.9
-    satFat_g: 15.6
-    carbs_g: 70.2
+    energyKcal: 690
+    energyKj: 2886
+    protein_g: 34.3
+    fat_g: 31
+    satFat_g: 15.5
+    carbs_g: 69
     fiber_g: 10.7
     sugar_g: 2.7
-    sodium_mg: 1224
-    availableCarb_g: 59.5
+    sodium_mg: 1178
+    availableCarb_g: 58.3
   glycemic:
-    gi: 63
+    gi: 65
     gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 93
   nutriScore:
     grade: D
     points: 13
@@ -174,45 +174,45 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.8
-    nr: 39.6
-    lim: 18.8
+    nrf: 20.9
+    nr: 40
+    lim: 19.1
     penalties:
-      satFat: 11
+      satFat: 11.3
       freeSugar: 0.4
-      sodium: 7.5
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 46
+        pct: 47
       - name: "mozzarella"
-        pct: 21
+        pct: 19
       - name: "Gouda"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 143
-    selenium: 65
-    phosphorus: 59
-    copper: 55
-    zinc: 53
-    calcium: 49
+    phosphorus: 56
+    selenium: 55
+    copper: 54
+    zinc: 52
     thiamin: 47
-    vitB12: 38
-    magnesium: 38
-    riboflavin: 35
+    calcium: 44
+    riboflavin: 40
+    magnesium: 37
     niacin: 34
-    folate: 27
-    iron: 26
-    vitK: 22
-    vitB6: 22
-    vitA: 20
+    vitB12: 32
+    folate: 28
+    vitA: 25
+    iron: 25
+    vitB6: 23
+    vitK: 21
     vitE: 18
+    pantothenicAcid: 16
     potassium: 16
-    pantothenicAcid: 15
   processing:
-    minimallyProcessedPct: 55.7
+    minimallyProcessedPct: 57.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

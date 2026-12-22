@@ -41,7 +41,7 @@ ingredients:
     item: roasted chestnuts
     note: peeled
     grams: 150
-    fdcId: 82015021
+    fdcId: 170190
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 514
-    energyKj: 2152
-    protein_g: 16.4
-    fat_g: 15.6
+    energyKcal: 527
+    energyKj: 2206
+    protein_g: 16.3
+    fat_g: 15.8
     satFat_g: 4
-    carbs_g: 82.7
-    fiber_g: 9.6
-    sugar_g: 8
-    sodium_mg: 798
-    availableCarb_g: 73.1
+    carbs_g: 84.4
+    fiber_g: 8.8
+    sugar_g: 7.7
+    sodium_mg: 799
+    availableCarb_g: 75.6
   glycemic:
     gi: 51
-    gl: 37
+    gl: 38
     giBand: low
     glBand: medium
     glBasis: meal
@@ -137,7 +137,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -146,27 +146,27 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 34.3
-    lim: 11.4
+    nrf: 22.3
+    nr: 32.7
+    lim: 10.4
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 0
-      sodium: 7.6
-    coverage: 0.89
+      sodium: 6.6
+    coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 52
+        pct: 50
+      - name: "roasted chestnuts"
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 17
-      - name: "roasted chestnuts"
-        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 100
+    selenium: 67
     manganese: 67
-    selenium: 66
     niacin: 53
     riboflavin: 38
     vitB6: 32
@@ -174,17 +174,17 @@ nutrition:
     pantothenicAcid: 30
     vitK: 26
     thiamin: 23
-    magnesium: 23
     zinc: 23
+    magnesium: 22
     potassium: 20
     calcium: 18
     iron: 16
-    vitC: 15
     folate: 15
-    vitE: 12
+    vitC: 14
+    vitE: 13
     vitB12: 10
   processing:
-    minimallyProcessedPct: 89.9
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,15 +192,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.36
+    load: 10.413
     ratios:
-      oligos: 8.505
+      oligos: 8.558
       fructose: 0.37
       polyols: 3.321
       lactose: 0.019
     perServing:
-      fructan_g: 2.234
-      gos_g: 0.174
+      fructan_g: 2.243
+      gos_g: 0.181
       excessFructose_g: 0.055
       lactose_g: 0.019
       sorbitol_g: 0.069

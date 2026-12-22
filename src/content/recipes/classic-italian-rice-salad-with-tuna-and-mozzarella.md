@@ -32,7 +32,7 @@ ingredients:
     item: canned tuna in water, drained
     note: one 150 g can
     grams: 110
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: high
     cooking: raw
   - raw: 125 g mozzarella
@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 150 g cherry tomatoes
@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2327
-    protein_g: 21.6
-    fat_g: 21.6
+    energyKcal: 537
+    energyKj: 2248
+    protein_g: 19.2
+    fat_g: 20.9
     satFat_g: 6.5
-    carbs_g: 69.4
+    carbs_g: 68.7
     fiber_g: 5.4
     sugar_g: 3.6
-    sodium_mg: 920
-    availableCarb_g: 64
+    sodium_mg: 884
+    availableCarb_g: 63.3
   glycemic:
     gi: 66
     gl: 42
@@ -138,10 +138,10 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -154,45 +154,44 @@ nutrition:
     score: 3
     band: low
     nrf: 20.4
-    nr: 33.6
-    lim: 13.2
+    nr: 33.7
+    lim: 13.3
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 0.1
-      sodium: 7.2
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 53
-      - name: "mozzarella"
-        pct: 17
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
+      - name: "mozzarella"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 111
-    selenium: 77
-    vitB12: 69
-    niacin: 57
+    selenium: 65
+    niacin: 54
+    vitB12: 51
     copper: 41
-    thiamin: 36
-    phosphorus: 35
-    vitB6: 31
-    magnesium: 30
+    thiamin: 37
+    vitB6: 33
+    phosphorus: 32
+    magnesium: 29
     zinc: 29
     vitC: 26
-    vitK: 25
+    vitK: 24
+    riboflavin: 20
+    pantothenicAcid: 18
     vitE: 17
-    riboflavin: 17
-    pantothenicAcid: 17
     iron: 17
-    calcium: 16
+    vitA: 13
+    calcium: 12
     folate: 11
-    vitA: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 74.9
+    minimallyProcessedPct: 77.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -222,7 +221,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

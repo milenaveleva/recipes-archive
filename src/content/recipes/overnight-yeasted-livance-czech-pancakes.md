@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 10
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp honey
@@ -135,16 +135,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2172
-    protein_g: 21.9
+    energyKcal: 517
+    energyKj: 2165
+    protein_g: 21.2
     fat_g: 8.6
-    satFat_g: 1.4
-    carbs_g: 89.8
-    fiber_g: 9.2
+    satFat_g: 1.5
+    carbs_g: 90.2
+    fiber_g: 9.4
     sugar_g: 22.7
     sodium_mg: 136
-    availableCarb_g: 80.6
+    availableCarb_g: 80.8
   glycemic:
     gi: 66
     gl: 53
@@ -158,7 +158,7 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
@@ -166,17 +166,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.8
-    nr: 34.1
+    nrf: 27.9
+    nr: 33.3
     lim: 5.4
     penalties:
       satFat: 1.4
       freeSugar: 2.8
       sodium: 1.1
-    coverage: 0.9
+    coverage: 0.91
     energySources:
       - name: "whole-wheat flour"
-        pct: 53
+        pct: 54
       - name: "thick plum purée (lekvár)"
         pct: 15
       - name: "oat milk"
@@ -185,24 +185,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 126
-    copper: 48
+    copper: 49
     selenium: 40
-    phosphorus: 34
-    thiamin: 30
-    niacin: 30
-    magnesium: 29
-    zinc: 28
-    iron: 26
-    riboflavin: 21
-    pantothenicAcid: 18
+    phosphorus: 35
+    thiamin: 34
+    niacin: 31
+    zinc: 31
+    magnesium: 28
+    iron: 24
+    riboflavin: 23
+    pantothenicAcid: 20
+    folate: 17
     vitB6: 15
     vitB12: 15
     potassium: 15
-    folate: 12
     vitE: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 81.6
+    minimallyProcessedPct: 81.5
     ultraProcessedPct: 13.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,18 +210,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.606
+    load: 25.614
     ratios:
-      oligos: 5.768
+      oligos: 5.787
       fructose: 1.852
-      polyols: 20.133
+      polyols: 20.132
       lactose: 1.474
     perServing:
-      fructan_g: 1.19
-      gos_g: 0.371
+      fructan_g: 1.193
+      gos_g: 0.373
       excessFructose_g: 0.278
       lactose_g: 1.474
-      sorbitol_g: 4.027
+      sorbitol_g: 4.026
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

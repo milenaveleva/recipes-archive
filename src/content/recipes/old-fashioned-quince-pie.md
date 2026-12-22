@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 14 tbsp extra virgin olive oil
@@ -140,16 +140,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 625
-    energyKj: 2614
-    protein_g: 10.9
-    fat_g: 26.7
-    satFat_g: 3.9
-    carbs_g: 96.5
-    fiber_g: 14.9
-    sugar_g: 39.5
-    sodium_mg: 161
-    availableCarb_g: 81.6
+    energyKcal: 641
+    energyKj: 2682
+    protein_g: 12.2
+    fat_g: 26.8
+    satFat_g: 4
+    carbs_g: 96.2
+    fiber_g: 15.4
+    sugar_g: 38.8
+    sodium_mg: 162
+    availableCarb_g: 80.9
   glycemic:
     gi: 64
     gl: 52
@@ -160,7 +160,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 0.99
@@ -171,34 +171,41 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.9
-    nr: 33.7
-    lim: 11.8
+    nrf: 22
+    nr: 33.6
+    lim: 11.6
     penalties:
       satFat: 3.1
-      freeSugar: 7.6
+      freeSugar: 7.4
       sodium: 1.1
     coverage: 0.99
     energySources:
       - name: "whole-wheat flour"
-        pct: 34
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 33
       - name: "honey"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 38
+    manganese: 104
+    copper: 56
+    vitE: 37
+    selenium: 36
+    phosphorus: 34
     vitC: 29
-    copper: 25
-    magnesium: 22
+    zinc: 28
+    niacin: 25
+    magnesium: 24
+    thiamin: 23
     iron: 19
-    phosphorus: 17
+    vitB6: 14
+    vitK: 13
+    riboflavin: 13
     calcium: 13
-    vitK: 12
-    potassium: 12
-    zinc: 10
+    pantothenicAcid: 12
+    potassium: 11
   processing:
     minimallyProcessedPct: 99.7
     ultraProcessedPct: 0.3
@@ -208,15 +215,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.701
+    load: 32.693
     ratios:
-      oligos: 3.229
+      oligos: 3.214
       fructose: 31.083
       polyols: 0
       lactose: 0.007
     perServing:
-      fructan_g: 0.719
-      gos_g: 0.248
+      fructan_g: 0.716
+      gos_g: 0.247
       excessFructose_g: 4.662
       lactose_g: 0.007
       sorbitol_g: 0
@@ -230,7 +237,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

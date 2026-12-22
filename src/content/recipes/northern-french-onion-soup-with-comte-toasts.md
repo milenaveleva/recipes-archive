@@ -116,7 +116,7 @@ ingredients:
     quantity: 1
     item: whole-wheat baguette
     grams: 250
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: baked
   - raw: 150 g Comté cheese, grated
@@ -131,24 +131,24 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2220
-    protein_g: 22.5
-    fat_g: 24.9
-    satFat_g: 10.1
-    carbs_g: 56.9
-    fiber_g: 8.8
-    sugar_g: 15.1
-    sodium_mg: 1938
-    availableCarb_g: 48.1
+    energyKcal: 522
+    energyKj: 2186
+    protein_g: 19.9
+    fat_g: 23.3
+    satFat_g: 9.7
+    carbs_g: 60.9
+    fiber_g: 7.7
+    sugar_g: 12.4
+    sodium_mg: 1888
+    availableCarb_g: 53.2
   glycemic:
-    gi: 45
-    gl: 21
+    gi: 47
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 57
   nutriScore:
     grade: C
     points: 4
@@ -156,70 +156,70 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 41.1
-    lim: 26.6
+    nrf: 9.7
+    nr: 34.9
+    lim: 25.2
     penalties:
-      satFat: 9.5
-      freeSugar: 1.1
-      sodium: 15.9
+      satFat: 9.3
+      freeSugar: 0.3
+      sodium: 15.7
     coverage: 0.94
     energySources:
-      - name: "whole-wheat baguette"
-        pct: 30
       - name: "Comté cheese"
+        pct: 30
+      - name: "whole-wheat baguette"
         pct: 29
       - name: "onions"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 88
-    copper: 60
-    calcium: 40
-    phosphorus: 39
-    selenium: 38
-    thiamin: 36
-    riboflavin: 30
-    zinc: 30
-    vitB6: 29
-    magnesium: 24
-    vitE: 23
-    niacin: 23
+    copper: 57
+    selenium: 45
+    thiamin: 43
+    phosphorus: 36
+    calcium: 35
+    riboflavin: 34
+    folate: 30
+    manganese: 29
+    vitB6: 26
+    zinc: 26
     vitB12: 22
-    vitK: 19
-    iron: 19
-    pantothenicAcid: 18
+    niacin: 21
+    magnesium: 20
     vitC: 17
-    folate: 16
-    potassium: 14
+    vitK: 16
+    vitE: 13
+    iron: 13
+    potassium: 13
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 38.2
-    ultraProcessedPct: 29.7
+    minimallyProcessedPct: 38.8
+    ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 49.627
+    load: 47.237
     ratios:
-      oligos: 47.237
-      fructose: 4.774
+      oligos: 47.225
+      fructose: 0.024
       polyols: 0
-      lactose: 0.006
+      lactose: 0
     perServing:
-      fructan_g: 8.912
-      gos_g: 0.648
-      excessFructose_g: 0.716
-      lactose_g: 0.006
+      fructan_g: 8.91
+      gos_g: 0.646
+      excessFructose_g: 0.004
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -65,7 +65,7 @@ ingredients:
     item: baking powder
     grams: 4
     milliliters: 4.92892
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 10 whole almonds
@@ -73,20 +73,20 @@ ingredients:
     quantity: 10
     item: whole almonds
     grams: 12
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 215
     energyKj: 899
-    protein_g: 4.8
-    fat_g: 11.1
+    protein_g: 4.7
+    fat_g: 11.2
     satFat_g: 1.6
     carbs_g: 24.9
-    fiber_g: 2.8
+    fiber_g: 2.9
     sugar_g: 6.8
-    sodium_mg: 56
+    sodium_mg: 40
     availableCarb_g: 22.1
   glycemic:
     gi: 67
@@ -103,19 +103,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 13.8
-    nr: 24.8
-    lim: 11
+    nrf: 15.4
+    nr: 26.1
+    lim: 10.7
     penalties:
       satFat: 3.7
       freeSugar: 6.1
-      sodium: 1.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -127,10 +127,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 39
+    manganese: 40
+    copper: 15
     selenium: 14
-    copper: 13
-    vitE: 12
+    vitE: 13
     phosphorus: 11
   processing:
     minimallyProcessedPct: 100
@@ -141,7 +141,7 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.395
+    load: 3.396
     ratios:
       oligos: 1.226
       fructose: 2.783
@@ -162,7 +162,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

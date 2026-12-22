@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 40
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: boiled
   - raw: 150 ml plant-based cooking cream
@@ -92,16 +92,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1199
-    protein_g: 6
+    energyKcal: 289
+    energyKj: 1210
+    protein_g: 6.2
     fat_g: 23
     satFat_g: 3.1
-    carbs_g: 17.8
-    fiber_g: 4.6
-    sugar_g: 4.9
+    carbs_g: 17.7
+    fiber_g: 4.7
+    sugar_g: 4.8
     sodium_mg: 59
-    availableCarb_g: 11
+    availableCarb_g: 10.9
   glycemic:
     gi: 44
     gl: 5
@@ -124,11 +124,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.3
-    nr: 56.5
-    lim: 6.3
+    nrf: 50.1
+    nr: 56.3
+    lim: 6.2
     penalties:
-      satFat: 5.4
+      satFat: 5.3
       freeSugar: 0
       sodium: 0.9
     coverage: 1
@@ -137,40 +137,42 @@ nutrition:
         pct: 52
       - name: "plant-based cooking cream"
         pct: 20
-      - name: "cauliflower"
-        pct: 12
+      - name: "whole-wheat flour"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 67
     vitE: 31
     vitK: 30
+    manganese: 29
+    vitB6: 19
     folate: 18
-    vitB6: 17
-    pantothenicAcid: 16
-    manganese: 14
-    choline: 12
-    copper: 12
+    pantothenicAcid: 17
+    copper: 17
+    choline: 13
     potassium: 11
+    thiamin: 10
     magnesium: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 80.1
-    ultraProcessedPct: 19.9
+    minimallyProcessedPct: 80.3
+    ultraProcessedPct: 19.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.334
+    load: 25.333
     ratios:
-      oligos: 6.574
+      oligos: 6.571
       fructose: 0.92
       polyols: 21.128
       lactose: 0
     perServing:
-      fructan_g: 1.132
-      gos_g: 0.231
+      fructan_g: 1.131
+      gos_g: 0.23
       excessFructose_g: 0.138
       lactose_g: 0
       sorbitol_g: 0

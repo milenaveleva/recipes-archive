@@ -84,7 +84,7 @@ ingredients:
     item: toasted sesame oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: boiled
   - raw: 30 ml lime juice
@@ -182,7 +182,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 421
-    energyKj: 1764
+    energyKj: 1763
     protein_g: 5.6
     fat_g: 3.4
     satFat_g: 0.6
@@ -219,7 +219,7 @@ nutrition:
     penalties:
       satFat: 0.7
       freeSugar: 9
-      sodium: 18
+      sodium: 18.1
     coverage: 1
     energySources:
       - name: "cassava flour"

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: plain cottage cheese
     grams: 250
-    fdcId: 173417
+    fdcId: 172179
     matchConfidence: high
     cooking: baked
   - raw: 500 g whole-wheat flour
@@ -88,19 +88,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 685
-    energyKj: 2867
-    protein_g: 43.7
-    fat_g: 11.7
-    satFat_g: 4.6
-    carbs_g: 101.1
+    energyKcal: 702
+    energyKj: 2935
+    protein_g: 42.9
+    fat_g: 13.8
+    satFat_g: 5.3
+    carbs_g: 101.5
     fiber_g: 14.4
     sugar_g: 5.1
-    sodium_mg: 1437
-    availableCarb_g: 86.7
+    sodium_mg: 1381
+    availableCarb_g: 87.1
   glycemic:
     gi: 66
-    gl: 57
+    gl: 58
     giBand: medium
     glBand: high
     glBasis: portion
@@ -120,44 +120,44 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.8
-    nr: 41.3
-    lim: 12.5
+    nrf: 28.3
+    nr: 40.7
+    lim: 12.3
     penalties:
-      satFat: 3.4
+      satFat: 3.8
       freeSugar: 0
-      sodium: 9.1
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 67
+        pct: 66
       - name: "grated light cheese"
         pct: 11
       - name: "plain cottage cheese"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 213
-    selenium: 108
+    selenium: 109
     copper: 77
-    phosphorus: 67
+    phosphorus: 68
     zinc: 56
     riboflavin: 50
-    thiamin: 48
-    magnesium: 46
-    vitB6: 43
+    thiamin: 49
+    magnesium: 47
     niacin: 42
-    vitB12: 42
+    vitB6: 42
+    vitB12: 39
     iron: 32
-    pantothenicAcid: 27
-    calcium: 27
+    pantothenicAcid: 30
+    calcium: 28
     choline: 22
     potassium: 17
     folate: 16
-    vitA: 12
+    vitA: 13
   processing:
-    minimallyProcessedPct: 82.7
+    minimallyProcessedPct: 80.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -165,17 +165,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.302
+    load: 30.287
     ratios:
       oligos: 28.316
       fructose: 0.405
       polyols: 0
-      lactose: 3.568
+      lactose: 3.536
     perServing:
       fructan_g: 5.729
       gos_g: 0.526
       excessFructose_g: 0.061
-      lactose_g: 3.568
+      lactose_g: 3.536
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

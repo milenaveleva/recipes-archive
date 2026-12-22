@@ -62,7 +62,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 15 g radish sprouts
@@ -81,7 +81,7 @@ ingredients:
     item: almonds
     note: sliced or chopped
     grams: 20
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp salt
@@ -95,24 +95,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1079
-    protein_g: 12.4
-    fat_g: 8.8
-    satFat_g: 0.9
-    carbs_g: 35.1
-    fiber_g: 11.3
+    energyKcal: 259
+    energyKj: 1086
+    protein_g: 12
+    fat_g: 8.9
+    satFat_g: 1
+    carbs_g: 35.4
+    fiber_g: 11.7
     sugar_g: 13.5
-    sodium_mg: 1333
-    availableCarb_g: 23.8
+    sodium_mg: 1332
+    availableCarb_g: 23.7
   glycemic:
-    gi: 38
+    gi: 37
     gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 62
   nutriScore:
     grade: B
     points: 2
@@ -127,38 +127,38 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.3
-    nr: 87.8
+    nrf: 64.3
+    nr: 88.8
     lim: 24.5
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.3
-      sodium: 22.5
+      sodium: 22.3
     coverage: 0.99
     energySources:
       - name: "frozen green peas"
         pct: 52
       - name: "sunflower oil"
-        pct: 16
+        pct: 15
       - name: "almonds"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 67
+    copper: 48
     vitK: 44
-    copper: 41
-    thiamin: 38
-    manganese: 37
+    manganese: 43
+    thiamin: 39
+    vitE: 27
+    riboflavin: 26
     folate: 25
-    vitE: 24
-    niacin: 23
-    vitB6: 23
-    riboflavin: 21
+    niacin: 24
+    vitB6: 24
     magnesium: 21
-    zinc: 20
+    zinc: 21
     iron: 19
-    phosphorus: 16
+    phosphorus: 18
     potassium: 12
     vitA: 11
     choline: 10
@@ -171,15 +171,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.065
+    load: 24.066
     ratios:
-      oligos: 22.142
+      oligos: 22.143
       fructose: 3.811
       polyols: 0.035
       lactose: 0
     perServing:
       fructan_g: 4.206
-      gos_g: 0.238
+      gos_g: 0.239
       excessFructose_g: 0.572
       lactose_g: 0
       sorbitol_g: 0.007
@@ -194,8 +194,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

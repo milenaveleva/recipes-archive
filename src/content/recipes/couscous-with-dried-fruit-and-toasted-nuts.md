@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: dried apricots
     grams: 30
-    fdcId: 94118662
+    fdcId: 173941
     matchConfidence: high
     cooking: raw
   - raw: 20 g pine nuts
@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 40
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 30 g desiccated coconut
@@ -191,16 +191,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2608
-    protein_g: 15.7
-    fat_g: 30.3
+    energyKcal: 627
+    energyKj: 2623
+    protein_g: 15.1
+    fat_g: 30.6
     satFat_g: 7.2
-    carbs_g: 79.2
-    fiber_g: 8.3
-    sugar_g: 15.9
-    sodium_mg: 1731
-    availableCarb_g: 70.5
+    carbs_g: 79.9
+    fiber_g: 8.8
+    sugar_g: 16.7
+    sodium_mg: 1729
+    availableCarb_g: 70.1
   glycemic:
     gi: 62
     gl: 43
@@ -216,23 +216,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 9.3
-    nr: 27.3
-    lim: 17.9
+    nrf: 10
+    nr: 27.8
+    lim: 17.8
     penalties:
       satFat: 5.8
       freeSugar: 0.1
-      sodium: 12.1
+      sodium: 12
     coverage: 1
     energySources:
       - name: "couscous"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 19
       - name: "sliced almonds"
@@ -240,21 +240,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 61
-    copper: 54
-    vitK: 35
-    vitE: 34
-    magnesium: 25
-    pantothenicAcid: 24
-    niacin: 20
-    thiamin: 18
-    iron: 17
-    phosphorus: 17
-    vitB6: 16
+    manganese: 70
+    copper: 65
+    vitE: 38
+    vitK: 36
+    pantothenicAcid: 25
+    magnesium: 24
+    niacin: 23
+    phosphorus: 20
+    thiamin: 19
+    riboflavin: 18
+    iron: 18
+    zinc: 16
+    vitB6: 15
     potassium: 13
-    zinc: 13
+    selenium: 11
     vitC: 10
-    selenium: 10
+    folate: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -264,18 +266,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.158
+    load: 8.22
     ratios:
-      oligos: 5.582
+      oligos: 5.559
       fructose: 4.113
-      polyols: 2.254
+      polyols: 1.209
       lactose: 0
     perServing:
-      fructan_g: 1.079
-      gos_g: 0.53
+      fructan_g: 1.075
+      gos_g: 0.529
       excessFructose_g: 0.617
       lactose_g: 0
-      sorbitol_g: 0.451
+      sorbitol_g: 0.242
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -290,9 +292,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

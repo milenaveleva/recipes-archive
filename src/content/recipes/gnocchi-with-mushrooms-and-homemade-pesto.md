@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 20
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -122,16 +122,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 578
-    energyKj: 2417
-    protein_g: 16.5
-    fat_g: 34.5
+    energyKcal: 579
+    energyKj: 2424
+    protein_g: 16.2
+    fat_g: 34.6
     satFat_g: 5.9
-    carbs_g: 55.4
-    fiber_g: 5
+    carbs_g: 55.6
+    fiber_g: 5.3
     sugar_g: 6.5
-    sodium_mg: 505
-    availableCarb_g: 50.4
+    sodium_mg: 504
+    availableCarb_g: 50.3
   glycemic:
     gi: 54
     gl: 27
@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.7
-    nr: 30.7
+    nrf: 22.1
+    nr: 31
     lim: 8.9
     penalties:
       satFat: 5.1
@@ -173,27 +173,27 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 111
-    copper: 81
-    selenium: 56
-    riboflavin: 46
-    manganese: 32
-    vitE: 31
-    pantothenicAcid: 31
-    niacin: 25
-    phosphorus: 21
+    copper: 86
+    selenium: 57
+    riboflavin: 50
+    manganese: 37
+    vitE: 33
+    pantothenicAcid: 32
+    niacin: 26
+    phosphorus: 23
     folate: 20
     magnesium: 20
+    zinc: 19
     potassium: 18
-    zinc: 18
     calcium: 17
     vitA: 16
+    thiamin: 14
     vitB6: 14
     vitC: 13
-    thiamin: 13
     vitB12: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 53.4
+    minimallyProcessedPct: 53.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -203,7 +203,7 @@ nutrition:
     lowFodmap: false
     load: 7.197
     ratios:
-      oligos: 4.823
+      oligos: 4.824
       fructose: 0.084
       polyols: 4.65
       lactose: 0.014

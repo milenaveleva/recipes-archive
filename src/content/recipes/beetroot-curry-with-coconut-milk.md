@@ -75,7 +75,7 @@ ingredients:
     unit: g
     item: sunflower oil
     grams: 50
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
@@ -162,11 +162,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1500
+    energyKcal: 357
+    energyKj: 1496
     protein_g: 4.3
     fat_g: 29.8
-    satFat_g: 8.4
+    satFat_g: 8.5
     carbs_g: 22.4
     fiber_g: 6.9
     sugar_g: 13.9
@@ -194,13 +194,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 40.8
-    lim: 20.3
+    nrf: 20.9
+    nr: 41.4
+    lim: 20.6
     penalties:
-      satFat: 11.7
+      satFat: 11.9
       freeSugar: 0
-      sodium: 8.6
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -213,7 +213,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 59
-    vitE: 46
+    vitE: 48
     folate: 37
     copper: 28
     vitK: 18
@@ -223,7 +223,7 @@ nutrition:
     vitC: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 83.3
+    minimallyProcessedPct: 83.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

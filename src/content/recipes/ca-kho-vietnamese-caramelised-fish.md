@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: white fish fillet
     grams: 400
-    fdcId: 171606
+    fdcId: 95401253
     matchConfidence: medium
     cooking: boiled
   - raw: 52 g shallots
@@ -46,7 +46,8 @@ ingredients:
     unit: g
     item: kaffir lime leaves or lemongrass
     grams: 25
-    matchConfidence: none
+    fdcId: 168573
+    matchConfidence: low
     excludeFromNutrition: true
     cooking: boiled
   - raw: 60 g fresh ginger or galangal
@@ -125,16 +126,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1569
-    protein_g: 10.1
-    fat_g: 3.4
+    energyKcal: 435
+    energyKj: 1820
+    protein_g: 25.9
+    fat_g: 3.3
     satFat_g: 0.6
-    carbs_g: 76.5
+    carbs_g: 76.1
     fiber_g: 3.8
-    sugar_g: 11.9
-    sodium_mg: 2161
-    availableCarb_g: 72.7
+    sugar_g: 11.8
+    sodium_mg: 2019
+    availableCarb_g: 72.3
   glycemic:
     gi: 68
     gl: 49
@@ -145,51 +146,51 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -0.4
-    nr: 30.1
-    lim: 30.6
+    nrf: 11.3
+    nr: 36.2
+    lim: 24.9
     penalties:
-      satFat: 0.9
-      freeSugar: 4.6
-      sodium: 25.1
+      satFat: 0.7
+      freeSugar: 4
+      sodium: 20.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 78
+        pct: 68
+      - name: "white fish fillet"
+        pct: 17
       - name: "honey"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 108
-    niacin: 46
-    copper: 39
-    magnesium: 35
-    vitB6: 33
-    selenium: 31
+    magnesium: 41
+    niacin: 38
+    copper: 33
+    vitB6: 32
     thiamin: 30
-    phosphorus: 23
+    selenium: 30
+    phosphorus: 20
     zinc: 18
     pantothenicAcid: 15
-    riboflavin: 11
-    iron: 11
+    potassium: 15
+    iron: 12
     vitC: 10
-    folate: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 93.5
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -197,15 +198,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.214
+    load: 8.421
     ratios:
-      oligos: 7.196
+      oligos: 6.402
       fructose: 4.03
       polyols: 0.007
       lactose: 0
     perServing:
-      fructan_g: 1.363
-      gos_g: 0.093
+      fructan_g: 1.214
+      gos_g: 0.083
       excessFructose_g: 0.605
       lactose_g: 0
       sorbitol_g: 0.001
@@ -219,6 +220,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

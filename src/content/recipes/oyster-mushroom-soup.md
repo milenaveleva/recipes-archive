@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: oyster mushrooms
     grams: 400
-    fdcId: 88658850
+    fdcId: 168580
     matchConfidence: high
     cooking: boiled
   - raw: 350 g onions
@@ -45,7 +45,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 30
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 7 cloves garlic
@@ -153,24 +153,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1008
-    protein_g: 7.8
+    energyKcal: 253
+    energyKj: 1059
+    protein_g: 6.7
     fat_g: 16.4
-    satFat_g: 2.4
-    carbs_g: 21
-    fiber_g: 6.2
-    sugar_g: 6.4
-    sodium_mg: 1725
-    availableCarb_g: 14.8
+    satFat_g: 2.3
+    carbs_g: 24.4
+    fiber_g: 6.8
+    sugar_g: 5.2
+    sodium_mg: 1741
+    availableCarb_g: 17.2
   glycemic:
-    gi: 42
+    gi: 37
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 27
   nutriScore:
     grade: C
     points: 6
@@ -185,33 +185,41 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.4
-    nr: 48.4
-    lim: 36
+    nrf: 14.5
+    nr: 48.9
+    lim: 34.4
     penalties:
-      satFat: 4.9
+      satFat: 4.5
       freeSugar: 0
-      sodium: 31.1
+      sodium: 29.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 52
       - name: "onions"
-        pct: 15
-      - name: "whole-wheat flour"
-        pct: 11
+        pct: 14
+      - name: "oyster mushrooms"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 31
+    copper: 41
+    manganese: 34
+    niacin: 33
+    riboflavin: 32
     vitK: 27
+    pantothenicAcid: 23
+    vitB6: 22
     vitE: 20
-    vitB6: 16
-    iron: 16
-    copper: 15
-    selenium: 12
-    magnesium: 11
-    potassium: 11
+    iron: 18
+    thiamin: 17
+    phosphorus: 15
+    potassium: 14
+    zinc: 13
+    magnesium: 12
+    folate: 11
+    choline: 11
+    selenium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -221,19 +229,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.906
+    load: 22.156
     ratios:
-      oligos: 21.473
-      fructose: 6.832
-      polyols: 0.633
-      lactose: 1.4
+      oligos: 21.488
+      fructose: 0.807
+      polyols: 0.529
+      lactose: 0
     perServing:
-      fructan_g: 4.102
-      gos_g: 0.227
-      excessFructose_g: 1.025
-      lactose_g: 1.4
-      sorbitol_g: 0.042
-      mannitol_g: 0.211
+      fructan_g: 4.105
+      gos_g: 0.228
+      excessFructose_g: 0.121
+      lactose_g: 0
+      sorbitol_g: 0.051
+      mannitol_g: 0.16
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

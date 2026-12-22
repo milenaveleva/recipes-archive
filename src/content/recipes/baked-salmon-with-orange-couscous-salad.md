@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 200
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 80 ml orange juice (1 orange)
@@ -124,77 +124,78 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2887
-    protein_g: 72.6
-    fat_g: 12.8
-    satFat_g: 2.8
+    energyKcal: 553
+    energyKj: 2314
+    protein_g: 32.4
+    fat_g: 14.8
+    satFat_g: 3.3
     carbs_g: 74.4
     fiber_g: 5.6
     sugar_g: 9.3
-    sodium_mg: 170
+    sodium_mg: 178
     availableCarb_g: 68.8
   glycemic:
-    gi: 48
-    gl: 33
-    giBand: low
-    glBand: medium
+    gi: 58
+    gl: 40
+    giBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.5
-    nr: 44.6
-    lim: 4.1
+    nrf: 33.4
+    nr: 39.1
+    lim: 5.6
     penalties:
-      satFat: 2
-      freeSugar: 1
-      sodium: 1.1
+      satFat: 3
+      freeSugar: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
-      - name: "salmon fillet"
-        pct: 50
       - name: "couscous"
-        pct: 41
+        pct: 51
+      - name: "salmon fillet"
+        pct: 38
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 754
-    niacin: 163
-    selenium: 147
-    pantothenicAcid: 80
-    phosphorus: 67
-    vitB6: 61
-    thiamin: 58
-    riboflavin: 52
-    copper: 49
-    choline: 43
-    manganese: 38
-    vitC: 32
-    potassium: 32
-    magnesium: 31
+    vitB12: 114
+    niacin: 75
+    selenium: 53
+    pantothenicAcid: 50
+    vitB6: 47
+    vitD: 44
+    copper: 38
+    vitC: 36
+    manganese: 36
+    thiamin: 34
+    phosphorus: 34
+    vitE: 24
+    riboflavin: 23
+    magnesium: 23
     vitK: 21
-    zinc: 20
-    iron: 19
-    vitE: 13
-    folate: 12
+    potassium: 20
+    choline: 17
+    folate: 16
+    iron: 15
+    zinc: 13
   processing:
-    minimallyProcessedPct: 50
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

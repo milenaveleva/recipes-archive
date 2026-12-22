@@ -29,7 +29,7 @@ ingredients:
     item: kefir
     grams: 103
     milliliters: 100
-    fdcId: 87006291
+    fdcId: 82019865
     matchConfidence: high
     cooking: fried
   - raw: 100 g rolled oats
@@ -67,16 +67,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 405
-    energyKj: 1696
-    protein_g: 10
-    fat_g: 12.5
+    energyKcal: 404
+    energyKj: 1692
+    protein_g: 9.8
+    fat_g: 12.4
     satFat_g: 2.8
-    carbs_g: 69.3
+    carbs_g: 69.4
     fiber_g: 8.6
-    sugar_g: 25.9
-    sodium_mg: 23
-    availableCarb_g: 60.7
+    sugar_g: 25.7
+    sodium_mg: 27
+    availableCarb_g: 60.9
   glycemic:
     gi: 54
     gl: 33
@@ -98,14 +98,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.7
-    nr: 33.5
-    lim: 3.7
+    nrf: 29.3
+    nr: 33.1
+    lim: 3.8
     penalties:
       satFat: 3.5
       freeSugar: 0
       sodium: 0.3
-    coverage: 1
+    coverage: 0.72
     energySources:
       - name: "rolled oats"
         pct: 47
@@ -118,11 +118,13 @@ nutrition:
   micronutrients:
     vitK: 28
     magnesium: 26
+    vitB6: 17
     iron: 16
-    vitB6: 15
+    copper: 15
     potassium: 14
-    copper: 14
+    riboflavin: 13
     vitE: 12
+    pantothenicAcid: 11
     manganese: 10
   processing:
     minimallyProcessedPct: 100
@@ -133,23 +135,24 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.551
+    load: 3.448
     ratios:
       oligos: 2.353
       fructose: 0
       polyols: 0.451
-      lactose: 1.947
+      lactose: 1.741
     perServing:
       fructan_g: 0.412
       gos_g: 0.168
       excessFructose_g: 0
-      lactose_g: 1.947
+      lactose_g: 1.741
       sorbitol_g: 0.09
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

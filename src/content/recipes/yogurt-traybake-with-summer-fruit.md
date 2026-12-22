@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 400
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 12 g baking powder
@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 12
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 293 g honey (260 g for the batter, 33 g for the filling)
@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: sunflower oil
     grams: 140
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs (2 for the batter, 1 for the filling)
@@ -121,63 +121,66 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1254
-    protein_g: 8.6
-    fat_g: 12.7
-    satFat_g: 1.8
-    carbs_g: 39.8
-    fiber_g: 1.4
+    energyKcal: 302
+    energyKj: 1265
+    protein_g: 9
+    fat_g: 13
+    satFat_g: 1.9
+    carbs_g: 39.1
+    fiber_g: 3.1
     sugar_g: 20
-    sodium_mg: 121
-    availableCarb_g: 38
+    sodium_mg: 92
+    availableCarb_g: 35.6
   glycemic:
     gi: 63
-    gl: 24
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 11.1
-    nr: 25.8
-    lim: 14.8
+    nrf: 19.2
+    nr: 33.6
+    lim: 14.5
     penalties:
-      satFat: 3
-      freeSugar: 10
-      sodium: 1.8
+      satFat: 3.2
+      freeSugar: 9.9
+      sodium: 1.3
     coverage: 0.98
     energySources:
       - name: "whole-wheat flour"
-        pct: 29
+        pct: 31
       - name: "sunflower oil"
         pct: 26
       - name: "honey"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 48
-    selenium: 35
-    vitE: 30
-    copper: 20
-    phosphorus: 19
-    riboflavin: 15
+    manganese: 42
+    vitE: 31
+    copper: 21
+    phosphorus: 20
+    selenium: 17
+    riboflavin: 14
+    magnesium: 12
+    zinc: 12
     thiamin: 11
-    zinc: 11
+    niacin: 10
+    calcium: 10
   processing:
     minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
@@ -187,16 +190,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.689
+    load: 9.63
     ratios:
-      oligos: 1.235
-      fructose: 6.419
+      oligos: 1.284
+      fructose: 6.336
       polyols: 2.031
       lactose: 1.242
     perServing:
-      fructan_g: 0.28
-      gos_g: 0.091
-      excessFructose_g: 0.963
+      fructan_g: 0.291
+      gos_g: 0.094
+      excessFructose_g: 0.95
       lactose_g: 1.242
       sorbitol_g: 0.406
       mannitol_g: 0
@@ -208,13 +211,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

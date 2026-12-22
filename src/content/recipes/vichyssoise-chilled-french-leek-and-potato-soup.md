@@ -22,7 +22,7 @@ ingredients:
     item: leeks
     note: white and light green parts
     grams: 300
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: boiled
   - raw: 400 g potatoes
@@ -105,24 +105,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1058
-    protein_g: 5.1
+    energyKcal: 275
+    energyKj: 1149
+    protein_g: 5.6
     fat_g: 13.5
     satFat_g: 1.8
-    carbs_g: 29.9
-    fiber_g: 4.8
-    sugar_g: 7.7
-    sodium_mg: 1144
-    availableCarb_g: 25.1
+    carbs_g: 35
+    fiber_g: 4.4
+    sugar_g: 7.4
+    sodium_mg: 1158
+    availableCarb_g: 30.6
   glycemic:
-    gi: 61
-    gl: 15
+    gi: 69
+    gl: 21
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 50
   nutriScore:
     grade: C
     points: 3
@@ -130,60 +130,64 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 4
     band: low
-    nrf: 28.8
-    nr: 52.4
-    lim: 23.5
+    nrf: 29.9
+    nr: 51.7
+    lim: 21.9
     penalties:
-      satFat: 3.5
+      satFat: 3.2
       freeSugar: 0.3
-      sodium: 19.7
+      sodium: 18.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 30
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 24
       - name: "plant-based cooking cream"
-        pct: 23
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 31
-    vitB6: 28
-    vitE: 23
-    copper: 23
-    vitK: 20
-    potassium: 16
-    manganese: 16
-    thiamin: 12
+    vitK: 45
+    vitB6: 34
+    copper: 31
+    manganese: 28
+    vitC: 27
+    vitE: 25
+    iron: 16
+    folate: 15
+    potassium: 15
+    thiamin: 14
+    magnesium: 14
+    vitA: 12
+    niacin: 10
     pantothenicAcid: 10
-    iron: 10
-    magnesium: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 73.8
-    ultraProcessedPct: 22.6
+    minimallyProcessedPct: 75.8
+    ultraProcessedPct: 20.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.086
+    load: 36.522
     ratios:
-      oligos: 25.791
+      oligos: 35.227
       fructose: 2.589
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 4.898
-      gos_g: 0.26
+      fructan_g: 6.725
+      gos_g: 0.32
       excessFructose_g: 0.388
       lactose_g: 0
       sorbitol_g: 0

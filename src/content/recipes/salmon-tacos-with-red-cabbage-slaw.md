@@ -127,7 +127,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 50
-    fdcId: 168397
+    fdcId: 169214
     matchConfidence: medium
     cooking: raw
   - raw: 1 red chilli
@@ -141,15 +141,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 845
-    energyKj: 3534
-    protein_g: 54.7
-    fat_g: 47
+    energyKj: 3537
+    protein_g: 54.8
+    fat_g: 46.9
     satFat_g: 13.1
-    carbs_g: 50.9
-    fiber_g: 10
-    sugar_g: 8.8
-    sodium_mg: 767
-    availableCarb_g: 40.9
+    carbs_g: 51.2
+    fiber_g: 10.1
+    sugar_g: 8.9
+    sodium_mg: 778
+    availableCarb_g: 41.1
   glycemic:
     gi: 39
     gl: 16
@@ -157,10 +157,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 7
+    measuredGiPct: 8
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -170,15 +170,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 5
-    band: moderate
-    nrf: 32
+    score: 4
+    band: low
+    nrf: 31.9
     nr: 44.1
-    lim: 12.1
+    lim: 12.2
     penalties:
       satFat: 7.7
       freeSugar: 0.4
-      sodium: 3.9
+      sodium: 4
     coverage: 1
     energySources:
       - name: "skin-on salmon fillet"
@@ -197,8 +197,8 @@ nutrition:
     thiamin: 89
     vitD: 81
     phosphorus: 70
-    riboflavin: 63
-    pantothenicAcid: 55
+    riboflavin: 65
+    pantothenicAcid: 56
     vitC: 52
     vitE: 49
     folate: 48
@@ -221,18 +221,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.58
+    load: 5.599
     ratios:
-      oligos: 4.132
+      oligos: 4.134
       fructose: 0.056
-      polyols: 0.754
+      polyols: 0.788
       lactose: 2.086
     perServing:
       fructan_g: 0.769
-      gos_g: 0.194
+      gos_g: 0.195
       excessFructose_g: 0.008
       lactose_g: 2.086
-      sorbitol_g: 0.151
+      sorbitol_g: 0.158
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

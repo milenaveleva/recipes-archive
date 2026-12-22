@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 400
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -87,7 +87,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 18
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 1¼ tsp salt
@@ -123,16 +123,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 316
-    energyKj: 1321
-    protein_g: 12.2
-    fat_g: 8.3
-    satFat_g: 1.5
-    carbs_g: 51.2
-    fiber_g: 7.2
-    sugar_g: 3
-    sodium_mg: 518
-    availableCarb_g: 44
+    energyKcal: 333
+    energyKj: 1393
+    protein_g: 13.5
+    fat_g: 8.5
+    satFat_g: 1.6
+    carbs_g: 51.1
+    fiber_g: 7.6
+    sugar_g: 2.2
+    sodium_mg: 519
+    availableCarb_g: 43.5
   glycemic:
     gi: 69
     gl: 30
@@ -140,10 +140,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -154,48 +154,56 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 37.5
-    lim: 10.2
+    nrf: 27.2
+    nr: 37
+    lim: 9.8
     penalties:
       satFat: 2.4
       freeSugar: 0.6
-      sodium: 7.1
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 73
+        pct: 74
       - name: "extra virgin olive oil"
         pct: 9
       - name: "eggs"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 22
+    manganese: 106
+    selenium: 42
+    copper: 39
+    thiamin: 29
+    zinc: 26
+    niacin: 24
+    magnesium: 24
+    phosphorus: 24
     iron: 18
-    folate: 17
-    selenium: 13
-    riboflavin: 12
-    vitE: 10
+    riboflavin: 16
+    pantothenicAcid: 15
+    vitB6: 13
+    folate: 13
+    choline: 13
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.606
+    load: 3.605
     ratios:
-      oligos: 3.377
+      oligos: 3.376
       fructose: 0.409
       polyols: 0.05
       lactose: 0
     perServing:
       fructan_g: 0.747
-      gos_g: 0.259
+      gos_g: 0.26
       excessFructose_g: 0.061
       lactose_g: 0
       sorbitol_g: 0
@@ -210,10 +218,8 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -20,7 +20,7 @@ ingredients:
     quantity: 2
     item: leeks
     grams: 360
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: boiled
   - raw: 1 l vegetable broth
@@ -84,24 +84,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 786
-    protein_g: 3.9
+    energyKcal: 214
+    energyKj: 895
+    protein_g: 4.4
     fat_g: 12.4
     satFat_g: 1.7
-    carbs_g: 16.8
-    fiber_g: 3.3
-    sugar_g: 6.8
-    sodium_mg: 799
-    availableCarb_g: 13.4
+    carbs_g: 22.9
+    fiber_g: 2.8
+    sugar_g: 6.4
+    sodium_mg: 815
+    availableCarb_g: 20
   glycemic:
-    gi: 41
-    gl: 6
-    giBand: low
+    gi: 63
+    gl: 13
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 26
   nutriScore:
     grade: B
     points: 2
@@ -109,56 +109,60 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 46.5
-    lim: 24.2
+    nrf: 24.7
+    nr: 46.3
+    lim: 21.6
     penalties:
-      satFat: 4.6
-      freeSugar: 1.1
-      sodium: 18.5
+      satFat: 4.1
+      freeSugar: 1
+      sodium: 16.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
-      - name: "slices whole-wheat sandwich bread"
-        pct: 19
+        pct: 38
       - name: "leeks"
-        pct: 15
+        pct: 26
+      - name: "slices whole-wheat sandwich bread"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 19
-    manganese: 19
-    vitC: 15
-    vitK: 13
-    thiamin: 11
-    copper: 11
-    vitB6: 10
+    vitK: 43
+    manganese: 34
+    vitE: 22
+    copper: 20
+    vitB6: 17
+    iron: 14
+    thiamin: 13
+    folate: 13
+    vitA: 12
+    vitC: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 62.9
-    ultraProcessedPct: 30.9
-    band: highly-processed
+    minimallyProcessedPct: 67.4
+    ultraProcessedPct: 27.2
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.652
+    load: 32.976
     ratios:
-      oligos: 19.82
+      oligos: 31.143
       fructose: 3.664
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 3.788
-      gos_g: 0.197
+      fructan_g: 5.981
+      gos_g: 0.269
       excessFructose_g: 0.55
       lactose_g: 0.001
       sorbitol_g: 0
@@ -167,10 +171,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

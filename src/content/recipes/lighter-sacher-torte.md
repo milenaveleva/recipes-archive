@@ -78,7 +78,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 100
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 100 g dark chocolate (at least 85 %)
@@ -103,16 +103,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1291
-    protein_g: 8.1
-    fat_g: 17.3
+    energyKcal: 312
+    energyKj: 1306
+    protein_g: 7.8
+    fat_g: 17.4
     satFat_g: 6.3
     carbs_g: 32.6
-    fiber_g: 4.9
-    sugar_g: 16.1
+    fiber_g: 3.9
+    sugar_g: 16
     sodium_mg: 78
-    availableCarb_g: 27.7
+    availableCarb_g: 28.8
   glycemic:
     gi: 56
     gl: 16
@@ -120,10 +120,10 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 58
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -132,57 +132,57 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.5
-    nr: 30.5
-    lim: 21
+    nrf: 8
+    nr: 28.8
+    lim: 20.8
     penalties:
-      satFat: 10.1
-      freeSugar: 9.8
+      satFat: 10
+      freeSugar: 9.7
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 32
-      - name: "extra virgin olive oil"
-        pct: 18
       - name: "whole spelt flour"
+        pct: 19
+      - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 52
-    manganese: 35
-    selenium: 23
+    copper: 43
+    selenium: 21
     iron: 19
-    magnesium: 17
-    phosphorus: 16
-    zinc: 15
-    riboflavin: 14
+    manganese: 18
+    magnesium: 16
     choline: 14
+    riboflavin: 13
     vitB12: 12
-    pantothenicAcid: 11
     vitE: 10
+    pantothenicAcid: 10
+    phosphorus: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 66.6
-    ultraProcessedPct: 32.3
+    minimallyProcessedPct: 66.9
+    ultraProcessedPct: 31.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.094
+    load: 6.991
     ratios:
       oligos: 0.762
-      fructose: 6.713
+      fructose: 6.61
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.159
       gos_g: 0.069
-      excessFructose_g: 1.007
+      excessFructose_g: 0.991
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -193,6 +193,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

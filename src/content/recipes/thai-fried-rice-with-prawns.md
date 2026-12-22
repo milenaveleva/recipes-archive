@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: leek
     grams: 30
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -78,7 +78,7 @@ ingredients:
     unit: g
     item: fish sauce
     grams: 45
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: fried
   - raw: 45 g low-sodium soy sauce
@@ -166,16 +166,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 628
-    energyKj: 2627
-    protein_g: 32
+    energyKcal: 625
+    energyKj: 2615
+    protein_g: 31.6
     fat_g: 20.7
     satFat_g: 2.8
-    carbs_g: 78.9
-    fiber_g: 6.6
-    sugar_g: 8.9
-    sodium_mg: 1867
-    availableCarb_g: 72.3
+    carbs_g: 78.5
+    fiber_g: 6.5
+    sugar_g: 8.3
+    sodium_mg: 1755
+    availableCarb_g: 72
   glycemic:
     gi: 64
     gl: 46
@@ -183,7 +183,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 3
@@ -191,20 +191,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 3
     band: low
-    nrf: 22.1
-    nr: 38.4
-    lim: 16.4
+    nrf: 23.1
+    nr: 38.6
+    lim: 15.5
     penalties:
       satFat: 2.3
-      freeSugar: 1.2
-      sodium: 12.9
+      freeSugar: 1
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -216,28 +216,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 120
-    copper: 80
+    manganese: 122
+    copper: 82
+    vitK: 45
     phosphorus: 45
-    vitK: 43
-    selenium: 43
+    selenium: 45
+    niacin: 42
     magnesium: 42
     thiamin: 40
-    niacin: 40
+    vitB6: 38
     zinc: 36
-    vitB6: 35
-    vitE: 28
-    riboflavin: 23
+    vitE: 29
+    riboflavin: 24
     pantothenicAcid: 23
     vitC: 22
     vitA: 18
     choline: 18
-    iron: 17
+    iron: 18
+    folate: 17
     potassium: 17
-    folate: 15
-    vitB12: 10
+    vitB12: 12
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -245,15 +245,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.095
+    load: 15.018
     ratios:
-      oligos: 12.859
+      oligos: 13.781
       fructose: 2.266
       polyols: 0.207
       lactose: 0
     perServing:
-      fructan_g: 2.449
-      gos_g: 0.154
+      fructan_g: 2.63
+      gos_g: 0.158
       excessFructose_g: 0.34
       lactose_g: 0
       sorbitol_g: 0.016
@@ -268,7 +268,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

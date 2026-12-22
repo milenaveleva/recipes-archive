@@ -45,7 +45,7 @@ ingredients:
     item: dried rosemary
     grams: 0.9
     milliliters: 3.69669
-    fdcId: 88312153
+    fdcId: 171333
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground ginger
@@ -73,7 +73,7 @@ ingredients:
     item: dried thyme
     grams: 0.8
     milliliters: 3.69669
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp ground coriander
@@ -190,7 +190,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 133
-    energyKj: 557
+    energyKj: 556
     protein_g: 5.7
     fat_g: 2.2
     satFat_g: 0.4
@@ -217,15 +217,15 @@ nutrition:
     score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.29
+    aromaticAdjustment: -0.32
   balance:
     score: 8
     band: high
-    nrf: 76.6
-    nr: 91
-    lim: 14.5
+    nrf: 76.7
+    nr: 91.2
+    lim: 14.4
     penalties:
-      satFat: 1.5
+      satFat: 1.4
       freeSugar: 0
       sodium: 13
     coverage: 1
@@ -240,12 +240,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 52
-    manganese: 30
-    copper: 21
+    manganese: 31
+    copper: 22
     thiamin: 20
-    magnesium: 13
+    vitK: 12
+    magnesium: 12
+    niacin: 11
     vitB6: 11
-    niacin: 10
     iron: 10
   processing:
     minimallyProcessedPct: 83.4
@@ -273,17 +274,17 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

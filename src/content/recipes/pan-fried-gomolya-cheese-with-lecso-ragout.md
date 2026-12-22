@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: gomolya cheese
     grams: 250
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: high
     cooking: fried
     proxyOk: true
@@ -118,24 +118,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 712
-    energyKj: 2977
-    protein_g: 40.6
-    fat_g: 37.9
-    satFat_g: 19
-    carbs_g: 53.7
+    energyKcal: 659
+    energyKj: 2758
+    protein_g: 36.1
+    fat_g: 35.6
+    satFat_g: 18.8
+    carbs_g: 50.7
     fiber_g: 9.7
     sugar_g: 11.9
-    sodium_mg: 1060
-    availableCarb_g: 44
+    sodium_mg: 946
+    availableCarb_g: 41
   glycemic:
-    gi: 47
+    gi: 51
     gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 72
   nutriScore:
     grade: C
     points: 3
@@ -143,55 +143,55 @@ nutrition:
     version: "2023"
     coverage: 0.83
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 62.6
-    lim: 23.3
+    nrf: 41.2
+    nr: 65.4
+    lim: 24.2
     penalties:
-      satFat: 16
-      freeSugar: 0.8
-      sodium: 6.5
+      satFat: 17.1
+      freeSugar: 0.9
+      sodium: 6.2
     coverage: 0.83
     energySources:
       - name: "gomolya cheese"
-        pct: 53
+        pct: 49
       - name: "slices whole-wheat sourdough bread"
-        pct: 28
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 134
-    manganese: 89
-    vitK: 87
-    selenium: 77
-    vitB12: 65
-    calcium: 62
-    phosphorus: 53
-    zinc: 50
-    riboflavin: 42
-    vitA: 36
+    manganese: 88
+    vitK: 85
+    riboflavin: 54
+    selenium: 52
+    vitB12: 49
+    vitA: 48
+    calcium: 48
+    zinc: 48
+    phosphorus: 45
     thiamin: 35
-    copper: 35
-    vitE: 29
+    copper: 34
+    vitE: 30
     niacin: 29
-    magnesium: 28
-    vitB6: 25
-    iron: 21
+    vitB6: 29
+    magnesium: 27
+    folate: 20
+    pantothenicAcid: 19
     potassium: 19
-    pantothenicAcid: 17
-    folate: 17
+    iron: 18
   processing:
-    minimallyProcessedPct: 19.1
-    ultraProcessedPct: 28.3
-    band: moderately-processed
+    minimallyProcessedPct: 20.7
+    ultraProcessedPct: 30.6
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

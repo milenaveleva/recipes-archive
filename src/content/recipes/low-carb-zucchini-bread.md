@@ -58,7 +58,7 @@ ingredients:
     item: baking powder
     grams: 6.9
     milliliters: 7.39338
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 1 clove garlic
@@ -87,7 +87,7 @@ ingredients:
     item: flaked almonds
     note: to decorate
     grams: 15
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch salt
@@ -103,17 +103,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 171
-    energyKj: 716
-    protein_g: 7
+    energyKj: 715
+    protein_g: 6.8
     fat_g: 14.8
     satFat_g: 1.6
     carbs_g: 3
     fiber_g: 0.5
     sugar_g: 1.7
-    sodium_mg: 123
-    availableCarb_g: 2.5
+    sodium_mg: 96
+    availableCarb_g: 2.4
   glycemic:
-    gi: 15
+    gi: 14
     gl: 0
     giBand: low
     glBand: low
@@ -122,7 +122,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 0.7
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.6
-    nr: 54.4
-    lim: 7.9
+    nrf: 49.9
+    nr: 57.2
+    lim: 7.2
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0
-      sodium: 3.1
+      sodium: 2.4
     coverage: 0.7
     energySources:
       - name: "ground almonds"
@@ -152,12 +152,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 36
-    copper: 25
-    riboflavin: 18
-    manganese: 18
+    vitE: 37
+    copper: 27
+    riboflavin: 19
+    manganese: 19
     magnesium: 16
-    phosphorus: 15
+    phosphorus: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -169,7 +169,7 @@ nutrition:
     lowFodmap: false
     load: 1.405
     ratios:
-      oligos: 1.091
+      oligos: 1.092
       fructose: 0.626
       polyols: 0
       lactose: 0

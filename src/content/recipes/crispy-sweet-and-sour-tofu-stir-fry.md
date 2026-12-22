@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: pineapple
     grams: 200
-    fdcId: 89028923
+    fdcId: 169124
     matchConfidence: high
     cooking: fried
   - raw: 1 red bell pepper
@@ -121,7 +121,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sesame oil
@@ -166,24 +166,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2721
-    protein_g: 26
+    energyKcal: 660
+    energyKj: 2760
+    protein_g: 26.1
     fat_g: 24.4
-    satFat_g: 3.1
-    carbs_g: 86.1
-    fiber_g: 7.2
-    sugar_g: 12.4
+    satFat_g: 3.2
+    carbs_g: 89.3
+    fiber_g: 7.5
+    sugar_g: 14.4
     sodium_mg: 393
-    availableCarb_g: 78.5
+    availableCarb_g: 81.4
   glycemic:
-    gi: 66
-    gl: 52
+    gi: 65
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -1
@@ -198,8 +198,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 49.6
+    nrf: 44.9
+    nr: 51.4
     lim: 6.5
     penalties:
       satFat: 2.4
@@ -216,26 +216,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 163
-    copper: 80
-    vitC: 61
+    manganese: 183
+    copper: 86
+    vitC: 74
     selenium: 60
     calcium: 55
-    thiamin: 47
-    magnesium: 43
-    niacin: 41
+    thiamin: 50
+    magnesium: 44
+    niacin: 42
+    vitB6: 41
+    vitE: 39
     phosphorus: 39
-    vitB6: 38
-    vitE: 37
-    zinc: 34
+    zinc: 35
     iron: 26
-    vitK: 22
-    riboflavin: 21
-    pantothenicAcid: 19
-    folate: 17
+    vitK: 23
+    riboflavin: 22
+    pantothenicAcid: 22
+    folate: 19
     potassium: 16
   processing:
-    minimallyProcessedPct: 76
+    minimallyProcessedPct: 76.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -243,16 +243,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.199
+    load: 7.849
     ratios:
       oligos: 6.1
-      fructose: 2.133
+      fructose: 3.433
       polyols: 0.067
       lactose: 0
     perServing:
       fructan_g: 1.066
       gos_g: 0.28
-      excessFructose_g: 0.32
+      excessFructose_g: 0.515
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0

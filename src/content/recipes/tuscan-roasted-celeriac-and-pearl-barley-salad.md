@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: gorgonzola or another blue cheese
     grams: 120
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: high
     cooking: raw
   - raw: 60 g walnuts
@@ -122,15 +122,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2790
-    protein_g: 18.8
-    fat_g: 34
-    satFat_g: 8.9
+    energyKcal: 660
+    energyKj: 2760
+    protein_g: 18.5
+    fat_g: 33.4
+    satFat_g: 8.1
     carbs_g: 76.8
     fiber_g: 9.9
     sugar_g: 6.7
-    sodium_mg: 1073
+    sodium_mg: 920
     availableCarb_g: 64.2
   glycemic:
     gi: 54
@@ -142,7 +142,7 @@ nutrition:
     measuredGiPct: 2
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -154,14 +154,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.2
+    nrf: 17.6
     nr: 30.3
-    lim: 14.1
+    lim: 12.7
     penalties:
-      satFat: 6.7
+      satFat: 6.1
       freeSugar: 0.4
-      sodium: 7
-    coverage: 1
+      sodium: 6.1
+    coverage: 0.92
     energySources:
       - name: "pearl barley"
         pct: 40
@@ -174,26 +174,25 @@ nutrition:
   micronutrients:
     manganese: 77
     copper: 74
-    vitK: 70
-    niacin: 41
-    vitB6: 37
-    phosphorus: 36
-    selenium: 32
+    vitK: 69
+    niacin: 45
+    vitB6: 38
+    phosphorus: 35
     magnesium: 28
-    zinc: 26
-    vitE: 21
-    calcium: 20
-    thiamin: 19
-    riboflavin: 19
+    selenium: 28
+    zinc: 24
+    vitE: 20
+    thiamin: 20
+    pantothenicAcid: 19
     iron: 19
+    calcium: 18
     potassium: 18
-    pantothenicAcid: 17
-    vitB12: 16
+    riboflavin: 17
+    vitA: 13
     folate: 13
-    vitA: 12
     vitC: 12
   processing:
-    minimallyProcessedPct: 84.6
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

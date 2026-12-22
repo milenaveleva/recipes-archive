@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 7 g instant dried yeast
@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: instant dried yeast
     grams: 7
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp salt
@@ -60,7 +60,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 470 ml sunflower oil, for deep-frying
@@ -71,7 +71,7 @@ ingredients:
     note: for deep-frying
     grams: 433
     milliliters: 470
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.15
     cooking: fried
@@ -90,7 +90,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: fried
   - raw: 50 g Parmesan cheese
@@ -124,86 +124,93 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 935
-    energyKj: 3914
-    protein_g: 37.4
-    fat_g: 47
-    satFat_g: 15.6
-    carbs_g: 96.2
-    fiber_g: 12.6
-    sugar_g: 2.2
-    sodium_mg: 1671
-    availableCarb_g: 83.6
+    energyKcal: 948
+    energyKj: 3967
+    protein_g: 38.5
+    fat_g: 46.5
+    satFat_g: 15.9
+    carbs_g: 95.1
+    fiber_g: 13.9
+    sugar_g: 0.8
+    sodium_mg: 1628
+    availableCarb_g: 81.2
   glycemic:
-    gi: 66
-    gl: 55
+    gi: 67
+    gl: 54
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: D
     points: 14
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 3
     band: low
-    nrf: 21.3
-    nr: 37.4
-    lim: 16.1
+    nrf: 21.7
+    nr: 37.6
+    lim: 15.9
     penalties:
       satFat: 8.4
       freeSugar: 0
-      sodium: 7.8
-    coverage: 0.99
+      sodium: 7.5
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 46
+        pct: 49
       - name: "sunflower oil"
-        pct: 22
+        pct: 21
       - name: "mozzarella"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 70
-    calcium: 45
-    magnesium: 44
-    vitB12: 42
-    iron: 32
-    riboflavin: 29
-    phosphorus: 29
-    selenium: 28
-    vitA: 22
-    zinc: 20
-    potassium: 16
-    vitK: 11
+    manganese: 199
+    selenium: 72
+    vitE: 71
+    copper: 67
+    phosphorus: 62
+    thiamin: 57
+    zinc: 57
+    riboflavin: 50
+    magnesium: 48
+    niacin: 45
+    calcium: 40
+    vitB12: 36
+    iron: 29
+    vitA: 27
+    vitB6: 25
+    pantothenicAcid: 24
+    folate: 22
+    potassium: 14
+    vitK: 13
   processing:
-    minimallyProcessedPct: 68.5
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.043
+    load: 6.054
     ratios:
-      oligos: 5.949
+      oligos: 5.961
       fructose: 0
-      polyols: 0.001
+      polyols: 0
       lactose: 0.188
     perServing:
-      fructan_g: 1.342
-      gos_g: 0.442
+      fructan_g: 1.343
+      gos_g: 0.445
       excessFructose_g: 0
       lactose_g: 0.188
       sorbitol_g: 0
@@ -216,8 +223,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

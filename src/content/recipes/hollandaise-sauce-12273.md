@@ -38,7 +38,7 @@ ingredients:
     item: white wine vinegar
     grams: 30
     milliliters: 29.5736
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: boiled
   - raw: 4 tbsp vegetable broth
@@ -99,14 +99,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 373
-    energyKj: 1562
+    energyKj: 1560
     protein_g: 2.1
     fat_g: 40.5
     satFat_g: 6.4
     carbs_g: 1
     fiber_g: 0
     sugar_g: 0.3
-    sodium_mg: 118
+    sodium_mg: 89
     availableCarb_g: 1
   glycemic:
     gi: 10
@@ -129,13 +129,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5
-    nr: 14.9
-    lim: 10
+    nrf: 5.4
+    nr: 15
+    lim: 9.7
     penalties:
       satFat: 8.5
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -158,16 +158,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.151
+    load: 0.15
     ratios:
       oligos: 0.125
-      fructose: 0.043
+      fructose: 0.042
       polyols: 0
       lactose: 0.009
     perServing:
       fructan_g: 0.024
       gos_g: 0.001
-      excessFructose_g: 0.007
+      excessFructose_g: 0.006
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
@@ -175,8 +175,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

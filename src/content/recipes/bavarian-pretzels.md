@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 15
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 250 ml lukewarm water
@@ -87,15 +87,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 162
-    energyKj: 680
-    protein_g: 6.1
+    energyKj: 677
+    protein_g: 5.8
     fat_g: 2.9
     satFat_g: 0.4
-    carbs_g: 28.1
-    fiber_g: 4
+    carbs_g: 28.3
+    fiber_g: 4.1
     sugar_g: 1.5
     sodium_mg: 320
-    availableCarb_g: 24.1
+    availableCarb_g: 24.2
   glycemic:
     gi: 69
     gl: 17
@@ -103,13 +103,13 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: C
     points: 9
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
@@ -117,17 +117,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 35.2
+    nrf: 22.2
+    nr: 33.8
     lim: 11.6
     penalties:
       satFat: 1.3
       freeSugar: 1.7
       sodium: 8.6
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 85
+        pct: 86
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,12 +136,11 @@ nutrition:
     manganese: 58
     copper: 19
     selenium: 16
-    thiamin: 13
-    magnesium: 13
-    niacin: 12
+    thiamin: 14
+    niacin: 13
+    magnesium: 12
+    zinc: 12
     phosphorus: 11
-    zinc: 11
-    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -151,15 +150,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.065
+    load: 2.074
     ratios:
-      oligos: 1.776
+      oligos: 1.785
       fructose: 0.577
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.401
-      gos_g: 0.132
+      fructan_g: 0.402
+      gos_g: 0.133
       excessFructose_g: 0.086
       lactose_g: 0
       sorbitol_g: 0
@@ -169,6 +168,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

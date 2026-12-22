@@ -22,7 +22,7 @@ ingredients:
     unit: small
     item: whole-wheat tortillas
     grams: 300
-    fdcId: 87007258
+    fdcId: 174081
     matchConfidence: high
     cooking: fried
   - raw: 1 head iceberg lettuce
@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: fresh pineapple
     grams: 280
-    fdcId: 89028923
+    fdcId: 169124
     matchConfidence: high
     cooking: raw
   - raw: 1 mango
@@ -135,93 +135,96 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1785
-    protein_g: 21.3
-    fat_g: 9.9
-    satFat_g: 2.3
-    carbs_g: 63.9
-    fiber_g: 8.8
-    sugar_g: 21.6
-    sodium_mg: 1170
-    availableCarb_g: 55
+    energyKcal: 441
+    energyKj: 1845
+    protein_g: 21.6
+    fat_g: 12.1
+    satFat_g: 4.5
+    carbs_g: 64.9
+    fiber_g: 11.4
+    sugar_g: 23.6
+    sodium_mg: 1212
+    availableCarb_g: 53.5
   glycemic:
-    gi: 55
-    gl: 30
+    gi: 54
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 36
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.3
-    nr: 51.9
-    lim: 17.6
+    nrf: 40.7
+    nr: 60.4
+    lim: 19.7
     penalties:
-      satFat: 2.6
-      freeSugar: 3.1
-      sodium: 11.9
+      satFat: 5.1
+      freeSugar: 2.6
+      sodium: 12
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 54
+        pct: 53
       - name: "sliced smoked salmon trout"
-        pct: 20
-      - name: "mango"
-        pct: 7
+        pct: 19
+      - name: "fresh pineapple"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 74
+    selenium: 73
+    thiamin: 71
     vitB12: 67
-    vitC: 50
-    vitK: 33
-    vitB6: 29
-    niacin: 26
-    pantothenicAcid: 26
-    magnesium: 25
-    selenium: 22
-    folate: 20
-    potassium: 19
+    niacin: 51
+    folate: 49
+    vitB6: 47
+    copper: 46
+    manganese: 41
+    vitK: 36
+    phosphorus: 34
+    pantothenicAcid: 29
+    riboflavin: 27
+    magnesium: 26
+    zinc: 19
     vitE: 18
-    iron: 17
-    thiamin: 15
-    copper: 15
+    calcium: 18
+    iron: 18
+    potassium: 17
     vitD: 14
-    phosphorus: 13
-    manganese: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 22.8
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 25.4
+    ultraProcessedPct: 2.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.654
+    load: 16.478
     ratios:
-      oligos: 5.999
-      fructose: 11.625
+      oligos: 6.007
+      fructose: 13.445
       polyols: 0.006
       lactose: 0.045
     perServing:
-      fructan_g: 1.028
-      gos_g: 0.323
-      excessFructose_g: 1.744
+      fructan_g: 1.029
+      gos_g: 0.324
+      excessFructose_g: 2.017
       lactose_g: 0.045
       sorbitol_g: 0.001
       mannitol_g: 0

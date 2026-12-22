@@ -96,7 +96,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -131,16 +131,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1498
+    energyKcal: 359
+    energyKj: 1503
     protein_g: 11
-    fat_g: 23.4
+    fat_g: 23.5
     satFat_g: 6
     carbs_g: 32
     fiber_g: 8.8
     sugar_g: 22.4
-    sodium_mg: 269
-    availableCarb_g: 22.9
+    sodium_mg: 284
+    availableCarb_g: 22.8
   glycemic:
     gi: 48
     gl: 11
@@ -162,13 +162,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45
-    nr: 62.3
-    lim: 17.3
+    nrf: 44.8
+    nr: 62.2
+    lim: 17.4
     penalties:
       satFat: 8.3
       freeSugar: 5.7
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "pecans"
@@ -176,7 +176,7 @@ nutrition:
       - name: "goat cheese"
         pct: 23
       - name: "honey"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -197,7 +197,7 @@ nutrition:
     zinc: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 76.9
+    minimallyProcessedPct: 77.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -74,7 +74,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 250 ml vegetable stock
@@ -138,11 +138,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 920
+    energyKcal: 219
+    energyKj: 916
     protein_g: 5.8
     fat_g: 12.1
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 26
     fiber_g: 10.4
     sugar_g: 13
@@ -170,17 +170,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.8
-    nr: 99.1
-    lim: 18.3
+    nrf: 81.5
+    nr: 100.2
+    lim: 18.7
     penalties:
-      satFat: 2.9
+      satFat: 3.3
       freeSugar: 0.1
       sodium: 15.3
     coverage: 0.93
     energySources:
       - name: "sunflower oil"
-        pct: 42
+        pct: 41
       - name: "eggplant"
         pct: 23
       - name: "onions"
@@ -190,7 +190,7 @@ nutrition:
   micronutrients:
     vitC: 66
     vitK: 49
-    vitE: 40
+    vitE: 42
     manganese: 36
     copper: 33
     vitB6: 21
@@ -205,7 +205,7 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 91
-    ultraProcessedPct: 7.6
+    ultraProcessedPct: 7.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

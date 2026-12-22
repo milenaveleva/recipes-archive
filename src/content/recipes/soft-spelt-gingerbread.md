@@ -16,7 +16,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 400
-    fdcId: 89031226
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 100 g ground walnuts
@@ -106,14 +106,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 950
-    energyKj: 3976
-    protein_g: 20.8
-    fat_g: 46.2
-    satFat_g: 6
-    carbs_g: 121.6
-    fiber_g: 10.2
-    sugar_g: 48.4
+    energyKcal: 954
+    energyKj: 3993
+    protein_g: 19.4
+    fat_g: 47.1
+    satFat_g: 6.1
+    carbs_g: 122.4
+    fiber_g: 10.9
+    sugar_g: 47.7
     sodium_mg: 383
     availableCarb_g: 111.4
   glycemic:
@@ -123,7 +123,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 41
   nutriScore:
     grade: D
     points: 13
@@ -131,20 +131,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.7
-    nr: 23.3
+    nrf: 7
+    nr: 21.6
     lim: 14.6
     penalties:
       satFat: 3.2
       freeSugar: 9.7
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole spelt flour"
@@ -156,9 +156,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 44
-    iron: 43
-    vitE: 33
+    iron: 36
+    magnesium: 36
+    vitE: 32
     manganese: 32
     selenium: 15
     vitK: 13
@@ -174,16 +174,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.964
+    load: 22.013
     ratios:
-      oligos: 4.956
-      fructose: 19.484
+      oligos: 4.967
+      fructose: 19.529
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.039
-      gos_g: 0.447
-      excessFructose_g: 2.923
+      fructan_g: 1.042
+      gos_g: 0.448
+      excessFructose_g: 2.929
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,8 +196,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -30,7 +30,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp smoked paprika
@@ -64,11 +64,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 819
+    energyKcal: 195
+    energyKj: 815
     protein_g: 6.4
     fat_g: 14.4
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 15.4
     fiber_g: 6.6
     sugar_g: 6.2
@@ -95,13 +95,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 120.8
-    nr: 133.3
-    lim: 12.4
+    nrf: 122
+    nr: 135
+    lim: 12.9
     penalties:
-      satFat: 3.5
+      satFat: 4
       freeSugar: 0
-      sodium: 8.9
+      sodium: 9
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -112,8 +112,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 139
-    vitK: 39
-    vitE: 38
+    vitE: 40
+    vitK: 40
     pantothenicAcid: 36
     folate: 36
     vitB6: 31
@@ -162,7 +162,6 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

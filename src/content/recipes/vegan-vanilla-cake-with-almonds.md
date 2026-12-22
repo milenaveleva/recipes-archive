@@ -48,7 +48,7 @@ ingredients:
     item: sunflower oil
     grams: 69.1
     milliliters: 75
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -76,7 +76,7 @@ ingredients:
     note: for greasing the tin
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -103,11 +103,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1372
+    energyKcal: 327
+    energyKj: 1368
     protein_g: 4.9
     fat_g: 15.4
-    satFat_g: 1.5
+    satFat_g: 1.7
     carbs_g: 43.8
     fiber_g: 1.7
     sugar_g: 10
@@ -134,12 +134,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.2
-    nr: 24.9
-    lim: 8.7
+    nrf: 16.5
+    nr: 25.5
+    lim: 9
     penalties:
-      satFat: 2.3
-      freeSugar: 5.8
+      satFat: 2.6
+      freeSugar: 5.9
       sodium: 0.5
     coverage: 0.97
     energySources:
@@ -153,7 +153,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 79
-    vitE: 39
+    vitE: 41
     copper: 19
     vitB6: 18
     niacin: 16

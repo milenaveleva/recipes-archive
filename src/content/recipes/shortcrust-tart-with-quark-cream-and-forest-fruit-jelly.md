@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 175
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 7 tbsp extra virgin olive oil (6 tbsp for the pastry, 1 tbsp for the filling)
@@ -194,16 +194,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 953
-    protein_g: 8.8
+    energyKcal: 231
+    energyKj: 966
+    protein_g: 9.1
     fat_g: 11.4
     satFat_g: 1.5
-    carbs_g: 24.3
-    fiber_g: 3.3
-    sugar_g: 12.9
+    carbs_g: 24.2
+    fiber_g: 3.4
+    sugar_g: 12.7
     sodium_mg: 39
-    availableCarb_g: 21
+    availableCarb_g: 20.9
   glycemic:
     gi: 58
     gl: 12
@@ -226,47 +226,48 @@ nutrition:
     score: 4
     band: low
     nrf: 26.3
-    nr: 37
-    lim: 10.7
+    nr: 36.9
+    lim: 10.6
     penalties:
       satFat: 3.3
-      freeSugar: 6.7
+      freeSugar: 6.6
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "whole-wheat flour"
-        pct: 19
+        pct: 20
       - name: "plant-based whipping cream"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 21
+    manganese: 41
     vitE: 19
-    copper: 12
+    copper: 18
+    riboflavin: 12
+    phosphorus: 12
     vitK: 11
-    riboflavin: 11
     vitB12: 11
   processing:
-    minimallyProcessedPct: 71.6
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 72
+    ultraProcessedPct: 16.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.969
+    load: 11.968
     ratios:
-      oligos: 1.182
+      oligos: 1.179
       fructose: 3.288
       polyols: 7.398
       lactose: 1.385
     perServing:
-      fructan_g: 0.158
-      gos_g: 0.152
+      fructan_g: 0.157
+      gos_g: 0.151
       excessFructose_g: 0.493
       lactose_g: 1.385
       sorbitol_g: 1.476
@@ -279,7 +280,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

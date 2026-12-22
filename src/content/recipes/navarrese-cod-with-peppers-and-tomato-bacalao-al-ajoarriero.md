@@ -116,29 +116,29 @@ ingredients:
     quantity: 1
     item: whole-wheat baguette
     grams: 250
-    fdcId: 86000688
+    fdcId: 174091
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2044
+    energyKcal: 478
+    energyKj: 2000
     protein_g: 35.2
-    fat_g: 17.7
-    satFat_g: 2.7
-    carbs_g: 51.6
-    fiber_g: 6.2
-    sugar_g: 9.8
-    sodium_mg: 1175
-    availableCarb_g: 44.7
+    fat_g: 17.6
+    satFat_g: 2.5
+    carbs_g: 48.2
+    fiber_g: 7
+    sugar_g: 9.2
+    sodium_mg: 1086
+    availableCarb_g: 40.5
   glycemic:
-    gi: 45
-    gl: 20
+    gi: 48
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: 0
@@ -146,66 +146,67 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 7
     band: high
-    nrf: 58.6
-    nr: 71.9
-    lim: 13.3
+    nrf: 62.4
+    nr: 75
+    lim: 12.5
     penalties:
-      satFat: 2.8
-      freeSugar: 0.1
-      sodium: 10.5
+      satFat: 2.6
+      freeSugar: 0
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 33
+        pct: 31
       - name: "cod fillet"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 129
     vitK: 84
-    vitE: 40
-    copper: 38
-    manganese: 33
-    vitB6: 32
-    potassium: 24
-    thiamin: 23
-    magnesium: 21
-    iron: 19
+    copper: 43
+    thiamin: 40
+    vitE: 39
+    selenium: 38
+    vitB6: 35
+    folate: 32
+    niacin: 29
+    riboflavin: 26
+    magnesium: 25
+    potassium: 25
+    manganese: 19
     vitA: 18
-    niacin: 18
-    folate: 17
-    riboflavin: 16
-    pantothenicAcid: 16
-    phosphorus: 11
-    zinc: 10
+    iron: 18
+    phosphorus: 14
+    pantothenicAcid: 12
+    zinc: 12
   processing:
-    minimallyProcessedPct: 93.5
+    minimallyProcessedPct: 62
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.446
+    load: 10.361
     ratios:
-      oligos: 9.078
+      oligos: 8.993
       fructose: 2.476
       polyols: 0.26
       lactose: 0
     perServing:
-      fructan_g: 1.723
-      gos_g: 0.193
+      fructan_g: 1.708
+      gos_g: 0.183
       excessFructose_g: 0.371
       lactose_g: 0
       sorbitol_g: 0.052
@@ -220,7 +221,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

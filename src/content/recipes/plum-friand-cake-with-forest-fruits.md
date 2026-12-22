@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 60
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 120 g ground almonds
@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 5
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 300 g fresh plums
@@ -89,24 +89,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1273
-    protein_g: 11.9
-    fat_g: 15.1
+    energyKcal: 305
+    energyKj: 1275
+    protein_g: 11.6
+    fat_g: 15.2
     satFat_g: 2.2
-    carbs_g: 33.8
-    fiber_g: 5.3
-    sugar_g: 21
-    sodium_mg: 160
-    availableCarb_g: 27.9
+    carbs_g: 34
+    fiber_g: 5.2
+    sugar_g: 20.9
+    sodium_mg: 127
+    availableCarb_g: 28.1
   glycemic:
-    gi: 59
+    gi: 57
     gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 44
   nutriScore:
     grade: B
     points: 2
@@ -120,13 +120,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.4
-    nr: 48.4
-    lim: 14
+    nrf: 36.5
+    nr: 50
+    lim: 13.5
     penalties:
       satFat: 3.6
       freeSugar: 8.1
-      sodium: 2.3
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "ground almonds"
@@ -138,20 +138,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 52
-    vitE: 40
-    copper: 38
-    selenium: 29
+    vitE: 41
+    manganese: 36
+    copper: 31
     riboflavin: 27
-    phosphorus: 23
+    selenium: 24
+    phosphorus: 21
     magnesium: 19
     choline: 18
-    pantothenicAcid: 14
-    zinc: 14
+    pantothenicAcid: 13
+    iron: 13
     vitB12: 12
-    iron: 12
-    vitC: 10
-    niacin: 10
+    calcium: 12
+    zinc: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -163,13 +162,13 @@ nutrition:
     lowFodmap: false
     load: 9.608
     ratios:
-      oligos: 0.984
+      oligos: 0.986
       fructose: 5.865
       polyols: 3.25
       lactose: 0
     perServing:
-      fructan_g: 0.224
-      gos_g: 0.067
+      fructan_g: 0.225
+      gos_g: 0.068
       excessFructose_g: 0.88
       lactose_g: 0
       sorbitol_g: 0.65
@@ -183,7 +182,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

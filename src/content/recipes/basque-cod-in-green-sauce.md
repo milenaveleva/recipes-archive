@@ -50,7 +50,7 @@ ingredients:
     item: whole-wheat flour
     grams: 7.5
     milliliters: 14.7868
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 100 ml vegetable broth
@@ -125,23 +125,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 232
-    energyKj: 969
+    energyKj: 970
     protein_g: 25.1
-    fat_g: 11
+    fat_g: 11.1
     satFat_g: 1.6
     carbs_g: 8.8
-    fiber_g: 2.5
+    fiber_g: 2.7
     sugar_g: 2.7
     sodium_mg: 328
-    availableCarb_g: 6.3
+    availableCarb_g: 6.1
   glycemic:
-    gi: 30
+    gi: 29
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -2
@@ -149,15 +149,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 47.9
-    nr: 57.7
+    nrf: 48.4
+    nr: 58.2
     lim: 9.8
     penalties:
       satFat: 3.4
@@ -193,14 +193,14 @@ nutrition:
     lowFodmap: false
     load: 5.133
     ratios:
-      oligos: 4.754
-      fructose: 0.758
+      oligos: 4.757
+      fructose: 0.752
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.916
+      fructan_g: 0.917
       gos_g: 0.044
-      excessFructose_g: 0.114
+      excessFructose_g: 0.113
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -213,7 +213,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

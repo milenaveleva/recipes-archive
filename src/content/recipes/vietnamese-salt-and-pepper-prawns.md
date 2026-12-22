@@ -98,7 +98,7 @@ ingredients:
     note: for frying
     grams: 54.5
     milliliters: 59.1472
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.35
     cooking: fried
@@ -131,10 +131,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 625
-    energyKj: 2616
+    energyKj: 2613
     protein_g: 23
     fat_g: 20.5
-    satFat_g: 3
+    satFat_g: 3.1
     carbs_g: 89.1
     fiber_g: 5.3
     sugar_g: 10
@@ -155,34 +155,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 3
     band: low
-    nrf: 21.9
-    nr: 35.4
-    lim: 13.5
+    nrf: 22
+    nr: 35.6
+    lim: 13.6
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 2
       sodium: 9.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
         pct: 47
-      - name: "sunflower oil"
-        pct: 14
       - name: "raw prawns"
-        pct: 12
+        pct: 13
+      - name: "sunflower oil"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 117
-    vitK: 61
-    vitE: 45
+    vitK: 62
+    vitE: 46
     copper: 40
     magnesium: 39
     thiamin: 35

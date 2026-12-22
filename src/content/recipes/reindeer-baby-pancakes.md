@@ -49,7 +49,7 @@ ingredients:
     item: sunflower oil
     grams: 4.6
     milliliters: 5
-    fdcId: 84006189
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 10 g vegetables, such as cucumber, for decorating
@@ -86,7 +86,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 117
-    energyKj: 491
+    energyKj: 489
     protein_g: 5.2
     fat_g: 6.6
     satFat_g: 2
@@ -116,8 +116,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.8
-    nr: 39.7
+    nrf: 24
+    nr: 37.9
     lim: 13.9
     penalties:
       satFat: 8.5
@@ -126,9 +126,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "egg"
-        pct: 30
+        pct: 31
       - name: "sunflower oil"
-        pct: 18
+        pct: 17
       - name: "cheese"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -137,10 +137,9 @@ nutrition:
     selenium: 19
     riboflavin: 12
     choline: 12
-    vitE: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 66.7
+    minimallyProcessedPct: 66.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -167,8 +166,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

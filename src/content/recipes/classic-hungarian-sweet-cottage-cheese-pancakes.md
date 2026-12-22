@@ -61,7 +61,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp sunflower oil, for greasing the pan
@@ -72,7 +72,7 @@ ingredients:
     note: for greasing the pan
     grams: 20.4
     milliliters: 22.1802
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -93,7 +93,7 @@ ingredients:
     item: quark
     note: túró
     grams: 500
-    fdcId: 85000070
+    fdcId: 83120174
     matchConfidence: medium
     cooking: raw
   - raw: 150 g plant-based sour cream
@@ -137,94 +137,93 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2906
-    protein_g: 23.3
-    fat_g: 34.5
-    satFat_g: 13.8
-    carbs_g: 73.3
+    energyKcal: 557
+    energyKj: 2331
+    protein_g: 32.9
+    fat_g: 15
+    satFat_g: 2.2
+    carbs_g: 73.4
     fiber_g: 7
-    sugar_g: 24
-    sodium_mg: 152
-    availableCarb_g: 66.3
+    sugar_g: 24.8
+    sodium_mg: 172
+    availableCarb_g: 66.4
   glycemic:
-    gi: 63
-    gl: 42
+    gi: 61
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 13.8
-    nr: 29.5
-    lim: 15.7
+    score: 4
+    band: low
+    nrf: 27.5
+    nr: 36.8
+    lim: 9.2
     penalties:
-      satFat: 10
-      freeSugar: 4.8
-      sodium: 1
+      satFat: 2
+      freeSugar: 5.9
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 42
       - name: "quark"
-        pct: 33
+        pct: 17
       - name: "sunflower oil"
-        pct: 12
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 106
+    copper: 49
+    phosphorus: 45
     riboflavin: 44
+    vitB12: 44
     selenium: 42
-    copper: 41
-    phosphorus: 36
-    vitE: 35
-    vitB12: 28
-    vitA: 27
-    zinc: 27
-    magnesium: 26
-    thiamin: 25
-    niacin: 23
-    pantothenicAcid: 20
+    zinc: 34
+    vitE: 33
+    thiamin: 27
+    magnesium: 27
+    pantothenicAcid: 25
+    folate: 23
+    niacin: 22
+    vitB6: 18
     iron: 17
     choline: 15
-    vitB6: 14
-    folate: 14
-    calcium: 13
+    calcium: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 7.3
+    minimallyProcessedPct: 74.4
+    ultraProcessedPct: 9.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.726
+    load: 11.107
     ratios:
       oligos: 3.487
       fructose: 6.948
       polyols: 0
-      lactose: 4.068
+      lactose: 4.829
     perServing:
       fructan_g: 0.702
       gos_g: 0.343
       excessFructose_g: 1.042
-      lactose_g: 4.068
+      lactose_g: 4.829
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -233,13 +232,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

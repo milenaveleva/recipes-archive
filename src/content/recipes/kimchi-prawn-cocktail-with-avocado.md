@@ -39,7 +39,7 @@ ingredients:
     note: 10%
     grams: 35
     milliliters: 29.5736
-    fdcId: 86001764
+    fdcId: 171304
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp ketchup, unsweetened
@@ -123,16 +123,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 627
-    protein_g: 15.4
-    fat_g: 7.7
-    satFat_g: 1.8
-    carbs_g: 5.6
+    energyKcal: 148
+    energyKj: 618
+    protein_g: 15.8
+    fat_g: 7.4
+    satFat_g: 1.6
+    carbs_g: 5.5
     fiber_g: 2
     sugar_g: 2
-    sodium_mg: 266
-    availableCarb_g: 3.6
+    sodium_mg: 262
+    availableCarb_g: 3.5
   glycemic:
     gi: 20
     gl: 1
@@ -154,21 +154,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.3
-    nr: 63.6
-    lim: 14.3
+    nrf: 50.6
+    nr: 64.3
+    lim: 13.7
     penalties:
-      satFat: 6
+      satFat: 5.4
       freeSugar: 0.6
       sodium: 7.7
     coverage: 0.98
     energySources:
       - name: "ripe avocado"
-        pct: 40
+        pct: 41
       - name: "peeled raw prawns"
-        pct: 35
+        pct: 36
       - name: "Greek yogurt"
-        pct: 13
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -177,9 +177,10 @@ nutrition:
     pantothenicAcid: 12
     phosphorus: 12
     vitC: 11
-    vitE: 11
     folate: 11
     zinc: 11
+    vitE: 10
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
@@ -189,17 +190,17 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.595
+    load: 0.565
     ratios:
       oligos: 0.118
       fructose: 0.085
       polyols: 0.015
-      lactose: 0.486
+      lactose: 0.456
     perServing:
       fructan_g: 0.02
       gos_g: 0.003
       excessFructose_g: 0.013
-      lactose_g: 0.486
+      lactose_g: 0.456
       sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

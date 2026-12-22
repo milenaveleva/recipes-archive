@@ -53,7 +53,7 @@ ingredients:
     item: apples
     note: unpeeled
     grams: 250
-    fdcId: 84000091
+    fdcId: 171688
     matchConfidence: high
     cooking: raw
   - raw: 150 g carrot (about 1 medium)
@@ -112,24 +112,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1149
-    protein_g: 9.8
-    fat_g: 7.9
+    energyKcal: 269
+    energyKj: 1126
+    protein_g: 9.7
+    fat_g: 7.8
     satFat_g: 4.2
-    carbs_g: 42.5
+    carbs_g: 41.8
     fiber_g: 7.2
-    sugar_g: 14.7
-    sodium_mg: 272
-    availableCarb_g: 35
+    sugar_g: 13.6
+    sodium_mg: 271
+    availableCarb_g: 34.1
   glycemic:
-    gi: 63
-    gl: 22
+    gi: 58
+    gl: 20
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
@@ -137,41 +137,41 @@ nutrition:
     version: "2023"
     coverage: 0.94
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 58.2
-    nr: 70.6
-    lim: 12.5
+    nrf: 59.3
+    nr: 72
+    lim: 12.7
     penalties:
-      satFat: 8.1
+      satFat: 8.3
       freeSugar: 0.1
-      sodium: 4.3
+      sodium: 4.4
     coverage: 0.94
     energySources:
       - name: "waxy potatoes"
-        pct: 35
+        pct: 36
       - name: "fat-free Greek yogurt"
-        pct: 22
-      - name: "apples"
-        pct: 14
+        pct: 23
+      - name: "eggs"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 46
+    vitA: 47
+    vitK: 41
     vitC: 40
-    vitK: 40
     vitB6: 31
     copper: 28
     potassium: 19
     thiamin: 18
     riboflavin: 18
+    manganese: 17
     choline: 16
     selenium: 16
-    manganese: 16
     pantothenicAcid: 15
     niacin: 14
     folate: 14
@@ -189,18 +189,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.899
+    load: 17.867
     ratios:
       oligos: 4.524
-      fructose: 18.819
-      polyols: 0.817
+      fructose: 14.944
+      polyols: 0.661
       lactose: 0
     perServing:
       fructan_g: 0.875
       gos_g: 0.03
-      excessFructose_g: 2.823
+      excessFructose_g: 2.242
       lactose_g: 0
-      sorbitol_g: 0.25
+      sorbitol_g: 0.188
       mannitol_g: 0.077
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: mozzarella cheese
     grams: 60
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 5 g fresh thyme
@@ -112,19 +112,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1917
-    protein_g: 15.4
-    fat_g: 13.4
+    energyKcal: 452
+    energyKj: 1891
+    protein_g: 14.8
+    fat_g: 13.1
     satFat_g: 4.6
-    carbs_g: 74.1
+    carbs_g: 73.8
     fiber_g: 7.4
     sugar_g: 9.1
-    sodium_mg: 648
-    availableCarb_g: 66.7
+    sodium_mg: 634
+    availableCarb_g: 66.4
   glycemic:
     gi: 56
-    gl: 38
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -144,8 +144,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.7
-    nr: 71.8
+    nrf: 61.3
+    nr: 72.5
     lim: 11.2
     penalties:
       satFat: 5
@@ -154,36 +154,34 @@ nutrition:
     coverage: 1
     energySources:
       - name: "gnocchi"
-        pct: 48
+        pct: 49
       - name: "butternut squash"
         pct: 20
       - name: "mozzarella cheese"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 119
+    vitA: 121
     vitC: 45
     vitE: 30
-    manganese: 28
-    vitB6: 25
+    manganese: 27
+    vitB6: 26
     magnesium: 24
     copper: 23
-    calcium: 22
+    calcium: 20
     potassium: 20
     thiamin: 18
-    pantothenicAcid: 17
-    phosphorus: 16
+    pantothenicAcid: 18
     niacin: 15
+    phosphorus: 15
     folate: 13
     iron: 12
-    selenium: 12
+    riboflavin: 11
     zinc: 11
-    riboflavin: 10
-    vitB12: 10
   processing:
-    minimallyProcessedPct: 29.2
-    ultraProcessedPct: 5.8
+    minimallyProcessedPct: 29.6
+    ultraProcessedPct: 5.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

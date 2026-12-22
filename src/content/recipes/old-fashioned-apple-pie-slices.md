@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 40 g honey
@@ -132,16 +132,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1481
-    protein_g: 9.6
-    fat_g: 10.4
-    satFat_g: 1.6
-    carbs_g: 59.4
-    fiber_g: 8.6
-    sugar_g: 17.5
+    energyKcal: 365
+    energyKj: 1526
+    protein_g: 10.5
+    fat_g: 10.5
+    satFat_g: 1.7
+    carbs_g: 59.2
+    fiber_g: 8.9
+    sugar_g: 17
     sodium_mg: 161
-    availableCarb_g: 49.8
+    availableCarb_g: 49.3
   glycemic:
     gi: 60
     gl: 30
@@ -152,60 +152,66 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
     nrf: 28
-    nr: 34.2
-    lim: 6.2
+    nr: 34.1
+    lim: 6.1
     penalties:
       satFat: 2.3
-      freeSugar: 2
-      sodium: 2
+      freeSugar: 1.9
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
-      - name: "extra virgin olive oil"
-        pct: 19
+        pct: 42
       - name: "apples"
+        pct: 18
+      - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 25
-    magnesium: 18
-    vitE: 16
+    manganese: 90
+    selenium: 32
+    copper: 32
+    thiamin: 22
+    phosphorus: 22
+    niacin: 19
+    magnesium: 19
+    zinc: 17
+    vitE: 15
     iron: 14
-    selenium: 14
-    copper: 11
-    phosphorus: 10
+    riboflavin: 12
+    vitB6: 12
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 84.5
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 85
+    ultraProcessedPct: 15
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.659
+    load: 34.654
     ratios:
-      oligos: 2.368
+      oligos: 2.358
       fructose: 31.592
       polyols: 1.875
       lactose: 0.016
     perServing:
-      fructan_g: 0.503
-      gos_g: 0.207
+      fructan_g: 0.501
+      gos_g: 0.206
       excessFructose_g: 4.739
       lactose_g: 0.016
       sorbitol_g: 0.375
@@ -221,7 +227,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

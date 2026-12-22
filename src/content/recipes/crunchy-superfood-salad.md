@@ -61,7 +61,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 7 g garlic, crushed
@@ -128,7 +128,7 @@ ingredients:
     unit: g
     item: desiccated coconut
     grams: 30
-    fdcId: 86000704
+    fdcId: 170170
     matchConfidence: medium
     cooking: raw
   - raw: 10 g black sesame seeds
@@ -170,45 +170,45 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1205
-    protein_g: 8.7
-    fat_g: 20.6
-    satFat_g: 6.3
-    carbs_g: 23.2
-    fiber_g: 10.4
-    sugar_g: 11
-    sodium_mg: 156
-    availableCarb_g: 11.9
+    energyKcal: 291
+    energyKj: 1217
+    protein_g: 8.8
+    fat_g: 21
+    satFat_g: 6.6
+    carbs_g: 22.9
+    fiber_g: 9.7
+    sugar_g: 11.2
+    sodium_mg: 172
+    availableCarb_g: 12.2
   glycemic:
-    gi: 41
+    gi: 43
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 50
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 8
     band: high
-    nrf: 78.6
-    nr: 92.9
-    lim: 14.3
+    nrf: 76.6
+    nr: 91.5
+    lim: 14.9
     penalties:
-      satFat: 10.9
+      satFat: 11.3
       freeSugar: 1
-      sodium: 2.4
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -222,7 +222,7 @@ nutrition:
   micronutrients:
     vitK: 334
     vitC: 82
-    manganese: 79
+    manganese: 80
     copper: 48
     riboflavin: 31
     vitE: 29
@@ -230,16 +230,16 @@ nutrition:
     magnesium: 28
     folate: 23
     thiamin: 20
+    vitB6: 20
     phosphorus: 20
-    vitB6: 19
-    calcium: 16
+    calcium: 17
     iron: 16
     zinc: 16
     potassium: 14
     niacin: 13
-    pantothenicAcid: 12
+    pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 99.7
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -247,16 +247,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.784
+    load: 20.685
     ratios:
-      oligos: 2.626
-      fructose: 13.63
-      polyols: 5.84
+      oligos: 2.627
+      fructose: 13.53
+      polyols: 5.841
       lactose: 0
     perServing:
-      fructan_g: 0.481
+      fructan_g: 0.482
       gos_g: 0.139
-      excessFructose_g: 2.045
+      excessFructose_g: 2.03
       lactose_g: 0
       sorbitol_g: 1.168
       mannitol_g: 0

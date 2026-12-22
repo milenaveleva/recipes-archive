@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: parsley root
     grams: 200
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 40
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 100 g trappista cheese, grated
@@ -136,7 +136,7 @@ ingredients:
     note: for shallow frying
     grams: 92.1
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.25
     cooking: fried
@@ -151,43 +151,43 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1648
-    protein_g: 17.7
-    fat_g: 19.1
-    satFat_g: 7.1
-    carbs_g: 40.2
-    fiber_g: 8.8
-    sugar_g: 10.5
+    energyKcal: 396
+    energyKj: 1659
+    protein_g: 18.3
+    fat_g: 19.2
+    satFat_g: 7.3
+    carbs_g: 39.2
+    fiber_g: 7.6
+    sugar_g: 9.5
     sodium_mg: 1010
-    availableCarb_g: 31
+    availableCarb_g: 31.2
   glycemic:
-    gi: 53
-    gl: 16
+    gi: 55
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 7
     band: high
-    nrf: 52.8
-    nr: 73.5
+    nrf: 58.1
+    nr: 78.8
     lim: 20.7
     penalties:
-      satFat: 9
+      satFat: 9.2
       freeSugar: 0.5
       sodium: 11.1
     coverage: 1
@@ -202,48 +202,48 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 96
-    vitK: 94
-    manganese: 44
-    selenium: 34
-    vitE: 29
-    copper: 28
-    riboflavin: 27
-    phosphorus: 27
-    calcium: 24
-    zinc: 22
-    vitC: 21
-    vitB6: 21
-    folate: 20
-    magnesium: 19
-    thiamin: 18
-    niacin: 18
-    pantothenicAcid: 18
+    vitK: 85
+    manganese: 56
+    selenium: 38
+    vitC: 35
+    vitE: 35
+    copper: 29
+    phosphorus: 28
+    riboflavin: 25
+    calcium: 25
+    zinc: 24
+    magnesium: 21
+    vitB6: 20
+    thiamin: 19
+    iron: 18
+    potassium: 18
+    niacin: 17
+    pantothenicAcid: 17
     vitB12: 17
-    potassium: 17
-    iron: 16
-    choline: 15
+    choline: 16
+    folate: 15
   processing:
-    minimallyProcessedPct: 53.4
-    ultraProcessedPct: 21.7
+    minimallyProcessedPct: 53.7
+    ultraProcessedPct: 21.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.793
+    load: 11.32
     ratios:
-      oligos: 9.201
-      fructose: 2.081
-      polyols: 1.011
+      oligos: 8.536
+      fructose: 2.414
+      polyols: 3.061
       lactose: 0.093
     perServing:
-      fructan_g: 1.684
-      gos_g: 0.287
-      excessFructose_g: 0.312
+      fructan_g: 1.554
+      gos_g: 0.284
+      excessFructose_g: 0.362
       lactose_g: 0.093
       sorbitol_g: 0.002
-      mannitol_g: 0.2
+      mannitol_g: 0.61
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -254,6 +254,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

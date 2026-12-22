@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 210
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1 egg yolk
@@ -149,27 +149,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1607
-    protein_g: 13.7
-    fat_g: 25.3
+    energyKcal: 389
+    energyKj: 1626
+    protein_g: 14.2
+    fat_g: 25.6
     satFat_g: 8.3
-    carbs_g: 27
-    fiber_g: 2.1
+    carbs_g: 26.4
+    fiber_g: 3.9
     sugar_g: 2.4
-    sodium_mg: 222
-    availableCarb_g: 25
+    sodium_mg: 223
+    availableCarb_g: 22.5
   glycemic:
-    gi: 54
-    gl: 13
+    gi: 52
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -181,11 +181,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.4
-    nr: 33.7
-    lim: 13.3
+    nrf: 25.3
+    nr: 38.5
+    lim: 13.2
     penalties:
-      satFat: 10.8
+      satFat: 10.7
       freeSugar: 0
       sodium: 2.5
     coverage: 1
@@ -193,31 +193,34 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 30
       - name: "whole-wheat flour"
-        pct: 24
+        pct: 25
       - name: "ricotta"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 54
-    manganese: 53
+    manganese: 47
     vitK: 45
+    selenium: 36
     riboflavin: 27
     phosphorus: 24
-    copper: 22
+    copper: 23
     vitA: 20
     vitB12: 20
     vitE: 19
-    calcium: 17
-    zinc: 17
-    vitB6: 15
+    zinc: 19
+    calcium: 18
+    magnesium: 15
     vitC: 14
     pantothenicAcid: 14
     choline: 14
     thiamin: 13
-    niacin: 11
+    vitB6: 13
+    niacin: 12
+    iron: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 67.4
+    minimallyProcessedPct: 67.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -225,16 +228,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.651
+    load: 2.657
     ratios:
-      oligos: 2.222
-      fructose: 0.706
+      oligos: 2.272
+      fructose: 0.618
       polyols: 0
       lactose: 0.151
     perServing:
-      fructan_g: 0.471
-      gos_g: 0.093
-      excessFructose_g: 0.106
+      fructan_g: 0.482
+      gos_g: 0.096
+      excessFructose_g: 0.093
       lactose_g: 0.151
       sorbitol_g: 0
       mannitol_g: 0

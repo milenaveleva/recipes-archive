@@ -44,7 +44,7 @@ ingredients:
     note: unsweetened
     grams: 50
     milliliters: 50
-    fdcId: 86001692
+    fdcId: 9000101
     matchConfidence: medium
     cooking: raw
   - raw: 2 tsp almond butter
@@ -85,24 +85,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 870
-    protein_g: 3.7
-    fat_g: 6
-    satFat_g: 0.7
-    carbs_g: 40.1
+    energyKcal: 200
+    energyKj: 835
+    protein_g: 3.6
+    fat_g: 5.5
+    satFat_g: 0.5
+    carbs_g: 39.2
     fiber_g: 7.7
-    sugar_g: 25.5
-    sodium_mg: 14
-    availableCarb_g: 32.4
+    sugar_g: 25.2
+    sodium_mg: 21
+    availableCarb_g: 31.5
   glycemic:
-    gi: 51
+    gi: 52
     gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -3
@@ -110,61 +110,61 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 60.3
-    nr: 62.3
-    lim: 2
+    nrf: 62.7
+    nr: 64.4
+    lim: 1.8
     penalties:
-      satFat: 1.7
+      satFat: 1.3
       freeSugar: 0
-      sodium: 0.3
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "frozen unsweetened acai purée"
-        pct: 25
+        pct: 26
       - name: "banana"
-        pct: 25
-      - name: "almond butter"
+        pct: 26
+      - name: "mango"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 40
     manganese: 32
-    copper: 31
+    copper: 30
     vitB6: 21
     vitK: 18
-    vitE: 17
+    vitE: 16
     magnesium: 14
-    riboflavin: 13
     folate: 13
+    riboflavin: 12
     niacin: 12
     pantothenicAcid: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 94.3
-    ultraProcessedPct: 5.7
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 1.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.555
+    load: 12.126
     ratios:
-      oligos: 1.396
-      fructose: 12.857
+      oligos: 1.372
+      fructose: 11.44
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.274
-      gos_g: 0.045
-      excessFructose_g: 1.929
+      fructan_g: 0.266
+      gos_g: 0.046
+      excessFructose_g: 1.716
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -172,7 +172,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

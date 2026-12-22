@@ -98,7 +98,7 @@ ingredients:
     unit: g
     item: whole-grain cornmeal
     grams: 30
-    fdcId: 169750
+    fdcId: 169697
     matchConfidence: high
     cooking: baked
   - raw: 5 g thyme, fresh
@@ -139,24 +139,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1079
-    energyKj: 4516
-    protein_g: 47
-    fat_g: 64.3
-    satFat_g: 16.1
-    carbs_g: 86.3
-    fiber_g: 10.1
-    sugar_g: 23.9
-    sodium_mg: 1616
-    availableCarb_g: 76.2
+    energyKcal: 1074
+    energyKj: 4493
+    protein_g: 47.1
+    fat_g: 64.4
+    satFat_g: 16.2
+    carbs_g: 85
+    fiber_g: 10.4
+    sugar_g: 24.2
+    sodium_mg: 1606
+    availableCarb_g: 74.7
   glycemic:
     gi: 45
-    gl: 35
+    gl: 34
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 51
   nutriScore:
     grade: B
     points: 2
@@ -171,11 +171,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.8
-    nr: 43.8
-    lim: 14
+    nrf: 29.9
+    nr: 43.9
+    lim: 14.1
     penalties:
-      satFat: 7.5
+      satFat: 7.6
       freeSugar: 0
       sodium: 6.5
     coverage: 1
@@ -199,21 +199,21 @@ nutrition:
     calcium: 59
     manganese: 56
     choline: 54
-    vitA: 48
-    magnesium: 47
+    vitA: 49
     zinc: 47
     thiamin: 46
+    magnesium: 46
     vitB6: 43
     folate: 43
     vitB12: 43
-    iron: 39
+    iron: 38
     vitC: 36
     niacin: 31
     potassium: 29
     vitD: 10
   processing:
-    minimallyProcessedPct: 56.5
-    ultraProcessedPct: 25.3
+    minimallyProcessedPct: 56.3
+    ultraProcessedPct: 25.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -246,6 +246,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

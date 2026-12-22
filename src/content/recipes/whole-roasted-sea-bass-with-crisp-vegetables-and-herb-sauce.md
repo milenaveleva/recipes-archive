@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: leeks
     grams: 200
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: fried
   - raw: 200 g mixed mushrooms
@@ -181,24 +181,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 706
-    energyKj: 2952
-    protein_g: 45.9
+    energyKcal: 720
+    energyKj: 3013
+    protein_g: 46.2
     fat_g: 49.4
     satFat_g: 7.4
-    carbs_g: 22
-    fiber_g: 6.2
-    sugar_g: 6.7
-    sodium_mg: 493
-    availableCarb_g: 15.1
+    carbs_g: 25.4
+    fiber_g: 5.9
+    sugar_g: 6.5
+    sodium_mg: 502
+    availableCarb_g: 18.8
   glycemic:
-    gi: 27
-    gl: 4
+    gi: 37
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 34
   nutriScore:
     grade: A
     points: 0
@@ -206,52 +206,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
-    nr: 45.6
-    lim: 8.4
+    nrf: 37.3
+    nr: 45.5
+    lim: 8.2
     penalties:
-      satFat: 5.2
+      satFat: 5.1
       freeSugar: 0.1
       sodium: 3
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 54
       - name: "whole sea bass (about 400 g each)"
         pct: 30
-      - name: "new potatoes"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 147
-    vitK: 80
-    vitB6: 70
-    vitE: 57
+    vitK: 96
+    vitB6: 74
+    vitE: 59
     vitD: 55
-    vitC: 53
-    phosphorus: 40
-    pantothenicAcid: 31
-    magnesium: 31
-    niacin: 29
-    potassium: 29
+    vitC: 51
+    phosphorus: 41
+    magnesium: 34
+    pantothenicAcid: 32
+    niacin: 30
     riboflavin: 28
-    thiamin: 26
-    choline: 26
+    potassium: 28
+    thiamin: 27
+    choline: 27
     vitB12: 25
-    vitA: 16
-    iron: 14
+    manganese: 20
+    iron: 19
+    copper: 18
+    vitA: 17
+    folate: 16
     zinc: 13
-    copper: 13
-    folate: 12
-    manganese: 11
   processing:
     minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
@@ -261,15 +259,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.199
+    load: 19.49
     ratios:
-      oligos: 10.96
+      oligos: 17.251
       fructose: 2.939
       polyols: 1.539
       lactose: 0
     perServing:
-      fructan_g: 2.109
-      gos_g: 0.083
+      fructan_g: 3.327
+      gos_g: 0.123
       excessFructose_g: 0.441
       lactose_g: 0
       sorbitol_g: 0.032
@@ -284,7 +282,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -116,7 +116,7 @@ ingredients:
     note: for sautéing
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 85 ml sunflower oil, for frying
@@ -127,7 +127,7 @@ ingredients:
     note: for frying
     grams: 78.3
     milliliters: 85
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.3
     cooking: fried
@@ -142,11 +142,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1732
+    energyKcal: 413
+    energyKj: 1729
     protein_g: 18.9
     fat_g: 23
-    satFat_g: 7.6
+    satFat_g: 7.7
     carbs_g: 35.2
     fiber_g: 10.1
     sugar_g: 11
@@ -174,11 +174,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
-    nr: 53.5
-    lim: 20.4
+    nrf: 33.4
+    nr: 53.9
+    lim: 20.6
     penalties:
-      satFat: 9.1
+      satFat: 9.3
       freeSugar: 0.7
       sodium: 10.6
     coverage: 1
@@ -192,11 +192,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 81
+    vitK: 82
     manganese: 70
     selenium: 42
+    vitE: 41
     copper: 41
-    vitE: 39
     phosphorus: 29
     riboflavin: 28
     pantothenicAcid: 25
@@ -214,7 +214,7 @@ nutrition:
     iron: 16
     vitA: 13
   processing:
-    minimallyProcessedPct: 46.2
+    minimallyProcessedPct: 46.1
     ultraProcessedPct: 30.1
     band: highly-processed
     method: NOVA (energy-weighted)

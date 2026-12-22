@@ -38,7 +38,7 @@ ingredients:
     quantity: 2
     item: oranges
     grams: 260
-    fdcId: 169918
+    fdcId: 169097
     matchConfidence: high
     cooking: raw
   - raw: 100 g olives
@@ -112,23 +112,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 479
-    energyKj: 2002
-    protein_g: 12.2
+    energyKj: 2005
+    protein_g: 12.3
     fat_g: 18.7
     satFat_g: 2.7
-    carbs_g: 72.3
+    carbs_g: 72.4
     fiber_g: 10
-    sugar_g: 13.8
+    sugar_g: 13.9
     sodium_mg: 781
-    availableCarb_g: 62.3
+    availableCarb_g: 62.4
   glycemic:
-    gi: 61
-    gl: 38
+    gi: 59
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 1
@@ -143,8 +143,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.2
-    nr: 45.1
+    nrf: 36.5
+    nr: 46.4
     lim: 9.9
     penalties:
       satFat: 2.8
@@ -153,7 +153,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 25
       - name: "oranges"
@@ -162,9 +162,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 128
-    manganese: 98
-    copper: 57
-    vitC: 50
+    manganese: 99
+    copper: 58
+    vitC: 56
     niacin: 34
     zinc: 32
     magnesium: 28
@@ -174,8 +174,8 @@ nutrition:
     vitE: 24
     pantothenicAcid: 20
     selenium: 19
+    folate: 18
     vitB6: 16
-    folate: 16
     potassium: 15
     riboflavin: 10
   processing:
@@ -187,16 +187,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.561
+    load: 9.628
     ratios:
-      oligos: 9.092
-      fructose: 0.779
+      oligos: 9.097
+      fructose: 0.902
       polyols: 0.159
       lactose: 0
     perServing:
-      fructan_g: 1.761
+      fructan_g: 1.762
       gos_g: 0.419
-      excessFructose_g: 0.117
+      excessFructose_g: 0.135
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.032

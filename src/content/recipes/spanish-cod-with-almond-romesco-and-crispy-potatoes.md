@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 50
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 3 cloves garlic
@@ -76,7 +76,7 @@ ingredients:
     item: white wine vinegar
     grams: 15
     milliliters: 14.7868
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: raw
   - raw: 2 tsp smoked paprika
@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 705
-    energyKj: 2950
-    protein_g: 48.8
-    fat_g: 36.7
+    energyKcal: 712
+    energyKj: 2978
+    protein_g: 47.3
+    fat_g: 37.2
     satFat_g: 4.5
-    carbs_g: 52.3
-    fiber_g: 8.9
-    sugar_g: 9.2
-    sodium_mg: 260
-    availableCarb_g: 41.9
+    carbs_g: 53.4
+    fiber_g: 10.4
+    sugar_g: 9.4
+    sodium_mg: 227
+    availableCarb_g: 41.5
   glycemic:
     gi: 50
     gl: 21
@@ -141,7 +141,7 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -153,42 +153,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85
-    nr: 89.8
-    lim: 4.8
+    nrf: 86.1
+    nr: 90.7
+    lim: 4.6
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
-      - name: "cod fillet"
-        pct: 22
       - name: "potatoes"
         pct: 22
+      - name: "cod fillet"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 251
     vitK: 159
-    vitE: 83
-    vitB6: 65
-    magnesium: 47
-    potassium: 46
+    vitE: 94
+    vitB6: 67
+    copper: 65
+    manganese: 51
+    potassium: 47
+    magnesium: 46
+    riboflavin: 44
     vitA: 37
-    copper: 36
-    manganese: 28
-    iron: 27
-    niacin: 24
-    folate: 24
-    riboflavin: 23
-    pantothenicAcid: 22
-    thiamin: 20
-    phosphorus: 14
+    niacin: 29
+    iron: 28
+    folate: 27
+    pantothenicAcid: 24
+    thiamin: 23
+    phosphorus: 22
+    zinc: 18
     calcium: 12
-    zinc: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -198,16 +198,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.176
+    load: 5.179
     ratios:
-      oligos: 4.629
-      fructose: 0.784
-      polyols: 0.31
+      oligos: 4.633
+      fructose: 0.783
+      polyols: 0.311
       lactose: 0
     perServing:
       fructan_g: 0.94
       gos_g: 0.046
-      excessFructose_g: 0.118
+      excessFructose_g: 0.117
       lactose_g: 0
       sorbitol_g: 0.062
       mannitol_g: 0
@@ -218,6 +218,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

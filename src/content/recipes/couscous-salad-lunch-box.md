@@ -20,7 +20,7 @@ ingredients:
     item: whole-wheat couscous
     note: dry
     grams: 80
-    fdcId: 88214562
+    fdcId: 84003239
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp extra virgin olive oil
@@ -40,7 +40,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 50
-    fdcId: 168397
+    fdcId: 169214
     matchConfidence: medium
     cooking: raw
   - raw: 18 g red kidney beans, dry
@@ -123,27 +123,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2469
-    protein_g: 31.1
-    fat_g: 23.9
-    satFat_g: 12.1
-    carbs_g: 80
-    fiber_g: 26.1
-    sugar_g: 9
-    sodium_mg: 1319
-    availableCarb_g: 53.8
+    energyKcal: 672
+    energyKj: 2810
+    protein_g: 31.9
+    fat_g: 24.1
+    satFat_g: 12
+    carbs_g: 86.6
+    fiber_g: 9.1
+    sugar_g: 8.7
+    sodium_mg: 1276
+    availableCarb_g: 77.5
   glycemic:
-    gi: 58
-    gl: 31
+    gi: 57
+    gl: 44
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 93
   nutriScore:
-    grade: A
-    points: -4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -153,67 +153,67 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
-    band: moderate
-    nrf: 36.1
-    nr: 56.1
-    lim: 19.9
+    score: 2
+    band: poor
+    nrf: 19.2
+    nr: 36.4
+    lim: 17.2
     penalties:
-      satFat: 10.2
+      satFat: 9
       freeSugar: 0
-      sodium: 9.7
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "whole-wheat couscous"
-        pct: 35
+        pct: 42
       - name: "feta"
-        pct: 18
+        pct: 16
       - name: "sliced Edam"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    riboflavin: 49
     vitB12: 47
-    riboflavin: 42
+    manganese: 47
+    copper: 46
+    phosphorus: 45
     calcium: 36
-    iron: 34
-    phosphorus: 34
-    potassium: 33
-    zinc: 29
+    pantothenicAcid: 35
+    zinc: 35
+    niacin: 29
+    thiamin: 28
+    selenium: 28
+    vitB6: 27
     vitK: 26
-    copper: 25
-    magnesium: 23
-    folate: 22
-    vitB6: 21
+    folate: 26
+    magnesium: 25
     vitC: 20
-    selenium: 20
-    manganese: 19
+    iron: 20
     vitA: 18
-    thiamin: 18
-    pantothenicAcid: 18
-    vitE: 12
-    niacin: 11
+    potassium: 18
+    vitE: 11
   processing:
-    minimallyProcessedPct: 58
+    minimallyProcessedPct: 62.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 10
     band: high
     lowFodmap: false
-    load: 3.001
+    load: 6.379
     ratios:
-      oligos: 1.596
+      oligos: 5.258
       fructose: 1.533
-      polyols: 0.664
+      polyols: 0.697
       lactose: 0.012
     perServing:
-      fructan_g: 0.224
-      gos_g: 0.234
+      fructan_g: 1.078
+      gos_g: 0.491
       excessFructose_g: 0.23
       lactose_g: 0.012
-      sorbitol_g: 0.165
+      sorbitol_g: 0.179
       mannitol_g: 0.1
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -224,9 +224,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

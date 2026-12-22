@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 90
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp baking powder
@@ -95,7 +95,7 @@ ingredients:
     unit: g
     item: dark chocolate
     grams: 150
-    fdcId: 170272
+    fdcId: 170273
     matchConfidence: high
     cooking: raw
   - raw: 60 ml oat milk, unsweetened
@@ -111,79 +111,80 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 779
-    protein_g: 8
-    fat_g: 11.8
-    satFat_g: 3
-    carbs_g: 12.7
-    fiber_g: 1.3
-    sugar_g: 7.7
-    sodium_mg: 57
-    availableCarb_g: 11.4
+    energyKcal: 189
+    energyKj: 790
+    protein_g: 8.2
+    fat_g: 12.1
+    satFat_g: 3.2
+    carbs_g: 12.2
+    fiber_g: 1.5
+    sugar_g: 6.7
+    sodium_mg: 58
+    availableCarb_g: 10.6
   glycemic:
-    gi: 52
-    gl: 6
+    gi: 47
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 13
-    nr: 29
-    lim: 16
+    nrf: 15.9
+    nr: 31.2
+    lim: 15.3
     penalties:
-      satFat: 8.2
-      freeSugar: 6.5
+      satFat: 8.5
+      freeSugar: 5.4
       sodium: 1.3
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "dark chocolate"
-        pct: 23
+        pct: 24
       - name: "quark"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 18
-    vitB12: 14
+    copper: 25
+    vitB12: 15
+    manganese: 15
+    phosphorus: 14
     riboflavin: 13
-    phosphorus: 12
   processing:
-    minimallyProcessedPct: 61.1
-    ultraProcessedPct: 24.1
+    minimallyProcessedPct: 60.9
+    ultraProcessedPct: 24.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.258
+    load: 2.234
     ratios:
-      oligos: 0.228
+      oligos: 0.227
       fructose: 1.384
       polyols: 0
-      lactose: 1.452
+      lactose: 1.429
     perServing:
-      fructan_g: 0.051
+      fructan_g: 0.05
       gos_g: 0.018
       excessFructose_g: 0.208
-      lactose_g: 1.452
+      lactose_g: 1.429
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -196,7 +197,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

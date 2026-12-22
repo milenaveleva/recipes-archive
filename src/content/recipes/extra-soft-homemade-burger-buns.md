@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 30
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 25 g honey
@@ -98,21 +98,21 @@ ingredients:
     item: sunflower oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1081
-    protein_g: 9.4
+    energyKcal: 256
+    energyKj: 1071
+    protein_g: 8.4
     fat_g: 8.6
     satFat_g: 1.4
-    carbs_g: 36.3
-    fiber_g: 4.7
+    carbs_g: 36.8
+    fiber_g: 5
     sugar_g: 3.8
-    sodium_mg: 405
-    availableCarb_g: 31.6
+    sodium_mg: 404
+    availableCarb_g: 31.8
   glycemic:
     gi: 69
     gl: 22
@@ -126,22 +126,22 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 22.1
-    nr: 33.7
+    score: 2
+    band: poor
+    nrf: 19.5
+    nr: 31.2
     lim: 11.7
     penalties:
-      satFat: 2.9
+      satFat: 2.8
       freeSugar: 2
-      sodium: 6.8
-    coverage: 0.96
+      sodium: 6.9
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 63
@@ -154,32 +154,35 @@ nutrition:
   micronutrients:
     manganese: 70
     selenium: 25
-    copper: 24
-    magnesium: 17
-    thiamin: 16
-    iron: 15
-    phosphorus: 15
-    zinc: 15
-    niacin: 14
+    copper: 25
+    thiamin: 22
+    zinc: 18
+    niacin: 17
+    phosphorus: 16
+    magnesium: 15
+    folate: 12
+    pantothenicAcid: 11
+    iron: 11
     vitE: 10
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 95.1
-    ultraProcessedPct: 4.9
+    minimallyProcessedPct: 95
+    ultraProcessedPct: 5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.703
+    load: 2.73
     ratios:
-      oligos: 2.16
+      oligos: 2.189
       fructose: 1.081
-      polyols: 0.002
+      polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.481
-      gos_g: 0.167
+      fructan_g: 0.486
+      gos_g: 0.171
       excessFructose_g: 0.162
       lactose_g: 0.001
       sorbitol_g: 0
@@ -196,7 +199,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

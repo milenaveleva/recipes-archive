@@ -51,7 +51,7 @@ ingredients:
     item: corn tortillas
     note: about 12
     grams: 180
-    fdcId: 2758997
+    fdcId: 175036
     matchConfidence: high
     cooking: baked
   - raw: 15 g coriander, fresh
@@ -115,7 +115,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 170
-    fdcId: 82020066
+    fdcId: 169214
     matchConfidence: medium
     cooking: raw
   - raw: 50 g pickled jalapeños
@@ -169,24 +169,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1848
-    protein_g: 15.1
-    fat_g: 23.7
+    energyKcal: 427
+    energyKj: 1786
+    protein_g: 15.6
+    fat_g: 23.8
     satFat_g: 7.3
-    carbs_g: 45.9
-    fiber_g: 10.9
-    sugar_g: 9.1
-    sodium_mg: 623
-    availableCarb_g: 34.9
+    carbs_g: 43.1
+    fiber_g: 11.3
+    sugar_g: 8.6
+    sodium_mg: 614
+    availableCarb_g: 31.8
   glycemic:
-    gi: 48
-    gl: 17
+    gi: 41
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: 0
@@ -194,71 +194,71 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 7
     band: high
-    nrf: 47.6
-    nr: 62.8
-    lim: 15.2
+    nrf: 51.2
+    nr: 66.2
+    lim: 15
     penalties:
-      satFat: 8.3
-      freeSugar: 0.8
-      sodium: 6.1
-    coverage: 0.9
+      satFat: 8.6
+      freeSugar: 0.1
+      sodium: 6.3
+    coverage: 1
     energySources:
       - name: "grated cheddar"
+        pct: 24
+      - name: "corn tortillas"
         pct: 23
       - name: "avocado"
-        pct: 22
-      - name: "corn tortillas"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 56
-    folate: 42
-    copper: 37
-    magnesium: 34
-    manganese: 34
-    pantothenicAcid: 30
+    copper: 45
+    manganese: 40
+    folate: 39
+    magnesium: 35
+    phosphorus: 33
+    pantothenicAcid: 31
     vitA: 29
-    potassium: 27
+    riboflavin: 28
     vitK: 26
-    riboflavin: 24
-    calcium: 24
-    vitB6: 23
-    phosphorus: 22
-    zinc: 21
-    iron: 20
+    vitB6: 26
+    potassium: 26
+    zinc: 26
+    calcium: 25
+    iron: 21
+    selenium: 20
     vitE: 19
-    selenium: 15
-    thiamin: 13
-    niacin: 13
+    thiamin: 17
+    niacin: 17
   processing:
-    minimallyProcessedPct: 39.4
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 40.7
+    ultraProcessedPct: 5.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.676
+    load: 6.538
     ratios:
-      oligos: 4.834
+      oligos: 4.818
       fructose: 2.529
-      polyols: 1.036
+      polyols: 0.791
       lactose: 0.12
     perServing:
       fructan_g: 0.823
-      gos_g: 0.19
+      gos_g: 0.187
       excessFructose_g: 0.379
       lactose_g: 0.12
-      sorbitol_g: 0.207
+      sorbitol_g: 0.158
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -96,7 +96,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 40
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp ground nutmeg
@@ -131,24 +131,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1135
-    protein_g: 10
-    fat_g: 15.2
+    energyKcal: 273
+    energyKj: 1144
+    protein_g: 9.8
+    fat_g: 15.3
     satFat_g: 4.7
-    carbs_g: 25
-    fiber_g: 4
+    carbs_g: 25.1
+    fiber_g: 3.4
     sugar_g: 2.4
     sodium_mg: 205
-    availableCarb_g: 21
+    availableCarb_g: 21.6
   glycemic:
     gi: 63
-    gl: 13
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 58
   nutriScore:
     grade: C
     points: 3
@@ -156,16 +156,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 5
     band: moderate
-    nrf: 37.1
-    nr: 49.1
-    lim: 12
+    nrf: 35.9
+    nr: 47.8
+    lim: 11.9
     penalties:
       satFat: 8.7
       freeSugar: 0
@@ -182,27 +182,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 86
-    manganese: 25
-    vitB6: 21
-    copper: 21
+    vitB6: 20
     vitC: 19
-    selenium: 19
     vitA: 18
     choline: 18
-    phosphorus: 18
-    folate: 16
-    riboflavin: 15
+    selenium: 18
+    folate: 15
+    phosphorus: 15
+    copper: 15
+    manganese: 15
+    vitE: 14
+    riboflavin: 14
     vitB12: 14
     calcium: 14
-    zinc: 14
-    vitE: 13
     magnesium: 13
-    pantothenicAcid: 12
-    thiamin: 11
+    pantothenicAcid: 11
     iron: 11
     potassium: 11
+    zinc: 11
   processing:
-    minimallyProcessedPct: 78
+    minimallyProcessedPct: 78.2
     ultraProcessedPct: 2.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,16 +209,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.86
+    load: 4.829
     ratios:
       oligos: 4.796
-      fructose: 0.12
+      fructose: 0.058
       polyols: 0
       lactose: 0.009
     perServing:
       fructan_g: 0.913
       gos_g: 0.094
-      excessFructose_g: 0.018
+      excessFructose_g: 0.009
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
@@ -231,6 +230,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

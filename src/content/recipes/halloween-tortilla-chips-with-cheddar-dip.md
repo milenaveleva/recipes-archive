@@ -21,7 +21,7 @@ ingredients:
     quantity: 6
     item: whole-wheat tortillas
     grams: 300
-    fdcId: 87007258
+    fdcId: 174081
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil, for brushing
@@ -129,43 +129,43 @@ nutrition:
   perServing:
     energyKcal: 372
     energyKj: 1555
-    protein_g: 13.2
-    fat_g: 21
-    satFat_g: 8.2
-    carbs_g: 31.7
-    fiber_g: 3.9
-    sugar_g: 3.5
-    sodium_mg: 563
-    availableCarb_g: 27.9
+    protein_g: 13.3
+    fat_g: 22.5
+    satFat_g: 9.6
+    carbs_g: 29.4
+    fiber_g: 5.3
+    sugar_g: 3
+    sodium_mg: 592
+    availableCarb_g: 24.1
   glycemic:
-    gi: 61
-    gl: 17
+    gi: 60
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 17
+    measuredGiPct: 20
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 31.4
-    lim: 18.3
+    nrf: 13.9
+    nr: 34.3
+    lim: 20.4
     penalties:
-      satFat: 11
-      freeSugar: 0.7
-      sodium: 6.6
+      satFat: 13
+      freeSugar: 0.5
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -177,14 +177,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 22
-    selenium: 18
-    phosphorus: 14
+    selenium: 52
+    thiamin: 37
+    calcium: 28
+    phosphorus: 28
+    riboflavin: 23
+    zinc: 21
+    folate: 19
+    copper: 19
+    niacin: 17
+    magnesium: 14
     vitA: 13
-    magnesium: 13
     vitE: 12
-    riboflavin: 12
-    zinc: 12
+    vitB6: 11
   processing:
     minimallyProcessedPct: 17.2
     ultraProcessedPct: 4.9
@@ -194,14 +199,14 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.188
+    load: 1.193
     ratios:
-      oligos: 1.069
+      oligos: 1.075
       fructose: 0.192
       polyols: 0.005
       lactose: 0.04
     perServing:
-      fructan_g: 0.191
+      fructan_g: 0.192
       gos_g: 0.13
       excessFructose_g: 0.029
       lactose_g: 0.04
@@ -214,7 +219,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

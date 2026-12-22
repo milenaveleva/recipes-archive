@@ -79,21 +79,21 @@ ingredients:
     unit: g
     item: almonds
     grams: 10
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1625
-    protein_g: 8.8
-    fat_g: 10.6
+    energyKcal: 390
+    energyKj: 1631
+    protein_g: 8.5
+    fat_g: 10.7
     satFat_g: 5.6
-    carbs_g: 72.8
-    fiber_g: 8.8
-    sugar_g: 53
-    sodium_mg: 57
-    availableCarb_g: 64
+    carbs_g: 73
+    fiber_g: 9.1
+    sugar_g: 53.1
+    sodium_mg: 56
+    availableCarb_g: 63.9
   glycemic:
     gi: 51
     gl: 32
@@ -115,8 +115,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.3
-    nr: 86.1
+    nrf: 78.6
+    nr: 86.4
     lim: 7.8
     penalties:
       satFat: 7.1
@@ -134,23 +134,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 185
-    manganese: 81
-    copper: 54
+    manganese: 86
+    copper: 60
     vitB6: 42
     folate: 31
-    pantothenicAcid: 27
-    riboflavin: 24
+    riboflavin: 29
+    pantothenicAcid: 28
+    vitE: 22
     magnesium: 22
     potassium: 22
-    vitE: 20
-    thiamin: 19
+    thiamin: 20
     vitK: 18
-    niacin: 16
+    niacin: 17
     vitB12: 15
     calcium: 15
+    phosphorus: 15
     vitA: 13
-    phosphorus: 13
-    zinc: 11
+    zinc: 12
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -162,12 +163,12 @@ nutrition:
     lowFodmap: false
     load: 33.605
     ratios:
-      oligos: 1.598
+      oligos: 1.599
       fructose: 31.16
       polyols: 0.169
       lactose: 2.955
     perServing:
-      fructan_g: 0.331
+      fructan_g: 0.332
       gos_g: 0.012
       excessFructose_g: 4.674
       lactose_g: 2.955
@@ -179,10 +180,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

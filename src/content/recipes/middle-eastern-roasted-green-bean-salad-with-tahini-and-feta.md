@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 400
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: baked
   - raw: 150 g feta
@@ -149,78 +149,78 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 704
-    energyKj: 2945
-    protein_g: 25.1
-    fat_g: 56.5
-    satFat_g: 15.9
-    carbs_g: 31.5
-    fiber_g: 9.9
-    sugar_g: 12.2
-    sodium_mg: 2556
-    availableCarb_g: 21.6
+    energyKcal: 720
+    energyKj: 3012
+    protein_g: 25.2
+    fat_g: 56.7
+    satFat_g: 16
+    carbs_g: 35.2
+    fiber_g: 10.5
+    sugar_g: 15.3
+    sodium_mg: 2566
+    availableCarb_g: 24.7
   glycemic:
-    gi: 30
-    gl: 6
+    gi: 29
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
-    nr: 46.8
-    lim: 27.3
+    score: 3
+    band: low
+    nrf: 20.5
+    nr: 47.2
+    lim: 26.8
     penalties:
-      satFat: 11.3
+      satFat: 11.1
       freeSugar: 0.2
-      sodium: 15.8
+      sodium: 15.5
     coverage: 0.97
     energySources:
       - name: "feta"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "tahini"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 120
-    copper: 70
-    riboflavin: 68
+    vitK: 191
+    copper: 86
+    riboflavin: 82
+    manganese: 54
+    vitE: 53
     vitB12: 53
-    vitE: 50
-    vitC: 44
-    calcium: 44
-    phosphorus: 42
-    thiamin: 39
-    zinc: 36
-    manganese: 35
-    magnesium: 32
-    vitB6: 29
-    iron: 27
-    pantothenicAcid: 25
-    vitA: 24
-    potassium: 23
-    selenium: 23
-    folate: 22
-    niacin: 17
+    vitC: 52
+    thiamin: 51
+    phosphorus: 48
+    vitB6: 44
+    calcium: 42
+    zinc: 41
+    folate: 36
+    pantothenicAcid: 33
+    magnesium: 33
+    iron: 30
+    niacin: 26
+    selenium: 25
+    vitA: 22
+    potassium: 21
   processing:
-    minimallyProcessedPct: 71.2
+    minimallyProcessedPct: 71.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -228,19 +228,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.229
+    load: 16.729
     ratios:
-      oligos: 14.721
-      fructose: 7.967
-      polyols: 1.027
+      oligos: 14.764
+      fructose: 2.634
+      polyols: 1.274
       lactose: 0.023
     perServing:
-      fructan_g: 2.74
-      gos_g: 0.358
-      excessFructose_g: 1.195
+      fructan_g: 2.747
+      gos_g: 0.359
+      excessFructose_g: 0.395
       lactose_g: 0.023
-      sorbitol_g: 0.247
-      mannitol_g: 0.164
+      sorbitol_g: 0.306
+      mannitol_g: 0.204
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

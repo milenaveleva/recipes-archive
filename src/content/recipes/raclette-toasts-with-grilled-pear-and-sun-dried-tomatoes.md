@@ -90,7 +90,7 @@ ingredients:
     item: sun-dried tomatoes in oil
     note: chopped
     grams: 20
-    fdcId: 82020256
+    fdcId: 169384
     matchConfidence: medium
     cooking: raw
   - raw: 1 ripe but firm pear, thinly sliced
@@ -140,27 +140,27 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1975
+    energyKcal: 474
+    energyKj: 1982
     protein_g: 18.2
     fat_g: 23.4
     satFat_g: 6.7
-    carbs_g: 49.6
+    carbs_g: 50.1
     fiber_g: 6.9
-    sugar_g: 18.3
+    sugar_g: 19
     sodium_mg: 516
-    availableCarb_g: 41.8
+    availableCarb_g: 42.3
   glycemic:
     gi: 63
-    gl: 26
+    gl: 27
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -170,16 +170,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 37.5
-    lim: 17.3
+    score: 3
+    band: low
+    nrf: 21.5
+    nr: 38.8
+    lim: 17.2
     penalties:
       satFat: 7.1
       freeSugar: 5.4
-      sodium: 4.8
-    coverage: 0.97
+      sodium: 4.7
+    coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough toast bread"
         pct: 37
@@ -192,10 +192,10 @@ nutrition:
   micronutrients:
     manganese: 85
     copper: 42
-    selenium: 40
+    selenium: 41
     calcium: 31
     thiamin: 27
-    vitE: 23
+    vitE: 24
     niacin: 22
     magnesium: 22
     iron: 20
@@ -207,24 +207,24 @@ nutrition:
     pantothenicAcid: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 38.9
-    ultraProcessedPct: 39.8
+    minimallyProcessedPct: 39.1
+    ultraProcessedPct: 39.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.161
+    load: 27.591
     ratios:
       oligos: 1.34
-      fructose: 21.312
+      fructose: 21.742
       polyols: 5.176
       lactose: 0.007
     perServing:
       fructan_g: 0.217
       gos_g: 0.168
-      excessFructose_g: 3.197
+      excessFructose_g: 3.261
       lactose_g: 0.007
       sorbitol_g: 1.035
       mannitol_g: 0

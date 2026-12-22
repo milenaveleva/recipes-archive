@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 350
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: high
     cooking: boiled
   - raw: 20 g Parmesan
@@ -78,24 +78,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1710
-    protein_g: 16.8
-    fat_g: 8.4
-    satFat_g: 1.9
-    carbs_g: 72
-    fiber_g: 9.9
-    sugar_g: 2.8
-    sodium_mg: 748
-    availableCarb_g: 62
+    energyKcal: 419
+    energyKj: 1754
+    protein_g: 14.7
+    fat_g: 9.2
+    satFat_g: 2
+    carbs_g: 74.1
+    fiber_g: 9.8
+    sugar_g: 2.6
+    sodium_mg: 749
+    availableCarb_g: 64.3
   glycemic:
-    gi: 67
-    gl: 42
+    gi: 58
+    gl: 37
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 13
   nutriScore:
     grade: B
     points: 1
@@ -103,49 +103,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 45
-    nr: 55.4
-    lim: 10.3
+    nrf: 44.9
+    nr: 55.1
+    lim: 10.2
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 8
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 73
+        pct: 74
       - name: "butternut squash"
-        pct: 10
+        pct: 9
       - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 149
-    copper: 71
     vitA: 53
-    selenium: 51
-    thiamin: 30
-    niacin: 30
-    phosphorus: 30
-    zinc: 28
-    magnesium: 27
-    iron: 22
-    vitC: 19
-    pantothenicAcid: 19
-    vitB6: 15
-    potassium: 14
-    vitE: 13
-    folate: 12
+    magnesium: 31
+    iron: 23
+    vitE: 18
+    vitC: 17
+    potassium: 15
+    pantothenicAcid: 10
     calcium: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 95.2
+    minimallyProcessedPct: 95.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -153,15 +145,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.883
+    load: 7.889
     ratios:
-      oligos: 4.415
-      fructose: 0.04
+      oligos: 4.429
+      fructose: 0.039
       polyols: 5.633
       lactose: 0.006
     perServing:
-      fructan_g: 0.904
-      gos_g: 0.374
+      fructan_g: 0.907
+      gos_g: 0.375
       excessFructose_g: 0.006
       lactose_g: 0.006
       sorbitol_g: 0
@@ -171,10 +163,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

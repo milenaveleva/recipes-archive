@@ -43,7 +43,7 @@ ingredients:
     item: oyster sauce
     grams: 36
     milliliters: 30
-    fdcId: 84008026
+    fdcId: 174529
     matchConfidence: high
     cooking: boiled
   - raw: 20 g cornflour
@@ -81,7 +81,7 @@ ingredients:
     unit: g
     item: oyster mushrooms
     grams: 100
-    fdcId: 88658850
+    fdcId: 168580
     matchConfidence: high
     cooking: fried
   - raw: 100 g red bell pepper
@@ -144,7 +144,7 @@ ingredients:
     unit: g
     item: leek
     grams: 120
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: fried
   - raw: 60 g carrot
@@ -206,89 +206,93 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 629
-    protein_g: 5
+    energyKcal: 157
+    energyKj: 655
+    protein_g: 4.6
     fat_g: 5.2
-    satFat_g: 0.6
-    carbs_g: 23.5
-    fiber_g: 4
-    sugar_g: 9.1
-    sodium_mg: 1068
-    availableCarb_g: 19
+    satFat_g: 0.5
+    carbs_g: 25.4
+    fiber_g: 3.9
+    sugar_g: 7.2
+    sodium_mg: 953
+    availableCarb_g: 21
   glycemic:
-    gi: 39
-    gl: 7
+    gi: 44
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 10
+    measuredGiPct: 9
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: -1.6
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 94
-    nr: 129.6
-    lim: 35.6
+    nrf: 94.9
+    nr: 124.3
+    lim: 29.5
     penalties:
-      satFat: 1.9
-      freeSugar: 2.8
-      sodium: 30.9
+      satFat: 1.7
+      freeSugar: 1.3
+      sodium: 26.5
     coverage: 0.93
     energySources:
       - name: "rapeseed oil"
-        pct: 21
+        pct: 20
       - name: "cornflour"
-        pct: 13
-      - name: "red onion"
-        pct: 7
+        pct: 12
+      - name: "leek"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 101
-    vitK: 37
-    vitB6: 22
-    manganese: 20
-    vitA: 19
-    copper: 17
-    vitE: 14
-    riboflavin: 14
-    potassium: 13
-    folate: 11
+    vitC: 99
+    vitK: 47
+    vitB6: 26
+    manganese: 26
+    copper: 25
+    riboflavin: 21
+    vitA: 20
+    niacin: 16
+    folate: 16
+    vitE: 15
+    pantothenicAcid: 14
+    potassium: 12
+    thiamin: 11
+    iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 86.8
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 90.6
+    ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.511
+    load: 22.27
     ratios:
-      oligos: 17.534
-      fructose: 2.941
-      polyols: 0.662
-      lactose: 0.35
+      oligos: 21.294
+      fructose: 1.315
+      polyols: 0.636
+      lactose: 0
     perServing:
-      fructan_g: 3.398
-      gos_g: 0.134
-      excessFructose_g: 0.441
-      lactose_g: 0.35
-      sorbitol_g: 0.032
-      mannitol_g: 0.233
+      fructan_g: 4.127
+      gos_g: 0.156
+      excessFructose_g: 0.197
+      lactose_g: 0
+      sorbitol_g: 0.034
+      mannitol_g: 0.22
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -299,7 +303,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

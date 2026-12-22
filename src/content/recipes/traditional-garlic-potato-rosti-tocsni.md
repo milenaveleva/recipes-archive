@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 50 ml oat milk, unsweetened
@@ -104,16 +104,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 475
-    energyKj: 1986
-    protein_g: 11.9
-    fat_g: 20.3
+    energyKcal: 481
+    energyKj: 2014
+    protein_g: 12.4
+    fat_g: 20.4
     satFat_g: 3.3
-    carbs_g: 64
-    fiber_g: 8.1
-    sugar_g: 3
-    sodium_mg: 628
-    availableCarb_g: 55.9
+    carbs_g: 63.9
+    fiber_g: 8.3
+    sugar_g: 2.8
+    sodium_mg: 629
+    availableCarb_g: 55.7
   glycemic:
     gi: 75
     gl: 42
@@ -129,49 +129,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 41.5
-    lim: 9.2
+    nrf: 32.2
+    nr: 41.3
+    lim: 9.1
     penalties:
-      satFat: 3.5
+      satFat: 3.4
       freeSugar: 0
-      sodium: 5.8
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "floury potatoes"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 31
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 47
+    manganese: 61
+    vitB6: 50
+    copper: 47
     vitC: 44
-    copper: 35
+    selenium: 27
     potassium: 26
+    niacin: 24
+    thiamin: 23
+    pantothenicAcid: 23
+    magnesium: 23
+    phosphorus: 23
     iron: 22
-    magnesium: 22
-    manganese: 22
-    vitE: 20
-    pantothenicAcid: 20
-    choline: 17
-    selenium: 17
-    niacin: 16
-    phosphorus: 16
-    vitK: 15
-    thiamin: 15
-    riboflavin: 14
-    folate: 10
-    zinc: 10
+    vitE: 19
+    choline: 18
+    zinc: 18
+    riboflavin: 17
+    vitK: 16
+    folate: 11
   processing:
     minimallyProcessedPct: 98.8
     ultraProcessedPct: 1.2
@@ -181,14 +181,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.931
+    load: 3.925
     ratios:
-      oligos: 3.907
+      oligos: 3.901
       fructose: 0.049
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.8
+      fructan_g: 0.799
       gos_g: 0.103
       excessFructose_g: 0.007
       lactose_g: 0

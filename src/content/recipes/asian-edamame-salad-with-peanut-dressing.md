@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: peanut butter
     grams: 43
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 10 ml lime juice
@@ -97,7 +97,7 @@ ingredients:
     item: sesame oil
     grams: 10
     milliliters: 9.85784
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: raw
   - raw: 10 g honey
@@ -110,18 +110,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1563
+    energyKcal: 375
+    energyKj: 1569
     protein_g: 18.8
-    fat_g: 23.9
-    satFat_g: 4.3
-    carbs_g: 27.8
-    fiber_g: 8.3
-    sugar_g: 11.9
-    sodium_mg: 311
-    availableCarb_g: 19.5
+    fat_g: 24.3
+    satFat_g: 4.5
+    carbs_g: 27.5
+    fiber_g: 8.1
+    sugar_g: 12.8
+    sodium_mg: 213
+    availableCarb_g: 19.3
   glycemic:
-    gi: 28
+    gi: 29
     gl: 5
     giBand: low
     glBand: low
@@ -130,7 +130,7 @@ nutrition:
     measuredGiPct: 23
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -141,13 +141,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.7
-    nr: 59.4
-    lim: 11.7
+    nrf: 49.2
+    nr: 59.9
+    lim: 10.7
     penalties:
-      satFat: 5.8
+      satFat: 6
       freeSugar: 2.2
-      sodium: 3.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -160,28 +160,27 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 61
-    manganese: 55
-    folate: 48
+    manganese: 58
+    folate: 51
     vitC: 47
-    copper: 46
+    copper: 42
     magnesium: 32
-    riboflavin: 24
+    riboflavin: 25
     niacin: 24
-    vitB6: 22
+    vitE: 22
+    vitB6: 21
+    pantothenicAcid: 19
     iron: 19
     phosphorus: 19
     potassium: 19
-    vitE: 18
-    pantothenicAcid: 18
+    thiamin: 17
     zinc: 17
-    selenium: 17
-    thiamin: 16
     choline: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 65.4
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
@@ -189,7 +188,7 @@ nutrition:
     lowFodmap: false
     load: 5.075
     ratios:
-      oligos: 1.838
+      oligos: 1.84
       fructose: 3.797
       polyols: 0.359
       lactose: 0

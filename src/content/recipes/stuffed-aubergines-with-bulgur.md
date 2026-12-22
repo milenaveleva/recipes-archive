@@ -101,7 +101,7 @@ ingredients:
     item: dried thyme
     grams: 1
     milliliters: 4.92892
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried oregano
@@ -180,11 +180,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 449
-    energyKj: 1878
-    protein_g: 11.6
+    energyKj: 1877
+    protein_g: 11.7
     fat_g: 23.6
     satFat_g: 4.3
-    carbs_g: 54.3
+    carbs_g: 54.2
     fiber_g: 16.7
     sugar_g: 19.7
     sodium_mg: 551
@@ -207,12 +207,12 @@ nutrition:
     score: -1.3
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.34
+    aromaticAdjustment: -0.36
   balance:
     score: 6
     band: moderate
     nrf: 42
-    nr: 52.2
+    nr: 52.3
     lim: 10.3
     penalties:
       satFat: 4.8
@@ -229,9 +229,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 73
+    manganese: 74
     copper: 59
-    vitK: 37
+    vitK: 41
     vitE: 31
     niacin: 31
     potassium: 30
@@ -240,7 +240,7 @@ nutrition:
     pantothenicAcid: 26
     folate: 26
     magnesium: 25
-    thiamin: 23
+    thiamin: 24
     phosphorus: 21
     riboflavin: 18
     zinc: 18

@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 380
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp baking powder
@@ -114,24 +114,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1698
-    protein_g: 18.7
-    fat_g: 16.4
+    energyKcal: 412
+    energyKj: 1722
+    protein_g: 17.6
+    fat_g: 16.8
     satFat_g: 6.2
-    carbs_g: 48.1
-    fiber_g: 4.9
-    sugar_g: 12
+    carbs_g: 49.2
+    fiber_g: 4.8
+    sugar_g: 11.9
     sodium_mg: 118
-    availableCarb_g: 43.2
+    availableCarb_g: 44.4
   glycemic:
-    gi: 65
-    gl: 28
+    gi: 58
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 26
   nutriScore:
     grade: C
     points: 3
@@ -145,17 +145,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.2
-    nr: 28.8
-    lim: 12.6
+    nrf: 16.5
+    nr: 29
+    lim: 12.5
     penalties:
       satFat: 7.6
       freeSugar: 3.7
-      sodium: 1.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 40
+        pct: 41
       - name: "semi-fat quark"
         pct: 23
       - name: "extra virgin olive oil"
@@ -163,37 +163,32 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 84
-    copper: 47
-    selenium: 37
-    phosphorus: 23
-    zinc: 18
-    magnesium: 16
-    thiamin: 15
-    iron: 14
-    niacin: 13
-    pantothenicAcid: 11
+    magnesium: 18
+    iron: 15
+    selenium: 15
+    copper: 13
+    vitE: 11
     choline: 11
-    riboflavin: 10
     calcium: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 5.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.278
+    load: 5.281
     ratios:
-      oligos: 2.27
-      fructose: 3.205
+      oligos: 2.278
+      fructose: 3.204
       polyols: 0
       lactose: 1.875
     perServing:
-      fructan_g: 0.468
-      gos_g: 0.213
+      fructan_g: 0.47
+      gos_g: 0.214
       excessFructose_g: 0.481
       lactose_g: 1.875
       sorbitol_g: 0
@@ -204,7 +199,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

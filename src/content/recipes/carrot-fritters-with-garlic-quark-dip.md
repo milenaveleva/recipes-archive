@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 50
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 2 eggs
@@ -85,7 +85,7 @@ ingredients:
     item: semi-fat quark
     note: túró
     grams: 150
-    fdcId: 85000071
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -110,76 +110,77 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1587
-    protein_g: 19
-    fat_g: 19.6
-    satFat_g: 2.8
-    carbs_g: 32.7
-    fiber_g: 4.1
-    sugar_g: 7.5
-    sodium_mg: 316
-    availableCarb_g: 28.6
+    energyKcal: 452
+    energyKj: 1890
+    protein_g: 21.1
+    fat_g: 27.3
+    satFat_g: 7.7
+    carbs_g: 31.2
+    fiber_g: 5.9
+    sugar_g: 7.1
+    sodium_mg: 321
+    availableCarb_g: 25.3
   glycemic:
-    gi: 52
-    gl: 15
+    gi: 50
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 85
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 7
-    band: high
-    nrf: 52.4
-    nr: 59.7
-    lim: 7.3
+    score: 6
+    band: moderate
+    nrf: 43.7
+    nr: 55.3
+    lim: 11.6
     penalties:
-      satFat: 3.7
+      satFat: 8.5
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 33
+        pct: 28
+      - name: "semi-fat quark"
+        pct: 25
       - name: "whole-wheat flour"
-        pct: 23
-      - name: "eggs"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 134
-    vitA: 84
-    selenium: 57
-    manganese: 55
-    riboflavin: 48
-    vitB12: 29
-    phosphorus: 28
+    vitA: 85
+    manganese: 49
+    selenium: 40
     choline: 26
     vitE: 25
-    pantothenicAcid: 25
-    copper: 24
-    vitB6: 23
-    zinc: 19
+    riboflavin: 25
+    copper: 25
+    pantothenicAcid: 20
+    vitB6: 19
+    phosphorus: 19
     vitC: 18
-    folate: 17
-    thiamin: 16
-    niacin: 15
+    zinc: 17
+    vitB12: 16
+    iron: 16
+    magnesium: 16
+    thiamin: 15
+    niacin: 14
+    potassium: 14
+    folate: 13
     calcium: 13
-    potassium: 13
-    iron: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -189,17 +190,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.521
+    load: 9.339
     ratios:
-      oligos: 7.681
-      fructose: 0.153
+      oligos: 7.729
+      fructose: 0.07
       polyols: 0.9
-      lactose: 2.625
+      lactose: 2.25
     perServing:
-      fructan_g: 1.536
-      gos_g: 0.114
-      excessFructose_g: 0.023
-      lactose_g: 2.625
+      fructan_g: 1.547
+      gos_g: 0.117
+      excessFructose_g: 0.01
+      lactose_g: 2.25
       sorbitol_g: 0
       mannitol_g: 0.18
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -211,7 +212,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

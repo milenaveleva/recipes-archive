@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: fresh or frozen green beans
     grams: 50
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: boiled
   - raw: 2 eggs
@@ -113,18 +113,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1972
+    energyKcal: 473
+    energyKj: 1981
     protein_g: 21.2
-    fat_g: 13.3
+    fat_g: 13.4
     satFat_g: 4.2
-    carbs_g: 72.8
-    fiber_g: 9.5
-    sugar_g: 4.1
-    sodium_mg: 155
-    availableCarb_g: 63.3
+    carbs_g: 73.3
+    fiber_g: 9.6
+    sugar_g: 4.5
+    sodium_mg: 157
+    availableCarb_g: 63.7
   glycemic:
-    gi: 52
+    gi: 51
     gl: 32
     giBand: low
     glBand: medium
@@ -138,15 +138,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
-    nr: 40.5
+    nrf: 34.7
+    nr: 40.7
     lim: 5.9
     penalties:
       satFat: 4.5
@@ -155,7 +155,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 60
+        pct: 59
       - name: "eggs"
         pct: 15
       - name: "plain cashews"
@@ -164,23 +164,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 145
-    manganese: 122
-    copper: 81
-    vitK: 39
-    magnesium: 35
+    manganese: 125
+    copper: 82
+    vitK: 47
+    magnesium: 36
+    zinc: 36
     phosphorus: 35
-    zinc: 35
-    niacin: 33
-    riboflavin: 29
-    pantothenicAcid: 29
-    vitB6: 27
+    niacin: 34
+    riboflavin: 31
+    pantothenicAcid: 30
+    vitB6: 29
+    thiamin: 27
     iron: 27
-    thiamin: 26
-    choline: 23
-    folate: 18
+    choline: 24
+    folate: 20
     vitB12: 16
+    vitC: 14
     vitA: 13
-    vitC: 13
     potassium: 11
   processing:
     minimallyProcessedPct: 96.7
@@ -191,19 +191,19 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.361
+    load: 2.049
     ratios:
-      oligos: 1.775
-      fructose: 1.005
-      polyols: 0.166
+      oligos: 1.781
+      fructose: 0.339
+      polyols: 0.197
       lactose: 0
     perServing:
-      fructan_g: 0.217
+      fructan_g: 0.218
       gos_g: 0.313
-      excessFructose_g: 0.151
+      excessFructose_g: 0.051
       lactose_g: 0
-      sorbitol_g: 0.046
-      mannitol_g: 0.021
+      sorbitol_g: 0.053
+      mannitol_g: 0.025
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

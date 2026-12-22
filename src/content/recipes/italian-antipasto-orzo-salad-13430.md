@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: raw
   - raw: 200 g cherry tomatoes
@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: olives
     grams: 80
-    fdcId: 332791
+    fdcId: 82013033
     matchConfidence: high
     cooking: raw
   - raw: 50 g rocket
@@ -134,16 +134,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 552
-    energyKj: 2311
-    protein_g: 20.3
-    fat_g: 26.7
-    satFat_g: 2.5
-    carbs_g: 64.9
-    fiber_g: 9.6
-    sugar_g: 5
-    sodium_mg: 446
-    availableCarb_g: 55.3
+    energyKcal: 555
+    energyKj: 2323
+    protein_g: 20.2
+    fat_g: 27.2
+    satFat_g: 7.6
+    carbs_g: 64.4
+    fiber_g: 9.4
+    sugar_g: 4.9
+    sodium_mg: 415
+    availableCarb_g: 55
   glycemic:
     gi: 48
     gl: 26
@@ -153,26 +153,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 29.6
-    nr: 35.8
-    lim: 6.1
+    nrf: 27
+    nr: 37.1
+    lim: 10.2
     penalties:
-      satFat: 2.5
+      satFat: 6.8
       freeSugar: 0.1
-      sodium: 3.5
-    coverage: 0.9
+      sodium: 3.3
+    coverage: 0.94
     energySources:
       - name: "whole-wheat orzo"
         pct: 51
@@ -184,42 +184,44 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 139
-    selenium: 113
+    selenium: 117
     copper: 59
-    vitK: 32
+    zinc: 37
     niacin: 32
-    magnesium: 30
-    zinc: 28
+    vitK: 31
+    magnesium: 31
+    phosphorus: 31
+    vitB12: 27
+    riboflavin: 25
+    vitC: 23
     thiamin: 23
-    phosphorus: 23
-    vitC: 22
     vitE: 22
-    iron: 19
-    folate: 17
-    pantothenicAcid: 16
+    folate: 19
+    pantothenicAcid: 18
+    iron: 18
+    vitB6: 16
     calcium: 16
-    vitB6: 14
-    riboflavin: 13
+    vitA: 15
   processing:
-    minimallyProcessedPct: 78.1
+    minimallyProcessedPct: 77.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.968
+    load: 1.843
     ratios:
-      oligos: 0.875
+      oligos: 0.876
       fructose: 1.405
       polyols: 0
-      lactose: 0.25
+      lactose: 0
     perServing:
       fructan_g: 0.201
       gos_g: 0.048
       excessFructose_g: 0.211
-      lactose_g: 0.25
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

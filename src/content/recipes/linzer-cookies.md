@@ -49,7 +49,7 @@ ingredients:
     item: baking powder
     grams: 4
     milliliters: 4.92892
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 180 g whole-wheat flour
@@ -73,15 +73,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 392
-    protein_g: 2.3
+    energyKcal: 93
+    energyKj: 391
+    protein_g: 2.2
     fat_g: 3.1
     satFat_g: 0.5
-    carbs_g: 14.5
+    carbs_g: 14.4
     fiber_g: 1.3
     sugar_g: 5.5
-    sodium_mg: 37
+    sodium_mg: 26
     availableCarb_g: 13.2
   glycemic:
     gi: 67
@@ -98,23 +98,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 48.2
-    lim: 16
+    nrf: 34.3
+    nr: 49.9
+    lim: 15.6
     penalties:
       satFat: 2.7
-      freeSugar: 11.6
-      sodium: 1.7
+      freeSugar: 11.7
+      sodium: 1.2
     coverage: 0.76
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 24
       - name: "fruit spread"
@@ -125,7 +125,7 @@ nutrition:
     vitC: 23
     manganese: 19
   processing:
-    minimallyProcessedPct: 87.3
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -135,7 +135,7 @@ nutrition:
     lowFodmap: false
     load: 1.441
     ratios:
-      oligos: 0.574
+      oligos: 0.575
       fructose: 1.153
       polyols: 0
       lactose: 0
@@ -152,7 +152,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

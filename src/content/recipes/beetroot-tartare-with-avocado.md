@@ -54,7 +54,7 @@ ingredients:
     item: Dijon mustard
     grams: 10
     milliliters: 9.85784
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 30 g capers
@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1372
-    protein_g: 6.9
-    fat_g: 22.3
+    energyKcal: 330
+    energyKj: 1381
+    protein_g: 7
+    fat_g: 22.5
     satFat_g: 3.4
     carbs_g: 27.3
     fiber_g: 6.5
     sugar_g: 8.8
-    sodium_mg: 629
-    availableCarb_g: 20.8
+    sodium_mg: 659
+    availableCarb_g: 20.7
   glycemic:
     gi: 67
     gl: 14
@@ -173,13 +173,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 35.5
-    lim: 14.3
+    nrf: 21
+    nr: 35.6
+    lim: 14.6
     penalties:
       satFat: 5.1
       freeSugar: 0.8
-      sodium: 8.3
+      sodium: 8.7
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
@@ -195,7 +195,7 @@ nutrition:
     folate: 32
     copper: 27
     vitE: 26
-    selenium: 20
+    selenium: 19
     vitK: 17
     thiamin: 17
     niacin: 15
@@ -208,8 +208,8 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 72.1
-    ultraProcessedPct: 26.9
+    minimallyProcessedPct: 72.8
+    ultraProcessedPct: 26.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

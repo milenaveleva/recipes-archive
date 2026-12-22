@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 20
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -106,7 +106,7 @@ ingredients:
     unit: g
     item: raisins
     grams: 50
-    fdcId: 81007117
+    fdcId: 168165
     matchConfidence: high
     cooking: baked
   - raw: 150 g honey
@@ -253,14 +253,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1384
+    energyKcal: 330
+    energyKj: 1383
     protein_g: 7.3
     fat_g: 18.9
     satFat_g: 2.3
-    carbs_g: 35.3
+    carbs_g: 35.4
     fiber_g: 5.2
-    sugar_g: 15.4
+    sugar_g: 15.3
     sodium_mg: 24
     availableCarb_g: 30.2
   glycemic:
@@ -321,16 +321,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.478
+    load: 6.768
     ratios:
-      oligos: 1.679
-      fructose: 5.412
+      oligos: 1.681
+      fructose: 5.701
       polyols: 0.226
       lactose: 0.001
     perServing:
-      fructan_g: 0.356
+      fructan_g: 0.357
       gos_g: 0.143
-      excessFructose_g: 0.812
+      excessFructose_g: 0.855
       lactose_g: 0.001
       sorbitol_g: 0.045
       mannitol_g: 0
@@ -341,6 +341,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -348,7 +349,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -90,7 +90,7 @@ ingredients:
     note: for frying
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch salt
@@ -115,11 +115,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 979
+    energyKcal: 233
+    energyKj: 976
     protein_g: 8.8
     fat_g: 17.9
-    satFat_g: 4.8
+    satFat_g: 4.9
     carbs_g: 10.5
     fiber_g: 2.1
     sugar_g: 3.2
@@ -147,11 +147,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
-    nr: 49.8
-    lim: 18.6
+    nrf: 31.6
+    nr: 50.6
+    lim: 18.9
     penalties:
-      satFat: 10.2
+      satFat: 10.5
       freeSugar: 0
       sodium: 8.4
     coverage: 1
@@ -165,8 +165,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 54
-    vitE: 30
+    vitK: 55
+    vitE: 31
     riboflavin: 27
     selenium: 20
     vitC: 19
@@ -178,7 +178,7 @@ nutrition:
     zinc: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 76.9
+    minimallyProcessedPct: 76.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -209,7 +209,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -103,16 +103,16 @@ ingredients:
     item: sesame oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1893
+    energyKcal: 452
+    energyKj: 1889
     protein_g: 29.1
     fat_g: 26.9
-    satFat_g: 4.2
+    satFat_g: 4.1
     carbs_g: 30.4
     fiber_g: 7.4
     sugar_g: 7.8
@@ -140,13 +140,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 62.7
+    nrf: 43.2
+    nr: 62.9
     lim: 19.6
     penalties:
       satFat: 4.6
       freeSugar: 0.3
-      sodium: 14.7
+      sodium: 14.8
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -176,7 +176,7 @@ nutrition:
     potassium: 24
     folate: 20
   processing:
-    minimallyProcessedPct: 49.3
+    minimallyProcessedPct: 49.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

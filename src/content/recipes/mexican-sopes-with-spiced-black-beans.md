@@ -54,7 +54,7 @@ ingredients:
     note: for frying
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -66,7 +66,7 @@ ingredients:
     note: for the beans
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 66 g black beans, dry
@@ -161,11 +161,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1962
+    energyKcal: 468
+    energyKj: 1959
     protein_g: 14.5
     fat_g: 17.8
-    satFat_g: 4.5
+    satFat_g: 4.6
     carbs_g: 65.7
     fiber_g: 8.7
     sugar_g: 3.6
@@ -193,13 +193,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 39.7
-    lim: 16.2
+    nrf: 23.7
+    nr: 40
+    lim: 16.3
     penalties:
-      satFat: 6.4
+      satFat: 6.5
       freeSugar: 0.1
-      sodium: 9.7
+      sodium: 9.8
     coverage: 0.76
     energySources:
       - name: "masa harina"
@@ -212,8 +212,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 31
+    vitE: 28
     manganese: 28
-    vitE: 27
     phosphorus: 27
     thiamin: 24
     vitB6: 23
@@ -225,7 +225,7 @@ nutrition:
     iron: 18
     calcium: 17
     folate: 16
-    vitK: 13
+    vitK: 14
     potassium: 13
     niacin: 12
   processing:

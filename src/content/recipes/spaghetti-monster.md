@@ -62,7 +62,7 @@ ingredients:
     unit: g
     item: pitted black and green olives
     grams: 80
-    fdcId: 84006198
+    fdcId: 169094
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -117,7 +117,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: boiled
   - raw: 30 g fresh blueberries (for blue)
@@ -186,18 +186,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 670
-    energyKj: 2802
-    protein_g: 33.2
-    fat_g: 23.9
-    satFat_g: 5.9
-    carbs_g: 91.3
-    fiber_g: 15
-    sugar_g: 21.2
-    sodium_mg: 1221
-    availableCarb_g: 76.2
+    energyKcal: 651
+    energyKj: 2724
+    protein_g: 32.9
+    fat_g: 21.8
+    satFat_g: 9.9
+    carbs_g: 91.6
+    fiber_g: 14.7
+    sugar_g: 20.9
+    sodium_mg: 1140
+    availableCarb_g: 76.9
   glycemic:
-    gi: 42
+    gi: 41
     gl: 32
     giBand: low
     glBand: medium
@@ -206,31 +206,31 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 8
     band: high
-    nrf: 75.4
-    nr: 88.1
-    lim: 12.8
+    nrf: 75.8
+    nr: 91.3
+    lim: 15.5
     penalties:
-      satFat: 4.6
+      satFat: 7.6
       freeSugar: 0.3
-      sodium: 7.9
-    coverage: 0.95
+      sodium: 7.6
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 42
+        pct: 43
       - name: "sliced cheese"
-        pct: 15
+        pct: 16
       - name: "mozzarella"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -238,26 +238,26 @@ nutrition:
   micronutrients:
     vitC: 232
     manganese: 140
-    selenium: 130
+    selenium: 133
     copper: 109
     vitK: 84
-    vitB6: 60
-    vitE: 59
+    vitB6: 61
     niacin: 58
+    vitE: 51
+    phosphorus: 51
+    riboflavin: 50
+    zinc: 47
+    calcium: 44
+    iron: 44
     magnesium: 44
-    phosphorus: 44
-    calcium: 43
-    riboflavin: 41
-    thiamin: 40
-    iron: 40
-    zinc: 39
-    pantothenicAcid: 32
-    folate: 32
+    thiamin: 41
+    pantothenicAcid: 34
+    folate: 33
+    vitA: 31
     potassium: 30
-    vitA: 21
-    vitB12: 15
+    vitB12: 27
   processing:
-    minimallyProcessedPct: 53.3
+    minimallyProcessedPct: 54.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -265,23 +265,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.403
+    load: 7.288
     ratios:
-      oligos: 4.504
+      oligos: 4.481
       fructose: 4.802
       polyols: 0.227
-      lactose: 0.246
+      lactose: 0.038
     perServing:
-      fructan_g: 0.899
+      fructan_g: 0.894
       gos_g: 0.057
       excessFructose_g: 0.72
-      lactose_g: 0.246
+      lactose_g: 0.038
       sorbitol_g: 0.045
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

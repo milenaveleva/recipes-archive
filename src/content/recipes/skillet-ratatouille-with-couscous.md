@@ -108,7 +108,7 @@ ingredients:
     item: sunflower oil
     grams: 41
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 600 ml water
@@ -144,11 +144,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1832
+    energyKcal: 437
+    energyKj: 1829
     protein_g: 12.9
     fat_g: 11.5
-    satFat_g: 1.1
+    satFat_g: 1.3
     carbs_g: 74.6
     fiber_g: 8.1
     sugar_g: 9.6
@@ -169,18 +169,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 7
     band: high
-    nrf: 48.6
-    nr: 50.4
-    lim: 1.8
+    nrf: 48.9
+    nr: 50.9
+    lim: 2
     penalties:
-      satFat: 1.3
+      satFat: 1.5
       freeSugar: 0
       sodium: 0.5
     coverage: 1
@@ -195,8 +195,8 @@ nutrition:
     vitC: 67
     manganese: 50
     copper: 38
-    vitE: 33
-    vitK: 28
+    vitE: 35
+    vitK: 29
     niacin: 25
     pantothenicAcid: 24
     vitB6: 23
@@ -237,7 +237,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

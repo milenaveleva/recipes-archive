@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 270
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp baking powder
@@ -56,61 +56,55 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 870
-    protein_g: 8.8
-    fat_g: 2.7
+    energyKcal: 219
+    energyKj: 917
+    protein_g: 7.9
+    fat_g: 3.3
     satFat_g: 1.1
-    carbs_g: 41.3
-    fiber_g: 8.2
-    sugar_g: 2.5
-    sodium_mg: 313
-    availableCarb_g: 33
+    carbs_g: 41.5
+    fiber_g: 4.9
+    sugar_g: 2.1
+    sodium_mg: 312
+    availableCarb_g: 36.6
   glycemic:
     gi: 57
-    gl: 19
+    gl: 21
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 6
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 36.7
-    nr: 45.8
-    lim: 9.1
+    score: 4
+    band: low
+    nrf: 28.2
+    nr: 37
+    lim: 8.7
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 0
-      sodium: 6.5
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 86
+        pct: 87
       - name: "plain yogurt"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 54
-    copper: 29
-    phosphorus: 26
-    magnesium: 17
-    zinc: 17
-    thiamin: 13
+    magnesium: 15
     iron: 12
-    calcium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -120,16 +114,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.233
+    load: 3.065
     ratios:
       oligos: 2.462
-      fructose: 0.36
+      fructose: 0.024
       polyols: 0
       lactose: 1.182
     perServing:
       fructan_g: 0.514
       gos_g: 0.225
-      excessFructose_g: 0.054
+      excessFructose_g: 0.004
       lactose_g: 1.182
       sorbitol_g: 0
       mannitol_g: 0
@@ -139,6 +133,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

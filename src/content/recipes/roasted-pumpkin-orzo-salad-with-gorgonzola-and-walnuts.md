@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: gorgonzola
     grams: 120
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: raw
   - raw: 60 g walnuts
@@ -132,15 +132,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2757
-    protein_g: 21.5
-    fat_g: 33.2
-    satFat_g: 8.7
+    energyKcal: 652
+    energyKj: 2726
+    protein_g: 21.2
+    fat_g: 32.6
+    satFat_g: 7.9
     carbs_g: 76.2
     fiber_g: 10.1
     sugar_g: 12.1
-    sodium_mg: 965
+    sodium_mg: 812
     availableCarb_g: 66.1
   glycemic:
     gi: 51
@@ -151,8 +151,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -164,46 +164,45 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.3
+    nrf: 30.8
     nr: 43.6
-    lim: 14.3
+    lim: 12.8
     penalties:
-      satFat: 6.6
+      satFat: 6.1
       freeSugar: 1.3
-      sodium: 6.4
-    coverage: 1
+      sodium: 5.4
+    coverage: 0.93
     energySources:
       - name: "whole-wheat orzo"
         pct: 43
-      - name: "gorgonzola"
-        pct: 16
       - name: "walnuts"
+        pct: 16
+      - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 147
-    selenium: 119
-    vitK: 111
+    selenium: 116
+    vitK: 110
     copper: 88
-    vitA: 67
-    zinc: 39
+    vitA: 68
+    niacin: 40
     magnesium: 36
-    phosphorus: 36
-    niacin: 35
-    riboflavin: 33
-    vitB6: 32
+    zinc: 36
+    phosphorus: 35
+    vitB6: 33
     folate: 32
-    thiamin: 28
-    vitE: 27
+    riboflavin: 31
+    thiamin: 29
+    vitE: 26
+    pantothenicAcid: 26
     iron: 25
-    pantothenicAcid: 24
     vitC: 19
-    calcium: 19
-    vitB12: 16
+    calcium: 16
     potassium: 16
   processing:
-    minimallyProcessedPct: 84.4
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

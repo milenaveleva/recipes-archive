@@ -45,7 +45,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 50
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
     proxyOk: true
@@ -69,19 +69,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2445
-    protein_g: 23.6
-    fat_g: 50.4
+    energyKcal: 583
+    energyKj: 2441
+    protein_g: 24
+    fat_g: 50.3
     satFat_g: 14.6
-    carbs_g: 11.7
-    fiber_g: 4.2
-    sugar_g: 5.5
-    sodium_mg: 1473
-    availableCarb_g: 7.5
+    carbs_g: 11.3
+    fiber_g: 4.6
+    sugar_g: 5.1
+    sodium_mg: 1505
+    availableCarb_g: 6.7
   glycemic:
-    gi: 20
-    gl: 2
+    gi: 21
+    gl: 1
     giBand: low
     glBand: low
     glBasis: portion
@@ -94,19 +94,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 8.2
-    nr: 31.9
-    lim: 23.8
+    nr: 32.2
+    lim: 24
     penalties:
       satFat: 12.5
       freeSugar: 0.3
-      sodium: 11
+      sodium: 11.2
     coverage: 0.75
     energySources:
       - name: "extra virgin olive oil"
@@ -118,18 +118,18 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 77
-    vitA: 37
     vitE: 34
-    pantothenicAcid: 28
-    vitB6: 27
-    folate: 22
-    copper: 20
+    pantothenicAcid: 29
+    vitB6: 26
+    vitA: 25
+    vitK: 25
+    folate: 23
+    copper: 22
+    potassium: 20
     riboflavin: 19
-    potassium: 18
-    vitC: 13
-    manganese: 11
-    niacin: 10
+    magnesium: 15
+    manganese: 15
+    iron: 10
   processing:
     minimallyProcessedPct: 55.6
     ultraProcessedPct: 0
@@ -139,16 +139,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.135
+    load: 1.953
     ratios:
-      oligos: 0.137
-      fructose: 0.925
+      oligos: 0.006
+      fructose: 0.691
       polyols: 0.001
       lactose: 1.604
     perServing:
       fructan_g: 0
-      gos_g: 0.027
-      excessFructose_g: 0.139
+      gos_g: 0.001
+      excessFructose_g: 0.104
       lactose_g: 1.604
       sorbitol_g: 0
       mannitol_g: 0

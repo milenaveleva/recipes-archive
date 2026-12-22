@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 50
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp apricot spread, fruit-sweetened
@@ -86,16 +86,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 685
-    energyKj: 2865
-    protein_g: 31.2
-    fat_g: 50.3
+    energyKcal: 688
+    energyKj: 2880
+    protein_g: 30.4
+    fat_g: 50.6
     satFat_g: 24.1
-    carbs_g: 28.8
-    fiber_g: 3.8
-    sugar_g: 5.9
-    sodium_mg: 865
-    availableCarb_g: 25
+    carbs_g: 29.4
+    fiber_g: 4.5
+    sugar_g: 6
+    sodium_mg: 863
+    availableCarb_g: 24.9
   glycemic:
     gi: 49
     gl: 12
@@ -103,7 +103,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: E
     points: 19
@@ -117,11 +117,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16
-    nr: 40.5
-    lim: 24.5
+    nrf: 16.9
+    nr: 41.2
+    lim: 24.4
     penalties:
-      satFat: 17.6
+      satFat: 17.5
       freeSugar: 1.4
       sodium: 5.5
     coverage: 0.97
@@ -137,23 +137,23 @@ nutrition:
   micronutrients:
     vitA: 71
     vitB12: 68
-    selenium: 57
-    riboflavin: 56
+    riboflavin: 67
+    selenium: 58
     calcium: 52
-    phosphorus: 43
-    zinc: 37
-    pantothenicAcid: 36
-    folate: 33
-    copper: 28
-    thiamin: 27
-    manganese: 27
-    vitE: 25
-    magnesium: 23
-    vitB6: 22
+    phosphorus: 47
+    copper: 43
+    zinc: 40
+    manganese: 39
+    pantothenicAcid: 37
+    folate: 35
+    vitE: 30
+    thiamin: 30
+    vitB6: 23
+    magnesium: 22
     vitC: 18
-    niacin: 16
+    niacin: 18
   processing:
-    minimallyProcessedPct: 24.3
+    minimallyProcessedPct: 24.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -161,14 +161,14 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.815
+    load: 1.816
     ratios:
-      oligos: 1.191
+      oligos: 1.193
       fructose: 1.22
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.252
+      fructan_g: 0.253
       gos_g: 0.105
       excessFructose_g: 0.183
       lactose_g: 0
@@ -184,9 +184,9 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

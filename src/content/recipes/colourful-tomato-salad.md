@@ -46,7 +46,7 @@ ingredients:
     item: white wine vinegar
     grams: 50
     milliliters: 50
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: raw
   - raw: 50 g honey
@@ -77,15 +77,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 256
-    energyKj: 1070
+    energyKcal: 255
+    energyKj: 1066
     protein_g: 1.8
     fat_g: 18.6
     satFat_g: 2.6
     carbs_g: 22.1
     fiber_g: 2.1
     sugar_g: 10.7
-    sodium_mg: 829
+    sodium_mg: 781
     availableCarb_g: 20
   glycemic:
     gi: 40
@@ -109,13 +109,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -23.4
-    nr: 37.2
-    lim: 60.6
+    nrf: -22.5
+    nr: 37.4
+    lim: 59.9
     penalties:
       satFat: 5
-      freeSugar: 41.4
-      sodium: 14.1
+      freeSugar: 41.6
+      sodium: 13.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -141,11 +141,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.911
+    load: 9.909
     ratios:
       oligos: 2.617
-      fructose: 8.602
-      polyols: 0
+      fructose: 8.6
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.494
@@ -160,6 +160,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: orange
     grams: 200
-    fdcId: 169918
+    fdcId: 169097
     matchConfidence: high
     cooking: raw
   - raw: 200 g banana
@@ -76,29 +76,29 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 25
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1015
+    energyKcal: 241
+    energyKj: 1006
     protein_g: 3.2
-    fat_g: 8.6
+    fat_g: 8.4
     satFat_g: 0.8
-    carbs_g: 42.8
-    fiber_g: 6.2
-    sugar_g: 30.2
+    carbs_g: 43.2
+    fiber_g: 6.3
+    sugar_g: 30.3
     sodium_mg: 2
-    availableCarb_g: 35.2
+    availableCarb_g: 35.5
   glycemic:
-    gi: 50
-    gl: 18
+    gi: 48
+    gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: -1
@@ -112,32 +112,31 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 45.2
+    nrf: 37.6
+    nr: 46.7
     lim: 9.1
     penalties:
-      satFat: 1.7
-      freeSugar: 7.4
+      satFat: 1.6
+      freeSugar: 7.5
       sodium: 0
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 18
+        pct: 19
       - name: "walnuts"
         pct: 18
       - name: "hazelnuts"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 40
-    manganese: 37
-    copper: 34
-    vitB6: 18
-    vitE: 12
+    vitC: 45
+    copper: 37
+    manganese: 35
+    vitB6: 19
+    thiamin: 12
+    folate: 11
     magnesium: 11
-    thiamin: 10
-    riboflavin: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 100
@@ -148,16 +147,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.774
+    load: 35.87
     ratios:
-      oligos: 1.3
-      fructose: 28.625
+      oligos: 1.302
+      fructose: 28.719
       polyols: 6.5
       lactose: 0
     perServing:
-      fructan_g: 0.272
+      fructan_g: 0.273
       gos_g: 0.016
-      excessFructose_g: 4.294
+      excessFructose_g: 4.308
       lactose_g: 0
       sorbitol_g: 1.3
       mannitol_g: 0

@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 200
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 130 g onion
@@ -72,7 +72,7 @@ ingredients:
     note: for frying
     grams: 46.1
     milliliters: 50
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.3
     cooking: fried
@@ -100,7 +100,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 10
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp honey
@@ -134,16 +134,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2187
-    protein_g: 13.6
-    fat_g: 34.2
-    satFat_g: 4.8
+    energyKcal: 535
+    energyKj: 2238
+    protein_g: 13.2
+    fat_g: 35.8
+    satFat_g: 5.4
     carbs_g: 47.3
-    fiber_g: 8.1
-    sugar_g: 15.4
-    sodium_mg: 69
-    availableCarb_g: 39.2
+    fiber_g: 8.3
+    sugar_g: 15.6
+    sodium_mg: 70
+    availableCarb_g: 39
   glycemic:
     gi: 47
     gl: 18
@@ -151,7 +151,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: 0
@@ -166,44 +166,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.5
-    nr: 79.4
-    lim: 6.9
+    nrf: 69.3
+    nr: 76.7
+    lim: 7.4
     penalties:
-      satFat: 4.6
-      freeSugar: 1.8
+      satFat: 5.1
+      freeSugar: 1.7
       sodium: 0.6
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 29
       - name: "shelled plain pistachios"
         pct: 28
+      - name: "extra virgin olive oil"
+        pct: 28
       - name: "butternut squash flesh"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 147
+    vitA: 142
     vitC: 68
     copper: 61
     vitE: 53
     vitB6: 51
-    manganese: 43
-    thiamin: 39
-    magnesium: 30
+    manganese: 42
+    thiamin: 38
+    magnesium: 31
     potassium: 28
-    pantothenicAcid: 27
+    pantothenicAcid: 26
     vitK: 24
     niacin: 22
     phosphorus: 22
-    folate: 21
-    selenium: 20
-    riboflavin: 18
-    calcium: 17
-    iron: 16
+    folate: 20
+    riboflavin: 19
+    iron: 17
+    vitB12: 16
+    calcium: 16
+    selenium: 16
     zinc: 13
-    vitB12: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -213,17 +213,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.413
+    load: 24.329
     ratios:
-      oligos: 11.144
-      fructose: 1.977
+      oligos: 11.149
+      fructose: 1.968
       polyols: 16.134
-      lactose: 1.46
+      lactose: 1.304
     perServing:
-      fructan_g: 1.449
+      fructan_g: 1.45
       gos_g: 1.205
-      excessFructose_g: 0.296
-      lactose_g: 1.46
+      excessFructose_g: 0.295
+      lactose_g: 1.304
       sorbitol_g: 0.008
       mannitol_g: 3.219
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -235,13 +235,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

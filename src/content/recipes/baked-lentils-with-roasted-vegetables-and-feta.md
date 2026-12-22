@@ -43,7 +43,7 @@ ingredients:
     quantity: 1
     item: parsley root
     grams: 80
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     cooking: baked
     proxyOk: true
@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: passata
     grams: 400
-    fdcId: 83130531
+    fdcId: 82020170
     matchConfidence: high
     cooking: baked
   - raw: 200 ml vegetable stock
@@ -103,7 +103,7 @@ ingredients:
     item: dried thyme
     grams: 1
     milliliters: 4.92892
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp black pepper
@@ -143,24 +143,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1719
-    protein_g: 24.9
-    fat_g: 6.8
+    energyKcal: 397
+    energyKj: 1660
+    protein_g: 23.2
+    fat_g: 6.9
     satFat_g: 3.9
-    carbs_g: 67.3
-    fiber_g: 13.9
-    sugar_g: 16.8
-    sodium_mg: 1555
-    availableCarb_g: 52.7
+    carbs_g: 63.4
+    fiber_g: 11.4
+    sugar_g: 9.8
+    sodium_mg: 1686
+    availableCarb_g: 51.2
   glycemic:
-    gi: 38
-    gl: 20
+    gi: 30
+    gl: 15
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -2
@@ -168,54 +168,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.3
+    aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 61
-    nr: 83.4
-    lim: 22.4
+    nrf: 48.1
+    nr: 72
+    lim: 23.9
     penalties:
-      satFat: 4.7
-      freeSugar: 1.3
-      sodium: 16.5
+      satFat: 4.9
+      freeSugar: 0.5
+      sodium: 18.5
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 54
+        pct: 55
       - name: "feta"
-        pct: 16
+        pct: 17
       - name: "passata"
-        pct: 15
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    thiamin: 114
-    copper: 94
-    manganese: 66
-    vitC: 55
-    vitK: 55
-    folate: 50
-    vitA: 49
-    vitB6: 44
-    riboflavin: 38
-    potassium: 37
-    niacin: 36
-    iron: 33
-    phosphorus: 33
-    zinc: 32
-    vitE: 31
-    pantothenicAcid: 27
-    magnesium: 23
-    calcium: 16
-    choline: 13
+    copper: 63
+    vitK: 58
+    manganese: 58
+    thiamin: 44
+    folate: 43
+    vitA: 40
+    vitB6: 38
+    vitC: 36
+    potassium: 34
+    riboflavin: 32
+    iron: 31
+    pantothenicAcid: 29
+    phosphorus: 28
+    zinc: 28
+    vitE: 23
+    niacin: 21
+    magnesium: 20
+    choline: 16
+    calcium: 15
     vitB12: 10
-    selenium: 10
   processing:
-    minimallyProcessedPct: 83
+    minimallyProcessedPct: 70.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -223,19 +222,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.742
+    load: 12.718
     ratios:
-      oligos: 10.99
-      fructose: 11.556
-      polyols: 1.688
+      oligos: 10.691
+      fructose: 1.949
+      polyols: 2.098
       lactose: 0.008
     perServing:
-      fructan_g: 1.778
-      gos_g: 0.799
-      excessFructose_g: 1.733
+      fructan_g: 1.719
+      gos_g: 0.798
+      excessFructose_g: 0.292
       lactose_g: 0.008
       sorbitol_g: 0.055
-      mannitol_g: 0.62
+      mannitol_g: 0.784
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -246,6 +245,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

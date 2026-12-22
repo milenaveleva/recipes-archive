@@ -30,7 +30,7 @@ ingredients:
     unit: heads
     item: pak choi
     grams: 250
-    fdcId: 84001301
+    fdcId: 2685572
     matchConfidence: medium
     cooking: boiled
   - raw: 800 ml vegetable broth
@@ -69,7 +69,7 @@ ingredients:
     item: sesame oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: 15 g fresh ginger
@@ -119,19 +119,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2289
-    protein_g: 38.2
-    fat_g: 38.1
+    energyKcal: 544
+    energyKj: 2275
+    protein_g: 36.4
+    fat_g: 38.2
     satFat_g: 5.5
-    carbs_g: 24.3
-    fiber_g: 10.8
-    sugar_g: 5.5
-    sodium_mg: 1709
-    availableCarb_g: 13.2
+    carbs_g: 25
+    fiber_g: 9.4
+    sugar_g: 6.4
+    sodium_mg: 1658
+    availableCarb_g: 15.6
   glycemic:
-    gi: 18
-    gl: 2
+    gi: 17
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
@@ -144,24 +144,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    nr: 67.1
-    lim: 18.9
+    nrf: 51.1
+    nr: 69.7
+    lim: 18.7
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0.3
-      sodium: 13.6
+      sodium: 13.3
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 39
+        pct: 40
       - name: "tahini"
         pct: 31
       - name: "sesame oil"
@@ -169,26 +169,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 140
-    manganese: 124
-    calcium: 99
-    thiamin: 68
+    copper: 139
+    manganese: 121
+    calcium: 97
+    thiamin: 58
     selenium: 52
     phosphorus: 50
-    vitB6: 46
-    riboflavin: 44
-    zinc: 44
-    iron: 42
-    magnesium: 42
-    vitC: 29
+    zinc: 43
+    vitA: 42
+    magnesium: 41
+    folate: 36
+    iron: 35
+    riboflavin: 33
+    vitC: 32
     vitK: 29
-    folate: 22
     niacin: 21
     potassium: 21
+    vitB6: 20
     pantothenicAcid: 15
-    vitA: 14
   processing:
-    minimallyProcessedPct: 55.7
+    minimallyProcessedPct: 55.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -196,18 +196,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.374
+    load: 12.873
     ratios:
-      oligos: 12.673
+      oligos: 12.677
       fructose: 0.135
-      polyols: 1.268
+      polyols: 0.257
       lactose: 0
     perServing:
       fructan_g: 2.183
-      gos_g: 0.682
+      gos_g: 0.683
       excessFructose_g: 0.02
       lactose_g: 0
-      sorbitol_g: 0.254
+      sorbitol_g: 0.051
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -220,7 +220,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

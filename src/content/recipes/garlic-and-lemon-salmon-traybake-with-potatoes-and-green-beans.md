@@ -32,7 +32,7 @@ ingredients:
     item: salmon fillets
     note: 3 × 150 g, skin on
     grams: 450
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 200 g green beans (frozen is fine)
@@ -42,7 +42,7 @@ ingredients:
     item: green beans
     note: frozen is fine
     grams: 200
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: baked
   - raw: 15 g parsley, fresh
@@ -124,99 +124,99 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 757
-    energyKj: 3165
-    protein_g: 95.4
-    fat_g: 30
-    satFat_g: 5.7
-    carbs_g: 29.3
-    fiber_g: 4.9
-    sugar_g: 3.1
-    sodium_mg: 141
-    availableCarb_g: 24.4
+    energyKcal: 556
+    energyKj: 2328
+    protein_g: 35.1
+    fat_g: 33
+    satFat_g: 6.4
+    carbs_g: 30.5
+    fiber_g: 5.1
+    sugar_g: 4.1
+    sodium_mg: 157
+    availableCarb_g: 25.4
   glycemic:
-    gi: 48
+    gi: 49
     gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 7
-    band: high
-    nrf: 48.9
-    nr: 53.5
-    lim: 4.7
+    score: 6
+    band: moderate
+    nrf: 41.6
+    nr: 48.7
+    lim: 7.1
     penalties:
-      satFat: 3.8
+      satFat: 5.7
       freeSugar: 0.1
-      sodium: 0.8
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 68
+        pct: 56
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 20
       - name: "floury potatoes"
-        pct: 14
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1131
-    niacin: 223
-    selenium: 209
-    vitB6: 97
-    pantothenicAcid: 90
-    phosphorus: 85
-    vitK: 77
-    thiamin: 71
-    riboflavin: 67
-    choline: 64
-    potassium: 48
-    vitC: 43
-    copper: 43
-    magnesium: 34
-    vitE: 25
-    iron: 22
-    zinc: 20
-    manganese: 16
-    calcium: 13
-    vitA: 11
-    folate: 10
+    vitB12: 172
+    vitK: 101
+    niacin: 93
+    vitB6: 82
+    selenium: 68
+    vitD: 66
+    vitC: 51
+    pantothenicAcid: 48
+    vitE: 43
+    thiamin: 38
+    phosphorus: 38
+    copper: 32
+    potassium: 28
+    riboflavin: 27
+    choline: 27
+    magnesium: 23
+    folate: 20
+    manganese: 20
+    iron: 18
+    vitA: 13
+    zinc: 11
   processing:
-    minimallyProcessedPct: 31.6
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.206
+    load: 2.18
     ratios:
-      oligos: 1.88
-      fructose: 1.924
-      polyols: 0.342
+      oligos: 1.895
+      fructose: 0.146
+      polyols: 0.425
       lactose: 0
     perServing:
-      fructan_g: 0.367
-      gos_g: 0.009
-      excessFructose_g: 0.289
+      fructan_g: 0.369
+      gos_g: 0.01
+      excessFructose_g: 0.022
       lactose_g: 0
-      sorbitol_g: 0.082
-      mannitol_g: 0.055
+      sorbitol_g: 0.102
+      mannitol_g: 0.068
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -61,7 +61,7 @@ ingredients:
     item: sunflower oil
     grams: 73
     milliliters: 80
-    fdcId: 84006189
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp apple cider vinegar
@@ -71,7 +71,7 @@ ingredients:
     item: apple cider vinegar
     grams: 15
     milliliters: 14.7868
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -118,15 +118,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1029
+    energyKcal: 245
+    energyKj: 1024
     protein_g: 5
     fat_g: 8
     satFat_g: 1
     carbs_g: 39.6
     fiber_g: 3.4
     sugar_g: 16.3
-    sodium_mg: 122
+    sodium_mg: 117
     availableCarb_g: 36.1
   glycemic:
     gi: 66
@@ -143,19 +143,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16
-    nr: 32.3
-    lim: 16.3
+    nrf: 13.5
+    nr: 29.8
+    lim: 16.2
     penalties:
       satFat: 2
-      freeSugar: 12.1
-      sodium: 2.2
+      freeSugar: 12.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -163,13 +163,13 @@ nutrition:
       - name: "sunflower oil"
         pct: 24
       - name: "honey"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
-    vitE: 27
     copper: 21
+    vitE: 20
     phosphorus: 18
     selenium: 13
     thiamin: 11
@@ -185,7 +185,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.052
+    load: 7.051
     ratios:
       oligos: 1.52
       fructose: 6.291
@@ -204,7 +204,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

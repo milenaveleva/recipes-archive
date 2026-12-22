@@ -45,7 +45,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 40
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 150 g fresh wild mushrooms
@@ -118,16 +118,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2081
-    protein_g: 12.7
-    fat_g: 31.4
+    energyKcal: 499
+    energyKj: 2088
+    protein_g: 12.9
+    fat_g: 31.5
     satFat_g: 5.1
-    carbs_g: 43.1
-    fiber_g: 4.4
+    carbs_g: 42.9
+    fiber_g: 5.1
     sugar_g: 12.7
     sodium_mg: 237
-    availableCarb_g: 38.7
+    availableCarb_g: 37.8
   glycemic:
     gi: 68
     gl: 26
@@ -143,15 +143,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 34
+    nrf: 24.1
+    nr: 35.4
     lim: 11.3
     penalties:
       satFat: 5.1
@@ -169,45 +169,45 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 45
-    selenium: 42
     vitE: 40
-    manganese: 37
-    vitB6: 31
+    selenium: 35
+    manganese: 35
+    vitB6: 30
     riboflavin: 28
     pantothenicAcid: 28
     choline: 25
     vitC: 23
     phosphorus: 21
     niacin: 20
+    iron: 18
     potassium: 18
+    zinc: 17
     vitB12: 16
-    iron: 16
-    zinc: 16
     vitD: 15
+    magnesium: 15
     vitK: 14
     vitA: 13
     thiamin: 13
     folate: 12
-    magnesium: 12
   processing:
-    minimallyProcessedPct: 84.7
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 84.8
+    ultraProcessedPct: 15.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.597
+    load: 5.573
     ratios:
-      oligos: 1.507
-      fructose: 4.358
+      oligos: 1.526
+      fructose: 4.325
       polyols: 0.485
       lactose: 0
     perServing:
-      fructan_g: 0.143
-      gos_g: 0.204
-      excessFructose_g: 0.654
+      fructan_g: 0.148
+      gos_g: 0.205
+      excessFructose_g: 0.649
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0.084
@@ -219,11 +219,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

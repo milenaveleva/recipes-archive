@@ -90,7 +90,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp sesame oil
@@ -100,7 +100,7 @@ ingredients:
     item: sesame oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: ¾ tbsp extra virgin olive oil
@@ -129,7 +129,7 @@ ingredients:
     unit: g
     item: oyster mushrooms
     grams: 200
-    fdcId: 88658850
+    fdcId: 168580
     matchConfidence: high
     cooking: boiled
   - raw: 100 g shiitake mushrooms
@@ -164,16 +164,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2395
-    protein_g: 17.5
+    energyKcal: 577
+    energyKj: 2412
+    protein_g: 16.8
     fat_g: 24.7
     satFat_g: 3.7
-    carbs_g: 73.7
-    fiber_g: 8.6
-    sugar_g: 9.5
-    sodium_mg: 1229
-    availableCarb_g: 65
+    carbs_g: 75.5
+    fiber_g: 8.7
+    sugar_g: 8.9
+    sodium_mg: 1237
+    availableCarb_g: 66.6
   glycemic:
     gi: 50
     gl: 33
@@ -196,8 +196,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 31.9
+    nrf: 18.7
+    nr: 32
     lim: 13.3
     penalties:
       satFat: 3.2
@@ -206,34 +206,34 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat egg noodles"
-        pct: 54
+        pct: 53
       - name: "sunflower oil"
-        pct: 11
+        pct: 10
       - name: "sesame oil"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 120
+    selenium: 122
     vitK: 113
-    manganese: 38
-    copper: 36
-    iron: 35
-    riboflavin: 33
-    vitB6: 32
-    vitE: 28
-    niacin: 23
-    zinc: 22
-    pantothenicAcid: 21
-    folate: 21
+    copper: 49
+    riboflavin: 46
+    manganese: 41
+    niacin: 37
+    iron: 36
+    vitB6: 35
+    pantothenicAcid: 30
+    vitE: 29
+    zinc: 25
+    folate: 24
+    phosphorus: 24
     magnesium: 21
-    phosphorus: 19
-    choline: 16
-    potassium: 13
-    thiamin: 10
+    choline: 20
+    thiamin: 15
+    potassium: 14
     vitB12: 10
   processing:
-    minimallyProcessedPct: 89.4
+    minimallyProcessedPct: 89.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -241,27 +241,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.987
+    load: 10.111
     ratios:
       oligos: 9.799
-      fructose: 3.066
-      polyols: 0.61
-      lactose: 0.7
+      fructose: 0.066
+      polyols: 0.558
+      lactose: 0
     perServing:
       fructan_g: 1.934
       gos_g: 0.081
-      excessFructose_g: 0.46
-      lactose_g: 0.7
-      sorbitol_g: 0.098
-      mannitol_g: 0.146
+      excessFructose_g: 0.01
+      lactose_g: 0
+      sorbitol_g: 0.103
+      mannitol_g: 0.12
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

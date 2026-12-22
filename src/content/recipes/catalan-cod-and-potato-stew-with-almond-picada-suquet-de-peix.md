@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 30
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 20 g parsley, fresh
@@ -150,16 +150,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1665
-    protein_g: 34
-    fat_g: 15.1
+    energyKcal: 400
+    energyKj: 1674
+    protein_g: 33.5
+    fat_g: 15.3
     satFat_g: 2
-    carbs_g: 35.8
-    fiber_g: 6
-    sugar_g: 7.7
-    sodium_mg: 1210
-    availableCarb_g: 29.8
+    carbs_g: 36.1
+    fiber_g: 6.5
+    sugar_g: 7.8
+    sodium_mg: 1208
+    availableCarb_g: 29.7
   glycemic:
     gi: 46
     gl: 14
@@ -182,17 +182,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.4
-    nr: 65.3
-    lim: 15.9
+    nrf: 50.1
+    nr: 65.8
+    lim: 15.8
     penalties:
       satFat: 2.5
       freeSugar: 0.2
-      sodium: 13.2
+      sodium: 13.1
     coverage: 1
     energySources:
       - name: "cod fillet"
-        pct: 29
+        pct: 28
       - name: "potatoes"
         pct: 24
       - name: "extra virgin olive oil"
@@ -201,20 +201,21 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 81
+    copper: 48
     vitC: 42
-    copper: 40
-    vitE: 35
-    vitB6: 35
+    vitE: 38
+    vitB6: 36
     potassium: 30
-    magnesium: 27
+    manganese: 27
+    magnesium: 26
     iron: 20
-    manganese: 20
-    thiamin: 17
-    niacin: 17
-    pantothenicAcid: 14
-    riboflavin: 10
+    niacin: 19
+    thiamin: 18
+    riboflavin: 16
+    pantothenicAcid: 15
+    phosphorus: 12
     folate: 10
-    phosphorus: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 90.5
     ultraProcessedPct: 0
@@ -224,14 +225,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.661
+    load: 9.662
     ratios:
-      oligos: 8.506
+      oligos: 8.507
       fructose: 2.3
       polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 1.636
+      fructan_g: 1.637
       gos_g: 0.083
       excessFructose_g: 0.345
       lactose_g: 0

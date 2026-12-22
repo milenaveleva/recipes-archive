@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 400
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp whole-wheat panko breadcrumbs
@@ -91,7 +91,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 100
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 4 dried figs
@@ -122,24 +122,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1121
-    energyKj: 4690
-    protein_g: 128.4
-    fat_g: 59.4
-    satFat_g: 10.9
-    carbs_g: 21.8
-    fiber_g: 4.2
-    sugar_g: 10.8
-    sodium_mg: 335
-    availableCarb_g: 17.6
+    energyKcal: 846
+    energyKj: 3540
+    protein_g: 48.5
+    fat_g: 63.3
+    satFat_g: 11.8
+    carbs_g: 21.4
+    fiber_g: 4.6
+    sugar_g: 10.4
+    sodium_mg: 383
+    availableCarb_g: 16.8
   glycemic:
-    gi: 35
+    gi: 36
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 1
@@ -147,70 +147,71 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 37.4
-    nr: 43.8
-    lim: 6.3
+    score: 4
+    band: low
+    nrf: 27.2
+    nr: 36.4
+    lim: 9.2
     penalties:
-      satFat: 4.9
+      satFat: 7
       freeSugar: 0.2
-      sodium: 1.3
+      sodium: 2
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 62
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 21
       - name: "shelled unsalted pistachios"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1510
-    niacin: 291
-    selenium: 285
-    pantothenicAcid: 116
-    vitB6: 115
-    phosphorus: 115
-    thiamin: 99
-    riboflavin: 92
-    choline: 84
-    vitK: 69
-    copper: 63
-    potassium: 50
-    vitE: 45
-    magnesium: 38
-    vitA: 30
+    vitB12: 230
+    niacin: 113
+    selenium: 96
+    vitD: 88
+    vitB6: 85
+    vitE: 67
+    pantothenicAcid: 56
+    phosphorus: 50
+    thiamin: 48
+    copper: 44
+    riboflavin: 34
+    magnesium: 31
+    choline: 30
     manganese: 30
-    zinc: 28
-    calcium: 20
-    iron: 20
-    vitC: 16
-    folate: 13
+    potassium: 27
+    vitA: 22
+    folate: 21
+    vitC: 19
+    vitK: 17
+    calcium: 15
+    zinc: 15
+    iron: 14
   processing:
-    minimallyProcessedPct: 34.5
-    ultraProcessedPct: 2.1
-    band: moderately-processed
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 2.7
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.988
+    load: 2.741
     ratios:
-      oligos: 2.71
-      fructose: 0.326
+      oligos: 2.58
+      fructose: 0.092
       polyols: 0.221
       lactose: 0.008
     perServing:
       fructan_g: 0.137
-      gos_g: 0.642
-      excessFructose_g: 0.049
+      gos_g: 0.616
+      excessFructose_g: 0.014
       lactose_g: 0.008
       sorbitol_g: 0.044
       mannitol_g: 0

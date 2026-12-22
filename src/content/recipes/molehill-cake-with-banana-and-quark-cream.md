@@ -94,7 +94,7 @@ ingredients:
     item: low-fat quark
     note: túró
     grams: 300
-    fdcId: 85000071
+    fdcId: 95583803
     matchConfidence: medium
     cooking: raw
   - raw: 300 g cream cheese
@@ -126,14 +126,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 299
-    energyKj: 1250
-    protein_g: 10
+    energyKj: 1249
+    protein_g: 9.9
     fat_g: 14.2
-    satFat_g: 6.8
-    carbs_g: 35.4
+    satFat_g: 6.9
+    carbs_g: 35.3
     fiber_g: 3.1
-    sugar_g: 16.2
-    sodium_mg: 199
+    sugar_g: 16.4
+    sodium_mg: 202
     availableCarb_g: 32.3
   glycemic:
     gi: 54
@@ -150,18 +150,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 9.1
-    nr: 29.5
-    lim: 20.4
+    nrf: 9.2
+    nr: 29.7
+    lim: 20.5
     penalties:
-      satFat: 11.4
-      freeSugar: 6
+      satFat: 11.5
+      freeSugar: 6.1
       sodium: 2.9
     coverage: 1
     energySources:
@@ -174,17 +174,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 20
-    phosphorus: 16
     copper: 14
+    phosphorus: 12
     selenium: 12
     vitA: 11
-    vitB6: 11
+    riboflavin: 11
+    calcium: 11
     magnesium: 11
-    vitB12: 10
-    calcium: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 63.2
+    minimallyProcessedPct: 57.2
     ultraProcessedPct: 1.9
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,17 +191,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.613
+    load: 5.688
     ratios:
       oligos: 1.473
       fructose: 3.814
       polyols: 0
-      lactose: 2.126
+      lactose: 2.276
     perServing:
       fructan_g: 0.3
       gos_g: 0.081
       excessFructose_g: 0.572
-      lactose_g: 2.126
+      lactose_g: 2.276
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 300
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 10 g mint, fresh
@@ -87,24 +87,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1083
-    protein_g: 17.2
-    fat_g: 3.9
-    satFat_g: 2
-    carbs_g: 43
+    energyKcal: 295
+    energyKj: 1234
+    protein_g: 15.8
+    fat_g: 8.5
+    satFat_g: 3.7
+    carbs_g: 43.1
     fiber_g: 5.7
-    sugar_g: 33.9
-    sodium_mg: 56
-    availableCarb_g: 37.3
+    sugar_g: 34.5
+    sodium_mg: 58
+    availableCarb_g: 37.4
   glycemic:
-    gi: 44
+    gi: 43
     gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: -1
@@ -112,48 +112,46 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 100
-    nr: 107.1
-    lim: 7.1
+    score: 8
+    band: high
+    nrf: 77.6
+    nr: 86.8
+    lim: 9.2
     penalties:
-      satFat: 3.8
-      freeSugar: 2.3
-      sodium: 0.9
+      satFat: 6.3
+      freeSugar: 2.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 42
+        pct: 49
       - name: "mango"
-        pct: 23
+        pct: 20
       - name: "blueberries"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 135
-    selenium: 36
-    riboflavin: 34
-    vitB12: 33
+    vitC: 134
+    vitB12: 47
+    riboflavin: 40
     copper: 30
+    selenium: 28
     manganese: 28
     vitK: 25
-    folate: 24
-    vitA: 23
-    pantothenicAcid: 23
+    folate: 22
     phosphorus: 21
+    pantothenicAcid: 19
     vitB6: 18
-    calcium: 17
-    vitE: 14
+    calcium: 15
     potassium: 14
-    thiamin: 12
+    vitE: 13
     magnesium: 12
-    zinc: 12
+    zinc: 11
     niacin: 10
   processing:
     minimallyProcessedPct: 100
@@ -164,17 +162,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.342
+    load: 24.108
     ratios:
       oligos: 0.016
       fructose: 22.143
       polyols: 0
-      lactose: 4.38
+      lactose: 3.912
     perServing:
       fructan_g: 0.003
       gos_g: 0
       excessFructose_g: 3.321
-      lactose_g: 4.38
+      lactose_g: 3.912
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

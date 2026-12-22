@@ -41,7 +41,7 @@ ingredients:
     item: dried thyme
     grams: 3
     milliliters: 14.7868
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: boiled
   - raw: 1/2 tsp garlic granules
@@ -100,7 +100,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 200 g Balkan white cheese (or feta)
@@ -149,16 +149,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1809
+    energyKcal: 433
+    energyKj: 1812
     protein_g: 22
-    fat_g: 22.2
+    fat_g: 22.3
     satFat_g: 8.9
-    carbs_g: 38.5
+    carbs_g: 38.4
     fiber_g: 6.8
     sugar_g: 4.2
-    sodium_mg: 1207
-    availableCarb_g: 31.4
+    sodium_mg: 1223
+    availableCarb_g: 31.3
   glycemic:
     gi: 30
     gl: 9
@@ -174,20 +174,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.12
+    aromaticAdjustment: -0.18
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 51
-    lim: 22.5
+    nrf: 28.6
+    nr: 51.3
+    lim: 22.7
     penalties:
       satFat: 10.2
       freeSugar: 0.2
-      sodium: 12.1
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "black beluga lentils"
@@ -199,28 +199,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 58
+    vitC: 59
     riboflavin: 44
-    folate: 39
-    manganese: 37
+    folate: 40
+    manganese: 39
     vitB12: 35
-    copper: 34
-    thiamin: 32
-    vitB6: 31
+    copper: 35
+    thiamin: 33
+    vitK: 32
+    vitB6: 32
     zinc: 28
     pantothenicAcid: 27
     phosphorus: 25
     iron: 24
-    vitK: 21
     calcium: 20
     vitE: 16
     vitA: 15
-    selenium: 15
-    niacin: 11
+    selenium: 14
+    niacin: 12
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 67.7
+    minimallyProcessedPct: 68
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -247,11 +247,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

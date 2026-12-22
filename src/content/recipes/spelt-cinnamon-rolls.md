@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 435
-    fdcId: 89031226
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 190 ml oat milk, unsweetened
@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 21
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -99,16 +99,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1544
-    protein_g: 10
-    fat_g: 14.6
-    satFat_g: 2.2
-    carbs_g: 52.9
-    fiber_g: 5.6
-    sugar_g: 11.9
-    sodium_mg: 387
-    availableCarb_g: 47.3
+    energyKcal: 370
+    energyKj: 1546
+    protein_g: 8.6
+    fat_g: 15.1
+    satFat_g: 2.3
+    carbs_g: 53.8
+    fiber_g: 6.2
+    sugar_g: 11.6
+    sodium_mg: 386
+    availableCarb_g: 47.5
   glycemic:
     gi: 60
     gl: 28
@@ -119,10 +119,10 @@ nutrition:
     measuredGiPct: 26
   nutriScore:
     grade: C
-    points: 9
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0.3
     band: neutral
@@ -130,17 +130,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
-    nr: 30
+    nrf: 13.1
+    nr: 26.3
     lim: 13.2
     penalties:
       satFat: 3.1
       freeSugar: 5.6
-      sodium: 4.6
-    coverage: 0.98
+      sodium: 4.5
+    coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 51
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 28
       - name: "honey"
@@ -148,10 +148,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    iron: 21
-    magnesium: 21
     manganese: 17
     vitE: 16
+    iron: 15
+    magnesium: 15
   processing:
     minimallyProcessedPct: 97.2
     ultraProcessedPct: 2.8
@@ -161,16 +161,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.591
+    load: 5.626
     ratios:
-      oligos: 2.509
-      fructose: 4.334
-      polyols: 0.002
+      oligos: 2.534
+      fructose: 4.358
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.522
-      gos_g: 0.231
-      excessFructose_g: 0.65
+      fructan_g: 0.526
+      gos_g: 0.234
+      excessFructose_g: 0.654
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -181,10 +181,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

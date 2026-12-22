@@ -40,7 +40,7 @@ ingredients:
     item: quark
     note: curd cheese
     grams: 500
-    fdcId: 91000076
+    fdcId: 83120174
     matchConfidence: high
     cooking: baked
   - raw: 4 eggs
@@ -141,93 +141,95 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 924
-    energyKj: 3866
-    protein_g: 29.2
-    fat_g: 39.2
-    satFat_g: 13
-    carbs_g: 118.9
+    energyKcal: 826
+    energyKj: 3456
+    protein_g: 31.6
+    fat_g: 26.7
+    satFat_g: 4.7
+    carbs_g: 120.1
     fiber_g: 4.5
-    sugar_g: 59.4
-    sodium_mg: 226
-    availableCarb_g: 114.4
+    sugar_g: 60.4
+    sodium_mg: 234
+    availableCarb_g: 115.6
   glycemic:
-    gi: 64
+    gi: 63
     gl: 73
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 8.7
-    nr: 23.6
-    lim: 14.8
+    nrf: 15.3
+    nr: 26.9
+    lim: 11.7
     penalties:
-      satFat: 7
-      freeSugar: 6.8
-      sodium: 1.1
+      satFat: 2.8
+      freeSugar: 7.6
+      sodium: 1.2
     coverage: 0.75
     energySources:
       - name: "short-grain brown rice"
-        pct: 25
-      - name: "quark"
-        pct: 21
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 20
+      - name: "honey"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    riboflavin: 51
+    phosphorus: 49
+    vitB12: 35
     magnesium: 32
     selenium: 30
     vitE: 29
-    phosphorus: 29
-    vitA: 22
-    riboflavin: 22
+    copper: 29
+    pantothenicAcid: 25
     choline: 22
-    copper: 21
-    iron: 18
-    pantothenicAcid: 17
+    vitA: 21
+    zinc: 20
+    folate: 17
+    calcium: 17
+    iron: 17
     manganese: 17
-    calcium: 16
+    vitB6: 16
     potassium: 16
-    vitB12: 15
     vitK: 13
-    vitB6: 11
-    thiamin: 10
-    zinc: 10
+    thiamin: 13
+    vitC: 10
   processing:
-    minimallyProcessedPct: 66.3
-    ultraProcessedPct: 6.9
-    band: moderately-processed
+    minimallyProcessedPct: 74.2
+    ultraProcessedPct: 7.7
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.699
+    load: 22.204
     ratios:
       oligos: 2.115
       fructose: 15.821
       polyols: 2.945
-      lactose: 3.75
+      lactose: 4.762
     perServing:
       fructan_g: 0.33
       gos_g: 0.139
       excessFructose_g: 2.373
-      lactose_g: 3.75
+      lactose_g: 4.762
       sorbitol_g: 0.589
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -239,7 +241,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

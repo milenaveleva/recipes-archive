@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: ground almonds
     grams: 50
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 3½ tbsp extra virgin olive oil
@@ -119,7 +119,7 @@ ingredients:
     note: unsweetened
     grams: 100
     milliliters: 100
-    fdcId: 86001692
+    fdcId: 9000101
     matchConfidence: medium
     cooking: boiled
   - raw: 20 g chia seeds
@@ -154,16 +154,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1020
-    protein_g: 11.6
+    energyKcal: 242
+    energyKj: 1014
+    protein_g: 11.3
     fat_g: 12.3
-    satFat_g: 1.8
-    carbs_g: 25
-    fiber_g: 2.8
-    sugar_g: 17.8
-    sodium_mg: 30
-    availableCarb_g: 22.1
+    satFat_g: 1.7
+    carbs_g: 24.9
+    fiber_g: 3.1
+    sugar_g: 17.7
+    sodium_mg: 31
+    availableCarb_g: 21.8
   glycemic:
     gi: 44
     gl: 10
@@ -171,7 +171,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 3
@@ -183,19 +183,19 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
-    nr: 36.4
-    lim: 10.8
+    nrf: 26.6
+    nr: 37.3
+    lim: 10.7
     penalties:
-      satFat: 3.7
-      freeSugar: 6.5
-      sodium: 0.5
+      satFat: 3.6
+      freeSugar: 6.6
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 28
+        pct: 29
       - name: "semi-skimmed quark"
         pct: 15
       - name: "extra virgin olive oil"
@@ -203,34 +203,35 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 44
-    manganese: 21
+    copper: 48
+    manganese: 25
+    riboflavin: 18
     magnesium: 17
-    phosphorus: 16
+    phosphorus: 17
     vitB12: 15
-    riboflavin: 14
-    zinc: 13
-    vitE: 12
+    zinc: 14
+    vitE: 13
     vitK: 11
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 83.3
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 84.3
+    ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.056
+    load: 4.58
     ratios:
-      oligos: 1.703
-      fructose: 3.095
+      oligos: 1.695
+      fructose: 2.623
       polyols: 0.157
       lactose: 1.905
     perServing:
-      fructan_g: 0.126
-      gos_g: 0.377
-      excessFructose_g: 0.464
+      fructan_g: 0.124
+      gos_g: 0.378
+      excessFructose_g: 0.393
       lactose_g: 1.905
       sorbitol_g: 0.031
       mannitol_g: 0
@@ -239,7 +240,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -70,7 +70,7 @@ ingredients:
     item: baking powder
     grams: 9.2
     milliliters: 9.85784
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 4 tbsp honey
@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 860
-    protein_g: 7.5
+    energyKcal: 205
+    energyKj: 857
+    protein_g: 7.4
     fat_g: 10.1
     satFat_g: 3.8
-    carbs_g: 23
+    carbs_g: 22.9
     fiber_g: 5.4
     sugar_g: 8.3
-    sodium_mg: 120
-    availableCarb_g: 17.6
+    sodium_mg: 90
+    availableCarb_g: 17.5
   glycemic:
     gi: 47
     gl: 8
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 42.2
-    lim: 19.5
+    nrf: 25.5
+    nr: 44.4
+    lim: 18.9
     penalties:
-      satFat: 9.3
+      satFat: 9.4
       freeSugar: 7.6
-      sodium: 2.5
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "red kidney beans"
@@ -155,14 +155,14 @@ nutrition:
   micronutrients:
     copper: 52
     manganese: 35
-    phosphorus: 18
-    iron: 16
+    phosphorus: 19
+    iron: 17
     magnesium: 16
     selenium: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 75.8
-    ultraProcessedPct: 24.2
+    minimallyProcessedPct: 75.7
+    ultraProcessedPct: 24.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -190,7 +190,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

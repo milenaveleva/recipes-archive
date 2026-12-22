@@ -19,7 +19,7 @@ ingredients:
     item: peaches
     note: peeled and stoned
     grams: 260
-    fdcId: 82013195
+    fdcId: 169928
     matchConfidence: medium
     cooking: raw
     prep: blended
@@ -45,20 +45,20 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 60
-    energyKj: 249
-    protein_g: 0.9
-    fat_g: 0
+    energyKcal: 52
+    energyKj: 219
+    protein_g: 1.2
+    fat_g: 0.3
     satFat_g: 0
-    carbs_g: 14.6
-    fiber_g: 1.3
-    sugar_g: 10.1
+    carbs_g: 12.9
+    fiber_g: 2
+    sugar_g: 11.1
     sodium_mg: 5
-    availableCarb_g: 13.2
+    availableCarb_g: 10.6
   glycemic:
-    gi: 53
+    gi: 63
     gl: 7
-    giBand: low
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -68,21 +68,21 @@ nutrition:
     points: 3
     category: beverage
     version: "2023"
-    coverage: 0.66
+    coverage: 1
   inflammation:
-    score: 0
-    band: neutral
+    score: -1.4
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.5
-    nr: 55.1
-    lim: 9.5
+    score: 8
+    band: high
+    nrf: 73.9
+    nr: 85.7
+    lim: 11.8
     penalties:
-      satFat: 0
-      freeSugar: 8.9
-      sodium: 0.6
+      satFat: 0.3
+      freeSugar: 11.1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "peaches"
@@ -90,34 +90,35 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 12
+    vitC: 13
+    copper: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.611
+    load: 3.112
     ratios:
-      oligos: 2.624
-      fructose: 1.789
-      polyols: 1.509
+      oligos: 2.395
+      fructose: 0.056
+      polyols: 1.377
       lactose: 0
     perServing:
-      fructan_g: 0.525
+      fructan_g: 0.479
       gos_g: 0
-      excessFructose_g: 0.268
+      excessFructose_g: 0.008
       lactose_g: 0
-      sorbitol_g: 0.427
-      mannitol_g: 0.176
+      sorbitol_g: 0.39
+      mannitol_g: 0.161
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

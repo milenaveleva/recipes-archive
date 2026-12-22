@@ -35,7 +35,7 @@ ingredients:
     unit: g
     item: sunflower oil
     grams: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 150 g kefir
@@ -108,11 +108,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1147
+    energyKcal: 273
+    energyKj: 1144
     protein_g: 5.9
     fat_g: 14.9
-    satFat_g: 4.1
+    satFat_g: 4.2
     carbs_g: 30.9
     fiber_g: 3.9
     sugar_g: 16
@@ -139,12 +139,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.7
-    nr: 35.3
-    lim: 21.7
+    nrf: 13.9
+    nr: 35.8
+    lim: 21.9
     penalties:
-      satFat: 7.4
-      freeSugar: 10.4
+      satFat: 7.6
+      freeSugar: 10.5
       sodium: 3.8
     coverage: 0.87
     energySources:
@@ -159,7 +159,7 @@ nutrition:
   micronutrients:
     copper: 45
     manganese: 41
-    vitE: 24
+    vitE: 25
     phosphorus: 17
     magnesium: 16
     selenium: 16
@@ -167,7 +167,7 @@ nutrition:
     zinc: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 79.5
+    minimallyProcessedPct: 79.4
     ultraProcessedPct: 18.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,7 +198,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

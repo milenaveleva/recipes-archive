@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 25 g fresh yeast
@@ -60,7 +60,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 300 ml lukewarm water
@@ -133,49 +133,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 828
-    energyKj: 3464
-    protein_g: 38.3
-    fat_g: 30.4
-    satFat_g: 14.3
-    carbs_g: 103.1
-    fiber_g: 6.6
+    energyKcal: 848
+    energyKj: 3549
+    protein_g: 40.7
+    fat_g: 32
+    satFat_g: 14.5
+    carbs_g: 100.1
+    fiber_g: 15.4
     sugar_g: 4.3
-    sodium_mg: 2333
-    availableCarb_g: 96.4
+    sodium_mg: 2335
+    availableCarb_g: 84.8
   glycemic:
-    gi: 66
-    gl: 63
+    gi: 65
+    gl: 55
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.5
-    nr: 29.5
-    lim: 21
+    nrf: 19.4
+    nr: 40
+    lim: 20.7
     penalties:
       satFat: 8.6
       freeSugar: 0.2
-      sodium: 12.2
+      sodium: 12
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 53
+        pct: 55
       - name: "sheep curd cheese"
         pct: 16
       - name: "smoked parenyica cheese"
@@ -183,28 +183,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 236
-    selenium: 167
-    copper: 72
+    manganese: 209
+    selenium: 81
+    copper: 78
     phosphorus: 70
-    riboflavin: 64
-    zinc: 63
+    zinc: 70
+    riboflavin: 60
     thiamin: 59
-    niacin: 44
-    vitB6: 44
-    calcium: 42
+    magnesium: 49
+    niacin: 48
+    calcium: 44
+    vitB6: 35
+    iron: 35
     folate: 33
     vitB12: 32
     pantothenicAcid: 30
-    vitE: 26
+    vitE: 27
     vitA: 18
-    magnesium: 18
-    iron: 15
+    potassium: 16
     vitC: 14
-    potassium: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 64.7
+    minimallyProcessedPct: 65.5
     ultraProcessedPct: 4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -212,16 +212,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.343
+    load: 17.373
     ratios:
-      oligos: 16.907
-      fructose: 0.721
+      oligos: 17.146
+      fructose: 0.305
       polyols: 0
       lactose: 0.15
     perServing:
-      fructan_g: 3.293
-      gos_g: 0.73
-      excessFructose_g: 0.108
+      fructan_g: 3.347
+      gos_g: 0.748
+      excessFructose_g: 0.046
       lactose_g: 0.15
       sorbitol_g: 0
       mannitol_g: 0
@@ -235,7 +235,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

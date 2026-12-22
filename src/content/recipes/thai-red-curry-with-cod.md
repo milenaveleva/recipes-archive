@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 400
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: boiled
   - raw: 160 g brown jasmine rice, dry
@@ -79,7 +79,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp fish sauce
@@ -89,7 +89,7 @@ ingredients:
     item: fish sauce
     grams: 18
     milliliters: 14.7868
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp honey
@@ -133,24 +133,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 882
-    energyKj: 3690
-    protein_g: 45.1
-    fat_g: 43.1
-    satFat_g: 18.5
-    carbs_g: 80.1
+    energyKcal: 865
+    energyKj: 3618
+    protein_g: 44.7
+    fat_g: 42.8
+    satFat_g: 18.6
+    carbs_g: 79.4
     fiber_g: 3.8
-    sugar_g: 12.8
-    sodium_mg: 1439
-    availableCarb_g: 76.3
+    sugar_g: 12.3
+    sodium_mg: 1368
+    availableCarb_g: 75.6
   glycemic:
     gi: 61
-    gl: 47
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 3
@@ -165,43 +165,39 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.7
-    nr: 32.5
-    lim: 19.7
+    nrf: 12.5
+    nr: 32.3
+    lim: 19.8
     penalties:
-      satFat: 10.5
-      freeSugar: 2.2
-      sodium: 7.1
+      satFat: 10.8
+      freeSugar: 2.1
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 33
+        pct: 34
       - name: "cod fillet"
-        pct: 19
+        pct: 18
       - name: "reduced-fat coconut milk"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 134
     manganese: 132
-    vitB12: 64
-    niacin: 58
-    copper: 56
-    vitE: 55
-    phosphorus: 55
-    magnesium: 51
-    vitB6: 50
-    thiamin: 42
-    iron: 30
-    choline: 29
-    zinc: 29
-    potassium: 25
-    pantothenicAcid: 21
-    riboflavin: 17
+    vitE: 56
+    copper: 50
+    magnesium: 48
+    niacin: 38
+    thiamin: 32
+    iron: 29
+    vitB6: 28
+    selenium: 27
+    phosphorus: 26
+    potassium: 23
+    zinc: 21
+    pantothenicAcid: 17
     vitK: 14
-    vitC: 11
-    folate: 11
+    vitC: 10
   processing:
     minimallyProcessedPct: 78.7
     ultraProcessedPct: 2.4
@@ -211,15 +207,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.941
+    load: 7.924
     ratios:
-      oligos: 5.588
+      oligos: 5.571
       fructose: 3.776
       polyols: 0.93
       lactose: 0
     perServing:
-      fructan_g: 1.082
-      gos_g: 0.108
+      fructan_g: 1.08
+      gos_g: 0.107
       excessFructose_g: 0.566
       lactose_g: 0
       sorbitol_g: 0.186
@@ -235,6 +231,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

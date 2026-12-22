@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 180
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: ¾ tbsp gingerbread spice mix (or spices your baby already eats)
@@ -54,7 +54,7 @@ ingredients:
     item: phosphate-free baking powder
     grams: 1.5
     milliliters: 1.64133036
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: seeds of 1 vanilla bean
@@ -115,19 +115,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1339
-    protein_g: 6
-    fat_g: 15.3
+    energyKcal: 331
+    energyKj: 1387
+    protein_g: 7
+    fat_g: 15.5
     satFat_g: 2.2
-    carbs_g: 42.7
-    fiber_g: 4.6
-    sugar_g: 9.9
-    sodium_mg: 78
-    availableCarb_g: 38
+    carbs_g: 42.5
+    fiber_g: 5
+    sugar_g: 9.4
+    sodium_mg: 64
+    availableCarb_g: 37.5
   glycemic:
     gi: 68
-    gl: 26
+    gl: 25
     giBand: medium
     glBand: high
     glBasis: portion
@@ -146,26 +146,33 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 24.3
-    lim: 9.9
+    nrf: 15.7
+    nr: 25.2
+    lim: 9.4
     penalties:
-      satFat: 3.4
-      freeSugar: 5.5
-      sodium: 1.1
+      satFat: 3.3
+      freeSugar: 5.3
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 50
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 37
       - name: "honey"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 17
-    magnesium: 13
+    manganese: 78
+    copper: 24
+    selenium: 20
+    vitE: 16
+    phosphorus: 16
+    thiamin: 15
+    magnesium: 15
+    niacin: 14
+    zinc: 14
     iron: 12
   processing:
     minimallyProcessedPct: 98.7
@@ -176,14 +183,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.766
+    load: 4.761
     ratios:
-      oligos: 2.176
+      oligos: 2.166
       fructose: 3.677
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.489
+      fructan_g: 0.487
       gos_g: 0.163
       excessFructose_g: 0.552
       lactose_g: 0
@@ -199,7 +206,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

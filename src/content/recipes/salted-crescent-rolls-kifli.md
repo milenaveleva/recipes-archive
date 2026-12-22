@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp plant-based sour cream
@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 20
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 10 g sesame seeds, for the top
@@ -86,16 +86,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1154
-    protein_g: 9.5
-    fat_g: 7.6
-    satFat_g: 1
-    carbs_g: 45.3
-    fiber_g: 6.5
-    sugar_g: 1
+    energyKcal: 290
+    energyKj: 1215
+    protein_g: 10.2
+    fat_g: 7.8
+    satFat_g: 1.1
+    carbs_g: 45.4
+    fiber_g: 7.1
+    sugar_g: 0.3
     sodium_mg: 434
-    availableCarb_g: 38.8
+    availableCarb_g: 38.3
   glycemic:
     gi: 70
     gl: 27
@@ -109,32 +109,41 @@ nutrition:
     points: 6
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.1
-    nr: 35.9
-    lim: 8.8
+    nrf: 25.7
+    nr: 34.1
+    lim: 8.4
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 6.8
-    coverage: 0.97
+      sodium: 6.5
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 78
+        pct: 80
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 21
-    iron: 17
+    manganese: 98
+    copper: 34
+    selenium: 28
+    thiamin: 25
+    niacin: 22
+    magnesium: 22
+    zinc: 22
+    phosphorus: 19
+    iron: 15
+    vitB6: 10
+    folate: 10
   processing:
     minimallyProcessedPct: 99.1
     ultraProcessedPct: 0.9
@@ -144,15 +153,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.111
+    load: 3.115
     ratios:
-      oligos: 3.105
+      oligos: 3.109
       fructose: 0
-      polyols: 0.001
+      polyols: 0
       lactose: 0.01
     perServing:
       fructan_g: 0.681
-      gos_g: 0.25
+      gos_g: 0.251
       excessFructose_g: 0
       lactose_g: 0.01
       sorbitol_g: 0
@@ -161,11 +170,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

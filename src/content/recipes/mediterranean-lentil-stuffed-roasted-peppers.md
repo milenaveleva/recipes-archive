@@ -65,7 +65,7 @@ ingredients:
     unit: g
     item: mozzarella cheese
     grams: 150
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 40 g Parmesan cheese
@@ -129,24 +129,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1562
-    protein_g: 20.5
-    fat_g: 18.5
+    energyKcal: 358
+    energyKj: 1496
+    protein_g: 19.2
+    fat_g: 17.8
     satFat_g: 8
-    carbs_g: 35.2
+    carbs_g: 34.3
     fiber_g: 6.5
     sugar_g: 13
-    sodium_mg: 579
-    availableCarb_g: 28.7
+    sodium_mg: 545
+    availableCarb_g: 27.8
   glycemic:
-    gi: 21
+    gi: 22
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 38
   nutriScore:
     grade: A
     points: -3
@@ -161,46 +161,46 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 94.1
-    nr: 111.6
-    lim: 17.5
+    nrf: 97.5
+    nr: 115.3
+    lim: 17.8
     penalties:
-      satFat: 10.7
+      satFat: 11.1
       freeSugar: 0
-      sodium: 6.7
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
-        pct: 30
+        pct: 27
       - name: "lentils"
-        pct: 19
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 223
-    vitB6: 44
-    copper: 44
-    vitE: 35
+    vitB6: 45
+    copper: 43
+    vitE: 36
     manganese: 35
-    riboflavin: 30
-    calcium: 29
-    phosphorus: 27
-    folate: 25
+    riboflavin: 33
+    folate: 26
+    calcium: 25
+    phosphorus: 25
     thiamin: 24
-    zinc: 24
-    vitB12: 23
-    vitK: 21
+    zinc: 23
+    vitK: 20
     niacin: 19
-    iron: 19
+    vitA: 18
     pantothenicAcid: 18
-    selenium: 18
+    vitB12: 18
+    iron: 18
     potassium: 17
-    magnesium: 15
-    vitA: 14
+    magnesium: 14
+    selenium: 10
   processing:
-    minimallyProcessedPct: 50.3
+    minimallyProcessedPct: 52.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -225,6 +225,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: capers in brine
     grams: 20
-    fdcId: 85014282
+    fdcId: 172238
     matchConfidence: medium
     cooking: raw
   - raw: 20 g gherkins
@@ -87,15 +87,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 53
-    energyKj: 222
+    energyKj: 220
     protein_g: 4.6
     fat_g: 2.5
     satFat_g: 1.2
-    carbs_g: 3.1
-    fiber_g: 0.2
+    carbs_g: 3
+    fiber_g: 0.1
     sugar_g: 2.7
-    sodium_mg: 97
-    availableCarb_g: 2.9
+    sodium_mg: 122
+    availableCarb_g: 2.8
   glycemic:
     gi: 17
     gl: 0
@@ -103,7 +103,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 21
   nutriScore:
     grade: C
     points: 3
@@ -111,31 +111,31 @@ nutrition:
     version: "2023"
     coverage: 0.94
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 14.6
-    nr: 36.1
-    lim: 21.5
+    nrf: 13
+    nr: 36.7
+    lim: 23.7
     penalties:
-      satFat: 11.4
-      freeSugar: 2.1
-      sodium: 8
+      satFat: 11.5
+      freeSugar: 2.2
+      sodium: 10.1
     coverage: 0.94
     energySources:
       - name: "Greek yogurt"
-        pct: 91
+        pct: 92
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 16
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -161,9 +161,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

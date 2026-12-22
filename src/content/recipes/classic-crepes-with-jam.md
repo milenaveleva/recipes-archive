@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 400 ml oat milk, unsweetened
@@ -81,7 +81,7 @@ ingredients:
     note: for the pan
     grams: 5
     milliliters: 4.92892
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: a pinch of salt
@@ -93,16 +93,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1504
-    protein_g: 10.5
-    fat_g: 8.7
-    satFat_g: 1.6
-    carbs_g: 61.9
-    fiber_g: 5.2
-    sugar_g: 18.3
-    sodium_mg: 116
-    availableCarb_g: 56.7
+    energyKcal: 372
+    energyKj: 1558
+    protein_g: 11.6
+    fat_g: 8.9
+    satFat_g: 1.7
+    carbs_g: 61.7
+    fiber_g: 5.5
+    sugar_g: 17.8
+    sodium_mg: 117
+    availableCarb_g: 56.2
   glycemic:
     gi: 67
     gl: 38
@@ -124,48 +124,56 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.3
-    nr: 27.6
-    lim: 11.3
+    nrf: 16.7
+    nr: 27.7
+    lim: 11
     penalties:
       satFat: 2.2
-      freeSugar: 7.7
+      freeSugar: 7.4
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 50
       - name: "fruit jam"
         pct: 15
       - name: "oat milk"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 16
-    selenium: 15
+    manganese: 84
+    selenium: 36
+    copper: 33
+    thiamin: 20
+    phosphorus: 20
+    zinc: 19
+    magnesium: 18
+    niacin: 16
+    riboflavin: 15
+    choline: 14
     iron: 14
     vitE: 13
-    choline: 12
-    riboflavin: 10
+    pantothenicAcid: 12
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 71.9
-    ultraProcessedPct: 12.6
+    minimallyProcessedPct: 72.9
+    ultraProcessedPct: 12.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.478
+    load: 3.466
     ratios:
-      oligos: 2.613
+      oligos: 2.601
       fructose: 1.73
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.574
-      gos_g: 0.21
+      fructan_g: 0.571
+      gos_g: 0.209
       excessFructose_g: 0.259
       lactose_g: 0
       sorbitol_g: 0
@@ -176,14 +184,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

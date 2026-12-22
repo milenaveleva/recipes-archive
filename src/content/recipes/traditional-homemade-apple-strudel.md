@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 220
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 30 ml sunflower oil (about 2 tbsp)
@@ -32,7 +32,7 @@ ingredients:
     note: about 2 tbsp
     grams: 27.6
     milliliters: 30
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -89,7 +89,7 @@ ingredients:
     item: whole-wheat breadcrumbs
     note: about 6 tbsp
     grams: 60
-    fdcId: 81001079
+    fdcId: 9000124
     matchConfidence: medium
     cooking: baked
   - raw: 30 g walnuts
@@ -123,24 +123,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1008
-    protein_g: 4.3
-    fat_g: 10.2
-    satFat_g: 1.3
-    carbs_g: 36
-    fiber_g: 4.5
-    sugar_g: 16.2
-    sodium_mg: 49
-    availableCarb_g: 30.8
+    energyKcal: 247
+    energyKj: 1035
+    protein_g: 4.9
+    fat_g: 10.4
+    satFat_g: 1.4
+    carbs_g: 35.9
+    fiber_g: 4.8
+    sugar_g: 16.3
+    sodium_mg: 56
+    availableCarb_g: 30.4
   glycemic:
-    gi: 56
+    gi: 57
     gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 99
   nutriScore:
     grade: B
     points: 2
@@ -148,50 +148,55 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 18
-    nr: 26.2
-    lim: 8.2
+    nrf: 19.8
+    nr: 28.3
+    lim: 8.4
     penalties:
       satFat: 2.8
-      freeSugar: 4.5
-      sodium: 0.9
+      freeSugar: 4.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 26
-      - name: "extra virgin olive oil"
-        pct: 19
+        pct: 27
       - name: "apples"
+        pct: 18
+      - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 14
+    manganese: 43
+    copper: 19
+    vitE: 15
+    selenium: 14
+    thiamin: 11
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 7.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.085
+    load: 24.053
     ratios:
-      oligos: 1.046
-      fructose: 22.312
+      oligos: 1.048
+      fructose: 22.279
       polyols: 1.25
       lactose: 0
     perServing:
       fructan_g: 0.228
-      gos_g: 0.083
-      excessFructose_g: 3.347
+      gos_g: 0.084
+      excessFructose_g: 3.342
       lactose_g: 0
       sorbitol_g: 0.25
       mannitol_g: 0

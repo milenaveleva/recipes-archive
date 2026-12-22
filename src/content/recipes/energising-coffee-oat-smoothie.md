@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: peanut butter
     grams: 15
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 1 banana
@@ -75,20 +75,20 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1847
-    protein_g: 12.1
-    fat_g: 14.1
-    satFat_g: 2.7
-    carbs_g: 73
-    fiber_g: 8.3
-    sugar_g: 20.7
-    sodium_mg: 123
-    availableCarb_g: 64.7
+    energyKcal: 443
+    energyKj: 1853
+    protein_g: 12.2
+    fat_g: 14.4
+    satFat_g: 2.8
+    carbs_g: 72.7
+    fiber_g: 8.2
+    sugar_g: 21.3
+    sodium_mg: 55
+    availableCarb_g: 64.5
   glycemic:
-    gi: 55
+    gi: 56
     gl: 36
-    giBand: low
+    giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -106,13 +106,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.9
-    nr: 32.8
-    lim: 5.9
+    nrf: 27.8
+    nr: 33.1
+    lim: 5.3
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 1.7
-      sodium: 1.2
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -124,34 +124,34 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 139
-    copper: 60
+    manganese: 141
+    copper: 57
     pantothenicAcid: 38
-    vitB6: 38
+    vitB6: 37
     magnesium: 31
-    selenium: 29
+    riboflavin: 25
     niacin: 25
     thiamin: 24
-    riboflavin: 24
     phosphorus: 21
+    selenium: 19
+    folate: 18
     potassium: 18
     zinc: 17
-    folate: 16
     iron: 15
+    vitE: 14
     vitC: 12
-    vitE: 11
   processing:
-    minimallyProcessedPct: 67.6
-    ultraProcessedPct: 12.4
-    band: moderately-processed
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 12.3
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.065
+    load: 4.066
     ratios:
-      oligos: 4.065
+      oligos: 4.066
       fructose: 0
       polyols: 0
       lactose: 0

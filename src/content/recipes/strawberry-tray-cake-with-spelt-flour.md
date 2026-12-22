@@ -74,7 +74,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 400
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 2 tsp baking powder
@@ -84,7 +84,7 @@ ingredients:
     item: baking powder
     grams: 9.2
     milliliters: 9.85784
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 50 g honey
@@ -98,48 +98,48 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1157
-    protein_g: 7.9
-    fat_g: 10
-    satFat_g: 1.5
-    carbs_g: 41.7
-    fiber_g: 4.4
+    energyKcal: 280
+    energyKj: 1173
+    protein_g: 6.9
+    fat_g: 10.4
+    satFat_g: 1.6
+    carbs_g: 42.6
+    fiber_g: 4.3
     sugar_g: 11.2
-    sodium_mg: 138
-    availableCarb_g: 37.3
+    sodium_mg: 102
+    availableCarb_g: 38.2
   glycemic:
-    gi: 66
-    gl: 25
+    gi: 59
+    gl: 23
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 32
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 31.8
-    lim: 10.9
+    nrf: 23.6
+    nr: 33.9
+    lim: 10.3
     penalties:
       satFat: 2.8
       freeSugar: 5.9
-      sodium: 2.2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 49
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 24
       - name: "eggs"
@@ -147,16 +147,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 73
-    copper: 34
-    selenium: 25
-    phosphorus: 20
     vitC: 17
-    zinc: 13
-    thiamin: 12
-    niacin: 12
-    magnesium: 11
-    iron: 10
+    magnesium: 13
+    vitE: 11
+    iron: 11
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 93.5
     ultraProcessedPct: 6.5
@@ -166,15 +161,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.381
+    load: 5.384
     ratios:
-      oligos: 1.987
+      oligos: 1.994
       fructose: 4.378
       polyols: 0
       lactose: 0.018
     perServing:
-      fructan_g: 0.393
-      gos_g: 0.203
+      fructan_g: 0.394
+      gos_g: 0.204
       excessFructose_g: 0.657
       lactose_g: 0.018
       sorbitol_g: 0
@@ -185,11 +180,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

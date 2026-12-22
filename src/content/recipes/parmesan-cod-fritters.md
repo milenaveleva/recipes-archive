@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 400
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp whole-wheat flour
@@ -31,7 +31,7 @@ ingredients:
     item: whole-wheat flour
     grams: 16
     milliliters: 29.5736
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 3 tbsp grated parmesan
@@ -91,16 +91,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 680
-    protein_g: 22.9
-    fat_g: 5.7
+    energyKcal: 157
+    energyKj: 658
+    protein_g: 23
+    fat_g: 5.6
     satFat_g: 1.7
-    carbs_g: 3.5
-    fiber_g: 0.2
+    carbs_g: 3.4
+    fiber_g: 0.5
     sugar_g: 0.1
-    sodium_mg: 326
-    availableCarb_g: 3.2
+    sodium_mg: 337
+    availableCarb_g: 2.9
   glycemic:
     gi: 46
     gl: 1
@@ -108,7 +108,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -2
@@ -116,41 +116,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 59.1
-    lim: 14
+    nrf: 45.3
+    nr: 60
+    lim: 14.7
     penalties:
-      satFat: 5.3
+      satFat: 5.4
       freeSugar: 0
-      sodium: 8.7
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "cod fillet"
-        pct: 50
+        pct: 48
       - name: "eggs"
-        pct: 22
+        pct: 23
       - name: "whole-wheat flour"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 80
-    vitB12: 43
     vitK: 28
-    choline: 24
-    phosphorus: 24
-    vitB6: 17
-    riboflavin: 15
-    niacin: 14
-    potassium: 10
+    selenium: 17
+    choline: 12
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -158,16 +153,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.191
+    load: 0.192
     ratios:
-      oligos: 0.182
-      fructose: 0.013
+      oligos: 0.19
+      fructose: 0
       polyols: 0
       lactose: 0.004
     perServing:
-      fructan_g: 0.041
+      fructan_g: 0.043
       gos_g: 0.014
-      excessFructose_g: 0.002
+      excessFructose_g: 0
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
@@ -179,10 +174,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

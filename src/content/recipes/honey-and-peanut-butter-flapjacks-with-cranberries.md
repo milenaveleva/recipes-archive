@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: peanut butter
     grams: 50
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: baked
   - raw: 70 g dried cranberries
@@ -85,14 +85,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 223
-    energyKj: 932
+    energyKj: 934
     protein_g: 5
-    fat_g: 9.2
-    satFat_g: 1.5
-    carbs_g: 32
-    fiber_g: 3.3
-    sugar_g: 10.1
-    sodium_mg: 40
+    fat_g: 9.3
+    satFat_g: 1.6
+    carbs_g: 31.9
+    fiber_g: 3.2
+    sugar_g: 10.3
+    sodium_mg: 18
     availableCarb_g: 28.7
   glycemic:
     gi: 57
@@ -101,7 +101,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: C
     points: 9
@@ -115,13 +115,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.1
-    nr: 23.4
-    lim: 9.4
+    nrf: 14.6
+    nr: 23.7
+    lim: 9
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 5.2
-      sodium: 0.8
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "fine rolled oats"
@@ -133,13 +133,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 73
-    copper: 26
-    selenium: 13
+    manganese: 74
+    copper: 25
     magnesium: 11
+    vitE: 10
     pantothenicAcid: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -147,7 +148,7 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.886
+    load: 2.887
     ratios:
       oligos: 0.928
       fructose: 2.422

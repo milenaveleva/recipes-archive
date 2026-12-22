@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: gorgonzola or other blue cheese
     grams: 120
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: high
     cooking: raw
   - raw: 100 g arugula
@@ -123,15 +123,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2658
-    protein_g: 14.1
-    fat_g: 33.8
-    satFat_g: 8.7
+    energyKcal: 628
+    energyKj: 2628
+    protein_g: 13.8
+    fat_g: 33.2
+    satFat_g: 7.9
     carbs_g: 70.3
     fiber_g: 6.5
     sugar_g: 14.2
-    sodium_mg: 937
+    sodium_mg: 784
     availableCarb_g: 62.1
   glycemic:
     gi: 54
@@ -143,7 +143,7 @@ nutrition:
     measuredGiPct: 16
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -154,17 +154,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.6
-    nr: 22.5
-    lim: 13.9
+    nrf: 10
+    nr: 22.3
+    lim: 12.3
     penalties:
-      satFat: 6.9
+      satFat: 6.3
       freeSugar: 0.6
-      sodium: 6.4
-    coverage: 1
+      sodium: 5.4
+    coverage: 0.93
     energySources:
       - name: "cornmeal or polenta"
-        pct: 36
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 19
       - name: "walnuts"
@@ -172,25 +172,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 43
-    vitK: 35
+    copper: 44
+    vitK: 34
     manganese: 34
     vitB6: 24
-    riboflavin: 20
-    phosphorus: 19
-    zinc: 19
-    vitE: 17
-    calcium: 17
-    selenium: 17
+    phosphorus: 18
+    riboflavin: 17
+    vitA: 16
+    vitE: 16
+    thiamin: 16
     folate: 16
-    vitB12: 16
     magnesium: 16
-    vitA: 15
-    thiamin: 15
-    pantothenicAcid: 13
+    zinc: 16
+    pantothenicAcid: 15
+    calcium: 14
+    selenium: 14
+    niacin: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 82.5
+    minimallyProcessedPct: 83.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

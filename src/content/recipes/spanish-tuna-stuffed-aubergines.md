@@ -105,7 +105,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 120
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 15 g parsley, fresh
@@ -120,16 +120,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1164
+    energyKcal: 279
+    energyKj: 1169
     protein_g: 18.2
-    fat_g: 17
-    satFat_g: 1.6
-    carbs_g: 16.4
+    fat_g: 17.2
+    satFat_g: 5.7
+    carbs_g: 16.2
     fiber_g: 6.4
-    sugar_g: 8.9
-    sodium_mg: 855
-    availableCarb_g: 9.9
+    sugar_g: 8.7
+    sodium_mg: 914
+    availableCarb_g: 9.7
   glycemic:
     gi: 12
     gl: 1
@@ -139,57 +139,59 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 54
-    lim: 16.6
+    nrf: 32.5
+    nr: 57
+    lim: 24.5
     penalties:
-      satFat: 3.2
+      satFat: 10.3
       freeSugar: 0
-      sodium: 13.4
-    coverage: 0.9
+      sodium: 14.2
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "mozzarella"
-        pct: 27
+        pct: 28
       - name: "canned tuna"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 66
+    selenium: 70
     vitK: 65
-    vitB12: 53
+    vitB12: 65
     niacin: 42
     copper: 30
     manganese: 26
-    vitB6: 24
+    vitB6: 25
+    riboflavin: 20
     vitE: 19
+    phosphorus: 17
     vitC: 16
-    potassium: 15
-    iron: 14
-    pantothenicAcid: 13
+    zinc: 15
+    pantothenicAcid: 14
+    potassium: 14
+    vitA: 13
+    folate: 13
     calcium: 13
-    folate: 12
-    magnesium: 12
+    iron: 13
+    magnesium: 13
     thiamin: 11
-    riboflavin: 11
-    phosphorus: 11
   processing:
-    minimallyProcessedPct: 51.5
+    minimallyProcessedPct: 51.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -197,17 +199,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.072
+    load: 6.972
     ratios:
       oligos: 6.031
       fructose: 1.058
       polyols: 0.825
-      lactose: 0.2
+      lactose: 0
     perServing:
       fructan_g: 1.147
       gos_g: 0.059
       excessFructose_g: 0.159
-      lactose_g: 0.2
+      lactose_g: 0
       sorbitol_g: 0.165
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

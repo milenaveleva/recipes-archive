@@ -32,7 +32,7 @@ ingredients:
     item: sunflower oil
     grams: 110
     milliliters: 120
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -154,7 +154,7 @@ ingredients:
     item: dark chocolate
     note: chopped
     grams: 120
-    fdcId: 170271
+    fdcId: 170273
     matchConfidence: high
     cooking: raw
   - raw: 25 tbsp extra virgin olive oil
@@ -197,45 +197,45 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 588
-    energyKj: 2458
-    protein_g: 6.1
-    fat_g: 41.8
-    satFat_g: 7.1
-    carbs_g: 51
-    fiber_g: 4.3
-    sugar_g: 32.3
+    energyKcal: 591
+    energyKj: 2474
+    protein_g: 6.3
+    fat_g: 42.7
+    satFat_g: 7.7
+    carbs_g: 49.7
+    fiber_g: 4.7
+    sugar_g: 30.2
     sodium_mg: 148
-    availableCarb_g: 46.7
+    availableCarb_g: 45.1
   glycemic:
-    gi: 62
-    gl: 29
+    gi: 60
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 4.6
-    nr: 21.6
-    lim: 17
+    nrf: 5.9
+    nr: 22.6
+    lim: 16.7
     penalties:
-      satFat: 6.1
-      freeSugar: 9.8
+      satFat: 6.5
+      freeSugar: 9.1
       sodium: 1.1
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 39
@@ -246,36 +246,36 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 54
-    manganese: 46
-    copper: 43
-    magnesium: 17
+    vitE: 55
+    copper: 51
+    manganese: 48
+    magnesium: 19
     vitK: 15
-    selenium: 14
-    iron: 13
-    phosphorus: 12
-    zinc: 12
+    iron: 15
+    selenium: 15
+    phosphorus: 13
+    zinc: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 86.9
-    ultraProcessedPct: 13.1
+    minimallyProcessedPct: 86.2
+    ultraProcessedPct: 13.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.168
+    load: 11.097
     ratios:
       oligos: 1.76
       fructose: 10.083
       polyols: 0
-      lactose: 0.409
+      lactose: 0.268
     perServing:
       fructan_g: 0.305
       gos_g: 0.132
       excessFructose_g: 1.513
-      lactose_g: 0.409
+      lactose_g: 0.268
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -288,7 +288,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

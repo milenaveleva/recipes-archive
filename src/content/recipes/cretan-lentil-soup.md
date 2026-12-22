@@ -78,7 +78,7 @@ ingredients:
     item: black olives
     note: drained
     grams: 200
-    fdcId: 84006198
+    fdcId: 169094
     matchConfidence: high
     cooking: boiled
   - raw: 17 tbsp extra virgin olive oil
@@ -109,24 +109,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2657
-    protein_g: 26.6
-    fat_g: 28.6
-    satFat_g: 3.9
-    carbs_g: 72.4
-    fiber_g: 13.3
+    energyKcal: 615
+    energyKj: 2575
+    protein_g: 26.4
+    fat_g: 26.2
+    satFat_g: 3.7
+    carbs_g: 72.9
+    fiber_g: 12.9
     sugar_g: 6.8
-    sodium_mg: 304
-    availableCarb_g: 59.1
+    sodium_mg: 161
+    availableCarb_g: 60
   glycemic:
     gi: 33
-    gl: 19
+    gl: 20
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -6
@@ -141,21 +141,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
-    nr: 38
-    lim: 5.6
+    nrf: 33.8
+    nr: 38.4
+    lim: 4.6
     penalties:
-      satFat: 3.1
-      freeSugar: 0.4
-      sodium: 2.1
+      satFat: 3
+      freeSugar: 0.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 55
+        pct: 57
       - name: "extra virgin olive oil"
-        pct: 32
-      - name: "black olives"
-        pct: 7
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -163,21 +161,21 @@ nutrition:
     manganese: 69
     folate: 58
     thiamin: 49
-    vitE: 39
-    iron: 36
+    iron: 40
+    vitE: 31
     vitB6: 28
     zinc: 28
     vitC: 27
     pantothenicAcid: 26
-    vitK: 24
+    vitK: 25
     phosphorus: 22
     choline: 19
     potassium: 17
     niacin: 15
     riboflavin: 13
-    magnesium: 13
+    magnesium: 12
   processing:
-    minimallyProcessedPct: 93.4
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,14 +183,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.954
+    load: 14.931
     ratios:
-      oligos: 13.459
+      oligos: 13.436
       fructose: 2.99
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.195
+      fructan_g: 2.19
       gos_g: 0.952
       excessFructose_g: 0.448
       lactose_g: 0

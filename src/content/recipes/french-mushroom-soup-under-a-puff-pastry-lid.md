@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: wild mushrooms
     grams: 200
-    fdcId: 88658850
+    fdcId: 169403
     matchConfidence: high
     cooking: fried
     proxyOk: true
@@ -154,19 +154,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 370
-    energyKj: 1547
-    protein_g: 9.5
-    fat_g: 27.2
-    satFat_g: 5.3
-    carbs_g: 25.2
-    fiber_g: 2.6
-    sugar_g: 5.3
+    energyKcal: 374
+    energyKj: 1566
+    protein_g: 8.2
+    fat_g: 27
+    satFat_g: 5.2
+    carbs_g: 27.5
+    fiber_g: 2.9
+    sugar_g: 5.2
     sodium_mg: 1167
-    availableCarb_g: 22.6
+    availableCarb_g: 24.6
   glycemic:
-    gi: 47
-    gl: 10
+    gi: 44
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
@@ -174,7 +174,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -186,13 +186,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.9
-    nr: 27.1
-    lim: 21.1
+    nrf: 4.3
+    nr: 25.1
+    lim: 20.8
     penalties:
-      satFat: 7.2
-      freeSugar: 0.3
-      sodium: 13.7
+      satFat: 7
+      freeSugar: 0.2
+      sodium: 13.6
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
@@ -204,43 +204,45 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 55
-    copper: 55
-    riboflavin: 39
-    niacin: 26
-    pantothenicAcid: 26
+    vitD: 71
+    copper: 69
+    selenium: 57
+    riboflavin: 48
+    niacin: 45
+    pantothenicAcid: 28
+    thiamin: 27
     vitE: 22
-    thiamin: 21
-    manganese: 19
-    folate: 17
+    manganese: 21
+    folate: 19
+    phosphorus: 16
+    zinc: 16
     vitK: 15
-    iron: 15
-    potassium: 14
-    phosphorus: 13
-    zinc: 12
-    vitB6: 11
+    vitB6: 13
+    potassium: 13
+    iron: 12
+    choline: 10
   processing:
-    minimallyProcessedPct: 31.2
-    ultraProcessedPct: 66.6
+    minimallyProcessedPct: 32
+    ultraProcessedPct: 65.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.921
+    load: 12.176
     ratios:
       oligos: 10.108
-      fructose: 3.302
-      polyols: 3.625
-      lactose: 0.7
+      fructose: 0.302
+      polyols: 3.669
+      lactose: 0.165
     perServing:
       fructan_g: 1.83
       gos_g: 0.268
-      excessFructose_g: 0.495
-      lactose_g: 0.7
-      sorbitol_g: 0.085
-      mannitol_g: 1.365
+      excessFructose_g: 0.045
+      lactose_g: 0.165
+      sorbitol_g: 0.087
+      mannitol_g: 1.38
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

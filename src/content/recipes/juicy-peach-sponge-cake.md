@@ -57,7 +57,7 @@ ingredients:
     item: sunflower oil
     grams: 46.1
     milliliters: 50
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp baking powder
@@ -122,11 +122,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1635
+    energyKcal: 390
+    energyKj: 1632
     protein_g: 11.1
     fat_g: 14.5
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 57
     fiber_g: 5.5
     sugar_g: 31
@@ -153,11 +153,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.7
-    nr: 36.6
-    lim: 16.9
+    nrf: 19.9
+    nr: 37
+    lim: 17.1
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 12
       sodium: 2.3
     coverage: 1
@@ -167,12 +167,12 @@ nutrition:
       - name: "honey"
         pct: 22
       - name: "sunflower oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 60
-    vitE: 36
+    vitE: 37
     selenium: 34
     copper: 32
     phosphorus: 31
@@ -219,7 +219,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

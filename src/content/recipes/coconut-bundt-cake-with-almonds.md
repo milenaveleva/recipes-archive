@@ -72,7 +72,7 @@ ingredients:
     item: blanched almonds
     note: roughly chopped
     grams: 50
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp sunflower oil, for greasing the tin
@@ -83,7 +83,7 @@ ingredients:
     note: for greasing the tin
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -99,24 +99,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 995
-    protein_g: 7.9
-    fat_g: 9.6
+    energyKcal: 239
+    energyKj: 1000
+    protein_g: 7.6
+    fat_g: 9.7
     satFat_g: 4.7
-    carbs_g: 32.2
-    fiber_g: 3.2
-    sugar_g: 15.8
-    sodium_mg: 132
+    carbs_g: 32.4
+    fiber_g: 3.4
+    sugar_g: 15.9
+    sodium_mg: 131
     availableCarb_g: 29
   glycemic:
     gi: 64
-    gl: 19
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: D
     points: 13
@@ -124,18 +124,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 7.3
-    nr: 32.3
-    lim: 25
+    nrf: 8.2
+    nr: 33.1
+    lim: 24.9
     penalties:
-      satFat: 10
-      freeSugar: 12.7
+      satFat: 9.9
+      freeSugar: 12.6
       sodium: 2.4
     coverage: 1
     energySources:
@@ -148,16 +148,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 40
+    manganese: 44
     selenium: 25
-    phosphorus: 19
-    copper: 19
-    choline: 12
+    copper: 23
+    phosphorus: 20
+    riboflavin: 15
+    choline: 13
     magnesium: 12
-    riboflavin: 11
+    zinc: 12
+    vitE: 11
     iron: 11
-    zinc: 11
-    vitE: 10
+    pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 94.4
     ultraProcessedPct: 0
@@ -169,7 +170,7 @@ nutrition:
     lowFodmap: false
     load: 7.177
     ratios:
-      oligos: 1.258
+      oligos: 1.259
       fructose: 6.343
       polyols: 0.204
       lactose: 0
@@ -186,10 +187,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

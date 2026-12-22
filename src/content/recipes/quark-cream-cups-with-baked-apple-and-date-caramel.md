@@ -22,7 +22,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 91000076
+    fdcId: 83120174
     matchConfidence: high
     cooking: raw
   - raw: 140 g fat-free plain yogurt
@@ -82,7 +82,7 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 20
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: raw
   - raw: 130 g Medjool dates
@@ -118,18 +118,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2823
-    protein_g: 20.8
-    fat_g: 30.8
-    satFat_g: 12.4
-    carbs_g: 84.2
-    fiber_g: 8.3
-    sugar_g: 53.8
-    sodium_mg: 323
-    availableCarb_g: 75.1
+    energyKcal: 607
+    energyKj: 2539
+    protein_g: 22.3
+    fat_g: 22.3
+    satFat_g: 6.9
+    carbs_g: 85.3
+    fiber_g: 8.4
+    sugar_g: 54.6
+    sodium_mg: 328
+    availableCarb_g: 76
   glycemic:
-    gi: 50
+    gi: 49
     gl: 37
     giBand: low
     glBand: high
@@ -138,68 +138,70 @@ nutrition:
     measuredGiPct: 56
   nutriScore:
     grade: C
-    points: 7
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 11.9
-    nr: 27.2
-    lim: 15.3
+    nrf: 17.9
+    nr: 30.4
+    lim: 12.5
     penalties:
-      satFat: 9.2
-      freeSugar: 4
-      sodium: 2.1
+      satFat: 5.7
+      freeSugar: 4.5
+      sodium: 2.4
     coverage: 0.9
     energySources:
       - name: "whole-wheat biscuits"
-        pct: 28
-      - name: "quark"
-        pct: 19
+        pct: 31
       - name: "Medjool dates"
-        pct: 18
+        pct: 20
+      - name: "quark"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 37
-    manganese: 37
-    calcium: 25
-    vitE: 24
+    copper: 44
+    vitB12: 36
+    manganese: 35
+    riboflavin: 32
+    calcium: 26
+    phosphorus: 24
+    vitE: 21
+    pantothenicAcid: 21
     magnesium: 19
-    potassium: 19
-    riboflavin: 14
-    pantothenicAcid: 13
-    vitB6: 13
-    vitB12: 12
-    phosphorus: 11
-    vitA: 10
+    vitB6: 18
+    potassium: 18
+    folate: 15
+    zinc: 13
+    thiamin: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 85.1
-    ultraProcessedPct: 7.5
+    minimallyProcessedPct: 73.3
+    ultraProcessedPct: 8.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.785
+    load: 33.122
     ratios:
-      oligos: 2.224
+      oligos: 2.222
       fructose: 27.764
       polyols: 2.614
-      lactose: 2.59
+      lactose: 3.265
     perServing:
       fructan_g: 0.295
       gos_g: 0.264
       excessFructose_g: 4.165
-      lactose_g: 2.59
+      lactose_g: 3.265
       sorbitol_g: 0.523
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -211,7 +213,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

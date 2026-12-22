@@ -82,7 +82,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 50
-    fdcId: 82020066
+    fdcId: 169214
     matchConfidence: medium
     cooking: fried
   - raw: 30 g tomato purée
@@ -182,27 +182,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2165
-    protein_g: 34
-    fat_g: 22.7
+    energyKcal: 508
+    energyKj: 2125
+    protein_g: 33.9
+    fat_g: 22.6
     satFat_g: 5.4
-    carbs_g: 53.5
-    fiber_g: 16.9
-    sugar_g: 17.6
-    sodium_mg: 286
-    availableCarb_g: 36.6
+    carbs_g: 51.8
+    fiber_g: 16.6
+    sugar_g: 18.2
+    sodium_mg: 278
+    availableCarb_g: 35.1
   glycemic:
-    gi: 26
-    gl: 10
+    gi: 25
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 35
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 0.99
@@ -214,17 +214,17 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 86.7
-    nr: 94.6
-    lim: 7.8
+    nrf: 87.9
+    nr: 95.8
+    lim: 7.9
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0.2
       sodium: 2.4
     coverage: 0.99
     energySources:
       - name: "marinated tempeh"
-        pct: 34
+        pct: 35
       - name: "red kidney beans"
         pct: 13
       - name: "extra virgin olive oil"
@@ -235,12 +235,12 @@ nutrition:
     vitC: 176
     copper: 109
     manganese: 106
-    vitB6: 67
     riboflavin: 66
+    vitB6: 66
     phosphorus: 48
-    magnesium: 45
-    folate: 44
-    potassium: 40
+    magnesium: 44
+    folate: 42
+    potassium: 39
     niacin: 37
     vitK: 36
     zinc: 34
@@ -249,30 +249,30 @@ nutrition:
     iron: 32
     pantothenicAcid: 26
     calcium: 23
-    selenium: 13
+    selenium: 14
     vitA: 11
-    choline: 10
+    choline: 11
   processing:
-    minimallyProcessedPct: 44.9
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 45.7
+    ultraProcessedPct: 1.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.759
+    load: 19.677
     ratios:
-      oligos: 16.142
+      oligos: 16.133
       fructose: 6.404
-      polyols: 0.776
+      polyols: 0.632
       lactose: 0.054
     perServing:
       fructan_g: 2.999
-      gos_g: 0.433
+      gos_g: 0.431
       excessFructose_g: 0.961
       lactose_g: 0.054
-      sorbitol_g: 0.155
+      sorbitol_g: 0.126
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

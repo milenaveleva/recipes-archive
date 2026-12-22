@@ -91,7 +91,7 @@ ingredients:
     item: fish sauce
     grams: 144
     milliliters: 120
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: boiled
   - raw: 10 g honey
@@ -168,19 +168,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2239
-    protein_g: 37.3
+    energyKcal: 519
+    energyKj: 2170
+    protein_g: 35.7
     fat_g: 10.9
     satFat_g: 1.3
-    carbs_g: 75.7
+    carbs_g: 73
     fiber_g: 5.4
-    sugar_g: 10.1
-    sodium_mg: 3392
-    availableCarb_g: 70.2
+    sugar_g: 8.4
+    sodium_mg: 3029
+    availableCarb_g: 67.6
   glycemic:
-    gi: 49
-    gl: 34
+    gi: 47
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -188,50 +188,52 @@ nutrition:
     measuredGiPct: 3
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.46
   balance:
     score: 2
     band: poor
-    nrf: 15.9
-    nr: 46
-    lim: 30.1
+    nrf: 19.5
+    nr: 47
+    lim: 27.4
     penalties:
       satFat: 1.2
-      freeSugar: 1.4
-      sodium: 27.6
+      freeSugar: 0.8
+      sodium: 25.4
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 50
+        pct: 52
       - name: "whole shell-on shrimp"
         pct: 20
       - name: "red chilli"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 69
+    copper: 71
     magnesium: 49
     vitK: 32
     vitC: 28
     phosphorus: 26
     vitE: 24
+    vitB6: 20
     potassium: 20
-    zinc: 19
+    zinc: 20
+    manganese: 18
     iron: 15
-    manganese: 14
-    vitB6: 12
+    niacin: 11
+    folate: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 94.5
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,15 +241,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.163
+    load: 10.094
     ratios:
-      oligos: 8.942
+      oligos: 8.873
       fructose: 2.332
       polyols: 0.11
       lactose: 0
     perServing:
-      fructan_g: 1.708
-      gos_g: 0.096
+      fructan_g: 1.7
+      gos_g: 0.09
       excessFructose_g: 0.35
       lactose_g: 0
       sorbitol_g: 0.022

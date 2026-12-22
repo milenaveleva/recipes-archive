@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 400
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: raw
   - raw: 300 g cherry tomatoes
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1932
-    protein_g: 22.4
-    fat_g: 33.6
-    satFat_g: 2
-    carbs_g: 20.9
+    energyKcal: 466
+    energyKj: 1949
+    protein_g: 22.3
+    fat_g: 34.4
+    satFat_g: 15.8
+    carbs_g: 20.2
     fiber_g: 8.7
-    sugar_g: 12.6
-    sodium_mg: 835
-    availableCarb_g: 11.8
+    sugar_g: 11.9
+    sodium_mg: 1030
+    availableCarb_g: 11.1
   glycemic:
     gi: 10
     gl: 1
@@ -132,26 +132,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 3
     category: general
     version: "2023"
-    coverage: 0.79
+    coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 52.2
-    nr: 62.9
-    lim: 10.6
+    score: 6
+    band: moderate
+    nrf: 42.2
+    nr: 68.7
+    lim: 26.5
     penalties:
-      satFat: 2.8
+      satFat: 16.9
       freeSugar: 0
-      sodium: 7.9
-    coverage: 0.79
+      sodium: 9.6
+    coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 55
@@ -163,22 +163,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 105
+    vitB12: 71
+    riboflavin: 45
+    vitA: 37
     copper: 35
-    calcium: 30
-    manganese: 29
-    vitE: 25
+    calcium: 31
+    zinc: 31
+    manganese: 30
+    phosphorus: 28
+    vitE: 27
+    vitB6: 27
+    folate: 25
     vitK: 23
-    vitB6: 21
-    folate: 20
-    potassium: 20
-    pantothenicAcid: 16
-    magnesium: 15
-    riboflavin: 14
+    pantothenicAcid: 21
+    potassium: 18
+    magnesium: 16
+    thiamin: 14
     niacin: 14
-    thiamin: 12
-    iron: 12
+    selenium: 13
   processing:
-    minimallyProcessedPct: 44
+    minimallyProcessedPct: 43.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -186,17 +190,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.071
+    load: 2.738
     ratios:
       oligos: 0.029
       fructose: 1.532
       polyols: 1.191
-      lactose: 0.667
+      lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0
       excessFructose_g: 0.23
-      lactose_g: 0.667
+      lactose_g: 0
       sorbitol_g: 0.238
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -208,7 +212,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

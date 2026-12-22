@@ -32,7 +32,7 @@ ingredients:
     item: peanut butter
     note: 190 g for the dough, 20 g for the ganache
     grams: 210
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: baked
   - raw: 100 g honey
@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 90
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 100 g rolled oats
@@ -178,16 +178,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 948
-    protein_g: 5.1
-    fat_g: 14.1
-    satFat_g: 3.7
-    carbs_g: 22.2
-    fiber_g: 3
-    sugar_g: 11.3
-    sodium_mg: 147
-    availableCarb_g: 19.2
+    energyKcal: 229
+    energyKj: 958
+    protein_g: 5.2
+    fat_g: 14.3
+    satFat_g: 3.8
+    carbs_g: 22
+    fiber_g: 2.9
+    sugar_g: 11.7
+    sodium_mg: 101
+    availableCarb_g: 19
   glycemic:
     gi: 57
     gl: 11
@@ -198,24 +198,24 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.9
-    nr: 27.8
-    lim: 19.8
+    nrf: 9.3
+    nr: 28.2
+    lim: 19
     penalties:
-      satFat: 8.2
-      freeSugar: 8.8
-      sodium: 2.8
+      satFat: 8.3
+      freeSugar: 8.7
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -227,16 +227,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 25
     copper: 24
-    manganese: 16
+    vitE: 13
     magnesium: 12
-    selenium: 12
-    vitE: 11
+    niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 49.9
-    ultraProcessedPct: 22.8
-    band: moderately-processed
+    minimallyProcessedPct: 77.4
+    ultraProcessedPct: 22.6
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

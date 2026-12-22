@@ -96,23 +96,23 @@ ingredients:
     unit: g
     item: grapes
     grams: 400
-    fdcId: 86000054
+    fdcId: 174683
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1556
-    protein_g: 8.5
-    fat_g: 21.3
+    energyKcal: 373
+    energyKj: 1559
+    protein_g: 8.6
+    fat_g: 21.4
     satFat_g: 2.7
-    carbs_g: 38.2
+    carbs_g: 38.9
     fiber_g: 5
     sugar_g: 13.7
     sodium_mg: 26
-    availableCarb_g: 33.2
+    availableCarb_g: 33.9
   glycemic:
-    gi: 62
+    gi: 63
     gl: 21
     giBand: medium
     glBand: high
@@ -133,7 +133,7 @@ nutrition:
     score: 3
     band: low
     nrf: 25.1
-    nr: 31.7
+    nr: 31.8
     lim: 6.6
     penalties:
       satFat: 3.6
@@ -146,20 +146,21 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "almond flour"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 59
+    manganese: 61
     vitE: 38
-    copper: 31
+    copper: 37
     magnesium: 20
     selenium: 16
-    phosphorus: 14
+    phosphorus: 15
+    thiamin: 14
+    zinc: 14
+    vitK: 13
+    riboflavin: 13
     niacin: 13
-    zinc: 13
-    thiamin: 12
-    riboflavin: 11
     iron: 11
   processing:
     minimallyProcessedPct: 95.9
@@ -170,16 +171,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.688
+    load: 6.297
     ratios:
-      oligos: 2.06
-      fructose: 3.657
+      oligos: 2.067
+      fructose: 5.263
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.431
+      fructan_g: 0.432
       gos_g: 0.159
-      excessFructose_g: 0.549
+      excessFructose_g: 0.789
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -192,8 +193,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

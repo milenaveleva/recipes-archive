@@ -47,7 +47,7 @@ ingredients:
     item: fish sauce
     grams: 18
     milliliters: 14.7868
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp low-sodium soy sauce
@@ -88,7 +88,7 @@ ingredients:
     note: for frying
     grams: 92.1
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.2
     cooking: fried
@@ -133,24 +133,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2706
-    protein_g: 41
+    energyKcal: 642
+    energyKj: 2686
+    protein_g: 40.6
     fat_g: 22
-    satFat_g: 4.6
-    carbs_g: 71.3
+    satFat_g: 4.7
+    carbs_g: 70.6
     fiber_g: 4.1
-    sugar_g: 4.6
-    sodium_mg: 1225
-    availableCarb_g: 67.1
+    sugar_g: 4.2
+    sodium_mg: 1135
+    availableCarb_g: 66.5
   glycemic:
-    gi: 60
-    gl: 40
+    gi: 59
+    gl: 39
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.9
-    nr: 40.8
-    lim: 11.9
+    nrf: 29.9
+    nr: 41.2
+    lim: 11.4
     penalties:
-      satFat: 3.5
-      freeSugar: 0.2
-      sodium: 8.2
+      satFat: 3.7
+      freeSugar: 0
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 45
+        pct: 46
       - name: "eggs"
         pct: 22
       - name: "peeled prawns"
@@ -183,29 +183,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 109
+    manganese: 110
     copper: 85
-    selenium: 82
+    selenium: 83
     phosphorus: 56
     choline: 51
-    vitK: 47
+    vitK: 48
     pantothenicAcid: 46
     riboflavin: 44
+    vitE: 43
     magnesium: 43
     zinc: 43
-    vitE: 41
+    vitB6: 38
     thiamin: 36
-    niacin: 35
-    vitB6: 35
-    vitB12: 32
+    niacin: 36
+    vitB12: 33
     iron: 22
     vitA: 19
     potassium: 19
-    folate: 17
+    folate: 18
     calcium: 13
     vitC: 10
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,15 +213,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.949
+    load: 4.932
     ratios:
-      oligos: 4.016
+      oligos: 3.999
       fructose: 1.115
       polyols: 0.75
       lactose: 0
     perServing:
-      fructan_g: 0.753
-      gos_g: 0.072
+      fructan_g: 0.751
+      gos_g: 0.071
       excessFructose_g: 0.167
       lactose_g: 0
       sorbitol_g: 0
@@ -234,7 +234,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

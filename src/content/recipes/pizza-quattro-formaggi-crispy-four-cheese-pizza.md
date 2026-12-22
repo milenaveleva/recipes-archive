@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 20
-    fdcId: 93000514
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp honey
@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 100 g gorgonzola
@@ -133,16 +133,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 886
-    energyKj: 3707
-    protein_g: 44.3
-    fat_g: 38.2
-    satFat_g: 12.9
-    carbs_g: 91.8
-    fiber_g: 13.5
-    sugar_g: 2.6
-    sodium_mg: 1196
-    availableCarb_g: 78.3
+    energyKcal: 889
+    energyKj: 3719
+    protein_g: 43.9
+    fat_g: 38.6
+    satFat_g: 19.8
+    carbs_g: 91.9
+    fiber_g: 13.7
+    sugar_g: 2
+    sodium_mg: 1293
+    availableCarb_g: 78.2
   glycemic:
     gi: 68
     gl: 53
@@ -153,25 +153,25 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 19.7
-    nr: 35
-    lim: 15.2
+    nrf: 18.8
+    nr: 36.5
+    lim: 17.8
     penalties:
-      satFat: 9
+      satFat: 11.1
       freeSugar: 0.3
-      sodium: 5.9
-    coverage: 0.8
+      sodium: 6.3
+    coverage: 0.9
     energySources:
       - name: "whole-wheat flour"
         pct: 52
@@ -182,45 +182,45 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 195
-    copper: 66
-    selenium: 65
-    phosphorus: 59
-    zinc: 54
+    manganese: 196
+    selenium: 72
+    phosphorus: 71
+    zinc: 71
+    copper: 67
+    thiamin: 52
     calcium: 51
+    niacin: 48
+    riboflavin: 47
     magnesium: 47
-    thiamin: 44
-    niacin: 44
+    vitB12: 36
+    vitA: 32
     iron: 31
-    riboflavin: 27
-    vitB6: 21
-    vitA: 17
-    pantothenicAcid: 17
-    vitB12: 16
+    folate: 25
+    vitB6: 24
+    pantothenicAcid: 23
     vitK: 15
-    potassium: 14
-    vitE: 13
-    folate: 13
+    vitE: 14
+    potassium: 13
   processing:
-    minimallyProcessedPct: 60.1
+    minimallyProcessedPct: 60
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.401
+    load: 6.272
     ratios:
-      oligos: 5.92
+      oligos: 5.958
       fructose: 0.614
-      polyols: 0.001
-      lactose: 0.347
+      polyols: 0
+      lactose: 0.014
     perServing:
-      fructan_g: 1.336
-      gos_g: 0.44
+      fructan_g: 1.342
+      gos_g: 0.445
       excessFructose_g: 0.092
-      lactose_g: 0.347
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -231,10 +231,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

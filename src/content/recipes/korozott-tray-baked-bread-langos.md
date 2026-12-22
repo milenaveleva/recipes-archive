@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 25
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 3.8 g honey
@@ -59,7 +59,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 300 ml lukewarm water
@@ -164,23 +164,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1001
-    energyKj: 4190
-    protein_g: 48.9
+    energyKj: 4187
+    protein_g: 48.4
     fat_g: 45.4
-    satFat_g: 18.2
-    carbs_g: 101.5
-    fiber_g: 16.6
-    sugar_g: 6.9
+    satFat_g: 18.3
+    carbs_g: 101.9
+    fiber_g: 16.4
+    sugar_g: 6.7
     sodium_mg: 2121
-    availableCarb_g: 85
+    availableCarb_g: 85.5
   glycemic:
     gi: 63
-    gl: 53
+    gl: 54
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: D
     points: 11
@@ -196,8 +196,8 @@ nutrition:
     score: 2
     band: poor
     nrf: 20
-    nr: 38.4
-    lim: 18.4
+    nr: 38.5
+    lim: 18.5
     penalties:
       satFat: 9.1
       freeSugar: 0.2
@@ -214,21 +214,21 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 205
-    copper: 83
     phosphorus: 81
-    riboflavin: 80
-    selenium: 79
-    zinc: 76
-    thiamin: 64
-    folate: 55
-    niacin: 54
+    copper: 81
+    selenium: 80
+    zinc: 78
+    riboflavin: 77
+    thiamin: 62
     magnesium: 51
+    niacin: 50
     calcium: 49
     vitB12: 43
-    vitE: 40
+    vitE: 41
     vitB6: 40
+    folate: 38
     iron: 38
-    pantothenicAcid: 31
+    pantothenicAcid: 34
     vitA: 22
     vitK: 21
     potassium: 18
@@ -243,15 +243,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.888
+    load: 18.918
     ratios:
-      oligos: 17.06
+      oligos: 17.091
       fructose: 1.141
       polyols: 0.05
       lactose: 2.463
     perServing:
-      fructan_g: 3.387
-      gos_g: 0.652
+      fructan_g: 3.393
+      gos_g: 0.656
       excessFructose_g: 0.171
       lactose_g: 2.463
       sorbitol_g: 0.01
@@ -271,7 +271,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

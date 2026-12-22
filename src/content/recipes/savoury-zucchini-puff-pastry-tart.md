@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 100 g zucchini
@@ -108,18 +108,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1788
-    protein_g: 12.5
-    fat_g: 30.5
+    energyKcal: 414
+    energyKj: 1734
+    protein_g: 11.4
+    fat_g: 29.9
     satFat_g: 12.3
-    carbs_g: 26.2
+    carbs_g: 25.5
     fiber_g: 1.5
     sugar_g: 1.3
-    sodium_mg: 238
-    availableCarb_g: 24.7
+    sodium_mg: 209
+    availableCarb_g: 23.9
   glycemic:
-    gi: 53
+    gi: 55
     gl: 13
     giBand: low
     glBand: low
@@ -128,7 +128,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -140,36 +140,36 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.7
-    nr: 29.5
-    lim: 16.9
+    nrf: 12.6
+    nr: 29.6
+    lim: 17.1
     penalties:
-      satFat: 14.4
+      satFat: 14.8
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
-        pct: 64
+        pct: 66
       - name: "mozzarella"
-        pct: 22
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 30
-    vitB12: 20
-    vitE: 19
-    selenium: 17
-    iron: 15
-    calcium: 14
-    riboflavin: 13
-    phosphorus: 12
-    zinc: 11
+    vitA: 34
+    vitE: 20
+    riboflavin: 16
+    vitB12: 16
+    iron: 14
+    calcium: 11
+    selenium: 11
+    phosphorus: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 12.5
-    ultraProcessedPct: 64
+    minimallyProcessedPct: 12.8
+    ultraProcessedPct: 66
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -193,6 +193,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

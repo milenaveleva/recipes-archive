@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 300
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 8 g active dry yeast
@@ -70,7 +70,7 @@ ingredients:
     item: dried rosemary
     grams: 3.3
     milliliters: 14.7868
-    fdcId: 88312153
+    fdcId: 171333
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp salt
@@ -96,65 +96,60 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1543
-    protein_g: 11.3
-    fat_g: 13.6
+    energyKcal: 384
+    energyKj: 1608
+    protein_g: 10.2
+    fat_g: 14.4
     satFat_g: 2
-    carbs_g: 57.4
-    fiber_g: 12.9
-    sugar_g: 2.7
+    carbs_g: 57.7
+    fiber_g: 8.2
+    sugar_g: 2.5
     sodium_mg: 579
-    availableCarb_g: 44.6
+    availableCarb_g: 49.5
   glycemic:
     gi: 58
-    gl: 26
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 2
+    measuredGiPct: 1
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
+    aromaticAdjustment: -0.01
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 30
-    nr: 39.9
-    lim: 9.9
+    nrf: 23.4
+    nr: 33
+    lim: 9.5
     penalties:
-      satFat: 2.7
+      satFat: 2.6
       freeSugar: 0.4
-      sodium: 6.8
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 68
+        pct: 69
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 78
-    copper: 42
-    thiamin: 34
-    folate: 30
-    phosphorus: 26
-    magnesium: 24
-    zinc: 23
-    iron: 20
+    folate: 22
+    magnesium: 22
+    iron: 19
     vitE: 16
-    vitB6: 14
-    riboflavin: 13
-    pantothenicAcid: 10
+    thiamin: 16
+    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -164,16 +159,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.45
+    load: 4.217
     ratios:
       oligos: 3.661
-      fructose: 1.578
+      fructose: 1.111
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.761
       gos_g: 0.31
-      excessFructose_g: 0.237
+      excessFructose_g: 0.167
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -182,14 +177,19 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 3 tsp baking powder
@@ -84,19 +84,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1063
-    protein_g: 4.1
-    fat_g: 12.3
-    satFat_g: 1.9
-    carbs_g: 34.6
-    fiber_g: 2.5
+    energyKcal: 257
+    energyKj: 1075
+    protein_g: 4.4
+    fat_g: 12.5
+    satFat_g: 2
+    carbs_g: 34.2
+    fiber_g: 3.7
     sugar_g: 18.5
     sodium_mg: 100
-    availableCarb_g: 30.9
+    availableCarb_g: 29.3
   glycemic:
-    gi: 60
-    gl: 18
+    gi: 59
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -104,40 +104,40 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 4.7
-    nr: 20
-    lim: 15.2
+    nrf: 9.6
+    nr: 24.7
+    lim: 15.1
     penalties:
       satFat: 3.8
-      freeSugar: 9.7
+      freeSugar: 9.6
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 37
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 24
       - name: "honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 34
-    selenium: 26
+    manganese: 30
     phosphorus: 15
-    copper: 14
+    selenium: 15
+    copper: 15
     vitE: 12
   processing:
     minimallyProcessedPct: 99.1
@@ -148,16 +148,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.827
+    load: 27.788
     ratios:
-      oligos: 0.793
-      fructose: 20.531
+      oligos: 0.825
+      fructose: 20.475
       polyols: 6.9
       lactose: 0
     perServing:
-      fructan_g: 0.177
-      gos_g: 0.061
-      excessFructose_g: 3.08
+      fructan_g: 0.184
+      gos_g: 0.063
+      excessFructose_g: 3.071
       lactose_g: 0
       sorbitol_g: 1.38
       mannitol_g: 0
@@ -170,12 +170,10 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

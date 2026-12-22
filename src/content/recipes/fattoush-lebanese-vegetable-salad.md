@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: romaine lettuce
     grams: 150
-    fdcId: 88493240
+    fdcId: 169247
     matchConfidence: medium
     cooking: raw
   - raw: 150 g cucumber
@@ -124,22 +124,22 @@ nutrition:
   perServing:
     energyKcal: 146
     energyKj: 610
-    protein_g: 3.4
-    fat_g: 7.3
+    protein_g: 3.5
+    fat_g: 7.4
     satFat_g: 1.1
-    carbs_g: 19.2
-    fiber_g: 3.2
-    sugar_g: 7.3
-    sodium_mg: 121
-    availableCarb_g: 15.9
+    carbs_g: 19
+    fiber_g: 3.5
+    sugar_g: 7
+    sodium_mg: 120
+    availableCarb_g: 15.5
   glycemic:
-    gi: 48
+    gi: 49
     gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: 0
@@ -151,11 +151,11 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 56.6
-    nr: 70.7
-    lim: 14.1
+    nrf: 69.6
+    nr: 83.6
+    lim: 14
     penalties:
       satFat: 3.7
       freeSugar: 6.8
@@ -171,32 +171,34 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 197
+    vitK: 229
     vitC: 31
-    manganese: 19
-    iron: 14
+    vitA: 26
+    folate: 25
+    manganese: 21
+    iron: 15
+    copper: 15
     selenium: 14
-    copper: 13
-    folate: 12
+    thiamin: 10
   processing:
     minimallyProcessedPct: 70.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.341
+    load: 5.356
     ratios:
-      oligos: 2.899
-      fructose: 2.608
+      oligos: 2.896
+      fructose: 3.633
       polyols: 0.274
       lactose: 0.002
     perServing:
       fructan_g: 0.538
       gos_g: 0.069
-      excessFructose_g: 0.391
+      excessFructose_g: 0.545
       lactose_g: 0.002
       sorbitol_g: 0.042
       mannitol_g: 0.068
@@ -208,7 +210,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Taiwan FDA Food Nutrition Database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

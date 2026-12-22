@@ -49,7 +49,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 40
-    fdcId: 82020066
+    fdcId: 169214
     matchConfidence: medium
     cooking: raw
   - raw: juice of ½ lemon (about 20 ml)
@@ -85,7 +85,7 @@ ingredients:
     quantity: 2
     item: whole-wheat tortillas
     grams: 120
-    fdcId: 87007258
+    fdcId: 174081
     matchConfidence: high
     cooking: raw
   - raw: 30 g fresh spinach
@@ -99,27 +99,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2131
+    energyKcal: 502
+    energyKj: 2099
     protein_g: 17.7
-    fat_g: 19.2
-    satFat_g: 4.1
-    carbs_g: 68.6
-    fiber_g: 13.8
-    sugar_g: 8.8
-    sodium_mg: 492
-    availableCarb_g: 54.7
+    fat_g: 21
+    satFat_g: 5.8
+    carbs_g: 64.4
+    fiber_g: 15.3
+    sugar_g: 8.6
+    sodium_mg: 521
+    availableCarb_g: 49.1
   glycemic:
-    gi: 49
-    gl: 27
+    gi: 48
+    gl: 24
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 52
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 41.2
-    lim: 8.9
+    nrf: 33.1
+    nr: 43.9
+    lim: 10.8
     penalties:
-      satFat: 4
-      freeSugar: 0.7
-      sodium: 4.2
+      satFat: 5.8
+      freeSugar: 0.5
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -150,25 +150,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 89
-    vitK: 77
-    folate: 54
-    copper: 40
-    pantothenicAcid: 32
+    vitK: 79
+    folate: 73
+    thiamin: 58
+    copper: 58
+    selenium: 42
+    vitB6: 34
+    riboflavin: 32
+    niacin: 31
+    pantothenicAcid: 31
+    phosphorus: 30
     magnesium: 27
-    vitB6: 24
-    iron: 21
-    potassium: 21
+    zinc: 26
+    iron: 22
     vitC: 19
+    potassium: 19
     vitE: 18
-    riboflavin: 18
-    thiamin: 17
-    zinc: 16
-    phosphorus: 14
-    niacin: 13
-    choline: 11
-    calcium: 10
+    calcium: 17
+    choline: 14
   processing:
-    minimallyProcessedPct: 59.4
+    minimallyProcessedPct: 60.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -176,27 +177,25 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.135
+    load: 5.076
     ratios:
-      oligos: 4.546
+      oligos: 4.545
       fructose: 0.113
-      polyols: 0.473
+      polyols: 0.357
       lactose: 0.591
     perServing:
-      fructan_g: 0.741
-      gos_g: 0.613
+      fructan_g: 0.742
+      gos_g: 0.612
       excessFructose_g: 0.017
       lactose_g: 0.591
-      sorbitol_g: 0.095
+      sorbitol_g: 0.072
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

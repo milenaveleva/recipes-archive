@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: gluten-free flour blend
     grams: 200
-    fdcId: 2779261
+    fdcId: 84003990
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -104,19 +104,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1845
-    protein_g: 8.2
-    fat_g: 22.5
-    satFat_g: 3.6
-    carbs_g: 53.2
-    fiber_g: 2.5
-    sugar_g: 11
-    sodium_mg: 185
-    availableCarb_g: 50.7
+    energyKcal: 427
+    energyKj: 1788
+    protein_g: 6.6
+    fat_g: 21.7
+    satFat_g: 3.3
+    carbs_g: 53.4
+    fiber_g: 2.2
+    sugar_g: 11.1
+    sodium_mg: 194
+    availableCarb_g: 51.2
   glycemic:
     gi: 58
-    gl: 29
+    gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
@@ -127,59 +127,60 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 23.4
-    lim: 6.5
+    nrf: 14.2
+    nr: 20.7
+    lim: 6.4
     penalties:
-      satFat: 4
-      freeSugar: 0.6
-      sodium: 1.8
-    coverage: 0.84
+      satFat: 3.9
+      freeSugar: 0.5
+      sodium: 2
+    coverage: 1
     energySources:
       - name: "gluten-free flour blend"
-        pct: 35
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "plant-based whipping cream"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 30
-    magnesium: 19
-    copper: 18
-    manganese: 16
+    manganese: 27
+    copper: 22
     vitB6: 14
-    selenium: 12
+    selenium: 14
+    pantothenicAcid: 12
+    phosphorus: 11
     riboflavin: 10
-    pantothenicAcid: 10
     choline: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 42.4
-    ultraProcessedPct: 57.6
+    minimallyProcessedPct: 43.8
+    ultraProcessedPct: 56.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 8
+    band: high
     lowFodmap: false
-    load: 2.192
+    load: 3.662
     ratios:
-      oligos: 1.95
+      oligos: 3.42
       fructose: 0.484
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.228
-      gos_g: 0.192
+      fructan_g: 0.6
+      gos_g: 0.26
       excessFructose_g: 0.073
       lactose_g: 0
       sorbitol_g: 0
@@ -190,6 +191,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -168,7 +168,7 @@ ingredients:
     unit: g
     item: capers
     grams: 20
-    fdcId: 85014282
+    fdcId: 172238
     matchConfidence: high
     cooking: fried
   - raw: 20 g parsley, fresh
@@ -193,16 +193,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 849
-    energyKj: 3552
+    energyKcal: 848
+    energyKj: 3549
     protein_g: 37.1
     fat_g: 42.8
     satFat_g: 9.7
-    carbs_g: 78.9
+    carbs_g: 78.8
     fiber_g: 5.3
     sugar_g: 6.4
-    sodium_mg: 1785
-    availableCarb_g: 73.7
+    sodium_mg: 1822
+    availableCarb_g: 73.6
   glycemic:
     gi: 60
     gl: 44
@@ -218,20 +218,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 2
     band: poor
-    nrf: 19.9
+    nrf: 19.8
     nr: 35.1
-    lim: 15.1
+    lim: 15.3
     penalties:
       satFat: 5.7
       freeSugar: 0.3
-      sodium: 9.1
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -262,10 +262,10 @@ nutrition:
     iron: 21
     potassium: 17
     vitA: 16
-    choline: 15
+    choline: 16
     folate: 12
   processing:
-    minimallyProcessedPct: 83.1
+    minimallyProcessedPct: 82.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -295,7 +295,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 150
-    fdcId: 87004500
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 6⅔ tbsp extra virgin olive oil
@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: fresh goat cheese
     grams: 125
-    fdcId: 172197
+    fdcId: 95710049
     matchConfidence: high
     cooking: baked
   - raw: 160 g red onion
@@ -113,32 +113,32 @@ ingredients:
     item: sunflower oil
     grams: 9.2
     milliliters: 10
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1264
-    protein_g: 9.7
-    fat_g: 21.7
-    satFat_g: 6.1
-    carbs_g: 18.7
+    energyKcal: 268
+    energyKj: 1121
+    protein_g: 7.4
+    fat_g: 18.4
+    satFat_g: 3.8
+    carbs_g: 18.8
     fiber_g: 2.7
-    sugar_g: 3.8
-    sodium_mg: 105
+    sugar_g: 3.6
+    sodium_mg: 100
     availableCarb_g: 16
   glycemic:
-    gi: 50
-    gl: 8
-    giBand: low
+    gi: 60
+    gl: 10
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 86
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 0.96
@@ -150,36 +150,31 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.1
-    nr: 32.8
-    lim: 11.7
+    nrf: 22.6
+    nr: 31.3
+    lim: 8.7
     penalties:
-      satFat: 10.1
+      satFat: 7.1
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
-      - name: "fresh goat cheese"
-        pct: 23
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 26
+      - name: "fresh goat cheese"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 26
-    manganese: 24
-    riboflavin: 23
-    vitE: 22
-    phosphorus: 17
-    calcium: 13
-    vitA: 11
-    selenium: 11
-    vitB6: 10
-    magnesium: 10
+    manganese: 35
+    vitE: 23
+    copper: 17
+    selenium: 15
+    magnesium: 11
   processing:
-    minimallyProcessedPct: 76.6
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,17 +182,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.54
+    load: 4.565
     ratios:
-      oligos: 4.37
+      oligos: 4.401
       fructose: 0
       polyols: 0
-      lactose: 0.339
+      lactose: 0.328
     perServing:
-      fructan_g: 0.86
-      gos_g: 0.109
+      fructan_g: 0.867
+      gos_g: 0.111
       excessFructose_g: 0
-      lactose_g: 0.339
+      lactose_g: 0.328
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -206,12 +201,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

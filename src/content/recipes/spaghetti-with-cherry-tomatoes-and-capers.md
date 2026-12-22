@@ -41,7 +41,7 @@ ingredients:
     item: capers
     note: drained
     grams: 30
-    fdcId: 85014282
+    fdcId: 172238
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves garlic
@@ -115,16 +115,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2010
+    energyKcal: 479
+    energyKj: 2006
     protein_g: 17
     fat_g: 19.1
     satFat_g: 4.1
-    carbs_g: 65.8
-    fiber_g: 9.6
+    carbs_g: 65.6
+    fiber_g: 9.5
     sugar_g: 5.8
-    sodium_mg: 850
-    availableCarb_g: 56.2
+    sodium_mg: 904
+    availableCarb_g: 56.1
   glycemic:
     gi: 48
     gl: 27
@@ -132,7 +132,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 3
@@ -140,20 +140,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 39.7
-    lim: 11.9
+    nrf: 27.3
+    nr: 39.8
+    lim: 12.5
     penalties:
       satFat: 4.3
       freeSugar: 0
-      sodium: 7.7
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -183,7 +183,7 @@ nutrition:
     folate: 15
     calcium: 15
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,7 +213,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

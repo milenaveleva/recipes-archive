@@ -68,7 +68,7 @@ ingredients:
     item: peanut butter
     grams: 16.1
     milliliters: 14.7868
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: baked
   - raw: 2 tsp low-sodium soy sauce
@@ -114,14 +114,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 314
-    energyKj: 1314
+    energyKj: 1315
     protein_g: 11.3
-    fat_g: 12.7
+    fat_g: 12.8
     satFat_g: 1.7
     carbs_g: 42.4
     fiber_g: 8.1
-    sugar_g: 3
-    sodium_mg: 138
+    sugar_g: 3.1
+    sodium_mg: 124
     availableCarb_g: 34.3
   glycemic:
     gi: 56
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.7
-    nr: 58.3
-    lim: 4.6
+    nrf: 54
+    nr: 58.4
+    lim: 4.5
     penalties:
       satFat: 2.7
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -163,15 +163,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 34
+    vitE: 35
     vitA: 33
     magnesium: 31
     copper: 31
-    manganese: 19
+    manganese: 20
     iron: 18
     thiamin: 13
   processing:
-    minimallyProcessedPct: 93.6
+    minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -50,7 +50,7 @@ ingredients:
     item: Greek yogurt
     grams: 120
     milliliters: 118.2944
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 250 g frozen green peas
@@ -90,24 +90,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 976
-    protein_g: 19.8
-    fat_g: 10.6
-    satFat_g: 3.6
-    carbs_g: 14.6
+    energyKcal: 240
+    energyKj: 1006
+    protein_g: 19.5
+    fat_g: 11.5
+    satFat_g: 4
+    carbs_g: 14.7
     fiber_g: 5
-    sugar_g: 6.8
+    sugar_g: 6.9
     sodium_mg: 223
     availableCarb_g: 9.5
   glycemic:
-    gi: 18
+    gi: 19
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: 0
@@ -121,36 +121,36 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.8
-    nr: 77.9
-    lim: 12.1
+    nrf: 61.3
+    nr: 73.8
+    lim: 12.5
     penalties:
-      satFat: 7.7
-      freeSugar: 0.3
-      sodium: 4.2
+      satFat: 8.2
+      freeSugar: 0.2
+      sodium: 4
     coverage: 0.99
     energySources:
       - name: "eggs"
-        pct: 61
+        pct: 59
       - name: "frozen green peas"
-        pct: 22
+        pct: 21
       - name: "Greek yogurt"
-        pct: 9
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 65
-    riboflavin: 48
+    selenium: 64
+    riboflavin: 49
     choline: 48
     vitC: 43
-    vitB12: 38
-    pantothenicAcid: 32
+    vitB12: 41
+    pantothenicAcid: 31
     phosphorus: 26
     copper: 26
-    vitA: 24
     folate: 24
     vitK: 22
     zinc: 22
+    vitA: 21
     vitB6: 21
     thiamin: 17
     iron: 17
@@ -169,17 +169,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.17
+    load: 5.123
     ratios:
       oligos: 3.836
       fructose: 1.329
       polyols: 0.463
-      lactose: 0.876
+      lactose: 0.782
     perServing:
       fructan_g: 0.729
       gos_g: 0.039
       excessFructose_g: 0.199
-      lactose_g: 0.876
+      lactose_g: 0.782
       sorbitol_g: 0.11
       mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)

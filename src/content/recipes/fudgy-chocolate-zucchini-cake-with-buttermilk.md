@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 180
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 15 g Dutch-process cocoa powder
@@ -101,16 +101,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 583
-    protein_g: 4.2
-    fat_g: 5.8
+    energyKcal: 143
+    energyKj: 596
+    protein_g: 3.9
+    fat_g: 5.9
     satFat_g: 1.9
-    carbs_g: 19.7
-    fiber_g: 3.8
-    sugar_g: 5.2
+    carbs_g: 19.8
+    fiber_g: 2.9
+    sugar_g: 5.1
     sodium_mg: 87
-    availableCarb_g: 15.9
+    availableCarb_g: 16.9
   glycemic:
     gi: 55
     gl: 9
@@ -118,31 +118,31 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 34
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.7
-    nr: 44.9
-    lim: 11.2
+    score: 4
+    band: low
+    nrf: 30.1
+    nr: 41.1
+    lim: 11
     penalties:
-      satFat: 6.8
+      satFat: 6.7
       freeSugar: 1.7
-      sodium: 2.7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 36
+        pct: 37
       - name: "dark chocolate"
         pct: 21
       - name: "rapeseed oil"
@@ -150,29 +150,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 26
-    manganese: 25
-    phosphorus: 13
+    copper: 18
     magnesium: 11
+    manganese: 10
   processing:
-    minimallyProcessedPct: 78.6
-    ultraProcessedPct: 21.4
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 21
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.824
+    load: 1.777
     ratios:
       oligos: 1.141
-      fructose: 0.444
+      fructose: 0.351
       polyols: 0
       lactose: 0.92
     perServing:
       fructan_g: 0.234
       gos_g: 0.063
-      excessFructose_g: 0.067
+      excessFructose_g: 0.053
       lactose_g: 0.92
       sorbitol_g: 0
       mannitol_g: 0
@@ -183,6 +182,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

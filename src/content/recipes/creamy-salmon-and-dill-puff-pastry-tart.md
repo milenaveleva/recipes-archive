@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 250
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 150 g ricotta
@@ -103,27 +103,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 709
-    energyKj: 2968
-    protein_g: 50.6
-    fat_g: 40.3
-    satFat_g: 11.5
+    energyKcal: 624
+    energyKj: 2610
+    protein_g: 25.4
+    fat_g: 41.6
+    satFat_g: 11.8
     carbs_g: 36.5
     fiber_g: 1.5
     sugar_g: 1.5
-    sodium_mg: 333
+    sodium_mg: 338
     availableCarb_g: 35
   glycemic:
-    gi: 35
-    gl: 12
+    gi: 45
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -135,48 +135,48 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 29.1
-    lim: 10.3
+    nrf: 11.9
+    nr: 23.9
+    lim: 11.9
     penalties:
-      satFat: 8.1
+      satFat: 9.5
       freeSugar: 0.1
-      sodium: 2
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
-        pct: 53
+        pct: 61
       - name: "salmon fillet"
-        pct: 30
+        pct: 21
       - name: "ricotta"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 486
-    selenium: 136
-    niacin: 108
-    riboflavin: 59
-    thiamin: 50
-    phosphorus: 46
-    pantothenicAcid: 44
-    choline: 38
-    vitB6: 37
-    folate: 29
-    copper: 27
-    manganese: 23
-    iron: 19
-    potassium: 18
-    magnesium: 16
-    zinc: 16
-    vitA: 13
-    vitC: 12
+    vitB12: 86
+    selenium: 77
+    niacin: 53
+    riboflavin: 41
+    thiamin: 35
+    vitD: 32
+    folate: 31
+    vitB6: 28
+    phosphorus: 26
+    pantothenicAcid: 25
+    manganese: 22
+    choline: 21
+    copper: 20
+    vitE: 17
+    iron: 16
+    vitA: 14
+    vitC: 14
+    zinc: 12
     vitK: 11
-    calcium: 11
-    vitE: 10
+    magnesium: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 5.9
-    ultraProcessedPct: 55.8
+    minimallyProcessedPct: 27.6
+    ultraProcessedPct: 63.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

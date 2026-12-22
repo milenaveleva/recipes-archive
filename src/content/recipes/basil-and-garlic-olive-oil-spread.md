@@ -46,7 +46,7 @@ ingredients:
     item: whole-wheat baguette
     note: to serve
     grams: 250
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw

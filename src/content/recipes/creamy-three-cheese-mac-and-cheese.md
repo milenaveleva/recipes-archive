@@ -67,7 +67,7 @@ ingredients:
     item: whole-wheat flour
     grams: 16
     milliliters: 29.5736
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: boiled
   - raw: 500 ml oat milk, unsweetened
@@ -95,7 +95,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: boiled
   - raw: 1/2 tsp smoked paprika
@@ -136,18 +136,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 915
-    energyKj: 3827
-    protein_g: 45.8
-    fat_g: 47.8
+    energyKcal: 917
+    energyKj: 3835
+    protein_g: 45.9
+    fat_g: 47.9
     satFat_g: 21.9
-    carbs_g: 76.9
-    fiber_g: 5.5
+    carbs_g: 76.8
+    fiber_g: 5.8
     sugar_g: 6.2
-    sodium_mg: 1027
-    availableCarb_g: 71.4
+    sodium_mg: 1042
+    availableCarb_g: 71
   glycemic:
-    gi: 48
+    gi: 47
     gl: 34
     giBand: low
     glBand: medium
@@ -167,9 +167,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.2
-    nr: 34.1
-    lim: 16.9
+    nrf: 17.4
+    nr: 34.4
+    lim: 17
     penalties:
       satFat: 12
       freeSugar: 0.1
@@ -185,39 +185,39 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 82
+    calcium: 83
     phosphorus: 57
-    selenium: 55
-    zinc: 40
+    selenium: 51
+    zinc: 41
     vitA: 38
     riboflavin: 33
     vitB12: 33
+    magnesium: 29
     vitE: 28
-    magnesium: 28
-    manganese: 25
-    iron: 18
+    manganese: 24
+    iron: 19
     copper: 15
     pantothenicAcid: 13
     thiamin: 12
   processing:
-    minimallyProcessedPct: 37.8
-    ultraProcessedPct: 12.5
+    minimallyProcessedPct: 38
+    ultraProcessedPct: 12.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.739
+    load: 1.74
     ratios:
-      oligos: 1.649
-      fructose: 0.088
-      polyols: 0.005
+      oligos: 1.656
+      fructose: 0.075
+      polyols: 0.006
       lactose: 0.088
     perServing:
-      fructan_g: 0.262
-      gos_g: 0.18
-      excessFructose_g: 0.013
+      fructan_g: 0.264
+      gos_g: 0.181
+      excessFructose_g: 0.011
       lactose_g: 0.088
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -230,13 +230,11 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -107,7 +107,7 @@ ingredients:
     item: sesame oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp low-sodium soy sauce
@@ -128,7 +128,7 @@ ingredients:
     note: for pan-frying
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -168,7 +168,7 @@ ingredients:
     item: sesame oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: raw
   - raw: ½ spring onion, sliced
@@ -200,15 +200,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1353
+    energyKcal: 322
+    energyKj: 1349
     protein_g: 13.6
-    fat_g: 11.5
+    fat_g: 11.6
     satFat_g: 1.7
     carbs_g: 41.7
     fiber_g: 4.4
     sugar_g: 6.9
-    sodium_mg: 1088
+    sodium_mg: 1087
     availableCarb_g: 37.2
   glycemic:
     gi: 62
@@ -232,13 +232,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.2
-    nr: 38.7
+    nrf: 19.4
+    nr: 38.9
     lim: 19.5
     penalties:
       satFat: 2.6
       freeSugar: 2.2
-      sodium: 14.6
+      sodium: 14.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -265,7 +265,7 @@ nutrition:
     zinc: 13
     folate: 12
   processing:
-    minimallyProcessedPct: 88.8
+    minimallyProcessedPct: 88.7
     ultraProcessedPct: 6.9
     band: minimally-processed
     method: NOVA (energy-weighted)

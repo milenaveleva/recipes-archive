@@ -30,7 +30,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 250 g sea fish fillet, such as cod, or prawns
@@ -62,11 +62,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1255
+    energyKcal: 299
+    energyKj: 1253
     protein_g: 25.7
     fat_g: 15.9
-    satFat_g: 5.3
+    satFat_g: 5.4
     carbs_g: 12.9
     fiber_g: 2.9
     sugar_g: 8.8
@@ -87,17 +87,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 47.6
-    nr: 62.3
-    lim: 14.7
+    nrf: 47.8
+    nr: 62.7
+    lim: 14.9
     penalties:
-      satFat: 8.9
+      satFat: 9
       freeSugar: 3.9
       sodium: 2
     coverage: 1
@@ -112,11 +112,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 86
-    vitE: 50
+    vitE: 51
     niacin: 50
     vitB6: 42
     vitD: 32
-    vitK: 30
+    vitK: 31
     phosphorus: 25
     copper: 22
     magnesium: 21
@@ -130,7 +130,7 @@ nutrition:
     iron: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 61.2
+    minimallyProcessedPct: 61.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -158,7 +158,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

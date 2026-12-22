@@ -89,7 +89,7 @@ ingredients:
     item: oyster sauce
     grams: 18
     milliliters: 14.7868
-    fdcId: 84008026
+    fdcId: 174529
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp fish sauce
@@ -99,7 +99,7 @@ ingredients:
     item: fish sauce
     grams: 6
     milliliters: 4.92892
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp honey
@@ -119,29 +119,29 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 697
-    energyKj: 2916
-    protein_g: 44
+    energyKcal: 689
+    energyKj: 2881
+    protein_g: 43.5
     fat_g: 24.3
-    satFat_g: 2.6
-    carbs_g: 77.9
+    satFat_g: 2.8
+    carbs_g: 76.6
     fiber_g: 5.2
-    sugar_g: 8
-    sodium_mg: 1094
-    availableCarb_g: 72.6
+    sugar_g: 6.4
+    sodium_mg: 939
+    availableCarb_g: 71.3
   glycemic:
     gi: 61
-    gl: 44
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -149,24 +149,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
-    nr: 41.5
-    lim: 9.8
+    score: 5
+    band: moderate
+    nrf: 32.9
+    nr: 41.8
+    lim: 8.8
     penalties:
-      satFat: 1.8
-      freeSugar: 1.2
-      sodium: 6.8
+      satFat: 2
+      freeSugar: 0.8
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 42
+        pct: 43
       - name: "sunflower oil"
         pct: 26
       - name: "raw prawns, shell on"
@@ -175,40 +175,41 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 135
-    copper: 119
-    vitE: 70
+    copper: 117
+    vitE: 72
     phosphorus: 54
-    magnesium: 47
-    vitK: 44
+    magnesium: 46
+    vitK: 45
     zinc: 42
-    vitB6: 37
+    vitB6: 38
     thiamin: 36
-    niacin: 35
-    selenium: 30
+    niacin: 36
+    selenium: 31
     pantothenicAcid: 24
     potassium: 22
-    iron: 20
-    riboflavin: 13
+    iron: 18
+    riboflavin: 14
     calcium: 13
+    folate: 10
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 98.6
+    ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.462
+    load: 15.379
     ratios:
-      oligos: 13.738
-      fructose: 2.697
+      oligos: 13.719
+      fructose: 2.571
       polyols: 0.75
       lactose: 0
     perServing:
-      fructan_g: 2.661
-      gos_g: 0.113
-      excessFructose_g: 0.405
+      fructan_g: 2.658
+      gos_g: 0.111
+      excessFructose_g: 0.386
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.15

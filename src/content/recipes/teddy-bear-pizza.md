@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 50
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp baking powder
@@ -85,7 +85,7 @@ ingredients:
     unit: g
     item: mozzarella or maasdam cheese
     grams: 40
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 15 g olives
@@ -99,21 +99,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2642
-    protein_g: 22.8
-    fat_g: 40.1
+    energyKcal: 625
+    energyKj: 2615
+    protein_g: 20.7
+    fat_g: 39.9
     satFat_g: 8.1
-    carbs_g: 51.5
-    fiber_g: 12.1
-    sugar_g: 8.8
-    sodium_mg: 511
-    availableCarb_g: 39.4
+    carbs_g: 50.7
+    fiber_g: 9
+    sugar_g: 8.5
+    sodium_mg: 474
+    availableCarb_g: 41.7
   glycemic:
-    gi: 47
-    gl: 19
+    gi: 49
+    gl: 21
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
@@ -131,46 +131,44 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.1
-    nr: 48
-    lim: 9.9
+    nrf: 35.9
+    nr: 45.7
+    lim: 9.7
     penalties:
       satFat: 6.4
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 38
+        pct: 39
       - name: "whole spelt flour"
-        pct: 26
+        pct: 28
       - name: "mozzarella or maasdam cheese"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 65
-    vitK: 59
-    phosphorus: 56
-    vitE: 50
-    copper: 50
+    vitK: 57
+    vitE: 51
     vitC: 39
-    calcium: 36
-    zinc: 32
-    vitB12: 26
-    iron: 25
-    magnesium: 25
-    thiamin: 23
-    riboflavin: 23
-    vitB6: 22
-    vitA: 20
+    phosphorus: 37
+    calcium: 31
+    vitA: 24
+    riboflavin: 24
+    iron: 24
+    copper: 24
+    magnesium: 23
+    vitB12: 20
     potassium: 19
-    selenium: 19
-    folate: 17
-    niacin: 12
-    pantothenicAcid: 11
+    vitB6: 17
+    zinc: 17
+    manganese: 14
+    folate: 13
+    thiamin: 11
+    niacin: 10
   processing:
-    minimallyProcessedPct: 73.5
+    minimallyProcessedPct: 75.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -178,16 +176,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.614
+    load: 10.458
     ratios:
       oligos: 8.846
-      fructose: 2.392
+      fructose: 2.081
       polyols: 0
       lactose: 1.143
     perServing:
       fructan_g: 1.763
       gos_g: 0.238
-      excessFructose_g: 0.359
+      excessFructose_g: 0.312
       lactose_g: 1.143
       sorbitol_g: 0
       mannitol_g: 0
@@ -201,7 +199,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

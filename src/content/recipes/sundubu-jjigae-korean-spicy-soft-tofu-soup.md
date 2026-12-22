@@ -66,7 +66,7 @@ ingredients:
     item: sesame oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -110,8 +110,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1285
+    energyKcal: 306
+    energyKj: 1281
     protein_g: 25.1
     fat_g: 19.6
     satFat_g: 3.8
@@ -142,11 +142,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.7
-    nr: 55.2
+    nrf: 29.8
+    nr: 55.4
     lim: 25.6
     penalties:
-      satFat: 6.2
+      satFat: 6.1
       freeSugar: 0.3
       sodium: 19.1
     coverage: 1
@@ -180,7 +180,7 @@ nutrition:
     vitB12: 17
     potassium: 16
   processing:
-    minimallyProcessedPct: 54
+    minimallyProcessedPct: 53.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

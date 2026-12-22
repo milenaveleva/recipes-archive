@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 150
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 2 eggs
@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1975
-    protein_g: 16.9
-    fat_g: 12.3
+    energyKcal: 478
+    energyKj: 2002
+    protein_g: 17.6
+    fat_g: 12.8
     satFat_g: 2.2
-    carbs_g: 75.4
-    fiber_g: 7.7
+    carbs_g: 74.5
+    fiber_g: 10.3
     sugar_g: 3
     sodium_mg: 1228
-    availableCarb_g: 67.7
+    availableCarb_g: 64.2
   glycemic:
     gi: 73
-    gl: 49
+    gl: 47
     giBand: high
     glBand: high
     glBasis: meal
@@ -144,63 +144,63 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 31.1
-    nr: 44.8
-    lim: 13.6
+    score: 5
+    band: moderate
+    nrf: 36.6
+    nr: 50.1
+    lim: 13.5
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 11.3
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 41
+        pct: 40
       - name: "whole-wheat flour"
-        pct: 28
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 97
+    manganese: 89
     vitK: 64
-    copper: 61
-    selenium: 60
+    copper: 63
     vitC: 57
-    vitB6: 55
+    vitB6: 52
+    selenium: 34
+    magnesium: 31
     phosphorus: 30
+    potassium: 29
     thiamin: 28
-    potassium: 28
-    niacin: 27
+    niacin: 28
+    iron: 26
     pantothenicAcid: 25
-    zinc: 22
-    magnesium: 21
-    iron: 20
-    riboflavin: 19
+    zinc: 24
     folate: 19
+    riboflavin: 18
     choline: 18
     vitE: 12
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 91.8
+    ultraProcessedPct: 8.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.364
+    load: 5.373
     ratios:
-      oligos: 5.198
-      fructose: 0.174
+      oligos: 5.27
+      fructose: 0.049
       polyols: 0
       lactose: 0.158
     perServing:
-      fructan_g: 0.923
-      gos_g: 0.367
-      excessFructose_g: 0.026
+      fructan_g: 0.94
+      gos_g: 0.372
+      excessFructose_g: 0.007
       lactose_g: 0.158
       sorbitol_g: 0
       mannitol_g: 0
@@ -213,7 +213,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

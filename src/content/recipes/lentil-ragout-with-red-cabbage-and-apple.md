@@ -76,7 +76,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp apple cider vinegar
@@ -140,11 +140,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1831
+    energyKcal: 437
+    energyKj: 1829
     protein_g: 21.8
     fat_g: 8.4
-    satFat_g: 0.9
+    satFat_g: 1
     carbs_g: 73.8
     fiber_g: 13.4
     sugar_g: 17.3
@@ -172,11 +172,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 54
-    lim: 12
+    nrf: 42.2
+    nr: 54.3
+    lim: 12.1
     penalties:
-      satFat: 1
+      satFat: 1.1
       freeSugar: 0.2
       sodium: 10.9
     coverage: 1
@@ -199,8 +199,8 @@ nutrition:
     vitB6: 33
     iron: 29
     pantothenicAcid: 24
+    vitE: 23
     zinc: 23
-    vitE: 22
     phosphorus: 20
     riboflavin: 19
     choline: 17

@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 3 tbsp extra virgin olive oil
@@ -125,78 +125,78 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 821
-    energyKj: 3433
-    protein_g: 30.1
-    fat_g: 42.2
-    satFat_g: 14.6
-    carbs_g: 85.3
+    energyKcal: 794
+    energyKj: 3323
+    protein_g: 27.9
+    fat_g: 41.1
+    satFat_g: 14.5
+    carbs_g: 83.8
     fiber_g: 11
     sugar_g: 9.1
-    sodium_mg: 582
-    availableCarb_g: 74.2
+    sodium_mg: 525
+    availableCarb_g: 72.7
   glycemic:
-    gi: 54
+    gi: 56
     gl: 40
-    giBand: low
+    giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 4
     band: low
-    nrf: 28.9
-    nr: 40.8
+    nrf: 29.3
+    nr: 41.3
     lim: 12
     penalties:
-      satFat: 8.9
+      satFat: 9.1
       freeSugar: 0
-      sodium: 3.1
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
-        pct: 42
-      - name: "mozzarella"
-        pct: 23
+        pct: 43
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
+      - name: "mozzarella"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 75
-    vitB12: 67
-    selenium: 54
-    phosphorus: 51
-    calcium: 47
+    vitK: 73
+    vitB12: 52
+    phosphorus: 47
     vitC: 45
-    zinc: 42
-    magnesium: 41
+    riboflavin: 43
+    zinc: 41
+    selenium: 41
+    calcium: 40
+    magnesium: 40
     manganese: 40
-    riboflavin: 37
-    vitB6: 36
+    vitB6: 38
     copper: 36
     thiamin: 35
-    iron: 29
-    vitA: 28
+    vitA: 34
+    folate: 28
     vitE: 27
-    folate: 26
+    iron: 27
     niacin: 25
-    pantothenicAcid: 20
-    potassium: 19
+    pantothenicAcid: 22
+    potassium: 18
   processing:
-    minimallyProcessedPct: 70.1
+    minimallyProcessedPct: 72.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

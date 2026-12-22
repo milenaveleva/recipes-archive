@@ -67,7 +67,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -154,11 +154,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1003
+    energyKcal: 239
+    energyKj: 1001
     protein_g: 12.8
     fat_g: 13.3
-    satFat_g: 2.4
+    satFat_g: 2.5
     carbs_g: 19.3
     fiber_g: 4.7
     sugar_g: 8.1
@@ -179,20 +179,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 60
-    nr: 77.8
-    lim: 17.8
+    nrf: 60.3
+    nr: 78.3
+    lim: 18
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 0.5
-      sodium: 12.1
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "eggs"
@@ -210,7 +210,7 @@ nutrition:
     vitB6: 38
     selenium: 33
     copper: 28
-    vitE: 26
+    vitE: 27
     choline: 25
     folate: 22
     pantothenicAcid: 20
@@ -254,7 +254,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

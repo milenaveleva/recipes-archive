@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 87004500
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 25 ml balsamic glaze
@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 12
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
@@ -66,7 +66,7 @@ ingredients:
     item: whole-wheat flour
     note: for dusting
     grams: 20
-    fdcId: 87004500
+    fdcId: 790085
     matchConfidence: medium
     eatenFraction: 0.5
     cooking: baked
@@ -91,30 +91,30 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 659
-    protein_g: 5.4
-    fat_g: 2.1
-    satFat_g: 0.3
-    carbs_g: 31.3
-    fiber_g: 4.3
-    sugar_g: 1.6
-    sodium_mg: 319
-    availableCarb_g: 27
+    energyKcal: 175
+    energyKj: 733
+    protein_g: 6.5
+    fat_g: 2.4
+    satFat_g: 0.4
+    carbs_g: 31.8
+    fiber_g: 4.6
+    sugar_g: 1.3
+    sodium_mg: 320
+    availableCarb_g: 27.2
   glycemic:
-    gi: 59
-    gl: 16
-    giBand: medium
+    gi: 70
+    gl: 19
+    giBand: high
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 7
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
@@ -122,47 +122,48 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 33.4
-    lim: 10.5
+    nrf: 25.1
+    nr: 34.6
+    lim: 9.6
     penalties:
       satFat: 1
-      freeSugar: 0.7
-      sodium: 8.8
-    coverage: 0.98
+      freeSugar: 0.6
+      sodium: 7.9
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 88
+        pct: 90
       - name: "extra virgin olive oil"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 37
-    copper: 18
-    niacin: 12
-    vitB6: 11
-    thiamin: 10
-    magnesium: 10
-    phosphorus: 10
+    manganese: 66
+    copper: 21
+    selenium: 18
+    thiamin: 16
+    niacin: 14
+    magnesium: 14
+    zinc: 13
+    phosphorus: 12
   processing:
-    minimallyProcessedPct: 96.2
-    ultraProcessedPct: 3.8
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.955
+    load: 2.032
     ratios:
-      oligos: 1.955
+      oligos: 2.032
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.44
-      gos_g: 0.145
+      fructan_g: 0.457
+      gos_g: 0.152
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
@@ -171,13 +172,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

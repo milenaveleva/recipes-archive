@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: whole-wheat bread flour
     grams: 500
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 7 g dried yeast
@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 7
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: fried
   - raw: 1¾ tsp salt
@@ -104,70 +104,74 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 396
-    energyKj: 1659
-    protein_g: 12.3
-    fat_g: 7.5
-    satFat_g: 1.1
-    carbs_g: 72.2
-    fiber_g: 4.1
-    sugar_g: 2.6
-    sodium_mg: 712
-    availableCarb_g: 68.1
+    energyKcal: 412
+    energyKj: 1725
+    protein_g: 13.9
+    fat_g: 8.6
+    satFat_g: 1.2
+    carbs_g: 70.7
+    fiber_g: 10.3
+    sugar_g: 2.7
+    sodium_mg: 714
+    availableCarb_g: 60.5
   glycemic:
-    gi: 67
-    gl: 45
+    gi: 66
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 2
-    band: poor
-    nrf: 17.8
-    nr: 27
-    lim: 9.2
+    score: 5
+    band: moderate
+    nrf: 32.1
+    nr: 41.1
+    lim: 9
     penalties:
-      satFat: 1.4
+      satFat: 1.5
       freeSugar: 0
-      sodium: 7.8
-    coverage: 0.99
+      sodium: 7.5
+    coverage: 1
     energySources:
       - name: "whole-wheat bread flour"
-        pct: 74
+        pct: 75
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 13
       - name: "sweet potato"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 154
-    selenium: 94
-    copper: 47
+    manganese: 135
+    copper: 51
+    thiamin: 40
     vitK: 39
-    thiamin: 29
+    selenium: 37
+    niacin: 31
+    magnesium: 29
+    zinc: 27
     phosphorus: 26
-    niacin: 25
-    vitB6: 25
-    zinc: 21
+    vitB6: 20
+    iron: 20
     vitA: 19
-    pantothenicAcid: 14
+    pantothenicAcid: 17
+    folate: 15
+    riboflavin: 14
     vitC: 12
-    riboflavin: 12
     vitE: 11
+    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -177,16 +181,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.418
+    load: 5.465
     ratios:
-      oligos: 5.268
-      fructose: 0.299
-      polyols: 0.001
+      oligos: 5.454
+      fructose: 0.022
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.146
-      gos_g: 0.286
-      excessFructose_g: 0.045
+      fructan_g: 1.187
+      gos_g: 0.302
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -197,6 +201,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

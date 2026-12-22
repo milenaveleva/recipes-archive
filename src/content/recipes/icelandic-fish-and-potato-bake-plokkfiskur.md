@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 400
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp canola oil
@@ -80,7 +80,7 @@ ingredients:
     item: dried thyme
     grams: 2.7
     milliliters: 14.7868
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp dried dill
@@ -134,15 +134,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 741
-    energyKj: 3099
+    energyKcal: 728
+    energyKj: 3045
     protein_g: 52
-    fat_g: 35.7
-    satFat_g: 7.6
-    carbs_g: 53.1
+    fat_g: 35.4
+    satFat_g: 7.5
+    carbs_g: 53
     fiber_g: 7.5
     sugar_g: 8.3
-    sodium_mg: 444
+    sodium_mg: 464
     availableCarb_g: 45.5
   glycemic:
     gi: 50
@@ -159,55 +159,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.16
+    aromaticAdjustment: -0.21
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
+    nrf: 44.5
     nr: 52.5
-    lim: 7.7
+    lim: 8
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 23
+        pct: 24
       - name: "cod fillet"
-        pct: 22
+        pct: 21
       - name: "plant-based cooking cream"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 118
-    vitB6: 73
-    vitB12: 73
-    vitE: 59
-    phosphorus: 58
-    copper: 53
-    vitC: 46
-    potassium: 41
-    magnesium: 38
-    niacin: 37
+    vitE: 58
+    vitB6: 50
+    copper: 47
+    vitC: 45
+    potassium: 39
+    vitK: 36
+    magnesium: 35
+    manganese: 35
     iron: 32
-    manganese: 32
-    choline: 30
-    thiamin: 29
-    zinc: 28
-    calcium: 27
-    riboflavin: 25
-    pantothenicAcid: 20
-    vitK: 17
-    folate: 17
-    vitA: 15
+    phosphorus: 29
+    calcium: 28
+    zinc: 21
+    thiamin: 19
+    riboflavin: 16
+    niacin: 16
+    folate: 16
+    pantothenicAcid: 15
+    vitA: 14
   processing:
-    minimallyProcessedPct: 67.3
-    ultraProcessedPct: 20.5
+    minimallyProcessedPct: 66.8
+    ultraProcessedPct: 20.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -231,12 +228,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

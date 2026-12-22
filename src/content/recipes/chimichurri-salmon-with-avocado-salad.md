@@ -105,7 +105,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 400
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: fried
   - raw: 1 ripe avocado
@@ -136,15 +136,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1172
-    energyKj: 4905
-    protein_g: 125.9
-    fat_g: 69.3
-    satFat_g: 12.4
+    energyKcal: 898
+    energyKj: 3759
+    protein_g: 45.5
+    fat_g: 73.3
+    satFat_g: 13.3
     carbs_g: 15.8
     fiber_g: 7.1
     sugar_g: 5.5
-    sodium_mg: 1282
+    sodium_mg: 1298
     availableCarb_g: 8.7
   glycemic:
     gi: 15
@@ -155,62 +155,63 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.8
-    nr: 50.9
-    lim: 10.1
+    nrf: 32.2
+    nr: 45.9
+    lim: 13.7
     penalties:
-      satFat: 5.3
-      freeSugar: 0
-      sodium: 4.8
+      satFat: 7.4
+      freeSugar: 0.1
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 59
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 27
       - name: "ripe avocado"
-        pct: 10
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1508
-    vitK: 298
-    niacin: 298
-    selenium: 278
-    pantothenicAcid: 142
-    vitB6: 117
-    phosphorus: 113
-    riboflavin: 99
-    thiamin: 95
-    choline: 85
-    vitC: 75
-    copper: 65
-    potassium: 62
-    vitE: 61
-    folate: 46
-    magnesium: 45
-    manganese: 33
-    iron: 31
-    zinc: 31
-    vitA: 26
-    calcium: 20
+    vitK: 299
+    vitB12: 202
+    niacin: 122
+    vitB6: 89
+    selenium: 89
+    vitD: 88
+    vitE: 83
+    vitC: 82
+    pantothenicAcid: 82
+    folate: 54
+    phosphorus: 48
+    copper: 44
+    thiamin: 43
+    riboflavin: 40
+    potassium: 37
+    choline: 33
+    vitA: 30
+    magnesium: 30
+    manganese: 29
+    iron: 23
+    zinc: 17
+    calcium: 12
   processing:
-    minimallyProcessedPct: 41.1
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
@@ -247,6 +248,7 @@ nutrition:
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

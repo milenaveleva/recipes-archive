@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 300
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 3 onions
@@ -102,19 +102,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 656
-    energyKj: 2745
-    protein_g: 18.8
-    fat_g: 18.9
-    satFat_g: 2.6
-    carbs_g: 108.3
-    fiber_g: 15.2
-    sugar_g: 7.3
-    sodium_mg: 1192
-    availableCarb_g: 93.1
+    energyKcal: 676
+    energyKj: 2826
+    protein_g: 20.5
+    fat_g: 19.1
+    satFat_g: 2.7
+    carbs_g: 108
+    fiber_g: 15.7
+    sugar_g: 6.5
+    sodium_mg: 1193
+    availableCarb_g: 92.2
   glycemic:
     gi: 69
-    gl: 64
+    gl: 63
     giBand: medium
     glBand: high
     glBasis: meal
@@ -134,57 +134,60 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 44.4
-    lim: 9.9
+    nrf: 34.3
+    nr: 44
+    lim: 9.7
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 7.9
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 39
+        pct: 41
       - name: "potatoes"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 85
+    manganese: 147
+    vitK: 86
+    copper: 80
     vitC: 60
-    vitB6: 49
-    copper: 42
-    magnesium: 41
+    vitB6: 59
+    magnesium: 43
+    thiamin: 42
+    niacin: 41
+    phosphorus: 37
+    selenium: 36
     iron: 33
+    zinc: 33
     potassium: 32
-    manganese: 31
-    vitE: 22
-    thiamin: 17
-    niacin: 17
-    phosphorus: 16
-    folate: 15
-    pantothenicAcid: 14
-    zinc: 11
+    vitE: 21
+    pantothenicAcid: 21
+    folate: 21
+    riboflavin: 15
+    choline: 11
   processing:
-    minimallyProcessedPct: 94.9
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 95
+    ultraProcessedPct: 5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.391
+    load: 18.374
     ratios:
-      oligos: 18.24
+      oligos: 18.223
       fructose: 0.156
       polyols: 0.011
       lactose: 0.135
     perServing:
-      fructan_g: 3.451
-      gos_g: 0.623
+      fructan_g: 3.447
+      gos_g: 0.622
       excessFructose_g: 0.023
       lactose_g: 0.135
       sorbitol_g: 0.002
@@ -196,7 +199,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

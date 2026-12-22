@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: grilled
   - raw: 100 g feta
@@ -50,16 +50,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1097
-    protein_g: 16.8
-    fat_g: 16.9
-    satFat_g: 10.7
-    carbs_g: 12.4
+    energyKcal: 241
+    energyKj: 1009
+    protein_g: 15
+    fat_g: 16
+    satFat_g: 10.6
+    carbs_g: 11.2
     fiber_g: 2
     sugar_g: 7
-    sodium_mg: 704
-    availableCarb_g: 8.7
+    sodium_mg: 659
+    availableCarb_g: 7.5
   glycemic:
     gi: 10
     gl: 1
@@ -70,7 +70,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -81,41 +81,41 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 109.7
-    nr: 141.7
-    lim: 32.1
+    nrf: 117.8
+    nr: 151.7
+    lim: 33.9
     penalties:
-      satFat: 20.4
+      satFat: 22
       freeSugar: 0
-      sodium: 11.7
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 57
+        pct: 53
       - name: "feta"
-        pct: 26
+        pct: 28
       - name: "red kápia peppers"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 221
-    riboflavin: 44
-    vitA: 41
-    vitB12: 36
-    vitB6: 33
-    calcium: 28
-    phosphorus: 24
-    zinc: 23
-    selenium: 22
-    folate: 19
-    vitE: 18
-    pantothenicAcid: 14
+    riboflavin: 49
+    vitA: 46
+    vitB6: 35
+    vitB12: 29
+    calcium: 23
+    zinc: 22
+    phosphorus: 21
+    folate: 20
+    vitE: 19
+    pantothenicAcid: 15
     niacin: 12
+    selenium: 12
     thiamin: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 17.2
+    minimallyProcessedPct: 18.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -140,6 +140,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

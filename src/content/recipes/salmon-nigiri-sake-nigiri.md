@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 20
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch wasabi paste
@@ -59,63 +59,60 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 414
-    protein_g: 13
-    fat_g: 2.6
-    satFat_g: 0.6
+    energyKcal: 71
+    energyKj: 299
+    protein_g: 5
+    fat_g: 3
+    satFat_g: 0.7
     carbs_g: 6
     fiber_g: 0.3
     sugar_g: 0.3
-    sodium_mg: 265
+    sodium_mg: 266
     availableCarb_g: 5.7
   glycemic:
-    gi: 48
-    gl: 2
-    giBand: low
+    gi: 57
+    gl: 3
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.2
-    nr: 44.8
-    lim: 14.6
+    score: 2
+    band: poor
+    nrf: 17.2
+    nr: 38.1
+    lim: 20.9
     penalties:
-      satFat: 2.9
+      satFat: 4.7
       freeSugar: 0
-      sodium: 11.6
+      sodium: 16.2
     coverage: 0.66
     energySources:
       - name: "salmon fillet"
-        pct: 70
+        pct: 58
       - name: "short-grain brown rice"
-        pct: 22
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 151
-    niacin: 29
-    selenium: 28
-    phosphorus: 12
-    pantothenicAcid: 11
-    vitB6: 10
+    vitB12: 27
+    vitD: 11
+    niacin: 11
   processing:
-    minimallyProcessedPct: 25
+    minimallyProcessedPct: 92.7
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
@@ -138,6 +135,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

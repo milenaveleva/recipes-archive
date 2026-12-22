@@ -139,7 +139,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 15 g parsley, fresh
@@ -153,11 +153,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1881
+    energyKcal: 449
+    energyKj: 1878
     protein_g: 15.9
     fat_g: 16.6
-    satFat_g: 2.3
+    satFat_g: 2.4
     carbs_g: 60.7
     fiber_g: 10.9
     sugar_g: 11.5
@@ -185,11 +185,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.9
-    nr: 73.5
-    lim: 9.7
+    nrf: 64.1
+    nr: 74
+    lim: 9.9
     penalties:
-      satFat: 2.6
+      satFat: 2.8
       freeSugar: 0
       sodium: 7.1
     coverage: 0.95
@@ -205,10 +205,10 @@ nutrition:
   micronutrients:
     manganese: 100
     vitA: 96
-    vitK: 69
+    vitK: 70
     vitC: 49
     copper: 47
-    vitE: 42
+    vitE: 44
     selenium: 38
     thiamin: 27
     phosphorus: 27

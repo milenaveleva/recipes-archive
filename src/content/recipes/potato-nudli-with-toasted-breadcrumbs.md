@@ -30,7 +30,7 @@ ingredients:
     item: whole-wheat flour
     note: plus extra for rolling
     grams: 250
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: boiled
   - raw: 2 eggs
@@ -80,19 +80,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 457
-    energyKj: 1911
-    protein_g: 15.6
-    fat_g: 10.9
+    energyKcal: 468
+    energyKj: 1956
+    protein_g: 16.6
+    fat_g: 11
     satFat_g: 1.9
-    carbs_g: 76.7
-    fiber_g: 9.9
-    sugar_g: 3.7
+    carbs_g: 76.6
+    fiber_g: 10.2
+    sugar_g: 3.3
     sodium_mg: 590
-    availableCarb_g: 66.8
+    availableCarb_g: 66.3
   glycemic:
     gi: 73
-    gl: 49
+    gl: 48
     giBand: high
     glBand: high
     glBasis: meal
@@ -105,65 +105,65 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 42.4
-    lim: 8.3
+    nrf: 33.9
+    nr: 42.1
+    lim: 8.2
     penalties:
       satFat: 2.1
       freeSugar: 0.6
-      sodium: 5.6
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 33
       - name: "floury potatoes"
-        pct: 28
+        pct: 27
       - name: "whole-wheat breadcrumbs"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 46
-    vitB6: 34
-    copper: 31
-    magnesium: 28
-    selenium: 28
+    manganese: 111
+    copper: 51
+    selenium: 46
+    vitB6: 40
+    thiamin: 36
+    niacin: 34
+    magnesium: 30
+    phosphorus: 28
     vitC: 27
+    zinc: 25
     iron: 23
-    thiamin: 22
-    niacin: 21
+    pantothenicAcid: 21
     potassium: 20
+    riboflavin: 18
     vitE: 17
-    pantothenicAcid: 16
-    phosphorus: 16
-    riboflavin: 14
-    choline: 13
-    zinc: 12
-    folate: 10
+    choline: 15
+    folate: 14
   processing:
-    minimallyProcessedPct: 78.9
-    ultraProcessedPct: 21.1
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 20.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.554
+    load: 2.545
     ratios:
-      oligos: 2.554
+      oligos: 2.545
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.547
-      gos_g: 0.22
+      fructan_g: 0.545
+      gos_g: 0.219
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
@@ -176,7 +176,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

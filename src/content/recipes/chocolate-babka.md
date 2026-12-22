@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 20
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 2 eggs
@@ -173,14 +173,14 @@ nutrition:
   perServing:
     energyKcal: 617
     energyKj: 2580
-    protein_g: 13.3
+    protein_g: 13.1
     fat_g: 32.8
     satFat_g: 8.1
-    carbs_g: 69.4
-    fiber_g: 9.1
+    carbs_g: 69.6
+    fiber_g: 9
     sugar_g: 21.5
     sodium_mg: 182
-    availableCarb_g: 60.4
+    availableCarb_g: 60.6
   glycemic:
     gi: 65
     gl: 39
@@ -202,7 +202,7 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.7
+    nrf: 11.6
     nr: 26.1
     lim: 14.4
     penalties:
@@ -221,20 +221,20 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 114
-    copper: 76
+    copper: 75
     selenium: 37
     magnesium: 32
+    zinc: 29
     iron: 28
-    zinc: 28
     vitE: 26
-    thiamin: 26
     phosphorus: 26
-    niacin: 24
-    folate: 18
-    riboflavin: 16
+    thiamin: 25
+    niacin: 22
+    riboflavin: 15
+    pantothenicAcid: 14
     vitK: 13
-    pantothenicAcid: 12
-    vitB6: 12
+    vitB6: 11
+    folate: 11
     choline: 10
   processing:
     minimallyProcessedPct: 82.4
@@ -245,15 +245,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.302
+    load: 8.308
     ratios:
-      oligos: 2.848
+      oligos: 2.86
       fructose: 6.878
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.638
-      gos_g: 0.216
+      fructan_g: 0.64
+      gos_g: 0.218
       excessFructose_g: 1.032
       lactose_g: 0
       sorbitol_g: 0
@@ -265,6 +265,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

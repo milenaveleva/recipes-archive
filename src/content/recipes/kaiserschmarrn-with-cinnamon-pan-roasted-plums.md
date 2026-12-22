@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat semolina
     grams: 150
-    fdcId: 94720223
+    fdcId: 89000113
     matchConfidence: medium
     cooking: fried
     proxyOk: true
@@ -120,24 +120,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1967
-    protein_g: 13.2
-    fat_g: 17.5
+    energyKcal: 454
+    energyKj: 1898
+    protein_g: 12.5
+    fat_g: 17.3
     satFat_g: 3.1
-    carbs_g: 68.6
-    fiber_g: 5.3
-    sugar_g: 26.7
-    sodium_mg: 120
-    availableCarb_g: 61.7
+    carbs_g: 65.3
+    fiber_g: 5.5
+    sugar_g: 26.4
+    sodium_mg: 121
+    availableCarb_g: 58.1
   glycemic:
     gi: 63
-    gl: 39
+    gl: 36
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 42
   nutriScore:
     grade: C
     points: 3
@@ -145,65 +145,64 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16
-    nr: 25
-    lim: 9
+    nrf: 18.5
+    nr: 27.8
+    lim: 9.3
     penalties:
-      satFat: 3.3
-      freeSugar: 4.6
-      sodium: 1.1
+      satFat: 3.4
+      freeSugar: 4.8
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat semolina"
-        pct: 28
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "plums"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 70
-    copper: 33
+    manganese: 32
     selenium: 27
-    vitK: 23
+    copper: 20
     vitE: 19
-    riboflavin: 19
-    pantothenicAcid: 18
+    magnesium: 19
     choline: 18
-    zinc: 18
-    thiamin: 16
-    phosphorus: 16
-    niacin: 12
+    riboflavin: 17
+    pantothenicAcid: 15
+    vitK: 13
+    phosphorus: 13
     vitB12: 12
-    magnesium: 12
     iron: 11
     vitC: 10
-    vitB6: 10
+    thiamin: 10
+    potassium: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 92.8
-    ultraProcessedPct: 7.2
+    minimallyProcessedPct: 92.5
+    ultraProcessedPct: 7.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.947
+    load: 13.861
     ratios:
-      oligos: 2.468
+      oligos: 2.296
       fructose: 4.588
       polyols: 8.125
       lactose: 0
     perServing:
-      fructan_g: 0.545
-      gos_g: 0.195
+      fructan_g: 0.506
+      gos_g: 0.182
       excessFructose_g: 0.688
       lactose_g: 0
       sorbitol_g: 1.625
@@ -219,6 +218,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

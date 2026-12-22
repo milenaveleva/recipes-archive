@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 210
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 1½ tsp baking powder
@@ -135,29 +135,29 @@ ingredients:
     unit: g
     item: dark chocolate
     grams: 20
-    fdcId: 170272
+    fdcId: 170273
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 726
-    protein_g: 7.1
-    fat_g: 5.7
-    satFat_g: 1.4
-    carbs_g: 24.4
-    fiber_g: 2
-    sugar_g: 11.2
-    sodium_mg: 211
-    availableCarb_g: 22.3
+    energyKcal: 176
+    energyKj: 736
+    protein_g: 6.7
+    fat_g: 5.9
+    satFat_g: 1.5
+    carbs_g: 24.7
+    fiber_g: 2.1
+    sugar_g: 10.9
+    sodium_mg: 212
+    availableCarb_g: 22.6
   glycemic:
-    gi: 62
-    gl: 14
+    gi: 57
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 46
   nutriScore:
     grade: C
     points: 6
@@ -171,17 +171,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.1
-    nr: 35
-    lim: 20
+    nrf: 16.1
+    nr: 35.7
+    lim: 19.6
     penalties:
-      satFat: 4.1
-      freeSugar: 10.6
-      sodium: 5.3
+      satFat: 4.2
+      freeSugar: 10.2
+      sodium: 5.2
     coverage: 0.86
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 34
+        pct: 35
       - name: "honey"
         pct: 18
       - name: "extra virgin olive oil"
@@ -189,32 +189,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 31
-    copper: 19
-    phosphorus: 15
-    selenium: 14
     vitA: 10
     riboflavin: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 81
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 81.1
+    ultraProcessedPct: 11.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.803
+    load: 4.801
     ratios:
-      oligos: 1.056
+      oligos: 1.058
       fructose: 3.612
       polyols: 0.092
-      lactose: 1.142
+      lactose: 1.137
     perServing:
       fructan_g: 0.196
       gos_g: 0.097
       excessFructose_g: 0.542
-      lactose_g: 1.142
+      lactose_g: 1.137
       sorbitol_g: 0
       mannitol_g: 0.018
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -223,10 +220,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

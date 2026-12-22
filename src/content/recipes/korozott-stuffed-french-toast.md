@@ -136,16 +136,16 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2970
+    energyKcal: 708
+    energyKj: 2963
     protein_g: 36.4
     fat_g: 41.7
-    satFat_g: 6.3
+    satFat_g: 6.5
     carbs_g: 48.3
     fiber_g: 7
     sugar_g: 11.4
@@ -173,11 +173,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 41.6
-    lim: 9
+    nrf: 32.9
+    nr: 42.1
+    lim: 9.2
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0.8
       sodium: 3.8
     coverage: 1
@@ -191,8 +191,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 88
     manganese: 87
-    vitE: 85
     selenium: 81
     riboflavin: 62
     phosphorus: 45
@@ -203,8 +203,8 @@ nutrition:
     thiamin: 35
     zinc: 33
     folate: 29
+    vitK: 27
     vitB6: 27
-    vitK: 26
     niacin: 26
     calcium: 25
     iron: 23
@@ -213,8 +213,8 @@ nutrition:
     potassium: 13
     vitC: 10
   processing:
-    minimallyProcessedPct: 58.1
-    ultraProcessedPct: 31.5
+    minimallyProcessedPct: 58
+    ultraProcessedPct: 31.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -249,7 +249,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

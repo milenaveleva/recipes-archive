@@ -19,7 +19,7 @@ ingredients:
     item: canned tuna in water, drained
     note: one 160 g can
     grams: 115
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: high
     cooking: raw
   - raw: 320 g whole-wheat pasta, dry
@@ -68,7 +68,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 100
-    fdcId: 168397
+    fdcId: 169214
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml lemon juice
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1602
-    protein_g: 21.7
-    fat_g: 4.6
+    energyKcal: 378
+    energyKj: 1581
+    protein_g: 20.5
+    fat_g: 4.5
     satFat_g: 1.3
-    carbs_g: 69.4
+    carbs_g: 69.8
     fiber_g: 9.8
-    sugar_g: 6.9
-    sodium_mg: 183
-    availableCarb_g: 59.7
+    sugar_g: 7
+    sodium_mg: 186
+    availableCarb_g: 59.9
   glycemic:
     gi: 48
     gl: 29
@@ -138,48 +138,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 39.2
-    nr: 43.2
-    lim: 3.9
+    nrf: 39.4
+    nr: 43.4
+    lim: 4
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.1
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 74
+        pct: 75
       - name: "canned tuna in water, drained"
-        pct: 8
+        pct: 7
       - name: "plain yogurt"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 158
+    selenium: 153
     manganese: 110
-    niacin: 54
+    niacin: 52
     copper: 50
-    vitB12: 47
     vitK: 40
-    phosphorus: 29
-    zinc: 29
+    vitB12: 36
+    zinc: 30
+    phosphorus: 28
     magnesium: 27
-    thiamin: 25
-    riboflavin: 20
+    thiamin: 26
+    riboflavin: 21
+    vitB6: 21
     folate: 20
-    vitB6: 19
+    iron: 19
     vitC: 18
-    iron: 18
-    pantothenicAcid: 17
+    pantothenicAcid: 18
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,18 +187,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.836
+    load: 7.855
     ratios:
-      oligos: 6.626
+      oligos: 6.629
       fructose: 0.898
-      polyols: 0.414
+      polyols: 0.447
       lactose: 1.108
     perServing:
       fructan_g: 1.317
       gos_g: 0.064
       excessFructose_g: 0.135
       lactose_g: 1.108
-      sorbitol_g: 0.083
+      sorbitol_g: 0.089
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

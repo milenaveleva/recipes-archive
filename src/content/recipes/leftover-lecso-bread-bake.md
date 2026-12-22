@@ -113,7 +113,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sunflower oil, for greasing
@@ -124,7 +124,7 @@ ingredients:
     note: for greasing
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -161,10 +161,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 532
-    energyKj: 2228
+    energyKj: 2226
     protein_g: 27.7
     fat_g: 26.5
-    satFat_g: 10.9
+    satFat_g: 11
     carbs_g: 46.3
     fiber_g: 7.3
     sugar_g: 9.9
@@ -192,17 +192,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 55.6
+    nrf: 32.7
+    nr: 55.7
     lim: 23
     penalties:
-      satFat: 11.2
+      satFat: 11.3
       freeSugar: 1.1
       sodium: 10.7
     coverage: 0.92
     energySources:
       - name: "stale whole-wheat bread"
-        pct: 35
+        pct: 36
       - name: "trappista cheese"
         pct: 28
       - name: "eggs"

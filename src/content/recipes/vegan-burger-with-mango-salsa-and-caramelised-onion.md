@@ -77,7 +77,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 30
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 7 sprigs dill, fresh
@@ -181,15 +181,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 554
-    energyKj: 2318
-    protein_g: 21.1
+    energyKj: 2317
+    protein_g: 21.2
     fat_g: 23
     satFat_g: 2.9
-    carbs_g: 69.9
+    carbs_g: 69.8
     fiber_g: 11.3
     sugar_g: 28.6
-    sodium_mg: 1062
-    availableCarb_g: 58.6
+    sodium_mg: 1066
+    availableCarb_g: 58.5
   glycemic:
     gi: 50
     gl: 29
@@ -218,7 +218,7 @@ nutrition:
     penalties:
       satFat: 2.6
       freeSugar: 3.9
-      sodium: 8.3
+      sodium: 8.4
     coverage: 0.96
     energySources:
       - name: "whole-wheat hamburger buns"
@@ -231,18 +231,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 66
-    manganese: 51
+    manganese: 52
     vitE: 48
-    magnesium: 37
+    magnesium: 38
+    iron: 29
     vitC: 28
-    iron: 28
     potassium: 24
-    vitK: 21
     phosphorus: 21
     folate: 19
     vitB6: 18
     calcium: 18
     zinc: 16
+    vitK: 13
     pantothenicAcid: 13
     niacin: 11
   processing:
@@ -254,16 +254,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.383
+    load: 23.338
     ratios:
-      oligos: 13.933
-      fructose: 16.412
+      oligos: 13.914
+      fructose: 16.377
       polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 1.977
-      gos_g: 1.268
-      excessFructose_g: 2.462
+      gos_g: 1.264
+      excessFructose_g: 2.457
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -273,6 +273,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

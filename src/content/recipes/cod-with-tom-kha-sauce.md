@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: skin-on cod fillet
     grams: 350
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: fried
   - raw: 3 tbsp sunflower oil
@@ -32,7 +32,7 @@ ingredients:
     item: sunflower oil
     grams: 40
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: ¾ tbsp extra virgin olive oil
@@ -70,7 +70,8 @@ ingredients:
     unit: stalks
     item: lemongrass
     grams: 45
-    matchConfidence: none
+    fdcId: 168573
+    matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
   - raw: 2 shallots
@@ -159,15 +160,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 617
-    energyKj: 2580
+    energyKcal: 605
+    energyKj: 2529
     protein_g: 35
-    fat_g: 46.9
-    satFat_g: 15.5
+    fat_g: 46.6
+    satFat_g: 15.7
     carbs_g: 16
     fiber_g: 1.8
     sugar_g: 6.7
-    sodium_mg: 2317
+    sodium_mg: 2336
     availableCarb_g: 14.3
   glycemic:
     gi: 29
@@ -184,51 +185,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 2
     band: poor
-    nrf: 11.1
-    nr: 40.2
-    lim: 29.1
+    nrf: 10.1
+    nr: 40.1
+    lim: 30
     penalties:
-      satFat: 12.6
+      satFat: 13
       freeSugar: 0.2
-      sodium: 16.3
+      sodium: 16.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
         pct: 29
       - name: "skin-on cod fillet"
-        pct: 23
+        pct: 22
       - name: "reduced-fat coconut milk"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 110
-    vitE: 72
-    vitB12: 64
-    vitB6: 37
-    phosphorus: 36
-    niacin: 31
-    magnesium: 31
-    copper: 31
-    manganese: 29
-    potassium: 24
-    choline: 23
+    vitE: 74
+    magnesium: 28
+    manganese: 28
+    copper: 25
+    potassium: 22
     iron: 20
-    thiamin: 17
-    riboflavin: 15
-    vitC: 13
-    zinc: 13
-    pantothenicAcid: 12
-    folate: 10
+    vitB6: 14
+    vitC: 11
   processing:
-    minimallyProcessedPct: 77
+    minimallyProcessedPct: 76.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -255,8 +246,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

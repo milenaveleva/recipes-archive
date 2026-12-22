@@ -30,7 +30,7 @@ ingredients:
     quantity: 2
     item: parsley roots
     grams: 120
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -176,7 +176,7 @@ ingredients:
     unit: bunch
     item: radishes
     grams: 130
-    fdcId: 81006240
+    fdcId: 169276
     matchConfidence: medium
     cooking: raw
   - raw: 2 slices whole-wheat sourdough bread
@@ -238,24 +238,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
-    protein_g: 9.9
-    fat_g: 13.8
+    energyKcal: 281
+    energyKj: 1178
+    protein_g: 10
+    fat_g: 13.9
     satFat_g: 2
-    carbs_g: 32.6
-    fiber_g: 7.5
-    sugar_g: 13.1
-    sodium_mg: 925
+    carbs_g: 32.1
+    fiber_g: 6.9
+    sugar_g: 12.5
+    sodium_mg: 935
     availableCarb_g: 24.6
   glycemic:
-    gi: 37
-    gl: 9
+    gi: 40
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 34
   nutriScore:
     grade: A
     points: 0
@@ -263,20 +263,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65
-    nr: 84.4
-    lim: 19.5
+    nrf: 68.7
+    nr: 88.3
+    lim: 19.6
     penalties:
       satFat: 3.6
-      freeSugar: 1.6
-      sodium: 14.3
+      freeSugar: 1.5
+      sodium: 14.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -288,45 +288,45 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 101
+    vitC: 108
     copper: 42
-    manganese: 38
-    vitK: 29
-    vitB6: 26
-    vitE: 23
-    thiamin: 21
-    potassium: 21
+    manganese: 36
+    vitE: 26
+    vitK: 24
+    vitB6: 24
+    potassium: 22
+    thiamin: 19
     magnesium: 18
-    folate: 17
-    niacin: 16
-    phosphorus: 15
-    pantothenicAcid: 14
+    phosphorus: 14
+    selenium: 14
     riboflavin: 13
-    selenium: 13
-    iron: 11
+    niacin: 13
+    pantothenicAcid: 13
+    iron: 13
+    folate: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 34.3
+    minimallyProcessedPct: 61.5
+    ultraProcessedPct: 34.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.962
+    load: 9.664
     ratios:
-      oligos: 8.063
-      fructose: 2.087
+      oligos: 7.666
+      fructose: 2.287
       polyols: 1.513
       lactose: 0.198
     perServing:
-      fructan_g: 1.4
-      gos_g: 0.242
-      excessFructose_g: 0.313
+      fructan_g: 1.322
+      gos_g: 0.24
+      excessFructose_g: 0.343
       lactose_g: 0.198
-      sorbitol_g: 0.303
-      mannitol_g: 0
+      sorbitol_g: 0.327
+      mannitol_g: 0.278
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

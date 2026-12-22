@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: parsley root
     grams: 200
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     cooking: baked
     proxyOk: true
@@ -69,7 +69,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp tomato paste
@@ -144,24 +144,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 213
+    energyKcal: 212
     energyKj: 889
-    protein_g: 3.9
-    fat_g: 13
-    satFat_g: 1.4
-    carbs_g: 22.7
-    fiber_g: 5.2
-    sugar_g: 9
+    protein_g: 4.2
+    fat_g: 13.1
+    satFat_g: 1.5
+    carbs_g: 21.7
+    fiber_g: 3.9
+    sugar_g: 8
     sodium_mg: 694
-    availableCarb_g: 16
+    availableCarb_g: 16.2
   glycemic:
-    gi: 35
-    gl: 6
+    gi: 40
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 21
   nutriScore:
     grade: B
     points: 1
@@ -169,18 +169,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 56.7
-    nr: 74.7
-    lim: 18
+    nrf: 67.4
+    nr: 85.7
+    lim: 18.3
     penalties:
-      satFat: 3.3
+      satFat: 3.6
       freeSugar: 0.5
       sodium: 14.2
     coverage: 1
@@ -195,20 +195,15 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 49
-    vitK: 37
-    vitE: 33
-    copper: 20
-    vitB6: 17
-    manganese: 17
-    potassium: 15
-    vitC: 13
-    thiamin: 12
-    niacin: 12
-    pantothenicAcid: 12
-    folate: 12
-    riboflavin: 11
-    phosphorus: 11
-    magnesium: 10
+    vitE: 40
+    vitC: 29
+    vitK: 28
+    potassium: 16
+    copper: 16
+    vitB6: 14
+    manganese: 14
+    magnesium: 11
+    thiamin: 10
   processing:
     minimallyProcessedPct: 76.2
     ultraProcessedPct: 17.9
@@ -218,19 +213,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.4
+    load: 11.417
     ratios:
-      oligos: 9.564
-      fructose: 0.396
-      polyols: 3.275
+      oligos: 8.902
+      fructose: 0.73
+      polyols: 4.3
       lactose: 0
     perServing:
-      fructan_g: 1.736
-      gos_g: 0.177
-      excessFructose_g: 0.059
+      fructan_g: 1.607
+      gos_g: 0.174
+      excessFructose_g: 0.109
       lactose_g: 0
       sorbitol_g: 0.11
-      mannitol_g: 1.2
+      mannitol_g: 1.61
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -241,6 +236,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

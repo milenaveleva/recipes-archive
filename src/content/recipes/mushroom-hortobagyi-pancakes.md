@@ -60,7 +60,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 500 g white mushrooms
@@ -157,11 +157,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1955
+    energyKcal: 466
+    energyKj: 1952
     protein_g: 19.1
     fat_g: 16.8
-    satFat_g: 2.3
+    satFat_g: 2.4
     carbs_g: 63.3
     fiber_g: 11.8
     sugar_g: 8.8
@@ -189,11 +189,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.9
-    nr: 55.8
-    lim: 8.9
+    nrf: 47.2
+    nr: 56.2
+    lim: 9
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0
       sodium: 6.3
     coverage: 0.96
@@ -201,17 +201,17 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 40
       - name: "sunflower oil"
-        pct: 20
+        pct: 19
       - name: "eggs"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 99
-    vitK: 76
+    vitK: 77
     vitC: 51
     copper: 46
-    vitE: 38
+    vitE: 39
     selenium: 38
     magnesium: 28
     phosphorus: 26
@@ -255,7 +255,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

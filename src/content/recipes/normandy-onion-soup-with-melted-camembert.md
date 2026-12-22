@@ -50,7 +50,7 @@ ingredients:
     item: whole-wheat flour
     grams: 8
     milliliters: 14.7868
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: boiled
   - raw: 300 ml vegetable stock
@@ -118,7 +118,7 @@ ingredients:
     quantity: 1
     item: whole-wheat baguette
     grams: 250
-    fdcId: 86000688
+    fdcId: 174091
     matchConfidence: high
     cooking: baked
   - raw: 150 g Camembert
@@ -132,24 +132,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2007
-    protein_g: 15.4
-    fat_g: 21.8
-    satFat_g: 8.6
-    carbs_g: 58.2
-    fiber_g: 5.6
-    sugar_g: 10.8
-    sodium_mg: 1878
-    availableCarb_g: 52.6
+    energyKcal: 469
+    energyKj: 1964
+    protein_g: 15.5
+    fat_g: 21.7
+    satFat_g: 8.4
+    carbs_g: 54.7
+    fiber_g: 6.5
+    sugar_g: 10.2
+    sodium_mg: 1789
+    availableCarb_g: 48.3
   glycemic:
-    gi: 46
+    gi: 49
     gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 3
+    measuredGiPct: 61
   nutriScore:
     grade: C
     points: 5
@@ -157,24 +157,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 6.7
-    nr: 33.1
-    lim: 26.4
+    nrf: 9.7
+    nr: 35.6
+    lim: 25.9
     penalties:
       satFat: 9
       freeSugar: 0.4
-      sodium: 17
+      sodium: 16.6
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 33
+        pct: 32
       - name: "Camembert"
         pct: 26
       - name: "extra virgin olive oil"
@@ -182,44 +182,44 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 33
+    selenium: 49
+    thiamin: 40
+    riboflavin: 35
+    folate: 33
+    copper: 28
+    vitB6: 27
     vitA: 25
-    riboflavin: 25
-    vitB6: 24
-    thiamin: 23
-    copper: 23
-    phosphorus: 21
-    pantothenicAcid: 20
-    calcium: 20
+    phosphorus: 25
+    niacin: 21
+    calcium: 21
+    zinc: 20
+    manganese: 19
     vitC: 18
-    folate: 17
-    zinc: 17
-    selenium: 17
+    pantothenicAcid: 16
+    magnesium: 16
     vitE: 14
     vitK: 12
     vitB12: 11
-    magnesium: 11
-    niacin: 10
-    potassium: 10
+    potassium: 11
   processing:
-    minimallyProcessedPct: 71.5
+    minimallyProcessedPct: 39
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.077
+    load: 38.993
     ratios:
-      oligos: 39.013
-      fructose: 0.127
+      oligos: 38.933
+      fructose: 0.12
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 7.362
-      gos_g: 0.551
-      excessFructose_g: 0.019
+      fructan_g: 7.348
+      gos_g: 0.54
+      excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -231,9 +231,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

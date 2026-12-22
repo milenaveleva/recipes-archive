@@ -78,7 +78,7 @@ ingredients:
     item: dried thyme
     grams: 1
     milliliters: 4.92892
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sweet paprika
@@ -113,10 +113,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1080
-    energyKj: 4518
+    energyKcal: 1079
+    energyKj: 4517
     protein_g: 45.9
-    fat_g: 63.1
+    fat_g: 63.2
     satFat_g: 26.5
     carbs_g: 87.8
     fiber_g: 12.4
@@ -141,12 +141,12 @@ nutrition:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.01
+    aromaticAdjustment: -0.06
   balance:
     score: 1
     band: poor
-    nrf: 6.9
-    nr: 31.2
+    nrf: 7
+    nr: 31.3
     lim: 24.3
     penalties:
       satFat: 12.3
@@ -163,23 +163,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 111
+    manganese: 113
     calcium: 92
     phosphorus: 73
-    copper: 72
+    copper: 73
     zinc: 66
     selenium: 40
     magnesium: 36
-    thiamin: 32
+    thiamin: 33
     vitE: 26
     niacin: 26
+    vitK: 24
     vitB6: 21
     iron: 21
-    riboflavin: 18
-    vitK: 16
+    riboflavin: 19
     potassium: 16
     pantothenicAcid: 15
-    folate: 14
+    folate: 15
   processing:
     minimallyProcessedPct: 34.5
     ultraProcessedPct: 18.7
@@ -215,7 +215,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

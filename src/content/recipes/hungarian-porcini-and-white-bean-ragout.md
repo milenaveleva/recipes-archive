@@ -76,7 +76,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp sweet paprika
@@ -161,11 +161,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1176
+    energyKcal: 280
+    energyKj: 1174
     protein_g: 14.5
     fat_g: 8.5
-    satFat_g: 0.9
+    satFat_g: 1
     carbs_g: 45
     fiber_g: 13.4
     sugar_g: 7.9
@@ -193,11 +193,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.6
-    nr: 93.8
-    lim: 11.2
+    nrf: 82.9
+    nr: 94.3
+    lim: 11.4
     penalties:
-      satFat: 1.6
+      satFat: 1.8
       freeSugar: 0
       sodium: 9.6
     coverage: 1
@@ -205,7 +205,7 @@ nutrition:
       - name: "white beans"
         pct: 44
       - name: "sunflower oil"
-        pct: 22
+        pct: 21
       - name: "carrots"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,7 +217,7 @@ nutrition:
     manganese: 52
     selenium: 47
     riboflavin: 40
-    vitE: 33
+    vitE: 34
     pantothenicAcid: 30
     vitB6: 27
     folate: 27

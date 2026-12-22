@@ -113,7 +113,7 @@ ingredients:
     unit: g
     item: flaked almonds
     grams: 30
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 30 g tahini
@@ -163,16 +163,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 831
-    energyKj: 3476
-    protein_g: 33.3
-    fat_g: 44.9
-    satFat_g: 11.3
-    carbs_g: 84.4
-    fiber_g: 15.9
-    sugar_g: 32.4
-    sodium_mg: 1191
-    availableCarb_g: 68.5
+    energyKcal: 835
+    energyKj: 3494
+    protein_g: 32.4
+    fat_g: 45.2
+    satFat_g: 11.4
+    carbs_g: 85.1
+    fiber_g: 16.8
+    sugar_g: 32.5
+    sodium_mg: 1188
+    availableCarb_g: 68.3
   glycemic:
     gi: 42
     gl: 29
@@ -182,8 +182,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -195,9 +195,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.6
-    nr: 50.4
-    lim: 14.8
+    nrf: 36.4
+    nr: 51
+    lim: 14.7
     penalties:
       satFat: 6.8
       freeSugar: 1.7
@@ -214,28 +214,28 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 353
-    manganese: 171
-    copper: 87
-    folate: 84
-    riboflavin: 61
-    vitE: 53
-    thiamin: 47
+    manganese: 185
+    copper: 104
+    folate: 85
+    riboflavin: 73
+    vitE: 59
+    thiamin: 49
+    vitB6: 47
     vitC: 46
-    vitB6: 46
+    iron: 46
+    phosphorus: 46
+    zinc: 46
     vitA: 45
-    iron: 45
     magnesium: 43
-    phosphorus: 41
-    zinc: 41
     vitB12: 35
     calcium: 35
-    pantothenicAcid: 33
+    pantothenicAcid: 34
     potassium: 27
-    niacin: 21
-    choline: 18
-    selenium: 16
+    niacin: 24
+    choline: 19
+    selenium: 17
   processing:
-    minimallyProcessedPct: 82.8
+    minimallyProcessedPct: 82.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -243,14 +243,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.648
+    load: 12.65
     ratios:
-      oligos: 10.608
+      oligos: 10.611
       fructose: 3.569
       polyols: 0.496
       lactose: 0.015
     perServing:
-      fructan_g: 1.814
+      fructan_g: 1.815
       gos_g: 1.004
       excessFructose_g: 0.535
       lactose_g: 0.015

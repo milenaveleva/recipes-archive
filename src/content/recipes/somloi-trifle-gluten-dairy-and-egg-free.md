@@ -99,7 +99,7 @@ ingredients:
     unit: g
     item: coconut cream
     grams: 60
-    fdcId: 84002982
+    fdcId: 170580
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp apple cider vinegar
@@ -154,27 +154,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 914
-    protein_g: 2.7
-    fat_g: 14.7
-    satFat_g: 5.7
-    carbs_g: 19.9
-    fiber_g: 1.6
-    sugar_g: 11.4
-    sodium_mg: 160
-    availableCarb_g: 18.4
+    energyKcal: 229
+    energyKj: 959
+    protein_g: 2.9
+    fat_g: 15.9
+    satFat_g: 6.9
+    carbs_g: 20.4
+    fiber_g: 1.8
+    sugar_g: 11.7
+    sodium_mg: 159
+    availableCarb_g: 18.7
   glycemic:
-    gi: 54
+    gi: 53
     gl: 10
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 57
   nutriScore:
     grade: D
-    points: 12
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -185,28 +185,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.7
-    nr: 18.9
-    lim: 21.6
+    nrf: -3.7
+    nr: 19.4
+    lim: 23.1
     penalties:
-      satFat: 13.1
-      freeSugar: 5.3
-      sodium: 3.2
+      satFat: 15.1
+      freeSugar: 5
+      sodium: 3
     coverage: 1
     energySources:
       - name: "ground walnuts"
-        pct: 43
+        pct: 41
+      - name: "coconut cream"
+        pct: 14
       - name: "reduced-fat coconut milk"
         pct: 14
-      - name: "coconut cream"
-        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 33
-    manganese: 28
+    copper: 35
+    manganese: 32
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 86.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,18 +214,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.07
+    load: 3.151
     ratios:
-      oligos: 0.603
+      oligos: 0.647
       fructose: 2.391
-      polyols: 0.377
+      polyols: 0.436
       lactose: 0
     perServing:
-      fructan_g: 0.135
-      gos_g: 0.036
+      fructan_g: 0.146
+      gos_g: 0.039
       excessFructose_g: 0.359
       lactose_g: 0
-      sorbitol_g: 0.075
+      sorbitol_g: 0.087
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

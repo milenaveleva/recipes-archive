@@ -67,7 +67,7 @@ ingredients:
     item: whole-wheat flour
     grams: 24
     milliliters: 44.3604
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 4 tbsp whole-wheat breadcrumbs
@@ -123,7 +123,7 @@ ingredients:
     item: sunflower oil
     grams: 55.3
     milliliters: 60
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -149,21 +149,21 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1612
-    protein_g: 15.8
+    energyKcal: 386
+    energyKj: 1614
+    protein_g: 15.9
     fat_g: 19.9
-    satFat_g: 7.2
-    carbs_g: 36.5
-    fiber_g: 3.8
+    satFat_g: 7.3
+    carbs_g: 36.3
+    fiber_g: 4.2
     sugar_g: 4.5
     sodium_mg: 885
-    availableCarb_g: 32.6
+    availableCarb_g: 32.1
   glycemic:
-    gi: 61
-    gl: 20
+    gi: 60
+    gl: 19
     giBand: medium
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
@@ -179,19 +179,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
-    nr: 45.2
-    lim: 19.6
+    nrf: 26.9
+    nr: 46.6
+    lim: 19.7
     penalties:
-      satFat: 9.4
+      satFat: 9.5
       freeSugar: 0.2
       sodium: 10
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 26
+        pct: 25
       - name: "brown rice"
         pct: 24
       - name: "sunflower oil"
@@ -199,29 +199,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 65
-    vitK: 58
-    selenium: 42
+    manganese: 64
+    vitK: 59
+    selenium: 38
     phosphorus: 29
     vitA: 27
     copper: 27
-    vitE: 25
+    vitE: 26
     riboflavin: 24
     zinc: 24
     vitB6: 22
     thiamin: 20
+    calcium: 20
     vitC: 19
-    calcium: 19
+    magnesium: 19
     niacin: 18
     pantothenicAcid: 18
     vitB12: 17
-    magnesium: 17
     choline: 15
     folate: 12
-    iron: 11
+    iron: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 63.1
+    minimallyProcessedPct: 63.2
     ultraProcessedPct: 11.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -229,16 +229,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.763
+    load: 8.765
     ratios:
-      oligos: 8.084
-      fructose: 1.09
+      oligos: 8.096
+      fructose: 1.07
       polyols: 0.2
       lactose: 0.068
     perServing:
-      fructan_g: 1.482
-      gos_g: 0.218
-      excessFructose_g: 0.163
+      fructan_g: 1.485
+      gos_g: 0.219
+      excessFructose_g: 0.16
       lactose_g: 0.068
       sorbitol_g: 0
       mannitol_g: 0.04
@@ -252,7 +252,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

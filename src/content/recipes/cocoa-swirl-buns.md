@@ -65,7 +65,7 @@ ingredients:
     item: fresh yeast
     note: or 1 packet instant yeast
     grams: 22
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 200 g whole spelt flour
@@ -74,7 +74,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 200
-    fdcId: 89031226
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 300 g whole-wheat flour
@@ -83,7 +83,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 300
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -147,16 +147,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 790
-    protein_g: 4.9
-    fat_g: 7
-    satFat_g: 1.3
-    carbs_g: 28.6
-    fiber_g: 3.1
-    sugar_g: 9
+    energyKcal: 192
+    energyKj: 805
+    protein_g: 4.7
+    fat_g: 7.1
+    satFat_g: 1.4
+    carbs_g: 28.8
+    fiber_g: 3.3
+    sugar_g: 8.8
     sodium_mg: 20
-    availableCarb_g: 25.6
+    availableCarb_g: 25.5
   glycemic:
     gi: 64
     gl: 16
@@ -164,13 +164,13 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0.3
     band: neutral
@@ -178,46 +178,47 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17
-    nr: 29.6
-    lim: 12.6
+    nrf: 15.4
+    nr: 27.7
+    lim: 12.4
     penalties:
       satFat: 3.6
-      freeSugar: 8.5
-      sodium: 0.5
-    coverage: 0.98
+      freeSugar: 8.3
+      sodium: 0.4
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 27
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "whole spelt flour"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 14
-    magnesium: 12
-    iron: 10
+    manganese: 30
+    copper: 22
+    magnesium: 11
+    selenium: 10
   processing:
-    minimallyProcessedPct: 96.1
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 3.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.976
+    load: 3.983
     ratios:
-      oligos: 1.203
-      fructose: 3.373
-      polyols: 0.001
+      oligos: 1.209
+      fructose: 3.378
+      polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.261
+      fructan_g: 0.262
       gos_g: 0.1
-      excessFructose_g: 0.506
+      excessFructose_g: 0.507
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -227,10 +228,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

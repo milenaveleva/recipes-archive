@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 30
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 4 eggs
@@ -121,19 +121,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 714
-    energyKj: 2987
-    protein_g: 10.5
+    energyKcal: 715
+    energyKj: 2994
+    protein_g: 10.6
     fat_g: 43
     satFat_g: 16
     carbs_g: 74.9
     fiber_g: 7.2
-    sugar_g: 53.6
+    sugar_g: 53.5
     sodium_mg: 72
     availableCarb_g: 67.7
   glycemic:
     gi: 57
-    gl: 39
+    gl: 38
     giBand: medium
     glBand: high
     glBasis: portion
@@ -170,33 +170,33 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 110
-    manganese: 48
+    copper: 113
+    manganese: 57
     iron: 42
     magnesium: 32
-    selenium: 29
+    selenium: 32
+    zinc: 23
     vitE: 22
-    zinc: 21
+    phosphorus: 21
     riboflavin: 20
-    phosphorus: 20
     vitB12: 18
     choline: 18
-    pantothenicAcid: 16
+    pantothenicAcid: 17
     vitK: 13
     potassium: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 58.1
-    ultraProcessedPct: 41.9
+    minimallyProcessedPct: 58.2
+    ultraProcessedPct: 41.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.559
+    load: 19.558
     ratios:
-      oligos: 1.011
+      oligos: 1.009
       fructose: 15.224
       polyols: 3.829
       lactose: 0
@@ -214,7 +214,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

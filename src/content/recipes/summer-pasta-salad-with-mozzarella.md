@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: marinated roasted peppers
     grams: 50
-    fdcId: 168546
+    fdcId: 82020275
     matchConfidence: high
     cooking: raw
     proxyOk: true
@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: basil mozzarella
     grams: 250
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 1 clove garlic
@@ -128,94 +128,94 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1844
-    protein_g: 15.2
-    fat_g: 29.3
-    satFat_g: 8.6
-    carbs_g: 32
+    energyKcal: 424
+    energyKj: 1774
+    protein_g: 13.7
+    fat_g: 28.6
+    satFat_g: 8.5
+    carbs_g: 31.2
     fiber_g: 4.8
-    sugar_g: 4.5
-    sodium_mg: 478
-    availableCarb_g: 27.3
+    sugar_g: 4.8
+    sodium_mg: 332
+    availableCarb_g: 26.4
   glycemic:
-    gi: 45
+    gi: 47
     gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 34.6
-    lim: 14.5
+    score: 3
+    band: low
+    nrf: 24.4
+    nr: 37.9
+    lim: 13.5
     penalties:
-      satFat: 9.8
+      satFat: 10.1
       freeSugar: 0
-      sodium: 4.7
-    coverage: 0.97
+      sodium: 3.4
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
-      - name: "basil mozzarella"
-        pct: 28
+        pct: 38
       - name: "whole-wheat penne"
-        pct: 27
+        pct: 28
+      - name: "basil mozzarella"
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 60
+    selenium: 52
     manganese: 50
-    vitB12: 40
+    vitB12: 30
+    vitC: 28
     vitK: 26
-    copper: 26
-    vitE: 22
-    phosphorus: 22
-    zinc: 22
-    calcium: 21
-    vitB6: 19
-    vitC: 17
-    riboflavin: 15
-    magnesium: 15
+    copper: 25
+    vitE: 23
+    vitB6: 21
+    zinc: 21
+    riboflavin: 19
+    phosphorus: 19
+    vitA: 17
+    calcium: 16
+    folate: 15
     niacin: 14
-    folate: 13
-    iron: 13
-    vitA: 12
+    magnesium: 14
+    iron: 12
     thiamin: 11
-    pantothenicAcid: 10
+    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 67.9
+    minimallyProcessedPct: 70.6
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.752
+    load: 7.832
     ratios:
       oligos: 7.017
-      fructose: 1.34
-      polyols: 0.13
+      fructose: 1.5
+      polyols: 0.129
       lactose: 0
     perServing:
       fructan_g: 1.129
       gos_g: 0.298
-      excessFructose_g: 0.201
+      excessFructose_g: 0.225
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0.02

@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 25
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 100 ml oat milk, unsweetened
@@ -130,14 +130,14 @@ nutrition:
   perServing:
     energyKcal: 400
     energyKj: 1674
-    protein_g: 19.4
+    protein_g: 19.1
     fat_g: 10.4
     satFat_g: 1.8
-    carbs_g: 58.3
-    fiber_g: 8.7
+    carbs_g: 58.5
+    fiber_g: 8.6
     sugar_g: 5
     sodium_mg: 438
-    availableCarb_g: 49.6
+    availableCarb_g: 49.9
   glycemic:
     gi: 66
     gl: 33
@@ -145,7 +145,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
@@ -160,8 +160,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 40.6
+    nrf: 33.2
+    nr: 40.4
     lim: 7.2
     penalties:
       satFat: 2.2
@@ -179,18 +179,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 98
-    copper: 44
-    selenium: 35
-    thiamin: 33
-    folate: 32
+    copper: 43
+    selenium: 36
+    thiamin: 32
     phosphorus: 31
-    riboflavin: 29
-    niacin: 29
-    zinc: 28
-    vitB6: 25
+    zinc: 29
+    riboflavin: 27
+    niacin: 26
     magnesium: 25
+    vitB6: 24
+    folate: 21
+    pantothenicAcid: 20
     iron: 19
-    pantothenicAcid: 17
     potassium: 13
     vitE: 12
     vitB12: 12
@@ -205,15 +205,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.026
+    load: 10.046
     ratios:
-      oligos: 9.034
+      oligos: 9.054
       fructose: 0.383
       polyols: 0.015
       lactose: 1.587
     perServing:
-      fructan_g: 1.802
-      gos_g: 0.285
+      fructan_g: 1.806
+      gos_g: 0.288
       excessFructose_g: 0.057
       lactose_g: 1.587
       sorbitol_g: 0.003

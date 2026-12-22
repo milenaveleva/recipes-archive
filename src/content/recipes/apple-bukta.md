@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 25
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 75 g honey
@@ -141,17 +141,17 @@ nutrition:
   perServing:
     energyKcal: 596
     energyKj: 2494
-    protein_g: 16.6
+    protein_g: 16.2
     fat_g: 16.9
     satFat_g: 2.6
-    carbs_g: 98.2
-    fiber_g: 13.4
-    sugar_g: 28.6
+    carbs_g: 98.5
+    fiber_g: 13.3
+    sugar_g: 28.5
     sodium_mg: 99
-    availableCarb_g: 83.8
+    availableCarb_g: 84.1
   glycemic:
     gi: 63
-    gl: 52
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: portion
@@ -170,8 +170,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 30.5
+    nrf: 23.2
+    nr: 30.4
     lim: 7.2
     penalties:
       satFat: 2.2
@@ -189,19 +189,19 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 149
-    copper: 53
+    copper: 52
     selenium: 47
-    thiamin: 42
-    niacin: 35
+    thiamin: 40
+    niacin: 33
+    zinc: 32
     magnesium: 31
-    zinc: 31
     phosphorus: 30
-    folate: 29
     iron: 23
-    riboflavin: 22
     vitE: 21
+    riboflavin: 20
     vitB6: 19
-    pantothenicAcid: 16
+    pantothenicAcid: 18
+    folate: 17
     vitK: 11
     choline: 11
     potassium: 11
@@ -214,15 +214,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.151
+    load: 40.161
     ratios:
-      oligos: 4.176
+      oligos: 4.196
       fructose: 36.063
       polyols: 2
       lactose: 0
     perServing:
-      fructan_g: 0.928
-      gos_g: 0.323
+      fructan_g: 0.932
+      gos_g: 0.326
       excessFructose_g: 5.409
       lactose_g: 0
       sorbitol_g: 0.4

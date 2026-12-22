@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: fresh pineapple
     grams: 200
-    fdcId: 89028923
+    fdcId: 169124
     matchConfidence: high
     cooking: baked
     prep: blended
@@ -101,7 +101,7 @@ ingredients:
     item: sunflower oil
     grams: 46.1
     milliliters: 50
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 120 g runny honey (70 g for the sponge, 50 g for the frosting)
@@ -145,24 +145,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2243
-    protein_g: 11.9
+    energyKcal: 540
+    energyKj: 2259
+    protein_g: 12
     fat_g: 38.9
-    satFat_g: 14.4
-    carbs_g: 36.4
-    fiber_g: 2.9
-    sugar_g: 17
-    sodium_mg: 313
-    availableCarb_g: 33.5
+    satFat_g: 14.5
+    carbs_g: 37.7
+    fiber_g: 3
+    sugar_g: 17.8
+    sodium_mg: 312
+    availableCarb_g: 34.6
   glycemic:
     gi: 53
-    gl: 18
+    gl: 19
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 51
   nutriScore:
     grade: D
     points: 15
@@ -174,13 +174,13 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.4
-    nr: 27.4
-    lim: 20.1
+    nrf: 8.6
+    nr: 28.6
+    lim: 20
     penalties:
-      satFat: 13.5
+      satFat: 13.4
       freeSugar: 4.1
       sodium: 2.5
     coverage: 0.96
@@ -195,38 +195,39 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 39
+    riboflavin: 24
     vitA: 23
-    riboflavin: 23
+    selenium: 22
+    manganese: 22
     phosphorus: 21
-    selenium: 21
-    copper: 15
-    pantothenicAcid: 14
-    calcium: 14
-    magnesium: 14
-    manganese: 14
+    copper: 17
+    pantothenicAcid: 15
+    calcium: 15
+    magnesium: 15
     choline: 12
+    vitB6: 11
     vitB12: 11
-    vitB6: 10
+    vitC: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 60.6
+    minimallyProcessedPct: 60.9
     ultraProcessedPct: 0.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.006
+    load: 6.526
     ratios:
       oligos: 1.546
-      fructose: 4.163
+      fructose: 4.683
       polyols: 0.001
       lactose: 2.138
     perServing:
       fructan_g: 0.326
       gos_g: 0.098
-      excessFructose_g: 0.625
+      excessFructose_g: 0.703
       lactose_g: 2.138
       sorbitol_g: 0
       mannitol_g: 0
@@ -242,7 +243,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

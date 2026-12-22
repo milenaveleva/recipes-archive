@@ -93,7 +93,7 @@ ingredients:
     item: oyster sauce
     grams: 18
     milliliters: 14.7868
-    fdcId: 84008026
+    fdcId: 174529
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp low-sodium soy sauce
@@ -133,7 +133,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 160 g brown jasmine rice, dry
@@ -156,24 +156,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 769
-    energyKj: 3216
-    protein_g: 41.7
+    energyKcal: 763
+    energyKj: 3190
+    protein_g: 41.4
     fat_g: 33.9
-    satFat_g: 8.5
-    carbs_g: 76
+    satFat_g: 8.7
+    carbs_g: 74.9
     fiber_g: 6.8
-    sugar_g: 7.5
-    sodium_mg: 1164
-    availableCarb_g: 68.8
+    sugar_g: 6
+    sodium_mg: 1039
+    availableCarb_g: 67.8
   glycemic:
     gi: 63
-    gl: 43
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -186,19 +186,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.7
-    nr: 38.4
-    lim: 12.7
+    nrf: 26.4
+    nr: 38.3
+    lim: 11.9
     penalties:
-      satFat: 5.5
-      freeSugar: 0.6
-      sodium: 6.6
+      satFat: 5.7
+      freeSugar: 0.3
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 38
+        pct: 39
       - name: "sunflower oil"
         pct: 16
       - name: "raw prawns, shell on"
@@ -207,44 +207,44 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 133
-    copper: 105
-    vitE: 62
-    selenium: 58
-    phosphorus: 55
-    magnesium: 46
+    copper: 103
+    vitE: 64
+    selenium: 59
+    phosphorus: 56
+    magnesium: 44
     zinc: 43
-    vitK: 39
+    vitK: 40
     vitB6: 39
-    niacin: 37
-    thiamin: 35
+    niacin: 38
+    thiamin: 34
     pantothenicAcid: 31
-    riboflavin: 28
-    choline: 28
-    iron: 28
+    riboflavin: 29
+    choline: 29
+    iron: 26
     potassium: 21
+    vitB12: 18
     folate: 16
-    vitB12: 16
     calcium: 14
     vitA: 11
   processing:
-    minimallyProcessedPct: 92.8
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 93.4
+    ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.732
+    load: 23.655
     ratios:
-      oligos: 22.47
-      fructose: 1.345
+      oligos: 22.456
+      fructose: 1.219
       polyols: 1.179
       lactose: 0
     perServing:
-      fructan_g: 4.372
-      gos_g: 0.163
-      excessFructose_g: 0.202
+      fructan_g: 4.371
+      gos_g: 0.162
+      excessFructose_g: 0.183
       lactose_g: 0
       sorbitol_g: 0.071
       mannitol_g: 0.4
@@ -255,7 +255,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

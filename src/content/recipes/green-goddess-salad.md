@@ -106,7 +106,7 @@ ingredients:
     quantity: 2
     item: whole-wheat tortillas
     grams: 100
-    fdcId: 87007258
+    fdcId: 174081
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp extra virgin olive oil
@@ -133,17 +133,17 @@ nutrition:
   perServing:
     energyKcal: 264
     energyKj: 1103
-    protein_g: 10.2
-    fat_g: 15.2
-    satFat_g: 2.4
-    carbs_g: 24.6
-    fiber_g: 7.5
-    sugar_g: 4.7
-    sodium_mg: 212
-    availableCarb_g: 17.1
+    protein_g: 10.3
+    fat_g: 15.9
+    satFat_g: 3.2
+    carbs_g: 23.5
+    fiber_g: 8.2
+    sugar_g: 4.5
+    sodium_mg: 226
+    availableCarb_g: 15.3
   glycemic:
-    gi: 44
-    gl: 8
+    gi: 41
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
@@ -163,13 +163,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.3
-    nr: 63.1
-    lim: 8.7
+    nrf: 54.9
+    nr: 65.1
+    lim: 10.2
     penalties:
-      satFat: 4.6
-      freeSugar: 0.6
-      sodium: 3.5
+      satFat: 6
+      freeSugar: 0.4
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -181,15 +181,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 132
+    vitK: 133
     vitC: 45
+    folate: 26
+    thiamin: 24
+    selenium: 18
     vitE: 17
-    folate: 17
     magnesium: 16
+    copper: 16
     manganese: 15
-    potassium: 14
+    vitB6: 14
+    potassium: 13
+    riboflavin: 12
     iron: 12
-    vitB6: 10
+    calcium: 11
+    niacin: 10
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 70.6
     ultraProcessedPct: 0
@@ -199,9 +206,9 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.552
+    load: 1.555
     ratios:
-      oligos: 1.199
+      oligos: 1.202
       fructose: 0.458
       polyols: 0.247
       lactose: 0

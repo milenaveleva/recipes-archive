@@ -72,7 +72,7 @@ ingredients:
     item: sunflower oil
     grams: 18.2
     milliliters: 19.71568
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -97,7 +97,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 285
-    energyKj: 1194
+    energyKj: 1193
     protein_g: 9.3
     fat_g: 21.7
     satFat_g: 3.7
@@ -116,7 +116,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -127,11 +127,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 59.4
-    lim: 15
+    nrf: 44.6
+    nr: 59.7
+    lim: 15.1
     penalties:
-      satFat: 6.5
+      satFat: 6.6
       freeSugar: 0
       sodium: 8.5
     coverage: 1
@@ -146,7 +146,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 51
-    vitE: 35
+    vitE: 36
     vitC: 30
     selenium: 29
     copper: 29
@@ -194,7 +194,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -27,7 +27,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: microwaved
   - raw: 200 g honey
@@ -62,7 +62,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 10
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: microwaved
   - raw: 11 tbsp extra virgin olive oil
@@ -77,16 +77,16 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2360
-    protein_g: 11.2
-    fat_g: 34
-    satFat_g: 8
-    carbs_g: 59.7
-    fiber_g: 7.4
-    sugar_g: 28.7
-    sodium_mg: 234
-    availableCarb_g: 52.4
+    energyKcal: 571
+    energyKj: 2389
+    protein_g: 11.8
+    fat_g: 34.1
+    satFat_g: 8.1
+    carbs_g: 59.4
+    fiber_g: 7.6
+    sugar_g: 28.3
+    sodium_mg: 169
+    availableCarb_g: 51.8
   glycemic:
     gi: 63
     gl: 33
@@ -97,7 +97,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 14
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -106,37 +106,40 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8
-    nr: 26.6
-    lim: 18.6
+    nrf: 10.4
+    nr: 28.3
+    lim: 17.9
     penalties:
       satFat: 7.1
-      freeSugar: 9.7
-      sodium: 1.8
+      freeSugar: 9.6
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 22
       - name: "honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 73
-    magnesium: 30
-    manganese: 29
-    vitE: 28
-    phosphorus: 25
-    iron: 21
-    zinc: 14
-    selenium: 14
+    copper: 90
+    manganese: 81
+    phosphorus: 37
+    magnesium: 32
+    selenium: 28
+    vitE: 27
+    zinc: 23
+    iron: 22
+    riboflavin: 16
+    calcium: 14
     vitK: 13
-    riboflavin: 13
-    potassium: 10
+    thiamin: 13
+    niacin: 13
+    pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -146,15 +149,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.65
+    load: 12.646
     ratios:
-      oligos: 1.625
+      oligos: 1.618
       fructose: 11.533
       polyols: 0
       lactose: 0.608
     perServing:
-      fructan_g: 0.365
-      gos_g: 0.123
+      fructan_g: 0.363
+      gos_g: 0.122
       excessFructose_g: 1.73
       lactose_g: 0.608
       sorbitol_g: 0
@@ -166,7 +169,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Swiss Food Composition Database (FSVO)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

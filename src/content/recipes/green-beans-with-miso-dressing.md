@@ -38,7 +38,7 @@ ingredients:
     item: mirin
     grams: 52
     milliliters: 45
-    fdcId: 88433061
+    fdcId: 81016025
     matchConfidence: high
     cooking: raw
   - raw: 4 g English mustard
@@ -78,19 +78,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 80
-    energyKj: 333
+    energyKcal: 82
+    energyKj: 345
     protein_g: 3.2
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 15.4
+    carbs_g: 14
     fiber_g: 2.6
-    sugar_g: 9.6
-    sodium_mg: 638
-    availableCarb_g: 12.8
+    sugar_g: 6.5
+    sodium_mg: 624
+    availableCarb_g: 11.4
   glycemic:
-    gi: 49
-    gl: 6
+    gi: 44
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
@@ -98,29 +98,29 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 19.8
-    nr: 55.9
-    lim: 36.1
+    nrf: 11.4
+    nr: 54
+    lim: 42.6
     penalties:
       satFat: 1.2
-      freeSugar: 0
-      sodium: 34.8
+      freeSugar: 8.4
+      sodium: 33
     coverage: 1
     energySources:
-      - name: "white miso paste"
-        pct: 37
       - name: "mirin"
+        pct: 38
+      - name: "white miso paste"
         pct: 36
       - name: "green beans"
         pct: 24
@@ -128,10 +128,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 24
-    copper: 12
+    copper: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 62.7
+    minimallyProcessedPct: 25.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -139,16 +139,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.613
+    load: 6.932
     ratios:
-      oligos: 1.052
-      fructose: 8.687
-      polyols: 0.4
+      oligos: 1.068
+      fructose: 6
+      polyols: 0.398
       lactose: 0
     perServing:
       fructan_g: 0.169
-      gos_g: 0.14
-      excessFructose_g: 1.303
+      gos_g: 0.145
+      excessFructose_g: 0.9
       lactose_g: 0
       sorbitol_g: 0.096
       mannitol_g: 0.064
@@ -157,10 +157,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Taiwan FDA Food Nutrition Database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

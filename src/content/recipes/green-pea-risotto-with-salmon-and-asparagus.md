@@ -85,7 +85,7 @@ ingredients:
   - raw: beet leaves or baby salad leaves
     item: beet leaves or baby salad leaves
     grams: 15
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 1 lemon
@@ -159,10 +159,10 @@ nutrition:
     fat_g: 54.4
     satFat_g: 10.7
     carbs_g: 75.7
-    fiber_g: 5.8
-    sugar_g: 7.6
-    sodium_mg: 2432
-    availableCarb_g: 69.9
+    fiber_g: 5.9
+    sugar_g: 7.5
+    sodium_mg: 2435
+    availableCarb_g: 69.8
   glycemic:
     gi: 59
     gl: 41
@@ -191,7 +191,7 @@ nutrition:
     penalties:
       satFat: 5.7
       freeSugar: 0.4
-      sodium: 11.3
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -203,23 +203,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 146
+    manganese: 147
     vitB12: 105
     niacin: 87
     vitB6: 69
     vitE: 61
-    thiamin: 60
-    vitK: 58
+    thiamin: 59
     pantothenicAcid: 55
+    vitK: 54
     selenium: 50
     phosphorus: 49
-    copper: 47
+    copper: 48
     vitD: 44
-    magnesium: 41
+    magnesium: 42
     riboflavin: 36
-    vitC: 33
+    vitC: 32
     zinc: 28
-    vitA: 22
+    vitA: 21
     potassium: 21
     folate: 19
     iron: 19
@@ -234,16 +234,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.813
+    load: 15.794
     ratios:
-      oligos: 14.896
-      fructose: 1.569
+      oligos: 14.886
+      fructose: 1.552
       polyols: 0.247
       lactose: 0.019
     perServing:
       fructan_g: 2.84
-      gos_g: 0.156
-      excessFructose_g: 0.235
+      gos_g: 0.154
+      excessFructose_g: 0.233
       lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0.049

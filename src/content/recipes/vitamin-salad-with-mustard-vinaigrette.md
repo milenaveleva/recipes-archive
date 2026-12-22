@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: mixed salad greens
     grams: 250
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 2 carrots
@@ -104,24 +104,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1117
-    protein_g: 3.9
-    fat_g: 23.4
+    energyKcal: 266
+    energyKj: 1112
+    protein_g: 4.4
+    fat_g: 23.3
     satFat_g: 3.2
-    carbs_g: 12.7
-    fiber_g: 4.7
-    sugar_g: 5.8
-    sodium_mg: 285
-    availableCarb_g: 7.9
+    carbs_g: 12.1
+    fiber_g: 5.1
+    sugar_g: 5.3
+    sodium_mg: 324
+    availableCarb_g: 7
   glycemic:
-    gi: 27
+    gi: 28
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -2
@@ -129,20 +129,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 60.4
-    nr: 71
-    lim: 10.7
+    nrf: 60.6
+    nr: 71.9
+    lim: 11.3
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 4.6
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -154,19 +154,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 121
-    vitA: 59
-    vitC: 40
-    vitE: 26
-    folate: 22
-    manganese: 21
-    thiamin: 15
-    copper: 15
-    vitB6: 12
+    vitK: 56
+    vitA: 45
+    vitC: 35
+    vitE: 27
+    manganese: 26
+    folate: 23
+    magnesium: 19
+    copper: 18
+    iron: 14
+    potassium: 14
+    thiamin: 12
     riboflavin: 11
-    iron: 11
-    potassium: 11
-    magnesium: 10
+    vitB6: 10
+    calcium: 10
   processing:
     minimallyProcessedPct: 99.1
     ultraProcessedPct: 0
@@ -176,16 +177,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.505
+    load: 4.197
     ratios:
-      oligos: 3.482
-      fructose: 1.747
+      oligos: 3.319
+      fructose: 1.455
       polyols: 0.3
       lactose: 0
     perServing:
       fructan_g: 0.616
-      gos_g: 0.081
-      excessFructose_g: 0.262
+      gos_g: 0.048
+      excessFructose_g: 0.218
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.06

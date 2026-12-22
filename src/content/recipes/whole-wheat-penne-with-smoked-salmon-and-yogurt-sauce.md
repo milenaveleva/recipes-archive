@@ -53,7 +53,7 @@ ingredients:
     item: pitted green olives
     note: halved
     grams: 50
-    fdcId: 332791
+    fdcId: 82013033
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp dried dill
@@ -92,7 +92,7 @@ ingredients:
     item: smoked salmon
     note: cut into small pieces
     grams: 100
-    fdcId: 169813
+    fdcId: 96122410
     matchConfidence: high
     cooking: raw
   - raw: 15 g parsley, fresh, finely chopped
@@ -127,78 +127,75 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1964
-    protein_g: 33.9
-    fat_g: 9.3
-    satFat_g: 2.2
-    carbs_g: 68.2
-    fiber_g: 10.1
-    sugar_g: 7.6
-    sodium_mg: 491
-    availableCarb_g: 58.1
+    energyKcal: 405
+    energyKj: 1693
+    protein_g: 22.2
+    fat_g: 7.1
+    satFat_g: 1.6
+    carbs_g: 68.5
+    fiber_g: 10
+    sugar_g: 8.1
+    sodium_mg: 1013
+    availableCarb_g: 58.5
   glycemic:
-    gi: 47
-    gl: 27
+    gi: 49
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 47.5
-    nr: 54.4
-    lim: 6.9
+    score: 6
+    band: moderate
+    nrf: 40.4
+    nr: 53.4
+    lim: 13.1
     penalties:
-      satFat: 2.3
-      freeSugar: 0
-      sodium: 4.5
-    coverage: 1
+      satFat: 1.9
+      freeSugar: 0.2
+      sodium: 10.9
+    coverage: 0.92
     energySources:
       - name: "whole-wheat penne"
-        pct: 60
+        pct: 70
       - name: "smoked salmon"
-        pct: 25
+        pct: 12
       - name: "pitted green olives"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 251
-    selenium: 159
+    selenium: 113
     manganese: 110
-    niacin: 80
     vitK: 77
-    copper: 53
-    vitA: 43
-    phosphorus: 39
-    thiamin: 37
-    pantothenicAcid: 35
-    vitB6: 32
-    magnesium: 30
-    riboflavin: 28
-    zinc: 27
+    copper: 48
+    vitA: 42
+    niacin: 32
+    magnesium: 26
+    zinc: 24
+    thiamin: 22
+    phosphorus: 21
     vitC: 20
-    iron: 19
-    potassium: 16
+    iron: 18
+    pantothenicAcid: 17
+    vitB6: 16
     folate: 15
-    choline: 15
-    vitE: 12
-    calcium: 11
+    riboflavin: 14
+    potassium: 12
+    calcium: 10
   processing:
-    minimallyProcessedPct: 70.5
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -230,6 +227,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

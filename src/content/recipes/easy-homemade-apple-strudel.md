@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 15
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 150 g honey
@@ -139,16 +139,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1501
-    protein_g: 6.2
+    energyKcal: 358
+    energyKj: 1497
+    protein_g: 5.8
     fat_g: 14.1
     satFat_g: 2.1
-    carbs_g: 55.4
-    fiber_g: 5.1
+    carbs_g: 55.5
+    fiber_g: 5.2
     sugar_g: 31
     sodium_mg: 112
-    availableCarb_g: 49.7
+    availableCarb_g: 49.8
   glycemic:
     gi: 60
     gl: 30
@@ -159,10 +159,10 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
@@ -170,14 +170,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.9
-    nr: 22.8
+    nrf: 6.3
+    nr: 22.2
     lim: 15.9
     penalties:
       satFat: 2.9
       freeSugar: 11.7
       sodium: 1.4
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 31
@@ -189,33 +189,32 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
-    copper: 19
+    copper: 20
     selenium: 17
     vitE: 16
-    thiamin: 12
-    magnesium: 12
-    niacin: 11
-    iron: 10
-    phosphorus: 10
-    zinc: 10
+    thiamin: 14
+    niacin: 12
+    magnesium: 11
+    phosphorus: 11
+    zinc: 11
   processing:
-    minimallyProcessedPct: 93.6
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 93.5
+    ultraProcessedPct: 6.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.935
+    load: 26.94
     ratios:
-      oligos: 1.363
+      oligos: 1.372
       fructose: 25.253
-      polyols: 1.001
+      polyols: 1
       lactose: 0
     perServing:
-      fructan_g: 0.297
-      gos_g: 0.107
+      fructan_g: 0.298
+      gos_g: 0.109
       excessFructose_g: 3.788
       lactose_g: 0
       sorbitol_g: 0.2

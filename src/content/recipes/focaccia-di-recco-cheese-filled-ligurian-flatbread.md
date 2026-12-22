@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 300
-    fdcId: 87004500
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 150 ml lukewarm water
@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 150 g mascarpone
@@ -85,71 +85,73 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2572
-    protein_g: 20.5
-    fat_g: 37
-    satFat_g: 11.6
-    carbs_g: 54.3
-    fiber_g: 7.6
-    sugar_g: 2.4
-    sodium_mg: 724
-    availableCarb_g: 46.7
+    energyKcal: 649
+    energyKj: 2715
+    protein_g: 22.9
+    fat_g: 37.9
+    satFat_g: 18.5
+    carbs_g: 54.6
+    fiber_g: 8
+    sugar_g: 1.4
+    sodium_mg: 822
+    availableCarb_g: 46.6
   glycemic:
-    gi: 58
-    gl: 27
+    gi: 69
+    gl: 32
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 13
+    points: 17
     category: general
     version: "2023"
-    coverage: 0.72
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8
-    nr: 26.3
-    lim: 18.3
+    nrf: 10.1
+    nr: 29.9
+    lim: 19.8
     penalties:
-      satFat: 13.1
+      satFat: 14.3
       freeSugar: 0
-      sodium: 5.1
-    coverage: 0.72
+      sodium: 5.5
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 43
       - name: "mascarpone"
-        pct: 23
-      - name: "mozzarella"
         pct: 21
+      - name: "mozzarella"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 65
-    copper: 31
-    niacin: 21
-    vitB6: 20
-    phosphorus: 20
-    thiamin: 19
-    calcium: 19
-    magnesium: 19
-    vitE: 17
-    vitA: 15
-    zinc: 15
-    iron: 14
-    pantothenicAcid: 13
-    riboflavin: 10
+    manganese: 117
+    selenium: 38
+    copper: 38
+    zinc: 36
+    phosphorus: 35
+    vitA: 30
+    thiamin: 27
+    magnesium: 27
+    riboflavin: 26
+    niacin: 24
+    vitB12: 24
+    calcium: 20
+    vitE: 18
+    iron: 17
+    vitB6: 13
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 56.9
+    minimallyProcessedPct: 58.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -157,17 +159,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.155
+    load: 4.113
     ratios:
-      oligos: 3.428
+      oligos: 3.552
       fructose: 0
       polyols: 0
-      lactose: 1.455
+      lactose: 1.121
     perServing:
-      fructan_g: 0.773
-      gos_g: 0.255
+      fructan_g: 0.801
+      gos_g: 0.264
       excessFructose_g: 0
-      lactose_g: 1.455
+      lactose_g: 1.121
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -176,12 +178,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

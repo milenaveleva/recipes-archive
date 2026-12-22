@@ -43,7 +43,7 @@ ingredients:
     item: sunflower oil
     grams: 41
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 large onion
@@ -189,11 +189,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2283
+    energyKcal: 545
+    energyKj: 2280
     protein_g: 12
     fat_g: 17.9
-    satFat_g: 2.3
+    satFat_g: 2.4
     carbs_g: 89.1
     fiber_g: 10.3
     sugar_g: 15.7
@@ -221,11 +221,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61
-    nr: 70.7
-    lim: 9.7
+    nrf: 61.2
+    nr: 71
+    lim: 9.8
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.3
       sodium: 7.3
     coverage: 0.96
@@ -242,16 +242,16 @@ nutrition:
     vitC: 135
     manganese: 124
     copper: 65
-    vitE: 60
+    vitE: 62
     vitB6: 57
     niacin: 53
     thiamin: 49
     vitA: 38
     magnesium: 36
     pantothenicAcid: 29
+    vitK: 28
     phosphorus: 28
     selenium: 28
-    vitK: 27
     riboflavin: 27
     potassium: 25
     zinc: 24

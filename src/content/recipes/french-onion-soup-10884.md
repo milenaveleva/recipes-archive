@@ -91,14 +91,14 @@ ingredients:
     item: whole-wheat flour
     grams: 16
     milliliters: 29.5736
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 8 slices whole-wheat baguette
     quantity: 8
     item: slices whole-wheat baguette
     grams: 120
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -141,24 +141,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2718
-    protein_g: 30.2
-    fat_g: 40.9
-    satFat_g: 16.7
-    carbs_g: 42.8
-    fiber_g: 6.4
-    sugar_g: 14
-    sodium_mg: 1867
-    availableCarb_g: 36.5
+    energyKcal: 646
+    energyKj: 2704
+    protein_g: 29
+    fat_g: 40.2
+    satFat_g: 16.5
+    carbs_g: 44.7
+    fiber_g: 6.1
+    sugar_g: 12.7
+    sodium_mg: 1843
+    availableCarb_g: 38.6
   glycemic:
-    gi: 32
-    gl: 12
+    gi: 34
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 41
   nutriScore:
     grade: C
     points: 5
@@ -173,64 +173,63 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.8
-    nr: 39.8
-    lim: 25.9
+    nrf: 12.4
+    nr: 37.8
+    lim: 25.4
     penalties:
-      satFat: 12.8
-      freeSugar: 0.6
-      sodium: 12.5
+      satFat: 12.7
+      freeSugar: 0.2
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "Comté cheese"
         pct: 48
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "onions"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 67
-    manganese: 55
-    phosphorus: 49
+    calcium: 65
+    phosphorus: 48
     selenium: 41
-    zinc: 37
-    riboflavin: 31
-    thiamin: 28
+    zinc: 36
+    riboflavin: 33
+    thiamin: 31
     vitB12: 28
     vitA: 27
-    copper: 27
-    vitB6: 26
-    vitE: 22
-    pantothenicAcid: 20
-    magnesium: 19
+    copper: 26
+    manganese: 26
+    vitB6: 25
+    folate: 20
     vitC: 18
-    vitK: 15
-    niacin: 14
-    folate: 13
+    magnesium: 18
+    vitE: 17
+    pantothenicAcid: 16
+    vitK: 13
+    niacin: 13
     potassium: 12
-    iron: 10
   processing:
-    minimallyProcessedPct: 38.3
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 38.6
+    ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.515
+    load: 45.369
     ratios:
-      oligos: 45.353
-      fructose: 2.321
+      oligos: 45.355
+      fructose: 0.028
       polyols: 0
-      lactose: 0.003
+      lactose: 0
     perServing:
-      fructan_g: 8.553
+      fructan_g: 8.554
       gos_g: 0.58
-      excessFructose_g: 0.348
-      lactose_g: 0.003
+      excessFructose_g: 0.004
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -240,9 +239,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

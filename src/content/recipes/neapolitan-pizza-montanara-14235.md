@@ -108,7 +108,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 250
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 60 g Parmesan, grated
@@ -139,30 +139,30 @@ ingredients:
     note: about 65 g absorbed
     grams: 460
     milliliters: 500
-    fdcId: 172338
+    fdcId: 171017
     matchConfidence: medium
     eatenFraction: 0.14
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 972
-    energyKj: 4066
-    protein_g: 40.5
-    fat_g: 44.2
+    energyKcal: 946
+    energyKj: 3957
+    protein_g: 38.3
+    fat_g: 43.1
     satFat_g: 14
-    carbs_g: 103.9
+    carbs_g: 102.4
     fiber_g: 15.7
     sugar_g: 5.3
-    sodium_mg: 1799
-    availableCarb_g: 88.2
+    sodium_mg: 1742
+    availableCarb_g: 86.7
   glycemic:
-    gi: 63
+    gi: 64
     gl: 56
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: D
     points: 11
@@ -177,19 +177,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 41.5
-    lim: 15.7
+    nrf: 26
+    nr: 41.9
+    lim: 15.9
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 0.5
       sodium: 8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 49
       - name: "mozzarella"
-        pct: 19
+        pct: 17
       - name: "sunflower oil, for deep-frying"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,29 +197,29 @@ nutrition:
   micronutrients:
     manganese: 205
     copper: 83
-    selenium: 80
-    vitE: 73
-    vitB12: 67
-    phosphorus: 66
+    vitE: 74
+    selenium: 68
     thiamin: 63
-    zinc: 60
+    phosphorus: 62
+    zinc: 59
     magnesium: 53
+    vitB12: 52
     niacin: 51
-    calcium: 44
-    riboflavin: 38
-    iron: 35
-    vitB6: 34
-    folate: 30
+    riboflavin: 44
+    calcium: 37
+    vitB6: 36
+    iron: 34
+    folate: 33
     potassium: 29
-    vitK: 25
-    pantothenicAcid: 23
-    vitA: 20
-    choline: 12
+    vitA: 26
+    pantothenicAcid: 24
+    vitK: 23
     vitC: 11
+    choline: 11
   processing:
-    minimallyProcessedPct: 69.8
+    minimallyProcessedPct: 71.8
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

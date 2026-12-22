@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: gorgonzola or other blue cheese
     grams: 150
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: fried
   - raw: 60 g walnuts
@@ -103,15 +103,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 678
-    energyKj: 2836
-    protein_g: 26.5
-    fat_g: 36.4
-    satFat_g: 11.6
+    energyKcal: 669
+    energyKj: 2798
+    protein_g: 26.1
+    fat_g: 35.6
+    satFat_g: 10.6
     carbs_g: 68.1
     fiber_g: 11.4
     sugar_g: 5.6
-    sodium_mg: 1236
+    sodium_mg: 1045
     availableCarb_g: 56.7
   glycemic:
     gi: 47
@@ -135,46 +135,46 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.4
+    nrf: 19.1
     nr: 33.9
-    lim: 16.5
+    lim: 14.7
     penalties:
-      satFat: 8.6
+      satFat: 7.9
       freeSugar: 0
-      sodium: 7.9
-    coverage: 1
+      sodium: 6.8
+    coverage: 0.9
     energySources:
       - name: "whole-wheat penne"
         pct: 42
       - name: "gorgonzola or other blue cheese"
-        pct: 19
+        pct: 18
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 138
-    selenium: 125
-    copper: 77
-    vitK: 73
-    phosphorus: 43
-    zinc: 41
-    niacin: 36
+    selenium: 121
+    copper: 78
+    vitK: 72
+    phosphorus: 42
+    niacin: 41
+    zinc: 38
     magnesium: 32
-    calcium: 30
-    riboflavin: 29
+    riboflavin: 27
+    calcium: 27
+    pantothenicAcid: 25
     thiamin: 24
-    pantothenicAcid: 24
     vitB6: 22
-    folate: 21
-    vitE: 19
-    vitB12: 17
-    iron: 17
-    vitA: 14
+    folate: 22
+    iron: 18
+    vitE: 17
+    vitA: 15
     potassium: 14
+    vitB12: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 74.9
+    minimallyProcessedPct: 76
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: wholemeal spelt flour
     grams: 160
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: high
     cooking: baked
   - raw: 170 g cottage cheese
@@ -59,85 +59,79 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 811
-    protein_g: 11.7
-    fat_g: 3.9
-    satFat_g: 1.2
-    carbs_g: 31
-    fiber_g: 6.1
-    sugar_g: 1.7
+    energyKcal: 202
+    energyKj: 845
+    protein_g: 11.1
+    fat_g: 4.3
+    satFat_g: 1.3
+    carbs_g: 31.2
+    fiber_g: 3.6
+    sugar_g: 1.5
     sodium_mg: 388
-    availableCarb_g: 24.9
+    availableCarb_g: 27.5
   glycemic:
-    gi: 56
-    gl: 14
+    gi: 57
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 39.1
-    nr: 51
-    lim: 11.9
+    nrf: 32.2
+    nr: 43.7
+    lim: 11.5
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 8.7
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "wholemeal spelt flour"
-        pct: 69
+        pct: 70
       - name: "cottage cheese"
-        pct: 22
+        pct: 21
       - name: "egg"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    phosphorus: 40
-    manganese: 40
-    copper: 24
-    selenium: 19
+    phosphorus: 27
     calcium: 18
-    zinc: 14
-    magnesium: 13
-    riboflavin: 12
-    thiamin: 11
+    selenium: 14
+    magnesium: 12
     iron: 11
-    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 78.5
+    minimallyProcessedPct: 79.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.57
+    load: 2.445
     ratios:
       oligos: 1.869
-      fructose: 0.267
+      fructose: 0.018
       polyols: 0
       lactose: 1.135
     perServing:
-      fructan_g: 0.389
+      fructan_g: 0.388
       gos_g: 0.172
-      excessFructose_g: 0.04
+      excessFructose_g: 0.003
       lactose_g: 1.135
       sorbitol_g: 0
       mannitol_g: 0
@@ -147,7 +141,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

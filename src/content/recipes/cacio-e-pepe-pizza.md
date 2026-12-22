@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: mozzarella cheese
     grams: 150
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 80 g aged pecorino cheese
@@ -94,24 +94,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1067
-    energyKj: 4463
-    protein_g: 49.7
-    fat_g: 47.3
-    satFat_g: 20.6
-    carbs_g: 110.4
+    energyKcal: 1035
+    energyKj: 4332
+    protein_g: 47
+    fat_g: 45.9
+    satFat_g: 20.4
+    carbs_g: 108.6
     fiber_g: 16.9
     sugar_g: 0.6
-    sodium_mg: 2395
-    availableCarb_g: 93.5
+    sodium_mg: 2327
+    availableCarb_g: 91.7
   glycemic:
-    gi: 68
+    gi: 70
     gl: 64
-    giBand: medium
+    giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 99
   nutriScore:
     grade: D
     points: 18
@@ -127,45 +127,44 @@ nutrition:
     score: 2
     band: poor
     nrf: 15.4
-    nr: 34.8
-    lim: 19.4
+    nr: 35
+    lim: 19.6
     penalties:
-      satFat: 9.6
+      satFat: 9.9
       freeSugar: 0
       sodium: 9.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 54
       - name: "mozzarella cheese"
-        pct: 21
+        pct: 19
       - name: "aged pecorino cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 240
-    selenium: 88
-    copper: 79
+    copper: 78
     thiamin: 74
-    zinc: 66
-    phosphorus: 65
-    calcium: 63
-    magnesium: 57
+    selenium: 73
+    zinc: 65
+    phosphorus: 60
+    magnesium: 56
+    calcium: 55
     niacin: 54
-    vitB12: 39
-    riboflavin: 38
-    iron: 35
-    folate: 27
-    vitB6: 25
+    riboflavin: 44
+    iron: 34
+    folate: 29
+    vitB12: 29
+    vitA: 27
+    vitB6: 27
+    pantothenicAcid: 23
     vitE: 22
-    pantothenicAcid: 22
-    vitA: 19
     potassium: 15
-    vitK: 12
-    choline: 10
+    vitK: 11
   processing:
-    minimallyProcessedPct: 64.2
+    minimallyProcessedPct: 66.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,6 +189,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

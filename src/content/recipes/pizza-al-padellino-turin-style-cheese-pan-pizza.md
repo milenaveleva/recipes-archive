@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 5
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp honey
@@ -101,7 +101,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 100 g gouda, grated
@@ -146,16 +146,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1291
-    energyKj: 5402
+    energyKcal: 1299
+    energyKj: 5435
     protein_g: 62.4
-    fat_g: 63
-    satFat_g: 17
-    carbs_g: 119.3
-    fiber_g: 17.4
-    sugar_g: 6.8
-    sodium_mg: 2099
-    availableCarb_g: 101.9
+    fat_g: 63.9
+    satFat_g: 30.7
+    carbs_g: 119.5
+    fiber_g: 18.1
+    sugar_g: 6.1
+    sodium_mg: 2294
+    availableCarb_g: 101.4
   glycemic:
     gi: 63
     gl: 64
@@ -163,29 +163,29 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 2
     band: poor
-    nrf: 20.3
-    nr: 36.6
-    lim: 16.3
+    nrf: 18.5
+    nr: 38.5
+    lim: 20
     penalties:
-      satFat: 8.6
+      satFat: 11.8
       freeSugar: 0.5
-      sodium: 7.1
-    coverage: 0.76
+      sodium: 7.7
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 43
@@ -196,25 +196,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 242
-    copper: 93
-    selenium: 86
-    calcium: 81
-    phosphorus: 78
-    zinc: 69
+    manganese: 243
+    phosphorus: 101
+    selenium: 98
+    zinc: 95
+    copper: 94
+    thiamin: 83
+    calcium: 82
+    riboflavin: 73
     magnesium: 64
-    thiamin: 58
-    niacin: 54
-    iron: 46
-    vitE: 37
-    riboflavin: 35
+    vitB12: 62
+    niacin: 61
+    vitA: 48
+    iron: 41
+    vitE: 39
+    vitB6: 39
+    folate: 36
     vitK: 34
-    vitB6: 33
-    potassium: 31
-    vitB12: 23
-    pantothenicAcid: 22
-    vitA: 17
-    folate: 17
+    pantothenicAcid: 32
+    potassium: 28
     choline: 12
   processing:
     minimallyProcessedPct: 56.3
@@ -225,17 +225,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.109
+    load: 7.833
     ratios:
-      oligos: 7.158
+      oligos: 7.216
       fructose: 1.211
-      polyols: 0.002
-      lactose: 0.689
+      polyols: 0
+      lactose: 0.022
     perServing:
-      fructan_g: 1.614
-      gos_g: 0.528
+      fructan_g: 1.624
+      gos_g: 0.536
       excessFructose_g: 0.182
-      lactose_g: 0.689
+      lactose_g: 0.022
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -246,7 +246,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

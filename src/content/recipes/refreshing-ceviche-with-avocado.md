@@ -21,7 +21,7 @@ ingredients:
     item: white sea fish fillet
     note: cod or halibut
     grams: 250
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: raw
   - raw: 4 limes (juiced)
@@ -97,15 +97,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1174
+    energyKcal: 273
+    energyKj: 1143
     protein_g: 25.7
-    fat_g: 12.7
+    fat_g: 12.5
     satFat_g: 2.4
     carbs_g: 19.8
     fiber_g: 5.8
     sugar_g: 6.6
-    sodium_mg: 157
+    sodium_mg: 170
     availableCarb_g: 14
   glycemic:
     gi: 13
@@ -122,49 +122,44 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 8
     band: high
-    nrf: 75.5
+    nrf: 75.1
     nr: 83.3
-    lim: 7.8
+    lim: 8.2
     penalties:
       satFat: 4.3
-      freeSugar: 1.1
-      sodium: 2.4
+      freeSugar: 1.2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 43
+        pct: 44
       - name: "white sea fish fillet"
-        pct: 37
+        pct: 35
       - name: "limes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 77
-    vitC: 65
+    vitC: 63
     vitK: 52
-    vitB12: 47
-    vitB6: 40
-    pantothenicAcid: 35
-    copper: 35
-    potassium: 30
-    niacin: 29
-    phosphorus: 29
-    folate: 26
-    vitE: 22
-    magnesium: 22
-    thiamin: 20
-    riboflavin: 20
-    choline: 20
-    manganese: 16
-    zinc: 14
+    pantothenicAcid: 31
+    copper: 31
+    potassium: 28
+    folate: 24
+    vitB6: 22
+    vitE: 21
+    magnesium: 20
+    manganese: 15
+    riboflavin: 13
+    niacin: 13
+    thiamin: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -199,6 +194,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

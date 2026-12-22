@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 6
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch salt
@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1816
-    protein_g: 18.3
+    energyKcal: 432
+    energyKj: 1809
+    protein_g: 18.2
     fat_g: 23.4
     satFat_g: 8
-    carbs_g: 37.9
+    carbs_g: 37.8
     fiber_g: 5.4
     sugar_g: 2.3
-    sodium_mg: 973
-    availableCarb_g: 32.5
+    sodium_mg: 914
+    availableCarb_g: 32.4
   glycemic:
     gi: 65
     gl: 21
@@ -139,7 +139,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 7
@@ -147,24 +147,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 2
     band: poor
-    nrf: 16
-    nr: 34.9
-    lim: 19
+    nrf: 18.5
+    nr: 36.9
+    lim: 18.4
     penalties:
       satFat: 9.2
       freeSugar: 0
-      sodium: 9.7
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 39
       - name: "sheep's curd cheese"
         pct: 23
       - name: "extra virgin olive oil"
@@ -174,25 +174,25 @@ nutrition:
   micronutrients:
     manganese: 80
     selenium: 44
-    phosphorus: 39
+    phosphorus: 41
     riboflavin: 38
     copper: 32
     zinc: 28
+    calcium: 24
     vitB12: 22
     vitK: 21
     thiamin: 21
     magnesium: 19
+    iron: 18
     niacin: 17
     pantothenicAcid: 17
     vitB6: 17
-    calcium: 17
-    iron: 17
     vitE: 16
     choline: 14
     vitA: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 68.9
+    minimallyProcessedPct: 68.8
     ultraProcessedPct: 7.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -200,9 +200,9 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.512
+    load: 4.513
     ratios:
-      oligos: 4.47
+      oligos: 4.471
       fructose: 0.005
       polyols: 0
       lactose: 0.079
@@ -217,13 +217,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

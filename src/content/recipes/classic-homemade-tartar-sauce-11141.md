@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 250
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp capers
@@ -36,7 +36,7 @@ ingredients:
     quantity: 2
     item: pickled gherkins
     grams: 70
-    fdcId: 83130246
+    fdcId: 82011004
     matchConfidence: high
     cooking: raw
   - raw: ½ onion
@@ -86,59 +86,59 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 40
-    energyKj: 169
-    protein_g: 4.4
-    fat_g: 0.8
-    satFat_g: 0.5
-    carbs_g: 4.1
+    energyKcal: 50
+    energyKj: 210
+    protein_g: 4
+    fat_g: 2.1
+    satFat_g: 1
+    carbs_g: 3.9
     fiber_g: 0.4
     sugar_g: 3.1
     sodium_mg: 156
-    availableCarb_g: 3.7
+    availableCarb_g: 3.5
   glycemic:
-    gi: 26
+    gi: 21
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 28
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.82
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.4
-    nr: 61.6
-    lim: 28.2
+    score: 2
+    band: poor
+    nrf: 10.4
+    nr: 40
+    lim: 29.7
     penalties:
-      satFat: 6.5
-      freeSugar: 4.9
-      sodium: 16.8
+      satFat: 12.2
+      freeSugar: 4
+      sodium: 13.5
     coverage: 0.82
     energySources:
       - name: "Greek yogurt"
-        pct: 75
+        pct: 81
       - name: "onion"
-        pct: 9
+        pct: 7
       - name: "honey"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 10
+    vitB12: 13
   processing:
-    minimallyProcessedPct: 94
+    minimallyProcessedPct: 95.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -146,17 +146,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.491
+    load: 2.309
     ratios:
       oligos: 1.555
-      fructose: 0.649
+      fructose: 0.416
       polyols: 0.006
-      lactose: 1.217
+      lactose: 1.087
     perServing:
       fructan_g: 0.293
       gos_g: 0.018
-      excessFructose_g: 0.097
-      lactose_g: 1.217
+      excessFructose_g: 0.062
+      lactose_g: 1.087
       sorbitol_g: 0
       mannitol_g: 0.001
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -164,6 +164,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

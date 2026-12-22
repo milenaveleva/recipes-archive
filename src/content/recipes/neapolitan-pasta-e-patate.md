@@ -82,7 +82,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: raw
   - raw: 50 g Parmesan cheese
@@ -148,16 +148,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2579
-    protein_g: 26.6
-    fat_g: 20.1
-    satFat_g: 3.5
-    carbs_g: 88.7
+    energyKcal: 618
+    energyKj: 2585
+    protein_g: 26.5
+    fat_g: 20.4
+    satFat_g: 8.7
+    carbs_g: 88.4
     fiber_g: 11.8
-    sugar_g: 7.1
-    sodium_mg: 1470
-    availableCarb_g: 76.8
+    sugar_g: 6.8
+    sodium_mg: 1543
+    availableCarb_g: 76.5
   glycemic:
     gi: 56
     gl: 43
@@ -168,57 +168,58 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.8
-    nr: 41.3
-    lim: 13.6
+    nrf: 25.1
+    nr: 43.1
+    lim: 18
     penalties:
-      satFat: 3.1
+      satFat: 7
       freeSugar: 0.1
-      sodium: 10.4
-    coverage: 0.92
+      sodium: 10.9
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 46
       - name: "floury potatoes"
         pct: 16
       - name: "mozzarella"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 121
+    selenium: 125
     manganese: 120
     copper: 63
+    phosphorus: 42
+    vitB6: 41
     niacin: 40
-    vitB6: 39
-    phosphorus: 34
-    magnesium: 32
-    zinc: 30
-    thiamin: 28
+    zinc: 39
+    vitB12: 34
+    magnesium: 33
+    vitA: 31
+    riboflavin: 31
+    thiamin: 29
     calcium: 27
     vitC: 26
-    pantothenicAcid: 22
-    iron: 22
-    vitA: 20
-    riboflavin: 20
-    potassium: 19
-    folate: 16
-    vitE: 13
+    pantothenicAcid: 24
+    iron: 21
+    folate: 18
+    potassium: 18
+    vitE: 14
     vitK: 13
   processing:
-    minimallyProcessedPct: 74.9
+    minimallyProcessedPct: 74.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -226,23 +227,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.509
+    load: 7.384
     ratios:
       oligos: 6.819
       fructose: 0.411
       polyols: 0.7
-      lactose: 0.269
+      lactose: 0.019
     perServing:
       fructan_g: 1.331
       gos_g: 0.088
       excessFructose_g: 0.062
-      lactose_g: 0.269
+      lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0.14
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

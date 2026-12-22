@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 5½ tbsp extra virgin olive oil
@@ -133,19 +133,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2398
-    protein_g: 16.4
-    fat_g: 38.3
+    energyKcal: 586
+    energyKj: 2453
+    protein_g: 17.5
+    fat_g: 38.4
     satFat_g: 11
-    carbs_g: 45
-    fiber_g: 6.3
-    sugar_g: 5.1
-    sodium_mg: 1301
-    availableCarb_g: 37.8
+    carbs_g: 44.8
+    fiber_g: 6.6
+    sugar_g: 4.6
+    sodium_mg: 1302
+    availableCarb_g: 37.2
   glycemic:
-    gi: 61
-    gl: 23
+    gi: 60
+    gl: 22
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -165,42 +165,46 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36
-    nr: 55.5
-    lim: 19.5
+    nrf: 35.8
+    nr: 54.9
+    lim: 19.1
     penalties:
-      satFat: 9.6
+      satFat: 9.4
       freeSugar: 0
-      sodium: 9.9
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 38
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 32
       - name: "feta"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 134
-    riboflavin: 43
-    vitE: 39
-    vitB6: 26
+    manganese: 86
+    riboflavin: 47
+    vitE: 38
+    selenium: 38
+    vitB6: 33
+    copper: 32
+    phosphorus: 31
+    zinc: 29
     vitA: 25
+    thiamin: 25
+    niacin: 24
     vitB12: 21
-    magnesium: 20
-    vitK: 19
+    magnesium: 21
+    vitK: 20
+    pantothenicAcid: 19
     calcium: 18
-    phosphorus: 17
-    selenium: 17
     iron: 16
-    pantothenicAcid: 15
-    zinc: 14
-    folate: 11
+    folate: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 75.8
+    minimallyProcessedPct: 76.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,15 +212,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.896
+    load: 3.885
     ratios:
-      oligos: 3.723
+      oligos: 3.712
       fructose: 0.09
       polyols: 0.178
       lactose: 0.079
     perServing:
-      fructan_g: 0.801
-      gos_g: 0.182
+      fructan_g: 0.798
+      gos_g: 0.181
       excessFructose_g: 0.013
       lactose_g: 0.079
       sorbitol_g: 0.036

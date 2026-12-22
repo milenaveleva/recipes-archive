@@ -110,7 +110,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 50 ml water
@@ -131,7 +131,7 @@ ingredients:
     item: toasted sesame oil
     grams: 14
     milliliters: 14.7868
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: raw
   - raw: 10 g sesame seeds
@@ -155,11 +155,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 924
-    energyKj: 3868
+    energyKcal: 922
+    energyKj: 3859
     protein_g: 47
     fat_g: 44.1
-    satFat_g: 5.8
+    satFat_g: 5.9
     carbs_g: 96.2
     fiber_g: 13.4
     sugar_g: 18.5
@@ -187,11 +187,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.8
-    nr: 63
-    lim: 9.2
+    nrf: 54
+    nr: 63.4
+    lim: 9.3
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 1.8
       sodium: 4.4
     coverage: 1
@@ -216,16 +216,16 @@ nutrition:
     magnesium: 65
     niacin: 64
     zinc: 60
-    vitE: 50
+    vitE: 52
     riboflavin: 49
+    vitK: 47
     pantothenicAcid: 47
-    vitK: 46
     iron: 45
     vitA: 36
     folate: 33
     potassium: 28
   processing:
-    minimallyProcessedPct: 67.4
+    minimallyProcessedPct: 67.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

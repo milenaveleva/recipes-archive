@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 250
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 150 g ricotta
@@ -124,45 +124,45 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 837
-    energyKj: 3502
+    energyKcal: 840
+    energyKj: 3513
     protein_g: 38.6
-    fat_g: 33.9
-    satFat_g: 6.4
-    carbs_g: 94.9
+    fat_g: 34.4
+    satFat_g: 15
+    carbs_g: 94.4
     fiber_g: 13.9
-    sugar_g: 2.5
-    sodium_mg: 2036
-    availableCarb_g: 81
+    sugar_g: 2.1
+    sodium_mg: 2158
+    availableCarb_g: 80.6
   glycemic:
-    gi: 67
-    gl: 55
+    gi: 68
+    gl: 54
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: D
-    points: 12
+    points: 16
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 18.1
-    nr: 34
-    lim: 15.9
+    nrf: 15.7
+    nr: 36.2
+    lim: 20.4
     penalties:
-      satFat: 5
+      satFat: 8.9
       freeSugar: 0.3
-      sodium: 10.6
-    coverage: 0.76
+      sodium: 11.2
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 55
@@ -173,44 +173,45 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 196
+    manganese: 197
+    selenium: 70
     copper: 66
-    selenium: 63
-    thiamin: 55
-    phosphorus: 48
-    magnesium: 46
-    zinc: 43
-    niacin: 42
+    phosphorus: 61
+    zinc: 58
+    thiamin: 56
+    riboflavin: 48
+    magnesium: 47
+    niacin: 43
     calcium: 39
-    iron: 31
-    riboflavin: 28
-    folate: 27
-    vitB6: 22
+    vitB12: 35
+    folate: 30
+    iron: 30
+    vitA: 28
+    vitB6: 24
     vitK: 21
-    vitE: 17
-    pantothenicAcid: 17
-    potassium: 15
-    vitB12: 11
+    vitE: 19
+    pantothenicAcid: 19
+    potassium: 14
   processing:
-    minimallyProcessedPct: 68.5
+    minimallyProcessedPct: 68.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.507
+    load: 6.298
     ratios:
       oligos: 5.934
       fructose: 0.614
       polyols: 0
-      lactose: 0.532
+      lactose: 0.115
     perServing:
       fructan_g: 1.337
       gos_g: 0.441
       excessFructose_g: 0.092
-      lactose_g: 0.532
+      lactose_g: 0.115
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -221,7 +222,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

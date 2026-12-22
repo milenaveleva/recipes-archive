@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 500
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: steamed
   - raw: 400 ml reduced-fat coconut milk
@@ -77,7 +77,7 @@ ingredients:
     item: fish sauce
     grams: 36
     milliliters: 30
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: steamed
   - raw: 11.3 g honey
@@ -127,16 +127,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 587
-    energyKj: 2456
-    protein_g: 34.3
-    fat_g: 18.9
+    energyKcal: 575
+    energyKj: 2407
+    protein_g: 33.9
+    fat_g: 18.7
     satFat_g: 9.7
-    carbs_g: 70.1
+    carbs_g: 69.4
     fiber_g: 4
-    sugar_g: 5.2
-    sodium_mg: 1620
-    availableCarb_g: 66.1
+    sugar_g: 4.8
+    sodium_mg: 1541
+    availableCarb_g: 65.4
   glycemic:
     gi: 64
     gl: 42
@@ -147,28 +147,28 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 39.6
-    lim: 21.2
+    nrf: 18.5
+    nr: 39.4
+    lim: 20.9
     penalties:
-      satFat: 8.3
-      freeSugar: 1
-      sodium: 12
+      satFat: 8.4
+      freeSugar: 0.9
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 50
+        pct: 51
       - name: "cod fillet"
         pct: 17
       - name: "reduced-fat coconut milk"
@@ -177,43 +177,42 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 126
-    vitK: 119
-    selenium: 107
-    niacin: 49
-    vitB12: 48
-    copper: 48
-    magnesium: 46
-    phosphorus: 46
-    vitB6: 42
-    thiamin: 39
-    choline: 30
-    zinc: 27
-    iron: 26
-    pantothenicAcid: 24
-    riboflavin: 23
-    vitA: 21
-    folate: 20
-    potassium: 20
-    vitE: 18
-    vitC: 13
+    vitK: 118
+    magnesium: 44
+    copper: 44
+    selenium: 41
+    niacin: 37
+    thiamin: 32
+    vitB6: 30
+    phosphorus: 27
+    iron: 25
+    zinc: 22
+    pantothenicAcid: 21
+    vitA: 20
+    folate: 19
+    potassium: 19
+    vitE: 17
+    riboflavin: 17
+    choline: 16
+    vitC: 12
   processing:
-    minimallyProcessedPct: 82.3
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 82.7
+    ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.999
+    load: 2.982
     ratios:
-      oligos: 2.245
+      oligos: 2.228
       fructose: 1.044
       polyols: 0.465
       lactose: 0
     perServing:
-      fructan_g: 0.414
-      gos_g: 0.08
+      fructan_g: 0.412
+      gos_g: 0.078
       excessFructose_g: 0.157
       lactose_g: 0
       sorbitol_g: 0.093
@@ -224,8 +223,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

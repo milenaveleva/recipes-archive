@@ -35,7 +35,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 200
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp wasabi paste
@@ -68,72 +68,73 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1473
-    protein_g: 35.2
-    fat_g: 7.2
-    satFat_g: 1.6
+    energyKcal: 284
+    energyKj: 1187
+    protein_g: 15.1
+    fat_g: 8.2
+    satFat_g: 1.8
     carbs_g: 38.1
     fiber_g: 3
     sugar_g: 0.4
-    sodium_mg: 344
+    sodium_mg: 348
     availableCarb_g: 35.1
   glycemic:
-    gi: 56
-    gl: 20
+    gi: 68
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: A
-    points: -3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.7
-    nr: 47.2
-    lim: 6.5
+    nrf: 35
+    nr: 43.5
+    lim: 8.5
     penalties:
-      satFat: 2.3
+      satFat: 3.2
       freeSugar: 0
-      sodium: 4.2
+      sodium: 5.3
     coverage: 0.36
     energySources:
-      - name: "salmon fillet"
-        pct: 49
       - name: "short-grain brown rice"
-        pct: 45
+        pct: 56
+      - name: "salmon fillet"
+        pct: 37
+      - name: "nori sheets"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 458
-    selenium: 74
-    niacin: 73
-    phosphorus: 39
-    riboflavin: 29
-    pantothenicAcid: 28
-    magnesium: 28
-    vitB6: 26
-    thiamin: 23
-    choline: 21
-    iron: 18
-    potassium: 15
-    copper: 14
-    manganese: 11
-    vitA: 10
+    vitB12: 148
+    niacin: 29
+    vitD: 28
+    selenium: 27
+    magnesium: 25
+    phosphorus: 22
+    vitB6: 21
+    pantothenicAcid: 16
+    iron: 16
+    riboflavin: 14
+    vitE: 13
+    vitA: 11
+    thiamin: 11
+    manganese: 10
   processing:
-    minimallyProcessedPct: 49.7
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
@@ -157,6 +158,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

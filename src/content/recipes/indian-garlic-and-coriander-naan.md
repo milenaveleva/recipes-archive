@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 880
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 300 ml oat milk, unsweetened
@@ -112,7 +112,7 @@ ingredients:
     item: sunflower oil
     grams: 9.1
     milliliters: 9.85784
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 100 ml water
@@ -138,49 +138,49 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1365
-    protein_g: 11.3
-    fat_g: 5.9
-    satFat_g: 1.3
-    carbs_g: 58.7
-    fiber_g: 3
+    energyKcal: 338
+    energyKj: 1416
+    protein_g: 12.7
+    fat_g: 6.8
+    satFat_g: 1.4
+    carbs_g: 57
+    fiber_g: 8.1
     sugar_g: 3.1
-    sodium_mg: 341
-    availableCarb_g: 55.7
+    sodium_mg: 343
+    availableCarb_g: 48.9
   glycemic:
     gi: 69
-    gl: 38
+    gl: 34
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 2
-    band: poor
-    nrf: 13.5
-    nr: 20.5
+    score: 4
+    band: low
+    nrf: 29.3
+    nr: 36.2
     lim: 6.9
     penalties:
       satFat: 2
       freeSugar: 0.4
-      sodium: 4.6
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 79
+        pct: 80
       - name: "extra virgin olive oil"
         pct: 7
       - name: "plain yogurt"
@@ -188,35 +188,37 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 133
-    selenium: 84
-    copper: 36
+    manganese: 117
+    copper: 39
+    selenium: 33
     thiamin: 31
+    magnesium: 25
+    niacin: 24
     phosphorus: 24
-    niacin: 22
-    zinc: 20
-    vitB6: 18
-    riboflavin: 14
+    zinc: 24
+    iron: 17
+    vitB6: 13
     folate: 12
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.114
+    load: 5.132
     ratios:
-      oligos: 4.465
-      fructose: 0.553
+      oligos: 4.606
+      fructose: 0.309
       polyols: 0.004
       lactose: 0.739
     perServing:
-      fructan_g: 0.97
-      gos_g: 0.265
-      excessFructose_g: 0.083
+      fructan_g: 1.002
+      gos_g: 0.275
+      excessFructose_g: 0.046
       lactose_g: 0.739
       sorbitol_g: 0.001
       mannitol_g: 0

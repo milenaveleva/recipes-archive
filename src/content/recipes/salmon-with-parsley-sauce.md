@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 300
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 7 g garlic
@@ -146,15 +146,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 756
-    energyKj: 3165
-    protein_g: 92.2
-    fat_g: 40
-    satFat_g: 6.6
+    energyKcal: 551
+    energyKj: 2305
+    protein_g: 31.9
+    fat_g: 43
+    satFat_g: 7.3
     carbs_g: 9.6
     fiber_g: 1.8
     sugar_g: 5.1
-    sodium_mg: 169
+    sodium_mg: 181
     availableCarb_g: 7.8
   glycemic:
     gi: 33
@@ -165,8 +165,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 54
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -176,51 +176,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 45
-    nr: 51.5
-    lim: 6.6
+    nrf: 36
+    nr: 45.8
+    lim: 9.7
     penalties:
-      satFat: 4.3
-      freeSugar: 1.2
-      sodium: 1
+      satFat: 6.6
+      freeSugar: 1.7
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 68
+        pct: 57
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 24
       - name: "rapeseed oil"
-        pct: 9
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1131
     vitK: 362
-    niacin: 217
-    selenium: 209
-    pantothenicAcid: 86
-    phosphorus: 80
-    vitB6: 78
-    riboflavin: 66
-    thiamin: 65
-    choline: 62
-    vitC: 50
-    vitE: 39
-    potassium: 35
-    copper: 32
-    magnesium: 25
-    iron: 22
-    zinc: 19
-    vitA: 17
-    folate: 15
-    calcium: 12
-    manganese: 12
+    vitB12: 172
+    niacin: 84
+    selenium: 67
+    vitD: 66
+    vitB6: 57
+    vitC: 55
+    vitE: 55
+    pantothenicAcid: 41
+    phosphorus: 31
+    thiamin: 28
+    choline: 23
+    riboflavin: 22
+    folate: 21
+    vitA: 20
+    iron: 16
+    potassium: 16
+    copper: 16
+    magnesium: 14
   processing:
-    minimallyProcessedPct: 31.6
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
@@ -255,6 +253,7 @@ nutrition:
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

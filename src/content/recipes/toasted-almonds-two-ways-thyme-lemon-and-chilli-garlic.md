@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole blanched almonds
     grams: 400
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 4 sprigs thyme, fresh
@@ -86,19 +86,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 416
-    energyKj: 1742
-    protein_g: 18.6
-    fat_g: 36.4
-    satFat_g: 3.1
-    carbs_g: 13.5
-    fiber_g: 4.8
-    sugar_g: 2.9
-    sodium_mg: 1540
-    availableCarb_g: 8.8
+    energyKcal: 436
+    energyKj: 1822
+    protein_g: 14.5
+    fat_g: 37.8
+    satFat_g: 3.2
+    carbs_g: 16.6
+    fiber_g: 8.8
+    sugar_g: 3.4
+    sodium_mg: 1528
+    availableCarb_g: 7.8
   glycemic:
-    gi: 28
-    gl: 2
+    gi: 16
+    gl: 1
     giBand: low
     glBand: low
     glBasis: portion
@@ -116,30 +116,38 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.7
-    nr: 57.6
-    lim: 19.9
+    nrf: 43.6
+    nr: 62.6
+    lim: 19
     penalties:
-      satFat: 3.8
+      satFat: 3.6
       freeSugar: 0.1
-      sodium: 16.1
+      sodium: 15.3
     coverage: 1
     energySources:
       - name: "whole blanched almonds"
-        pct: 88
+        pct: 89
       - name: "chilli oil"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 89
-    magnesium: 47
-    calcium: 15
-    iron: 13
+    vitE: 116
+    copper: 79
+    manganese: 67
+    riboflavin: 57
+    magnesium: 44
+    phosphorus: 21
+    zinc: 20
+    niacin: 15
+    iron: 15
+    calcium: 14
     vitC: 11
-    potassium: 10
+    thiamin: 11
+    potassium: 11
+    vitB6: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -149,15 +157,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.244
+    load: 5.254
     ratios:
-      oligos: 5.184
+      oligos: 5.193
       fructose: 0.107
       polyols: 0.013
       lactose: 0
     perServing:
-      fructan_g: 1.102
-      gos_g: 0.093
+      fructan_g: 1.105
+      gos_g: 0.094
       excessFructose_g: 0.016
       lactose_g: 0
       sorbitol_g: 0.003

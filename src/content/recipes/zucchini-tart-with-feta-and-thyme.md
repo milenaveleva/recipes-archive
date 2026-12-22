@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 200
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 5½ tbsp extra virgin olive oil
@@ -135,19 +135,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 811
-    energyKj: 3392
-    protein_g: 32.7
-    fat_g: 54.1
-    satFat_g: 16.8
-    carbs_g: 54.9
-    fiber_g: 12.2
-    sugar_g: 4.2
-    sodium_mg: 1411
-    availableCarb_g: 42.7
+    energyKcal: 825
+    energyKj: 3450
+    protein_g: 31.7
+    fat_g: 54.8
+    satFat_g: 16.9
+    carbs_g: 55.1
+    fiber_g: 8.1
+    sugar_g: 3.8
+    sodium_mg: 1410
+    availableCarb_g: 47
   glycemic:
-    gi: 50
-    gl: 21
+    gi: 51
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
@@ -155,76 +155,75 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 2
     band: poor
-    nrf: 19.6
-    nr: 37.5
-    lim: 17.9
+    nrf: 17.1
+    nr: 34.8
+    lim: 17.7
     penalties:
-      satFat: 10.4
+      satFat: 10.2
       freeSugar: 0
-      sodium: 7.6
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "whole spelt flour"
-        pct: 27
+        pct: 29
       - name: "feta"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 85
-    riboflavin: 73
-    selenium: 59
-    phosphorus: 57
-    copper: 56
-    zinc: 49
+    riboflavin: 69
+    selenium: 50
     vitB12: 42
-    vitE: 37
-    vitB6: 35
-    pantothenicAcid: 33
+    vitE: 38
+    phosphorus: 35
     calcium: 33
-    magnesium: 30
+    zinc: 30
     vitC: 29
     iron: 29
-    thiamin: 27
-    vitK: 24
-    folate: 24
+    magnesium: 29
+    pantothenicAcid: 27
+    vitB6: 27
     choline: 24
     vitA: 22
+    vitK: 22
+    copper: 21
+    manganese: 19
+    folate: 16
     potassium: 16
-    niacin: 10
+    thiamin: 11
   processing:
-    minimallyProcessedPct: 70.9
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 71.4
+    ultraProcessedPct: 3.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.63
+    load: 5.423
     ratios:
       oligos: 4.301
-      fructose: 2.511
+      fructose: 2.096
       polyols: 0.001
       lactose: 0.147
     perServing:
       fructan_g: 0.774
       gos_g: 0.45
-      excessFructose_g: 0.377
+      excessFructose_g: 0.314
       lactose_g: 0.147
       sorbitol_g: 0
       mannitol_g: 0
@@ -237,8 +236,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

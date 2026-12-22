@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 30
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 30 g sesame seeds
@@ -115,7 +115,7 @@ ingredients:
     note: for frying
     grams: 92.1
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.15
     cooking: fried
@@ -163,16 +163,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 717
-    energyKj: 3000
-    protein_g: 26.1
+    energyKcal: 720
+    energyKj: 3014
+    protein_g: 26.4
     fat_g: 40.9
-    satFat_g: 5.5
+    satFat_g: 5.6
     carbs_g: 74.1
-    fiber_g: 19
-    sugar_g: 9.6
+    fiber_g: 19.1
+    sugar_g: 9.4
     sodium_mg: 1187
-    availableCarb_g: 55.1
+    availableCarb_g: 55
   glycemic:
     gi: 35
     gl: 19
@@ -199,7 +199,7 @@ nutrition:
     nr: 52.6
     lim: 11.2
     penalties:
-      satFat: 3.8
+      satFat: 3.9
       freeSugar: 0.2
       sodium: 7.2
     coverage: 1
@@ -214,24 +214,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 193
-    copper: 126
-    manganese: 92
+    copper: 133
+    manganese: 115
     vitC: 59
-    thiamin: 55
+    thiamin: 59
+    folate: 53
     magnesium: 53
-    folate: 52
+    zinc: 49
     iron: 46
-    zinc: 44
-    phosphorus: 40
-    vitE: 38
+    phosphorus: 44
+    vitE: 39
+    selenium: 34
     potassium: 33
-    selenium: 27
-    vitB6: 25
-    pantothenicAcid: 23
-    riboflavin: 22
+    vitB6: 27
+    niacin: 24
+    pantothenicAcid: 24
+    riboflavin: 23
     calcium: 21
-    niacin: 19
-    choline: 11
+    choline: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -241,9 +241,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.597
+    load: 16.594
     ratios:
-      oligos: 14.553
+      oligos: 14.55
       fructose: 3.337
       polyols: 0.751
       lactose: 0

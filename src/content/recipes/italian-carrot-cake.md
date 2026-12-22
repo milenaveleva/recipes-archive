@@ -74,7 +74,7 @@ ingredients:
     unit: g
     item: ground almonds
     grams: 200
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 80 g whole spelt flour
@@ -83,7 +83,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 80
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 2½ tsp baking powder
@@ -108,16 +108,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1334
-    protein_g: 13.3
-    fat_g: 18.8
+    energyKcal: 326
+    energyKj: 1366
+    protein_g: 11.9
+    fat_g: 19.3
     satFat_g: 5.5
-    carbs_g: 29
-    fiber_g: 4
-    sugar_g: 17.5
-    sodium_mg: 251
-    availableCarb_g: 25.1
+    carbs_g: 30
+    fiber_g: 4.7
+    sugar_g: 17.6
+    sodium_mg: 247
+    availableCarb_g: 25.3
   glycemic:
     gi: 49
     gl: 12
@@ -125,53 +125,54 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 37.1
-    nr: 57.5
-    lim: 20.3
+    nrf: 38.7
+    nr: 58.5
+    lim: 19.8
     penalties:
-      satFat: 8.7
-      freeSugar: 8.2
-      sodium: 3.4
+      satFat: 8.5
+      freeSugar: 8.1
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "ground almonds"
-        pct: 34
+        pct: 35
       - name: "cream cheese"
-        pct: 22
+        pct: 21
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 55
-    vitE: 32
-    phosphorus: 21
-    magnesium: 19
-    selenium: 18
-    riboflavin: 17
+    vitE: 40
+    riboflavin: 34
+    copper: 29
+    phosphorus: 24
+    manganese: 23
+    selenium: 19
+    magnesium: 18
     calcium: 16
-    choline: 13
-    pantothenicAcid: 12
+    pantothenicAcid: 14
+    choline: 14
     vitB12: 12
-    manganese: 12
-    copper: 11
+    zinc: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 75.9
+    minimallyProcessedPct: 76.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,16 +180,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.372
+    load: 7.323
     ratios:
-      oligos: 1.471
-      fructose: 5.589
+      oligos: 1.474
+      fructose: 5.54
       polyols: 0.5
       lactose: 1.094
     perServing:
-      fructan_g: 0.316
+      fructan_g: 0.317
       gos_g: 0.065
-      excessFructose_g: 0.838
+      excessFructose_g: 0.831
       lactose_g: 1.094
       sorbitol_g: 0
       mannitol_g: 0.1
@@ -201,9 +202,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

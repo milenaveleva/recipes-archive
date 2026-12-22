@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 50
-    fdcId: 81001079
+    fdcId: 9000124
     matchConfidence: medium
     cooking: baked
   - raw: 1½ tsp vanilla extract
@@ -110,24 +110,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2331
-    protein_g: 9.6
-    fat_g: 31.3
+    energyKcal: 560
+    energyKj: 2344
+    protein_g: 9.9
+    fat_g: 31.4
     satFat_g: 3.6
-    carbs_g: 67.1
-    fiber_g: 10.6
-    sugar_g: 26.6
-    sodium_mg: 292
-    availableCarb_g: 56.5
+    carbs_g: 66.9
+    fiber_g: 10.8
+    sugar_g: 26.9
+    sodium_mg: 303
+    availableCarb_g: 56.1
   glycemic:
-    gi: 56
+    gi: 57
     gl: 32
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 30
   nutriScore:
     grade: C
     points: 4
@@ -141,17 +141,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.8
-    nr: 24.9
-    lim: 10.1
+    nrf: 16
+    nr: 26.2
+    lim: 10.2
     penalties:
       satFat: 3.2
-      freeSugar: 4.6
-      sodium: 2.3
+      freeSugar: 4.7
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 32
+        pct: 31
       - name: "whole-wheat filo pastry"
         pct: 23
       - name: "extra virgin olive oil"
@@ -159,34 +159,37 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 71
-    manganese: 62
-    vitE: 24
+    copper: 74
+    manganese: 74
+    vitE: 26
     vitC: 22
-    magnesium: 15
-    zinc: 15
-    thiamin: 12
-    vitB6: 12
-    phosphorus: 11
+    zinc: 17
+    thiamin: 16
+    magnesium: 16
+    vitB6: 14
+    selenium: 14
+    phosphorus: 13
+    niacin: 12
+    iron: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 5.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.777
+    load: 23.727
     ratios:
-      oligos: 1.401
-      fructose: 23.076
+      oligos: 1.412
+      fructose: 23.021
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.263
-      gos_g: 0.156
-      excessFructose_g: 3.461
+      fructan_g: 0.265
+      gos_g: 0.157
+      excessFructose_g: 3.453
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

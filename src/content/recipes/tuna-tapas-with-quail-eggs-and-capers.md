@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: cottage cheese
     grams: 100
-    fdcId: 173417
+    fdcId: 172179
     matchConfidence: high
     cooking: raw
   - raw: 1 sprig dill, fresh
@@ -136,7 +136,7 @@ ingredients:
     quantity: 1
     item: whole-wheat baguette
     grams: 250
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch salt
@@ -161,84 +161,83 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 587
-    protein_g: 10.9
-    fat_g: 4.1
-    satFat_g: 1
-    carbs_g: 14.7
-    fiber_g: 2.3
-    sugar_g: 2.2
-    sodium_mg: 320
-    availableCarb_g: 12.5
+    energyKcal: 139
+    energyKj: 583
+    protein_g: 9.4
+    fat_g: 3.8
+    satFat_g: 0.9
+    carbs_g: 16.8
+    fiber_g: 1.7
+    sugar_g: 0.8
+    sodium_mg: 284
+    availableCarb_g: 15.1
   glycemic:
-    gi: 60
-    gl: 7
+    gi: 63
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.2
-    nr: 47.5
-    lim: 15.3
+    score: 3
+    band: low
+    nrf: 23.1
+    nr: 35.4
+    lim: 12.2
     penalties:
-      satFat: 3.6
-      freeSugar: 1.7
-      sodium: 9.9
+      satFat: 3.3
+      freeSugar: 0.1
+      sodium: 8.9
     coverage: 0.95
     energySources:
       - name: "whole-wheat baguette"
-        pct: 56
+        pct: 54
       - name: "tuna in oil"
         pct: 18
-      - name: "egg"
-        pct: 6
+      - name: "cottage cheese"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 40
-    manganese: 30
-    vitB12: 20
-    niacin: 19
-    thiamin: 12
-    riboflavin: 12
-    phosphorus: 12
-    vitK: 11
-    copper: 11
+    selenium: 44
+    vitB12: 19
+    niacin: 18
+    thiamin: 15
+    riboflavin: 14
+    folate: 13
+    phosphorus: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 14.6
-    ultraProcessedPct: 56.2
-    band: highly-processed
+    minimallyProcessedPct: 14.7
+    ultraProcessedPct: 0
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.194
+    load: 1.297
     ratios:
-      oligos: 1.029
-      fructose: 2.426
+      oligos: 1.023
+      fructose: 0.051
       polyols: 0
-      lactose: 0.506
+      lactose: 0.497
     perServing:
-      fructan_g: 0.189
-      gos_g: 0.063
-      excessFructose_g: 0.364
-      lactose_g: 0.506
+      fructan_g: 0.188
+      gos_g: 0.062
+      excessFructose_g: 0.008
+      lactose_g: 0.497
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

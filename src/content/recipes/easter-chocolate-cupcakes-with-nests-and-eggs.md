@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 65 g Dutch-process cocoa powder, unsweetened (45 g for the batter, 20 g for the topping)
@@ -52,7 +52,7 @@ ingredients:
     item: sunflower oil
     grams: 55.3
     milliliters: 60
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 150 g honey
@@ -154,19 +154,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1443
-    protein_g: 5.7
-    fat_g: 24.3
+    energyKcal: 346
+    energyKj: 1448
+    protein_g: 5.9
+    fat_g: 24.4
     satFat_g: 8.9
-    carbs_g: 27.8
-    fiber_g: 2.6
+    carbs_g: 27.6
+    fiber_g: 3.2
     sugar_g: 16.8
     sodium_mg: 97
-    availableCarb_g: 25.2
+    availableCarb_g: 24.4
   glycemic:
     gi: 59
-    gl: 15
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -174,7 +174,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -185,8 +185,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.3
-    nr: 26.3
+    nrf: 5.2
+    nr: 28.3
     lim: 23
     penalties:
       satFat: 12.9
@@ -204,16 +204,16 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 49
-    manganese: 34
-    vitE: 26
-    selenium: 17
-    magnesium: 14
-    iron: 12
+    manganese: 33
+    vitE: 27
+    magnesium: 16
+    iron: 13
     phosphorus: 12
     zinc: 11
+    selenium: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 55.7
+    minimallyProcessedPct: 55.9
     ultraProcessedPct: 26.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -221,16 +221,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.25
+    load: 6.23
     ratios:
-      oligos: 0.851
-      fructose: 5.575
+      oligos: 0.867
+      fructose: 5.548
       polyols: 0
       lactose: 0.498
     perServing:
-      fructan_g: 0.108
-      gos_g: 0.104
-      excessFructose_g: 0.836
+      fructan_g: 0.111
+      gos_g: 0.105
+      excessFructose_g: 0.832
       lactose_g: 0.498
       sorbitol_g: 0
       mannitol_g: 0
@@ -243,13 +243,10 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

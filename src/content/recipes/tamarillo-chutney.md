@@ -69,7 +69,7 @@ ingredients:
     item: white wine vinegar
     grams: 60
     milliliters: 60
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: boiled
   - raw: 1 apple, peeled and coarsely grated
@@ -100,15 +100,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 683
+    energyKcal: 162
+    energyKj: 679
     protein_g: 3.1
     fat_g: 3.6
     satFat_g: 0.5
     carbs_g: 31.7
     fiber_g: 7.5
     sugar_g: 22.5
-    sodium_mg: 63
+    sodium_mg: 4
     availableCarb_g: 23.8
   glycemic:
     gi: 44
@@ -125,20 +125,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.1
-    nr: 64.3
-    lim: 18.3
+    score: 7
+    band: high
+    nrf: 48.1
+    nr: 64.9
+    lim: 16.8
     penalties:
       satFat: 1.5
-      freeSugar: 15.1
-      sodium: 1.7
+      freeSugar: 15.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "tamarillos"
@@ -161,16 +161,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.865
+    load: 19.863
     ratios:
       oligos: 5.468
-      fructose: 16.451
-      polyols: 0.68
+      fructose: 16.448
+      polyols: 0.681
       lactose: 0
     perServing:
       fructan_g: 1.038
       gos_g: 0.056
-      excessFructose_g: 2.468
+      excessFructose_g: 2.467
       lactose_g: 0
       sorbitol_g: 0.136
       mannitol_g: 0

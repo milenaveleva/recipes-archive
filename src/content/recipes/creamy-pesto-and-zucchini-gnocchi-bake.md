@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 40 g Parmesan
@@ -108,18 +108,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2473
-    protein_g: 19.5
-    fat_g: 33.3
+    energyKcal: 578
+    energyKj: 2418
+    protein_g: 18.4
+    fat_g: 32.7
     satFat_g: 9.2
-    carbs_g: 56.1
+    carbs_g: 55.3
     fiber_g: 5.3
     sugar_g: 8.9
-    sodium_mg: 1036
-    availableCarb_g: 50.8
+    sodium_mg: 1008
+    availableCarb_g: 50
   glycemic:
-    gi: 53
+    gi: 54
     gl: 27
     giBand: low
     glBand: medium
@@ -139,42 +139,41 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.2
-    nr: 40.6
-    lim: 15.4
+    nrf: 25.4
+    nr: 41
+    lim: 15.5
     penalties:
-      satFat: 7.8
+      satFat: 7.9
       freeSugar: 0
       sodium: 7.6
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 37
+        pct: 38
       - name: "green pesto"
         pct: 26
       - name: "mozzarella"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 52
-    vitK: 51
+    vitK: 50
     vitC: 49
-    calcium: 28
+    calcium: 25
     copper: 25
-    phosphorus: 22
-    riboflavin: 20
-    vitB12: 20
+    riboflavin: 23
     manganese: 20
-    magnesium: 17
+    phosphorus: 19
+    vitA: 18
     zinc: 17
-    vitA: 15
-    selenium: 14
+    magnesium: 16
+    vitB12: 15
     potassium: 13
-    vitB6: 11
-    folate: 10
+    vitB6: 12
+    folate: 11
   processing:
-    minimallyProcessedPct: 14.3
+    minimallyProcessedPct: 14.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

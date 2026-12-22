@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 400
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
@@ -62,27 +62,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1085
-    protein_g: 24
-    fat_g: 15.5
-    satFat_g: 9.8
+    energyKcal: 283
+    energyKj: 1185
+    protein_g: 23
+    fat_g: 18.6
+    satFat_g: 11
     carbs_g: 5.3
     fiber_g: 0.2
-    sugar_g: 3.6
-    sodium_mg: 523
-    availableCarb_g: 5
+    sugar_g: 4.1
+    sodium_mg: 524
+    availableCarb_g: 5.1
   glycemic:
-    gi: 17
+    gi: 19
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -92,35 +92,35 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
-    nrf: 21
-    nr: 48.7
-    lim: 27.8
+    score: 2
+    band: poor
+    nrf: 12.1
+    nr: 39.6
+    lim: 27.5
     penalties:
-      satFat: 19
+      satFat: 19.4
       freeSugar: 0
-      sodium: 8.8
+      sodium: 8
     coverage: 1
     energySources:
       - name: "Edam cheese"
-        pct: 69
+        pct: 64
       - name: "Greek yogurt"
-        pct: 28
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 54
-    calcium: 40
-    selenium: 37
-    riboflavin: 33
+    vitB12: 63
+    calcium: 39
+    riboflavin: 37
     phosphorus: 33
-    zinc: 23
-    vitA: 22
-    pantothenicAcid: 13
+    selenium: 32
+    zinc: 22
+    vitA: 12
+    pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 30.6
+    minimallyProcessedPct: 36.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -128,17 +128,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.98
+    load: 5.824
     ratios:
       oligos: 4.479
       fructose: 0.081
       polyols: 0
-      lactose: 2.92
+      lactose: 2.608
     perServing:
       fructan_g: 0.879
       gos_g: 0.017
       excessFructose_g: 0.012
-      lactose_g: 2.92
+      lactose_g: 2.608
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

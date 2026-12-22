@@ -111,7 +111,7 @@ ingredients:
     item: orange
     note: in wedges, to garnish
     grams: 140
-    fdcId: 169918
+    fdcId: 169097
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw

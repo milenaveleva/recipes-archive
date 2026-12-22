@@ -107,7 +107,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: raw
   - raw: 30 g cashews
@@ -138,16 +138,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2437
+    energyKcal: 584
+    energyKj: 2441
     protein_g: 17.5
-    fat_g: 24.1
-    satFat_g: 4.3
-    carbs_g: 75.9
+    fat_g: 24.3
+    satFat_g: 7.8
+    carbs_g: 75.7
     fiber_g: 4.8
-    sugar_g: 8.5
-    sodium_mg: 864
-    availableCarb_g: 69.9
+    sugar_g: 8.3
+    sodium_mg: 912
+    availableCarb_g: 69.7
   glycemic:
     gi: 61
     gl: 43
@@ -158,26 +158,26 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 7
     band: high
-    nrf: 50.8
-    nr: 61.3
-    lim: 10.5
+    nrf: 48.8
+    nr: 62.5
+    lim: 13.7
     penalties:
-      satFat: 3.9
+      satFat: 6.7
       freeSugar: 0.2
-      sodium: 6.4
-    coverage: 0.96
+      sodium: 6.8
+    coverage: 1
     energySources:
       - name: "brown arborio rice"
         pct: 50
@@ -190,24 +190,26 @@ nutrition:
   micronutrients:
     vitC: 164
     manganese: 145
-    vitB6: 49
+    vitB6: 50
     copper: 48
     magnesium: 38
     thiamin: 34
+    vitA: 33
+    phosphorus: 33
+    vitE: 31
     niacin: 31
-    vitE: 30
-    pantothenicAcid: 30
-    phosphorus: 28
-    vitA: 25
-    zinc: 24
-    riboflavin: 21
+    pantothenicAcid: 31
+    zinc: 30
+    riboflavin: 29
+    vitB12: 21
     calcium: 20
-    folate: 16
+    folate: 17
     vitK: 15
-    iron: 15
+    iron: 14
     potassium: 13
+    selenium: 10
   processing:
-    minimallyProcessedPct: 80.3
+    minimallyProcessedPct: 80.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,23 +217,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.872
+    load: 7.788
     ratios:
       oligos: 7.611
       fructose: 0.127
       polyols: 0.213
-      lactose: 0.182
+      lactose: 0.015
     perServing:
       fructan_g: 1.323
       gos_g: 0.284
       excessFructose_g: 0.019
-      lactose_g: 0.182
+      lactose_g: 0.015
       sorbitol_g: 0.043
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

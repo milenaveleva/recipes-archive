@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: peaches
     grams: 500
-    fdcId: 88004037
+    fdcId: 169928
     matchConfidence: high
     cooking: baked
   - raw: 150 g whole-wheat semolina
@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: whole-wheat semolina
     grams: 150
-    fdcId: 94720223
+    fdcId: 89000113
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -85,7 +85,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 10
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 2½ tsp vanilla extract
@@ -136,101 +136,100 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1729
-    protein_g: 12.3
+    energyKcal: 401
+    energyKj: 1679
+    protein_g: 11.7
     fat_g: 16.9
-    satFat_g: 2.7
-    carbs_g: 55.8
-    fiber_g: 5.5
-    sugar_g: 19.8
-    sodium_mg: 271
-    availableCarb_g: 49.4
+    satFat_g: 2.6
+    carbs_g: 52.6
+    fiber_g: 4.7
+    sugar_g: 22.3
+    sodium_mg: 207
+    availableCarb_g: 47.6
   glycemic:
-    gi: 61
-    gl: 30
+    gi: 62
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 51
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 17.5
-    nr: 30.6
-    lim: 13
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 33.3
+    lim: 12.7
     penalties:
       satFat: 3.2
-      freeSugar: 7
-      sodium: 2.9
+      freeSugar: 7.2
+      sodium: 2.2
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "whole-wheat semolina"
-        pct: 21
+        pct: 19
       - name: "whole-wheat flour"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 62
-    copper: 35
-    vitE: 27
+    manganese: 36
     phosphorus: 26
-    selenium: 23
-    zinc: 17
-    riboflavin: 16
-    magnesium: 15
-    vitK: 13
-    pantothenicAcid: 13
-    iron: 13
-    choline: 12
-    thiamin: 11
-    niacin: 11
+    copper: 26
+    vitE: 25
+    selenium: 22
+    magnesium: 20
+    riboflavin: 15
+    choline: 13
+    calcium: 13
+    iron: 12
+    zinc: 12
+    pantothenicAcid: 11
+    niacin: 10
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 96.3
+    ultraProcessedPct: 3.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.547
+    load: 8.869
     ratios:
-      oligos: 4.048
-      fructose: 7.722
-      polyols: 0.771
+      oligos: 3.801
+      fructose: 6.055
+      polyols: 0.883
       lactose: 0.06
     perServing:
-      fructan_g: 0.807
-      gos_g: 0.241
-      excessFructose_g: 1.158
+      fructan_g: 0.755
+      gos_g: 0.233
+      excessFructose_g: 0.908
       lactose_g: 0.06
-      sorbitol_g: 0.167
-      mannitol_g: 0.142
+      sorbitol_g: 0.25
+      mannitol_g: 0.103
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

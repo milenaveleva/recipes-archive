@@ -78,7 +78,7 @@ ingredients:
     note: for shallow-frying
     grams: 92.1
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -103,11 +103,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1191
+    energyKcal: 284
+    energyKj: 1188
     protein_g: 11.1
     fat_g: 16.1
-    satFat_g: 2.1
+    satFat_g: 2.3
     carbs_g: 25.2
     fiber_g: 4.9
     sugar_g: 3.6
@@ -123,7 +123,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -135,11 +135,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 55.7
-    lim: 13.4
+    nrf: 42.8
+    nr: 56.5
+    lim: 13.7
     penalties:
-      satFat: 3.7
+      satFat: 4
       freeSugar: 0
       sodium: 9.7
     coverage: 1
@@ -147,14 +147,14 @@ nutrition:
       - name: "sunflower oil"
         pct: 36
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 33
       - name: "eggs"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 62
-    vitE: 35
+    vitE: 37
     copper: 30
     vitC: 29
     selenium: 27

@@ -43,7 +43,7 @@ ingredients:
     quantity: 1
     item: whole-wheat tortilla
     grams: 50
-    fdcId: 87007258
+    fdcId: 174081
     matchConfidence: high
     cooking: fried
   - raw: 30 g reduced-fat Edam cheese, grated
@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: sunflower oil
     grams: 10
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch salt
@@ -85,26 +85,26 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 508
-    energyKj: 2128
+    energyKj: 2124
     protein_g: 26.8
-    fat_g: 31.2
-    satFat_g: 10.2
-    carbs_g: 28.3
-    fiber_g: 4.5
-    sugar_g: 3.4
-    sodium_mg: 864
-    availableCarb_g: 23.9
+    fat_g: 32.8
+    satFat_g: 11.8
+    carbs_g: 26
+    fiber_g: 5.9
+    sugar_g: 2.9
+    sodium_mg: 893
+    availableCarb_g: 20.1
   glycemic:
-    gi: 48
-    gl: 11
+    gi: 44
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 6
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -116,17 +116,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.4
-    nr: 47.3
-    lim: 17.9
+    nrf: 30.2
+    nr: 49.8
+    lim: 19.6
     penalties:
-      satFat: 10
-      freeSugar: 0.5
-      sodium: 7.4
+      satFat: 11.6
+      freeSugar: 0.3
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "whole-wheat tortilla"
-        pct: 30
+        pct: 31
       - name: "eggs"
         pct: 28
       - name: "reduced-fat Edam cheese"
@@ -134,28 +134,30 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 83
-    selenium: 64
-    riboflavin: 49
-    choline: 48
+    selenium: 98
+    vitK: 86
+    riboflavin: 60
+    choline: 49
+    phosphorus: 45
     vitB12: 42
-    vitE: 39
+    vitE: 41
+    thiamin: 41
+    folate: 37
     vitA: 35
-    phosphorus: 31
-    calcium: 29
+    calcium: 35
+    zinc: 33
+    copper: 30
     pantothenicAcid: 28
-    zinc: 24
-    iron: 21
+    vitB6: 26
+    iron: 22
     magnesium: 21
-    folate: 20
-    vitB6: 17
-    copper: 15
+    niacin: 18
     vitC: 14
     manganese: 14
-    potassium: 13
+    potassium: 11
     vitD: 10
   processing:
-    minimallyProcessedPct: 48.3
+    minimallyProcessedPct: 48.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -163,15 +165,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.806
+    load: 1.811
     ratios:
-      oligos: 1.262
+      oligos: 1.267
       fructose: 1.087
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.23
-      gos_g: 0.107
+      fructan_g: 0.231
+      gos_g: 0.108
       excessFructose_g: 0.163
       lactose_g: 0
       sorbitol_g: 0
@@ -182,9 +184,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

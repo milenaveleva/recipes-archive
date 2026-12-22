@@ -22,7 +22,7 @@ ingredients:
     item: gomolya cheese
     note: fresh Hungarian cheese
     grams: 250
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -114,24 +114,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 655
-    energyKj: 2743
-    protein_g: 31.6
-    fat_g: 24.2
-    satFat_g: 10.2
-    carbs_g: 78.4
+    energyKcal: 629
+    energyKj: 2633
+    protein_g: 29.4
+    fat_g: 23.1
+    satFat_g: 10.1
+    carbs_g: 76.9
     fiber_g: 12.1
     sugar_g: 3.4
-    sodium_mg: 898
-    availableCarb_g: 66.3
+    sodium_mg: 841
+    availableCarb_g: 64.8
   glycemic:
-    gi: 67
-    gl: 45
+    gi: 68
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 9
@@ -146,46 +146,46 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.3
-    nr: 38.4
-    lim: 14.1
+    nrf: 24.6
+    nr: 38.9
+    lim: 14.3
     penalties:
-      satFat: 7.7
-      freeSugar: 0.4
-      sodium: 6
+      satFat: 8
+      freeSugar: 0.5
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 59
       - name: "gomolya cheese"
-        pct: 29
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 164
-    selenium: 63
-    copper: 58
-    phosphorus: 50
+    copper: 57
+    selenium: 51
     thiamin: 48
-    zinc: 48
-    magnesium: 39
+    zinc: 47
+    phosphorus: 45
+    magnesium: 38
     niacin: 35
-    vitB12: 33
-    riboflavin: 29
-    folate: 29
-    calcium: 29
-    iron: 28
-    vitB6: 18
-    vitA: 15
-    pantothenicAcid: 14
-    vitE: 13
-    potassium: 13
+    riboflavin: 34
+    folate: 31
+    iron: 26
+    vitB12: 24
+    calcium: 22
+    vitA: 21
+    vitB6: 20
+    pantothenicAcid: 15
+    vitE: 14
+    potassium: 12
   processing:
-    minimallyProcessedPct: 68.9
-    ultraProcessedPct: 2.6
-    band: moderately-processed
+    minimallyProcessedPct: 71.8
+    ultraProcessedPct: 2.7
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

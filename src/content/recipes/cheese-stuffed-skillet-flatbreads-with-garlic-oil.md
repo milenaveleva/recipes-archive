@@ -93,7 +93,7 @@ ingredients:
     item: mozzarella
     note: grated
     grams: 100
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: fried
   - raw: 2¼ tbsp extra virgin olive oil
@@ -127,24 +127,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 646
-    energyKj: 2702
-    protein_g: 27.5
-    fat_g: 34.3
+    energyKcal: 635
+    energyKj: 2658
+    protein_g: 26.6
+    fat_g: 33.9
     satFat_g: 14.7
-    carbs_g: 57.3
+    carbs_g: 56.7
     fiber_g: 8.1
     sugar_g: 2.3
-    sodium_mg: 1101
-    availableCarb_g: 49.2
+    sodium_mg: 1078
+    availableCarb_g: 48.6
   glycemic:
-    gi: 66
+    gi: 67
     gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: D
     points: 15
@@ -160,16 +160,16 @@ nutrition:
     score: 2
     band: poor
     nrf: 15.9
-    nr: 34.7
-    lim: 18.8
+    nr: 34.8
+    lim: 18.9
     penalties:
-      satFat: 11.4
+      satFat: 11.5
       freeSugar: 0
       sodium: 7.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 43
+        pct: 44
       - name: "trappista cheese"
         pct: 23
       - name: "extra virgin olive oil"
@@ -178,24 +178,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 118
-    phosphorus: 57
-    selenium: 52
-    calcium: 45
-    zinc: 45
-    vitK: 43
+    phosphorus: 56
+    selenium: 47
+    zinc: 44
+    vitK: 42
+    calcium: 42
     copper: 41
-    vitB12: 32
     magnesium: 30
-    riboflavin: 27
+    riboflavin: 29
+    vitB12: 29
     thiamin: 26
     niacin: 24
-    iron: 21
+    iron: 20
+    vitA: 17
     vitE: 17
-    vitA: 15
-    vitB6: 14
+    vitB6: 15
     pantothenicAcid: 13
+    folate: 10
   processing:
-    minimallyProcessedPct: 65.6
+    minimallyProcessedPct: 66.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

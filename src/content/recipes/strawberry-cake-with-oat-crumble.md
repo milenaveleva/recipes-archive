@@ -143,7 +143,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 20
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 2 pinches salt
@@ -158,18 +158,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1031
-    protein_g: 5.4
+    energyKcal: 247
+    energyKj: 1034
+    protein_g: 5.3
     fat_g: 12.1
     satFat_g: 1.3
-    carbs_g: 30.5
-    fiber_g: 3.6
-    sugar_g: 11.3
+    carbs_g: 30.6
+    fiber_g: 3.7
+    sugar_g: 11.4
     sodium_mg: 90
     availableCarb_g: 26.9
   glycemic:
-    gi: 63
+    gi: 62
     gl: 17
     giBand: medium
     glBand: medium
@@ -183,23 +183,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 25.4
-    nr: 37
+    nrf: 25.8
+    nr: 37.3
     lim: 11.5
     penalties:
       satFat: 2.6
-      freeSugar: 7.4
+      freeSugar: 7.3
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 31
       - name: "rapeseed oil"
         pct: 24
       - name: "honey"
@@ -207,12 +207,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 41
+    manganese: 43
     vitC: 22
+    copper: 17
     vitE: 16
-    copper: 14
     phosphorus: 13
-    selenium: 12
+    selenium: 13
     magnesium: 11
   processing:
     minimallyProcessedPct: 98.5
@@ -246,7 +246,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

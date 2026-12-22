@@ -50,7 +50,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -97,7 +97,7 @@ ingredients:
     unit: g
     item: fresh mozzarella
     grams: 250
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
@@ -122,18 +122,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2235
+    energyKcal: 536
+    energyKj: 2244
     protein_g: 19.4
-    fat_g: 26.6
-    satFat_g: 1.8
-    carbs_g: 57.3
+    fat_g: 27.1
+    satFat_g: 10.5
+    carbs_g: 56.9
     fiber_g: 4.9
-    sugar_g: 9.4
-    sodium_mg: 672
-    availableCarb_g: 52.4
+    sugar_g: 9
+    sodium_mg: 793
+    availableCarb_g: 52
   glycemic:
-    gi: 52
+    gi: 53
     gl: 27
     giBand: low
     glBand: medium
@@ -141,27 +141,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 3
-    band: low
-    nrf: 20.6
-    nr: 28
-    lim: 7.4
+    score: 2
+    band: poor
+    nrf: 15.3
+    nr: 31.6
+    lim: 16.2
     penalties:
-      satFat: 1.9
+      satFat: 9.8
       freeSugar: 0
-      sodium: 5.5
-    coverage: 0.87
+      sodium: 6.4
+    coverage: 1
     energySources:
       - name: "potato gnocchi"
         pct: 41
@@ -172,17 +172,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 28
-    calcium: 20
+    vitB12: 44
+    vitE: 30
+    riboflavin: 24
+    vitA: 21
+    calcium: 21
     vitK: 19
+    zinc: 18
+    phosphorus: 17
     copper: 17
+    vitB6: 15
     vitC: 13
     manganese: 12
-    vitB6: 11
     magnesium: 11
-    potassium: 11
   processing:
-    minimallyProcessedPct: 25.6
+    minimallyProcessedPct: 25.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,26 +194,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.878
+    load: 16.67
     ratios:
       oligos: 16.077
       fructose: 1.185
       polyols: 0
-      lactose: 0.417
+      lactose: 0
     perServing:
       fructan_g: 3.095
       gos_g: 0.12
       excessFructose_g: 0.178
-      lactose_g: 0.417
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

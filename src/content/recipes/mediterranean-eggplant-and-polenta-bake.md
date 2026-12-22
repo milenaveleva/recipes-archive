@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 1 onion
@@ -161,18 +161,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2784
-    protein_g: 24.7
-    fat_g: 35.4
-    satFat_g: 12.2
-    carbs_g: 67.8
+    energyKcal: 645
+    energyKj: 2697
+    protein_g: 22.9
+    fat_g: 34.5
+    satFat_g: 12.1
+    carbs_g: 66.6
     fiber_g: 11.3
     sugar_g: 16.4
-    sodium_mg: 1836
-    availableCarb_g: 56.4
+    sodium_mg: 1790
+    availableCarb_g: 55.2
   glycemic:
-    gi: 50
+    gi: 51
     gl: 28
     giBand: low
     glBand: medium
@@ -193,47 +193,47 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 39.5
-    lim: 21.1
+    nrf: 18.5
+    nr: 39.9
+    lim: 21.5
     penalties:
-      satFat: 9.1
+      satFat: 9.4
       freeSugar: 0
-      sodium: 12
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "polenta"
-        pct: 26
-      - name: "mozzarella"
-        pct: 22
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
+      - name: "mozzarella"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 53
     manganese: 50
-    phosphorus: 40
-    selenium: 38
-    calcium: 37
-    vitE: 33
-    zinc: 32
+    phosphorus: 37
+    riboflavin: 36
+    vitE: 34
+    calcium: 32
     thiamin: 31
-    riboflavin: 31
-    vitK: 30
-    vitB6: 30
-    vitB12: 30
+    vitB6: 31
+    zinc: 31
+    vitK: 29
     magnesium: 29
+    selenium: 28
     niacin: 26
-    iron: 22
-    pantothenicAcid: 21
+    vitB12: 23
+    pantothenicAcid: 22
+    vitA: 21
+    iron: 21
     potassium: 20
-    vitA: 16
     vitC: 16
-    folate: 15
+    folate: 16
   processing:
-    minimallyProcessedPct: 56.4
-    ultraProcessedPct: 8.5
+    minimallyProcessedPct: 58.2
+    ultraProcessedPct: 8.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -257,6 +257,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

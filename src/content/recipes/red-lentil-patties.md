@@ -60,7 +60,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 clove garlic
@@ -88,7 +88,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 200
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
@@ -143,24 +143,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2236
-    protein_g: 26.2
-    fat_g: 10.5
-    satFat_g: 1.7
-    carbs_g: 89.1
-    fiber_g: 15.9
-    sugar_g: 4.1
+    energyKcal: 543
+    energyKj: 2270
+    protein_g: 25.6
+    fat_g: 10.9
+    satFat_g: 1.8
+    carbs_g: 89.2
+    fiber_g: 13.5
+    sugar_g: 3.8
     sodium_mg: 97
-    availableCarb_g: 73.1
+    availableCarb_g: 75.7
   glycemic:
     gi: 50
-    gl: 36
+    gl: 38
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: -3
@@ -168,15 +168,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 6
     band: moderate
-    nrf: 46
-    nr: 48.4
+    nrf: 43.3
+    nr: 45.8
     lim: 2.4
     penalties:
       satFat: 1.6
@@ -187,30 +187,30 @@ nutrition:
       - name: "red lentils"
         pct: 40
       - name: "whole-grain spelt flour"
-        pct: 25
+        pct: 26
       - name: "potatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 98
-    copper: 97
+    copper: 76
+    manganese: 58
     iron: 37
-    vitB6: 36
-    phosphorus: 35
-    zinc: 35
-    thiamin: 32
-    folate: 26
-    magnesium: 26
+    vitB6: 31
+    magnesium: 25
     vitC: 23
+    thiamin: 23
+    zinc: 23
+    folate: 22
+    phosphorus: 22
     vitA: 21
     potassium: 21
-    selenium: 18
-    pantothenicAcid: 17
-    riboflavin: 16
-    vitE: 15
-    vitK: 13
-    niacin: 13
+    vitE: 16
+    riboflavin: 14
+    pantothenicAcid: 13
+    selenium: 13
+    vitK: 12
+    niacin: 11
     choline: 11
   processing:
     minimallyProcessedPct: 96.7
@@ -221,16 +221,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.504
+    load: 8.38
     ratios:
       oligos: 8.071
-      fructose: 0.594
+      fructose: 0.346
       polyols: 0.2
       lactose: 0.072
     perServing:
       fructan_g: 1.28
       gos_g: 0.826
-      excessFructose_g: 0.089
+      excessFructose_g: 0.052
       lactose_g: 0.072
       sorbitol_g: 0
       mannitol_g: 0.04
@@ -245,7 +245,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

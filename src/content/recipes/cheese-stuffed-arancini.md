@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 100
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: fried
   - raw: 2 eggs
@@ -94,7 +94,7 @@ ingredients:
     item: sunflower oil, for frying
     note: about 40 g absorbed
     grams: 40
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp salt
@@ -119,16 +119,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2227
-    protein_g: 21.7
-    fat_g: 23.6
-    satFat_g: 7.5
-    carbs_g: 58.4
+    energyKcal: 521
+    energyKj: 2180
+    protein_g: 20.8
+    fat_g: 23.1
+    satFat_g: 7.6
+    carbs_g: 57.8
     fiber_g: 4.4
     sugar_g: 1.4
-    sodium_mg: 992
-    availableCarb_g: 54
+    sodium_mg: 969
+    availableCarb_g: 53.4
   glycemic:
     gi: 69
     gl: 37
@@ -136,7 +136,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: C
     points: 7
@@ -144,18 +144,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 34.1
-    lim: 15.5
+    nrf: 18.9
+    nr: 34.6
+    lim: 15.7
     penalties:
-      satFat: 7
+      satFat: 7.3
       freeSugar: 0.4
       sodium: 8.1
     coverage: 0.49
@@ -165,29 +165,30 @@ nutrition:
       - name: "sunflower oil, for frying"
         pct: 17
       - name: "mozzarella"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
-    selenium: 45
-    phosphorus: 37
-    vitE: 33
+    selenium: 40
+    vitE: 35
+    phosphorus: 35
     magnesium: 28
-    calcium: 27
-    vitB12: 24
-    riboflavin: 22
+    riboflavin: 24
+    calcium: 24
+    vitB12: 21
     zinc: 21
-    copper: 18
+    copper: 17
+    vitA: 15
     iron: 15
     thiamin: 14
     choline: 14
-    vitA: 12
+    pantothenicAcid: 13
     niacin: 12
-    pantothenicAcid: 12
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 64.9
-    ultraProcessedPct: 11.8
+    minimallyProcessedPct: 66.2
+    ultraProcessedPct: 12.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -211,11 +212,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: red cherry tomatoes
     grams: 100
-    fdcId: 81006183
+    fdcId: 84009190
     matchConfidence: high
     cooking: baked
   - raw: 40 g feta cheese
@@ -126,16 +126,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1806
-    protein_g: 20.2
+    energyKcal: 429
+    energyKj: 1795
+    protein_g: 20.1
     fat_g: 13.5
     satFat_g: 4.3
-    carbs_g: 62.1
-    fiber_g: 8.2
-    sugar_g: 4
-    sodium_mg: 372
-    availableCarb_g: 53.9
+    carbs_g: 61.4
+    fiber_g: 8.3
+    sugar_g: 3.6
+    sodium_mg: 373
+    availableCarb_g: 53.2
   glycemic:
     gi: 49
     gl: 26
@@ -143,7 +143,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: B
     points: 1
@@ -158,17 +158,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
-    nr: 39.9
+    nrf: 30.1
+    nr: 38.9
     lim: 8.8
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 65
+        pct: 66
       - name: "eggs"
         pct: 17
       - name: "feta cheese"
@@ -177,27 +177,27 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 145
-    manganese: 109
-    copper: 47
-    riboflavin: 36
+    manganese: 111
+    copper: 49
+    riboflavin: 37
     zinc: 32
-    niacin: 30
-    phosphorus: 30
+    niacin: 31
+    phosphorus: 31
+    pantothenicAcid: 28
     vitK: 27
-    pantothenicAcid: 27
     magnesium: 25
+    iron: 23
+    thiamin: 22
     choline: 22
-    iron: 22
-    thiamin: 21
     vitB12: 21
-    vitB6: 19
-    folate: 16
-    vitA: 15
-    vitC: 12
-    vitE: 12
+    vitB6: 20
+    folate: 18
+    vitA: 13
+    vitE: 11
+    vitC: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 91.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -205,14 +205,14 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.275
+    load: 1.274
     ratios:
-      oligos: 0.572
+      oligos: 0.57
       fructose: 0.987
       polyols: 0.001
       lactose: 0.004
     perServing:
-      fructan_g: 0.143
+      fructan_g: 0.142
       gos_g: 0.027
       excessFructose_g: 0.148
       lactose_g: 0.004
@@ -222,12 +222,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

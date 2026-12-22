@@ -22,7 +22,7 @@ ingredients:
     item: Dijon mustard
     grams: 15
     milliliters: 14.7868
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -42,7 +42,7 @@ ingredients:
     item: sunflower oil
     grams: 184.3
     milliliters: 200
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
@@ -58,15 +58,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 421
-    energyKj: 1761
-    protein_g: 0.1
-    fat_g: 46.2
-    satFat_g: 4.1
+    energyKj: 1760
+    protein_g: 0.3
+    fat_g: 46.5
+    satFat_g: 4.7
     carbs_g: 1.8
     fiber_g: 0.2
-    sugar_g: 1.6
-    sodium_mg: 81
-    availableCarb_g: 1.7
+    sugar_g: 1.7
+    sodium_mg: 126
+    availableCarb_g: 1.6
   glycemic:
     gi: 64
     gl: 1
@@ -76,35 +76,35 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 29.1
-    lim: 5.7
+    nrf: 24.1
+    nr: 31
+    lim: 6.9
     penalties:
-      satFat: 4.9
+      satFat: 5.6
       freeSugar: 0
-      sodium: 0.8
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 98
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 120
+    vitE: 126
   processing:
-    minimallyProcessedPct: 99.5
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -130,7 +130,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

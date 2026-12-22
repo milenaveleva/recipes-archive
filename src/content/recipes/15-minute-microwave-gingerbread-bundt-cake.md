@@ -81,7 +81,7 @@ ingredients:
     item: dark chocolate
     note: 85 % cocoa
     grams: 100
-    fdcId: 95567626
+    fdcId: 170273
     matchConfidence: high
     cooking: raw
   - raw: 5 g freeze-dried strawberries, to decorate
@@ -97,59 +97,61 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 489
-    protein_g: 4.9
-    fat_g: 3.9
-    satFat_g: 2.1
-    carbs_g: 17
-    fiber_g: 2.4
-    sugar_g: 7.8
-    sodium_mg: 61
-    availableCarb_g: 14.6
+    energyKcal: 124
+    energyKj: 518
+    protein_g: 5.2
+    fat_g: 5
+    satFat_g: 2.5
+    carbs_g: 15.6
+    fiber_g: 2.7
+    sugar_g: 5.3
+    sodium_mg: 62
+    availableCarb_g: 12.9
   glycemic:
-    gi: 61
-    gl: 9
-    giBand: medium
+    gi: 55
+    gl: 7
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 57
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 13.5
-    nr: 36
-    lim: 22.5
+    score: 3
+    band: low
+    nrf: 21
+    nr: 40.2
+    lim: 19.1
     penalties:
-      satFat: 8.9
-      freeSugar: 11.4
-      sodium: 2.3
-    coverage: 0.81
+      satFat: 10.2
+      freeSugar: 6.7
+      sodium: 2.2
+    coverage: 0.99
     energySources:
       - name: "dark chocolate"
-        pct: 45
+        pct: 48
       - name: "gluten-free flour"
-        pct: 18
+        pct: 17
       - name: "vegan protein powder"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    iron: 12
+    copper: 22
+    iron: 16
+    manganese: 16
   processing:
-    minimallyProcessedPct: 11.3
-    ultraProcessedPct: 88.7
+    minimallyProcessedPct: 10.6
+    ultraProcessedPct: 89.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

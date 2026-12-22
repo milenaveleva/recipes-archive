@@ -82,7 +82,7 @@ ingredients:
     note: drained
     grams: 30
     milliliters: 29.5736
-    fdcId: 82020066
+    fdcId: 169214
     matchConfidence: medium
     cooking: raw
   - raw: 2 eggs
@@ -124,16 +124,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2468
+    energyKcal: 584
+    energyKj: 2444
     protein_g: 25.4
-    fat_g: 8.9
+    fat_g: 8.8
     satFat_g: 2.2
-    carbs_g: 98.4
-    fiber_g: 10.2
-    sugar_g: 21.9
-    sodium_mg: 2900
-    availableCarb_g: 88.2
+    carbs_g: 97.3
+    fiber_g: 10.1
+    sugar_g: 22.2
+    sodium_mg: 2895
+    availableCarb_g: 87.3
   glycemic:
     gi: 49
     gl: 43
@@ -149,19 +149,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 43.3
-    lim: 28.9
+    nrf: 14.3
+    nr: 43.4
+    lim: 29.1
     penalties:
       satFat: 1.9
-      freeSugar: 5.6
-      sodium: 21.4
+      freeSugar: 5.7
+      sodium: 21.6
     coverage: 1
     energySources:
       - name: "whole-wheat udon noodles"
@@ -182,19 +182,19 @@ nutrition:
     phosphorus: 39
     zinc: 37
     niacin: 36
-    folate: 36
-    pantothenicAcid: 34
+    folate: 34
+    pantothenicAcid: 33
     vitB12: 32
     iron: 28
     thiamin: 27
-    vitB6: 25
     choline: 25
     vitC: 24
+    vitB6: 24
     vitK: 15
     potassium: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 65.3
+    minimallyProcessedPct: 65.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -202,18 +202,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.758
+    load: 5.709
     ratios:
-      oligos: 5.322
+      oligos: 5.316
       fructose: 0.325
-      polyols: 0.547
+      polyols: 0.46
       lactose: 0
     perServing:
       fructan_g: 1.05
-      gos_g: 0.159
+      gos_g: 0.158
       excessFructose_g: 0.049
       lactose_g: 0
-      sorbitol_g: 0.109
+      sorbitol_g: 0.092
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

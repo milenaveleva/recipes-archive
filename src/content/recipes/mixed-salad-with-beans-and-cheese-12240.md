@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 50
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 40 g cheddar
@@ -87,7 +87,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 50
-    fdcId: 168397
+    fdcId: 169214
     matchConfidence: medium
     cooking: raw
   - raw: 50 g sun-dried tomatoes
@@ -152,23 +152,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1024
-    energyKj: 4284
-    protein_g: 38.6
-    fat_g: 51.4
+    energyKj: 4286
+    protein_g: 39.1
+    fat_g: 51.2
     satFat_g: 16.9
-    carbs_g: 114.3
-    fiber_g: 16.1
-    sugar_g: 65.9
-    sodium_mg: 845
-    availableCarb_g: 98.2
+    carbs_g: 114.6
+    fiber_g: 16.6
+    sugar_g: 65.6
+    sodium_mg: 897
+    availableCarb_g: 97.9
   glycemic:
-    gi: 54
+    gi: 55
     gl: 53
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: C
     points: 8
@@ -184,12 +184,12 @@ nutrition:
     score: 3
     band: low
     nrf: 22.9
-    nr: 42.8
-    lim: 19.8
+    nr: 43
+    lim: 20.1
     penalties:
       satFat: 8.2
       freeSugar: 8
-      sodium: 3.6
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -201,29 +201,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 116
-    vitK: 93
-    manganese: 78
-    phosphorus: 60
-    riboflavin: 53
-    potassium: 53
-    calcium: 50
-    iron: 48
-    zinc: 48
-    vitA: 46
-    folate: 46
-    thiamin: 45
-    magnesium: 45
+    copper: 118
+    manganese: 82
+    phosphorus: 61
+    riboflavin: 56
+    potassium: 55
+    magnesium: 53
+    calcium: 52
+    iron: 50
+    zinc: 49
+    folate: 48
+    thiamin: 43
+    vitK: 40
     vitB12: 38
     selenium: 38
     niacin: 37
     vitB6: 36
-    pantothenicAcid: 33
-    vitC: 31
+    pantothenicAcid: 35
+    vitA: 34
     vitE: 31
+    vitC: 27
     choline: 20
   processing:
-    minimallyProcessedPct: 70.6
+    minimallyProcessedPct: 70.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -231,18 +231,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.38
+    load: 46.151
     ratios:
-      oligos: 4.567
-      fructose: 43.245
-      polyols: 0.828
+      oligos: 4.441
+      fructose: 43.011
+      polyols: 0.895
       lactose: 0.048
     perServing:
       fructan_g: 0.698
-      gos_g: 0.632
-      excessFructose_g: 6.487
+      gos_g: 0.607
+      excessFructose_g: 6.452
       lactose_g: 0.048
-      sorbitol_g: 0.166
+      sorbitol_g: 0.179
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: parsley root
     grams: 150
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -116,23 +116,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 179
-    energyKj: 749
-    protein_g: 4.8
-    fat_g: 8
+    energyKj: 750
+    protein_g: 5.1
+    fat_g: 8.1
     satFat_g: 1
-    carbs_g: 24.4
-    fiber_g: 4.8
-    sugar_g: 7.5
+    carbs_g: 23.6
+    fiber_g: 3.8
+    sugar_g: 6.8
     sodium_mg: 176
-    availableCarb_g: 18.8
+    availableCarb_g: 19
   glycemic:
-    gi: 42
-    gl: 8
+    gi: 46
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 38
   nutriScore:
     grade: A
     points: -2
@@ -140,18 +140,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 8
-    band: high
-    nrf: 84.1
-    nr: 91.5
-    lim: 7.4
+    score: 9
+    band: excellent
+    nrf: 92.8
+    nr: 100.3
+    lim: 7.5
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0.5
       sodium: 4.3
     coverage: 1
@@ -166,42 +166,37 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 46
-    manganese: 27
-    vitK: 24
-    vitC: 23
-    vitB6: 22
-    vitE: 21
-    copper: 21
-    potassium: 15
-    folate: 13
-    iron: 12
-    magnesium: 12
-    riboflavin: 11
-    niacin: 11
-    thiamin: 10
-    phosphorus: 10
+    vitC: 33
+    vitE: 25
+    manganese: 24
+    vitB6: 20
+    copper: 18
+    vitK: 17
+    potassium: 16
+    iron: 14
+    magnesium: 13
   processing:
-    minimallyProcessedPct: 57.5
-    ultraProcessedPct: 42.5
+    minimallyProcessedPct: 57.6
+    ultraProcessedPct: 42.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.876
+    load: 7.888
     ratios:
-      oligos: 6.902
-      fructose: 0.183
-      polyols: 1.763
+      oligos: 6.406
+      fructose: 0.433
+      polyols: 2.532
       lactose: 0
     perServing:
-      fructan_g: 1.143
-      gos_g: 0.237
-      excessFructose_g: 0.028
+      fructan_g: 1.046
+      gos_g: 0.235
+      excessFructose_g: 0.065
       lactose_g: 0
       sorbitol_g: 0.055
-      mannitol_g: 0.65
+      mannitol_g: 0.958
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

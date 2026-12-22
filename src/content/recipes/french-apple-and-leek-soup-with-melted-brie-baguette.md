@@ -106,7 +106,7 @@ ingredients:
     item: whole-wheat baguette
     note: 250 g
     grams: 250
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -121,24 +121,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2072
-    protein_g: 18
-    fat_g: 22.4
-    satFat_g: 8.7
-    carbs_g: 58.5
-    fiber_g: 7.7
-    sugar_g: 16.6
-    sodium_mg: 1148
-    availableCarb_g: 50.1
+    energyKcal: 487
+    energyKj: 2038
+    protein_g: 15.4
+    fat_g: 20.9
+    satFat_g: 8.2
+    carbs_g: 62.5
+    fiber_g: 6.6
+    sugar_g: 13.9
+    sodium_mg: 1098
+    availableCarb_g: 55.2
   glycemic:
-    gi: 59
-    gl: 30
+    gi: 60
+    gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 65
   nutriScore:
     grade: C
     points: 3
@@ -146,71 +146,71 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 3
-    band: low
-    nrf: 24.8
-    nr: 44.8
-    lim: 20
+    score: 2
+    band: poor
+    nrf: 19.8
+    nr: 38.2
+    lim: 18.4
     penalties:
-      satFat: 8.8
-      freeSugar: 1.1
-      sodium: 10.1
+      satFat: 8.5
+      freeSugar: 0.2
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 32
+        pct: 31
       - name: "brie"
-        pct: 27
+        pct: 28
       - name: "leeks"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 87
-    vitK: 59
-    selenium: 41
-    copper: 39
-    vitE: 33
-    thiamin: 32
-    vitB6: 31
-    riboflavin: 30
-    calcium: 29
-    folate: 26
-    iron: 26
-    niacin: 23
-    magnesium: 23
-    phosphorus: 22
+    vitK: 55
+    selenium: 48
+    thiamin: 39
+    folate: 39
+    copper: 37
+    riboflavin: 34
+    vitB6: 29
+    manganese: 28
+    vitE: 23
+    calcium: 23
     vitA: 21
-    zinc: 21
-    pantothenicAcid: 18
+    niacin: 21
+    iron: 20
+    magnesium: 19
+    phosphorus: 19
+    zinc: 18
     vitC: 14
     vitB12: 14
-    potassium: 11
+    pantothenicAcid: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 31.3
-    ultraProcessedPct: 39.5
-    band: highly-processed
+    minimallyProcessedPct: 31.8
+    ultraProcessedPct: 7.8
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.56
+    load: 45.17
     ratios:
-      oligos: 34.432
-      fructose: 25.124
+      oligos: 34.42
+      fructose: 20.374
       polyols: 1.125
-      lactose: 0.006
+      lactose: 0
     perServing:
-      fructan_g: 6.565
-      gos_g: 0.415
-      excessFructose_g: 3.769
-      lactose_g: 0.006
+      fructan_g: 6.563
+      gos_g: 0.413
+      excessFructose_g: 3.056
+      lactose_g: 0
       sorbitol_g: 0.225
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

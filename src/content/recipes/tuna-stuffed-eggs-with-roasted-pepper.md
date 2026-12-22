@@ -29,7 +29,7 @@ ingredients:
     item: tuna in water, drained
     note: 120 g
     grams: 120
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: medium
     cooking: raw
   - raw: 70 g Greek yogurt
@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: pitted green olives
     grams: 30
-    fdcId: 332791
+    fdcId: 82013033
     matchConfidence: high
     cooking: raw
   - raw: 170 g red bell pepper
@@ -158,16 +158,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1392
-    protein_g: 28.8
+    energyKcal: 321
+    energyKj: 1345
+    protein_g: 26.1
     fat_g: 18.7
     satFat_g: 4.7
-    carbs_g: 13.7
-    fiber_g: 2.9
+    carbs_g: 13.5
+    fiber_g: 2.8
     sugar_g: 7.3
-    sodium_mg: 677
-    availableCarb_g: 10
+    sodium_mg: 582
+    availableCarb_g: 9.9
   glycemic:
     gi: 16
     gl: 2
@@ -183,55 +183,55 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 8
     band: high
-    nrf: 71
-    nr: 87.3
-    lim: 16.3
+    nrf: 72.9
+    nr: 88.4
+    lim: 15.5
     penalties:
-      satFat: 7.1
+      satFat: 7.2
       freeSugar: 0.4
-      sodium: 8.8
-    coverage: 1
+      sodium: 7.9
+    coverage: 0.95
     energySources:
       - name: "eggs"
-        pct: 32
-      - name: "tuna in water, drained"
-        pct: 19
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
+      - name: "tuna in water, drained"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 142
-    vitB12: 120
+    selenium: 130
     vitC: 118
-    niacin: 51
-    riboflavin: 46
-    vitB6: 36
-    choline: 35
+    vitB12: 98
+    riboflavin: 47
+    niacin: 45
+    vitB6: 38
+    choline: 38
     vitA: 29
     pantothenicAcid: 29
-    vitE: 27
-    phosphorus: 27
+    phosphorus: 26
+    vitE: 25
     vitK: 21
-    folate: 20
-    copper: 20
+    copper: 21
     manganese: 19
+    folate: 18
+    iron: 17
     zinc: 17
-    vitD: 16
-    iron: 15
-    magnesium: 12
-    potassium: 12
-    thiamin: 10
+    vitD: 11
+    thiamin: 11
+    magnesium: 11
+    potassium: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 73.7
+    minimallyProcessedPct: 76.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,14 +239,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.057
+    load: 8.058
     ratios:
-      oligos: 7.333
+      oligos: 7.334
       fructose: 0.383
       polyols: 0.151
       lactose: 0.913
     perServing:
-      fructan_g: 1.401
+      fructan_g: 1.402
       gos_g: 0.065
       excessFructose_g: 0.057
       lactose_g: 0.913

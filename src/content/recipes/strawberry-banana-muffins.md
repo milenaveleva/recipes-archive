@@ -88,7 +88,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 125
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 70 g whole-wheat flour
@@ -97,7 +97,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 70
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp baking powder
@@ -112,16 +112,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 474
-    protein_g: 3.4
-    fat_g: 4.2
-    satFat_g: 0.5
-    carbs_g: 16.4
-    fiber_g: 2.1
-    sugar_g: 3
-    sodium_mg: 53
-    availableCarb_g: 14.3
+    energyKcal: 117
+    energyKj: 491
+    protein_g: 3.7
+    fat_g: 4.3
+    satFat_g: 0.6
+    carbs_g: 16.3
+    fiber_g: 2.2
+    sugar_g: 2.8
+    sodium_mg: 54
+    availableCarb_g: 14.1
   glycemic:
     gi: 65
     gl: 9
@@ -132,20 +132,20 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 39.3
-    lim: 5.3
+    nrf: 33.8
+    nr: 39
+    lim: 5.2
     penalties:
       satFat: 2.4
       freeSugar: 0.8
@@ -153,31 +153,36 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 49
+        pct: 51
       - name: "rapeseed oil"
-        pct: 23
-      - name: "eggs"
-        pct: 11
+        pct: 22
+      - name: "banana"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 29
+    selenium: 12
+    phosphorus: 10
+    copper: 10
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.248
+    load: 1.244
     ratios:
-      oligos: 1.022
+      oligos: 1.018
       fructose: 0.452
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.223
-      gos_g: 0.061
+      gos_g: 0.06
       excessFructose_g: 0.068
       lactose_g: 0
       sorbitol_g: 0
@@ -192,7 +197,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

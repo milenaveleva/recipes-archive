@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 150
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 30 g honey (10 g for the dough, 20 g for the coating)
@@ -69,7 +69,7 @@ ingredients:
     unit: g
     item: dark chocolate
     grams: 100
-    fdcId: 170272
+    fdcId: 170273
     matchConfidence: high
     cooking: boiled
   - raw: 130 ml plant-based cooking cream
@@ -90,7 +90,7 @@ ingredients:
     note: for frying
     grams: 50
     milliliters: 600
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch salt
@@ -116,91 +116,90 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2646
-    protein_g: 10.8
-    fat_g: 44.8
-    satFat_g: 10.1
-    carbs_g: 48.7
-    fiber_g: 4
-    sugar_g: 16.1
-    sodium_mg: 85
-    availableCarb_g: 44.7
+    energyKcal: 642
+    energyKj: 2688
+    protein_g: 11.9
+    fat_g: 46.4
+    satFat_g: 10.9
+    carbs_g: 46.2
+    fiber_g: 7.4
+    sugar_g: 12.9
+    sodium_mg: 89
+    availableCarb_g: 38.8
   glycemic:
-    gi: 66
-    gl: 29
+    gi: 61
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 14
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 9.8
-    nr: 23.3
-    lim: 13.4
+    nrf: 17.1
+    nr: 30
+    lim: 12.9
     penalties:
-      satFat: 8
-      freeSugar: 4.9
+      satFat: 8.5
+      freeSugar: 3.8
       sodium: 0.6
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 23
       - name: "whole-wheat flour"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 93
-    vitE: 63
-    selenium: 60
-    copper: 59
+    manganese: 92
+    copper: 75
+    vitE: 65
+    selenium: 33
+    iron: 29
+    magnesium: 28
+    zinc: 23
     phosphorus: 22
-    zinc: 19
-    magnesium: 16
-    iron: 15
     thiamin: 14
     riboflavin: 14
+    niacin: 14
+    pantothenicAcid: 13
     choline: 13
     vitK: 12
-    niacin: 12
-    pantothenicAcid: 12
-    vitB6: 12
-    vitB12: 10
+    vitB12: 11
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 30.7
+    minimallyProcessedPct: 69
+    ultraProcessedPct: 31
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.959
+    load: 3.832
     ratios:
-      oligos: 2.389
-      fructose: 2.726
+      oligos: 2.46
+      fructose: 2.601
       polyols: 0.001
-      lactose: 0.078
+      lactose: 0
     perServing:
-      fructan_g: 0.411
-      gos_g: 0.237
-      excessFructose_g: 0.409
-      lactose_g: 0.078
+      fructan_g: 0.427
+      gos_g: 0.243
+      excessFructose_g: 0.39
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -210,13 +209,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

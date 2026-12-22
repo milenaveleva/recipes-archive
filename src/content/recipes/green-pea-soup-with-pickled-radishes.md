@@ -66,7 +66,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp ume plum vinegar
@@ -155,8 +155,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 216
-    energyKj: 903
+    energyKcal: 215
+    energyKj: 901
     protein_g: 7.6
     fat_g: 7.4
     satFat_g: 0.8
@@ -180,18 +180,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 7
     band: high
-    nrf: 56.2
-    nr: 75.7
-    lim: 19.5
+    nrf: 56.6
+    nr: 76.4
+    lim: 19.7
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 1.6
       sodium: 16.2
     coverage: 1
@@ -211,7 +211,7 @@ nutrition:
     manganese: 24
     vitB6: 23
     vitK: 21
-    vitE: 19
+    vitE: 20
     niacin: 17
     folate: 17
     riboflavin: 15

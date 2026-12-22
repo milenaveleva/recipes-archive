@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: desiccated coconut
     grams: 80
-    fdcId: 168585
+    fdcId: 170170
     matchConfidence: medium
     cooking: raw
   - raw: 20 g ground poppy seeds
@@ -60,7 +60,7 @@ ingredients:
     item: coconut cream
     grams: 45
     milliliters: 45
-    fdcId: 94383025
+    fdcId: 170580
     matchConfidence: medium
     cooking: raw
   - raw: 60 ml honey
@@ -111,50 +111,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 649
-    protein_g: 1.5
-    fat_g: 13.1
-    satFat_g: 6.1
-    carbs_g: 9.5
-    fiber_g: 0.7
-    sugar_g: 6.9
+    energyKcal: 158
+    energyKj: 663
+    protein_g: 1.7
+    fat_g: 13.3
+    satFat_g: 6.4
+    carbs_g: 9.8
+    fiber_g: 1.9
+    sugar_g: 7.5
     sodium_mg: 4
-    availableCarb_g: 8.8
+    availableCarb_g: 7.8
   glycemic:
-    gi: 52
+    gi: 58
     gl: 5
-    giBand: low
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 82
   nutriScore:
     grade: E
-    points: 22
+    points: 19
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -14.7
-    nr: 15.9
-    lim: 30.6
+    nrf: -9.2
+    nr: 19.1
+    lim: 28.3
     penalties:
-      satFat: 19.7
-      freeSugar: 10.8
+      satFat: 20.1
+      freeSugar: 8.2
       sodium: 0.1
-    coverage: 0.77
+    coverage: 1
     energySources:
       - name: "desiccated coconut"
-        pct: 32
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,21 +168,21 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.387
+    load: 3.458
     ratios:
-      oligos: 0.798
+      oligos: 0.815
       fructose: 2.732
-      polyols: 0.256
+      polyols: 0.319
       lactose: 0
     perServing:
-      fructan_g: 0.085
-      gos_g: 0.154
+      fructan_g: 0.089
+      gos_g: 0.155
       excessFructose_g: 0.41
       lactose_g: 0
-      sorbitol_g: 0.051
+      sorbitol_g: 0.064
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -193,14 +193,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

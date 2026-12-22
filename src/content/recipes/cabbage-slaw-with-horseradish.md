@@ -56,7 +56,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: raw
   - raw: 20 g honey
@@ -90,10 +90,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 77
-    energyKj: 324
+    energyKj: 322
     protein_g: 1.5
     fat_g: 3.6
-    satFat_g: 0.3
+    satFat_g: 0.4
     carbs_g: 11
     fiber_g: 2.9
     sugar_g: 7.9
@@ -120,12 +120,12 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 99
-    nr: 116.9
-    lim: 17.9
+    nrf: 99.7
+    nr: 118
+    lim: 18.3
     penalties:
-      satFat: 2.2
-      freeSugar: 10.6
+      satFat: 2.5
+      freeSugar: 10.7
       sodium: 5.1
     coverage: 1
     energySources:
@@ -141,7 +141,7 @@ nutrition:
     vitK: 115
     vitC: 48
     folate: 13
-    vitE: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -172,7 +172,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

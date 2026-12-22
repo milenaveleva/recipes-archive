@@ -83,23 +83,23 @@ ingredients:
     item: almonds
     grams: 9
     milliliters: 14.7868
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1870
-    protein_g: 9
-    fat_g: 15.7
+    energyKcal: 449
+    energyKj: 1881
+    protein_g: 8.5
+    fat_g: 15.9
     satFat_g: 8.2
-    carbs_g: 78.1
-    fiber_g: 13
+    carbs_g: 78.5
+    fiber_g: 13.5
     sugar_g: 51.6
-    sodium_mg: 9
-    availableCarb_g: 65.1
+    sodium_mg: 8
+    availableCarb_g: 65
   glycemic:
-    gi: 51
+    gi: 50
     gl: 33
     giBand: low
     glBand: medium
@@ -119,9 +119,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.9
-    nr: 65.2
-    lim: 9.3
+    nrf: 56.5
+    nr: 65.8
+    lim: 9.2
     penalties:
       satFat: 9.2
       freeSugar: 0
@@ -129,7 +129,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 24
+        pct: 23
       - name: "mango"
         pct: 20
       - name: "dragon fruit"
@@ -138,20 +138,20 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 94
-    manganese: 63
-    copper: 55
-    folate: 44
-    vitB6: 43
-    magnesium: 41
-    pantothenicAcid: 34
-    vitE: 30
-    potassium: 30
-    thiamin: 19
-    riboflavin: 19
-    niacin: 19
+    manganese: 71
+    copper: 65
+    folate: 45
+    vitB6: 44
+    magnesium: 40
+    pantothenicAcid: 35
+    vitE: 34
+    potassium: 31
+    riboflavin: 27
+    thiamin: 21
+    niacin: 21
+    phosphorus: 17
     iron: 16
-    phosphorus: 13
-    zinc: 12
+    zinc: 14
     vitA: 10
   processing:
     minimallyProcessedPct: 89.3
@@ -164,7 +164,7 @@ nutrition:
     lowFodmap: false
     load: 33.515
     ratios:
-      oligos: 2.943
+      oligos: 2.944
       fructose: 31.645
       polyols: 0.398
       lactose: 0

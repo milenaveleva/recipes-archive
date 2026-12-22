@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 300
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 220 ml almond milk, unsweetened
@@ -151,24 +151,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1192
-    protein_g: 9.3
-    fat_g: 12.3
+    energyKcal: 287
+    energyKj: 1202
+    protein_g: 8.8
+    fat_g: 12.5
     satFat_g: 5.6
-    carbs_g: 35.6
+    carbs_g: 36.1
     fiber_g: 3.1
-    sugar_g: 12.5
+    sugar_g: 12.4
     sodium_mg: 135
-    availableCarb_g: 32.5
+    availableCarb_g: 33
   glycemic:
-    gi: 63
-    gl: 21
+    gi: 59
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 44
   nutriScore:
     grade: C
     points: 4
@@ -182,13 +182,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.9
-    nr: 25.5
-    lim: 17.7
+    nrf: 8.1
+    nr: 25.7
+    lim: 17.6
     penalties:
       satFat: 9.8
       freeSugar: 5.8
-      sodium: 2.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -200,25 +200,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 47
-    copper: 32
-    phosphorus: 18
-    selenium: 18
-    iron: 10
-    magnesium: 10
-    zinc: 10
+    copper: 17
+    manganese: 13
+    phosphorus: 12
+    iron: 11
+    magnesium: 11
   processing:
-    minimallyProcessedPct: 78.7
-    ultraProcessedPct: 21.3
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 21.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.237
+    load: 4.238
     ratios:
-      oligos: 1.294
+      oligos: 1.297
       fructose: 3.064
       polyols: 0.097
       lactose: 0.857
@@ -235,7 +233,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

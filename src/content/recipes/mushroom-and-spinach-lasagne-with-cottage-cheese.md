@@ -50,7 +50,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 220 g canned diced tomatoes
@@ -160,10 +160,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 565
-    energyKj: 2365
+    energyKj: 2363
     protein_g: 28.8
     fat_g: 19.5
-    satFat_g: 5.7
+    satFat_g: 5.8
     carbs_g: 77.5
     fiber_g: 13.2
     sugar_g: 7.3
@@ -191,11 +191,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48
-    nr: 57
-    lim: 9
+    nrf: 48.2
+    nr: 57.3
+    lim: 9.1
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 0
       sodium: 3.9
     coverage: 1
@@ -216,7 +216,7 @@ nutrition:
     magnesium: 41
     phosphorus: 40
     vitA: 39
-    vitE: 38
+    vitE: 39
     riboflavin: 37
     zinc: 37
     niacin: 33
@@ -231,7 +231,7 @@ nutrition:
     vitB12: 15
     choline: 10
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 76.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

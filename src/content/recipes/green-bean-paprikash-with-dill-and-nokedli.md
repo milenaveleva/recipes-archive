@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 600
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: boiled
   - raw: 1 onion
@@ -123,7 +123,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sweet paprika
@@ -170,24 +170,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2004
+    energyKcal: 490
+    energyKj: 2052
     protein_g: 20.7
-    fat_g: 12.6
-    satFat_g: 1.9
-    carbs_g: 73.4
-    fiber_g: 14.6
-    sugar_g: 6.7
-    sodium_mg: 1204
-    availableCarb_g: 58.8
+    fat_g: 12.8
+    satFat_g: 2
+    carbs_g: 76.3
+    fiber_g: 15
+    sugar_g: 9.1
+    sodium_mg: 1211
+    availableCarb_g: 61.2
   glycemic:
-    gi: 61
+    gi: 59
     gl: 36
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 79
   nutriScore:
     grade: B
     points: 1
@@ -195,72 +195,73 @@ nutrition:
     version: "2023"
     coverage: 0.95
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 7
     band: high
-    nrf: 49.5
-    nr: 62.5
-    lim: 13
+    nrf: 49.9
+    nr: 62.8
+    lim: 12.9
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0
-      sodium: 10.9
+      sodium: 10.7
     coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
-        pct: 62
+        pct: 60
       - name: "sunflower oil"
-        pct: 13
+        pct: 12
       - name: "green beans"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 137
-    vitC: 52
-    copper: 52
-    selenium: 50
+    manganese: 149
+    copper: 63
+    vitC: 58
+    vitK: 55
+    selenium: 52
     magnesium: 40
-    vitE: 31
-    thiamin: 31
-    iron: 31
-    phosphorus: 30
-    zinc: 30
-    niacin: 28
-    vitB6: 21
-    potassium: 21
-    vitA: 20
-    riboflavin: 20
-    pantothenicAcid: 18
-    choline: 16
-    folate: 14
-    calcium: 12
+    thiamin: 39
+    vitE: 34
+    niacin: 34
+    iron: 34
+    phosphorus: 34
+    vitB6: 33
+    zinc: 33
+    riboflavin: 31
+    pantothenicAcid: 23
+    folate: 23
+    choline: 20
+    potassium: 20
+    vitA: 18
+    calcium: 10
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.685
+    load: 12.81
     ratios:
-      oligos: 11.886
-      fructose: 4.727
-      polyols: 0.804
+      oligos: 11.918
+      fructose: 0.727
+      polyols: 0.989
       lactose: 0.068
     perServing:
-      fructan_g: 2.344
-      gos_g: 0.438
-      excessFructose_g: 0.709
+      fructan_g: 2.349
+      gos_g: 0.439
+      excessFructose_g: 0.109
       lactose_g: 0.068
-      sorbitol_g: 0.198
-      mannitol_g: 0.123
+      sorbitol_g: 0.243
+      mannitol_g: 0.153
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

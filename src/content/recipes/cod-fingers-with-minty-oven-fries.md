@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 400
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: baked
   - raw: 200 g waxy potatoes
@@ -141,15 +141,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1479
+    energyKcal: 348
+    energyKj: 1454
     protein_g: 25.2
-    fat_g: 8.9
-    satFat_g: 1.6
+    fat_g: 8.7
+    satFat_g: 1.5
     carbs_g: 44.3
     fiber_g: 5.1
     sugar_g: 2
-    sodium_mg: 276
+    sodium_mg: 287
     availableCarb_g: 39.2
   glycemic:
     gi: 58
@@ -166,51 +166,45 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 5
     band: moderate
-    nrf: 38.7
-    nr: 44.3
-    lim: 5.6
+    nrf: 37.9
+    nr: 43.7
+    lim: 5.8
     penalties:
       satFat: 2.2
       freeSugar: 0
-      sodium: 3.4
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "corn crumbs"
-        pct: 24
+        pct: 25
       - name: "cod fillet"
-        pct: 23
+        pct: 22
       - name: "whole-grain spelt flour"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 75
-    vitB12: 38
-    vitB6: 28
-    phosphorus: 26
-    magnesium: 23
-    niacin: 21
-    choline: 19
-    potassium: 18
-    copper: 18
-    thiamin: 17
+    magnesium: 22
+    potassium: 16
     iron: 15
-    riboflavin: 14
+    vitB6: 14
+    selenium: 14
+    copper: 14
     vitE: 13
     manganese: 13
-    vitC: 12
-    zinc: 12
-    pantothenicAcid: 10
+    vitC: 11
+    thiamin: 11
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 96.8
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 3.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

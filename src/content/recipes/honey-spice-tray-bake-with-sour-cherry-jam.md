@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 400
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 300 g sour cherry fruit spread, no added sugar
@@ -100,68 +100,69 @@ ingredients:
     note: for dusting the tin
     grams: 8
     milliliters: 14.7868
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1093
-    protein_g: 4.1
-    fat_g: 10.5
-    satFat_g: 1.6
-    carbs_g: 39.8
-    fiber_g: 1.2
+    energyKcal: 266
+    energyKj: 1111
+    protein_g: 4.6
+    fat_g: 10.8
+    satFat_g: 1.7
+    carbs_g: 39.2
+    fiber_g: 3
     sugar_g: 18.6
     sodium_mg: 71
-    availableCarb_g: 38.5
+    availableCarb_g: 36.2
   glycemic:
     gi: 66
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21.7
-    nr: 39.7
-    lim: 18
+    nrf: 28.6
+    nr: 46.4
+    lim: 17.8
     penalties:
       satFat: 3.1
-      freeSugar: 13.7
+      freeSugar: 13.5
       sodium: 1.2
     coverage: 0.78
     energySources:
       - name: "whole-wheat flour"
-        pct: 34
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 31
       - name: "honey"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 66
-    manganese: 50
-    selenium: 31
-    copper: 17
+    manganese: 45
+    copper: 18
     phosphorus: 15
+    selenium: 13
     vitE: 11
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 84.4
+    minimallyProcessedPct: 84.7
     ultraProcessedPct: 2.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -169,16 +170,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.017
+    load: 4.956
     ratios:
-      oligos: 1.213
-      fructose: 4.41
+      oligos: 1.262
+      fructose: 4.325
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.27
-      gos_g: 0.094
-      excessFructose_g: 0.661
+      fructan_g: 0.281
+      gos_g: 0.097
+      excessFructose_g: 0.649
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -191,12 +192,10 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

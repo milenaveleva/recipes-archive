@@ -77,7 +77,7 @@ ingredients:
     item: whole-wheat flour
     grams: 16
     milliliters: 29.5736
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 4 tbsp extra virgin olive oil
@@ -122,18 +122,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1945
-    protein_g: 16.4
-    fat_g: 27.9
+    energyKcal: 466
+    energyKj: 1948
+    protein_g: 16.5
+    fat_g: 28
     satFat_g: 10.1
-    carbs_g: 40.4
-    fiber_g: 8.5
+    carbs_g: 40.3
+    fiber_g: 8.7
     sugar_g: 7.7
     sodium_mg: 1517
-    availableCarb_g: 31.8
+    availableCarb_g: 31.4
   glycemic:
-    gi: 65
+    gi: 64
     gl: 20
     giBand: medium
     glBand: medium
@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.6
-    nr: 41.6
+    nrf: 17.2
+    nr: 42.2
     lim: 25
     penalties:
       satFat: 10.8
@@ -172,21 +172,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 47
-    vitB6: 45
-    copper: 41
-    manganese: 40
+    riboflavin: 46
+    vitB6: 44
+    copper: 42
+    manganese: 39
     vitC: 30
     phosphorus: 28
     vitB12: 26
-    selenium: 26
     pantothenicAcid: 25
+    zinc: 24
+    selenium: 24
     potassium: 23
-    zinc: 23
     thiamin: 21
     niacin: 21
     calcium: 21
-    magnesium: 18
+    magnesium: 19
     vitE: 17
     folate: 17
     vitK: 15
@@ -200,16 +200,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.428
+    load: 2.429
     ratios:
-      oligos: 1.663
-      fructose: 0.038
+      oligos: 1.67
+      fructose: 0.024
       polyols: 0.825
       lactose: 0.667
     perServing:
-      fructan_g: 0.322
-      gos_g: 0.042
-      excessFructose_g: 0.006
+      fructan_g: 0.324
+      gos_g: 0.043
+      excessFructose_g: 0.004
       lactose_g: 0.667
       sorbitol_g: 0.165
       mannitol_g: 0
@@ -222,7 +222,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

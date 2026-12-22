@@ -138,21 +138,21 @@ ingredients:
     unit: g
     item: goat cheese
     grams: 120
-    fdcId: 172197
+    fdcId: 87000098
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2447
-    protein_g: 18.4
-    fat_g: 31.5
-    satFat_g: 10.1
-    carbs_g: 59.1
+    energyKcal: 536
+    energyKj: 2241
+    protein_g: 14.4
+    fat_g: 28
+    satFat_g: 7.4
+    carbs_g: 58.9
     fiber_g: 6.1
-    sugar_g: 16.7
-    sodium_mg: 972
-    availableCarb_g: 52.9
+    sugar_g: 16.6
+    sodium_mg: 974
+    availableCarb_g: 52.8
   glycemic:
     gi: 50
     gl: 26
@@ -168,70 +168,67 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 2
     band: poor
-    nrf: 15
-    nr: 32.5
-    lim: 17.5
+    nrf: 11.5
+    nr: 28.1
+    lim: 16.6
     penalties:
-      satFat: 8.7
-      freeSugar: 1.6
-      sodium: 7.2
+      satFat: 6.9
+      freeSugar: 1.8
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 26
-      - name: "goat cheese"
-        pct: 23
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 24
+      - name: "goat cheese"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 51
-    riboflavin: 47
-    thiamin: 41
-    selenium: 41
-    phosphorus: 33
-    vitB6: 32
+    selenium: 44
+    thiamin: 39
+    vitB6: 31
+    copper: 31
+    folate: 30
     vitE: 29
-    folate: 29
-    calcium: 27
-    niacin: 23
-    vitA: 21
-    manganese: 21
-    magnesium: 19
-    zinc: 16
+    riboflavin: 24
+    phosphorus: 20
+    niacin: 18
+    manganese: 18
+    magnesium: 16
+    vitA: 15
     vitC: 13
+    zinc: 13
     vitK: 12
-    iron: 11
     potassium: 11
-    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 39.9
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 43.6
+    ultraProcessedPct: 10.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.581
+    load: 40.486
     ratios:
       oligos: 39.064
       fructose: 2.382
       polyols: 0.001
-      lactose: 0.651
+      lactose: 0.462
     perServing:
       fructan_g: 7.25
       gos_g: 0.655
       excessFructose_g: 0.357
-      lactose_g: 0.651
+      lactose_g: 0.462
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -241,6 +238,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

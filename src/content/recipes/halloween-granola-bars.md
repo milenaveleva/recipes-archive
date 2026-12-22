@@ -103,7 +103,7 @@ ingredients:
     unit: g
     item: dark chocolate
     grams: 50
-    fdcId: 170272
+    fdcId: 170273
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp strawberry fruit spread (fruit-juice sweetened)
@@ -124,7 +124,7 @@ ingredients:
     item: almonds
     note: chopped
     grams: 5
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 50 ml water
@@ -140,24 +140,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
-    protein_g: 8.6
-    fat_g: 25.7
-    satFat_g: 7.1
-    carbs_g: 35.8
-    fiber_g: 3.9
-    sugar_g: 20.9
+    energyKcal: 394
+    energyKj: 1650
+    protein_g: 8.7
+    fat_g: 25.9
+    satFat_g: 7.2
+    carbs_g: 35.5
+    fiber_g: 4
+    sugar_g: 20.2
     sodium_mg: 27
-    availableCarb_g: 31.9
+    availableCarb_g: 31.5
   glycemic:
-    gi: 57
+    gi: 56
     gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 55
   nutriScore:
     grade: D
     points: 18
@@ -171,14 +171,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.9
-    nr: 32.1
-    lim: 19.2
+    nrf: 13.9
+    nr: 32.9
+    lim: 19
     penalties:
-      satFat: 9
-      freeSugar: 9.9
+      satFat: 9.1
+      freeSugar: 9.5
       sodium: 0.3
-    coverage: 0.94
+    coverage: 0.98
     energySources:
       - name: "white chocolate"
         pct: 27
@@ -189,36 +189,36 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 48
+    copper: 51
     vitK: 37
     vitE: 29
+    manganese: 26
     magnesium: 24
-    manganese: 24
-    riboflavin: 14
-    phosphorus: 14
-    iron: 13
-    zinc: 11
+    riboflavin: 15
+    iron: 15
+    phosphorus: 15
+    zinc: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 64.3
-    ultraProcessedPct: 34.8
+    minimallyProcessedPct: 64.2
+    ultraProcessedPct: 34.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.281
+    load: 3.273
     ratios:
-      oligos: 2.212
+      oligos: 2.213
       fructose: 2.117
       polyols: 0.004
-      lactose: 0.016
+      lactose: 0
     perServing:
       fructan_g: 0.202
       gos_g: 0.459
       excessFructose_g: 0.318
-      lactose_g: 0.016
+      lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

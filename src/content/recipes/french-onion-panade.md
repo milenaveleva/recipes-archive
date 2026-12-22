@@ -100,7 +100,7 @@ ingredients:
     item: dried thyme
     grams: 1
     milliliters: 4.92892
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp fine salt
@@ -146,7 +146,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 516
-    energyKj: 2158
+    energyKj: 2157
     protein_g: 22.4
     fat_g: 23.8
     satFat_g: 8.4
@@ -173,13 +173,13 @@ nutrition:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.26
+    aromaticAdjustment: -0.28
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 39.8
-    lim: 22.6
+    nrf: 17.2
+    nr: 39.9
+    lim: 22.7
     penalties:
       satFat: 8.1
       freeSugar: 1.2
@@ -195,12 +195,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 86
+    manganese: 87
     selenium: 53
     thiamin: 37
     calcium: 37
     phosphorus: 35
-    copper: 32
+    copper: 33
     zinc: 28
     riboflavin: 26
     vitE: 25
@@ -213,12 +213,12 @@ nutrition:
     choline: 16
     iron: 16
     vitA: 15
-    vitK: 11
+    vitK: 15
     potassium: 11
     vitC: 10
   processing:
     minimallyProcessedPct: 31.4
-    ultraProcessedPct: 43.2
+    ultraProcessedPct: 43.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

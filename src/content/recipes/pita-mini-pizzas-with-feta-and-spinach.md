@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: grated mozzarella
     grams: 30
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 70 g feta
@@ -106,16 +106,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1222
-    protein_g: 13.9
-    fat_g: 9.3
-    satFat_g: 4.8
-    carbs_g: 41.5
+    energyKcal: 289
+    energyKj: 1209
+    protein_g: 13.6
+    fat_g: 9.2
+    satFat_g: 4.7
+    carbs_g: 41.3
     fiber_g: 5.9
     sugar_g: 5
-    sodium_mg: 709
-    availableCarb_g: 35.7
+    sodium_mg: 702
+    availableCarb_g: 35.5
   glycemic:
     gi: 52
     gl: 19
@@ -123,7 +123,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 4
@@ -138,46 +138,46 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 50.4
-    lim: 20.3
+    nrf: 30.3
+    nr: 50.7
+    lim: 20.4
     penalties:
-      satFat: 8.1
+      satFat: 8.2
       freeSugar: 1.6
-      sodium: 10.5
+      sodium: 10.6
     coverage: 0.96
     energySources:
       - name: "whole-wheat pitas"
-        pct: 58
+        pct: 59
       - name: "feta"
         pct: 16
       - name: "grated mozzarella"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 61
+    selenium: 60
     manganese: 56
     vitK: 34
     copper: 30
     thiamin: 24
-    riboflavin: 21
+    riboflavin: 22
     iron: 20
-    phosphorus: 20
     vitB6: 19
+    phosphorus: 19
     zinc: 18
-    calcium: 17
     niacin: 16
     pantothenicAcid: 16
+    calcium: 16
     magnesium: 16
     vitC: 14
+    vitA: 12
     folate: 12
-    vitB12: 12
-    vitA: 11
+    vitB12: 11
     potassium: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 3.4
+    minimallyProcessedPct: 3.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

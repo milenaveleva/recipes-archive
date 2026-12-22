@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 150
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 80 ml boiling water
@@ -123,7 +123,7 @@ ingredients:
     item: sesame oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: a pinch of salt
@@ -135,24 +135,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1405
-    protein_g: 13.7
-    fat_g: 16.2
+    energyKcal: 345
+    energyKj: 1444
+    protein_g: 14.6
+    fat_g: 16.3
     satFat_g: 1.9
-    carbs_g: 35.8
-    fiber_g: 5.4
-    sugar_g: 2.8
-    sodium_mg: 443
-    availableCarb_g: 30.5
+    carbs_g: 35.7
+    fiber_g: 5.6
+    sugar_g: 2.4
+    sodium_mg: 444
+    availableCarb_g: 30.1
   glycemic:
     gi: 64
-    gl: 20
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: 0
@@ -167,35 +167,40 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 41.1
-    lim: 8.5
+    nrf: 32.5
+    nr: 40.9
+    lim: 8.4
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 40
       - name: "smoked tofu"
         pct: 22
       - name: "rapeseed oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 32
-    magnesium: 30
-    vitK: 26
-    copper: 20
+    manganese: 90
+    copper: 38
+    magnesium: 32
+    vitK: 27
+    phosphorus: 22
+    zinc: 21
+    selenium: 20
+    niacin: 18
     iron: 16
-    vitE: 14
+    thiamin: 15
+    vitB6: 14
+    vitE: 13
+    pantothenicAcid: 13
     vitA: 12
-    phosphorus: 11
-    zinc: 10
   processing:
-    minimallyProcessedPct: 76.7
+    minimallyProcessedPct: 77.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,15 +208,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.902
+    load: 4.893
     ratios:
-      oligos: 4.704
+      oligos: 4.695
       fructose: 0.027
       polyols: 0.369
       lactose: 0
     perServing:
-      fructan_g: 0.94
-      gos_g: 0.225
+      fructan_g: 0.938
+      gos_g: 0.224
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0.012
@@ -220,7 +225,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: boiled
   - raw: 5 eggs
@@ -97,19 +97,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1129
-    energyKj: 4724
-    protein_g: 61.2
-    fat_g: 58.2
-    satFat_g: 24.8
-    carbs_g: 94.3
-    fiber_g: 13.1
-    sugar_g: 4.1
-    sodium_mg: 952
-    availableCarb_g: 81.2
+    energyKcal: 1162
+    energyKj: 4861
+    protein_g: 64
+    fat_g: 58.6
+    satFat_g: 24.9
+    carbs_g: 93.8
+    fiber_g: 14
+    sugar_g: 2.7
+    sodium_mg: 955
+    availableCarb_g: 79.8
   glycemic:
-    gi: 62
-    gl: 50
+    gi: 61
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
@@ -130,43 +130,46 @@ nutrition:
     score: 3
     band: low
     nrf: 26.1
-    nr: 40.7
-    lim: 14.6
+    nr: 40.4
+    lim: 14.3
     penalties:
-      satFat: 11
+      satFat: 10.7
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 40
       - name: "Bergkäse"
-        pct: 34
+        pct: 33
       - name: "eggs"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 92
-    selenium: 70
-    choline: 54
+    manganese: 198
+    selenium: 124
+    calcium: 93
+    copper: 75
+    choline: 61
+    phosphorus: 56
+    riboflavin: 54
+    magnesium: 54
+    zinc: 52
     vitA: 50
-    magnesium: 50
-    riboflavin: 43
-    iron: 43
+    thiamin: 47
+    pantothenicAcid: 45
+    iron: 42
+    niacin: 40
     vitB12: 39
-    vitE: 33
-    pantothenicAcid: 32
-    phosphorus: 21
-    potassium: 18
-    vitB6: 15
-    zinc: 15
-    folate: 13
+    vitB6: 33
+    vitE: 31
+    folate: 23
+    potassium: 17
+    vitK: 14
     vitD: 12
-    vitK: 12
-    copper: 12
   processing:
-    minimallyProcessedPct: 66
+    minimallyProcessedPct: 66.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -174,15 +177,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.474
+    load: 13.445
     ratios:
-      oligos: 13.445
+      oligos: 13.415
       fructose: 0.06
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.764
-      gos_g: 0.52
+      fructan_g: 2.757
+      gos_g: 0.518
       excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0

@@ -125,7 +125,7 @@ ingredients:
     item: balls mozzarella
     note: 125 g each
     grams: 375
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -165,24 +165,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 712
-    energyKj: 2978
-    protein_g: 38.4
-    fat_g: 41.9
-    satFat_g: 19.5
-    carbs_g: 49.2
+    energyKcal: 659
+    energyKj: 2758
+    protein_g: 33.9
+    fat_g: 39.6
+    satFat_g: 19.3
+    carbs_g: 46.2
     fiber_g: 11.3
     sugar_g: 17.6
-    sodium_mg: 1147
-    availableCarb_g: 37.3
+    sodium_mg: 1034
+    availableCarb_g: 34.3
   glycemic:
-    gi: 38
+    gi: 41
     gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 56
   nutriScore:
     grade: B
     points: 2
@@ -195,50 +195,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 61.2
-    lim: 21.8
+    nrf: 41.3
+    nr: 63.9
+    lim: 22.6
     penalties:
-      satFat: 13.7
-      freeSugar: 1.1
-      sodium: 7
+      satFat: 14.6
+      freeSugar: 1.2
+      sodium: 6.8
     coverage: 0.97
     energySources:
       - name: "balls mozzarella"
-        pct: 53
+        pct: 49
       - name: "slices whole-wheat bread"
-        pct: 17
+        pct: 18
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 119
     vitC: 99
+    vitB12: 89
     manganese: 79
-    selenium: 64
-    calcium: 62
-    phosphorus: 53
-    riboflavin: 51
-    copper: 51
-    vitK: 50
-    zinc: 49
-    vitB6: 40
-    vitA: 38
+    riboflavin: 62
+    vitA: 51
+    copper: 50
+    vitK: 48
+    calcium: 48
+    zinc: 46
+    vitB6: 45
+    phosphorus: 44
+    selenium: 39
     vitE: 35
     thiamin: 34
+    folate: 31
     niacin: 30
-    iron: 30
-    magnesium: 29
-    pantothenicAcid: 27
-    folate: 27
-    potassium: 25
-    choline: 11
+    pantothenicAcid: 30
+    magnesium: 28
+    iron: 27
+    potassium: 24
   processing:
-    minimallyProcessedPct: 23.3
-    ultraProcessedPct: 16.5
+    minimallyProcessedPct: 25.2
+    ultraProcessedPct: 17.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -58,13 +58,6 @@ ingredients:
     matchConfidence: none
     excludeFromNutrition: true
     cooking: raw
-  - raw: purée storage containers
-    group: Main ingredients
-    item: purée storage containers
-    grams: 0
-    matchConfidence: none
-    excludeFromNutrition: true
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 110

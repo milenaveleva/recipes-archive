@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 7
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 200 g mozzarella
@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 60 g aged pecorino
@@ -113,16 +113,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2762
+    energyKcal: 665
+    energyKj: 2782
     protein_g: 32.4
-    fat_g: 26.8
-    satFat_g: 6
-    carbs_g: 72.1
-    fiber_g: 10.7
-    sugar_g: 0.9
-    sodium_mg: 1214
-    availableCarb_g: 61.4
+    fat_g: 27.3
+    satFat_g: 12.8
+    carbs_g: 72.4
+    fiber_g: 11.1
+    sugar_g: 0.5
+    sodium_mg: 1312
+    availableCarb_g: 61.2
   glycemic:
     gi: 69
     gl: 42
@@ -133,25 +133,25 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
-    coverage: 0.72
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.5
-    nr: 34.8
-    lim: 14.2
+    score: 2
+    band: poor
+    nrf: 18.4
+    nr: 36.6
+    lim: 18.2
     penalties:
-      satFat: 6.3
+      satFat: 9.7
       freeSugar: 0
-      sodium: 8
-    coverage: 0.72
+      sodium: 8.6
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 56
@@ -162,21 +162,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 155
-    copper: 51
-    selenium: 47
-    calcium: 37
+    manganese: 156
+    selenium: 53
+    copper: 52
+    thiamin: 51
+    phosphorus: 46
+    zinc: 46
+    calcium: 38
     magnesium: 37
-    thiamin: 34
-    phosphorus: 34
-    zinc: 32
-    niacin: 31
-    iron: 25
-    vitB6: 15
-    vitE: 12
-    riboflavin: 12
-    potassium: 11
-    pantothenicAcid: 10
+    niacin: 36
+    riboflavin: 33
+    vitB12: 23
+    iron: 23
+    folate: 20
+    vitA: 19
+    vitB6: 19
+    pantothenicAcid: 17
+    vitE: 13
+    potassium: 10
   processing:
     minimallyProcessedPct: 65.6
     ultraProcessedPct: 0
@@ -186,17 +189,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.911
+    load: 4.784
     ratios:
-      oligos: 4.736
+      oligos: 4.777
       fructose: 0
-      polyols: 0.001
-      lactose: 0.348
+      polyols: 0
+      lactose: 0.015
     perServing:
-      fructan_g: 1.069
-      gos_g: 0.352
+      fructan_g: 1.076
+      gos_g: 0.357
       excessFructose_g: 0
-      lactose_g: 0.348
+      lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

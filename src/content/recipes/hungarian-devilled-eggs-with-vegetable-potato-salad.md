@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: pickled gherkins
     grams: 100
-    fdcId: 83130246
+    fdcId: 82011004
     matchConfidence: high
     cooking: raw
   - raw: 150 g Greek yogurt
@@ -129,29 +129,29 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 360
-    energyKj: 1507
+    energyKj: 1506
     protein_g: 18.8
-    fat_g: 19.6
+    fat_g: 19.5
     satFat_g: 4.7
-    carbs_g: 28.1
+    carbs_g: 27.6
     fiber_g: 6.2
-    sugar_g: 7.8
+    sugar_g: 7.4
     sodium_mg: 440
-    availableCarb_g: 21.9
+    availableCarb_g: 21.5
   glycemic:
     gi: 49
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.93
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -159,11 +159,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.4
-    nr: 65.2
-    lim: 11.8
+    nrf: 53.6
+    nr: 65.9
+    lim: 12.3
     penalties:
-      satFat: 6.5
+      satFat: 7
       freeSugar: 0
       sodium: 5.3
     coverage: 0.93
@@ -177,29 +177,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 89
-    vitA: 59
+    vitK: 97
+    vitA: 60
     selenium: 54
-    riboflavin: 42
+    riboflavin: 41
     vitC: 39
     choline: 38
     vitB12: 35
-    copper: 33
+    copper: 32
     vitB6: 29
-    pantothenicAcid: 27
+    pantothenicAcid: 28
     phosphorus: 26
+    thiamin: 20
+    folate: 20
     zinc: 20
     manganese: 20
-    folate: 19
     vitE: 18
-    thiamin: 18
     iron: 18
-    potassium: 16
+    potassium: 17
+    magnesium: 15
     niacin: 14
-    magnesium: 14
-    calcium: 10
+    calcium: 11
   processing:
-    minimallyProcessedPct: 93.3
+    minimallyProcessedPct: 93.4
     ultraProcessedPct: 4.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -207,19 +207,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.735
+    load: 3.484
     ratios:
       oligos: 2.368
-      fructose: 1.175
-      polyols: 0.514
+      fructose: 0.675
+      polyols: 0.512
       lactose: 1.046
     perServing:
       fructan_g: 0.384
       gos_g: 0.124
-      excessFructose_g: 0.176
+      excessFructose_g: 0.101
       lactose_g: 1.046
       sorbitol_g: 0
-      mannitol_g: 0.103
+      mannitol_g: 0.102
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

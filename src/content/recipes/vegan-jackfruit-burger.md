@@ -101,7 +101,7 @@ ingredients:
     item: canned sweetcorn
     grams: 18.8
     milliliters: 29.5736
-    fdcId: 168397
+    fdcId: 169214
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -164,14 +164,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 380
-    energyKj: 1589
+    energyKj: 1590
     protein_g: 9.4
     fat_g: 14.1
     satFat_g: 2.2
     carbs_g: 56.7
     fiber_g: 12.2
     sugar_g: 9.6
-    sodium_mg: 762
+    sodium_mg: 764
     availableCarb_g: 44.5
   glycemic:
     gi: 57
@@ -197,7 +197,7 @@ nutrition:
     band: moderate
     nrf: 46
     nr: 59.7
-    lim: 13.7
+    lim: 13.8
     penalties:
       satFat: 2.9
       freeSugar: 2.1
@@ -234,18 +234,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.805
+    load: 8.809
     ratios:
-      oligos: 7.074
+      oligos: 7.075
       fructose: 3.323
-      polyols: 0.139
+      polyols: 0.145
       lactose: 0
     perServing:
       fructan_g: 1.316
       gos_g: 0.218
       excessFructose_g: 0.498
       lactose_g: 0
-      sorbitol_g: 0.028
+      sorbitol_g: 0.029
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

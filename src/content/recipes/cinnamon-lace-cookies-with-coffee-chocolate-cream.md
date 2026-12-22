@@ -40,7 +40,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 200 g whole-wheat flour
@@ -145,7 +145,7 @@ nutrition:
     score: 1
     band: poor
     nrf: 4.3
-    nr: 22.3
+    nr: 22.4
     lim: 18
     penalties:
       satFat: 7.4
@@ -164,8 +164,8 @@ nutrition:
   micronutrients:
     manganese: 15
   processing:
-    minimallyProcessedPct: 69.4
-    ultraProcessedPct: 30.6
+    minimallyProcessedPct: 69.3
+    ultraProcessedPct: 30.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -192,7 +192,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

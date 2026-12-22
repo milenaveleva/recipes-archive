@@ -102,7 +102,7 @@ ingredients:
     item: sunflower oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 50 g gluten-free breadcrumbs
@@ -128,7 +128,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 330
-    energyKj: 1380
+    energyKj: 1379
     protein_g: 6.5
     fat_g: 14.6
     satFat_g: 8.3
@@ -158,9 +158,9 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.5
-    nr: 21.9
-    lim: 17.4
+    nrf: 4.6
+    nr: 22.1
+    lim: 17.5
     penalties:
       satFat: 12.6
       freeSugar: 3.4
@@ -182,9 +182,9 @@ nutrition:
     magnesium: 16
     iron: 14
     zinc: 14
+    vitE: 13
     thiamin: 13
     phosphorus: 13
-    vitE: 12
     vitB6: 10
     selenium: 10
   processing:

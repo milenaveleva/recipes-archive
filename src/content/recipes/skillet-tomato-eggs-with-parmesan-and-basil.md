@@ -41,7 +41,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 400 g canned chopped peeled tomatoes
@@ -121,11 +121,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1926
+    energyKcal: 459
+    energyKj: 1921
     protein_g: 26.4
     fat_g: 30.6
-    satFat_g: 8.8
+    satFat_g: 9
     carbs_g: 22.6
     fiber_g: 5.1
     sugar_g: 11.8
@@ -153,11 +153,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 62.5
-    lim: 19.2
+    nrf: 43.7
+    nr: 63.1
+    lim: 19.4
     penalties:
-      satFat: 9.5
+      satFat: 9.8
       freeSugar: 0
       sodium: 9.6
     coverage: 1
@@ -172,14 +172,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 70
-    vitE: 61
+    vitE: 62
     copper: 56
     riboflavin: 50
     choline: 49
     pantothenicAcid: 40
     vitB12: 40
     phosphorus: 38
-    vitK: 36
+    vitK: 37
     calcium: 36
     vitB6: 35
     vitA: 30
@@ -194,7 +194,7 @@ nutrition:
     niacin: 17
     vitD: 10
   processing:
-    minimallyProcessedPct: 63.6
+    minimallyProcessedPct: 63.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

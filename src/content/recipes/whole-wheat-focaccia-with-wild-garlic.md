@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 400
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 10 g fresh yeast
@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 10
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp honey
@@ -74,7 +74,7 @@ ingredients:
     unit: g
     item: pitted green olives
     grams: 30
-    fdcId: 332791
+    fdcId: 82013033
     matchConfidence: high
     cooking: baked
   - raw: 1/2 red onion
@@ -106,27 +106,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1249
-    protein_g: 9.9
-    fat_g: 7
+    energyKcal: 316
+    energyKj: 1323
+    protein_g: 11.2
+    fat_g: 7.2
     satFat_g: 1
-    carbs_g: 53
-    fiber_g: 7.9
-    sugar_g: 4.3
-    sodium_mg: 597
-    availableCarb_g: 45.1
+    carbs_g: 52.7
+    fiber_g: 8.3
+    sugar_g: 3.6
+    sodium_mg: 572
+    availableCarb_g: 44.5
   glycemic:
     gi: 69
-    gl: 31
+    gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -139,28 +139,36 @@ nutrition:
     score: 4
     band: low
     nrf: 28.4
-    nr: 39.4
-    lim: 11
+    nr: 38.5
+    lim: 10.1
     penalties:
-      satFat: 1.6
-      freeSugar: 0.7
-      sodium: 8.7
-    coverage: 1
+      satFat: 1.7
+      freeSugar: 0.6
+      sodium: 7.9
+    coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
-        pct: 77
+        pct: 78
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 22
+    manganese: 109
+    copper: 43
+    selenium: 30
+    thiamin: 28
+    niacin: 25
+    magnesium: 25
+    zinc: 23
+    phosphorus: 21
     iron: 18
-    vitK: 14
-    vitE: 10
+    vitK: 15
+    vitB6: 12
+    riboflavin: 10
+    pantothenicAcid: 10
     folate: 10
     potassium: 10
-    copper: 10
   processing:
     minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
@@ -170,14 +178,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.57
+    load: 7.562
     ratios:
-      oligos: 6.055
+      oligos: 6.048
       fructose: 3.028
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.276
+      fructan_g: 1.274
       gos_g: 0.253
       excessFructose_g: 0.454
       lactose_g: 0
@@ -188,7 +196,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -196,6 +206,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

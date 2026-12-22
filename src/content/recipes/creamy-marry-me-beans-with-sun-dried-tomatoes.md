@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: tomato passata
     grams: 150
-    fdcId: 170460
+    fdcId: 82020170
     matchConfidence: high
     cooking: boiled
   - raw: 40 g sun-dried tomatoes in oil
@@ -134,19 +134,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1983
-    protein_g: 20.7
+    energyKcal: 481
+    energyKj: 2013
+    protein_g: 20.6
     fat_g: 23.7
     satFat_g: 3.6
-    carbs_g: 52.1
-    fiber_g: 13.4
-    sugar_g: 13.6
-    sodium_mg: 623
-    availableCarb_g: 38.6
+    carbs_g: 52.9
+    fiber_g: 13.2
+    sugar_g: 12.4
+    sodium_mg: 728
+    availableCarb_g: 39.6
   glycemic:
     gi: 35
-    gl: 13
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
@@ -154,7 +154,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 0.71
@@ -166,60 +166,60 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.4
-    nr: 64.9
-    lim: 11.6
+    nrf: 52
+    nr: 64.3
+    lim: 12.3
     penalties:
-      satFat: 5.3
-      freeSugar: 0.6
-      sodium: 5.7
+      satFat: 5.2
+      freeSugar: 0.4
+      sodium: 6.6
     coverage: 0.71
     energySources:
       - name: "cannellini beans"
         pct: 33
       - name: "rapeseed oil"
-        pct: 27
+        pct: 26
       - name: "sun-dried tomatoes in oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 91
-    copper: 78
     manganese: 68
-    vitC: 41
-    vitE: 41
-    iron: 37
-    magnesium: 31
-    potassium: 31
+    copper: 66
+    vitE: 43
+    vitC: 39
+    potassium: 37
+    magnesium: 33
+    iron: 32
     phosphorus: 29
-    vitB6: 23
-    zinc: 21
-    riboflavin: 19
+    vitB6: 26
+    zinc: 20
     calcium: 19
     vitA: 18
-    niacin: 15
-    pantothenicAcid: 14
-    thiamin: 12
+    riboflavin: 18
+    thiamin: 16
+    niacin: 14
     folate: 12
+    pantothenicAcid: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 76.5
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 6.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.204
+    load: 23.213
     ratios:
-      oligos: 21.724
+      oligos: 21.733
       fructose: 2.944
       polyols: 0
       lactose: 0.015
     perServing:
-      fructan_g: 3.967
+      fructan_g: 3.969
       gos_g: 0.771
       excessFructose_g: 0.442
       lactose_g: 0.015

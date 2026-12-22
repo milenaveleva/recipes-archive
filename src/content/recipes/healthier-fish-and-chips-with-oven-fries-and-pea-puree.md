@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 600
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: baked
   - raw: 800 g potatoes
@@ -47,7 +47,7 @@ ingredients:
     item: whole spelt flour
     grams: 24
     milliliters: 44.3604
-    fdcId: 89031226
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 2 eggs
@@ -114,15 +114,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2193
-    protein_g: 41.7
-    fat_g: 8.6
-    satFat_g: 1.6
+    energyKcal: 515
+    energyKj: 2157
+    protein_g: 41.6
+    fat_g: 8.4
+    satFat_g: 1.5
     carbs_g: 70.9
     fiber_g: 11.8
-    sugar_g: 7.4
-    sodium_mg: 172
+    sugar_g: 7.3
+    sodium_mg: 188
     availableCarb_g: 59.1
   glycemic:
     gi: 61
@@ -139,50 +139,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 60.5
-    nr: 63.5
-    lim: 3
+    nrf: 59.9
+    nr: 63
+    lim: 3.1
     penalties:
       satFat: 1.5
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 29
+        pct: 30
       - name: "cod fillet"
-        pct: 23
+        pct: 22
       - name: "whole-grain corn breadcrumbs"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 115
-    vitC: 71
-    vitB6: 68
-    vitB12: 59
-    copper: 55
-    phosphorus: 49
-    niacin: 47
-    thiamin: 44
-    magnesium: 39
-    choline: 38
-    potassium: 38
-    manganese: 35
-    riboflavin: 33
-    vitK: 31
-    iron: 28
-    zinc: 28
-    pantothenicAcid: 24
-    folate: 23
+    vitC: 70
+    copper: 50
+    vitB6: 48
+    potassium: 37
+    magnesium: 36
+    thiamin: 35
+    manganese: 34
+    vitK: 30
+    niacin: 28
+    iron: 27
+    riboflavin: 25
+    phosphorus: 25
+    selenium: 25
+    zinc: 22
+    folate: 21
+    choline: 21
+    pantothenicAcid: 20
     vitE: 14
-    vitA: 11
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -192,10 +191,10 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.407
+    load: 4.409
     ratios:
-      oligos: 3.592
-      fructose: 1.63
+      oligos: 3.593
+      fructose: 1.633
       polyols: 0
       lactose: 0
     perServing:
@@ -211,9 +210,10 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

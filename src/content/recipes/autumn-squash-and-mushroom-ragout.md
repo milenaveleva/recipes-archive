@@ -66,7 +66,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sweet paprika
@@ -122,11 +122,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 727
+    energyKcal: 173
+    energyKj: 725
     protein_g: 4.1
     fat_g: 7.4
-    satFat_g: 0.7
+    satFat_g: 0.8
     carbs_g: 27.3
     fiber_g: 5.5
     sugar_g: 7.2
@@ -154,13 +154,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 134.7
-    nr: 151.9
-    lim: 17.2
+    nrf: 135.4
+    nr: 152.9
+    lim: 17.5
     penalties:
-      satFat: 2
+      satFat: 2.3
       freeSugar: 0
-      sodium: 15.1
+      sodium: 15.2
     coverage: 1
     energySources:
       - name: "winter squash"
@@ -175,7 +175,7 @@ nutrition:
     vitA: 111
     copper: 49
     vitK: 40
-    vitE: 37
+    vitE: 38
     vitC: 35
     selenium: 29
     riboflavin: 28

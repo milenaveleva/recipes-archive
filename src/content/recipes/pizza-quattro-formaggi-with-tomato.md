@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 7
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 300 ml lukewarm water
@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 80 g gorgonzola
@@ -98,7 +98,7 @@ ingredients:
     unit: g
     item: gorgonzola
     grams: 80
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: baked
   - raw: 50 g parmesan, grated
@@ -133,30 +133,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1659
-    energyKj: 6939
-    protein_g: 80.9
+    energyKcal: 1657
+    energyKj: 6935
+    protein_g: 80.6
     fat_g: 66.4
-    satFat_g: 23
-    carbs_g: 185.5
-    fiber_g: 28.2
-    sugar_g: 4.9
-    sodium_mg: 2535
-    availableCarb_g: 157.3
+    satFat_g: 32.3
+    carbs_g: 186.3
+    fiber_g: 29.2
+    sugar_g: 4.4
+    sodium_mg: 2477
+    availableCarb_g: 157.2
   glycemic:
     gi: 68
-    gl: 106
+    gl: 107
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -165,46 +165,46 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.8
-    nr: 37.6
-    lim: 14.8
+    nrf: 22.3
+    nr: 38.6
+    lim: 16.2
     penalties:
-      satFat: 8.2
+      satFat: 9.7
       freeSugar: 0
-      sodium: 6.6
-    coverage: 0.85
+      sodium: 6.5
+    coverage: 0.92
     energySources:
       - name: "whole-wheat flour"
         pct: 56
       - name: "mozzarella"
-        pct: 11
+        pct: 12
       - name: "gouda"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 397
-    copper: 145
-    selenium: 134
-    phosphorus: 115
-    zinc: 107
-    magnesium: 97
-    calcium: 92
-    thiamin: 91
-    niacin: 86
-    iron: 70
-    riboflavin: 55
-    vitB6: 47
-    vitK: 36
+    manganese: 398
+    copper: 148
+    selenium: 138
+    phosphorus: 132
+    thiamin: 125
+    zinc: 125
+    niacin: 101
+    magnesium: 96
+    calcium: 89
+    riboflavin: 86
+    iron: 65
+    vitB12: 57
+    vitB6: 54
+    folate: 52
+    vitA: 51
+    pantothenicAcid: 48
     vitE: 35
-    pantothenicAcid: 34
-    vitB12: 33
-    potassium: 31
-    folate: 28
-    vitA: 27
-    choline: 18
+    vitK: 35
+    potassium: 29
+    choline: 17
   processing:
-    minimallyProcessedPct: 63.5
+    minimallyProcessedPct: 63.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -212,17 +212,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.92
+    load: 12.75
     ratios:
-      oligos: 11.88
+      oligos: 11.961
       fructose: 1.55
-      polyols: 0.002
-      lactose: 0.528
+      polyols: 0
+      lactose: 0.028
     perServing:
-      fructan_g: 2.679
-      gos_g: 0.881
+      fructan_g: 2.694
+      gos_g: 0.891
       excessFructose_g: 0.233
-      lactose_g: 0.528
+      lactose_g: 0.028
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -234,7 +234,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

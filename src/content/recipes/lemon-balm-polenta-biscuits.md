@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 210
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 6½ tbsp extra virgin olive oil
@@ -93,18 +93,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 141
-    energyKj: 588
-    protein_g: 2.6
+    energyKcal: 144
+    energyKj: 604
+    protein_g: 2.9
     fat_g: 6.9
     satFat_g: 1.1
     carbs_g: 18.3
-    fiber_g: 1.8
-    sugar_g: 4.7
+    fiber_g: 1.9
+    sugar_g: 4.6
     sodium_mg: 12
-    availableCarb_g: 16.5
+    availableCarb_g: 16.4
   glycemic:
-    gi: 65
+    gi: 64
     gl: 11
     giBand: medium
     glBand: medium
@@ -118,29 +118,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 23.6
-    lim: 10.6
+    nrf: 13.4
+    nr: 23.8
+    lim: 10.4
     penalties:
-      satFat: 3.9
-      freeSugar: 6.3
+      satFat: 3.8
+      freeSugar: 6.2
       sodium: 0.4
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 37
       - name: "whole-wheat flour"
-        pct: 34
+        pct: 36
+      - name: "extra virgin olive oil"
+        pct: 36
       - name: "honey"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 22
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -150,15 +152,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.205
+    load: 2.204
     ratios:
-      oligos: 0.673
+      oligos: 0.67
       fructose: 1.868
       polyols: 0
       lactose: 0.002
     perServing:
-      fructan_g: 0.152
-      gos_g: 0.05
+      fructan_g: 0.151
+      gos_g: 0.049
       excessFructose_g: 0.28
       lactose_g: 0.002
       sorbitol_g: 0
@@ -173,7 +175,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

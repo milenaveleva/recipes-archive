@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 4 tbsp extra virgin olive oil
@@ -125,24 +125,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 820
-    energyKj: 3429
-    protein_g: 33.4
-    fat_g: 35.3
-    satFat_g: 12.7
-    carbs_g: 92.1
+    energyKcal: 806
+    energyKj: 3374
+    protein_g: 32.3
+    fat_g: 34.7
+    satFat_g: 12.6
+    carbs_g: 91.3
     fiber_g: 13.9
     sugar_g: 2
-    sodium_mg: 1429
-    availableCarb_g: 78.2
+    sodium_mg: 1400
+    availableCarb_g: 77.4
   glycemic:
-    gi: 69
+    gi: 70
     gl: 54
-    giBand: medium
+    giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 100
   nutriScore:
     grade: D
     points: 14
@@ -156,44 +156,45 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.5
-    nr: 33.2
-    lim: 15.7
+    nrf: 17.6
+    nr: 33.3
+    lim: 15.8
     penalties:
-      satFat: 7.7
+      satFat: 7.8
       freeSugar: 0.4
-      sodium: 7.6
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 57
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
       - name: "aged pecorino"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 195
-    copper: 64
-    selenium: 63
+    manganese: 194
+    copper: 63
+    selenium: 57
     thiamin: 55
-    zinc: 46
     magnesium: 45
-    phosphorus: 45
+    zinc: 45
+    phosphorus: 43
     niacin: 42
-    calcium: 38
-    iron: 30
-    folate: 27
-    riboflavin: 23
-    vitE: 21
-    vitB6: 20
-    vitB12: 16
-    pantothenicAcid: 14
+    calcium: 35
+    iron: 29
+    folate: 28
+    riboflavin: 26
+    vitE: 22
+    vitB6: 21
+    pantothenicAcid: 15
+    vitA: 13
+    vitB12: 12
     potassium: 12
     vitK: 10
   processing:
-    minimallyProcessedPct: 74.2
+    minimallyProcessedPct: 75.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

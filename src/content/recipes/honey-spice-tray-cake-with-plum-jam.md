@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 400
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 300 g plum jam
@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: plum jam
     grams: 300
-    fdcId: 167706
+    fdcId: 169641
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -64,7 +64,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 12
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp gingerbread spice mix
@@ -101,79 +101,84 @@ ingredients:
     note: for dusting the tin
     grams: 8
     milliliters: 14.7868
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1061
-    protein_g: 4.1
-    fat_g: 10.6
-    satFat_g: 1.6
-    carbs_g: 37.8
-    fiber_g: 3.1
-    sugar_g: 16.8
-    sodium_mg: 100
-    availableCarb_g: 34.7
+    energyKcal: 283
+    energyKj: 1185
+    protein_g: 4.7
+    fat_g: 10.7
+    satFat_g: 1.7
+    carbs_g: 43.4
+    fiber_g: 3.2
+    sugar_g: 20.1
+    sodium_mg: 77
+    availableCarb_g: 40.2
   glycemic:
-    gi: 66
-    gl: 23
+    gi: 65
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 67
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 4.7
-    nr: 22.1
-    lim: 17.4
+    nrf: 3.9
+    nr: 21.7
+    lim: 17.8
     penalties:
-      satFat: 3.2
-      freeSugar: 12.4
-      sodium: 1.7
+      satFat: 2.9
+      freeSugar: 13.7
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 32
-      - name: "honey"
-        pct: 15
+        pct: 29
+      - name: "plum jam"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 45
+    copper: 20
+    phosphorus: 15
+    selenium: 14
     vitE: 11
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 86
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.959
+    load: 4.956
     ratios:
-      oligos: 1.267
+      oligos: 1.262
       fructose: 4.325
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.283
-      gos_g: 0.098
+      fructan_g: 0.281
+      gos_g: 0.097
       excessFructose_g: 0.649
       lactose_g: 0
       sorbitol_g: 0
@@ -188,7 +193,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 30
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 2 vine tomatoes
@@ -64,7 +64,7 @@ ingredients:
     quantity: 2
     item: pickled gherkins
     grams: 70
-    fdcId: 83130246
+    fdcId: 82011004
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp ketchup, unsweetened
@@ -168,16 +168,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2233
-    protein_g: 20.9
-    fat_g: 23.6
+    energyKcal: 533
+    energyKj: 2231
+    protein_g: 21
+    fat_g: 23.5
     satFat_g: 5.9
-    carbs_g: 62.5
+    carbs_g: 62.1
     fiber_g: 11.2
-    sugar_g: 17.6
-    sodium_mg: 1437
-    availableCarb_g: 51.3
+    sugar_g: 17.2
+    sodium_mg: 1441
+    availableCarb_g: 50.9
   glycemic:
     gi: 48
     gl: 25
@@ -191,7 +191,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 0.95
   inflammation:
     score: -0.1
     band: neutral
@@ -200,14 +200,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 48.4
-    lim: 19.7
+    nrf: 28.8
+    nr: 48.8
+    lim: 20
     penalties:
-      satFat: 5.5
+      satFat: 5.8
       freeSugar: 2.4
-      sodium: 11.7
-    coverage: 0.9
+      sodium: 11.8
+    coverage: 0.89
     energySources:
       - name: "whole-wheat hamburger buns"
         pct: 33
@@ -218,20 +218,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 65
-    manganese: 51
+    copper: 64
+    manganese: 52
     vitE: 46
-    magnesium: 37
+    magnesium: 39
     iron: 29
-    potassium: 25
-    vitK: 21
+    potassium: 26
     phosphorus: 21
-    calcium: 18
+    vitK: 20
+    calcium: 19
     zinc: 17
     folate: 15
-    vitC: 14
+    vitC: 13
     niacin: 12
     pantothenicAcid: 12
+    thiamin: 11
     vitB6: 11
   processing:
     minimallyProcessedPct: 87.4
@@ -242,16 +243,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.992
+    load: 10.779
     ratios:
-      oligos: 8.016
-      fructose: 5.938
-      polyols: 0.013
+      oligos: 7.996
+      fructose: 5.553
+      polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 0.724
-      gos_g: 1.338
-      excessFructose_g: 0.891
+      gos_g: 1.334
+      excessFructose_g: 0.833
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.002
@@ -261,6 +262,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

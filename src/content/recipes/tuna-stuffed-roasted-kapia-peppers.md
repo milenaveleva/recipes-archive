@@ -30,7 +30,7 @@ ingredients:
     item: canned tuna
     note: drained
     grams: 240
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: high
     cooking: baked
   - raw: 150 g cherry tomatoes
@@ -131,15 +131,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1895
-    protein_g: 40
-    fat_g: 22.9
+    energyKcal: 428
+    energyKj: 1792
+    protein_g: 34.6
+    fat_g: 22.7
     satFat_g: 5.7
     carbs_g: 25.8
     fiber_g: 5.8
     sugar_g: 13.8
-    sodium_mg: 2258
+    sodium_mg: 2225
     availableCarb_g: 17.4
   glycemic:
     gi: 12
@@ -150,60 +150,60 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 9
     band: excellent
-    nrf: 125
-    nr: 153
-    lim: 28
+    nrf: 130.6
+    nr: 159.8
+    lim: 29.2
     penalties:
-      satFat: 6.3
+      satFat: 6.6
       freeSugar: 0
-      sodium: 21.7
+      sodium: 22.6
     coverage: 1
     energySources:
-      - name: "canned tuna"
-        pct: 28
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 28
+      - name: "canned tuna"
+        pct: 24
       - name: "parmesan"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 385
-    selenium: 189
-    vitB12: 176
-    vitK: 160
-    niacin: 108
-    vitB6: 68
-    vitA: 55
-    vitE: 51
-    riboflavin: 41
+    selenium: 164
+    vitK: 161
+    vitB12: 133
+    niacin: 95
+    vitB6: 73
+    vitA: 57
+    vitE: 49
+    riboflavin: 43
     copper: 39
-    folate: 38
-    phosphorus: 35
-    iron: 30
-    calcium: 25
+    folate: 35
+    iron: 34
+    phosphorus: 33
+    calcium: 26
     manganese: 25
-    potassium: 24
-    pantothenicAcid: 23
-    magnesium: 22
-    zinc: 20
-    vitD: 17
-    thiamin: 17
+    pantothenicAcid: 24
+    potassium: 23
+    magnesium: 21
+    zinc: 21
+    thiamin: 20
+    choline: 11
   processing:
-    minimallyProcessedPct: 47.5
+    minimallyProcessedPct: 50.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -235,7 +235,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

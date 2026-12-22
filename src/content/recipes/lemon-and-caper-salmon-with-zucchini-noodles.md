@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 400
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: fried
   - raw: 2 zucchini
@@ -102,15 +102,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 955
-    energyKj: 3994
-    protein_g: 125
-    fat_g: 47.5
-    satFat_g: 8.7
+    energyKcal: 681
+    energyKj: 2847
+    protein_g: 44.6
+    fat_g: 51.5
+    satFat_g: 9.6
     carbs_g: 10.9
     fiber_g: 3.2
     sugar_g: 6.9
-    sodium_mg: 403
+    sodium_mg: 419
     availableCarb_g: 7.6
   glycemic:
     gi: 14
@@ -122,7 +122,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -132,49 +132,51 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
-    band: high
-    nrf: 46.9
-    nr: 53.4
-    lim: 6.5
+    score: 5
+    band: moderate
+    nrf: 38
+    nr: 47.9
+    lim: 9.9
     penalties:
-      satFat: 4.6
+      satFat: 7.1
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 72
+        pct: 61
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 31
+      - name: "zucchini"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1508
-    niacin: 293
-    selenium: 278
-    vitK: 125
-    pantothenicAcid: 120
-    vitB6: 120
-    phosphorus: 113
-    riboflavin: 102
-    thiamin: 93
-    choline: 86
-    vitC: 62
-    potassium: 56
-    copper: 53
-    vitE: 42
-    magnesium: 40
-    zinc: 29
-    manganese: 27
-    iron: 21
-    folate: 19
-    vitA: 13
-    calcium: 13
+    vitB12: 202
+    vitK: 126
+    niacin: 116
+    vitB6: 92
+    selenium: 89
+    vitD: 88
+    vitC: 69
+    vitE: 64
+    pantothenicAcid: 60
+    phosphorus: 47
+    riboflavin: 43
+    thiamin: 40
+    choline: 33
+    potassium: 31
+    copper: 31
+    folate: 26
+    magnesium: 26
+    manganese: 24
+    vitA: 17
+    zinc: 15
+    iron: 13
   processing:
-    minimallyProcessedPct: 27.5
+    minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -200,6 +202,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

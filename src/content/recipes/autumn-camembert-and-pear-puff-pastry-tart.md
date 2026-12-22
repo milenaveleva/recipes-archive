@@ -60,7 +60,7 @@ ingredients:
     item: sliced almonds
     grams: 12
     milliliters: 29.5736
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp dried cranberries, unsweetened
@@ -124,8 +124,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 993
+    energyKcal: 238
+    energyKj: 994
     protein_g: 6.3
     fat_g: 15.1
     satFat_g: 7.2
@@ -156,8 +156,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9
-    nr: 29.8
+    nrf: 9.2
+    nr: 30
     lim: 20.8
     penalties:
       satFat: 15.1
@@ -175,10 +175,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 13
-    riboflavin: 11
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 28.3
-    ultraProcessedPct: 42.7
+    minimallyProcessedPct: 28.4
+    ultraProcessedPct: 42.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -211,7 +211,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

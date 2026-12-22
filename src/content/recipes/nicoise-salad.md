@@ -72,7 +72,7 @@ ingredients:
     item: canned tuna
     note: drained
     grams: 80
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: high
     cooking: raw
   - raw: 50 g anchovy fillets
@@ -155,15 +155,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1558
-    protein_g: 20.1
-    fat_g: 19.2
+    energyKcal: 368
+    energyKj: 1540
+    protein_g: 19.2
+    fat_g: 19.1
     satFat_g: 3.7
     carbs_g: 31.9
     fiber_g: 6.8
     sugar_g: 5.9
-    sodium_mg: 761
+    sodium_mg: 755
     availableCarb_g: 25.2
   glycemic:
     gi: 57
@@ -186,9 +186,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    nr: 62.7
-    lim: 13.8
+    nrf: 49.1
+    nr: 63
+    lim: 13.9
     penalties:
       satFat: 5
       freeSugar: 0
@@ -204,29 +204,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 76
+    selenium: 71
     vitK: 65
-    vitB12: 49
     vitC: 45
-    niacin: 44
+    niacin: 42
+    vitB12: 42
     vitB6: 40
     copper: 34
-    riboflavin: 32
-    iron: 31
-    choline: 29
+    riboflavin: 33
+    iron: 32
+    choline: 30
     pantothenicAcid: 26
-    folate: 24
+    folate: 23
     phosphorus: 23
     potassium: 22
     manganese: 22
     vitA: 20
     vitE: 20
-    magnesium: 20
-    thiamin: 17
+    magnesium: 19
+    thiamin: 18
     zinc: 17
     calcium: 11
   processing:
-    minimallyProcessedPct: 81.5
+    minimallyProcessedPct: 82.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

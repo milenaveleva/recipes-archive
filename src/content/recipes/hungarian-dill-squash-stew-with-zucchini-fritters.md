@@ -113,7 +113,7 @@ ingredients:
     note: for the onion
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 50 ml sunflower oil, for frying
@@ -124,7 +124,7 @@ ingredients:
     note: for frying
     grams: 46.1
     milliliters: 50
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -181,11 +181,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1748
+    energyKcal: 417
+    energyKj: 1744
     protein_g: 18.4
     fat_g: 23.7
-    satFat_g: 6.5
+    satFat_g: 6.6
     carbs_g: 36.7
     fiber_g: 8.1
     sugar_g: 11.9
@@ -213,21 +213,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.8
-    nr: 69.7
-    lim: 17.9
+    nrf: 52.1
+    nr: 70.2
+    lim: 18.1
     penalties:
-      satFat: 7.7
+      satFat: 7.9
       freeSugar: 0.5
       sodium: 9.6
     coverage: 1
     energySources:
       - name: "sunflower oil"
         pct: 27
+      - name: "whole-wheat breadcrumbs"
+        pct: 19
       - name: "trappista cheese"
         pct: 19
-      - name: "whole-wheat breadcrumbs"
-        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -235,7 +235,7 @@ nutrition:
     vitC: 70
     vitB6: 52
     riboflavin: 50
-    vitE: 45
+    vitE: 47
     copper: 43
     selenium: 33
     phosphorus: 32
@@ -248,13 +248,13 @@ nutrition:
     calcium: 22
     pantothenicAcid: 21
     iron: 20
-    vitK: 16
+    vitK: 17
     choline: 14
     vitA: 13
     vitB12: 11
   processing:
-    minimallyProcessedPct: 57.4
-    ultraProcessedPct: 23.8
+    minimallyProcessedPct: 57.3
+    ultraProcessedPct: 23.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

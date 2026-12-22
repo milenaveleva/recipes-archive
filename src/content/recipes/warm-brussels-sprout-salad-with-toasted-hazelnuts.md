@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: blanched hazelnuts
     grams: 30
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch freshly ground black pepper
@@ -79,19 +79,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 257
-    energyKj: 1075
-    protein_g: 6.3
-    fat_g: 20.1
-    satFat_g: 2.3
-    carbs_g: 15.9
-    fiber_g: 5.5
-    sugar_g: 8.6
+    energyKcal: 251
+    energyKj: 1050
+    protein_g: 6.1
+    fat_g: 19.7
+    satFat_g: 2.1
+    carbs_g: 16.6
+    fiber_g: 5.8
+    sugar_g: 8.7
     sodium_mg: 84
-    availableCarb_g: 10.3
+    availableCarb_g: 10.7
   glycemic:
     gi: 43
-    gl: 4
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
@@ -111,37 +111,36 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.4
-    nr: 82.1
+    nrf: 72.2
+    nr: 82
     lim: 9.7
     penalties:
-      satFat: 4.4
-      freeSugar: 3.9
-      sodium: 1.4
+      satFat: 4.2
+      freeSugar: 4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "blanched hazelnuts"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "Brussels sprouts"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 139
+    vitK: 140
     vitC: 103
-    manganese: 60
-    vitE: 37
-    copper: 31
-    vitB6: 13
-    thiamin: 12
-    folate: 12
+    manganese: 56
+    copper: 36
+    vitE: 30
+    thiamin: 17
+    vitB6: 16
+    folate: 13
     magnesium: 12
     potassium: 12
-    riboflavin: 11
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 90.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -149,14 +148,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.885
+    load: 12.883
     ratios:
-      oligos: 1.313
+      oligos: 1.309
       fructose: 10.829
       polyols: 1.399
       lactose: 0
     perServing:
-      fructan_g: 0.287
+      fructan_g: 0.286
       gos_g: 0.019
       excessFructose_g: 1.624
       lactose_g: 0
@@ -166,7 +165,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

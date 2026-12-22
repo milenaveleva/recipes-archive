@@ -61,7 +61,7 @@ ingredients:
     item: baking powder
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp salt
@@ -77,14 +77,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 201
-    energyKj: 843
+    energyKj: 841
     protein_g: 4.9
     fat_g: 9.6
     satFat_g: 1.4
-    carbs_g: 25.7
+    carbs_g: 25.6
     fiber_g: 3.3
     sugar_g: 1.3
-    sodium_mg: 265
+    sodium_mg: 250
     availableCarb_g: 22.3
   glycemic:
     gi: 59
@@ -105,25 +105,25 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.6
-    nr: 28.8
-    lim: 9.1
+    score: 3
+    band: low
+    nrf: 21
+    nr: 29.9
+    lim: 8.8
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 58
+        pct: 59
       - name: "extra virgin olive oil"
         pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 10
+    magnesium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -150,11 +150,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

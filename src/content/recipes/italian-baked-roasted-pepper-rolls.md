@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 60 g whole-wheat breadcrumbs
@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: capers
     grams: 20
-    fdcId: 85014282
+    fdcId: 172238
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -148,24 +148,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 476
-    energyKj: 1992
-    protein_g: 24.5
-    fat_g: 23.9
-    satFat_g: 10.1
-    carbs_g: 43.7
+    energyKcal: 454
+    energyKj: 1901
+    protein_g: 22.8
+    fat_g: 23
+    satFat_g: 10
+    carbs_g: 42.4
     fiber_g: 7.1
     sugar_g: 13.1
-    sodium_mg: 1451
-    availableCarb_g: 34.6
+    sodium_mg: 1442
+    availableCarb_g: 33.3
   glycemic:
-    gi: 45
+    gi: 47
     gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 61
   nutriScore:
     grade: C
     points: 4
@@ -173,26 +173,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 9
     band: excellent
-    nrf: 88.7
-    nr: 113.5
-    lim: 24.7
+    nrf: 91.9
+    nr: 117.7
+    lim: 25.7
     penalties:
-      satFat: 10.6
+      satFat: 11
       freeSugar: 0.9
-      sodium: 13.3
+      sodium: 13.8
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 31
+        pct: 28
       - name: "slices whole-wheat bread"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,28 +200,28 @@ nutrition:
   micronutrients:
     vitC: 274
     manganese: 71
-    vitB6: 48
-    vitA: 47
-    selenium: 46
-    vitE: 44
-    riboflavin: 44
+    vitA: 52
+    vitB6: 49
+    riboflavin: 48
+    vitE: 45
     copper: 41
-    calcium: 39
-    phosphorus: 35
+    selenium: 37
+    calcium: 34
     thiamin: 32
     niacin: 32
-    vitK: 30
-    zinc: 30
-    folate: 29
-    vitB12: 29
-    pantothenicAcid: 23
-    iron: 22
-    magnesium: 22
-    potassium: 17
+    phosphorus: 31
+    folate: 30
+    vitK: 29
+    zinc: 29
+    pantothenicAcid: 24
+    vitB12: 22
+    iron: 21
+    magnesium: 21
+    potassium: 16
   processing:
-    minimallyProcessedPct: 24.9
-    ultraProcessedPct: 29.1
-    band: moderately-processed
+    minimallyProcessedPct: 25.7
+    ultraProcessedPct: 30.5
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -244,11 +244,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: grapes
     grams: 400
-    fdcId: 86000054
+    fdcId: 174683
     matchConfidence: high
     cooking: baked
   - raw: 250 g whole-wheat flour
@@ -124,19 +124,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1330
+    energyKcal: 319
+    energyKj: 1334
     protein_g: 8.2
-    fat_g: 12.3
-    satFat_g: 2
-    carbs_g: 44.8
+    fat_g: 12.4
+    satFat_g: 2.1
+    carbs_g: 45.6
     fiber_g: 4.1
-    sugar_g: 20.9
+    sugar_g: 21
     sodium_mg: 173
-    availableCarb_g: 40.7
+    availableCarb_g: 41.4
   glycemic:
-    gi: 62
-    gl: 25
+    gi: 63
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
@@ -155,12 +155,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.9
-    nr: 28.6
-    lim: 13.6
+    nrf: 15
+    nr: 28.7
+    lim: 13.7
     penalties:
-      satFat: 3.2
-      freeSugar: 8.1
+      satFat: 3.3
+      freeSugar: 8
       sodium: 2.4
     coverage: 1
     energySources:
@@ -173,18 +173,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 54
-    phosphorus: 24
-    selenium: 24
-    copper: 20
-    magnesium: 13
-    vitE: 12
-    zinc: 12
-    thiamin: 11
+    manganese: 55
+    copper: 26
+    phosphorus: 25
+    selenium: 25
+    vitE: 13
+    thiamin: 13
+    zinc: 13
+    vitK: 12
+    riboflavin: 12
+    iron: 12
+    magnesium: 12
+    niacin: 11
     calcium: 11
-    iron: 11
-    riboflavin: 10
-    niacin: 10
     choline: 10
   processing:
     minimallyProcessedPct: 97.4
@@ -195,16 +196,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.79
+    load: 9.399
     ratios:
-      oligos: 1.758
-      fructose: 6.894
+      oligos: 1.765
+      fructose: 8.499
       polyols: 0
       lactose: 0.034
     perServing:
-      fructan_g: 0.357
+      fructan_g: 0.358
       gos_g: 0.164
-      excessFructose_g: 1.034
+      excessFructose_g: 1.275
       lactose_g: 0.034
       sorbitol_g: 0
       mannitol_g: 0
@@ -218,7 +219,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

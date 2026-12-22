@@ -50,7 +50,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 40
-    fdcId: 82020066
+    fdcId: 169214
     matchConfidence: medium
     cooking: baked
   - raw: 40 g grated cheddar
@@ -84,16 +84,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 726
+    energyKcal: 170
+    energyKj: 710
     protein_g: 12.4
     fat_g: 11
     satFat_g: 4.3
-    carbs_g: 5.7
-    fiber_g: 0.5
-    sugar_g: 1.7
-    sodium_mg: 250
-    availableCarb_g: 5.2
+    carbs_g: 5
+    fiber_g: 0.4
+    sugar_g: 1.9
+    sodium_mg: 247
+    availableCarb_g: 4.6
   glycemic:
     gi: 37
     gl: 2
@@ -101,7 +101,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 81
   nutriScore:
     grade: B
     points: 2
@@ -115,19 +115,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.5
-    nr: 48.2
-    lim: 18.7
+    nrf: 29.6
+    nr: 48.6
+    lim: 19
     penalties:
-      satFat: 12.4
+      satFat: 12.7
       freeSugar: 0
       sodium: 6.3
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 62
+        pct: 63
       - name: "grated cheddar"
-        pct: 23
+        pct: 24
       - name: "oat milk"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,28 +142,28 @@ nutrition:
     pantothenicAcid: 20
     phosphorus: 17
     zinc: 13
-    folate: 12
+    folate: 11
   processing:
-    minimallyProcessedPct: 62.8
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 64.2
+    ultraProcessedPct: 8.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.32
+    load: 0.26
     ratios:
-      oligos: 0.114
+      oligos: 0.111
       fructose: 0.02
-      polyols: 0.237
+      polyols: 0.179
       lactose: 0.012
     perServing:
       fructan_g: 0.017
-      gos_g: 0.013
+      gos_g: 0.012
       excessFructose_g: 0.003
       lactose_g: 0.012
-      sorbitol_g: 0.047
+      sorbitol_g: 0.036
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

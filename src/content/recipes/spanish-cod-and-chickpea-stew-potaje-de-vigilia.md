@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 600
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: steamed
   - raw: 144 g chickpeas, dry
@@ -148,15 +148,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1826
+    energyKcal: 427
+    energyKj: 1788
     protein_g: 40.4
-    fat_g: 16.3
+    fat_g: 16
     satFat_g: 2.7
     carbs_g: 33.4
     fiber_g: 7.3
     sugar_g: 8.3
-    sodium_mg: 1191
+    sodium_mg: 1206
     availableCarb_g: 26.1
   glycemic:
     gi: 24
@@ -173,54 +173,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 7
     band: high
-    nrf: 50.3
-    nr: 65.4
-    lim: 15.1
+    nrf: 49.7
+    nr: 65.2
+    lim: 15.5
     penalties:
       satFat: 3.1
       freeSugar: 0.1
-      sodium: 11.9
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 31
+        pct: 32
       - name: "cod fillet"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 213
-    selenium: 98
-    manganese: 95
-    vitB12: 56
-    copper: 46
-    folate: 45
-    vitB6: 43
-    choline: 38
-    phosphorus: 37
-    vitA: 35
-    vitE: 32
-    riboflavin: 32
-    magnesium: 29
-    thiamin: 27
-    niacin: 26
+    manganese: 93
+    folate: 43
+    copper: 41
+    vitA: 34
+    vitE: 31
+    magnesium: 27
     iron: 26
-    potassium: 26
-    pantothenicAcid: 22
-    zinc: 22
-    vitC: 19
+    riboflavin: 25
+    vitB6: 25
+    potassium: 25
+    choline: 21
+    thiamin: 19
+    vitC: 18
+    pantothenicAcid: 18
+    zinc: 16
+    selenium: 16
+    phosphorus: 15
+    niacin: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

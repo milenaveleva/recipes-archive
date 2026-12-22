@@ -30,7 +30,7 @@ ingredients:
     item: fresh yeast
     note: 10 g for the starter, 15 g for the dough
     grams: 25
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp extra virgin olive oil, for the bowl
@@ -100,16 +100,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 701
-    protein_g: 5.7
+    energyKcal: 167
+    energyKj: 699
+    protein_g: 5.5
     fat_g: 5.5
     satFat_g: 0.9
-    carbs_g: 24
+    carbs_g: 24.1
     fiber_g: 3.4
     sugar_g: 1.5
-    sodium_mg: 276
-    availableCarb_g: 20.6
+    sodium_mg: 275
+    availableCarb_g: 20.7
   glycemic:
     gi: 69
     gl: 14
@@ -117,28 +117,28 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: C
     points: 9
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.6
-    nr: 32
+    score: 2
+    band: poor
+    nrf: 19.7
+    nr: 31.1
     lim: 11.4
     penalties:
       satFat: 2.6
       freeSugar: 1.6
       sodium: 7.2
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 70
@@ -148,13 +148,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 49
-    selenium: 16
+    selenium: 17
     copper: 16
-    thiamin: 11
-    magnesium: 11
-    niacin: 10
+    thiamin: 12
+    niacin: 11
+    zinc: 11
+    magnesium: 10
     phosphorus: 10
-    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -164,14 +164,14 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.788
+    load: 1.794
     ratios:
-      oligos: 1.5
+      oligos: 1.506
       fructose: 0.577
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.338
+      fructan_g: 0.339
       gos_g: 0.112
       excessFructose_g: 0.086
       lactose_g: 0
@@ -183,6 +183,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

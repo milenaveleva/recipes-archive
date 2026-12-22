@@ -22,7 +22,7 @@ ingredients:
     item: sunflower oil
     grams: 92
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 40 g ground hazelnuts, for the tin
@@ -87,7 +87,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp baking powder
@@ -102,16 +102,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1119
-    protein_g: 5.9
-    fat_g: 14.3
-    satFat_g: 2
+    energyKcal: 272
+    energyKj: 1138
+    protein_g: 6.3
+    fat_g: 14.4
+    satFat_g: 2.1
     carbs_g: 31.3
-    fiber_g: 2.4
-    sugar_g: 16.2
+    fiber_g: 2.6
+    sugar_g: 16
     sodium_mg: 127
-    availableCarb_g: 28.9
+    availableCarb_g: 28.7
   glycemic:
     gi: 63
     gl: 18
@@ -133,30 +133,32 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 32
+    nrf: 15.7
+    nr: 32.5
     lim: 16.8
     penalties:
-      satFat: 3.7
-      freeSugar: 11
-      sodium: 2.1
+      satFat: 3.9
+      freeSugar: 10.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 31
+        pct: 30
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 27
       - name: "honey"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 30
-    phosphorus: 14
-    manganese: 12
+    manganese: 43
+    vitE: 31
+    phosphorus: 20
+    copper: 20
+    selenium: 18
+    riboflavin: 10
     calcium: 10
-    selenium: 10
-    copper: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -166,14 +168,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.071
+    load: 7.069
     ratios:
-      oligos: 1.096
+      oligos: 1.091
       fructose: 6.228
       polyols: 0
       lactose: 0.591
     perServing:
-      fructan_g: 0.249
+      fructan_g: 0.248
       gos_g: 0.079
       excessFructose_g: 0.934
       lactose_g: 0.591
@@ -186,7 +188,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

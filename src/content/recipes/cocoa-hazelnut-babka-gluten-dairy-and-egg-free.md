@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: instant yeast
     grams: 4.5
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp Himalayan salt
@@ -77,7 +77,7 @@ ingredients:
     unit: g
     item: gluten-free all-purpose flour blend
     grams: 142.5
-    fdcId: 2779261
+    fdcId: 84003990
     matchConfidence: high
     cooking: baked
     proxyOk: true
@@ -87,7 +87,7 @@ ingredients:
     unit: g
     item: gluten-free flour blend
     grams: 52.5
-    fdcId: 2779261
+    fdcId: 84003990
     matchConfidence: high
     cooking: baked
     proxyOk: true
@@ -136,7 +136,7 @@ ingredients:
     item: hazelnuts
     note: chopped
     grams: 20
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: baked
   - raw: 20 g dark chocolate chips
@@ -161,84 +161,88 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 865
-    energyKj: 3618
-    protein_g: 17.3
-    fat_g: 35.4
-    satFat_g: 7.1
-    carbs_g: 126.9
-    fiber_g: 11.1
-    sugar_g: 33.6
-    sodium_mg: 944
-    availableCarb_g: 115.8
+    energyKcal: 831
+    energyKj: 3476
+    protein_g: 13.4
+    fat_g: 33.4
+    satFat_g: 6.6
+    carbs_g: 128.8
+    fiber_g: 11
+    sugar_g: 34
+    sodium_mg: 964
+    availableCarb_g: 117.8
   glycemic:
     gi: 58
-    gl: 67
+    gl: 68
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 27
   nutriScore:
     grade: C
     points: 10
     category: general
     version: "2023"
-    coverage: 0.69
+    coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.2
-    nr: 29.7
-    lim: 19.4
+    nrf: 9.5
+    nr: 26
+    lim: 16.5
     penalties:
-      satFat: 4.2
-      freeSugar: 10.5
-      sodium: 4.7
-    coverage: 0.68
+      satFat: 3.9
+      freeSugar: 7.5
+      sodium: 5
+    coverage: 1
     energySources:
       - name: "gluten-free all-purpose flour blend"
-        pct: 32
+        pct: 30
       - name: "hazelnut butter"
-        pct: 18
+        pct: 19
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 204
-    copper: 147
-    magnesium: 69
-    vitE: 50
-    iron: 32
-    phosphorus: 20
-    zinc: 20
-    potassium: 19
-    thiamin: 13
-    vitB6: 12
-    riboflavin: 10
+    manganese: 228
+    copper: 162
+    vitE: 45
+    magnesium: 45
+    thiamin: 39
+    iron: 30
+    phosphorus: 28
+    zinc: 27
+    folate: 22
+    pantothenicAcid: 19
+    vitB6: 16
+    riboflavin: 15
+    potassium: 15
+    niacin: 13
+    selenium: 13
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 20.4
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 20.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.848
+    load: 14.662
     ratios:
-      oligos: 1.364
+      oligos: 4.995
       fructose: 12.165
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.283
-      gos_g: 0.125
+      fructan_g: 1.198
+      gos_g: 0.298
       excessFructose_g: 1.825
       lactose_g: 0
       sorbitol_g: 0

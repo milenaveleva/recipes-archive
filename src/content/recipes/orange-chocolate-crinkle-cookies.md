@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 50
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 25 g Dutch-process cocoa powder, unsweetened
@@ -80,19 +80,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 93
-    energyKj: 389
-    protein_g: 2.2
+    energyKcal: 95
+    energyKj: 396
+    protein_g: 2.4
     fat_g: 4
     satFat_g: 1
     carbs_g: 13.4
     fiber_g: 1.5
-    sugar_g: 7.5
+    sugar_g: 7.4
     sodium_mg: 50
     availableCarb_g: 11.9
   glycemic:
     gi: 63
-    gl: 8
+    gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
@@ -111,25 +111,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.8
-    nr: 33.9
-    lim: 23.1
+    nrf: 11.1
+    nr: 33.8
+    lim: 22.7
     penalties:
       satFat: 5.2
-      freeSugar: 15.6
+      freeSugar: 15.3
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 29
+        pct: 28
+      - name: "whole-wheat flour"
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 24
-      - name: "whole-wheat flour"
-        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 14
+    copper: 17
+    manganese: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -139,15 +140,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.221
+    load: 3.22
     ratios:
-      oligos: 0.316
+      oligos: 0.314
       fructose: 3.063
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.07
-      gos_g: 0.024
+      gos_g: 0.023
       excessFructose_g: 0.459
       lactose_g: 0
       sorbitol_g: 0
@@ -159,7 +160,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

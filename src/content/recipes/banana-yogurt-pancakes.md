@@ -35,7 +35,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 50 ml sunflower oil, for frying
@@ -45,7 +45,7 @@ ingredients:
     note: for frying
     grams: 20
     milliliters: 50
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 egg
@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2575
-    protein_g: 21.7
-    fat_g: 20.7
-    satFat_g: 5.7
-    carbs_g: 90.8
-    fiber_g: 5.7
+    energyKcal: 623
+    energyKj: 2607
+    protein_g: 22.6
+    fat_g: 21.3
+    satFat_g: 5.9
+    carbs_g: 89.7
+    fiber_g: 9.2
     sugar_g: 39.2
-    sodium_mg: 287
-    availableCarb_g: 85.2
+    sodium_mg: 288
+    availableCarb_g: 80.5
   glycemic:
     gi: 58
-    gl: 50
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
@@ -143,19 +143,19 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 17.8
-    nr: 30.1
+    score: 3
+    band: low
+    nrf: 23.7
+    nr: 36
     lim: 12.3
     penalties:
-      satFat: 4.6
-      freeSugar: 5.7
+      satFat: 4.7
+      freeSugar: 5.6
       sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 29
+        pct: 30
       - name: "ripe bananas"
         pct: 17
       - name: "sunflower oil"
@@ -163,24 +163,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 114
-    selenium: 91
-    phosphorus: 54
-    riboflavin: 47
-    vitB6: 41
+    manganese: 103
+    selenium: 56
+    phosphorus: 53
+    riboflavin: 46
     vitB12: 41
-    copper: 39
-    vitE: 31
+    copper: 41
+    vitB6: 37
+    vitE: 33
     calcium: 31
+    magnesium: 30
     pantothenicAcid: 29
-    zinc: 25
+    zinc: 28
     thiamin: 22
-    niacin: 20
+    niacin: 22
     choline: 20
-    magnesium: 17
-    potassium: 16
+    potassium: 19
+    iron: 18
     folate: 11
-    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -190,16 +190,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.906
+    load: 11.787
     ratios:
-      oligos: 4.36
-      fructose: 7.508
+      oligos: 4.456
+      fructose: 7.341
       polyols: 0.001
       lactose: 4.433
     perServing:
-      fructan_g: 0.929
-      gos_g: 0.176
-      excessFructose_g: 1.126
+      fructan_g: 0.95
+      gos_g: 0.183
+      excessFructose_g: 1.101
       lactose_g: 4.433
       sorbitol_g: 0
       mannitol_g: 0
@@ -210,15 +210,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

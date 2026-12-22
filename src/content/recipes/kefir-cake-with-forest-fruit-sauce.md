@@ -52,7 +52,7 @@ ingredients:
     item: kefir
     grams: 185
     milliliters: 180
-    fdcId: 87006291
+    fdcId: 82019865
     matchConfidence: high
     cooking: baked
   - raw: 1 egg white
@@ -147,16 +147,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1041
-    protein_g: 7.4
-    fat_g: 7.6
+    energyKcal: 248
+    energyKj: 1038
+    protein_g: 7.2
+    fat_g: 7.5
     satFat_g: 1.6
-    carbs_g: 39.8
+    carbs_g: 39.9
     fiber_g: 4.8
-    sugar_g: 10.8
-    sodium_mg: 152
-    availableCarb_g: 34.9
+    sugar_g: 10.5
+    sodium_mg: 155
+    availableCarb_g: 35
   glycemic:
     gi: 58
     gl: 20
@@ -164,7 +164,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 23
   nutriScore:
     grade: C
     points: 3
@@ -178,27 +178,29 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.8
-    nr: 34.2
-    lim: 10.4
+    nrf: 23.2
+    nr: 33.7
+    lim: 10.5
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 4.7
-      sodium: 2.6
-    coverage: 1
+      sodium: 2.7
+    coverage: 0.64
     energySources:
       - name: "whole-grain spelt flour"
         pct: 53
       - name: "rapeseed oil"
         pct: 16
       - name: "kefir"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 20
     magnesium: 13
-    calcium: 11
+    calcium: 12
+    phosphorus: 12
+    riboflavin: 11
     vitE: 10
     iron: 10
   processing:
@@ -210,17 +212,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11
+    load: 10.908
     ratios:
       oligos: 1.722
       fructose: 2.465
       polyols: 6.798
-      lactose: 1.754
+      lactose: 1.569
     perServing:
       fructan_g: 0.359
       gos_g: 0.157
       excessFructose_g: 0.37
-      lactose_g: 1.754
+      lactose_g: 1.569
       sorbitol_g: 1.36
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

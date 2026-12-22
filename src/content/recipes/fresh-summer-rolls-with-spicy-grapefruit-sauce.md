@@ -133,7 +133,7 @@ ingredients:
     unit: g
     item: romaine lettuce
     grams: 60
-    fdcId: 88493240
+    fdcId: 169247
     matchConfidence: medium
     cooking: raw
   - raw: 12 basil leaves, fresh
@@ -181,11 +181,11 @@ nutrition:
     protein_g: 3.9
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 67.6
-    fiber_g: 4.2
-    sugar_g: 28
+    carbs_g: 67.5
+    fiber_g: 4.3
+    sugar_g: 27.8
     sodium_mg: 2506
-    availableCarb_g: 63.2
+    availableCarb_g: 63.1
   glycemic:
     gi: 48
     gl: 30
@@ -206,11 +206,11 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 4
-    band: low
-    nrf: 30
-    nr: 91.4
-    lim: 61.4
+    score: 5
+    band: moderate
+    nrf: 32.8
+    nr: 94.1
+    lim: 61.3
     penalties:
       satFat: 0.2
       freeSugar: 21.1
@@ -227,18 +227,19 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 104
-    vitA: 63
-    vitB6: 25
-    vitK: 24
+    vitA: 70
+    vitK: 37
+    vitB6: 26
     magnesium: 21
-    copper: 19
-    manganese: 16
-    pantothenicAcid: 15
-    folate: 15
+    folate: 20
+    copper: 20
+    manganese: 17
+    pantothenicAcid: 16
     potassium: 14
     riboflavin: 13
     niacin: 13
-    thiamin: 11
+    thiamin: 12
+    iron: 10
   processing:
     minimallyProcessedPct: 94.8
     ultraProcessedPct: 1.7
@@ -248,16 +249,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.883
+    load: 12.292
     ratios:
-      oligos: 1.771
-      fructose: 10.03
+      oligos: 1.77
+      fructose: 10.44
       polyols: 0.967
       lactose: 0
     perServing:
       fructan_g: 0.332
       gos_g: 0.022
-      excessFructose_g: 1.505
+      excessFructose_g: 1.566
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0.18
@@ -270,8 +271,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

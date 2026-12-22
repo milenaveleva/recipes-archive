@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: boiled
   - raw: 3 eggs
@@ -46,7 +46,7 @@ ingredients:
     item: sunflower oil
     grams: 13.8
     milliliters: 15
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: boiled
   - raw: 250 g mascarpone
@@ -118,19 +118,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2514
-    protein_g: 17.2
-    fat_g: 31.1
-    satFat_g: 17.9
-    carbs_g: 64.9
-    fiber_g: 3
+    energyKcal: 611
+    energyKj: 2556
+    protein_g: 18.4
+    fat_g: 31.9
+    satFat_g: 18
+    carbs_g: 63.4
+    fiber_g: 7.4
     sugar_g: 17.9
-    sodium_mg: 116
-    availableCarb_g: 61.8
+    sodium_mg: 118
+    availableCarb_g: 56
   glycemic:
-    gi: 66
-    gl: 41
+    gi: 65
+    gl: 37
     giBand: medium
     glBand: high
     glBasis: portion
@@ -138,51 +138,54 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 1.5
-    nr: 22.1
-    lim: 20.6
+    nrf: 9.2
+    nr: 29.6
+    lim: 20.4
     penalties:
-      satFat: 14.9
-      freeSugar: 4.9
+      satFat: 14.7
+      freeSugar: 4.8
       sodium: 0.8
     coverage: 0.99
     energySources:
+      - name: "whole-wheat flour"
+        pct: 38
       - name: "mascarpone"
         pct: 38
-      - name: "whole-wheat flour"
-        pct: 37
       - name: "eggs"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 112
-    selenium: 91
+    manganese: 98
+    selenium: 48
+    copper: 35
     vitA: 32
-    copper: 32
     phosphorus: 29
-    riboflavin: 28
+    riboflavin: 26
+    zinc: 26
     vitB12: 24
+    magnesium: 24
     thiamin: 23
-    zinc: 23
+    niacin: 20
     pantothenicAcid: 20
     vitE: 19
     choline: 19
-    niacin: 18
-    vitB6: 18
+    iron: 18
+    vitB6: 14
+    calcium: 10
   processing:
-    minimallyProcessedPct: 61.6
+    minimallyProcessedPct: 62.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,16 +193,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.721
+    load: 8.572
     ratios:
-      oligos: 3.223
-      fructose: 6.175
+      oligos: 3.342
+      fructose: 5.967
       polyols: 0
       lactose: 1.869
     perServing:
-      fructan_g: 0.708
-      gos_g: 0.221
-      excessFructose_g: 0.926
+      fructan_g: 0.735
+      gos_g: 0.23
+      excessFructose_g: 0.895
       lactose_g: 1.869
       sorbitol_g: 0
       mannitol_g: 0
@@ -211,10 +214,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

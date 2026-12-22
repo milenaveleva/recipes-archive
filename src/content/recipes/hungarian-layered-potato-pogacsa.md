@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 25
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 15 tbsp extra virgin olive oil
@@ -115,14 +115,14 @@ nutrition:
   perServing:
     energyKcal: 587
     energyKj: 2458
-    protein_g: 16.3
-    fat_g: 32.8
+    protein_g: 16
+    fat_g: 32.9
     satFat_g: 6.9
-    carbs_g: 58
-    fiber_g: 8.4
-    sugar_g: 2.2
-    sodium_mg: 703
-    availableCarb_g: 49.7
+    carbs_g: 58.2
+    fiber_g: 8.3
+    sugar_g: 2.1
+    sodium_mg: 702
+    availableCarb_g: 49.9
   glycemic:
     gi: 71
     gl: 35
@@ -144,8 +144,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.3
-    nr: 29.6
+    nrf: 18.2
+    nr: 29.5
     lim: 11.4
     penalties:
       satFat: 5.9
@@ -163,23 +163,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 103
-    copper: 43
+    copper: 42
     selenium: 38
-    thiamin: 31
+    thiamin: 30
     vitE: 29
     phosphorus: 29
     zinc: 29
-    niacin: 28
+    niacin: 26
     magnesium: 26
-    folate: 24
     vitB6: 22
     iron: 20
-    riboflavin: 19
+    riboflavin: 17
     vitK: 16
-    pantothenicAcid: 14
+    pantothenicAcid: 15
+    folate: 15
     vitC: 11
+    choline: 11
     potassium: 11
-    choline: 10
     calcium: 10
   processing:
     minimallyProcessedPct: 89.7
@@ -190,15 +190,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.278
+    load: 3.293
     ratios:
-      oligos: 3.113
+      oligos: 3.128
       fructose: 0.307
       polyols: 0
       lactose: 0.023
     perServing:
-      fructan_g: 0.675
-      gos_g: 0.258
+      fructan_g: 0.678
+      gos_g: 0.26
       excessFructose_g: 0.046
       lactose_g: 0.023
       sorbitol_g: 0

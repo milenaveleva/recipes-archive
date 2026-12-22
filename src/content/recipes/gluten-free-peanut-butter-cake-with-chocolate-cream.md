@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: peanut butter
     grams: 100
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: baked
   - raw: 450 g apple purée, unsweetened
@@ -122,16 +122,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1447
+    energyKcal: 347
+    energyKj: 1451
     protein_g: 15
-    fat_g: 19.1
-    satFat_g: 4.9
-    carbs_g: 33.4
+    fat_g: 19.3
+    satFat_g: 5
+    carbs_g: 33.2
     fiber_g: 4.9
-    sugar_g: 13.6
-    sodium_mg: 203
-    availableCarb_g: 28.5
+    sugar_g: 14
+    sodium_mg: 159
+    availableCarb_g: 28.4
   glycemic:
     gi: 55
     gl: 16
@@ -139,7 +139,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 27
   nutriScore:
     grade: C
     points: 3
@@ -147,19 +147,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 37.3
-    lim: 14.1
+    nrf: 24
+    nr: 37.6
+    lim: 13.6
     penalties:
-      satFat: 7.1
+      satFat: 7.2
       freeSugar: 4.4
-      sodium: 2.5
+      sodium: 2
     coverage: 1
     energySources:
       - name: "peanuts"
@@ -171,24 +171,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 55
-    manganese: 53
-    selenium: 34
+    manganese: 54
+    copper: 53
+    selenium: 28
     phosphorus: 27
-    magnesium: 24
+    magnesium: 23
     niacin: 22
-    iron: 17
-    zinc: 17
-    vitE: 15
+    vitE: 18
+    iron: 16
+    zinc: 16
     thiamin: 15
-    riboflavin: 13
+    riboflavin: 14
     pantothenicAcid: 13
-    calcium: 13
-    vitB6: 11
-    folate: 11
+    folate: 12
+    calcium: 12
     choline: 11
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 76
+    minimallyProcessedPct: 93
     ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,7 +198,7 @@ nutrition:
     lowFodmap: false
     load: 14.415
     ratios:
-      oligos: 1.064
+      oligos: 1.065
       fructose: 13.508
       polyols: 0
       lactose: 0.75

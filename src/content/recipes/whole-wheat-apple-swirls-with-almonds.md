@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 15
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 140 ml oat milk, unsweetened
@@ -133,7 +133,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 30
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch salt
@@ -148,18 +148,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 872
-    protein_g: 5.8
+    energyKcal: 209
+    energyKj: 875
+    protein_g: 5.6
     fat_g: 6
     satFat_g: 0.9
-    carbs_g: 34.8
-    fiber_g: 4.1
+    carbs_g: 35
+    fiber_g: 4.3
     sugar_g: 14.2
     sodium_mg: 32
     availableCarb_g: 30.3
   glycemic:
-    gi: 61
+    gi: 60
     gl: 18
     giBand: medium
     glBand: medium
@@ -179,8 +179,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 30.4
+    nrf: 22
+    nr: 30.8
     lim: 8.8
     penalties:
       satFat: 2.2
@@ -197,12 +197,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 40
-    copper: 16
+    manganese: 43
+    copper: 19
     selenium: 15
     thiamin: 12
     magnesium: 11
-    niacin: 10
+    vitE: 10
+    riboflavin: 10
+    phosphorus: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 97.5
     ultraProcessedPct: 2.5
@@ -212,15 +215,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.459
+    load: 15.462
     ratios:
-      oligos: 1.245
+      oligos: 1.252
       fructose: 14.161
       polyols: 0.675
       lactose: 0
     perServing:
-      fructan_g: 0.277
-      gos_g: 0.092
+      fructan_g: 0.279
+      gos_g: 0.093
       excessFructose_g: 2.124
       lactose_g: 0
       sorbitol_g: 0.135
@@ -236,6 +239,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

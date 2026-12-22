@@ -42,7 +42,7 @@ ingredients:
     item: Dijon mustard
     grams: 2.5
     milliliters: 2.46446
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 7 tbsp extra virgin olive oil
@@ -79,14 +79,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 273
-    energyKj: 1141
+    energyKj: 1144
     protein_g: 0.1
-    fat_g: 23.6
+    fat_g: 23.7
     satFat_g: 3.3
     carbs_g: 16.3
     fiber_g: 0.1
     sugar_g: 16.3
-    sodium_mg: 584
+    sodium_mg: 591
     availableCarb_g: 16.3
   glycemic:
     gi: 62
@@ -103,23 +103,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: -15.3
-    nr: 9.5
+    nr: 9.6
     lim: 24.9
     penalties:
       satFat: 6
       freeSugar: 9.6
-      sodium: 9.3
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 77
+        pct: 76
       - name: "honey"
         pct: 18
       - name: "balsamic vinegar"
@@ -131,7 +131,7 @@ nutrition:
     vitB6: 16
     vitK: 12
   processing:
-    minimallyProcessedPct: 99.9
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

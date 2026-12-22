@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: gorgonzola or other blue cheese
     grams: 150
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: fried
   - raw: 50 g walnuts
@@ -123,15 +123,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2790
-    protein_g: 26.8
-    fat_g: 36.8
-    satFat_g: 11.6
+    energyKcal: 658
+    energyKj: 2752
+    protein_g: 26.4
+    fat_g: 36
+    satFat_g: 10.6
     carbs_g: 63.3
     fiber_g: 9.1
     sugar_g: 3.4
-    sodium_mg: 707
+    sodium_mg: 516
     availableCarb_g: 54.2
   glycemic:
     gi: 48
@@ -143,7 +143,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -153,49 +153,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.4
+    nrf: 27.2
     nr: 38.7
-    lim: 13.3
+    lim: 11.5
     penalties:
-      satFat: 8.7
+      satFat: 8
       freeSugar: 0
-      sodium: 4.6
-    coverage: 1
+      sodium: 3.4
+    coverage: 0.89
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 42
+        pct: 43
       - name: "gorgonzola or other blue cheese"
-        pct: 19
+        pct: 18
       - name: "walnuts"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 159
+    vitK: 158
     manganese: 141
-    selenium: 124
-    copper: 73
-    phosphorus: 41
-    zinc: 41
+    selenium: 119
+    copper: 74
+    phosphorus: 40
+    niacin: 38
+    zinc: 38
     magnesium: 37
-    vitA: 34
-    niacin: 32
+    vitA: 35
     folate: 32
-    riboflavin: 31
-    vitE: 30
-    calcium: 30
-    thiamin: 25
+    vitE: 29
+    riboflavin: 29
+    calcium: 27
+    thiamin: 26
     vitB6: 23
+    pantothenicAcid: 21
     iron: 21
-    pantothenicAcid: 20
-    vitB12: 17
+    vitB12: 12
     vitC: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 66
-    ultraProcessedPct: 8.5
+    minimallyProcessedPct: 66.9
+    ultraProcessedPct: 8.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

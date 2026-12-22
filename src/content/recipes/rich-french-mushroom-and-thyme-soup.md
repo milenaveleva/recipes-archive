@@ -154,54 +154,54 @@ ingredients:
     quantity: 1
     item: whole-wheat baguette
     grams: 250
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1404
-    protein_g: 12.7
-    fat_g: 15
-    satFat_g: 2.3
-    carbs_g: 40.6
-    fiber_g: 5.9
-    sugar_g: 9
-    sodium_mg: 1566
-    availableCarb_g: 34.7
+    energyKcal: 327
+    energyKj: 1370
+    protein_g: 10.1
+    fat_g: 13.4
+    satFat_g: 1.8
+    carbs_g: 44.6
+    fiber_g: 4.8
+    sugar_g: 6.2
+    sodium_mg: 1516
+    availableCarb_g: 39.8
   glycemic:
-    gi: 59
-    gl: 20
+    gi: 60
+    gl: 24
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 3
-    band: low
-    nrf: 21.8
-    nr: 47.3
-    lim: 25.5
+    score: 2
+    band: poor
+    nrf: 14.3
+    nr: 37.7
+    lim: 23.4
     penalties:
-      satFat: 3.4
-      freeSugar: 1.8
-      sodium: 20.3
+      satFat: 2.8
+      freeSugar: 0.5
+      sodium: 20.1
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 33
       - name: "cremini mushrooms"
@@ -209,44 +209,43 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 95
-    selenium: 90
-    vitK: 81
-    manganese: 74
-    riboflavin: 59
-    niacin: 48
-    pantothenicAcid: 47
-    thiamin: 35
-    vitE: 26
-    phosphorus: 25
-    zinc: 25
-    vitB6: 24
-    potassium: 21
-    iron: 18
-    magnesium: 17
-    folate: 16
+    selenium: 97
+    copper: 93
+    vitK: 77
+    riboflavin: 62
+    niacin: 46
+    thiamin: 42
+    pantothenicAcid: 39
+    folate: 30
+    phosphorus: 23
+    vitB6: 22
+    zinc: 22
+    potassium: 19
+    vitE: 16
+    manganese: 16
+    magnesium: 14
     vitC: 13
-    calcium: 12
+    iron: 12
   processing:
-    minimallyProcessedPct: 47.7
-    ultraProcessedPct: 46.9
-    band: highly-processed
+    minimallyProcessedPct: 48.9
+    ultraProcessedPct: 0
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.859
+    load: 18.468
     ratios:
-      oligos: 15.445
-      fructose: 5.286
+      oligos: 15.432
+      fructose: 0.536
       polyols: 5.536
-      lactose: 0.006
+      lactose: 0
     perServing:
-      fructan_g: 2.992
-      gos_g: 0.19
-      excessFructose_g: 0.793
-      lactose_g: 0.006
+      fructan_g: 2.99
+      gos_g: 0.188
+      excessFructose_g: 0.08
+      lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 2.099
     method: FODMAP v1 (Varney 2017 cut-offs)

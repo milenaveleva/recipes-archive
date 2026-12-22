@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 300
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 7 g dried yeast
@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 40 g parmesan
@@ -131,78 +131,79 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1129
-    energyKj: 4723
-    protein_g: 54.3
-    fat_g: 50.2
-    satFat_g: 13.4
-    carbs_g: 123.7
-    fiber_g: 18.4
-    sugar_g: 3.6
-    sodium_mg: 1752
-    availableCarb_g: 105.3
+    energyKcal: 1171
+    energyKj: 4899
+    protein_g: 57.5
+    fat_g: 51.2
+    satFat_g: 23.9
+    carbs_g: 122.5
+    fiber_g: 19.4
+    sugar_g: 1.4
+    sodium_mg: 1901
+    availableCarb_g: 103.1
   glycemic:
     gi: 62
-    gl: 66
+    gl: 64
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 3
+    grade: D
+    points: 11
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.9
-    nr: 47.8
-    lim: 13.8
+    score: 4
+    band: low
+    nrf: 31.7
+    nr: 48.9
+    lim: 17.3
     penalties:
-      satFat: 7.1
+      satFat: 10.2
       freeSugar: 0
-      sodium: 6.7
-    coverage: 0.84
+      sodium: 7.1
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 46
+        pct: 47
       - name: "ricotta"
-        pct: 17
+        pct: 16
       - name: "mozzarella"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 411
-    folate: 76
-    magnesium: 73
-    calcium: 70
-    vitA: 68
-    riboflavin: 58
-    iron: 54
-    manganese: 43
-    vitE: 38
-    potassium: 35
-    thiamin: 33
-    phosphorus: 33
-    vitB12: 30
+    vitK: 413
+    manganese: 276
+    selenium: 97
+    riboflavin: 95
+    copper: 95
+    vitA: 91
+    phosphorus: 91
+    folate: 90
+    thiamin: 85
+    zinc: 80
+    magnesium: 79
+    calcium: 71
+    vitB12: 59
+    niacin: 58
+    iron: 52
+    vitB6: 47
+    vitE: 36
+    pantothenicAcid: 32
+    potassium: 32
     vitC: 27
-    selenium: 24
-    vitB6: 22
-    copper: 20
-    zinc: 17
-    pantothenicAcid: 16
-    niacin: 11
+    choline: 15
   processing:
-    minimallyProcessedPct: 59.6
+    minimallyProcessedPct: 60.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -210,23 +211,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.832
+    load: 10.547
     ratios:
-      oligos: 10.245
+      oligos: 10.21
       fructose: 0.315
       polyols: 0
-      lactose: 0.86
+      lactose: 0.36
     perServing:
-      fructan_g: 2.219
-      gos_g: 0.543
+      fructan_g: 2.211
+      gos_g: 0.541
       excessFructose_g: 0.047
-      lactose_g: 0.86
+      lactose_g: 0.36
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -45,7 +45,7 @@ ingredients:
     quantity: 1
     item: zest of lime
     grams: 2
-    fdcId: 83140132
+    fdcId: 168155
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sweet paprika
@@ -91,15 +91,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 465
-    energyKj: 1945
+    energyKj: 1946
     protein_g: 5.6
     fat_g: 14.3
     satFat_g: 1.1
-    carbs_g: 82.6
-    fiber_g: 8
+    carbs_g: 82.7
+    fiber_g: 8.1
     sugar_g: 16.4
     sodium_mg: 200
-    availableCarb_g: 74.5
+    availableCarb_g: 74.6
   glycemic:
     gi: 47
     gl: 35
@@ -141,7 +141,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 140
-    vitC: 63
+    vitC: 62
     copper: 62
     pantothenicAcid: 52
     vitB6: 46
@@ -165,14 +165,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.639
+    load: 2.634
     ratios:
-      oligos: 2.133
+      oligos: 2.128
       fructose: 0.943
       polyols: 0.067
       lactose: 0
     perServing:
-      fructan_g: 0.432
+      fructan_g: 0.431
       gos_g: 0.005
       excessFructose_g: 0.142
       lactose_g: 0

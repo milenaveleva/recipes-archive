@@ -66,7 +66,7 @@ ingredients:
     item: sunflower oil
     grams: 64.5
     milliliters: 70
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -91,11 +91,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 935
+    energyKcal: 222
+    energyKj: 930
     protein_g: 2
     fat_g: 16.6
-    satFat_g: 1.5
+    satFat_g: 1.7
     carbs_g: 19
     fiber_g: 2.1
     sugar_g: 15.4
@@ -123,13 +123,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
-    nr: 55.7
-    lim: 18.5
+    nrf: 38
+    nr: 57.1
+    lim: 19.1
     penalties:
-      satFat: 3.3
+      satFat: 3.8
       freeSugar: 3.9
-      sodium: 11.3
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -141,9 +141,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 47
+    vitE: 49
     vitC: 31
-    vitK: 21
+    vitK: 22
     copper: 16
     vitA: 11
     manganese: 11

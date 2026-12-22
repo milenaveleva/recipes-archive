@@ -58,7 +58,7 @@ ingredients:
     item: low-fat quark
     note: túró
     grams: 300
-    fdcId: 85000071
+    fdcId: 95583803
     matchConfidence: medium
     cooking: raw
   - raw: 80 ml rapeseed oil
@@ -85,14 +85,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 216
-    energyKj: 906
-    protein_g: 9.6
+    energyKj: 905
+    protein_g: 9.5
     fat_g: 8.2
     satFat_g: 0.9
-    carbs_g: 27.5
+    carbs_g: 27.4
     fiber_g: 3
-    sugar_g: 3.2
-    sodium_mg: 45
+    sugar_g: 3.3
+    sodium_mg: 47
     availableCarb_g: 24.4
   glycemic:
     gi: 57
@@ -109,17 +109,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 32.1
-    lim: 4.8
+    nrf: 27.4
+    nr: 32.3
+    lim: 4.9
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 1.9
       sodium: 0.9
     coverage: 1
@@ -134,10 +134,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     iron: 11
-    riboflavin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 4.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -145,17 +144,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.386
+    load: 2.448
     ratios:
       oligos: 1.508
       fructose: 0.88
       polyols: 0
-      lactose: 0.875
+      lactose: 1
     perServing:
       fructan_g: 0.315
       gos_g: 0.137
       excessFructose_g: 0.132
-      lactose_g: 0.875
+      lactose_g: 1
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -166,8 +165,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

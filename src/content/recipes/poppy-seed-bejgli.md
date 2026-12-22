@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 10
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch salt
@@ -129,15 +129,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 195
-    energyKj: 815
-    protein_g: 6
+    energyKj: 814
+    protein_g: 5.8
     fat_g: 9
     satFat_g: 1.1
-    carbs_g: 24.5
-    fiber_g: 4.9
+    carbs_g: 24.6
+    fiber_g: 5
     sugar_g: 7.5
     sodium_mg: 22
-    availableCarb_g: 19.5
+    availableCarb_g: 19.6
   glycemic:
     gi: 65
     gl: 13
@@ -148,10 +148,10 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
@@ -159,14 +159,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
-    nr: 47.3
+    nrf: 36.7
+    nr: 46.8
     lim: 10.1
     penalties:
       satFat: 2.9
       freeSugar: 6.8
       sodium: 0.5
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "ground poppy seeds"
         pct: 40
@@ -179,9 +179,9 @@ nutrition:
   micronutrients:
     manganese: 74
     copper: 37
-    magnesium: 19
+    thiamin: 18
     calcium: 18
-    thiamin: 17
+    magnesium: 18
     zinc: 17
     phosphorus: 16
     iron: 13
@@ -195,14 +195,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.496
+    load: 3.498
     ratios:
-      oligos: 1.464
+      oligos: 1.468
       fructose: 2.729
       polyols: 0.035
       lactose: 0
     perServing:
-      fructan_g: 0.305
+      fructan_g: 0.306
       gos_g: 0.133
       excessFructose_g: 0.409
       lactose_g: 0
@@ -215,6 +215,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

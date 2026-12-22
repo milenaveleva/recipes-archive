@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 400 ml oat milk, unsweetened
@@ -90,16 +90,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 717
-    protein_g: 4.2
+    energyKcal: 176
+    energyKj: 738
+    protein_g: 4.6
     fat_g: 4.3
     satFat_g: 0.7
-    carbs_g: 30.3
-    fiber_g: 2
-    sugar_g: 13.4
+    carbs_g: 30.2
+    fiber_g: 2.1
+    sugar_g: 13.2
     sodium_mg: 44
-    availableCarb_g: 28.3
+    availableCarb_g: 28.1
   glycemic:
     gi: 67
     gl: 19
@@ -119,44 +119,47 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 46.7
-    nr: 63.4
-    lim: 16.7
+    score: 6
+    band: moderate
+    nrf: 46.1
+    nr: 62.4
+    lim: 16.2
     penalties:
       satFat: 2
-      freeSugar: 13.6
+      freeSugar: 13.2
       sodium: 1.1
     coverage: 0.79
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 42
       - name: "apricot fruit spread"
-        pct: 21
+        pct: 20
       - name: "oat milk"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 70
+    manganese: 34
+    selenium: 14
+    copper: 12
   processing:
-    minimallyProcessedPct: 68.5
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 10.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.976
+    load: 1.973
     ratios:
-      oligos: 1.045
+      oligos: 1.04
       fructose: 1.453
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.23
+      fructan_g: 0.229
       gos_g: 0.084
       excessFructose_g: 0.218
       lactose_g: 0
@@ -172,7 +175,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 30
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 30 g hazelnuts
@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 30
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: baked
   - raw: 100 ml sunflower seeds
@@ -123,14 +123,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 229
-    energyKj: 960
-    protein_g: 6.2
+    energyKj: 959
+    protein_g: 6
     fat_g: 16.4
-    satFat_g: 4.1
-    carbs_g: 17.4
-    fiber_g: 3.7
+    satFat_g: 4
+    carbs_g: 17.8
+    fiber_g: 4
     sugar_g: 7.4
-    sodium_mg: 3
+    sodium_mg: 2
     availableCarb_g: 13.8
   glycemic:
     gi: 56
@@ -153,13 +153,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 42.7
-    lim: 14.1
+    nrf: 29
+    nr: 43.1
+    lim: 14
     penalties:
       satFat: 8.8
       freeSugar: 5.2
-      sodium: 0.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "sunflower seeds"
@@ -171,10 +171,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 36
-    manganese: 33
-    copper: 30
+    copper: 36
+    vitE: 35
+    manganese: 35
     magnesium: 20
+    thiamin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -184,9 +185,9 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.251
+    load: 3.25
     ratios:
-      oligos: 0.93
+      oligos: 0.929
       fructose: 2.638
       polyols: 0.148
       lactose: 0
@@ -203,11 +204,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

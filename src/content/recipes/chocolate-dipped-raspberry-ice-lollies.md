@@ -54,7 +54,7 @@ ingredients:
     item: dark chocolate
     note: about 40 % stays on the lollies
     grams: 200
-    fdcId: 170272
+    fdcId: 170273
     matchConfidence: high
     eatenFraction: 0.4
     cooking: raw
@@ -70,27 +70,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1440
-    protein_g: 3.3
-    fat_g: 18.6
-    satFat_g: 8.6
-    carbs_g: 43.6
-    fiber_g: 6.5
-    sugar_g: 34.8
-    sodium_mg: 21
-    availableCarb_g: 37
+    energyKcal: 348
+    energyKj: 1456
+    protein_g: 3.7
+    fat_g: 19.4
+    satFat_g: 9.1
+    carbs_g: 42.3
+    fiber_g: 7.1
+    sugar_g: 32.2
+    sodium_mg: 23
+    availableCarb_g: 35.1
   glycemic:
-    gi: 58
-    gl: 21
-    giBand: medium
-    glBand: high
+    gi: 54
+    gl: 19
+    giBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -101,14 +101,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.3
-    nr: 26.7
-    lim: 31
+    nrf: 0
+    nr: 29.9
+    lim: 30
     penalties:
-      satFat: 12.5
-      freeSugar: 18.3
+      satFat: 13.1
+      freeSugar: 16.6
       sodium: 0.3
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 34
@@ -119,33 +119,35 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 37
-    manganese: 34
+    copper: 48
+    manganese: 39
+    iron: 17
     vitC: 15
-    magnesium: 13
+    magnesium: 15
     vitE: 11
-    iron: 11
+    zinc: 11
     vitK: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 35
-    ultraProcessedPct: 65
+    minimallyProcessedPct: 34.7
+    ultraProcessedPct: 65.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.046
+    load: 8.015
     ratios:
       oligos: 0
       fructose: 7.64
       polyols: 0.375
-      lactose: 0.062
+      lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 1.146
-      lactose_g: 0.062
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)

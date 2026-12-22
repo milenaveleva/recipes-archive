@@ -22,7 +22,7 @@ ingredients:
     item: whole-wheat flour
     note: 170 g for the batter, 90 g for the crumble
     grams: 260
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 130 g honey (80 g for the batter, 50 g for the crumble)
@@ -96,16 +96,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1569
-    protein_g: 8.1
-    fat_g: 13.2
+    energyKcal: 386
+    energyKj: 1616
+    protein_g: 9
+    fat_g: 13.3
     satFat_g: 1.8
-    carbs_g: 61
-    fiber_g: 6.4
-    sugar_g: 26.5
-    sodium_mg: 210
-    availableCarb_g: 54.6
+    carbs_g: 60.8
+    fiber_g: 6.7
+    sugar_g: 26
+    sodium_mg: 211
+    availableCarb_g: 54.1
   glycemic:
     gi: 64
     gl: 35
@@ -116,42 +116,49 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16.6
-    nr: 30.9
-    lim: 14.3
+    nrf: 16.9
+    nr: 30.8
+    lim: 14
     penalties:
       satFat: 2.4
-      freeSugar: 9.5
+      freeSugar: 9.2
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 42
       - name: "honey"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    phosphorus: 20
-    vitE: 18
-    vitK: 17
-    manganese: 17
+    manganese: 84
+    phosphorus: 32
+    copper: 28
+    selenium: 25
+    vitK: 18
+    vitE: 17
+    thiamin: 17
     calcium: 16
-    magnesium: 15
+    magnesium: 16
+    zinc: 16
+    niacin: 15
     iron: 14
+    riboflavin: 12
+    vitB6: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -161,14 +168,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.648
+    load: 9.643
     ratios:
-      oligos: 2.109
+      oligos: 2.099
       fructose: 7.901
       polyols: 0
       lactose: 1.385
     perServing:
-      fructan_g: 0.474
+      fructan_g: 0.471
       gos_g: 0.159
       excessFructose_g: 1.185
       lactose_g: 1.385
@@ -183,7 +190,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 200 ml oat milk, unsweetened
@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 30
-    fdcId: 93000514
+    fdcId: 175042
     matchConfidence: high
     cooking: fried
   - raw: 4 egg yolks
@@ -85,7 +85,7 @@ ingredients:
     item: sunflower oil, for frying
     note: about 60 g absorbed
     grams: 60
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp vanilla extract
@@ -110,24 +110,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 781
-    energyKj: 3268
-    protein_g: 20.6
-    fat_g: 34.5
-    satFat_g: 5
-    carbs_g: 103.2
-    fiber_g: 12.7
-    sugar_g: 12.6
-    sodium_mg: 69
-    availableCarb_g: 90.5
+    energyKcal: 814
+    energyKj: 3405
+    protein_g: 22.7
+    fat_g: 34.9
+    satFat_g: 5.3
+    carbs_g: 103.5
+    fiber_g: 13.9
+    sugar_g: 10.8
+    sodium_mg: 71
+    availableCarb_g: 89.6
   glycemic:
     gi: 69
-    gl: 62
+    gl: 61
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: B
     points: 1
@@ -135,55 +135,65 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 25.6
-    nr: 31.2
+    nrf: 25.8
+    nr: 31.5
     lim: 5.7
     penalties:
-      satFat: 3.2
-      freeSugar: 2.1
+      satFat: 3.3
+      freeSugar: 2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 57
       - name: "sunflower oil, for frying"
-        pct: 17
+        pct: 16
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 198
+    selenium: 72
+    copper: 68
     vitE: 62
-    magnesium: 38
+    thiamin: 55
+    zinc: 48
+    niacin: 45
+    phosphorus: 44
+    magnesium: 42
     iron: 32
-    choline: 22
-    selenium: 17
-    potassium: 13
+    choline: 29
+    pantothenicAcid: 28
+    folate: 28
+    riboflavin: 25
+    vitB6: 24
     vitB12: 12
+    potassium: 12
   processing:
-    minimallyProcessedPct: 97.1
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 2.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.806
+    load: 7.833
     ratios:
-      oligos: 6.07
+      oligos: 6.097
       fructose: 3.46
-      polyols: 0.001
+      polyols: 0
       lactose: 0.012
     perServing:
-      fructan_g: 1.362
-      gos_g: 0.459
+      fructan_g: 1.365
+      gos_g: 0.464
       excessFructose_g: 0.519
       lactose_g: 0.012
       sorbitol_g: 0
@@ -197,14 +207,10 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

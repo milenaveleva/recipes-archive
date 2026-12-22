@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: mini mozzarella balls
     grams: 150
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 80 g olives, drained
@@ -59,7 +59,7 @@ ingredients:
     item: olives
     note: drained
     grams: 80
-    fdcId: 84006198
+    fdcId: 169094
     matchConfidence: high
     cooking: raw
   - raw: 80 g arugula
@@ -140,15 +140,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2787
-    protein_g: 24.8
-    fat_g: 31.4
-    satFat_g: 8.2
-    carbs_g: 78.8
-    fiber_g: 11.9
+    energyKcal: 631
+    energyKj: 2638
+    protein_g: 23.2
+    fat_g: 28.3
+    satFat_g: 7.9
+    carbs_g: 78.4
+    fiber_g: 11.5
     sugar_g: 11.7
-    sodium_mg: 1084
+    sodium_mg: 908
     availableCarb_g: 66.9
   glycemic:
     gi: 57
@@ -159,8 +159,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -172,47 +172,46 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.8
-    nr: 42.2
-    lim: 13.3
+    nrf: 30.4
+    nr: 43.1
+    lim: 12.6
     penalties:
-      satFat: 6.2
+      satFat: 6.3
       freeSugar: 0.1
-      sodium: 7.1
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 41
+        pct: 44
       - name: "mini mozzarella balls"
-        pct: 17
+        pct: 15
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 92
+    copper: 91
     manganese: 86
-    vitK: 49
-    niacin: 41
-    phosphorus: 40
+    vitK: 48
+    niacin: 42
     zinc: 40
-    vitB12: 36
+    phosphorus: 37
     magnesium: 35
+    iron: 34
     vitC: 33
     thiamin: 31
-    iron: 30
     potassium: 29
-    vitE: 24
-    calcium: 24
-    selenium: 22
-    vitB6: 21
-    riboflavin: 20
-    pantothenicAcid: 19
-    folate: 18
-    vitA: 14
-    choline: 10
+    vitB12: 27
+    riboflavin: 23
+    vitB6: 22
+    pantothenicAcid: 20
+    calcium: 20
+    folate: 19
+    vitA: 18
+    vitE: 16
+    selenium: 15
   processing:
-    minimallyProcessedPct: 76.8
+    minimallyProcessedPct: 81.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,14 +219,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.232
+    load: 14.22
     ratios:
-      oligos: 6.12
+      oligos: 6.096
       fructose: 11.158
       polyols: 0.014
       lactose: 0
     perServing:
-      fructan_g: 0.964
+      fructan_g: 0.959
       gos_g: 0.845
       excessFructose_g: 1.674
       lactose_g: 0

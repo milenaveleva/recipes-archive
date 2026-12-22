@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: parsley root
     grams: 350
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     cooking: fried
     proxyOk: true
@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 50
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: baked
   - raw: 50 g Parmesan, grated
@@ -122,24 +122,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 613
-    energyKj: 2566
-    protein_g: 19.3
-    fat_g: 29.8
+    energyKcal: 609
+    energyKj: 2548
+    protein_g: 19.7
+    fat_g: 29.6
     satFat_g: 5.1
-    carbs_g: 74.2
-    fiber_g: 12.2
-    sugar_g: 7.7
+    carbs_g: 73
+    fiber_g: 10.3
+    sugar_g: 6.1
     sodium_mg: 205
-    availableCarb_g: 61.3
+    availableCarb_g: 62
   glycemic:
-    gi: 50
-    gl: 31
+    gi: 53
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: 0
@@ -147,18 +147,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 4
-    band: low
-    nrf: 30.6
-    nr: 36.2
+    score: 5
+    band: moderate
+    nrf: 36.6
+    nr: 42.2
     lim: 5.6
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 0
       sodium: 1.5
     coverage: 1
@@ -168,50 +168,50 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "hazelnuts"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 150
+    manganese: 140
     selenium: 119
-    vitK: 78
-    copper: 69
-    vitE: 37
-    niacin: 37
-    magnesium: 33
-    phosphorus: 32
-    zinc: 30
-    thiamin: 24
-    folate: 24
-    riboflavin: 22
-    pantothenicAcid: 21
-    vitB6: 20
-    iron: 19
+    copper: 66
+    vitK: 62
+    vitC: 42
+    vitE: 41
+    magnesium: 35
+    niacin: 30
+    phosphorus: 28
+    zinc: 28
+    thiamin: 25
+    iron: 24
     calcium: 18
-    vitC: 15
-    potassium: 14
+    pantothenicAcid: 17
+    vitB6: 17
+    potassium: 16
+    riboflavin: 15
+    folate: 14
   processing:
     minimallyProcessedPct: 92
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.316
+    load: 6.028
     ratios:
-      oligos: 4.124
-      fructose: 0.369
-      polyols: 0
+      oligos: 2.961
+      fructose: 0.953
+      polyols: 3.588
       lactose: 0.014
     perServing:
-      fructan_g: 0.855
-      gos_g: 0.062
-      excessFructose_g: 0.055
+      fructan_g: 0.627
+      gos_g: 0.056
+      excessFructose_g: 0.143
       lactose_g: 0.014
       sorbitol_g: 0
-      mannitol_g: 0
+      mannitol_g: 0.717
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

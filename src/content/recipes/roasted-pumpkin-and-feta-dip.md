@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: pumpkin
     grams: 1000
-    fdcId: 170489
+    fdcId: 168448
     matchConfidence: medium
     cooking: baked
   - raw: 200 g feta
@@ -111,24 +111,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1890
-    protein_g: 17
-    fat_g: 24.8
-    satFat_g: 9
-    carbs_g: 44.6
-    fiber_g: 6.8
-    sugar_g: 11.9
-    sodium_mg: 1152
-    availableCarb_g: 37.9
+    energyKcal: 432
+    energyKj: 1807
+    protein_g: 17.1
+    fat_g: 24.7
+    satFat_g: 9.1
+    carbs_g: 39.4
+    fiber_g: 4.3
+    sugar_g: 13.3
+    sodium_mg: 1145
+    availableCarb_g: 35.1
   glycemic:
-    gi: 42
-    gl: 16
-    giBand: low
-    glBand: medium
+    gi: 63
+    gl: 22
+    giBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 4
@@ -136,72 +136,72 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 3
-    band: low
-    nrf: 23.6
-    nr: 47.3
-    lim: 23.7
+    score: 6
+    band: moderate
+    nrf: 46.4
+    nr: 71.2
+    lim: 24.8
     penalties:
-      satFat: 10
-      freeSugar: 2.6
-      sodium: 11.1
+      satFat: 10.5
+      freeSugar: 2.7
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "feta"
-        pct: 30
+        pct: 31
       - name: "slices whole-grain sourdough bread"
-        pct: 22
+        pct: 23
       - name: "pumpkin"
-        pct: 19
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 69
-    riboflavin: 50
-    copper: 46
-    vitB6: 43
+    vitA: 119
+    manganese: 65
+    copper: 62
+    riboflavin: 59
     vitB12: 35
     selenium: 35
-    vitC: 29
-    thiamin: 27
-    phosphorus: 27
-    zinc: 27
-    calcium: 26
-    vitA: 25
-    pantothenicAcid: 25
-    niacin: 22
-    folate: 22
+    vitE: 32
+    thiamin: 31
+    phosphorus: 31
+    pantothenicAcid: 30
+    vitB6: 30
+    zinc: 29
+    calcium: 25
+    niacin: 24
     potassium: 22
-    magnesium: 19
-    vitE: 17
-    iron: 17
+    vitC: 21
+    iron: 20
+    folate: 18
+    magnesium: 18
   processing:
-    minimallyProcessedPct: 47.8
-    ultraProcessedPct: 22.3
+    minimallyProcessedPct: 45.4
+    ultraProcessedPct: 23.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.177
+    load: 16.837
     ratios:
-      oligos: 4.305
+      oligos: 3.982
       fructose: 4.889
-      polyols: 12.126
+      polyols: 9.947
       lactose: 0.019
     perServing:
-      fructan_g: 0.798
-      gos_g: 0.135
+      fructan_g: 0.742
+      gos_g: 0.127
       excessFructose_g: 0.733
       lactose_g: 0.019
       sorbitol_g: 0
-      mannitol_g: 2.425
+      mannitol_g: 1.989
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

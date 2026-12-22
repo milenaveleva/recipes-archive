@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 50
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: baked
   - raw: 25 g desiccated coconut
@@ -99,7 +99,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 85000071
+    fdcId: 83120174
     matchConfidence: medium
     cooking: raw
   - raw: 50 g honey
@@ -122,19 +122,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 529
-    energyKj: 2213
-    protein_g: 14.3
-    fat_g: 23.6
-    satFat_g: 5.4
-    carbs_g: 70.6
-    fiber_g: 8.5
-    sugar_g: 35
-    sodium_mg: 31
-    availableCarb_g: 62.1
+    energyKcal: 531
+    energyKj: 2221
+    protein_g: 15.8
+    fat_g: 23.3
+    satFat_g: 5.2
+    carbs_g: 70.9
+    fiber_g: 8.7
+    sugar_g: 35.2
+    sodium_mg: 36
+    availableCarb_g: 62.2
   glycemic:
     gi: 57
-    gl: 35
+    gl: 36
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -142,7 +142,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -153,12 +153,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.9
-    nr: 30.6
-    lim: 16.7
+    nrf: 14.2
+    nr: 30.7
+    lim: 16.6
     penalties:
-      satFat: 5.1
-      freeSugar: 11.4
+      satFat: 4.9
+      freeSugar: 11.3
       sodium: 0.3
     coverage: 0.98
     energySources:
@@ -171,18 +171,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 42
-    copper: 33
-    vitE: 27
+    copper: 39
+    manganese: 39
     magnesium: 25
-    riboflavin: 18
+    vitE: 23
     iron: 18
     vitK: 16
-    vitC: 12
+    vitC: 13
+    riboflavin: 13
+    vitB12: 12
+    phosphorus: 12
     potassium: 11
-    phosphorus: 10
+    calcium: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 97.2
+    minimallyProcessedPct: 91.4
     ultraProcessedPct: 2.8
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,17 +193,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.024
+    load: 15.087
     ratios:
-      oligos: 1.581
+      oligos: 1.579
       fructose: 13.334
       polyols: 0.141
-      lactose: 1.518
+      lactose: 1.647
     perServing:
-      fructan_g: 0.24
+      fructan_g: 0.239
       gos_g: 0.233
       excessFructose_g: 2
-      lactose_g: 1.518
+      lactose_g: 1.647
       sorbitol_g: 0.028
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -209,10 +212,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

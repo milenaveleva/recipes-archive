@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: goat cheese
     grams: 150
-    fdcId: 172197
+    fdcId: 87000098
     matchConfidence: high
     cooking: baked
   - raw: 60 g sun-dried tomatoes
@@ -111,27 +111,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 812
-    energyKj: 3395
-    protein_g: 32.5
-    fat_g: 58.7
-    satFat_g: 22.3
-    carbs_g: 48.4
+    energyKcal: 689
+    energyKj: 2881
+    protein_g: 22.5
+    fat_g: 49.8
+    satFat_g: 15.5
+    carbs_g: 48
     fiber_g: 13.8
-    sugar_g: 32.8
-    sodium_mg: 1502
-    availableCarb_g: 34.3
+    sugar_g: 32.5
+    sodium_mg: 1505
+    availableCarb_g: 33.8
   glycemic:
-    gi: 42
-    gl: 14
+    gi: 46
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 25
+    measuredGiPct: 26
   nutriScore:
     grade: C
-    points: 10
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -141,48 +141,48 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 3
-    band: low
-    nrf: 23.8
-    nr: 47.7
-    lim: 23.9
+    score: 2
+    band: poor
+    nrf: 18.6
+    nr: 41.9
+    lim: 23.3
     penalties:
-      satFat: 13.7
-      freeSugar: 2.1
-      sodium: 8
+      satFat: 11.3
+      freeSugar: 2.5
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "goat cheese"
-        pct: 42
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 26
       - name: "pine nuts"
-        pct: 12
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 152
-    manganese: 129
-    riboflavin: 92
-    phosphorus: 64
-    calcium: 57
-    niacin: 43
-    magnesium: 43
-    vitA: 42
-    vitK: 40
-    potassium: 40
+    manganese: 122
+    copper: 102
+    potassium: 41
+    vitK: 39
     vitE: 36
-    iron: 34
-    thiamin: 33
-    pantothenicAcid: 33
-    zinc: 30
-    vitB6: 25
-    folate: 20
+    magnesium: 36
+    riboflavin: 33
+    niacin: 32
+    phosphorus: 32
+    pantothenicAcid: 29
+    thiamin: 27
+    vitA: 26
+    iron: 26
+    vitB6: 22
+    folate: 21
+    zinc: 21
     vitC: 19
-    selenium: 13
+    selenium: 19
     choline: 12
+    calcium: 10
   processing:
-    minimallyProcessedPct: 58.2
+    minimallyProcessedPct: 68.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,17 +190,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.773
+    load: 22.537
     ratios:
       oligos: 3.186
       fructose: 18.716
       polyols: 1.65
-      lactose: 1.628
+      lactose: 1.155
     perServing:
       fructan_g: 0.645
       gos_g: 0.03
       excessFructose_g: 2.807
-      lactose_g: 1.628
+      lactose_g: 1.155
       sorbitol_g: 0.33
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

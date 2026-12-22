@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 250 g whole-wheat semolina
@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: pineapple
     grams: 1000
-    fdcId: 89028923
+    fdcId: 169124
     matchConfidence: high
     cooking: baked
   - raw: 400 g kiwis
@@ -100,62 +100,68 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1639
-    protein_g: 6.5
+    energyKcal: 414
+    energyKj: 1733
+    protein_g: 7.2
     fat_g: 17.2
-    satFat_g: 2.3
-    carbs_g: 55.7
-    fiber_g: 6.2
-    sugar_g: 23.5
-    sodium_mg: 5
-    availableCarb_g: 49.6
+    satFat_g: 2.4
+    carbs_g: 61
+    fiber_g: 6.9
+    sugar_g: 26.5
+    sodium_mg: 4
+    availableCarb_g: 54.2
   glycemic:
-    gi: 66
-    gl: 33
+    gi: 65
+    gl: 35
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.2
-    nr: 33.9
-    lim: 10.7
+    nrf: 29.1
+    nr: 39.3
+    lim: 10.2
     penalties:
-      satFat: 3
-      freeSugar: 7.7
-      sodium: 0.1
+      satFat: 2.9
+      freeSugar: 7.3
+      sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
-      - name: "whole-wheat semolina"
-        pct: 20
+        pct: 34
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 19
+      - name: "whole-wheat semolina"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 40
-    manganese: 38
-    vitE: 21
+    manganese: 104
+    vitC: 63
+    copper: 35
+    vitE: 20
     vitK: 20
-    magnesium: 16
-    copper: 16
-    iron: 11
+    thiamin: 19
+    selenium: 18
+    magnesium: 17
+    niacin: 16
+    zinc: 14
+    phosphorus: 13
+    vitB6: 12
+    iron: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -165,16 +171,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.868
+    load: 10.032
     ratios:
-      oligos: 1.978
-      fructose: 6.879
+      oligos: 1.973
+      fructose: 9.045
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.446
+      fructan_g: 0.445
       gos_g: 0.147
-      excessFructose_g: 1.032
+      excessFructose_g: 1.357
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -184,8 +190,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

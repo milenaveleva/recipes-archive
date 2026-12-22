@@ -105,7 +105,7 @@ ingredients:
     item: sesame oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch salt
@@ -136,7 +136,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sesame seeds
@@ -151,11 +151,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2273
+    energyKcal: 542
+    energyKj: 2268
     protein_g: 38.6
     fat_g: 34.6
-    satFat_g: 4.3
+    satFat_g: 4.5
     carbs_g: 29.4
     fiber_g: 7.7
     sugar_g: 10.3
@@ -183,11 +183,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.4
-    nr: 86.5
-    lim: 12.1
+    nrf: 74.8
+    nr: 87.1
+    lim: 12.3
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 1.4
       sodium: 6.7
     coverage: 1
@@ -206,8 +206,8 @@ nutrition:
     vitC: 105
     copper: 102
     selenium: 67
-    vitK: 47
-    vitE: 46
+    vitE: 48
+    vitK: 48
     iron: 38
     magnesium: 38
     phosphorus: 37
@@ -221,7 +221,7 @@ nutrition:
     pantothenicAcid: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 44.9
+    minimallyProcessedPct: 44.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

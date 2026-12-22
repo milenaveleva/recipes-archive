@@ -58,7 +58,7 @@ ingredients:
     item: fish sauce
     grams: 18
     milliliters: 14.7868
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp honey
@@ -98,7 +98,7 @@ ingredients:
     note: for frying
     grams: 92
     milliliters: 100
-    fdcId: 84006189
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.2
     cooking: fried
@@ -151,16 +151,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 822
-    energyKj: 3437
-    protein_g: 59.4
+    energyKcal: 816
+    energyKj: 3414
+    protein_g: 59
     fat_g: 20.3
     satFat_g: 3.5
-    carbs_g: 102.2
+    carbs_g: 101.6
     fiber_g: 6.7
-    sugar_g: 23.8
-    sodium_mg: 1853
-    availableCarb_g: 95.5
+    sugar_g: 23.4
+    sodium_mg: 1762
+    availableCarb_g: 94.8
   glycemic:
     gi: 57
     gl: 54
@@ -168,27 +168,27 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 65
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 44.6
-    lim: 14.6
+    nrf: 29.6
+    nr: 43.7
+    lim: 14.1
     penalties:
       satFat: 2.1
-      freeSugar: 2.7
-      sodium: 9.8
+      freeSugar: 2.6
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -200,16 +200,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 112
+    manganese: 113
     vitK: 65
     magnesium: 58
-    vitE: 56
-    selenium: 40
+    vitE: 47
+    selenium: 42
     copper: 40
     thiamin: 37
-    niacin: 36
+    niacin: 37
+    vitB6: 34
     potassium: 34
-    vitB6: 32
     pantothenicAcid: 30
     phosphorus: 28
     vitC: 26
@@ -217,11 +217,12 @@ nutrition:
     riboflavin: 23
     zinc: 23
     choline: 18
+    folate: 16
     vitA: 14
-    folate: 14
+    vitB12: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 10.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -229,15 +230,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.742
+    load: 5.725
     ratios:
-      oligos: 4.171
+      oligos: 4.154
       fructose: 2.448
       polyols: 0.694
       lactose: 0
     perServing:
-      fructan_g: 0.778
-      gos_g: 0.101
+      fructan_g: 0.776
+      gos_g: 0.1
       excessFructose_g: 0.367
       lactose_g: 0
       sorbitol_g: 0.076

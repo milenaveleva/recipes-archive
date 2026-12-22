@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 200
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 160 g white quinoa, dry
@@ -111,81 +111,82 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 793
-    energyKj: 3318
-    protein_g: 74.4
-    fat_g: 30
-    satFat_g: 5.3
+    energyKcal: 656
+    energyKj: 2745
+    protein_g: 34.2
+    fat_g: 32
+    satFat_g: 5.7
     carbs_g: 62.6
     fiber_g: 9.6
     sugar_g: 6.2
-    sodium_mg: 233
+    sodium_mg: 241
     availableCarb_g: 53
   glycemic:
-    gi: 36
-    gl: 19
+    gi: 46
+    gl: 25
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -4
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 7
-    band: high
-    nrf: 48.9
-    nr: 53.5
-    lim: 4.6
+    score: 6
+    band: moderate
+    nrf: 44.7
+    nr: 50.7
+    lim: 6
     penalties:
-      satFat: 3.3
-      freeSugar: 0
-      sodium: 1.3
+      satFat: 4.4
+      freeSugar: 0.1
+      sodium: 1.6
     coverage: 1
     energySources:
-      - name: "salmon fillet"
-        pct: 44
       - name: "white quinoa"
-        pct: 36
+        pct: 44
+      - name: "salmon fillet"
+        pct: 32
       - name: "avocado"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 757
-    niacin: 154
-    selenium: 143
-    manganese: 140
-    pantothenicAcid: 89
-    phosphorus: 84
-    riboflavin: 77
-    copper: 75
-    vitB6: 69
-    thiamin: 67
+    manganese: 138
+    vitB12: 117
     vitK: 66
-    folate: 63
-    magnesium: 62
-    choline: 44
-    potassium: 44
-    zinc: 38
-    vitE: 35
-    iron: 33
-    vitC: 32
-    vitA: 17
-    calcium: 17
+    niacin: 66
+    folate: 66
+    copper: 64
+    pantothenicAcid: 59
+    vitB6: 55
+    magnesium: 55
+    phosphorus: 51
+    selenium: 48
+    riboflavin: 47
+    vitE: 46
+    vitD: 44
+    thiamin: 42
+    vitC: 35
+    potassium: 32
+    zinc: 31
+    iron: 29
+    vitA: 19
+    choline: 18
+    calcium: 14
   processing:
-    minimallyProcessedPct: 56.5
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

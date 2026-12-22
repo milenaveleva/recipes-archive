@@ -110,29 +110,29 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 120
-    fdcId: 87004500
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2290
-    protein_g: 7.4
-    fat_g: 28.1
+    energyKcal: 556
+    energyKj: 2326
+    protein_g: 8.1
+    fat_g: 28.2
     satFat_g: 5.9
-    carbs_g: 72.4
-    fiber_g: 6.2
-    sugar_g: 44.4
+    carbs_g: 72.6
+    fiber_g: 6.3
+    sugar_g: 44.2
     sodium_mg: 72
-    availableCarb_g: 66.2
+    availableCarb_g: 66.3
   glycemic:
-    gi: 59
-    gl: 39
+    gi: 61
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 74
   nutriScore:
     grade: C
     points: 10
@@ -146,12 +146,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.6
-    nr: 22.7
-    lim: 19.1
+    nrf: 4.3
+    nr: 23.2
+    lim: 18.9
     penalties:
       satFat: 5.3
-      freeSugar: 13.2
+      freeSugar: 13
       sodium: 0.6
     coverage: 0.93
     energySources:
@@ -164,34 +164,36 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 50
-    manganese: 37
+    copper: 51
+    manganese: 51
     vitE: 32
-    magnesium: 21
-    iron: 18
-    phosphorus: 12
-    zinc: 11
-    vitK: 10
+    magnesium: 23
+    iron: 19
+    phosphorus: 13
+    zinc: 13
+    vitK: 11
+    selenium: 11
+    thiamin: 10
     riboflavin: 10
-    vitB6: 10
+    niacin: 10
   processing:
-    minimallyProcessedPct: 87.3
-    ultraProcessedPct: 12.7
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 12.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.345
+    load: 20.362
     ratios:
-      oligos: 2.287
+      oligos: 2.32
       fructose: 14.293
       polyols: 4.908
       lactose: 0
     perServing:
-      fructan_g: 0.483
-      gos_g: 0.118
+      fructan_g: 0.49
+      gos_g: 0.12
       excessFructose_g: 2.144
       lactose_g: 0
       sorbitol_g: 0.982
@@ -203,12 +205,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

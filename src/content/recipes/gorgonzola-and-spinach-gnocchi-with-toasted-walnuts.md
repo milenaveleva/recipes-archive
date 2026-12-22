@@ -39,7 +39,7 @@ ingredients:
     item: gorgonzola
     note: or another blue cheese
     grams: 150
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: boiled
   - raw: 150 ml plant-based cooking cream
@@ -105,15 +105,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1114
-    energyKj: 4663
-    protein_g: 36.2
-    fat_g: 64.8
-    satFat_g: 19.5
+    energyKcal: 1096
+    energyKj: 4587
+    protein_g: 35.4
+    fat_g: 63.3
+    satFat_g: 17.5
     carbs_g: 102.7
     fiber_g: 9.6
     sugar_g: 10.3
-    sodium_mg: 2762
+    sodium_mg: 2380
     availableCarb_g: 93.1
   glycemic:
     gi: 57
@@ -125,58 +125,58 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 2
     band: poor
-    nrf: 16.5
+    nrf: 18.6
     nr: 36
-    lim: 19.5
+    lim: 17.4
     penalties:
-      satFat: 8.7
+      satFat: 8
       freeSugar: 0
-      sodium: 10.8
-    coverage: 1
+      sodium: 9.4
+    coverage: 0.91
     energySources:
       - name: "potato gnocchi"
-        pct: 39
+        pct: 40
       - name: "gorgonzola"
-        pct: 23
+        pct: 22
       - name: "shelled walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 415
+    vitK: 413
     manganese: 86
-    vitA: 74
-    copper: 69
-    vitE: 57
+    vitA: 77
+    copper: 71
     folate: 55
+    vitE: 54
     magnesium: 43
-    riboflavin: 41
-    calcium: 40
-    zinc: 35
-    phosphorus: 34
+    riboflavin: 35
+    calcium: 34
     vitC: 33
-    vitB6: 27
+    phosphorus: 32
+    zinc: 29
+    vitB6: 28
     iron: 24
     potassium: 24
-    vitB12: 22
-    thiamin: 15
-    selenium: 15
-    pantothenicAcid: 14
+    niacin: 20
+    pantothenicAcid: 18
+    thiamin: 17
+    vitB12: 13
   processing:
-    minimallyProcessedPct: 27.3
-    ultraProcessedPct: 10.2
+    minimallyProcessedPct: 27.7
+    ultraProcessedPct: 10.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

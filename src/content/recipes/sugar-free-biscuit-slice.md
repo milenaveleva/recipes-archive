@@ -58,7 +58,7 @@ ingredients:
     item: espresso
     grams: 30
     milliliters: 30
-    fdcId: 92013069
+    fdcId: 82018071
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp cocoa powder, to decorate
@@ -74,30 +74,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1671
-    protein_g: 16
-    fat_g: 11
-    satFat_g: 6
-    carbs_g: 63.5
+    energyKcal: 394
+    energyKj: 1649
+    protein_g: 15.8
+    fat_g: 11.1
+    satFat_g: 6.1
+    carbs_g: 62.4
     fiber_g: 6.1
     sugar_g: 26.8
-    sodium_mg: 239
-    availableCarb_g: 57.4
+    sodium_mg: 240
+    availableCarb_g: 56.2
   glycemic:
-    gi: 54
+    gi: 55
     gl: 31
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 46
   nutriScore:
     grade: C
     points: 5
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.86
   inflammation:
     score: 0.7
     band: mildly-pro-inflammatory
@@ -105,44 +105,46 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.7
-    nr: 26.5
-    lim: 19.7
+    nrf: 6.4
+    nr: 26.4
+    lim: 20
     penalties:
-      satFat: 7.6
-      freeSugar: 9.6
+      satFat: 7.7
+      freeSugar: 9.7
       sodium: 2.6
-    coverage: 0.8
+    coverage: 0.67
     energySources:
       - name: "sugar-free wholemeal digestive biscuits"
         pct: 41
       - name: "semi-fat quark"
-        pct: 30
+        pct: 31
       - name: "honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 17
+    vitB6: 22
+    magnesium: 16
     copper: 12
+    potassium: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 99.5
+    ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.824
+    load: 10.807
     ratios:
-      oligos: 1.721
+      oligos: 1.688
       fructose: 8.763
       polyols: 0
       lactose: 2.4
     perServing:
-      fructan_g: 0.316
-      gos_g: 0.127
+      fructan_g: 0.311
+      gos_g: 0.126
       excessFructose_g: 1.314
       lactose_g: 2.4
       sorbitol_g: 0
@@ -155,7 +157,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables

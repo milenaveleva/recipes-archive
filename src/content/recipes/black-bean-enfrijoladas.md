@@ -69,7 +69,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 275 ml water
@@ -146,11 +146,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1790
+    energyKcal: 427
+    energyKj: 1788
     protein_g: 15.5
     fat_g: 20.5
-    satFat_g: 5.7
+    satFat_g: 5.8
     carbs_g: 48.7
     fiber_g: 10.5
     sugar_g: 3.8
@@ -178,17 +178,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.8
-    nr: 43.4
-    lim: 17.7
+    nrf: 25.9
+    nr: 43.7
+    lim: 17.8
     penalties:
-      satFat: 6.7
+      satFat: 6.8
       freeSugar: 0.1
       sodium: 10.9
     coverage: 1
     energySources:
       - name: "corn tortillas"
-        pct: 25
+        pct: 26
       - name: "black beans"
         pct: 22
       - name: "feta cheese"
@@ -201,8 +201,8 @@ nutrition:
     manganese: 30
     folate: 28
     riboflavin: 27
+    vitE: 26
     vitB6: 26
-    vitE: 25
     thiamin: 24
     magnesium: 23
     pantothenicAcid: 21

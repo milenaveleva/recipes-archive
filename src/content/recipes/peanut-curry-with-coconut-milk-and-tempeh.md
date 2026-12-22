@@ -68,7 +68,7 @@ ingredients:
     item: peanut butter
     grams: 32.3
     milliliters: 29.5736
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: boiled
   - raw: 250 ml reduced-fat coconut milk
@@ -128,16 +128,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 771
-    energyKj: 3227
+    energyKcal: 773
+    energyKj: 3234
     protein_g: 32.8
-    fat_g: 37.9
-    satFat_g: 13.3
-    carbs_g: 84.4
-    fiber_g: 12.7
-    sugar_g: 6.2
-    sodium_mg: 839
-    availableCarb_g: 71.7
+    fat_g: 38.2
+    satFat_g: 13.4
+    carbs_g: 84.1
+    fiber_g: 12.6
+    sugar_g: 6.8
+    sodium_mg: 765
+    availableCarb_g: 71.6
   glycemic:
     gi: 61
     gl: 43
@@ -160,17 +160,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 43.6
-    lim: 13.4
+    nrf: 30.7
+    nr: 43.8
+    lim: 13.1
     penalties:
-      satFat: 8.6
+      satFat: 8.7
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 37
+        pct: 36
       - name: "tempeh"
         pct: 23
       - name: "reduced-fat coconut milk"
@@ -179,26 +179,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 223
-    manganese: 159
-    copper: 129
-    niacin: 69
-    magnesium: 65
+    manganese: 161
+    copper: 126
+    niacin: 68
+    magnesium: 64
     phosphorus: 51
-    iron: 48
-    selenium: 39
-    riboflavin: 38
-    vitE: 35
-    thiamin: 34
-    vitB6: 34
+    iron: 47
+    riboflavin: 39
+    vitE: 38
+    thiamin: 35
     zinc: 34
-    folate: 30
+    vitB6: 33
+    folate: 32
+    selenium: 28
+    pantothenicAcid: 27
     vitA: 26
-    pantothenicAcid: 26
     potassium: 23
     vitC: 15
     calcium: 14
   processing:
-    minimallyProcessedPct: 48.9
+    minimallyProcessedPct: 61.3
     ultraProcessedPct: 2.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -206,9 +206,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.528
+    load: 12.529
     ratios:
-      oligos: 12.188
+      oligos: 12.189
       fructose: 0.204
       polyols: 0.478
       lactose: 0

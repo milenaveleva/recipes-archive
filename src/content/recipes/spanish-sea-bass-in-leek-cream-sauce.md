@@ -30,7 +30,7 @@ ingredients:
     quantity: 1
     item: leek
     grams: 200
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -133,24 +133,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 735
-    energyKj: 3075
-    protein_g: 50
+    energyKcal: 764
+    energyKj: 3196
+    protein_g: 50.6
     fat_g: 39.3
     satFat_g: 5.9
-    carbs_g: 45.3
-    fiber_g: 7.6
-    sugar_g: 9.3
-    sodium_mg: 1870
-    availableCarb_g: 37.6
+    carbs_g: 52
+    fiber_g: 7
+    sugar_g: 8.9
+    sodium_mg: 1889
+    availableCarb_g: 44.9
   glycemic:
-    gi: 46
-    gl: 17
+    gi: 55
+    gl: 25
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 66
   nutriScore:
     grade: B
     points: 2
@@ -158,71 +158,71 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 47.9
-    lim: 16
+    score: 5
+    band: moderate
+    nrf: 32.3
+    nr: 47.8
+    lim: 15.5
     penalties:
-      satFat: 4
+      satFat: 3.9
       freeSugar: 0.9
-      sodium: 11.1
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 29
       - name: "slices whole-wheat sourdough bread"
-        pct: 27
-      - name: "sea bass fillets"
         pct: 26
+      - name: "sea bass fillets"
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 171
-    vitK: 130
-    manganese: 88
-    vitE: 70
-    vitB6: 62
+    selenium: 173
+    vitK: 163
+    manganese: 105
+    vitE: 73
+    vitB6: 70
+    phosphorus: 51
     vitD: 50
-    phosphorus: 50
-    thiamin: 46
-    niacin: 43
-    pantothenicAcid: 39
-    magnesium: 39
-    copper: 37
-    riboflavin: 33
-    vitC: 32
-    choline: 27
-    potassium: 25
-    zinc: 25
+    thiamin: 49
+    copper: 48
+    niacin: 46
+    magnesium: 44
+    pantothenicAcid: 40
+    riboflavin: 32
+    iron: 31
+    choline: 28
+    folate: 27
+    vitC: 26
+    vitA: 24
+    zinc: 24
     vitB12: 23
-    iron: 22
-    vitA: 21
-    folate: 18
-    calcium: 17
+    potassium: 22
+    calcium: 18
   processing:
-    minimallyProcessedPct: 61.8
-    ultraProcessedPct: 37.8
+    minimallyProcessedPct: 63.2
+    ultraProcessedPct: 36.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.094
+    load: 36.676
     ratios:
-      oligos: 19.653
+      oligos: 32.234
       fructose: 8.876
       polyols: 0
       lactose: 0.008
     perServing:
-      fructan_g: 3.623
-      gos_g: 0.427
+      fructan_g: 6.06
+      gos_g: 0.506
       excessFructose_g: 1.331
       lactose_g: 0.008
       sorbitol_g: 0
@@ -237,7 +237,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

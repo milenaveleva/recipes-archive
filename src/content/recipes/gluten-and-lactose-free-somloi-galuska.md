@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: brown rice flour
     grams: 100
-    fdcId: 2779261
+    fdcId: 81001157
     matchConfidence: medium
     cooking: baked
   - raw: ½ packet baking powder
@@ -38,7 +38,7 @@ ingredients:
     quantity: 0.5
     item: packet baking powder
     grams: 6
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 120 g honey
@@ -64,7 +64,7 @@ ingredients:
     unit: g
     item: brown rice flour
     grams: 90
-    fdcId: 2779261
+    fdcId: 81001157
     matchConfidence: medium
     cooking: baked
   - raw: ½ packet baking powder
@@ -72,7 +72,7 @@ ingredients:
     quantity: 0.5
     item: packet baking powder
     grams: 6
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 120 g honey
@@ -108,7 +108,7 @@ ingredients:
     unit: g
     item: brown rice flour
     grams: 90
-    fdcId: 2779261
+    fdcId: 81001157
     matchConfidence: medium
     cooking: baked
   - raw: ½ packet baking powder
@@ -116,7 +116,7 @@ ingredients:
     quantity: 0.5
     item: packet baking powder
     grams: 6
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 120 g honey
@@ -278,30 +278,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 630
-    energyKj: 2638
-    protein_g: 15.2
+    energyKcal: 624
+    energyKj: 2611
+    protein_g: 15
     fat_g: 22.5
     satFat_g: 4.5
-    carbs_g: 97.6
-    fiber_g: 2.8
-    sugar_g: 67.9
-    sodium_mg: 349
-    availableCarb_g: 94.7
+    carbs_g: 97
+    fiber_g: 3.3
+    sugar_g: 68
+    sodium_mg: 280
+    availableCarb_g: 93.7
   glycemic:
-    gi: 59
-    gl: 56
+    gi: 61
+    gl: 57
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 93
   nutriScore:
     grade: D
     points: 11
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
@@ -309,57 +309,61 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.7
-    nr: 23.5
-    lim: 27.2
+    nrf: 1.2
+    nr: 26
+    lim: 24.7
     penalties:
       satFat: 3.6
-      freeSugar: 21.3
-      sodium: 2.4
-    coverage: 0.87
+      freeSugar: 19.2
+      sodium: 1.9
+    coverage: 0.98
     energySources:
       - name: "honey"
         pct: 34
       - name: "brown rice flour"
-        pct: 17
+        pct: 16
       - name: "ground walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 62
     selenium: 43
+    phosphorus: 38
+    copper: 38
     choline: 35
-    copper: 31
-    phosphorus: 28
-    riboflavin: 27
+    riboflavin: 29
+    pantothenicAcid: 27
     vitB12: 22
-    magnesium: 22
-    pantothenicAcid: 20
-    iron: 20
+    iron: 22
+    vitB6: 21
+    magnesium: 21
+    zinc: 20
     vitC: 19
+    vitE: 17
+    calcium: 16
     vitA: 15
-    vitE: 15
-    zinc: 14
-    manganese: 13
-    vitB6: 10
+    thiamin: 12
+    niacin: 12
+    folate: 10
   processing:
-    minimallyProcessedPct: 92.6
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 92.5
+    ultraProcessedPct: 6.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.641
+    load: 27.64
     ratios:
-      oligos: 0.915
+      oligos: 0.913
       fructose: 27.181
       polyols: 0
       lactose: 0.005
     perServing:
-      fructan_g: 0.099
-      gos_g: 0.123
+      fructan_g: 0.1
+      gos_g: 0.122
       excessFructose_g: 4.077
       lactose_g: 0.005
       sorbitol_g: 0
@@ -373,9 +377,9 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

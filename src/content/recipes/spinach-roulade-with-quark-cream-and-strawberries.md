@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 190
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp baking powder
@@ -96,7 +96,7 @@ ingredients:
     item: full-fat quark
     note: túró
     grams: 500
-    fdcId: 91000076
+    fdcId: 83120174
     matchConfidence: high
     cooking: raw
   - raw: 4.5 tbsp extra virgin olive oil
@@ -150,96 +150,96 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 842
-    energyKj: 3525
-    protein_g: 30
-    fat_g: 48.5
-    satFat_g: 13.2
-    carbs_g: 76
-    fiber_g: 3.7
-    sugar_g: 37.3
-    sodium_mg: 268
-    availableCarb_g: 72.3
+    energyKcal: 752
+    energyKj: 3148
+    protein_g: 33.2
+    fat_g: 36.6
+    satFat_g: 5
+    carbs_g: 76.1
+    fiber_g: 7
+    sugar_g: 38.3
+    sodium_mg: 278
+    availableCarb_g: 69
   glycemic:
-    gi: 60
-    gl: 43
+    gi: 58
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 14.6
-    nr: 30.7
-    lim: 16.2
+    score: 4
+    band: low
+    nrf: 27.1
+    nr: 39.8
+    lim: 12.7
     penalties:
-      satFat: 7.8
-      freeSugar: 6.9
-      sodium: 1.4
+      satFat: 3.3
+      freeSugar: 7.8
+      sodium: 1.6
     coverage: 1
     energySources:
-      - name: "full-fat quark"
-        pct: 23
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 23
       - name: "rapeseed oil"
-        pct: 16
+        pct: 18
+      - name: "extra virgin olive oil"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 139
-    manganese: 109
-    selenium: 83
-    vitC: 49
+    manganese: 99
+    riboflavin: 56
+    phosphorus: 52
+    vitC: 51
+    vitB12: 51
+    selenium: 50
+    copper: 46
     vitE: 43
-    copper: 36
-    phosphorus: 32
-    riboflavin: 29
+    folate: 37
+    zinc: 33
+    pantothenicAcid: 30
+    magnesium: 28
     choline: 26
-    vitA: 25
-    folate: 23
-    calcium: 22
-    thiamin: 21
-    vitB6: 21
-    zinc: 20
-    pantothenicAcid: 19
-    niacin: 17
-    iron: 16
-    magnesium: 16
-    vitB12: 15
-    potassium: 13
+    thiamin: 25
+    vitA: 24
+    calcium: 24
+    vitB6: 23
+    iron: 23
+    niacin: 20
+    potassium: 15
   processing:
-    minimallyProcessedPct: 99.1
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 86.7
+    ultraProcessedPct: 1.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.473
+    load: 17.866
     ratios:
-      oligos: 2.347
-      fructose: 14.425
+      oligos: 2.438
+      fructose: 14.266
       polyols: 0
-      lactose: 3.75
+      lactose: 4.762
     perServing:
-      fructan_g: 0.522
-      gos_g: 0.169
-      excessFructose_g: 2.164
-      lactose_g: 3.75
+      fructan_g: 0.543
+      gos_g: 0.176
+      excessFructose_g: 2.14
+      lactose_g: 4.762
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -251,12 +251,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -56,7 +56,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp chilli sauce
@@ -71,11 +71,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1019
+    energyKcal: 243
+    energyKj: 1017
     protein_g: 11.1
     fat_g: 18.2
-    satFat_g: 6.5
+    satFat_g: 6.6
     carbs_g: 8.6
     fiber_g: 0.3
     sugar_g: 0.4
@@ -91,7 +91,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -102,11 +102,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.8
-    nr: 35.4
-    lim: 23.6
+    nrf: 12
+    nr: 35.9
+    lim: 23.8
     penalties:
-      satFat: 13.4
+      satFat: 13.6
       freeSugar: 0
       sodium: 10.2
     coverage: 0.93
@@ -123,12 +123,12 @@ nutrition:
     selenium: 33
     vitB12: 24
     choline: 23
+    vitE: 22
     riboflavin: 22
-    vitE: 21
     phosphorus: 17
+    vitK: 14
     calcium: 14
     vitA: 13
-    vitK: 13
     pantothenicAcid: 13
     zinc: 13
   processing:

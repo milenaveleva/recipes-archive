@@ -26,7 +26,7 @@ ingredients:
     unit: g
     item: desiccated coconut
     grams: 40
-    fdcId: 94458793
+    fdcId: 170170
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp potato starch
@@ -92,18 +92,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1029
-    protein_g: 13.2
-    fat_g: 14.5
-    satFat_g: 9.1
-    carbs_g: 17.4
-    fiber_g: 2.3
+    energyKcal: 245
+    energyKj: 1024
+    protein_g: 13.1
+    fat_g: 14.4
+    satFat_g: 8.8
+    carbs_g: 17.5
+    fiber_g: 2.4
     sugar_g: 10.7
-    sodium_mg: 300
+    sodium_mg: 301
     availableCarb_g: 15.1
   glycemic:
-    gi: 45
+    gi: 46
     gl: 7
     giBand: low
     glBand: low
@@ -112,7 +112,7 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -123,11 +123,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.7
-    nr: 38.6
-    lim: 30.9
+    nrf: 8.3
+    nr: 38.7
+    lim: 30.5
     penalties:
-      satFat: 18.5
+      satFat: 18
       freeSugar: 7.1
       sodium: 5.3
     coverage: 1
@@ -141,36 +141,37 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    phosphorus: 30
-    selenium: 30
-    copper: 28
+    copper: 33
+    selenium: 32
+    phosphorus: 31
     choline: 22
+    riboflavin: 19
     calcium: 19
-    riboflavin: 18
+    manganese: 18
     vitB12: 15
-    pantothenicAcid: 13
+    pantothenicAcid: 14
     iron: 11
     magnesium: 11
-    manganese: 10
+    zinc: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.851
+    load: 4.627
     ratios:
-      oligos: 0.22
-      fructose: 3.89
-      polyols: 0.227
+      oligos: 0.218
+      fructose: 3.668
+      polyols: 0.225
       lactose: 1.25
     perServing:
       fructan_g: 0.05
-      gos_g: 0.016
-      excessFructose_g: 0.583
+      gos_g: 0.015
+      excessFructose_g: 0.55
       lactose_g: 1.25
       sorbitol_g: 0.045
       mannitol_g: 0

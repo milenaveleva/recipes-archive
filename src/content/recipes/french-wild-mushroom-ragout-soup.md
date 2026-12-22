@@ -119,7 +119,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 15
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 4 sprigs thyme, fresh
@@ -165,15 +165,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 264
-    energyKj: 1104
-    protein_g: 7.3
+    energyKj: 1106
+    protein_g: 7.4
     fat_g: 19.6
     satFat_g: 2.6
-    carbs_g: 19.3
-    fiber_g: 4.3
+    carbs_g: 19.2
+    fiber_g: 4.6
     sugar_g: 6.5
     sodium_mg: 1259
-    availableCarb_g: 15
+    availableCarb_g: 14.7
   glycemic:
     gi: 40
     gl: 6
@@ -181,7 +181,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 18
+    measuredGiPct: 16
   nutriScore:
     grade: C
     points: 3
@@ -196,13 +196,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.5
-    nr: 44.7
-    lim: 26.2
+    nrf: 19.5
+    nr: 45.6
+    lim: 26.1
     penalties:
       satFat: 4.9
       freeSugar: 0.5
-      sodium: 20.8
+      sodium: 20.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -215,13 +215,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 83
-    selenium: 64
     vitK: 62
+    selenium: 62
     riboflavin: 50
     pantothenicAcid: 40
     niacin: 30
     vitE: 27
-    manganese: 24
+    manganese: 23
     potassium: 19
     vitB6: 17
     phosphorus: 17
@@ -231,7 +231,7 @@ nutrition:
     folate: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 74.1
+    minimallyProcessedPct: 74.2
     ultraProcessedPct: 21.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,16 +239,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.603
+    load: 18.604
     ratios:
-      oligos: 15.401
-      fructose: 0.541
+      oligos: 15.408
+      fructose: 0.528
       polyols: 5.864
       lactose: 0
     perServing:
-      fructan_g: 2.886
+      fructan_g: 2.887
       gos_g: 0.212
-      excessFructose_g: 0.081
+      excessFructose_g: 0.079
       lactose_g: 0
       sorbitol_g: 0.132
       mannitol_g: 2.213

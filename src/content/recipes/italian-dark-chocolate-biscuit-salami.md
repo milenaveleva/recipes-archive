@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 60
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 60 g pistachios
@@ -101,18 +101,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1159
-    protein_g: 5.9
-    fat_g: 21.3
+    energyKcal: 279
+    energyKj: 1166
+    protein_g: 5.6
+    fat_g: 21.4
     satFat_g: 6.1
-    carbs_g: 17.4
-    fiber_g: 4.5
+    carbs_g: 17.7
+    fiber_g: 4.8
     sugar_g: 7.4
-    sodium_mg: 18
+    sodium_mg: 17
     availableCarb_g: 12.9
   glycemic:
-    gi: 52
+    gi: 51
     gl: 7
     giBand: low
     glBand: low
@@ -132,11 +132,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.5
-    nr: 33.5
-    lim: 16
+    nrf: 18.5
+    nr: 34.4
+    lim: 15.9
     penalties:
-      satFat: 11
+      satFat: 10.9
       freeSugar: 4.7
       sodium: 0.3
     coverage: 1
@@ -150,23 +150,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 36
+    copper: 43
     magnesium: 21
-    iron: 17
-    manganese: 15
-    vitE: 14
+    manganese: 21
+    iron: 18
+    vitE: 17
   processing:
-    minimallyProcessedPct: 40.5
-    ultraProcessedPct: 32.4
+    minimallyProcessedPct: 40.9
+    ultraProcessedPct: 32.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.452
+    load: 1.453
     ratios:
-      oligos: 1.269
+      oligos: 1.27
       fructose: 0.361
       polyols: 0.006
       lactose: 0
@@ -184,9 +184,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

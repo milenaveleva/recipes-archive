@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: sweet corn kernels
     grams: 500
-    fdcId: 89000363
+    fdcId: 2710826
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -104,83 +104,87 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1016
-    protein_g: 9.7
-    fat_g: 13.6
-    satFat_g: 4.8
-    carbs_g: 22.9
-    fiber_g: 4
-    sugar_g: 7.5
+    energyKcal: 219
+    energyKj: 917
+    protein_g: 8.8
+    fat_g: 13.3
+    satFat_g: 4.6
+    carbs_g: 20.2
+    fiber_g: 3.4
+    sugar_g: 9.8
     sodium_mg: 506
-    availableCarb_g: 18.8
+    availableCarb_g: 16.8
   glycemic:
-    gi: 51
-    gl: 9
-    giBand: low
-    glBand: low
+    gi: 63
+    gl: 11
+    giBand: medium
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.37
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 3
-    band: low
-    nrf: 22.2
-    nr: 41.3
-    lim: 19.1
+    score: 1
+    band: poor
+    nrf: -3.2
+    nr: 34.9
+    lim: 38.1
     penalties:
-      satFat: 9.9
+      satFat: 27.9
       freeSugar: 0.1
-      sodium: 9.1
-    coverage: 1
+      sodium: 10
+    coverage: 0.37
     energySources:
       - name: "sweet corn kernels"
-        pct: 47
+        pct: 42
       - name: "feta"
-        pct: 28
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    riboflavin: 31
     vitB12: 20
-    riboflavin: 19
-    vitC: 14
-    magnesium: 13
+    vitB6: 18
+    phosphorus: 16
+    zinc: 14
+    niacin: 13
+    manganese: 13
+    thiamin: 11
+    copper: 11
     vitK: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 70.8
-    ultraProcessedPct: 1.4
-    band: minimally-processed
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 1.5
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.331
+    load: 2.966
     ratios:
-      oligos: 0.93
+      oligos: 0.908
       fructose: 0.02
-      polyols: 2.737
+      polyols: 2.383
       lactose: 0.217
     perServing:
       fructan_g: 0.136
-      gos_g: 0.057
+      gos_g: 0.053
       excessFructose_g: 0.003
       lactose_g: 0.217
-      sorbitol_g: 0.547
+      sorbitol_g: 0.477
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -191,7 +195,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

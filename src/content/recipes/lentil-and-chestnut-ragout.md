@@ -31,7 +31,7 @@ ingredients:
     item: roasted chestnuts
     note: peeled
     grams: 200
-    fdcId: 82015021
+    fdcId: 170190
     matchConfidence: high
     cooking: boiled
   - raw: 2 onions
@@ -105,7 +105,7 @@ ingredients:
     item: dried thyme
     grams: 1
     milliliters: 4.92892
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp salt
@@ -158,94 +158,94 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 644
-    energyKj: 2693
-    protein_g: 30.9
-    fat_g: 10.8
+    energyKcal: 660
+    energyKj: 2763
+    protein_g: 30.8
+    fat_g: 11
     satFat_g: 1.7
-    carbs_g: 110.9
-    fiber_g: 18.7
-    sugar_g: 15.1
-    sodium_mg: 1310
-    availableCarb_g: 92.3
+    carbs_g: 113.3
+    fiber_g: 17.7
+    sugar_g: 14.7
+    sodium_mg: 1311
+    availableCarb_g: 95.6
   glycemic:
     gi: 37
-    gl: 34
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.37
+    aromaticAdjustment: -0.4
   balance:
     score: 5
     band: moderate
-    nrf: 38.7
-    nr: 50.2
-    lim: 11.5
+    nrf: 37.6
+    nr: 48.2
+    lim: 10.5
     penalties:
       satFat: 1.3
       freeSugar: 0.6
-      sodium: 9.6
-    coverage: 0.92
+      sodium: 8.6
+    coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 48
+        pct: 47
       - name: "roasted chestnuts"
-        pct: 16
+        pct: 19
       - name: "slices crusty whole-wheat bread"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 131
+    manganese: 132
     copper: 98
-    vitK: 88
+    vitK: 92
     thiamin: 69
-    folate: 66
-    vitB6: 50
+    folate: 67
+    vitB6: 51
     iron: 42
     pantothenicAcid: 38
     vitA: 35
     zinc: 35
-    vitC: 34
+    vitC: 33
     phosphorus: 32
     riboflavin: 30
     niacin: 30
-    magnesium: 25
-    potassium: 25
-    vitE: 22
-    selenium: 21
+    magnesium: 24
+    potassium: 24
+    vitE: 23
+    selenium: 22
     choline: 19
     calcium: 12
   processing:
-    minimallyProcessedPct: 81.9
-    ultraProcessedPct: 16.7
+    minimallyProcessedPct: 82.4
+    ultraProcessedPct: 16.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.911
+    load: 24.982
     ratios:
-      oligos: 22.164
+      oligos: 22.235
       fructose: 5.127
       polyols: 0.334
       lactose: 0.031
     perServing:
-      fructan_g: 3.83
-      gos_g: 1.175
+      fructan_g: 3.842
+      gos_g: 1.184
       excessFructose_g: 0.769
       lactose_g: 0.031
       sorbitol_g: 0.007

@@ -21,7 +21,7 @@ ingredients:
     item: pointed cabbage
     note: about 600 g
     grams: 600
-    fdcId: 86001751
+    fdcId: 169336
     matchConfidence: high
     cooking: fried
   - raw: 160 g whole-wheat penne, dry
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 728
-    energyKj: 3046
-    protein_g: 29.3
-    fat_g: 35.8
-    satFat_g: 11.4
-    carbs_g: 80.7
-    fiber_g: 12.7
-    sugar_g: 11.6
-    sodium_mg: 527
-    availableCarb_g: 67.6
+    energyKcal: 738
+    energyKj: 3086
+    protein_g: 28.3
+    fat_g: 36.3
+    satFat_g: 11.5
+    carbs_g: 83.3
+    fiber_g: 14.5
+    sugar_g: 12.6
+    sodium_mg: 555
+    availableCarb_g: 68.7
   glycemic:
     gi: 42
     gl: 29
@@ -130,7 +130,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: B
     points: 1
@@ -143,48 +143,48 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.6
-    nr: 47.7
-    lim: 11.1
+    nrf: 43.9
+    nr: 55.1
+    lim: 11.2
     penalties:
-      satFat: 7.9
+      satFat: 7.8
       freeSugar: 0.1
-      sodium: 3.1
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "ricotta"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 134
-    manganese: 124
-    vitC: 85
-    vitK: 52
-    copper: 50
-    phosphorus: 49
-    calcium: 43
-    riboflavin: 42
-    vitB6: 40
-    folate: 38
+    vitK: 202
+    selenium: 136
+    manganese: 129
+    vitC: 126
+    copper: 51
+    folate: 48
+    phosphorus: 46
+    calcium: 44
+    riboflavin: 40
     vitB12: 38
+    magnesium: 38
+    vitB6: 37
     zinc: 36
-    magnesium: 35
-    niacin: 34
+    niacin: 35
+    thiamin: 31
     pantothenicAcid: 30
-    thiamin: 26
-    vitE: 24
-    potassium: 22
-    iron: 19
-    vitA: 16
+    vitE: 26
+    iron: 24
+    potassium: 23
+    vitA: 17
   processing:
-    minimallyProcessedPct: 73.1
+    minimallyProcessedPct: 73.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,18 +192,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.163
+    load: 5.523
     ratios:
-      oligos: 4.741
+      oligos: 4.759
       fructose: 0.511
-      polyols: 2.101
+      polyols: 0.786
       lactose: 0.233
     perServing:
       fructan_g: 0.936
-      gos_g: 0.068
+      gos_g: 0.071
       excessFructose_g: 0.077
       lactose_g: 0.233
-      sorbitol_g: 0.42
+      sorbitol_g: 0.157
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -215,7 +215,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

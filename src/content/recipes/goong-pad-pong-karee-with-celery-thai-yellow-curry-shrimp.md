@@ -122,7 +122,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 160 g brown jasmine rice, dry
@@ -137,11 +137,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 786
-    energyKj: 3288
+    energyKcal: 785
+    energyKj: 3283
     protein_g: 46.1
     fat_g: 31.7
-    satFat_g: 10.5
+    satFat_g: 10.7
     carbs_g: 81.5
     fiber_g: 6.9
     sugar_g: 13
@@ -169,11 +169,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.9
-    nr: 61.6
-    lim: 13.7
+    nrf: 48.1
+    nr: 61.9
+    lim: 13.8
     penalties:
-      satFat: 6.7
+      satFat: 6.8
       freeSugar: 1.8
       sodium: 5.2
     coverage: 1
@@ -189,7 +189,7 @@ nutrition:
   micronutrients:
     manganese: 135
     vitC: 109
-    vitE: 78
+    vitE: 80
     selenium: 71
     vitK: 55
     magnesium: 53
@@ -237,7 +237,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -23,7 +23,7 @@ ingredients:
     item: pearl barley
     note: dry
     grams: 320
-    fdcId: 86001730
+    fdcId: 84000379
     matchConfidence: high
     cooking: boiled
   - raw: 2 leeks
@@ -130,24 +130,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2601
-    protein_g: 16.4
-    fat_g: 30.6
-    satFat_g: 5.4
-    carbs_g: 77.4
-    fiber_g: 13.2
-    sugar_g: 6.7
-    sodium_mg: 1163
-    availableCarb_g: 64.2
+    energyKcal: 620
+    energyKj: 2592
+    protein_g: 16.8
+    fat_g: 30.2
+    satFat_g: 5.5
+    carbs_g: 75.1
+    fiber_g: 8.9
+    sugar_g: 6.4
+    sodium_mg: 1164
+    availableCarb_g: 66.2
   glycemic:
-    gi: 36
-    gl: 23
-    giBand: low
+    gi: 59
+    gl: 39
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 0
   nutriScore:
     grade: C
     points: 4
@@ -160,15 +160,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
-    band: low
-    nrf: 21.1
-    nr: 33.7
-    lim: 12.6
+    score: 2
+    band: poor
+    nrf: 19.1
+    nr: 31.8
+    lim: 12.7
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0.1
-      sodium: 8.1
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -180,25 +180,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 89
-    copper: 76
-    selenium: 63
-    vitK: 58
-    vitB6: 35
-    magnesium: 28
-    phosphorus: 28
-    niacin: 27
-    zinc: 26
-    iron: 22
-    vitE: 21
+    manganese: 81
+    copper: 75
+    vitK: 56
+    niacin: 37
+    selenium: 33
+    vitB6: 32
+    magnesium: 27
+    phosphorus: 26
+    iron: 24
+    vitE: 22
     calcium: 21
-    thiamin: 20
-    folate: 20
-    riboflavin: 16
+    thiamin: 19
+    zinc: 19
+    folate: 17
     vitA: 13
+    potassium: 13
     vitC: 12
-    pantothenicAcid: 12
-    potassium: 12
+    riboflavin: 11
+    pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
@@ -208,16 +208,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.8
+    load: 30.155
     ratios:
-      oligos: 27.472
-      fructose: 2.637
+      oligos: 28.961
+      fructose: 2.37
       polyols: 0.001
       lactose: 0.019
     perServing:
-      fructan_g: 5.663
-      gos_g: 0.34
-      excessFructose_g: 0.395
+      fructan_g: 6.214
+      gos_g: 0.235
+      excessFructose_g: 0.355
       lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0

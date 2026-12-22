@@ -63,7 +63,7 @@ ingredients:
     item: gherkins
     note: halved
     grams: 60
-    fdcId: 83130246
+    fdcId: 82011004
     matchConfidence: medium
     cooking: raw
   - raw: 3 g dill, fresh
@@ -90,13 +90,13 @@ nutrition:
     protein_g: 4.1
     fat_g: 2.8
     satFat_g: 0.9
-    carbs_g: 0.8
+    carbs_g: 0.7
     fiber_g: 0.1
-    sugar_g: 0.5
+    sugar_g: 0.4
     sodium_mg: 188
-    availableCarb_g: 0.7
+    availableCarb_g: 0.6
   glycemic:
-    gi: 14
+    gi: 15
     gl: 0
     giBand: low
     glBand: low
@@ -108,7 +108,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 0.87
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -116,14 +116,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 71.7
-    lim: 27.7
+    nrf: 43.7
+    nr: 72.9
+    lim: 29.2
     penalties:
-      satFat: 9.8
+      satFat: 11.2
       freeSugar: 0
       sodium: 17.9
-    coverage: 0.85
+    coverage: 0.87
     energySources:
       - name: "eggs"
         pct: 78
@@ -137,7 +137,7 @@ nutrition:
     selenium: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -145,19 +145,19 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.104
+    load: 0.082
     ratios:
       oligos: 0
-      fructose: 0.063
-      polyols: 0.009
+      fructose: 0.025
+      polyols: 0.008
       lactose: 0.065
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.025
+      excessFructose_g: 0.01
       lactose_g: 0.065
       sorbitol_g: 0.001
-      mannitol_g: 0.001
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

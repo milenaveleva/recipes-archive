@@ -61,7 +61,7 @@ ingredients:
     note: for the pan
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.85
     cooking: fried
@@ -151,7 +151,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 490
-    energyKj: 2052
+    energyKj: 2051
     protein_g: 21.1
     fat_g: 23.5
     satFat_g: 7.9
@@ -182,11 +182,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23
-    nr: 39
-    lim: 15.9
+    nrf: 23.1
+    nr: 39.1
+    lim: 16
     penalties:
-      satFat: 8
+      satFat: 8.1
       freeSugar: 0
       sodium: 7.9
     coverage: 1
@@ -210,8 +210,8 @@ nutrition:
     niacin: 31
     thiamin: 27
     magnesium: 25
+    vitE: 22
     vitB6: 22
-    vitE: 21
     vitB12: 19
     calcium: 19
     iron: 19

@@ -106,7 +106,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp ground turmeric
@@ -169,19 +169,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2055
-    protein_g: 14.2
-    fat_g: 30.8
+    energyKcal: 498
+    energyKj: 2084
+    protein_g: 14.9
+    fat_g: 31.3
     satFat_g: 8.7
-    carbs_g: 42.3
-    fiber_g: 3.6
+    carbs_g: 41.3
+    fiber_g: 6.5
     sugar_g: 2.8
-    sodium_mg: 659
-    availableCarb_g: 38.7
+    sodium_mg: 660
+    availableCarb_g: 34.9
   glycemic:
-    gi: 64
-    gl: 25
+    gi: 63
+    gl: 22
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -189,21 +189,21 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.9
-    nr: 37.6
-    lim: 14.7
+    nrf: 28.9
+    nr: 43.4
+    lim: 14.5
     penalties:
       satFat: 8.8
       freeSugar: 0
@@ -213,34 +213,35 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 36
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 31
       - name: "feta"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 86
-    selenium: 68
+    manganese: 77
     vitA: 51
-    riboflavin: 33
+    selenium: 39
+    riboflavin: 32
     vitE: 31
-    copper: 29
+    copper: 31
     phosphorus: 27
-    vitB6: 26
     thiamin: 25
-    zinc: 22
-    niacin: 19
+    zinc: 25
+    vitB6: 23
+    magnesium: 22
+    niacin: 21
     pantothenicAcid: 19
     vitB12: 19
     vitC: 17
-    calcium: 15
+    iron: 17
+    calcium: 16
     choline: 14
     folate: 13
     vitK: 12
-    magnesium: 11
-    iron: 10
+    potassium: 11
   processing:
-    minimallyProcessedPct: 81.7
+    minimallyProcessedPct: 81.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -248,16 +249,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.101
+    load: 9.111
     ratios:
-      oligos: 6.597
-      fructose: 0.163
+      oligos: 6.677
+      fructose: 0.024
       polyols: 4.831
       lactose: 0.014
     perServing:
-      fructan_g: 1.315
-      gos_g: 0.194
-      excessFructose_g: 0.024
+      fructan_g: 1.333
+      gos_g: 0.199
+      excessFructose_g: 0.004
       lactose_g: 0.014
       sorbitol_g: 0.001
       mannitol_g: 0.966

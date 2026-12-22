@@ -55,7 +55,7 @@ ingredients:
     item: whole-wheat flour
     note: for dusting
     grams: 60
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     eatenFraction: 0.5
     cooking: fried
@@ -109,24 +109,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 578
-    energyKj: 2420
-    protein_g: 39.3
-    fat_g: 40.9
+    energyKcal: 580
+    energyKj: 2425
+    protein_g: 39.4
+    fat_g: 41
     satFat_g: 6.2
-    carbs_g: 13.5
-    fiber_g: 2.3
+    carbs_g: 13.3
+    fiber_g: 2.8
     sugar_g: 4.4
-    sodium_mg: 188
-    availableCarb_g: 10.4
+    sodium_mg: 189
+    availableCarb_g: 9.7
   glycemic:
-    gi: 31
+    gi: 30
     gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 47
   nutriScore:
     grade: A
     points: -2
@@ -141,8 +141,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.9
-    nr: 59.6
+    nrf: 53.8
+    nr: 60.5
     lim: 6.7
     penalties:
       satFat: 5.3
@@ -164,20 +164,20 @@ nutrition:
     vitC: 103
     phosphorus: 73
     vitE: 59
-    selenium: 55
-    vitB6: 40
+    selenium: 49
+    vitB6: 39
     zinc: 33
     pantothenicAcid: 32
     niacin: 29
-    copper: 28
-    manganese: 27
+    copper: 29
     vitA: 26
     thiamin: 26
     choline: 25
+    manganese: 25
+    iron: 23
+    magnesium: 22
     riboflavin: 21
-    iron: 21
     potassium: 21
-    magnesium: 20
     vitK: 19
     folate: 17
   processing:
@@ -189,16 +189,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.374
+    load: 2.376
     ratios:
-      oligos: 1.797
-      fructose: 0.958
+      oligos: 1.811
+      fructose: 0.933
       polyols: 0.197
       lactose: 0
     perServing:
-      fructan_g: 0.209
-      gos_g: 0.184
-      excessFructose_g: 0.144
+      fructan_g: 0.213
+      gos_g: 0.185
+      excessFructose_g: 0.14
       lactose_g: 0
       sorbitol_g: 0.039
       mannitol_g: 0
@@ -209,9 +209,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: pineapple
     grams: 250
-    fdcId: 89028923
+    fdcId: 169124
     matchConfidence: high
     cooking: boiled
   - raw: 50 g Thai red curry paste
@@ -68,7 +68,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 30 ml fish sauce
@@ -121,27 +121,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 787
-    energyKj: 3295
-    protein_g: 30.2
-    fat_g: 36.5
-    satFat_g: 18.1
-    carbs_g: 88.2
-    fiber_g: 4.7
-    sugar_g: 20.4
-    sodium_mg: 2461
-    availableCarb_g: 83.5
+    energyKcal: 813
+    energyKj: 3400
+    protein_g: 30.6
+    fat_g: 36.4
+    satFat_g: 18.2
+    carbs_g: 96.3
+    fiber_g: 5.5
+    sugar_g: 25.3
+    sodium_mg: 2460
+    availableCarb_g: 90.8
   glycemic:
-    gi: 62
-    gl: 52
+    gi: 61
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -152,60 +152,61 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.9
-    nr: 36.4
-    lim: 27.5
+    nrf: 13.3
+    nr: 40
+    lim: 26.7
     penalties:
-      satFat: 11.5
-      freeSugar: 2.4
-      sodium: 13.6
+      satFat: 11.2
+      freeSugar: 2.3
+      sodium: 13.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 37
+        pct: 36
       - name: "reduced-fat coconut milk"
         pct: 20
       - name: "prawns"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 130
-    magnesium: 55
-    copper: 48
-    vitE: 44
-    iron: 42
-    niacin: 39
-    thiamin: 31
-    vitC: 29
-    vitB6: 28
+    manganese: 181
+    copper: 61
+    vitC: 59
+    magnesium: 56
+    vitE: 45
+    iron: 43
+    niacin: 42
+    thiamin: 38
+    vitB6: 35
     selenium: 28
-    phosphorus: 26
-    zinc: 21
-    vitK: 20
-    potassium: 18
-    pantothenicAcid: 17
+    phosphorus: 27
+    zinc: 22
+    vitK: 21
+    pantothenicAcid: 21
+    potassium: 19
     calcium: 17
-    folate: 11
+    folate: 14
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 74.7
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 75.5
+    ultraProcessedPct: 4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.532
+    load: 8.187
     ratios:
       oligos: 4.084
-      fructose: 1.965
+      fructose: 5.215
       polyols: 0.93
       lactose: 0
     perServing:
       fructan_g: 0.783
       gos_g: 0.106
-      excessFructose_g: 0.295
+      excessFructose_g: 0.782
       lactose_g: 0
       sorbitol_g: 0.186
       mannitol_g: 0
@@ -218,10 +219,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 25
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 4½ tbsp extra virgin olive oil
@@ -111,16 +111,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1710
-    protein_g: 12.4
+    energyKcal: 407
+    energyKj: 1702
+    protein_g: 11.5
     fat_g: 10.6
     satFat_g: 1.6
-    carbs_g: 68.4
-    fiber_g: 8.4
+    carbs_g: 68.8
+    fiber_g: 8.6
     sugar_g: 20.6
     sodium_mg: 43
-    availableCarb_g: 58.7
+    availableCarb_g: 58.9
   glycemic:
     gi: 68
     gl: 40
@@ -128,33 +128,33 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.4
-    nr: 33.3
-    lim: 6.9
+    nrf: 25
+    nr: 32
+    lim: 7
     penalties:
       satFat: 2
       freeSugar: 4.5
       sodium: 0.5
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 57
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
       - name: "plums"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,18 +163,18 @@ nutrition:
     manganese: 106
     copper: 40
     selenium: 31
-    thiamin: 24
-    magnesium: 24
-    niacin: 22
+    thiamin: 29
+    niacin: 25
+    magnesium: 23
+    zinc: 23
     phosphorus: 21
-    zinc: 21
-    iron: 19
+    iron: 16
+    pantothenicAcid: 14
     vitE: 13
+    riboflavin: 13
     vitB6: 12
+    folate: 12
     vitK: 10
-    riboflavin: 10
-    pantothenicAcid: 10
-    potassium: 10
   processing:
     minimallyProcessedPct: 96.5
     ultraProcessedPct: 3.5
@@ -184,15 +184,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.914
+    load: 11.924
     ratios:
-      oligos: 3.033
+      oligos: 3.057
       fructose: 3.896
-      polyols: 6.502
+      polyols: 6.5
       lactose: 0
     perServing:
-      fructan_g: 0.679
-      gos_g: 0.23
+      fructan_g: 0.684
+      gos_g: 0.233
       excessFructose_g: 0.584
       lactose_g: 0
       sorbitol_g: 1.3
@@ -204,6 +204,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: oyster mushrooms
     grams: 150
-    fdcId: 88658850
+    fdcId: 168580
     matchConfidence: high
     cooking: fried
   - raw: 100 g frozen green peas
@@ -172,24 +172,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1855
-    protein_g: 17.8
+    energyKcal: 448
+    energyKj: 1873
+    protein_g: 17.4
     fat_g: 28.4
     satFat_g: 5.7
-    carbs_g: 34.3
+    carbs_g: 35.7
     fiber_g: 9.4
-    sugar_g: 6.2
-    sodium_mg: 380
-    availableCarb_g: 24.9
+    sugar_g: 5.8
+    sodium_mg: 386
+    availableCarb_g: 26
   glycemic:
-    gi: 44
+    gi: 43
     gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -204,13 +204,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
-    nr: 45.7
-    lim: 10.6
+    nrf: 34.9
+    nr: 45.4
+    lim: 10.5
     penalties:
-      satFat: 6.5
+      satFat: 6.4
       freeSugar: 0.4
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -223,45 +223,46 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 56
-    manganese: 52
-    copper: 46
+    copper: 56
+    manganese: 53
     vitE: 33
-    thiamin: 26
-    selenium: 25
-    folate: 24
-    iron: 24
-    phosphorus: 22
-    zinc: 21
-    riboflavin: 19
+    thiamin: 29
+    riboflavin: 28
+    selenium: 27
+    folate: 26
+    iron: 25
+    phosphorus: 25
+    niacin: 24
+    zinc: 24
+    pantothenicAcid: 19
+    vitB6: 19
     calcium: 19
     magnesium: 19
-    vitB6: 17
     vitC: 16
-    niacin: 14
-    potassium: 14
-    pantothenicAcid: 10
+    potassium: 15
+    choline: 11
   processing:
-    minimallyProcessedPct: 77.3
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 77.5
+    ultraProcessedPct: 10.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.362
+    load: 19.935
     ratios:
       oligos: 18.346
-      fructose: 4.695
-      polyols: 0.793
-      lactose: 0.544
+      fructose: 2.445
+      polyols: 0.715
+      lactose: 0.019
     perServing:
       fructan_g: 3.531
       gos_g: 0.364
-      excessFructose_g: 0.704
-      lactose_g: 0.544
-      sorbitol_g: 0.012
-      mannitol_g: 0.147
+      excessFructose_g: 0.367
+      lactose_g: 0.019
+      sorbitol_g: 0.015
+      mannitol_g: 0.128
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

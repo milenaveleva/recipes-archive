@@ -65,7 +65,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 4 whole-wheat tortillas
@@ -144,10 +144,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 648
-    energyKj: 2712
+    energyKj: 2709
     protein_g: 25.4
     fat_g: 35.1
-    satFat_g: 12
+    satFat_g: 12.1
     carbs_g: 60.6
     fiber_g: 14.9
     sugar_g: 8.1
@@ -175,11 +175,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.3
-    nr: 53.5
-    lim: 17.2
+    nrf: 36.4
+    nr: 53.7
+    lim: 17.3
     penalties:
-      satFat: 9.3
+      satFat: 9.4
       freeSugar: 0.5
       sodium: 7.4
     coverage: 0.83
@@ -201,7 +201,7 @@ nutrition:
     phosphorus: 42
     calcium: 38
     riboflavin: 36
-    vitE: 33
+    vitE: 34
     zinc: 32
     vitB6: 31
     magnesium: 29
@@ -241,7 +241,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -104,7 +104,7 @@ ingredients:
     note: for dusting
     grams: 24
     milliliters: 44.3604
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     eatenFraction: 0.5
     cooking: fried
@@ -150,24 +150,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1629
+    energyKcal: 390
+    energyKj: 1631
     protein_g: 31.1
     fat_g: 19.9
     satFat_g: 2.5
-    carbs_g: 26.4
-    fiber_g: 3.9
+    carbs_g: 26.3
+    fiber_g: 4.1
     sugar_g: 15.5
     sodium_mg: 936
-    availableCarb_g: 22.1
+    availableCarb_g: 21.8
   glycemic:
-    gi: 28
+    gi: 27
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 51
   nutriScore:
     grade: B
     points: 1
@@ -182,13 +182,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.3
-    nr: 63.1
+    nrf: 49.8
+    nr: 63.6
     lim: 13.7
     penalties:
       satFat: 3.2
       freeSugar: 0.1
-      sodium: 10.5
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -202,15 +202,15 @@ nutrition:
   micronutrients:
     vitC: 58
     vitK: 51
-    manganese: 50
+    manganese: 49
     copper: 40
     vitE: 36
     potassium: 24
-    magnesium: 22
-    vitB6: 20
-    iron: 16
+    magnesium: 23
+    vitB6: 19
+    iron: 17
     thiamin: 14
-    niacin: 13
+    niacin: 14
     riboflavin: 11
     pantothenicAcid: 10
     phosphorus: 10
@@ -224,16 +224,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.209
+    load: 10.21
     ratios:
-      oligos: 7.369
-      fructose: 5.627
+      oligos: 7.375
+      fructose: 5.617
       polyols: 0.053
       lactose: 0
     perServing:
-      fructan_g: 1.416
+      fructan_g: 1.417
       gos_g: 0.09
-      excessFructose_g: 0.844
+      excessFructose_g: 0.843
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
@@ -246,7 +246,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

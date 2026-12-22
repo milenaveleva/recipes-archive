@@ -87,7 +87,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 40
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground ginger
@@ -151,14 +151,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1460
-    protein_g: 25.3
-    fat_g: 12.1
-    satFat_g: 1.9
+    energyKcal: 354
+    energyKj: 1480
+    protein_g: 25.1
+    fat_g: 12.7
+    satFat_g: 2.2
     carbs_g: 40.9
     fiber_g: 6.9
-    sugar_g: 21.3
+    sugar_g: 21.4
     sodium_mg: 492
     availableCarb_g: 33.2
   glycemic:
@@ -168,7 +168,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -1
@@ -183,38 +183,38 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 114.4
-    nr: 124.1
-    lim: 9.7
+    nrf: 111.7
+    nr: 121.6
+    lim: 9.9
     penalties:
-      satFat: 2.7
+      satFat: 3
       freeSugar: 0.8
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "peanuts"
         pct: 24
       - name: "canned tuna in its own juice"
-        pct: 20
+        pct: 19
       - name: "raisins"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 145
-    selenium: 111
-    vitA: 110
-    vitB12: 89
+    selenium: 110
+    vitA: 108
+    vitB12: 91
     niacin: 75
     vitB6: 44
     vitK: 42
     copper: 40
     manganese: 40
     vitE: 30
-    folate: 27
-    riboflavin: 26
+    riboflavin: 27
+    folate: 26
     thiamin: 22
-    pantothenicAcid: 22
+    pantothenicAcid: 21
     magnesium: 21
     phosphorus: 21
     potassium: 21
@@ -223,7 +223,7 @@ nutrition:
     choline: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 79.9
+    minimallyProcessedPct: 80.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -231,17 +231,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.57
+    load: 8.539
     ratios:
       oligos: 5.727
       fructose: 4.534
       polyols: 0.567
-      lactose: 0.584
+      lactose: 0.522
     perServing:
       fructan_g: 1.129
       gos_g: 0.073
       excessFructose_g: 0.68
-      lactose_g: 0.584
+      lactose_g: 0.522
       sorbitol_g: 0.027
       mannitol_g: 0.2
     method: FODMAP v1 (Varney 2017 cut-offs)

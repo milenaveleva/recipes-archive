@@ -82,7 +82,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 30
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp rapeseed oil
@@ -124,16 +124,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 656
-    energyKj: 2745
-    protein_g: 28.9
+    energyKcal: 660
+    energyKj: 2762
+    protein_g: 29.2
     fat_g: 27.3
     satFat_g: 9.6
-    carbs_g: 81.3
-    fiber_g: 12.3
-    sugar_g: 5.5
+    carbs_g: 81.2
+    fiber_g: 12.4
+    sugar_g: 5.3
     sodium_mg: 1674
-    availableCarb_g: 68.6
+    availableCarb_g: 68.5
   glycemic:
     gi: 50
     gl: 34
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.9
-    nr: 49.2
-    lim: 18.4
+    nrf: 30.8
+    nr: 49.1
+    lim: 18.3
     penalties:
-      satFat: 7.3
+      satFat: 7.2
       freeSugar: 0
-      sodium: 11.1
+      sodium: 11
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -174,28 +174,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 133
-    manganese: 120
+    manganese: 143
+    selenium: 140
     vitK: 85
     vitC: 81
-    copper: 51
-    phosphorus: 45
-    zinc: 39
+    copper: 59
+    phosphorus: 50
+    zinc: 44
+    niacin: 37
     calcium: 37
     magnesium: 35
-    niacin: 33
-    riboflavin: 31
-    vitB6: 29
-    thiamin: 26
-    pantothenicAcid: 25
-    folate: 23
+    riboflavin: 32
+    vitB6: 31
+    thiamin: 30
+    pantothenicAcid: 26
+    folate: 24
     vitE: 22
     iron: 22
     vitB12: 13
     vitA: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 75.4
+    minimallyProcessedPct: 75.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,14 +203,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.44
+    load: 15.436
     ratios:
-      oligos: 13.462
+      oligos: 13.458
       fructose: 1.716
       polyols: 2
       lactose: 0.24
     perServing:
-      fructan_g: 2.514
+      fructan_g: 2.513
       gos_g: 0.306
       excessFructose_g: 0.257
       lactose_g: 0.24

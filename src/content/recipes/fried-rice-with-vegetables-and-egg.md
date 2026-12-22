@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: leek
     grams: 30
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: fried
   - raw: 40 g frozen green peas
@@ -123,24 +123,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2326
-    protein_g: 15.8
+    energyKcal: 560
+    energyKj: 2344
+    protein_g: 15.9
     fat_g: 21.6
     satFat_g: 3.1
-    carbs_g: 74.4
-    fiber_g: 6.4
-    sugar_g: 6
-    sodium_mg: 664
-    availableCarb_g: 68.1
+    carbs_g: 75.4
+    fiber_g: 6.3
+    sugar_g: 5.9
+    sodium_mg: 667
+    availableCarb_g: 69.2
   glycemic:
-    gi: 64
-    gl: 44
+    gi: 65
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -148,15 +148,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 35
+    nrf: 27.1
+    nr: 35.1
     lim: 8
     penalties:
       satFat: 2.8
@@ -165,34 +165,34 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 53
+        pct: 52
       - name: "rapeseed oil"
-        pct: 23
+        pct: 22
       - name: "eggs"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 118
+    manganese: 120
     selenium: 55
-    copper: 40
+    copper: 41
+    vitB6: 40
     thiamin: 39
     niacin: 39
-    vitB6: 39
     vitA: 38
     phosphorus: 33
+    magnesium: 31
     riboflavin: 30
     pantothenicAcid: 30
-    magnesium: 30
     choline: 29
     zinc: 27
-    vitE: 25
-    vitK: 18
+    vitE: 26
+    vitK: 23
+    folate: 16
     vitB12: 16
-    iron: 15
+    iron: 16
     vitC: 14
-    folate: 14
-    potassium: 13
+    potassium: 12
   processing:
     minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
@@ -202,15 +202,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.047
+    load: 16.934
     ratios:
-      oligos: 14.455
+      oligos: 16.343
       fructose: 0.833
       polyols: 0.35
       lactose: 0
     perServing:
-      fructan_g: 2.741
-      gos_g: 0.184
+      fructan_g: 3.107
+      gos_g: 0.196
       excessFructose_g: 0.125
       lactose_g: 0
       sorbitol_g: 0
@@ -219,12 +219,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

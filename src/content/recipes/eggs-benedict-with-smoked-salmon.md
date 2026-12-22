@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: smoked salmon
     grams: 100
-    fdcId: 169813
+    fdcId: 96122410
     matchConfidence: high
     cooking: raw
   - raw: 2 eggs
@@ -110,84 +110,80 @@ ingredients:
     unit: g
     item: capers
     grams: 30
-    fdcId: 85014282
+    fdcId: 172238
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 639
-    energyKj: 2674
-    protein_g: 42.2
-    fat_g: 46
-    satFat_g: 8.4
-    carbs_g: 15.3
-    fiber_g: 2.5
-    sugar_g: 1.9
-    sodium_mg: 557
-    availableCarb_g: 12.8
+    energyKcal: 538
+    energyKj: 2250
+    protein_g: 24.6
+    fat_g: 42.5
+    satFat_g: 7.5
+    carbs_g: 15.6
+    fiber_g: 2.4
+    sugar_g: 2.5
+    sodium_mg: 1581
+    availableCarb_g: 13.1
   glycemic:
-    gi: 43
-    gl: 5
+    gi: 42
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 84
   nutriScore:
     grade: D
-    points: 11
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 23
-    nr: 33.7
-    lim: 10.7
+    score: 2
+    band: poor
+    nrf: 9.3
+    nr: 29.8
+    lim: 20.5
     penalties:
-      satFat: 6.5
-      freeSugar: 0.4
-      sodium: 3.8
-    coverage: 1
+      satFat: 7
+      freeSugar: 0.7
+      sodium: 12.8
+    coverage: 0.74
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
-      - name: "smoked salmon"
-        pct: 27
+        pct: 53
       - name: "slices whole-wheat sandwich bread"
-        pct: 12
+        pct: 14
+      - name: "smoked salmon"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 399
-    selenium: 120
-    niacin: 81
-    choline: 54
-    pantothenicAcid: 48
-    riboflavin: 47
-    vitE: 46
-    phosphorus: 42
-    vitB6: 35
-    thiamin: 34
-    manganese: 32
+    selenium: 51
+    vitE: 42
+    choline: 33
+    manganese: 31
     vitK: 30
-    copper: 28
-    zinc: 18
-    vitA: 15
+    riboflavin: 26
+    vitB12: 22
+    pantothenicAcid: 21
+    copper: 20
+    phosphorus: 16
     iron: 15
-    magnesium: 15
-    folate: 14
-    potassium: 14
-    calcium: 10
+    vitA: 14
+    thiamin: 13
+    zinc: 13
+    folate: 12
+    vitB6: 11
   processing:
-    minimallyProcessedPct: 61.2
-    ultraProcessedPct: 11.8
-    band: moderately-processed
+    minimallyProcessedPct: 71.6
+    ultraProcessedPct: 14.1
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
@@ -220,6 +216,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

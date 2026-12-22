@@ -83,7 +83,7 @@ ingredients:
     quantity: 1
     item: pak choi
     grams: 150
-    fdcId: 84001301
+    fdcId: 2685572
     matchConfidence: high
     cooking: fried
   - raw: 1 bunch spring onions
@@ -122,7 +122,7 @@ ingredients:
     item: sesame oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: a pinch of black pepper
@@ -141,16 +141,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1919
-    protein_g: 14.1
-    fat_g: 13.6
+    energyKcal: 457
+    energyKj: 1912
+    protein_g: 13.5
+    fat_g: 13.7
     satFat_g: 2.7
-    carbs_g: 70.4
-    fiber_g: 5.9
-    sugar_g: 4.4
-    sodium_mg: 1094
-    availableCarb_g: 64.4
+    carbs_g: 70.6
+    fiber_g: 5.5
+    sugar_g: 4.7
+    sodium_mg: 1077
+    availableCarb_g: 65.1
   glycemic:
     gi: 67
     gl: 43
@@ -158,7 +158,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 3
@@ -171,15 +171,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
-    nr: 38.9
-    lim: 13.3
+    nrf: 26.6
+    nr: 39.8
+    lim: 13.2
     penalties:
       satFat: 3
       freeSugar: 0
-      sodium: 10.4
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -191,23 +191,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 115
+    manganese: 114
     selenium: 49
     vitK: 46
-    vitB6: 43
-    copper: 38
-    thiamin: 37
+    vitA: 42
     niacin: 37
-    vitA: 34
+    copper: 37
+    vitB6: 35
+    thiamin: 34
     magnesium: 33
     phosphorus: 29
-    riboflavin: 26
     pantothenicAcid: 26
     zinc: 24
+    riboflavin: 23
     choline: 22
-    iron: 17
-    vitC: 16
-    folate: 14
+    folate: 19
+    vitC: 17
+    iron: 15
     vitB12: 14
     potassium: 13
   processing:
@@ -219,31 +219,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.81
+    load: 13.828
     ratios:
-      oligos: 13.478
+      oligos: 13.479
       fructose: 0.326
-      polyols: 0.338
+      polyols: 0.372
       lactose: 0
     perServing:
       fructan_g: 2.601
       gos_g: 0.125
       excessFructose_g: 0.049
       lactose_g: 0
-      sorbitol_g: 0.075
+      sorbitol_g: 0.014
       mannitol_g: 0.06
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 150 g durum wheat semolina
@@ -131,24 +131,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2646
-    protein_g: 24.9
-    fat_g: 24
-    satFat_g: 9.2
-    carbs_g: 83.6
-    fiber_g: 10.5
-    sugar_g: 4.2
-    sodium_mg: 1290
-    availableCarb_g: 73.1
+    energyKcal: 649
+    energyKj: 2714
+    protein_g: 26.3
+    fat_g: 24.2
+    satFat_g: 9.3
+    carbs_g: 83.4
+    fiber_g: 11
+    sugar_g: 3.5
+    sodium_mg: 1291
+    availableCarb_g: 72.4
   glycemic:
     gi: 65
-    gl: 48
+    gl: 47
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 61
   nutriScore:
     grade: C
     points: 10
@@ -163,45 +163,46 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.6
-    nr: 36
-    lim: 16.4
+    nrf: 19.8
+    nr: 35.8
+    lim: 16.1
     penalties:
-      satFat: 7.3
+      satFat: 7.2
       freeSugar: 0.2
-      sodium: 8.9
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 34
+        pct: 36
       - name: "durum wheat semolina"
-        pct: 21
+        pct: 20
       - name: "mozzarella"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 45
-    magnesium: 29
-    folate: 25
-    thiamin: 24
+    manganese: 142
+    copper: 52
+    thiamin: 45
+    zinc: 38
+    phosphorus: 33
+    selenium: 32
+    magnesium: 31
+    niacin: 30
+    folate: 30
+    riboflavin: 26
     calcium: 24
-    iron: 23
-    copper: 21
+    vitB6: 22
+    iron: 22
     vitC: 20
-    riboflavin: 20
-    vitK: 19
-    zinc: 19
-    vitE: 17
+    vitK: 20
+    vitE: 16
+    pantothenicAcid: 16
     vitB12: 15
-    phosphorus: 15
-    potassium: 15
     vitA: 14
-    vitB6: 13
-    niacin: 11
-    pantothenicAcid: 10
+    potassium: 14
   processing:
-    minimallyProcessedPct: 77
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -209,15 +210,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.372
+    load: 5.357
     ratios:
-      oligos: 4.707
+      oligos: 4.693
       fructose: 1.329
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.06
-      gos_g: 0.349
+      fructan_g: 1.057
+      gos_g: 0.348
       excessFructose_g: 0.199
       lactose_g: 0
       sorbitol_g: 0
@@ -230,7 +231,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

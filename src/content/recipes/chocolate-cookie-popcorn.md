@@ -40,7 +40,7 @@ ingredients:
     item: dark chocolate
     note: 50–60 %
     grams: 70
-    fdcId: 170271
+    fdcId: 170273
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -54,24 +54,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1586
-    protein_g: 6.1
-    fat_g: 24.4
-    satFat_g: 6.4
-    carbs_g: 35.7
-    fiber_g: 5.8
-    sugar_g: 11.9
+    energyKcal: 386
+    energyKj: 1616
+    protein_g: 6.5
+    fat_g: 26
+    satFat_g: 7.2
+    carbs_g: 33.6
+    fiber_g: 6.3
+    sugar_g: 8.5
     sodium_mg: 35
-    availableCarb_g: 30
+    availableCarb_g: 27.3
   glycemic:
-    gi: 61
-    gl: 18
+    gi: 57
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 18
   nutriScore:
     grade: D
     points: 13
@@ -79,55 +79,55 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 8.6
-    nr: 23.6
-    lim: 14.9
+    nrf: 11.5
+    nr: 25.5
+    lim: 14
     penalties:
-      satFat: 8.4
-      freeSugar: 6.1
+      satFat: 9.3
+      freeSugar: 4.3
       sodium: 0.4
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "cocoa oat biscuits"
         pct: 46
       - name: "dark chocolate"
-        pct: 20
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 21
-    copper: 19
-    iron: 16
-    manganese: 12
+    copper: 31
+    magnesium: 23
+    iron: 19
+    manganese: 15
     vitE: 10
   processing:
-    minimallyProcessedPct: 18.9
-    ultraProcessedPct: 20.2
+    minimallyProcessedPct: 18.5
+    ultraProcessedPct: 21.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.414
+    load: 0.298
     ratios:
       oligos: 0.298
       fructose: 0
       polyols: 0
-      lactose: 0.231
+      lactose: 0
     perServing:
       fructan_g: 0.047
       gos_g: 0.042
       excessFructose_g: 0
-      lactose_g: 0.231
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

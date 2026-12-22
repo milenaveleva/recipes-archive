@@ -102,7 +102,7 @@ ingredients:
     unit: g
     item: frozen green beans
     grams: 100
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: fried
   - raw: 80 ml low-sodium soy sauce
@@ -157,16 +157,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1501
+    energyKcal: 361
+    energyKj: 1509
     protein_g: 23.1
-    fat_g: 16.3
-    satFat_g: 1.9
-    carbs_g: 37.1
-    fiber_g: 7.5
-    sugar_g: 17.2
-    sodium_mg: 904
-    availableCarb_g: 28.8
+    fat_g: 16.4
+    satFat_g: 2
+    carbs_g: 37.6
+    fiber_g: 7.6
+    sugar_g: 17.6
+    sodium_mg: 905
+    availableCarb_g: 29.2
   glycemic:
     gi: 38
     gl: 11
@@ -174,7 +174,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 38
   nutriScore:
     grade: B
     points: 1
@@ -189,45 +189,45 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 94.5
-    nr: 113.1
-    lim: 18.6
+    nrf: 94.4
+    nr: 112.9
+    lim: 18.5
     penalties:
       satFat: 2.7
       freeSugar: 4.9
-      sodium: 11
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "plain firm tofu"
         pct: 40
       - name: "rapeseed oil"
-        pct: 18
+        pct: 17
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 144
-    vitK: 87
-    manganese: 77
+    vitC: 145
+    vitK: 96
+    manganese: 79
     calcium: 59
-    copper: 57
+    copper: 59
     vitA: 40
     selenium: 37
-    vitB6: 30
-    riboflavin: 27
+    vitB6: 32
+    riboflavin: 29
+    folate: 26
     magnesium: 26
-    folate: 25
-    phosphorus: 25
-    thiamin: 24
+    phosphorus: 26
+    thiamin: 25
     iron: 24
     zinc: 22
     vitE: 21
-    potassium: 20
-    pantothenicAcid: 18
-    niacin: 13
+    pantothenicAcid: 19
+    potassium: 19
+    niacin: 14
   processing:
-    minimallyProcessedPct: 56.5
+    minimallyProcessedPct: 56.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -235,19 +235,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.483
+    load: 14.171
     ratios:
-      oligos: 11.158
-      fructose: 5.391
-      polyols: 1.102
+      oligos: 11.163
+      fructose: 4.724
+      polyols: 1.133
       lactose: 0.158
     perServing:
-      fructan_g: 1.959
+      fructan_g: 1.96
       gos_g: 0.378
-      excessFructose_g: 0.809
+      excessFructose_g: 0.709
       lactose_g: 0.158
-      sorbitol_g: 0.35
-      mannitol_g: 0.091
+      sorbitol_g: 0.358
+      mannitol_g: 0.095
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

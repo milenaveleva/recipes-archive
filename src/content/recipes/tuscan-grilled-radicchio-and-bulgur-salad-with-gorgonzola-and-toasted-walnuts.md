@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: gorgonzola cheese
     grams: 120
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: high
     cooking: raw
   - raw: 60 g walnuts
@@ -119,15 +119,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 600
-    energyKj: 2510
-    protein_g: 18.9
-    fat_g: 29.6
-    satFat_g: 8.2
+    energyKcal: 593
+    energyKj: 2480
+    protein_g: 18.6
+    fat_g: 29
+    satFat_g: 7.4
     carbs_g: 69
     fiber_g: 8.1
     sugar_g: 6.2
-    sodium_mg: 867
+    sodium_mg: 714
     availableCarb_g: 60.9
   glycemic:
     gi: 57
@@ -138,58 +138,56 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 5
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 2
     band: poor
-    nrf: 14.8
-    nr: 28.9
-    lim: 14.1
+    nrf: 16.3
+    nr: 28.8
+    lim: 12.5
     penalties:
-      satFat: 6.8
+      satFat: 6.2
       freeSugar: 1
-      sodium: 6.3
-    coverage: 1
+      sodium: 5.2
+    coverage: 0.93
     energySources:
       - name: "bulgur"
         pct: 46
       - name: "walnuts"
         pct: 18
       - name: "gorgonzola cheese"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 126
+    vitK: 125
     manganese: 84
-    copper: 77
-    zinc: 38
-    phosphorus: 31
-    niacin: 30
+    copper: 78
+    niacin: 35
+    zinc: 35
+    phosphorus: 30
     magnesium: 26
-    vitE: 19
-    folate: 18
-    vitB6: 17
-    calcium: 17
-    thiamin: 16
-    vitB12: 16
+    folate: 19
+    vitE: 18
+    vitB6: 18
+    thiamin: 17
     iron: 16
-    riboflavin: 13
-    pantothenicAcid: 13
-    selenium: 13
-    potassium: 12
-    vitA: 11
+    pantothenicAcid: 15
+    calcium: 14
+    potassium: 13
+    vitA: 12
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 83.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

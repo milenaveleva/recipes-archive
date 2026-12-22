@@ -19,7 +19,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 91000076
+    fdcId: 83120174
     matchConfidence: high
     cooking: raw
   - raw: 5½ tbsp extra virgin olive oil
@@ -77,16 +77,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1286
-    protein_g: 8.6
-    fat_g: 28.4
-    satFat_g: 7.2
-    carbs_g: 6.1
+    energyKcal: 258
+    energyKj: 1081
+    protein_g: 9.8
+    fat_g: 22.2
+    satFat_g: 3.1
+    carbs_g: 6.7
     fiber_g: 1
-    sugar_g: 4.1
-    sodium_mg: 741
-    availableCarb_g: 4.7
+    sugar_g: 4.6
+    sodium_mg: 745
+    availableCarb_g: 5.2
   glycemic:
     gi: 12
     gl: 1
@@ -96,67 +96,72 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 3
-    band: low
-    nrf: 22
-    nr: 44.2
-    lim: 22.2
+    score: 5
+    band: moderate
+    nrf: 35
+    nr: 53.5
+    lim: 18.5
     penalties:
-      satFat: 11.7
+      satFat: 6
       freeSugar: 0
-      sodium: 10.5
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 63
+        pct: 75
       - name: "quark"
-        pct: 31
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 60
+    vitC: 61
     vitE: 27
+    riboflavin: 20
+    vitB12: 18
     vitK: 13
+    vitB6: 12
+    folate: 12
+    phosphorus: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.265
+    load: 3.65
     ratios:
       oligos: 2.118
       fructose: 0.331
       polyols: 0.089
-      lactose: 1.875
+      lactose: 2.381
     perServing:
       fructan_g: 0.399
       gos_g: 0.024
       excessFructose_g: 0.05
-      lactose_g: 1.875
+      lactose_g: 2.381
       sorbitol_g: 0.018
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: mung bean sprouts
     grams: 100
-    fdcId: 81006291
+    fdcId: 169957
     matchConfidence: high
     cooking: fried
   - raw: 3 spring onions
@@ -106,7 +106,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 30 g unsalted peanuts
@@ -147,24 +147,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 787
-    energyKj: 3294
-    protein_g: 36
+    energyKcal: 794
+    energyKj: 3321
+    protein_g: 36.6
     fat_g: 32.1
-    satFat_g: 5.3
-    carbs_g: 93.8
-    fiber_g: 5.9
-    sugar_g: 23.7
-    sodium_mg: 1924
-    availableCarb_g: 88
+    satFat_g: 5.5
+    carbs_g: 95.6
+    fiber_g: 6.1
+    sugar_g: 25.1
+    sodium_mg: 1926
+    availableCarb_g: 89.5
   glycemic:
-    gi: 49
+    gi: 48
     gl: 43
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 19
   nutriScore:
     grade: C
     points: 6
@@ -172,20 +172,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 2
     band: poor
-    nrf: 18.1
-    nr: 37.4
-    lim: 19.4
+    nrf: 19.3
+    nr: 38.6
+    lim: 19.3
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 5.3
-      sodium: 10.6
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "brown rice noodles"
@@ -197,24 +197,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 62
-    vitK: 52
-    magnesium: 48
-    selenium: 32
-    iron: 31
-    choline: 24
-    riboflavin: 22
+    vitK: 66
+    vitE: 64
+    magnesium: 50
+    iron: 33
+    selenium: 33
+    riboflavin: 26
+    choline: 25
+    vitC: 20
+    copper: 20
+    pantothenicAcid: 19
     vitB12: 19
-    vitC: 17
-    calcium: 16
-    pantothenicAcid: 15
-    potassium: 15
-    vitB6: 13
+    folate: 17
+    calcium: 17
+    vitB6: 16
+    potassium: 16
+    manganese: 15
+    phosphorus: 13
     vitA: 12
-    folate: 12
-    copper: 11
-    manganese: 11
-    phosphorus: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
@@ -224,16 +225,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.205
+    load: 13.167
     ratios:
       oligos: 8.868
-      fructose: 8.509
+      fructose: 8.433
       polyols: 0.165
       lactose: 0
     perServing:
       fructan_g: 1.719
       gos_g: 0.103
-      excessFructose_g: 1.276
+      excessFructose_g: 1.265
       lactose_g: 0
       sorbitol_g: 0.033
       mannitol_g: 0

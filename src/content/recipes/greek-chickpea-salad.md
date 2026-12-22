@@ -97,7 +97,7 @@ ingredients:
     item: Dijon mustard
     grams: 3
     milliliters: 2.46446
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp water
@@ -130,15 +130,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1269
+    energyKcal: 304
+    energyKj: 1272
     protein_g: 11
     fat_g: 19.3
     satFat_g: 5.5
     carbs_g: 24.2
     fiber_g: 5.3
     sugar_g: 7
-    sodium_mg: 656
+    sodium_mg: 665
     availableCarb_g: 18.9
   glycemic:
     gi: 34
@@ -162,19 +162,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.7
+    nrf: 22.6
     nr: 41.3
-    lim: 18.6
+    lim: 18.7
     penalties:
       satFat: 9.1
       freeSugar: 0.1
-      sodium: 9.4
+      sodium: 9.5
     coverage: 0.96
     energySources:
       - name: "chickpeas"
         pct: 31
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 29
       - name: "feta"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,9 +194,10 @@ nutrition:
     zinc: 15
     thiamin: 14
     calcium: 12
+    magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 71.9
+    minimallyProcessedPct: 72.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

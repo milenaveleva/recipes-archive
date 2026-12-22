@@ -40,7 +40,7 @@ ingredients:
     item: sunflower oil
     grams: 92.1
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 100 g sliced Edam cheese
@@ -82,11 +82,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2110
+    energyKcal: 503
+    energyKj: 2103
     protein_g: 16.8
     fat_g: 34.8
-    satFat_g: 8
+    satFat_g: 8.3
     carbs_g: 31.7
     fiber_g: 4.1
     sugar_g: 3.7
@@ -114,11 +114,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 43.5
-    lim: 10.9
+    nrf: 33.1
+    nr: 44.3
+    lim: 11.2
     penalties:
-      satFat: 7.9
+      satFat: 8.2
       freeSugar: 0
       sodium: 3
     coverage: 1
@@ -132,7 +132,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 64
+    vitE: 67
     selenium: 36
     vitB6: 34
     vitC: 30
@@ -153,7 +153,7 @@ nutrition:
     folate: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 82.2
+    minimallyProcessedPct: 82.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -180,7 +180,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

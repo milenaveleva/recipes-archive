@@ -199,7 +199,7 @@ ingredients:
     note: for the poaching water
     grams: 15
     milliliters: 14.7868
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled

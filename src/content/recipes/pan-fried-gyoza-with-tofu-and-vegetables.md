@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 150
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 80 ml water (for the dough)
@@ -153,16 +153,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1546
-    protein_g: 18.8
-    fat_g: 16.3
-    satFat_g: 1.8
-    carbs_g: 45.8
-    fiber_g: 15.2
-    sugar_g: 4.7
+    energyKcal: 379
+    energyKj: 1587
+    protein_g: 19.6
+    fat_g: 16.4
+    satFat_g: 1.9
+    carbs_g: 45.6
+    fiber_g: 15.4
+    sugar_g: 4.3
     sodium_mg: 305
-    availableCarb_g: 30.6
+    availableCarb_g: 30.2
   glycemic:
     gi: 62
     gl: 19
@@ -185,17 +185,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.7
-    nr: 58.7
-    lim: 6.1
+    nrf: 52
+    nr: 58
+    lim: 6
     penalties:
       satFat: 2.5
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 37
       - name: "plain firm tofu"
         pct: 19
       - name: "rapeseed oil"
@@ -203,19 +203,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 32
+    manganese: 90
+    copper: 42
+    selenium: 33
     calcium: 29
-    magnesium: 25
-    copper: 24
+    magnesium: 26
     vitK: 21
     iron: 21
-    potassium: 18
-    selenium: 17
+    thiamin: 20
+    phosphorus: 20
+    zinc: 20
+    potassium: 17
+    niacin: 15
     vitA: 12
-    vitE: 12
+    vitB6: 12
+    vitE: 11
     vitC: 10
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 79.5
+    minimallyProcessedPct: 80
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -223,15 +229,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.44
+    load: 5.431
     ratios:
-      oligos: 4.724
+      oligos: 4.715
       fructose: 0.027
       polyols: 1.406
       lactose: 0
     perServing:
-      fructan_g: 0.933
-      gos_g: 0.237
+      fructan_g: 0.931
+      gos_g: 0.236
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0.076

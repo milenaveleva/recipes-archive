@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 200
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: blanched
   - raw: 2 tbsp Thai red curry paste
@@ -60,7 +60,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp fish sauce
@@ -111,24 +111,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2759
-    protein_g: 34.6
-    fat_g: 25
-    satFat_g: 3
-    carbs_g: 75.9
-    fiber_g: 5.9
-    sugar_g: 7.1
-    sodium_mg: 1357
-    availableCarb_g: 70
+    energyKcal: 666
+    energyKj: 2788
+    protein_g: 34.7
+    fat_g: 25.1
+    satFat_g: 3.2
+    carbs_g: 77.8
+    fiber_g: 6.2
+    sugar_g: 8.6
+    sodium_mg: 1362
+    availableCarb_g: 71.6
   glycemic:
-    gi: 63
-    gl: 44
+    gi: 62
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -136,24 +136,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
-    nr: 38.3
-    lim: 12.5
+    nrf: 26.4
+    nr: 39
+    lim: 12.6
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 1.3
       sodium: 8.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 45
+        pct: 44
       - name: "sunflower oil"
         pct: 18
       - name: "raw prawns, shell on"
@@ -161,23 +161,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 105
-    copper: 83
-    vitE: 54
+    manganese: 114
+    copper: 91
+    vitE: 57
+    phosphorus: 44
     magnesium: 43
-    phosphorus: 42
-    niacin: 34
-    zinc: 32
-    thiamin: 30
-    selenium: 28
-    vitB6: 27
-    potassium: 18
-    iron: 17
-    vitC: 14
-    pantothenicAcid: 14
-    calcium: 12
+    niacin: 38
+    thiamin: 36
+    vitB6: 35
+    zinc: 34
+    vitK: 33
+    selenium: 29
+    iron: 18
+    vitC: 17
+    pantothenicAcid: 17
+    potassium: 17
+    riboflavin: 14
+    folate: 11
+    calcium: 11
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.6
     ultraProcessedPct: 3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,19 +188,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.797
+    load: 7.547
     ratios:
-      oligos: 6.311
-      fructose: 4.376
-      polyols: 0.596
+      oligos: 6.332
+      fructose: 1.709
+      polyols: 0.719
       lactose: 0
     perServing:
-      fructan_g: 1.195
-      gos_g: 0.084
-      excessFructose_g: 0.656
+      fructan_g: 1.198
+      gos_g: 0.085
+      excessFructose_g: 0.256
       lactose_g: 0
-      sorbitol_g: 0.156
-      mannitol_g: 0.082
+      sorbitol_g: 0.186
+      mannitol_g: 0.102
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -205,7 +208,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

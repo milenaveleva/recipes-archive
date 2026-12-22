@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: fior di latte mozzarella
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: fried
   - raw: 1.5 tbsp extra virgin olive oil
@@ -62,7 +62,7 @@ ingredients:
     item: Dijon mustard
     grams: 15
     milliliters: 14.7868
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 15 g chives, fresh
@@ -76,24 +76,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1217
-    energyKj: 5093
-    protein_g: 74.5
-    fat_g: 86.2
+    energyKcal: 1198
+    energyKj: 5012
+    protein_g: 72.5
+    fat_g: 85.7
     satFat_g: 46.7
-    carbs_g: 36.7
+    carbs_g: 35.1
     fiber_g: 5.3
-    sugar_g: 3.9
-    sodium_mg: 1690
-    availableCarb_g: 31.4
+    sugar_g: 4
+    sodium_mg: 1722
+    availableCarb_g: 29.8
   glycemic:
-    gi: 46
+    gi: 48
     gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 99
   nutriScore:
     grade: E
     points: 20
@@ -107,53 +107,53 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 38.3
-    lim: 25.7
+    nrf: 12.4
+    nr: 38.6
+    lim: 26.2
     penalties:
-      satFat: 19.2
+      satFat: 19.5
       freeSugar: 0.5
-      sodium: 6
+      sodium: 6.3
     coverage: 0.71
     energySources:
       - name: "Comté"
         pct: 34
       - name: "Gruyère"
-        pct: 25
+        pct: 26
       - name: "slices whole-grain sourdough bread"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 163
-    phosphorus: 123
-    vitB12: 120
-    selenium: 94
+    calcium: 157
+    phosphorus: 119
+    vitB12: 111
     copper: 93
-    zinc: 92
-    manganese: 81
-    riboflavin: 70
-    vitA: 37
+    zinc: 91
+    manganese: 80
+    selenium: 78
+    riboflavin: 76
+    vitA: 43
     magnesium: 35
-    vitE: 33
-    thiamin: 32
-    vitK: 27
+    vitE: 34
+    thiamin: 31
+    vitK: 26
     niacin: 24
-    pantothenicAcid: 19
-    iron: 18
-    vitB6: 15
-    folate: 14
+    pantothenicAcid: 20
+    vitB6: 17
+    folate: 16
+    iron: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 8.3
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 9.4
+    ultraProcessedPct: 16.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.936
+    load: 7.937
     ratios:
       oligos: 3.346
       fructose: 6.259

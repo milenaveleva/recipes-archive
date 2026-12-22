@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 50
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 30 g grated Parmesan
@@ -137,16 +137,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2447
-    protein_g: 15.6
+    energyKcal: 591
+    energyKj: 2475
+    protein_g: 16.1
     fat_g: 38.2
     satFat_g: 7.1
-    carbs_g: 50.1
-    fiber_g: 7.2
-    sugar_g: 13.4
-    sodium_mg: 876
-    availableCarb_g: 41
+    carbs_g: 49.9
+    fiber_g: 7.4
+    sugar_g: 13.1
+    sodium_mg: 877
+    availableCarb_g: 40.7
   glycemic:
     gi: 62
     gl: 25
@@ -154,7 +154,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 3
@@ -169,59 +169,60 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.5
-    nr: 51
-    lim: 12.6
+    nrf: 38.4
+    nr: 50.8
+    lim: 12.5
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0
-      sodium: 6.5
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 45
       - name: "oat milk"
         pct: 19
       - name: "whole-wheat flour"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 123
     vitK: 105
-    vitE: 43
-    manganese: 30
-    pantothenicAcid: 21
-    vitB6: 21
-    folate: 21
-    phosphorus: 21
+    manganese: 68
+    vitE: 42
+    copper: 31
+    phosphorus: 28
+    thiamin: 25
+    vitB6: 25
+    pantothenicAcid: 23
+    folate: 23
+    selenium: 22
+    riboflavin: 21
     calcium: 20
-    magnesium: 19
-    copper: 19
-    riboflavin: 18
-    thiamin: 17
+    magnesium: 20
+    zinc: 19
+    niacin: 16
     potassium: 16
     iron: 14
-    choline: 12
-    zinc: 12
-    selenium: 11
+    choline: 13
   processing:
-    minimallyProcessedPct: 70.5
-    ultraProcessedPct: 19.4
+    minimallyProcessedPct: 70.9
+    ultraProcessedPct: 19.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.534
+    load: 11.531
     ratios:
-      oligos: 3.036
+      oligos: 3.03
       fructose: 1.86
       polyols: 8.043
       lactose: 0.226
     perServing:
-      fructan_g: 0.451
+      fructan_g: 0.45
       gos_g: 0.333
       excessFructose_g: 0.279
       lactose_g: 0.226

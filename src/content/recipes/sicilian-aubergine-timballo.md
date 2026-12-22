@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 1 onion
@@ -140,16 +140,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 686
-    energyKj: 2870
+    energyKcal: 688
+    energyKj: 2879
     protein_g: 30.6
-    fat_g: 28.4
-    satFat_g: 4.4
-    carbs_g: 85.8
+    fat_g: 28.8
+    satFat_g: 11.2
+    carbs_g: 85.4
     fiber_g: 16.1
-    sugar_g: 15
-    sodium_mg: 1703
-    availableCarb_g: 69.5
+    sugar_g: 14.6
+    sodium_mg: 1800
+    availableCarb_g: 69.1
   glycemic:
     gi: 45
     gl: 31
@@ -160,56 +160,58 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.8
-    nr: 42.2
-    lim: 14.4
+    nrf: 24.6
+    nr: 44.2
+    lim: 19.7
     penalties:
-      satFat: 3.5
+      satFat: 8.2
       freeSugar: 0.1
-      sodium: 10.8
-    coverage: 0.92
+      sodium: 11.4
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 41
       - name: "mozzarella"
-        pct: 18
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 149
-    selenium: 127
+    selenium: 132
     copper: 84
     niacin: 47
+    phosphorus: 46
+    zinc: 45
+    riboflavin: 41
     magnesium: 38
-    thiamin: 35
-    phosphorus: 35
-    calcium: 34
+    thiamin: 36
+    vitB6: 35
+    calcium: 35
     vitK: 33
-    vitB6: 33
-    zinc: 33
-    pantothenicAcid: 31
-    vitE: 28
-    iron: 27
-    riboflavin: 25
-    folate: 24
-    potassium: 21
+    pantothenicAcid: 33
+    vitE: 29
+    folate: 26
+    iron: 26
+    vitB12: 23
+    vitA: 21
+    potassium: 20
     vitC: 16
   processing:
-    minimallyProcessedPct: 65.1
+    minimallyProcessedPct: 64.9
     ultraProcessedPct: 4.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -217,23 +219,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.326
+    load: 9.159
     ratios:
       oligos: 7.457
       fructose: 2.423
       polyols: 0.963
-      lactose: 0.352
+      lactose: 0.019
     perServing:
       fructan_g: 1.454
       gos_g: 0.11
       excessFructose_g: 0.363
-      lactose_g: 0.352
+      lactose_g: 0.019
       sorbitol_g: 0.193
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

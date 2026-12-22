@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 270
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1.5 tsp baking powder
@@ -143,19 +143,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1726
-    protein_g: 7.2
-    fat_g: 28.3
+    energyKcal: 417
+    energyKj: 1744
+    protein_g: 7.7
+    fat_g: 28.6
     satFat_g: 9.3
-    carbs_g: 34.3
-    fiber_g: 1.3
+    carbs_g: 33.7
+    fiber_g: 3.2
     sugar_g: 13.4
-    sodium_mg: 97
-    availableCarb_g: 33.1
+    sodium_mg: 98
+    availableCarb_g: 30.5
   glycemic:
-    gi: 65
-    gl: 21
+    gi: 64
+    gl: 20
     giBand: medium
     glBand: high
     glBasis: portion
@@ -174,9 +174,9 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.3
-    nr: 19.2
-    lim: 17.9
+    nrf: 6.1
+    nr: 23.9
+    lim: 17.7
     penalties:
       satFat: 11.2
       freeSugar: 5.6
@@ -186,24 +186,25 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 24
       - name: "mascarpone"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 51
-    selenium: 39
+    manganese: 45
     vitE: 21
-    phosphorus: 18
-    copper: 15
+    selenium: 20
+    phosphorus: 17
+    copper: 16
     vitK: 14
     vitA: 13
-    riboflavin: 12
+    zinc: 12
     thiamin: 11
-    zinc: 10
+    riboflavin: 11
+    magnesium: 11
   processing:
-    minimallyProcessedPct: 76.3
+    minimallyProcessedPct: 76.6
     ultraProcessedPct: 1.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,16 +212,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.28
+    load: 6.216
     ratios:
-      oligos: 1.275
-      fructose: 5.269
+      oligos: 1.326
+      fructose: 5.179
       polyols: 0
       lactose: 0.748
     perServing:
-      fructan_g: 0.285
-      gos_g: 0.097
-      excessFructose_g: 0.79
+      fructan_g: 0.296
+      gos_g: 0.101
+      excessFructose_g: 0.777
       lactose_g: 0.748
       sorbitol_g: 0
       mannitol_g: 0
@@ -233,13 +234,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

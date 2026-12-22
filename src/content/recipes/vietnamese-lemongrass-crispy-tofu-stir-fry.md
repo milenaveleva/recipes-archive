@@ -101,7 +101,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 160 g brown jasmine rice
@@ -125,11 +125,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 865
-    energyKj: 3617
+    energyKcal: 863
+    energyKj: 3613
     protein_g: 43.7
     fat_g: 41
-    satFat_g: 5.4
+    satFat_g: 5.6
     carbs_g: 89.2
     fiber_g: 9.7
     sugar_g: 9.3
@@ -157,18 +157,18 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 49.8
-    lim: 6.5
+    nrf: 43.4
+    nr: 50.1
+    lim: 6.6
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.7
       sodium: 2.7
     coverage: 1
     energySources:
-      - name: "firm tofu"
-        pct: 33
       - name: "brown jasmine rice"
+        pct: 34
+      - name: "firm tofu"
         pct: 33
       - name: "sunflower oil"
         pct: 14
@@ -180,12 +180,12 @@ nutrition:
     calcium: 111
     selenium: 66
     magnesium: 63
-    vitK: 53
+    vitK: 54
     thiamin: 53
     iron: 53
     phosphorus: 53
     zinc: 51
-    vitE: 48
+    vitE: 50
     vitB6: 45
     niacin: 30
     pantothenicAcid: 27
@@ -193,7 +193,7 @@ nutrition:
     riboflavin: 25
     potassium: 23
   processing:
-    minimallyProcessedPct: 65.8
+    minimallyProcessedPct: 65.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

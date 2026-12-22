@@ -45,7 +45,7 @@ ingredients:
     note: for the roasting tray
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp sunflower oil
@@ -54,7 +54,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp salt, divided
@@ -79,7 +79,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 261
-    energyKj: 1094
+    energyKj: 1092
     protein_g: 11.2
     fat_g: 11.2
     satFat_g: 2.5
@@ -110,11 +110,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
-    nr: 52.3
-    lim: 15.9
+    nrf: 36.6
+    nr: 52.6
+    lim: 16
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0
       sodium: 11.2
     coverage: 1
@@ -136,7 +136,7 @@ nutrition:
     copper: 25
     pantothenicAcid: 24
     vitB12: 20
-    vitE: 17
+    vitE: 18
     phosphorus: 17
     potassium: 16
     iron: 13
@@ -174,7 +174,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

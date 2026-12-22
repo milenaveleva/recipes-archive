@@ -88,7 +88,7 @@ ingredients:
     note: for frying
     grams: 60
     milliliters: 200
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp salt
@@ -103,11 +103,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 722
-    energyKj: 3020
+    energyKcal: 721
+    energyKj: 3015
     protein_g: 40.7
     fat_g: 20
-    satFat_g: 2.6
+    satFat_g: 2.8
     carbs_g: 96.1
     fiber_g: 12.4
     sugar_g: 4.6
@@ -134,11 +134,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 47.4
-    lim: 4.9
+    nrf: 42.8
+    nr: 47.8
+    lim: 5
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 0
       sodium: 3.1
     coverage: 1
@@ -148,14 +148,14 @@ nutrition:
       - name: "potatoes"
         pct: 27
       - name: "sunflower oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 124
     copper: 67
     vitB6: 54
-    vitE: 49
+    vitE: 51
     vitC: 44
     magnesium: 44
     selenium: 40
@@ -196,7 +196,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

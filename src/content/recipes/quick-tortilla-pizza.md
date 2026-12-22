@@ -61,7 +61,7 @@ ingredients:
     quantity: 2
     item: whole-wheat tortillas
     grams: 100
-    fdcId: 87007258
+    fdcId: 174081
     matchConfidence: high
     cooking: fried
   - raw: 250 g grated Edam cheese
@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 11 slices chilli pepper
@@ -140,46 +140,46 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 932
-    energyKj: 3900
+    energyKcal: 935
+    energyKj: 3910
     protein_g: 52.3
-    fat_g: 64.9
-    satFat_g: 24.6
-    carbs_g: 32.8
-    fiber_g: 4.9
-    sugar_g: 4.2
-    sodium_mg: 1638
-    availableCarb_g: 27.8
+    fat_g: 66.9
+    satFat_g: 34.7
+    carbs_g: 30
+    fiber_g: 6.3
+    sugar_g: 3.3
+    sodium_mg: 1789
+    availableCarb_g: 23.7
   glycemic:
     gi: 40
-    gl: 11
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 16
+    grade: E
+    points: 19
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 0.96
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 2
     band: poor
-    nrf: 14.9
-    nr: 39.2
-    lim: 24.3
+    nrf: 15.1
+    nr: 42.3
+    lim: 27.1
     penalties:
-      satFat: 16.3
-      freeSugar: 0.3
-      sodium: 7.6
-    coverage: 0.77
+      satFat: 18.6
+      freeSugar: 0.2
+      sodium: 8.3
+    coverage: 0.96
     energySources:
       - name: "grated Edam cheese"
         pct: 48
@@ -190,26 +190,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 101
-    phosphorus: 58
-    riboflavin: 49
-    vitB12: 45
-    zinc: 45
-    selenium: 39
+    calcium: 107
+    phosphorus: 85
+    riboflavin: 80
+    selenium: 80
+    vitB12: 69
+    zinc: 69
+    vitA: 49
+    thiamin: 42
+    copper: 38
     vitC: 34
-    vitA: 30
-    vitE: 25
-    magnesium: 25
-    copper: 23
-    vitK: 17
-    pantothenicAcid: 15
-    vitB6: 14
-    iron: 14
-    potassium: 14
-    niacin: 10
-    manganese: 10
+    folate: 27
+    magnesium: 27
+    vitE: 26
+    vitB6: 26
+    niacin: 25
+    vitK: 19
+    pantothenicAcid: 18
+    iron: 13
+    potassium: 12
+    manganese: 11
   processing:
-    minimallyProcessedPct: 17.1
+    minimallyProcessedPct: 17
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -217,17 +219,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.541
+    load: 7.338
     ratios:
-      oligos: 6.55
+      oligos: 6.555
       fructose: 0.311
       polyols: 1.255
-      lactose: 0.417
+      lactose: 0
     perServing:
-      fructan_g: 1.24
+      fructan_g: 1.241
       gos_g: 0.155
       excessFructose_g: 0.047
-      lactose_g: 0.417
+      lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0.468
     method: FODMAP v1 (Varney 2017 cut-offs)

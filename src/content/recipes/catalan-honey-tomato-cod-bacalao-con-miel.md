@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 600
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: fried
   - raw: 400 g canned chopped tomatoes
@@ -115,15 +115,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1460
+    energyKcal: 340
+    energyKj: 1422
     protein_g: 30.1
-    fat_g: 15.1
-    satFat_g: 2.2
+    fat_g: 14.8
+    satFat_g: 2.1
     carbs_g: 24.7
     fiber_g: 3.6
     sugar_g: 14.5
-    sodium_mg: 924
+    sodium_mg: 941
     availableCarb_g: 21.2
   glycemic:
     gi: 32
@@ -140,25 +140,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 56.5
-    lim: 19.6
+    nrf: 35.6
+    nr: 55.9
+    lim: 20.3
     penalties:
       satFat: 3.1
-      freeSugar: 5
-      sodium: 11.5
+      freeSugar: 5.2
+      sodium: 12
     coverage: 1
     energySources:
-      - name: "cod fillet"
-        pct: 35
       - name: "extra virgin olive oil"
+        pct: 35
+      - name: "cod fillet"
         pct: 34
       - name: "canned chopped tomatoes"
         pct: 9
@@ -166,26 +166,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 115
-    selenium: 95
-    vitB12: 51
-    vitB6: 34
-    copper: 33
-    niacin: 30
-    phosphorus: 30
     vitE: 28
-    manganese: 26
-    vitC: 25
-    potassium: 22
-    choline: 21
-    magnesium: 20
-    thiamin: 19
-    iron: 16
-    riboflavin: 14
-    pantothenicAcid: 12
-    zinc: 12
-    folate: 10
+    copper: 28
+    manganese: 25
+    vitC: 23
+    potassium: 21
+    magnesium: 18
+    iron: 15
+    vitB6: 14
+    thiamin: 11
+    niacin: 11
   processing:
-    minimallyProcessedPct: 90.5
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,10 +205,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

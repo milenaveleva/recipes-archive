@@ -105,7 +105,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 150
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 100 g rolled oats
@@ -306,16 +306,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 830
-    energyKj: 3474
-    protein_g: 10.9
+    energyKcal: 837
+    energyKj: 3502
+    protein_g: 11.5
     fat_g: 36.3
     satFat_g: 5
-    carbs_g: 124.4
-    fiber_g: 12.2
-    sugar_g: 71.1
+    carbs_g: 124.3
+    fiber_g: 12.4
+    sugar_g: 70.9
     sodium_mg: 35
-    availableCarb_g: 107.7
+    availableCarb_g: 107.4
   glycemic:
     gi: 56
     gl: 61
@@ -337,53 +337,59 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.5
+    nrf: 10.6
     nr: 24.1
-    lim: 13.6
+    lim: 13.5
     penalties:
       satFat: 3
-      freeSugar: 10.4
+      freeSugar: 10.3
       sodium: 0.2
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "honey"
-        pct: 18
+        pct: 17
       - name: "whole-wheat flour"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 68
     vitE: 54
-    copper: 38
-    manganese: 29
+    copper: 51
     vitK: 27
-    magnesium: 25
+    magnesium: 26
     iron: 18
-    riboflavin: 15
+    selenium: 18
+    riboflavin: 17
+    phosphorus: 17
+    zinc: 16
+    thiamin: 15
+    niacin: 13
     potassium: 13
     vitC: 12
-    choline: 10
-    phosphorus: 10
+    vitB6: 12
+    pantothenicAcid: 11
+    choline: 11
   processing:
-    minimallyProcessedPct: 89.7
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 89.8
+    ultraProcessedPct: 8.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 101.071
+    load: 101.068
     ratios:
-      oligos: 2.709
+      oligos: 2.704
       fructose: 74.222
       polyols: 25.492
       lactose: 0.004
     perServing:
-      fructan_g: 0.456
-      gos_g: 0.283
+      fructan_g: 0.455
+      gos_g: 0.282
       excessFructose_g: 11.133
       lactose_g: 0.004
       sorbitol_g: 5.098

@@ -60,7 +60,7 @@ ingredients:
     quantity: 2
     item: star anise
     grams: 1
-    fdcId: 171316
+    fdcId: 88713412
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled

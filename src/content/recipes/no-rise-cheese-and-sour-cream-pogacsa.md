@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 30
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 400 g whole-wheat flour
@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 400
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 11 tbsp extra virgin olive oil
@@ -105,56 +105,59 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 619
+    energyKcal: 151
+    energyKj: 634
     protein_g: 5
     fat_g: 9.3
     satFat_g: 2.6
-    carbs_g: 12
-    fiber_g: 1.6
-    sugar_g: 0.4
+    carbs_g: 12.1
+    fiber_g: 1.9
+    sugar_g: 0.2
     sodium_mg: 249
-    availableCarb_g: 10.3
+    availableCarb_g: 10.2
   glycemic:
-    gi: 67
+    gi: 68
     gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 31
-    lim: 16.5
+    nrf: 13.7
+    nr: 29.6
+    lim: 15.9
     penalties:
-      satFat: 9.1
+      satFat: 8.7
       freeSugar: 0
-      sodium: 7.3
-    coverage: 0.97
+      sodium: 7.2
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 35
       - name: "grated trappista cheese"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 26
+    selenium: 10
   processing:
-    minimallyProcessedPct: 75.9
+    minimallyProcessedPct: 76.5
     ultraProcessedPct: 2.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -162,15 +165,15 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.85
+    load: 0.855
     ratios:
-      oligos: 0.835
+      oligos: 0.84
       fructose: 0.014
-      polyols: 0.001
+      polyols: 0
       lactose: 0.015
     perServing:
-      fructan_g: 0.173
-      gos_g: 0.078
+      fructan_g: 0.174
+      gos_g: 0.079
       excessFructose_g: 0.002
       lactose_g: 0.015
       sorbitol_g: 0
@@ -184,7 +187,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 250
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: raw
   - raw: 120 g plant-based sour cream
@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 30
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -96,16 +96,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1503
-    protein_g: 20.8
-    fat_g: 14.4
-    satFat_g: 0.4
-    carbs_g: 39.6
+    energyKcal: 364
+    energyKj: 1521
+    protein_g: 20.7
+    fat_g: 15.1
+    satFat_g: 9.1
+    carbs_g: 39.2
     fiber_g: 5.3
-    sugar_g: 3.2
-    sodium_mg: 179
-    availableCarb_g: 34.3
+    sugar_g: 2.8
+    sodium_mg: 301
+    availableCarb_g: 33.9
   glycemic:
     gi: 46
     gl: 16
@@ -113,68 +113,72 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.8
-    nr: 35.7
-    lim: 2.9
+    score: 3
+    band: low
+    nrf: 24
+    nr: 40.1
+    lim: 16.1
     penalties:
-      satFat: 0.7
+      satFat: 12.5
       freeSugar: 0
-      sodium: 2.2
-    coverage: 0.76
+      sodium: 3.6
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 49
+        pct: 48
       - name: "mozzarella"
         pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 73
-    manganese: 70
+    selenium: 79
+    manganese: 71
+    vitB12: 47
+    zinc: 31
     copper: 30
-    calcium: 19
-    niacin: 18
-    magnesium: 17
-    zinc: 15
-    phosphorus: 14
-    thiamin: 12
-    iron: 11
+    riboflavin: 28
+    phosphorus: 28
+    vitA: 20
+    calcium: 20
+    niacin: 19
+    magnesium: 18
+    thiamin: 14
+    pantothenicAcid: 13
+    vitB6: 12
+    folate: 12
     vitC: 10
-    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 52.2
+    minimallyProcessedPct: 52.1
     ultraProcessedPct: 3.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.362
+    load: 1.142
     ratios:
       oligos: 0.634
       fructose: 0.7
       polyols: 0
-      lactose: 0.69
+      lactose: 0.25
     perServing:
       fructan_g: 0.093
       gos_g: 0.096
       excessFructose_g: 0.105
-      lactose_g: 0.69
+      lactose_g: 0.25
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -186,7 +190,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

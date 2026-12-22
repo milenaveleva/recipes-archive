@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 250
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: boiled
   - raw: 400 ml reduced-fat coconut milk
@@ -162,24 +162,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 654
-    energyKj: 2737
+    energyKcal: 659
+    energyKj: 2758
     protein_g: 20.1
-    fat_g: 21.2
-    satFat_g: 9.4
-    carbs_g: 102.4
-    fiber_g: 12.2
-    sugar_g: 11.2
-    sodium_mg: 688
-    availableCarb_g: 90.1
+    fat_g: 21.3
+    satFat_g: 9.5
+    carbs_g: 103.5
+    fiber_g: 12.4
+    sugar_g: 12.1
+    sodium_mg: 691
+    availableCarb_g: 91.1
   glycemic:
-    gi: 57
+    gi: 56
     gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -187,15 +187,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 3
     band: low
-    nrf: 24.9
-    nr: 36.8
+    nrf: 25.2
+    nr: 37
     lim: 11.8
     penalties:
       satFat: 7.2
@@ -212,25 +212,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 176
-    copper: 82
-    iron: 45
-    niacin: 44
+    manganese: 181
+    copper: 87
+    niacin: 46
+    iron: 46
     magnesium: 43
-    folate: 38
-    thiamin: 37
-    phosphorus: 33
-    zinc: 29
-    pantothenicAcid: 28
+    thiamin: 41
+    folate: 41
+    vitK: 38
+    phosphorus: 35
+    pantothenicAcid: 30
+    zinc: 30
+    vitB6: 29
     selenium: 27
-    vitB6: 24
-    potassium: 20
+    vitC: 20
     vitE: 19
-    vitC: 17
-    vitK: 17
-    choline: 11
+    potassium: 19
+    riboflavin: 13
+    choline: 12
   processing:
-    minimallyProcessedPct: 85.3
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,19 +239,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.461
+    load: 11.68
     ratios:
-      oligos: 10.815
-      fructose: 2.778
-      polyols: 0.513
+      oligos: 10.829
+      fructose: 1.112
+      polyols: 0.59
       lactose: 0
     perServing:
-      fructan_g: 1.934
+      fructan_g: 1.936
       gos_g: 0.632
-      excessFructose_g: 0.417
+      excessFructose_g: 0.167
       lactose_g: 0
-      sorbitol_g: 0.154
-      mannitol_g: 0.051
+      sorbitol_g: 0.172
+      mannitol_g: 0.064
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

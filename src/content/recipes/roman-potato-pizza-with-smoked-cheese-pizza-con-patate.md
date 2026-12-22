@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 100 g smoked parenica cheese
@@ -133,16 +133,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1243
-    energyKj: 5202
-    protein_g: 56.8
-    fat_g: 45.4
-    satFat_g: 10.6
-    carbs_g: 154.1
+    energyKcal: 1246
+    energyKj: 5215
+    protein_g: 56.7
+    fat_g: 46
+    satFat_g: 20.9
+    carbs_g: 153.5
     fiber_g: 23.1
-    sugar_g: 4.1
-    sodium_mg: 1910
-    availableCarb_g: 130.9
+    sugar_g: 3.6
+    sodium_mg: 2056
+    availableCarb_g: 130.4
   glycemic:
     gi: 70
     gl: 91
@@ -152,27 +152,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 9
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 3
     band: low
-    nrf: 25.5
-    nr: 37.5
-    lim: 12
+    nrf: 23.5
+    nr: 39.2
+    lim: 15.7
     penalties:
-      satFat: 5.1
+      satFat: 8.4
       freeSugar: 0.2
-      sodium: 6.7
-    coverage: 0.83
+      sodium: 7.2
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 52
@@ -185,27 +185,27 @@ nutrition:
   micronutrients:
     manganese: 291
     copper: 110
-    selenium: 90
-    thiamin: 85
-    phosphorus: 77
+    selenium: 98
+    phosphorus: 93
+    zinc: 90
+    thiamin: 87
     magnesium: 71
-    zinc: 71
     niacin: 67
+    riboflavin: 62
     calcium: 58
-    vitB6: 53
-    iron: 52
-    folate: 44
-    riboflavin: 39
-    pantothenicAcid: 31
-    potassium: 31
+    vitB6: 56
+    iron: 50
+    folate: 47
+    vitB12: 46
+    vitA: 36
+    pantothenicAcid: 33
+    potassium: 29
+    vitE: 24
     vitC: 23
-    vitE: 23
-    vitB12: 17
-    vitA: 14
     vitK: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 71.5
+    minimallyProcessedPct: 71.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,17 +213,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.538
+    load: 11.288
     ratios:
       oligos: 10.995
       fructose: 0.585
       polyols: 0.001
-      lactose: 0.5
+      lactose: 0
     perServing:
       fructan_g: 2.399
       gos_g: 0.628
       excessFructose_g: 0.088
-      lactose_g: 0.5
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

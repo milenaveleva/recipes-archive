@@ -95,7 +95,7 @@ ingredients:
     item: fish sauce
     grams: 36
     milliliters: 29.5736
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp low-sodium soy sauce
@@ -125,7 +125,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 10 g coriander, fresh
@@ -140,49 +140,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 750
-    energyKj: 3140
-    protein_g: 50.3
+    energyKcal: 741
+    energyKj: 3100
+    protein_g: 49.5
     fat_g: 24.9
-    satFat_g: 3.1
-    carbs_g: 83.5
+    satFat_g: 3.3
+    carbs_g: 82.2
     fiber_g: 5
-    sugar_g: 14.1
-    sodium_mg: 2090
-    availableCarb_g: 78.5
+    sugar_g: 13.2
+    sodium_mg: 1908
+    availableCarb_g: 77.2
   glycemic:
-    gi: 62
-    gl: 49
+    gi: 61
+    gl: 47
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 3
     band: low
-    nrf: 23.5
-    nr: 40.3
-    lim: 16.8
+    nrf: 25
+    nr: 40.9
+    lim: 15.8
     penalties:
-      satFat: 2.1
-      freeSugar: 2.6
-      sodium: 12.1
+      satFat: 2.2
+      freeSugar: 2.4
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 39
+        pct: 40
       - name: "raw prawns"
         pct: 23
       - name: "sunflower oil"
@@ -190,26 +190,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 137
-    copper: 123
-    vitE: 58
+    manganese: 139
+    copper: 124
+    vitE: 60
     phosphorus: 58
     magnesium: 52
     zinc: 45
     vitK: 40
-    niacin: 35
+    niacin: 37
+    vitB6: 37
     thiamin: 33
-    vitB6: 33
-    selenium: 27
+    selenium: 30
     potassium: 23
     iron: 22
     pantothenicAcid: 17
     calcium: 14
+    folate: 13
     vitC: 12
-    riboflavin: 11
-    folate: 11
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,15 +217,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.644
+    load: 24.609
     ratios:
-      oligos: 22.381
+      oligos: 22.347
       fructose: 4.361
       polyols: 0.165
       lactose: 0
     perServing:
-      fructan_g: 4.346
-      gos_g: 0.156
+      fructan_g: 4.342
+      gos_g: 0.153
       excessFructose_g: 0.654
       lactose_g: 0
       sorbitol_g: 0.033

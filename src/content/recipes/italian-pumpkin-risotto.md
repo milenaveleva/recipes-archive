@@ -46,7 +46,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 320 g brown arborio rice, dry
@@ -105,10 +105,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 544
-    energyKj: 2278
+    energyKj: 2275
     protein_g: 17.3
     fat_g: 21.3
-    satFat_g: 6.2
+    satFat_g: 6.3
     carbs_g: 71.8
     fiber_g: 3.5
     sugar_g: 5.3
@@ -136,11 +136,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.5
-    nr: 40.8
-    lim: 17.2
+    nrf: 23.7
+    nr: 41
+    lim: 17.3
     penalties:
-      satFat: 5.7
+      satFat: 5.8
       freeSugar: 0.3
       sodium: 11.2
     coverage: 1
@@ -157,8 +157,8 @@ nutrition:
     manganese: 138
     vitA: 42
     copper: 40
+    vitE: 35
     phosphorus: 35
-    vitE: 34
     magnesium: 34
     vitB6: 32
     thiamin: 31
@@ -173,7 +173,7 @@ nutrition:
     potassium: 12
     selenium: 12
   processing:
-    minimallyProcessedPct: 78.4
+    minimallyProcessedPct: 78.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

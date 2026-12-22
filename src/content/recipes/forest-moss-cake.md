@@ -60,7 +60,7 @@ ingredients:
     item: sunflower oil
     grams: 92.1
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 5 eggs
@@ -201,11 +201,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2233
+    energyKcal: 533
+    energyKj: 2230
     protein_g: 12.1
     fat_g: 29.6
-    satFat_g: 8.7
+    satFat_g: 8.8
     carbs_g: 58.7
     fiber_g: 5.2
     sugar_g: 34.3
@@ -232,11 +232,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 39.3
-    lim: 20.9
+    nrf: 18.5
+    nr: 39.6
+    lim: 21
     penalties:
-      satFat: 8.1
+      satFat: 8.2
       freeSugar: 11.2
       sodium: 1.6
     coverage: 1
@@ -252,7 +252,7 @@ nutrition:
   micronutrients:
     vitK: 175
     manganese: 70
-    vitE: 46
+    vitE: 47
     vitA: 37
     selenium: 33
     copper: 31
@@ -272,7 +272,7 @@ nutrition:
     niacin: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 79.7
+    minimallyProcessedPct: 79.6
     ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -304,7 +304,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

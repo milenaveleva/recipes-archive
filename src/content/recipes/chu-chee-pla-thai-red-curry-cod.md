@@ -89,7 +89,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 10 g coriander, fresh
@@ -113,11 +113,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 741
-    energyKj: 3099
+    energyKcal: 740
+    energyKj: 3095
     protein_g: 43.7
     fat_g: 33.3
-    satFat_g: 12.2
+    satFat_g: 12.4
     carbs_g: 68.6
     fiber_g: 3.3
     sugar_g: 4.1
@@ -144,11 +144,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20
-    nr: 36.6
-    lim: 16.6
+    nrf: 20.2
+    nr: 36.9
+    lim: 16.7
     penalties:
-      satFat: 8.3
+      satFat: 8.4
       freeSugar: 0.5
       sodium: 7.9
     coverage: 1
@@ -163,7 +163,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 149
-    vitE: 55
+    vitE: 57
     magnesium: 50
     copper: 38
     vitB6: 26
@@ -174,7 +174,7 @@ nutrition:
     pantothenicAcid: 21
     phosphorus: 20
     zinc: 18
-    vitK: 14
+    vitK: 15
   processing:
     minimallyProcessedPct: 83.4
     ultraProcessedPct: 2.7
@@ -207,7 +207,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

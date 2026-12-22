@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 87004500
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 50 g honey
@@ -100,7 +100,7 @@ ingredients:
     note: about 50 g absorbed
     grams: 50
     milliliters: 500
-    fdcId: 172338
+    fdcId: 171017
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch salt
@@ -115,24 +115,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2086
-    protein_g: 10
-    fat_g: 21.8
-    satFat_g: 3
-    carbs_g: 71.3
-    fiber_g: 9
-    sugar_g: 28.6
-    sodium_mg: 173
-    availableCarb_g: 61.1
+    energyKcal: 520
+    energyKj: 2176
+    protein_g: 11.6
+    fat_g: 22.1
+    satFat_g: 3.1
+    carbs_g: 71.7
+    fiber_g: 9.3
+    sugar_g: 28.1
+    sodium_mg: 174
+    availableCarb_g: 61.3
   glycemic:
-    gi: 54
-    gl: 33
-    giBand: low
+    gi: 59
+    gl: 36
+    giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 99
   nutriScore:
     grade: B
     points: 2
@@ -146,56 +146,57 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 30.9
-    lim: 8.6
+    nrf: 23.5
+    nr: 31.9
+    lim: 8.4
     penalties:
       satFat: 3
-      freeSugar: 4.1
+      freeSugar: 3.9
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 36
       - name: "sunflower oil, for frying"
-        pct: 22
+        pct: 21
       - name: "apples"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 55
+    manganese: 89
     vitE: 46
-    copper: 30
-    phosphorus: 26
-    vitB6: 19
-    selenium: 19
-    pantothenicAcid: 17
-    thiamin: 16
-    riboflavin: 16
-    niacin: 15
-    magnesium: 15
-    iron: 14
-    zinc: 13
-    choline: 12
+    selenium: 36
+    copper: 34
+    phosphorus: 28
+    thiamin: 20
+    magnesium: 19
+    zinc: 19
+    riboflavin: 17
+    niacin: 17
+    iron: 16
+    choline: 15
+    pantothenicAcid: 13
+    vitB6: 13
+    calcium: 10
   processing:
-    minimallyProcessedPct: 95.4
-    ultraProcessedPct: 4.6
+    minimallyProcessedPct: 95.6
+    ultraProcessedPct: 4.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.491
+    load: 42.533
     ratios:
-      oligos: 2.425
+      oligos: 2.508
       fructose: 39.028
       polyols: 2.251
       lactose: 0
     perServing:
-      fructan_g: 0.538
-      gos_g: 0.189
+      fructan_g: 0.557
+      gos_g: 0.196
       excessFructose_g: 5.854
       lactose_g: 0
       sorbitol_g: 0.45
@@ -213,7 +214,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

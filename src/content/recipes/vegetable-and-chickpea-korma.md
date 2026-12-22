@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 60
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: fried
   - raw: 2 carrots
@@ -94,7 +94,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp garam masala
@@ -160,18 +160,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 779
-    energyKj: 3259
-    protein_g: 26.2
-    fat_g: 28.9
-    satFat_g: 9.7
-    carbs_g: 111
-    fiber_g: 14.7
-    sugar_g: 12.8
-    sodium_mg: 619
-    availableCarb_g: 96.3
+    energyKcal: 783
+    energyKj: 3275
+    protein_g: 25.3
+    fat_g: 29.2
+    satFat_g: 9.8
+    carbs_g: 111.7
+    fiber_g: 15.6
+    sugar_g: 12.9
+    sodium_mg: 617
+    availableCarb_g: 96.1
   glycemic:
-    gi: 57
+    gi: 56
     gl: 54
     giBand: medium
     glBand: high
@@ -190,15 +190,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 41.6
+    score: 5
+    band: moderate
+    nrf: 32.8
+    nr: 42.5
     lim: 9.7
     penalties:
-      satFat: 6.2
+      satFat: 6.3
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -210,27 +210,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 195
-    copper: 84
-    magnesium: 52
-    vitE: 46
-    niacin: 46
-    folate: 46
+    manganese: 209
+    copper: 101
+    vitE: 53
+    magnesium: 51
+    niacin: 50
+    folate: 48
+    thiamin: 47
     iron: 45
-    thiamin: 44
-    phosphorus: 36
-    zinc: 34
-    pantothenicAcid: 28
+    phosphorus: 41
+    zinc: 38
+    pantothenicAcid: 29
+    vitB6: 28
+    selenium: 28
     vitA: 27
-    vitB6: 27
-    selenium: 27
+    riboflavin: 25
     vitK: 23
     vitC: 20
     potassium: 20
-    choline: 13
-    riboflavin: 12
+    choline: 15
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 89.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,9 +238,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.084
+    load: 14.086
     ratios:
-      oligos: 13.539
+      oligos: 13.541
       fructose: 0.748
       polyols: 0.342
       lactose: 0

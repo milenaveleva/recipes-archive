@@ -54,7 +54,7 @@ ingredients:
     item: Dijon mustard
     grams: 15
     milliliters: 14.7868
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 2 tsp dried thyme
@@ -63,7 +63,7 @@ ingredients:
     item: dried thyme
     grams: 2
     milliliters: 9.85784
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -105,18 +105,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 141
-    energyKj: 590
-    protein_g: 17.1
-    fat_g: 5.8
+    energyKcal: 144
+    energyKj: 603
+    protein_g: 17.3
+    fat_g: 6.1
     satFat_g: 1.5
-    carbs_g: 5.5
+    carbs_g: 5.4
     fiber_g: 0.8
     sugar_g: 3.2
-    sodium_mg: 351
-    availableCarb_g: 4.7
+    sodium_mg: 396
+    availableCarb_g: 4.6
   glycemic:
-    gi: 22
+    gi: 21
     gl: 1
     giBand: low
     glBand: low
@@ -130,33 +130,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
-    aromaticAdjustment: -0.13
+    aromaticAdjustment: -0.18
   balance:
     score: 7
     band: high
-    nrf: 48.1
-    nr: 64.3
-    lim: 16.2
+    nrf: 47.2
+    nr: 64.5
+    lim: 17.3
     penalties:
       satFat: 5.3
       freeSugar: 0.1
-      sodium: 10.8
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "canned sardines in oil"
-        pct: 64
+        pct: 63
       - name: "low-fat quark"
-        pct: 27
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     calcium: 23
     iron: 13
   processing:
-    minimallyProcessedPct: 7.4
+    minimallyProcessedPct: 11
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -168,7 +168,7 @@ nutrition:
     ratios:
       oligos: 4.489
       fructose: 0.204
-      polyols: 0.005
+      polyols: 0.006
       lactose: 2.5
     perServing:
       fructan_g: 0.879
@@ -181,7 +181,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -59,7 +59,7 @@ ingredients:
     item: oyster sauce
     grams: 18
     milliliters: 14.7868
-    fdcId: 84008026
+    fdcId: 174529
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp honey
@@ -89,7 +89,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -128,7 +128,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 150
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 150 g cherry tomatoes
@@ -154,94 +154,93 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 734
-    energyKj: 3071
-    protein_g: 38
-    fat_g: 24.4
-    satFat_g: 3.3
-    carbs_g: 94.3
-    fiber_g: 6.9
-    sugar_g: 22.8
-    sodium_mg: 1260
-    availableCarb_g: 87.4
+    energyKcal: 726
+    energyKj: 3039
+    protein_g: 38.3
+    fat_g: 24.3
+    satFat_g: 3.5
+    carbs_g: 92.6
+    fiber_g: 7.4
+    sugar_g: 20.7
+    sodium_mg: 1182
+    availableCarb_g: 85.2
   glycemic:
     gi: 59
-    gl: 52
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 78
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.8
-    nr: 52.9
-    lim: 14.1
+    nrf: 39.8
+    nr: 53.4
+    lim: 13.6
     penalties:
-      satFat: 2.2
-      freeSugar: 4.4
-      sodium: 7.5
+      satFat: 2.4
+      freeSugar: 4.1
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
         pct: 40
       - name: "prawns"
-        pct: 19
+        pct: 20
       - name: "sunflower oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 132
-    vitK: 85
-    vitE: 68
-    magnesium: 52
-    vitC: 46
-    copper: 45
-    thiamin: 40
-    vitB6: 40
-    niacin: 38
-    iron: 38
-    vitA: 33
-    potassium: 28
+    manganese: 138
+    vitE: 71
+    magnesium: 62
+    copper: 46
+    vitC: 40
+    vitB6: 39
+    iron: 39
+    thiamin: 37
+    niacin: 37
+    potassium: 31
+    phosphorus: 28
     selenium: 28
-    phosphorus: 27
-    calcium: 23
+    calcium: 26
+    zinc: 24
     pantothenicAcid: 22
-    zinc: 22
-    folate: 19
-    riboflavin: 16
+    folate: 20
+    riboflavin: 17
+    vitA: 16
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 98.3
+    ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.46
+    load: 23.012
     ratios:
-      oligos: 20.279
-      fructose: 6.361
+      oligos: 20.069
+      fructose: 5.885
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.902
-      gos_g: 0.188
-      excessFructose_g: 0.954
+      fructan_g: 3.9
+      gos_g: 0.148
+      excessFructose_g: 0.883
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -252,7 +251,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

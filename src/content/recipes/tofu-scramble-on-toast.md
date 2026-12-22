@@ -16,7 +16,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 200
-    fdcId: 94181361
+    fdcId: 174290
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil
@@ -82,91 +82,92 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2288
-    protein_g: 35.6
-    fat_g: 30.7
-    satFat_g: 4.8
-    carbs_g: 34.5
-    fiber_g: 7.5
-    sugar_g: 4.1
-    sodium_mg: 703
-    availableCarb_g: 27
+    energyKcal: 473
+    energyKj: 1978
+    protein_g: 30.2
+    fat_g: 26.7
+    satFat_g: 4.2
+    carbs_g: 33.7
+    fiber_g: 7.2
+    sugar_g: 4.9
+    sodium_mg: 693
+    availableCarb_g: 26.5
   glycemic:
-    gi: 53
-    gl: 14
-    giBand: low
+    gi: 57
+    gl: 15
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
-    nr: 48.1
-    lim: 10.8
+    nrf: 39
+    nr: 50.8
+    lim: 11.9
     penalties:
-      satFat: 4.4
-      freeSugar: 0.9
-      sodium: 5.6
+      satFat: 4.5
+      freeSugar: 1
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 44
+        pct: 35
       - name: "slices whole-wheat bread"
-        pct: 29
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 140
-    thiamin: 75
-    copper: 55
-    magnesium: 46
-    phosphorus: 45
-    calcium: 39
-    vitK: 38
-    selenium: 38
-    pantothenicAcid: 37
-    iron: 36
-    zinc: 35
-    vitE: 33
-    niacin: 25
+    manganese: 129
+    thiamin: 78
+    selenium: 77
+    copper: 65
+    calcium: 52
+    pantothenicAcid: 47
+    iron: 35
+    phosphorus: 34
+    zinc: 34
+    magnesium: 31
+    niacin: 27
+    vitE: 25
+    riboflavin: 20
+    vitB6: 20
     folate: 20
-    riboflavin: 19
-    vitB6: 14
+    vitK: 16
+    choline: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 25.4
-    ultraProcessedPct: 30.7
+    minimallyProcessedPct: 29.4
+    ultraProcessedPct: 35.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.208
+    load: 6.082
     ratios:
-      oligos: 2.117
+      oligos: 1.865
       fructose: 5.146
       polyols: 0
       lactose: 0.006
     perServing:
-      fructan_g: 0.243
-      gos_g: 0.388
+      fructan_g: 0.227
+      gos_g: 0.328
       excessFructose_g: 0.772
       lactose_g: 0.006
       sorbitol_g: 0

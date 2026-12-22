@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: peanut butter
     grams: 50
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: baked
   - raw: 1 egg
@@ -99,7 +99,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 130
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking soda
@@ -123,15 +123,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1247
-    protein_g: 8.8
-    fat_g: 10.1
-    satFat_g: 2.7
-    carbs_g: 48.2
+    energyKcal: 302
+    energyKj: 1264
+    protein_g: 8.7
+    fat_g: 10.6
+    satFat_g: 2.9
+    carbs_g: 48.1
     fiber_g: 7.7
-    sugar_g: 18.1
-    sodium_mg: 195
+    sugar_g: 18.4
+    sodium_mg: 171
     availableCarb_g: 40.4
   glycemic:
     gi: 54
@@ -140,7 +140,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 59
   nutriScore:
     grade: B
     points: 1
@@ -152,15 +152,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.7
-    nr: 45.5
-    lim: 12.8
+    score: 4
+    band: low
+    nrf: 31.8
+    nr: 44.5
+    lim: 12.7
     penalties:
-      satFat: 4.6
-      freeSugar: 5.4
-      sodium: 2.8
+      satFat: 4.9
+      freeSugar: 5.3
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "ripe bananas, peeled"
@@ -172,22 +172,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 48
-    manganese: 31
+    copper: 47
+    manganese: 32
     vitB6: 25
     magnesium: 25
     vitC: 24
     pantothenicAcid: 17
     potassium: 15
     riboflavin: 14
-    selenium: 14
-    iron: 13
     niacin: 12
+    iron: 12
     folate: 11
     phosphorus: 11
     zinc: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -195,17 +195,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.45
+    load: 4.428
     ratios:
-      oligos: 2.513
+      oligos: 2.514
       fructose: 2.983
       polyols: 0
-      lactose: 0.422
+      lactose: 0.377
     perServing:
       fructan_g: 0.519
       gos_g: 0.094
       excessFructose_g: 0.447
-      lactose_g: 0.422
+      lactose_g: 0.377
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

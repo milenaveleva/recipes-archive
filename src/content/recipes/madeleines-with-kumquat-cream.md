@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: sunflower oil
     grams: 10
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -239,7 +239,7 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1
+    nrf: 1.1
     nr: 24.7
     lim: 23.6
     penalties:
@@ -294,7 +294,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

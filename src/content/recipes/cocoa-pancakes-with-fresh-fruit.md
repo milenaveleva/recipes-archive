@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 10 g cocoa powder, unsweetened
@@ -118,19 +118,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1876
-    protein_g: 16.3
-    fat_g: 13
-    satFat_g: 2.9
-    carbs_g: 70.9
-    fiber_g: 8.7
-    sugar_g: 17.2
-    sodium_mg: 139
-    availableCarb_g: 62.2
+    energyKcal: 465
+    energyKj: 1944
+    protein_g: 17.6
+    fat_g: 13.2
+    satFat_g: 3
+    carbs_g: 70.7
+    fiber_g: 9.1
+    sugar_g: 16.5
+    sodium_mg: 140
+    availableCarb_g: 61.5
   glycemic:
     gi: 66
-    gl: 41
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
@@ -143,63 +143,67 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34.9
-    nr: 41.8
-    lim: 6.9
+    nrf: 34.6
+    nr: 41.4
+    lim: 6.8
     penalties:
-      satFat: 3.3
-      freeSugar: 2.3
+      satFat: 3.2
+      freeSugar: 2.2
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 50
       - name: "eggs"
-        pct: 16
+        pct: 15
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 113
+    selenium: 56
+    copper: 56
     vitC: 31
-    selenium: 29
-    magnesium: 27
-    choline: 24
-    copper: 24
-    iron: 22
-    riboflavin: 21
-    vitE: 17
-    pantothenicAcid: 17
+    phosphorus: 30
+    magnesium: 29
+    thiamin: 28
+    choline: 27
+    zinc: 27
+    riboflavin: 26
+    niacin: 23
+    pantothenicAcid: 23
+    vitB6: 23
+    iron: 21
+    vitE: 16
     vitB12: 16
-    manganese: 16
-    vitB6: 14
-    potassium: 13
-    phosphorus: 12
-    vitK: 11
+    folate: 13
+    vitK: 12
+    potassium: 12
   processing:
-    minimallyProcessedPct: 92.4
-    ultraProcessedPct: 7.6
+    minimallyProcessedPct: 92.7
+    ultraProcessedPct: 7.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.165
+    load: 5.15
     ratios:
-      oligos: 3.713
+      oligos: 3.699
       fructose: 2.903
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.812
-      gos_g: 0.246
+      fructan_g: 0.808
+      gos_g: 0.245
       excessFructose_g: 0.435
       lactose_g: 0
       sorbitol_g: 0
@@ -213,7 +217,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

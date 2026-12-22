@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 250 ml oat milk, unsweetened
@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 20
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -191,42 +191,42 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2781
-    protein_g: 15
-    fat_g: 37
-    satFat_g: 5.2
-    carbs_g: 73.2
-    fiber_g: 5.6
+    energyKcal: 671
+    energyKj: 2805
+    protein_g: 15.3
+    fat_g: 37.5
+    satFat_g: 5.3
+    carbs_g: 72.5
+    fiber_g: 8.7
     sugar_g: 33.3
-    sodium_mg: 64
-    availableCarb_g: 67.6
+    sodium_mg: 65
+    availableCarb_g: 63.8
   glycemic:
     gi: 65
-    gl: 44
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 77
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.1
-    nr: 37.2
-    lim: 13.1
+    nrf: 28.1
+    nr: 41.1
+    lim: 13
     penalties:
-      satFat: 4
+      satFat: 3.9
       freeSugar: 8.7
       sodium: 0.4
     coverage: 0.89
@@ -234,32 +234,32 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 34
       - name: "whole-wheat flour"
-        pct: 22
+        pct: 23
       - name: "ground poppy seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 139
+    manganese: 130
     vitC: 88
-    copper: 62
-    selenium: 60
-    phosphorus: 33
-    thiamin: 32
+    copper: 64
+    thiamin: 34
+    phosphorus: 34
+    zinc: 33
+    magnesium: 32
     vitE: 31
-    zinc: 29
+    selenium: 31
     calcium: 27
-    magnesium: 23
-    iron: 18
-    riboflavin: 16
-    vitB6: 15
+    iron: 23
+    riboflavin: 17
+    niacin: 16
     vitK: 14
-    niacin: 14
-    pantothenicAcid: 11
-    folate: 11
+    folate: 14
+    pantothenicAcid: 12
+    vitB6: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 87.1
     ultraProcessedPct: 4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -267,16 +267,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.179
+    load: 10.086
     ratios:
-      oligos: 2.867
-      fructose: 8.299
-      polyols: 0.049
+      oligos: 2.959
+      fructose: 8.16
+      polyols: 0.048
       lactose: 0.796
     perServing:
-      fructan_g: 0.605
-      gos_g: 0.255
-      excessFructose_g: 1.245
+      fructan_g: 0.625
+      gos_g: 0.262
+      excessFructose_g: 1.224
       lactose_g: 0.796
       sorbitol_g: 0.01
       mannitol_g: 0
@@ -286,14 +286,13 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

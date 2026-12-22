@@ -99,7 +99,7 @@ ingredients:
     item: sunflower oil
     grams: 7
     milliliters: 7.3934
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp mixed sprouts (or cress)
@@ -137,10 +137,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 386
-    energyKj: 1617
+    energyKj: 1615
     protein_g: 19.8
     fat_g: 29.5
-    satFat_g: 8.7
+    satFat_g: 8.8
     carbs_g: 11.9
     fiber_g: 3.6
     sugar_g: 5
@@ -168,11 +168,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.3
-    nr: 67.6
-    lim: 16.2
+    nrf: 51.6
+    nr: 67.9
+    lim: 16.4
     penalties:
-      satFat: 11.3
+      satFat: 11.4
       freeSugar: 0
       sodium: 4.9
     coverage: 1
@@ -189,12 +189,12 @@ nutrition:
     selenium: 79
     vitC: 69
     riboflavin: 60
-    vitK: 54
+    vitK: 55
     choline: 49
     pantothenicAcid: 47
     vitA: 39
+    vitE: 39
     copper: 39
-    vitE: 38
     vitB12: 38
     phosphorus: 30
     vitB6: 29
@@ -236,7 +236,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 700 g apples (peeled weight)
@@ -101,16 +101,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1027
-    protein_g: 4.1
-    fat_g: 10.6
+    energyKcal: 252
+    energyKj: 1054
+    protein_g: 4.6
+    fat_g: 10.7
     satFat_g: 1.6
-    carbs_g: 35.7
-    fiber_g: 4.2
-    sugar_g: 10.2
-    sodium_mg: 56
-    availableCarb_g: 31
+    carbs_g: 35.6
+    fiber_g: 4.4
+    sugar_g: 9.9
+    sodium_mg: 57
+    availableCarb_g: 30.7
   glycemic:
     gi: 59
     gl: 18
@@ -126,31 +126,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 19.5
-    nr: 25.6
-    lim: 6.2
+    nrf: 19.7
+    nr: 25.8
+    lim: 6.1
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 2
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 33
       - name: "apples"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 12
+    manganese: 40
+    copper: 15
+    selenium: 14
+    phosphorus: 13
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -160,14 +164,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.925
+    load: 18.922
     ratios:
-      oligos: 1.287
+      oligos: 1.281
       fructose: 17.231
       polyols: 1.05
       lactose: 0
     perServing:
-      fructan_g: 0.292
+      fructan_g: 0.291
       gos_g: 0.094
       excessFructose_g: 2.585
       lactose_g: 0
@@ -181,7 +185,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

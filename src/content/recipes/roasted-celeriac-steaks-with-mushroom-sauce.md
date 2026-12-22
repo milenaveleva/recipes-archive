@@ -87,7 +87,7 @@ ingredients:
     item: sunflower oil
     grams: 41
     milliliters: 44.3604
-    fdcId: 84006189
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried thyme
@@ -132,8 +132,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1670
+    energyKcal: 397
+    energyKj: 1663
     protein_g: 8
     fat_g: 28.7
     satFat_g: 3.5
@@ -164,9 +164,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 52.9
-    lim: 15.5
+    nrf: 34.9
+    nr: 50.5
+    lim: 15.6
     penalties:
       satFat: 4.4
       freeSugar: 0.1
@@ -175,16 +175,16 @@ nutrition:
     energySources:
       - name: "celeriac roots"
         pct: 26
+      - name: "extra virgin olive oil"
+        pct: 23
       - name: "sunflower oil"
         pct: 23
-      - name: "extra virgin olive oil"
-        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 149
-    vitE: 72
     copper: 71
+    vitE: 62
     riboflavin: 40
     selenium: 40
     pantothenicAcid: 39
@@ -201,8 +201,8 @@ nutrition:
     folate: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 80.2
-    ultraProcessedPct: 19
+    minimallyProcessedPct: 80.1
+    ultraProcessedPct: 19.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

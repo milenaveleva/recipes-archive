@@ -122,7 +122,7 @@ ingredients:
     item: sunflower oil
     grams: 40
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp sweet paprika
@@ -177,11 +177,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2760
+    energyKcal: 659
+    energyKj: 2756
     protein_g: 27.5
     fat_g: 24.7
-    satFat_g: 7.7
+    satFat_g: 7.9
     carbs_g: 85.2
     fiber_g: 17.3
     sugar_g: 18.7
@@ -209,11 +209,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
-    nr: 54.3
-    lim: 17.2
+    nrf: 37.3
+    nr: 54.6
+    lim: 17.3
     penalties:
-      satFat: 6
+      satFat: 6.1
       freeSugar: 0
       sodium: 11.1
     coverage: 0.97
@@ -222,8 +222,8 @@ nutrition:
         pct: 42
       - name: "sheep's curd cheese"
         pct: 15
-      - name: "sunflower oil"
-        pct: 14
+      - name: "beetroot"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -237,8 +237,8 @@ nutrition:
     phosphorus: 46
     zinc: 46
     magnesium: 43
+    vitE: 42
     vitB6: 42
-    vitE: 41
     thiamin: 41
     iron: 37
     niacin: 35

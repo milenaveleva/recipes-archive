@@ -30,7 +30,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 91000076
+    fdcId: 83120174
     matchConfidence: high
     cooking: raw
   - raw: 40 g pumpkin seeds
@@ -91,105 +91,107 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1931
-    protein_g: 18
-    fat_g: 26.3
-    satFat_g: 7.2
-    carbs_g: 43.4
+    energyKcal: 413
+    energyKj: 1726
+    protein_g: 19.2
+    fat_g: 20
+    satFat_g: 3.1
+    carbs_g: 44
     fiber_g: 7.1
-    sugar_g: 8.2
-    sodium_mg: 330
-    availableCarb_g: 36.4
+    sugar_g: 8.7
+    sodium_mg: 334
+    availableCarb_g: 37
   glycemic:
-    gi: 56
+    gi: 55
     gl: 20
-    giBand: medium
+    giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.2
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 64.9
-    nr: 76.5
-    lim: 11.5
+    nrf: 78.2
+    nr: 86.2
+    lim: 8
     penalties:
-      satFat: 7.8
-      freeSugar: 0.6
-      sodium: 3.1
+      satFat: 3.7
+      freeSugar: 0.7
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 29
       - name: "slices whole-wheat sourdough bread"
+        pct: 24
+      - name: "butternut squash"
         pct: 22
-      - name: "quark"
-        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 113
     manganese: 76
+    copper: 45
+    vitC: 41
     vitE: 41
-    copper: 41
-    vitC: 40
     magnesium: 39
-    thiamin: 30
-    niacin: 28
-    vitB6: 23
+    thiamin: 32
+    phosphorus: 30
+    niacin: 29
+    pantothenicAcid: 27
+    vitB6: 26
+    riboflavin: 24
+    folate: 24
     selenium: 22
-    pantothenicAcid: 21
     potassium: 21
-    phosphorus: 20
+    zinc: 21
+    calcium: 19
     iron: 19
-    calcium: 18
-    folate: 17
-    zinc: 16
+    vitB12: 18
     vitK: 15
   processing:
-    minimallyProcessedPct: 78.2
-    ultraProcessedPct: 21.8
-    band: minimally-processed
+    minimallyProcessedPct: 64.4
+    ultraProcessedPct: 24.4
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.978
+    load: 18.231
     ratios:
       oligos: 2.22
       fructose: 3.053
       polyols: 12.875
-      lactose: 1.879
+      lactose: 2.385
     perServing:
       fructan_g: 0.36
       gos_g: 0.199
       excessFructose_g: 0.458
-      lactose_g: 1.879
+      lactose_g: 2.385
       sorbitol_g: 0
       mannitol_g: 2.575
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

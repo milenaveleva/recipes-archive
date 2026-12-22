@@ -99,7 +99,7 @@ ingredients:
     unit: g
     item: smooth peanut butter
     grams: 70
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp miso
@@ -198,18 +198,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 773
-    energyKj: 3235
-    protein_g: 27
-    fat_g: 29.9
-    satFat_g: 4.4
-    carbs_g: 104.6
-    fiber_g: 9
-    sugar_g: 24.6
-    sodium_mg: 2569
-    availableCarb_g: 95.6
+    energyKcal: 776
+    energyKj: 3245
+    protein_g: 27.1
+    fat_g: 30.3
+    satFat_g: 4.6
+    carbs_g: 104.2
+    fiber_g: 8.8
+    sugar_g: 25.5
+    sodium_mg: 2462
+    availableCarb_g: 95.3
   glycemic:
-    gi: 50
+    gi: 51
     gl: 48
     giBand: low
     glBand: high
@@ -218,7 +218,7 @@ nutrition:
     measuredGiPct: 15
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -230,13 +230,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.5
-    nr: 37.5
-    lim: 21
+    nrf: 17.3
+    nr: 37.8
+    lim: 20.5
     penalties:
-      satFat: 2.8
+      satFat: 3
       freeSugar: 3.7
-      sodium: 14.4
+      sodium: 13.8
     coverage: 0.79
     energySources:
       - name: "whole-grain brown rice ramen noodles"
@@ -248,29 +248,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 72
-    copper: 64
+    manganese: 75
+    copper: 60
     vitA: 55
-    magnesium: 39
-    niacin: 34
-    iron: 28
+    magnesium: 38
+    niacin: 33
+    iron: 27
     phosphorus: 27
-    zinc: 26
-    selenium: 26
+    vitE: 26
     vitC: 25
+    zinc: 25
+    folate: 24
     vitK: 23
-    thiamin: 22
-    folate: 22
-    vitE: 21
-    vitB6: 21
+    thiamin: 23
+    vitB6: 20
+    riboflavin: 19
     pantothenicAcid: 18
     calcium: 18
     potassium: 18
-    riboflavin: 17
+    selenium: 11
   processing:
-    minimallyProcessedPct: 60.9
+    minimallyProcessedPct: 78.8
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -278,12 +278,12 @@ nutrition:
     lowFodmap: false
     load: 13.948
     ratios:
-      oligos: 8.427
+      oligos: 8.429
       fructose: 9.47
       polyols: 0.264
       lactose: 0
     perServing:
-      fructan_g: 1.57
+      fructan_g: 1.571
       gos_g: 0.313
       excessFructose_g: 1.421
       lactose_g: 0

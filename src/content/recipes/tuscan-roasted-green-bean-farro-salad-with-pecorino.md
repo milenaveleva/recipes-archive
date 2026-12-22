@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 300
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: fried
   - raw: 80 g sun-dried tomatoes
@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: flaked almonds
     grams: 40
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: fried
   - raw: 60 g rocket
@@ -120,45 +120,45 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2492
-    protein_g: 21.6
-    fat_g: 27.2
+    energyKcal: 605
+    energyKj: 2530
+    protein_g: 21
+    fat_g: 27.5
     satFat_g: 6.1
-    carbs_g: 76.2
-    fiber_g: 11.2
-    sugar_g: 15.2
-    sodium_mg: 987
-    availableCarb_g: 65
+    carbs_g: 78
+    fiber_g: 12
+    sugar_g: 16.5
+    sodium_mg: 988
+    availableCarb_g: 66.1
   glycemic:
-    gi: 61
+    gi: 60
     gl: 39
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 5
     band: moderate
-    nrf: 33.6
-    nr: 46
-    lim: 12.4
+    nrf: 34.5
+    nr: 46.8
+    lim: 12.3
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 7.2
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "farro"
@@ -166,30 +166,30 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 20
       - name: "aged pecorino"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 111
-    copper: 74
-    magnesium: 47
-    niacin: 40
-    vitE: 33
-    zinc: 33
-    vitK: 30
-    thiamin: 30
-    iron: 30
-    phosphorus: 29
+    manganese: 128
+    copper: 91
+    vitK: 57
+    niacin: 46
+    magnesium: 46
+    vitE: 38
+    zinc: 38
+    thiamin: 35
+    phosphorus: 34
+    iron: 32
+    riboflavin: 29
     potassium: 28
-    calcium: 23
-    pantothenicAcid: 22
-    vitC: 21
-    selenium: 20
-    vitB6: 16
-    riboflavin: 15
-    folate: 13
+    pantothenicAcid: 26
+    vitC: 24
+    vitB6: 23
+    calcium: 22
+    selenium: 21
+    folate: 18
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -197,19 +197,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.238
+    load: 13.34
     ratios:
-      oligos: 5.44
-      fructose: 12.133
-      polyols: 0.385
+      oligos: 5.457
+      fructose: 10.133
+      polyols: 0.478
       lactose: 0
     perServing:
-      fructan_g: 1.111
-      gos_g: 0.362
-      excessFructose_g: 1.82
+      fructan_g: 1.115
+      gos_g: 0.363
+      excessFructose_g: 1.52
       lactose_g: 0
-      sorbitol_g: 0.092
-      mannitol_g: 0.062
+      sorbitol_g: 0.115
+      mannitol_g: 0.076
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

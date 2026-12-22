@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: salmon fillets
     grams: 500
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: fried
   - raw: 50 g onion
@@ -120,15 +120,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 735
-    energyKj: 3077
-    protein_g: 89.1
-    fat_g: 37.5
-    satFat_g: 15.5
+    energyKcal: 564
+    energyKj: 2360
+    protein_g: 38.8
+    fat_g: 40
+    satFat_g: 16
     carbs_g: 13.8
     fiber_g: 3.1
     sugar_g: 6.5
-    sodium_mg: 788
+    sodium_mg: 798
     availableCarb_g: 10.7
   glycemic:
     gi: 35
@@ -139,60 +139,61 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 6
-    band: moderate
-    nrf: 39.7
-    nr: 54.9
-    lim: 15.2
+    score: 4
+    band: low
+    nrf: 30.8
+    nr: 51.2
+    lim: 20.4
     penalties:
-      satFat: 10.5
+      satFat: 14.2
       freeSugar: 0
-      sodium: 4.7
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 59
+        pct: 46
       - name: "Parmesan"
-        pct: 13
+        pct: 17
       - name: "reduced-fat coconut milk"
-        pct: 11
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 950
-    niacin: 189
-    selenium: 187
-    vitK: 185
-    phosphorus: 88
-    pantothenicAcid: 77
-    vitB6: 74
-    riboflavin: 69
-    thiamin: 62
-    copper: 60
-    choline: 56
-    manganese: 48
-    potassium: 42
-    magnesium: 38
-    calcium: 33
-    vitA: 30
-    iron: 29
-    zinc: 26
-    vitE: 25
-    folate: 19
-    vitC: 16
+    vitK: 186
+    vitB12: 133
+    niacin: 79
+    selenium: 68
+    vitD: 56
+    vitB6: 56
+    phosphorus: 47
+    copper: 47
+    manganese: 46
+    pantothenicAcid: 40
+    vitE: 39
+    vitA: 33
+    riboflavin: 32
+    thiamin: 29
+    calcium: 29
+    magnesium: 29
+    potassium: 27
+    iron: 24
+    folate: 23
+    choline: 23
+    vitC: 21
+    zinc: 18
   processing:
-    minimallyProcessedPct: 17.2
+    minimallyProcessedPct: 68.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

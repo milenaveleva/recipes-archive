@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 7 tbsp extra virgin olive oil
@@ -86,7 +86,7 @@ ingredients:
     item: whole-wheat flour
     note: for rolling
     grams: 10
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
@@ -102,16 +102,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1064
-    protein_g: 4.1
-    fat_g: 10.6
+    energyKcal: 261
+    energyKj: 1091
+    protein_g: 4.6
+    fat_g: 10.7
     satFat_g: 1.6
-    carbs_g: 38.3
-    fiber_g: 4.2
-    sugar_g: 12.7
-    sodium_mg: 56
-    availableCarb_g: 33.5
+    carbs_g: 38.2
+    fiber_g: 4.4
+    sugar_g: 12.4
+    sodium_mg: 57
+    availableCarb_g: 33.2
   glycemic:
     gi: 59
     gl: 20
@@ -121,8 +121,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -133,25 +133,29 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 24.8
-    lim: 8
+    nrf: 17.1
+    nr: 24.9
+    lim: 7.8
     penalties:
-      satFat: 3.1
-      freeSugar: 3.9
-      sodium: 1
+      satFat: 3
+      freeSugar: 3.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 34
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 32
       - name: "apples"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 12
+    manganese: 40
+    copper: 16
+    selenium: 14
+    phosphorus: 13
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -161,14 +165,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.998
+    load: 19.995
     ratios:
-      oligos: 1.287
+      oligos: 1.281
       fructose: 18.304
       polyols: 1.05
       lactose: 0
     perServing:
-      fructan_g: 0.292
+      fructan_g: 0.291
       gos_g: 0.094
       excessFructose_g: 2.746
       lactose_g: 0
@@ -182,7 +186,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

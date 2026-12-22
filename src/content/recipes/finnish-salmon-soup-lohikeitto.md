@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: leek
     grams: 200
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp extra virgin olive oil
@@ -54,7 +54,7 @@ ingredients:
     item: fish stock
     grams: 1181.8
     milliliters: 1200
-    fdcId: 172885
+    fdcId: 171606
     matchConfidence: medium
     cooking: boiled
   - raw: 15 g dill, fresh
@@ -71,7 +71,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 300
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: boiled
   - raw: 100 ml plant-based cooking cream
@@ -104,93 +104,94 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 510
-    energyKj: 2135
-    protein_g: 55
-    fat_g: 25.1
-    satFat_g: 4.4
-    carbs_g: 18
-    fiber_g: 3.7
-    sugar_g: 5.5
-    sodium_mg: 1116
-    availableCarb_g: 14.3
+    energyKcal: 422
+    energyKj: 1765
+    protein_g: 24.4
+    fat_g: 26
+    satFat_g: 4.5
+    carbs_g: 22.6
+    fiber_g: 3.4
+    sugar_g: 5.6
+    sodium_mg: 1257
+    availableCarb_g: 19.1
   glycemic:
-    gi: 38
-    gl: 5
+    gi: 46
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 58
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 45.8
-    nr: 59.6
-    lim: 13.8
+    nrf: 38
+    nr: 56.3
+    lim: 18.3
     penalties:
-      satFat: 4.3
+      satFat: 5.4
       freeSugar: 0
-      sodium: 9.5
+      sodium: 13
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 51
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 21
       - name: "fish stock"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 651
-    niacin: 135
-    selenium: 110
-    pantothenicAcid: 66
-    vitB6: 59
-    phosphorus: 58
-    riboflavin: 55
-    vitA: 51
-    thiamin: 45
-    copper: 45
-    choline: 36
-    potassium: 36
-    vitE: 32
-    vitC: 22
-    magnesium: 22
-    manganese: 19
-    vitK: 16
-    zinc: 14
-    iron: 11
-    folate: 10
+    vitB12: 98
+    niacin: 67
+    vitA: 54
+    vitB6: 44
+    vitE: 40
+    copper: 39
+    selenium: 35
+    vitK: 33
+    vitD: 29
+    phosphorus: 26
+    pantothenicAcid: 22
+    vitC: 21
+    potassium: 21
+    riboflavin: 20
+    manganese: 20
+    thiamin: 18
+    folate: 18
+    choline: 18
+    iron: 16
+    magnesium: 14
+    calcium: 12
   processing:
-    minimallyProcessedPct: 41.8
-    ultraProcessedPct: 7.4
-    band: moderately-processed
+    minimallyProcessedPct: 79.8
+    ultraProcessedPct: 9
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.453
+    load: 17.76
     ratios:
-      oligos: 10.536
+      oligos: 16.843
       fructose: 1.333
       polyols: 0.5
       lactose: 0
     perServing:
-      fructan_g: 1.946
-      gos_g: 0.161
+      fructan_g: 3.166
+      gos_g: 0.202
       excessFructose_g: 0.2
       lactose_g: 0
       sorbitol_g: 0
@@ -199,11 +200,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

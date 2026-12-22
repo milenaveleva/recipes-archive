@@ -64,7 +64,7 @@ ingredients:
     item: sunflower oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 nori sheets
@@ -111,21 +111,21 @@ ingredients:
     item: sweet corn kernels
     grams: 15
     milliliters: 14.7868
-    fdcId: 168400
+    fdcId: 2710826
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2157
-    protein_g: 17.1
-    fat_g: 12.7
+    energyKcal: 511
+    energyKj: 2140
+    protein_g: 17
+    fat_g: 12.9
     satFat_g: 2.9
-    carbs_g: 86
-    fiber_g: 6.5
-    sugar_g: 11
-    sodium_mg: 392
-    availableCarb_g: 79.5
+    carbs_g: 84.7
+    fiber_g: 6.4
+    sugar_g: 11.5
+    sodium_mg: 391
+    availableCarb_g: 78.2
   glycemic:
     gi: 64
     gl: 50
@@ -133,31 +133,31 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.97
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 50.6
-    lim: 8.3
+    nrf: 42.1
+    nr: 50.7
+    lim: 8.5
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 2.3
       sodium: 3.3
-    coverage: 0.57
+    coverage: 0.54
     energySources:
       - name: "short-grain brown rice"
-        pct: 56
+        pct: 57
       - name: "egg"
         pct: 14
       - name: "sunflower oil"
@@ -169,19 +169,19 @@ nutrition:
     vitK: 98
     vitA: 62
     magnesium: 45
-    riboflavin: 37
+    riboflavin: 38
     selenium: 37
     phosphorus: 36
-    iron: 31
+    iron: 30
     choline: 26
     manganese: 26
-    pantothenicAcid: 22
     copper: 22
     vitE: 21
-    folate: 20
-    potassium: 18
-    vitC: 17
-    vitB6: 17
+    pantothenicAcid: 21
+    folate: 18
+    potassium: 17
+    vitC: 16
+    vitB6: 16
     zinc: 14
     thiamin: 12
     calcium: 10
@@ -194,18 +194,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.426
+    load: 4.361
     ratios:
-      oligos: 0.717
+      oligos: 0.71
       fructose: 3.243
-      polyols: 0.628
+      polyols: 0.567
       lactose: 0.391
     perServing:
       fructan_g: 0.097
-      gos_g: 0.064
+      gos_g: 0.063
       excessFructose_g: 0.486
       lactose_g: 0.391
-      sorbitol_g: 0.081
+      sorbitol_g: 0.057
       mannitol_g: 0.17
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

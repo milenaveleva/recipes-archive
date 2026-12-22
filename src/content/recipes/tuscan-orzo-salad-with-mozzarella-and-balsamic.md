@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: mini mozzarella
     grams: 150
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 80 g rocket
@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: olives
     grams: 100
-    fdcId: 84006198
+    fdcId: 169094
     matchConfidence: medium
     cooking: raw
   - raw: 3 tbsp extra virgin olive oil
@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2556
-    protein_g: 22.2
-    fat_g: 31.5
-    satFat_g: 8
-    carbs_g: 66.4
-    fiber_g: 9.9
+    energyKcal: 570
+    energyKj: 2386
+    protein_g: 20.6
+    fat_g: 27.8
+    satFat_g: 7.7
+    carbs_g: 66.2
+    fiber_g: 9.5
     sugar_g: 5.9
-    sodium_mg: 1132
-    availableCarb_g: 56.5
+    sodium_mg: 920
+    availableCarb_g: 56.7
   glycemic:
     gi: 48
     gl: 27
@@ -154,46 +154,45 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.5
-    nr: 38.1
-    lim: 14.6
+    nrf: 25.3
+    nr: 39
+    lim: 13.7
     penalties:
-      satFat: 6.6
+      satFat: 6.7
       freeSugar: 0
-      sodium: 8.1
+      sodium: 7
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 46
+        pct: 49
       - name: "mini mozzarella"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 143
-    selenium: 125
-    copper: 66
-    vitK: 42
-    zinc: 39
-    vitB12: 36
-    phosphorus: 35
+    selenium: 118
+    copper: 65
+    vitK: 41
+    zinc: 38
     niacin: 33
-    magnesium: 33
-    vitE: 32
+    magnesium: 32
+    phosphorus: 32
+    vitB12: 27
+    iron: 27
+    riboflavin: 26
     thiamin: 24
-    iron: 23
-    vitC: 22
-    riboflavin: 22
-    calcium: 21
-    vitB6: 20
-    folate: 20
+    vitC: 23
+    vitE: 22
+    vitB6: 21
+    folate: 21
     pantothenicAcid: 19
-    vitA: 13
-    potassium: 10
+    calcium: 18
+    vitA: 17
   processing:
-    minimallyProcessedPct: 73
+    minimallyProcessedPct: 78.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -201,14 +200,14 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.287
+    load: 2.272
     ratios:
-      oligos: 0.921
+      oligos: 0.892
       fructose: 1.826
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.204
+      fructan_g: 0.198
       gos_g: 0.055
       excessFructose_g: 0.274
       lactose_g: 0

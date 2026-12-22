@@ -31,7 +31,7 @@ ingredients:
     item: sunflower oil
     grams: 54.5
     milliliters: 59.1472
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 4 cloves garlic
@@ -113,11 +113,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1204
+    energyKcal: 287
+    energyKj: 1200
     protein_g: 10.8
     fat_g: 20.3
-    satFat_g: 1.9
+    satFat_g: 2
     carbs_g: 20.5
     fiber_g: 10.3
     sugar_g: 6.5
@@ -145,27 +145,27 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84
-    nr: 97.4
-    lim: 13.4
+    nrf: 84.7
+    nr: 98.4
+    lim: 13.7
     penalties:
-      satFat: 3.2
+      satFat: 3.5
       freeSugar: 0
-      sodium: 10.1
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "sunflower oil"
         pct: 42
       - name: "savoy cabbage"
-        pct: 23
+        pct: 24
       - name: "sunflower seeds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 181
+    vitK: 182
     vitC: 71
-    vitE: 68
+    vitE: 70
     folate: 47
     copper: 47
     manganese: 40
@@ -179,8 +179,8 @@ nutrition:
     iron: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 88.4
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 88.3
+    ultraProcessedPct: 11.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

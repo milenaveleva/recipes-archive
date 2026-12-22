@@ -68,7 +68,7 @@ ingredients:
     item: sesame oil
     grams: 14
     milliliters: 14.7868
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tbsp sunflower oil
@@ -77,7 +77,7 @@ ingredients:
     item: sunflower oil
     grams: 18
     milliliters: 22.1802
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 10 g cornstarch
@@ -109,10 +109,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 839
-    energyKj: 3511
+    energyKcal: 837
+    energyKj: 3504
     protein_g: 42.9
-    fat_g: 43.6
+    fat_g: 43.7
     satFat_g: 6.1
     carbs_g: 76.2
     fiber_g: 8.6
@@ -141,11 +141,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.8
-    nr: 44.6
+    nrf: 38
+    nr: 44.8
     lim: 6.8
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 0
       sodium: 3.2
     coverage: 1
@@ -155,7 +155,7 @@ nutrition:
       - name: "firm tofu"
         pct: 34
       - name: "sunflower oil"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,13 +171,13 @@ nutrition:
     niacin: 40
     iron: 39
     vitB6: 38
-    vitE: 33
+    vitE: 35
     riboflavin: 26
     folate: 22
     pantothenicAcid: 20
     potassium: 18
   processing:
-    minimallyProcessedPct: 64.6
+    minimallyProcessedPct: 64.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

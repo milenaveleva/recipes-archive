@@ -98,7 +98,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 50 g Parmesan cheese
@@ -112,24 +112,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1726
-    protein_g: 22.2
-    fat_g: 21.4
-    satFat_g: 8.1
-    carbs_g: 38.8
+    energyKcal: 399
+    energyKj: 1671
+    protein_g: 21.1
+    fat_g: 20.8
+    satFat_g: 8
+    carbs_g: 38.1
     fiber_g: 11.9
     sugar_g: 10.9
-    sodium_mg: 1126
-    availableCarb_g: 26.8
+    sodium_mg: 1097
+    availableCarb_g: 26
   glycemic:
-    gi: 24
+    gi: 25
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -2
@@ -137,53 +137,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 55.9
-    lim: 21.7
+    nrf: 34.9
+    nr: 56.9
+    lim: 22
     penalties:
-      satFat: 9.8
+      satFat: 10.1
       freeSugar: 0
       sodium: 11.9
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 25
-      - name: "mozzarella"
-        pct: 23
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 22
+      - name: "mozzarella"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 60
     manganese: 55
-    calcium: 32
-    phosphorus: 29
-    zinc: 27
-    folate: 26
-    selenium: 26
+    calcium: 28
+    folate: 27
+    phosphorus: 27
+    zinc: 26
+    riboflavin: 24
     vitB6: 23
     magnesium: 23
     vitE: 22
     potassium: 22
-    riboflavin: 21
     thiamin: 20
-    vitB12: 20
-    iron: 20
-    pantothenicAcid: 18
-    vitK: 17
+    pantothenicAcid: 19
+    iron: 19
+    selenium: 19
+    vitK: 16
+    vitB12: 16
     niacin: 15
+    vitA: 14
     vitC: 14
-    vitA: 11
   processing:
-    minimallyProcessedPct: 57
+    minimallyProcessedPct: 58.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -112,76 +112,77 @@ ingredients:
     item: whole-wheat croutons
     note: to serve
     grams: 100
-    fdcId: 94730274
+    fdcId: 172751
     matchConfidence: medium
     cooking: raw
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 845
-    protein_g: 4.1
-    fat_g: 14.1
-    satFat_g: 2
-    carbs_g: 18.4
-    fiber_g: 3.9
-    sugar_g: 10.7
-    sodium_mg: 8849
-    availableCarb_g: 14.4
+    energyKcal: 294
+    energyKj: 1232
+    protein_g: 6.3
+    fat_g: 15.6
+    satFat_g: 2.4
+    carbs_g: 35
+    fiber_g: 4.3
+    sugar_g: 10.4
+    sodium_mg: 908
+    availableCarb_g: 30.7
   glycemic:
-    gi: 51
-    gl: 7
-    giBand: low
-    glBand: low
+    gi: 65
+    gl: 20
+    giBand: medium
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 10
+    measuredGiPct: 61
   nutriScore:
-    grade: E
-    points: 21
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 1
-    band: poor
-    nrf: -130.6
-    nr: 68.3
-    lim: 198.9
+    score: 3
+    band: low
+    nrf: 23.6
+    nr: 43.3
+    lim: 19.7
     penalties:
-      satFat: 5
-      freeSugar: 3.3
-      sodium: 190.6
+      satFat: 4
+      freeSugar: 2.3
+      sodium: 13.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 59
+        pct: 41
+      - name: "whole-wheat croutons"
+        pct: 35
       - name: "tomato paste"
-        pct: 21
-      - name: "onion"
-        pct: 5
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    copper: 33
     vitK: 31
     vitE: 30
-    copper: 28
-    vitC: 25
-    potassium: 16
-    manganese: 16
-    iron: 14
-    vitA: 13
+    selenium: 23
+    manganese: 21
+    thiamin: 20
+    niacin: 20
+    folate: 17
+    iron: 17
+    vitC: 16
+    riboflavin: 15
+    potassium: 14
     vitB6: 13
-    niacin: 12
-    magnesium: 11
-    riboflavin: 10
   processing:
-    minimallyProcessedPct: 75.2
+    minimallyProcessedPct: 83
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,19 +190,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.704
+    load: 10.266
     ratios:
-      oligos: 9.176
+      oligos: 9.754
       fructose: 1.025
-      polyols: 0.032
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.758
-      gos_g: 0.078
+      fructan_g: 1.858
+      gos_g: 0.151
       excessFructose_g: 0.154
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.004
+      sorbitol_g: 0
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

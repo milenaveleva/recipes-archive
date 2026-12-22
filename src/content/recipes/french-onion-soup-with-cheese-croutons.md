@@ -60,7 +60,7 @@ ingredients:
     quantity: 4
     item: slices whole-wheat baguette
     grams: 120
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp sunflower oil
@@ -69,7 +69,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp whole-wheat flour
@@ -78,7 +78,7 @@ ingredients:
     item: whole-wheat flour
     grams: 8
     milliliters: 14.7868
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: boiled
   - raw: ¾ tbsp extra virgin olive oil
@@ -118,24 +118,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1255
-    protein_g: 10
-    fat_g: 14.5
-    satFat_g: 3.6
-    carbs_g: 34.3
-    fiber_g: 4.4
-    sugar_g: 12.3
-    sodium_mg: 1615
-    availableCarb_g: 29.8
+    energyKcal: 296
+    energyKj: 1238
+    protein_g: 8.8
+    fat_g: 13.8
+    satFat_g: 3.5
+    carbs_g: 36.1
+    fiber_g: 4
+    sugar_g: 11
+    sodium_mg: 1591
+    availableCarb_g: 32.1
   glycemic:
-    gi: 42
-    gl: 13
+    gi: 44
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 55
   nutriScore:
     grade: C
     points: 4
@@ -148,19 +148,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.4
-    nr: 42
-    lim: 32.7
+    nrf: 5.9
+    nr: 37.7
+    lim: 31.8
     penalties:
-      satFat: 6.1
-      freeSugar: 3.2
+      satFat: 5.9
+      freeSugar: 2.5
       sodium: 23.4
     coverage: 1
     energySources:
       - name: "slices whole-wheat baguette"
-        pct: 25
+        pct: 24
       - name: "onions"
         pct: 20
       - name: "sunflower oil"
@@ -168,39 +168,38 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 42
-    vitE: 26
-    thiamin: 21
-    copper: 19
-    calcium: 18
-    selenium: 18
-    vitB6: 16
+    thiamin: 24
+    vitE: 22
+    selenium: 19
+    copper: 18
+    vitB6: 15
+    folate: 15
+    calcium: 15
+    riboflavin: 14
     vitC: 13
-    riboflavin: 12
-    niacin: 12
-    pantothenicAcid: 11
-    magnesium: 11
-    phosphorus: 10
+    manganese: 13
+    niacin: 11
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 54
-    ultraProcessedPct: 25.2
+    minimallyProcessedPct: 54.7
+    ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.972
+    load: 28.825
     ratios:
-      oligos: 28.196
-      fructose: 3.548
+      oligos: 28.194
+      fructose: 1.262
       polyols: 0
-      lactose: 0.003
+      lactose: 0
     perServing:
       fructan_g: 5.315
-      gos_g: 0.378
-      excessFructose_g: 0.532
-      lactose_g: 0.003
+      gos_g: 0.377
+      excessFructose_g: 0.189
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -208,13 +207,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

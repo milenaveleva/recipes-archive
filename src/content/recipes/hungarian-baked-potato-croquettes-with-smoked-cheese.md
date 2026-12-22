@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 60
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -142,16 +142,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 722
-    energyKj: 3020
-    protein_g: 34.1
+    energyKcal: 726
+    energyKj: 3036
+    protein_g: 34.4
     fat_g: 31.7
     satFat_g: 10.4
-    carbs_g: 76.7
-    fiber_g: 10.2
-    sugar_g: 5.1
+    carbs_g: 76.6
+    fiber_g: 10.4
+    sugar_g: 4.9
     sodium_mg: 2060
-    availableCarb_g: 66.4
+    availableCarb_g: 66.3
   glycemic:
     gi: 70
     gl: 47
@@ -175,61 +175,61 @@ nutrition:
     score: 4
     band: low
     nrf: 27.6
-    nr: 47.7
-    lim: 20
+    nr: 47.6
+    lim: 19.9
     penalties:
       satFat: 7.2
       freeSugar: 0.4
-      sodium: 12.4
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "potatoes"
         pct: 27
       - name: "smoked parenyica cheese"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 89
     vitK: 87
-    manganese: 66
-    selenium: 59
+    selenium: 66
+    copper: 62
+    vitB6: 56
     vitC: 55
-    vitB6: 54
-    copper: 54
-    phosphorus: 49
+    phosphorus: 53
     calcium: 47
-    riboflavin: 34
-    magnesium: 34
-    zinc: 31
-    thiamin: 29
-    pantothenicAcid: 29
+    riboflavin: 35
+    magnesium: 35
+    zinc: 35
+    thiamin: 34
+    niacin: 33
+    pantothenicAcid: 31
     iron: 29
-    potassium: 29
-    niacin: 28
+    potassium: 28
     vitE: 26
     choline: 25
     vitB12: 23
-    folate: 21
+    folate: 22
     vitA: 19
   processing:
-    minimallyProcessedPct: 59.7
-    ultraProcessedPct: 18.7
+    minimallyProcessedPct: 60
+    ultraProcessedPct: 18.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.457
+    load: 3.453
     ratios:
-      oligos: 3.349
+      oligos: 3.346
       fructose: 0.024
       polyols: 0
       lactose: 0.191
     perServing:
-      fructan_g: 0.539
+      fructan_g: 0.538
       gos_g: 0.331
       excessFructose_g: 0.004
       lactose_g: 0.191

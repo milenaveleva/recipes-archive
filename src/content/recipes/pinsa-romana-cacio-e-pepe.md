@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 300
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 50 g brown rice flour
@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: instant dried yeast
     grams: 5
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tbsp extra virgin olive oil
@@ -78,7 +78,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 100 g Pecorino Romano
@@ -102,30 +102,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1200
-    energyKj: 5021
-    protein_g: 55.9
-    fat_g: 52.8
-    satFat_g: 25.4
-    carbs_g: 130.7
-    fiber_g: 16.2
-    sugar_g: 2.3
-    sodium_mg: 2735
-    availableCarb_g: 114.6
+    energyKcal: 1201
+    energyKj: 5026
+    protein_g: 55.8
+    fat_g: 51.5
+    satFat_g: 25.5
+    carbs_g: 128.6
+    fiber_g: 17.9
+    sugar_g: 0.6
+    sodium_mg: 2647
+    availableCarb_g: 110.8
   glycemic:
-    gi: 67
-    gl: 77
+    gi: 69
+    gl: 76
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 17
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
@@ -134,40 +134,44 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 35
-    lim: 20.6
+    nrf: 14.7
+    nr: 34.9
+    lim: 20.2
     penalties:
-      satFat: 10.7
+      satFat: 10.6
       freeSugar: 0
-      sodium: 9.9
-    coverage: 0.99
+      sodium: 9.6
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 43
+        pct: 46
       - name: "mozzarella"
-        pct: 25
+        pct: 21
       - name: "Pecorino Romano"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 80
-    magnesium: 61
-    vitB12: 52
-    manganese: 51
-    iron: 41
-    phosphorus: 35
-    zinc: 32
-    selenium: 31
-    vitA: 25
-    vitE: 24
-    riboflavin: 23
-    potassium: 19
-    vitB6: 12
-    niacin: 10
+    manganese: 283
+    copper: 84
+    thiamin: 82
+    zinc: 76
+    selenium: 76
+    phosphorus: 72
+    calcium: 70
+    magnesium: 64
+    niacin: 63
+    riboflavin: 54
+    vitB12: 39
+    vitB6: 38
+    iron: 36
+    vitA: 35
+    folate: 31
+    pantothenicAcid: 30
+    vitE: 22
+    potassium: 16
   processing:
-    minimallyProcessedPct: 58.7
+    minimallyProcessedPct: 62.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -175,15 +179,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.192
+    load: 7.215
     ratios:
-      oligos: 7.192
+      oligos: 7.215
       fructose: 0
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.611
-      gos_g: 0.547
+      fructan_g: 1.613
+      gos_g: 0.551
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
@@ -195,7 +199,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

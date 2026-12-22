@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 25
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1½ tbsp vanilla extract
@@ -92,18 +92,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1922
-    protein_g: 9.8
+    energyKcal: 460
+    energyKj: 1924
+    protein_g: 9.9
     fat_g: 35.5
     satFat_g: 21.1
-    carbs_g: 25.6
-    fiber_g: 0.3
+    carbs_g: 25.5
+    fiber_g: 0.5
     sugar_g: 20.9
     sodium_mg: 225
-    availableCarb_g: 25.3
+    availableCarb_g: 25
   glycemic:
-    gi: 52
+    gi: 51
     gl: 13
     giBand: low
     glBand: medium
@@ -123,12 +123,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.6
-    nr: 23.7
+    nrf: -8.1
+    nr: 24.2
     lim: 32.3
     penalties:
       satFat: 23
-      freeSugar: 7.2
+      freeSugar: 7.1
       sodium: 2.1
     coverage: 1
     energySources:
@@ -143,15 +143,15 @@ nutrition:
   micronutrients:
     vitA: 48
     riboflavin: 22
-    selenium: 21
+    selenium: 19
     vitE: 15
     phosphorus: 13
     pantothenicAcid: 12
     copper: 11
-    manganese: 11
     vitB12: 10
+    manganese: 10
   processing:
-    minimallyProcessedPct: 22.7
+    minimallyProcessedPct: 22.8
     ultraProcessedPct: 5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -159,16 +159,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.863
+    load: 9.855
     ratios:
-      oligos: 0.612
-      fructose: 6.93
+      oligos: 0.618
+      fructose: 6.92
       polyols: 1.045
       lactose: 3.162
     perServing:
-      fructan_g: 0.071
-      gos_g: 0.065
-      excessFructose_g: 1.04
+      fructan_g: 0.073
+      gos_g: 0.066
+      excessFructose_g: 1.038
       lactose_g: 3.162
       sorbitol_g: 0
       mannitol_g: 0.209
@@ -181,10 +181,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

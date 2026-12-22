@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: peaches
     grams: 600
-    fdcId: 88004037
+    fdcId: 169928
     matchConfidence: high
     cooking: raw
   - raw: 200 ml plant-based whipping cream
@@ -93,24 +93,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1045
-    protein_g: 8.2
-    fat_g: 13.7
-    satFat_g: 2.2
-    carbs_g: 28.1
-    fiber_g: 4.2
-    sugar_g: 19.3
+    energyKcal: 251
+    energyKj: 1051
+    protein_g: 8
+    fat_g: 13.8
+    satFat_g: 2.1
+    carbs_g: 26.7
+    fiber_g: 2.4
+    sugar_g: 24.1
     sodium_mg: 27
-    availableCarb_g: 22.4
+    availableCarb_g: 23.9
   glycemic:
-    gi: 54
-    gl: 12
-    giBand: low
+    gi: 56
+    gl: 13
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 37
   nutriScore:
     grade: B
     points: 1
@@ -118,17 +118,17 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.9
-    nr: 51.8
-    lim: 11.9
+    nrf: 34.3
+    nr: 46
+    lim: 11.7
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 7.1
       sodium: 0.5
     coverage: 0.97
@@ -142,37 +142,38 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 41
-    copper: 30
-    vitC: 16
+    vitE: 37
+    copper: 28
     riboflavin: 16
-    manganese: 16
+    vitC: 15
+    manganese: 15
     vitB12: 12
+    magnesium: 12
     phosphorus: 12
-    potassium: 12
-    magnesium: 11
+    niacin: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 69.6
-    ultraProcessedPct: 30.4
+    minimallyProcessedPct: 69.8
+    ultraProcessedPct: 30.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.718
+    load: 7.8
     ratios:
-      oligos: 4.234
-      fructose: 6.724
-      polyols: 1.388
+      oligos: 3.994
+      fructose: 3.724
+      polyols: 1.589
       lactose: 0.978
     perServing:
-      fructan_g: 0.686
+      fructan_g: 0.638
       gos_g: 0.179
-      excessFructose_g: 1.009
+      excessFructose_g: 0.559
       lactose_g: 0.978
-      sorbitol_g: 0.3
-      mannitol_g: 0.255
+      sorbitol_g: 0.45
+      mannitol_g: 0.186
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -185,7 +186,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

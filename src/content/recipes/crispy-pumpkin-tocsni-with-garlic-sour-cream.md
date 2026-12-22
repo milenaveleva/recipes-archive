@@ -68,7 +68,7 @@ ingredients:
     note: for frying
     grams: 92.1
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.3
     cooking: fried
@@ -123,11 +123,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1221
+    energyKcal: 291
+    energyKj: 1218
     protein_g: 11.7
     fat_g: 11.5
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 37.7
     fiber_g: 5.2
     sugar_g: 5.5
@@ -153,13 +153,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 67
-    nr: 86
-    lim: 19
+    nrf: 67.3
+    nr: 86.5
+    lim: 19.1
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0
       sodium: 16
     coverage: 1
@@ -178,7 +178,7 @@ nutrition:
     manganese: 52
     copper: 51
     vitC: 39
-    vitE: 32
+    vitE: 33
     vitB6: 25
     riboflavin: 24
     selenium: 24
@@ -221,7 +221,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

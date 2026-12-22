@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: parsley root
     grams: 100
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -88,7 +88,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 40
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 15 g parsley, fresh
@@ -138,24 +138,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1530
-    protein_g: 7.1
-    fat_g: 19.7
-    satFat_g: 2.7
-    carbs_g: 45.1
-    fiber_g: 10.4
-    sugar_g: 7.6
+    energyKcal: 368
+    energyKj: 1542
+    protein_g: 7.5
+    fat_g: 19.8
+    satFat_g: 2.8
+    carbs_g: 44.5
+    fiber_g: 9.8
+    sugar_g: 7
     sodium_mg: 629
     availableCarb_g: 33.9
   glycemic:
-    gi: 61
-    gl: 20
+    gi: 62
+    gl: 21
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 69
   nutriScore:
     grade: B
     points: 1
@@ -168,15 +168,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.6
-    nr: 49.8
+    nrf: 41.4
+    nr: 52.5
     lim: 11.2
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0
-      sodium: 7.5
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -184,24 +184,23 @@ nutrition:
       - name: "waxy potatoes"
         pct: 21
       - name: "whole-wheat flour"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 79
-    vitC: 32
+    vitK: 75
+    vitC: 40
+    manganese: 31
     vitB6: 29
+    copper: 25
     vitA: 23
-    copper: 22
-    vitE: 21
-    potassium: 20
-    manganese: 17
-    magnesium: 16
-    iron: 13
-    thiamin: 12
-    niacin: 12
-    folate: 11
-    phosphorus: 10
+    vitE: 23
+    potassium: 21
+    magnesium: 17
+    iron: 15
+    thiamin: 14
+    niacin: 13
+    phosphorus: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -211,19 +210,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.028
+    load: 16.035
     ratios:
-      oligos: 14.856
-      fructose: 0.215
-      polyols: 2.13
+      oligos: 14.522
+      fructose: 0.382
+      polyols: 2.643
       lactose: 0
     perServing:
-      fructan_g: 2.834
-      gos_g: 0.185
-      excessFructose_g: 0.032
+      fructan_g: 2.769
+      gos_g: 0.183
+      excessFructose_g: 0.057
       lactose_g: 0
       sorbitol_g: 0.081
-      mannitol_g: 0.771
+      mannitol_g: 0.976
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -234,6 +233,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

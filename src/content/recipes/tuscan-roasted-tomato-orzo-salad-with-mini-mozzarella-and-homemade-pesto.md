@@ -41,7 +41,7 @@ ingredients:
     item: mini mozzarella balls
     note: drained
     grams: 150
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 50 g rocket (arugula)
@@ -134,27 +134,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 631
-    energyKj: 2640
-    protein_g: 25.6
-    fat_g: 32.2
+    energyKcal: 615
+    energyKj: 2574
+    protein_g: 24.3
+    fat_g: 31.5
     satFat_g: 9.5
-    carbs_g: 66.5
+    carbs_g: 65.6
     fiber_g: 9.5
     sugar_g: 5.6
-    sodium_mg: 935
-    availableCarb_g: 57
+    sodium_mg: 901
+    availableCarb_g: 56.1
   glycemic:
-    gi: 47
+    gi: 48
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -166,46 +166,46 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.6
-    nr: 38.7
-    lim: 14
+    nrf: 24.9
+    nr: 39
+    lim: 14.1
     penalties:
-      satFat: 7.6
+      satFat: 7.7
       freeSugar: 0
       sodium: 6.4
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 45
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 19
       - name: "mini mozzarella balls"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 147
-    selenium: 129
-    copper: 62
-    vitK: 50
-    zinc: 42
-    vitB12: 41
-    phosphorus: 41
-    magnesium: 34
+    selenium: 122
+    copper: 61
+    vitK: 49
+    zinc: 41
+    phosphorus: 38
     niacin: 33
-    calcium: 30
+    magnesium: 33
+    vitB12: 32
+    riboflavin: 28
     vitC: 26
+    calcium: 26
     thiamin: 25
-    riboflavin: 25
     vitE: 23
-    iron: 22
+    iron: 21
     pantothenicAcid: 20
-    folate: 19
-    vitB6: 17
-    vitA: 16
+    folate: 20
+    vitA: 19
+    vitB6: 19
     potassium: 10
   processing:
-    minimallyProcessedPct: 75.7
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

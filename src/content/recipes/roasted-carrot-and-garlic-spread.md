@@ -41,7 +41,7 @@ ingredients:
     item: sunflower oil
     grams: 14
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 15 ml lemon juice
@@ -139,18 +139,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 9
     band: excellent
-    nrf: 93.1
-    nr: 102.4
-    lim: 9.3
+    nrf: 93.3
+    nr: 102.7
+    lim: 9.4
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 1.2
       sodium: 5.7
     coverage: 1
@@ -166,7 +166,7 @@ nutrition:
   micronutrients:
     vitA: 56
     manganese: 20
-    vitK: 14
+    vitK: 15
     vitE: 12
   processing:
     minimallyProcessedPct: 54.3

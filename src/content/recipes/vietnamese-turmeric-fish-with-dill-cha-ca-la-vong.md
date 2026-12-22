@@ -78,7 +78,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 160 g brown rice noodles, dry
@@ -137,11 +137,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 857
-    energyKj: 3584
+    energyKcal: 855
+    energyKj: 3577
     protein_g: 57.2
     fat_g: 36.1
-    satFat_g: 4.6
+    satFat_g: 4.8
     carbs_g: 80.2
     fiber_g: 6
     sugar_g: 7.6
@@ -169,11 +169,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.7
-    nr: 42.7
-    lim: 11.9
+    nrf: 31
+    nr: 43.1
+    lim: 12.1
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 1.1
       sodium: 8.1
     coverage: 1
@@ -187,9 +187,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 77
+    vitE: 80
+    vitK: 53
     magnesium: 53
-    vitK: 52
     manganese: 29
     potassium: 28
     vitC: 26

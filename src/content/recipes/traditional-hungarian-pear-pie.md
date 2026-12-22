@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 10
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -118,16 +118,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2269
+    energyKcal: 541
+    energyKj: 2264
     protein_g: 10.6
     fat_g: 21.6
     satFat_g: 3.2
-    carbs_g: 81.3
+    carbs_g: 81.1
     fiber_g: 10.8
     sugar_g: 33.6
-    sodium_mg: 191
-    availableCarb_g: 67.4
+    sodium_mg: 142
+    availableCarb_g: 67.3
   glycemic:
     gi: 60
     gl: 40
@@ -149,13 +149,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 26.5
-    lim: 11.4
+    nrf: 16.8
+    nr: 27.8
+    lim: 11
     penalties:
       satFat: 3
       freeSugar: 6.9
-      sodium: 1.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -170,16 +170,17 @@ nutrition:
     manganese: 93
     copper: 42
     selenium: 31
-    phosphorus: 27
+    phosphorus: 29
     vitE: 23
     magnesium: 21
-    zinc: 20
     thiamin: 19
+    zinc: 19
     niacin: 18
+    iron: 17
     vitK: 16
-    iron: 16
     riboflavin: 13
     vitB6: 12
+    calcium: 11
     pantothenicAcid: 10
     choline: 10
   processing:
@@ -191,9 +192,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 64.607
+    load: 64.608
     ratios:
-      oligos: 2.642
+      oligos: 2.643
       fructose: 46.031
       polyols: 17.25
       lactose: 0.011
@@ -214,7 +215,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

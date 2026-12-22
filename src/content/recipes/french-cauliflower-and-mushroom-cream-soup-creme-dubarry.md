@@ -117,7 +117,7 @@ ingredients:
     item: dried thyme
     grams: 1
     milliliters: 4.92892
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground nutmeg
@@ -133,7 +133,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 201
-    energyKj: 841
+    energyKj: 840
     protein_g: 6.2
     fat_g: 15
     satFat_g: 2
@@ -157,15 +157,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.22
+    aromaticAdjustment: -0.25
   balance:
     score: 5
     band: moderate
-    nrf: 37
-    nr: 67.2
+    nrf: 37.2
+    nr: 67.4
     lim: 30.2
     penalties:
       satFat: 5
@@ -182,21 +182,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 55
+    copper: 56
     vitC: 46
     selenium: 37
     riboflavin: 35
     pantothenicAcid: 34
+    vitK: 24
     vitE: 23
-    manganese: 21
-    vitK: 20
-    niacin: 20
+    manganese: 22
+    niacin: 21
     vitB6: 20
     folate: 16
     potassium: 16
     thiamin: 14
     phosphorus: 14
-    zinc: 12
+    zinc: 13
     choline: 11
   processing:
     minimallyProcessedPct: 67

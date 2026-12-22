@@ -59,7 +59,7 @@ ingredients:
     note: for greasing the pan
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -104,7 +104,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 553
-    energyKj: 2315
+    energyKj: 2314
     protein_g: 20.5
     fat_g: 20.2
     satFat_g: 4.9
@@ -134,11 +134,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.3
+    nrf: 30.4
     nr: 38.9
     lim: 8.6
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 3.1
       sodium: 1
     coverage: 1
@@ -161,7 +161,7 @@ nutrition:
     vitB6: 27
     iron: 26
     manganese: 23
-    vitE: 20
+    vitE: 21
     copper: 18
     vitC: 17
     phosphorus: 17

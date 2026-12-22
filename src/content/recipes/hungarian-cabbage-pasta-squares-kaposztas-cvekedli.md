@@ -41,7 +41,7 @@ ingredients:
     item: sunflower oil
     grams: 36.9
     milliliters: 40
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1½ tsp honey
@@ -76,11 +76,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1820
+    energyKcal: 434
+    energyKj: 1817
     protein_g: 14.4
     fat_g: 11.8
-    satFat_g: 1.3
+    satFat_g: 1.4
     carbs_g: 75.5
     fiber_g: 13.8
     sugar_g: 12.1
@@ -101,18 +101,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 60.5
-    lim: 14.2
+    nrf: 46.5
+    nr: 60.9
+    lim: 14.4
     penalties:
-      satFat: 1.4
+      satFat: 1.6
       freeSugar: 0.9
       sodium: 11.9
     coverage: 1
@@ -133,7 +133,7 @@ nutrition:
     copper: 47
     folate: 33
     niacin: 32
-    vitE: 29
+    vitE: 30
     thiamin: 29
     magnesium: 28
     vitB6: 27
@@ -174,7 +174,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

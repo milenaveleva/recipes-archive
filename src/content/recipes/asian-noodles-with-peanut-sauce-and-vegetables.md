@@ -31,7 +31,7 @@ ingredients:
     item: peanut butter
     grams: 48.4
     milliliters: 44.3604
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 6 tbsp low-sodium soy sauce
@@ -57,7 +57,7 @@ ingredients:
     unit: bunch
     item: spring onions
     grams: 100
-    fdcId: 88221195
+    fdcId: 170005
     matchConfidence: high
     cooking: fried
   - raw: 4 large carrots
@@ -129,7 +129,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sesame oil
@@ -138,7 +138,7 @@ ingredients:
     item: sesame oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -168,49 +168,49 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 799
-    energyKj: 3342
-    protein_g: 23.4
-    fat_g: 34.7
-    satFat_g: 6.1
-    carbs_g: 105.7
-    fiber_g: 10.1
-    sugar_g: 25.4
-    sodium_mg: 1220
-    availableCarb_g: 95.6
+    energyKcal: 771
+    energyKj: 3225
+    protein_g: 23.3
+    fat_g: 33.3
+    satFat_g: 5.9
+    carbs_g: 102.4
+    fiber_g: 10.2
+    sugar_g: 23
+    sodium_mg: 888
+    availableCarb_g: 92.2
   glycemic:
-    gi: 49
-    gl: 47
+    gi: 48
+    gl: 45
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 22
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 4
     band: low
-    nrf: 26.3
-    nr: 40.7
-    lim: 14.3
+    nrf: 30.9
+    nr: 43.1
+    lim: 12.2
     penalties:
       satFat: 3.8
-      freeSugar: 3.9
-      sodium: 6.6
+      freeSugar: 3.4
+      sodium: 5
     coverage: 1
     energySources:
       - name: "wide brown rice noodles"
-        pct: 36
+        pct: 37
       - name: "peanut butter"
         pct: 9
       - name: "eggs"
@@ -218,28 +218,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 89
+    vitA: 90
+    vitK: 65
     magnesium: 44
-    selenium: 43
-    manganese: 39
-    vitE: 36
-    copper: 35
-    riboflavin: 29
+    manganese: 43
+    vitE: 38
+    selenium: 36
+    copper: 36
+    riboflavin: 31
     choline: 28
+    vitC: 27
     vitB6: 27
-    pantothenicAcid: 24
+    pantothenicAcid: 25
     iron: 24
-    vitC: 23
-    vitK: 22
-    phosphorus: 22
-    niacin: 21
+    phosphorus: 23
+    niacin: 22
+    folate: 21
     zinc: 19
-    potassium: 17
-    folate: 16
+    potassium: 18
+    thiamin: 17
     vitB12: 16
-    thiamin: 15
   processing:
-    minimallyProcessedPct: 85.1
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -247,16 +247,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.024
+    load: 23.206
     ratios:
-      oligos: 15.455
-      fructose: 6.127
+      oligos: 19.879
+      fructose: 5.644
       polyols: 1.01
       lactose: 0
     perServing:
-      fructan_g: 2.927
-      gos_g: 0.292
-      excessFructose_g: 0.919
+      fructan_g: 3.799
+      gos_g: 0.305
+      excessFructose_g: 0.847
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.2

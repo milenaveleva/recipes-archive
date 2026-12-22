@@ -56,7 +56,7 @@ ingredients:
     item: leek
     note: green part, for the bouquet garni
     grams: 40
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
@@ -93,14 +93,14 @@ ingredients:
     item: whole-wheat flour
     grams: 16
     milliliters: 29.5736
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 1 whole-wheat baguette
     quantity: 1
     item: whole-wheat baguette
     grams: 250
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: baked
   - raw: 1 bay leaf
@@ -139,24 +139,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 835
-    energyKj: 3493
-    protein_g: 39.6
-    fat_g: 51.7
-    satFat_g: 24.5
-    carbs_g: 56.1
-    fiber_g: 8.4
-    sugar_g: 15.1
-    sodium_mg: 1787
-    availableCarb_g: 47.6
+    energyKcal: 828
+    energyKj: 3463
+    protein_g: 37.1
+    fat_g: 50.2
+    satFat_g: 24
+    carbs_g: 60.1
+    fiber_g: 7.3
+    sugar_g: 12.4
+    sodium_mg: 1737
+    availableCarb_g: 52.7
   glycemic:
-    gi: 40
-    gl: 19
+    gi: 43
+    gl: 23
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 58
   nutriScore:
     grade: C
     points: 5
@@ -171,63 +171,63 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.2
-    nr: 36.9
-    lim: 24.7
+    nrf: 9.1
+    nr: 32.9
+    lim: 23.8
     penalties:
-      satFat: 14.6
-      freeSugar: 0.7
-      sodium: 9.3
+      satFat: 14.5
+      freeSugar: 0.2
+      sodium: 9.1
     coverage: 0.86
     energySources:
       - name: "Comté or Gruyère cheese"
-        pct: 49
+        pct: 50
       - name: "whole-wheat baguette"
-        pct: 19
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 99
-    calcium: 83
-    manganese: 76
-    phosphorus: 72
+    copper: 98
+    calcium: 77
+    phosphorus: 70
     vitB12: 59
-    zinc: 50
-    riboflavin: 48
-    selenium: 44
-    thiamin: 34
-    vitE: 32
-    magnesium: 30
-    vitB6: 27
-    niacin: 21
+    riboflavin: 52
+    selenium: 52
+    zinc: 47
+    thiamin: 42
+    folate: 30
+    magnesium: 26
+    vitB6: 25
+    manganese: 24
+    vitE: 22
+    niacin: 20
     vitC: 18
-    pantothenicAcid: 17
-    iron: 17
-    folate: 16
-    potassium: 15
-    vitK: 14
+    potassium: 14
+    vitK: 11
+    iron: 11
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 29.8
-    ultraProcessedPct: 18.9
+    minimallyProcessedPct: 30.2
+    ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 48.238
+    load: 45.847
     ratios:
-      oligos: 45.846
-      fructose: 4.778
+      oligos: 45.833
+      fructose: 0.028
       polyols: 0
-      lactose: 0.006
+      lactose: 0
     perServing:
-      fructan_g: 8.639
-      gos_g: 0.642
-      excessFructose_g: 0.717
-      lactose_g: 0.006
+      fructan_g: 8.637
+      gos_g: 0.64
+      excessFructose_g: 0.004
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -236,7 +236,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

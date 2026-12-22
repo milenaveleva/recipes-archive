@@ -31,7 +31,7 @@ ingredients:
     item: whole-wheat flour
     note: for dredging
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     eatenFraction: 0.4
     cooking: fried
@@ -63,7 +63,7 @@ ingredients:
     note: for frying
     grams: 276
     milliliters: 300
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.2
     cooking: fried
@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1351
-    protein_g: 29.6
+    energyKcal: 324
+    energyKj: 1357
+    protein_g: 29.8
     fat_g: 19
-    satFat_g: 2.2
+    satFat_g: 2.4
     carbs_g: 9.5
-    fiber_g: 1.3
-    sugar_g: 1.1
+    fiber_g: 1.4
+    sugar_g: 1
     sodium_mg: 677
-    availableCarb_g: 8.2
+    availableCarb_g: 8.1
   glycemic:
     gi: 41
     gl: 3
@@ -134,7 +134,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: B
     points: 1
@@ -142,18 +142,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 5
     band: moderate
-    nrf: 36.3
-    nr: 49.1
-    lim: 12.8
+    nrf: 36.7
+    nr: 49.7
+    lim: 13
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0.2
       sodium: 9.1
     coverage: 1
@@ -167,10 +167,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 46
+    vitE: 48
     vitK: 37
+    manganese: 20
+    magnesium: 14
     potassium: 14
-    magnesium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -180,9 +181,9 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.096
+    load: 2.093
     ratios:
-      oligos: 1.842
+      oligos: 1.84
       fructose: 0.116
       polyols: 0
       lactose: 0.391
@@ -200,7 +201,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

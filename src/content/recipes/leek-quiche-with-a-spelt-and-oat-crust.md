@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: leeks
     grams: 300
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: baked
   - raw: 1 clove garlic
@@ -128,80 +128,83 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1068
-    protein_g: 9.7
-    fat_g: 12.6
+    energyKcal: 265
+    energyKj: 1108
+    protein_g: 9.9
+    fat_g: 12.7
     satFat_g: 5
-    carbs_g: 27
-    fiber_g: 3.8
-    sugar_g: 3.1
-    sodium_mg: 177
-    availableCarb_g: 23.2
+    carbs_g: 29.2
+    fiber_g: 3.6
+    sugar_g: 3
+    sodium_mg: 183
+    availableCarb_g: 25.6
   glycemic:
-    gi: 55
-    gl: 13
-    giBand: low
+    gi: 60
+    gl: 15
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 34
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 3
     band: low
-    nrf: 24.8
-    nr: 37.5
-    lim: 12.7
+    nrf: 25.4
+    nr: 37.8
+    lim: 12.4
     penalties:
-      satFat: 9.7
+      satFat: 9.4
       freeSugar: 0
       sodium: 3
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 26
+        pct: 25
       - name: "quick-cooking rolled oats"
-        pct: 17
-      - name: "Edam cheese"
         pct: 16
+      - name: "plain cream cheese"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitK: 20
+    iron: 14
+    magnesium: 13
+    selenium: 12
+    vitA: 11
     calcium: 11
-    iron: 11
-    magnesium: 11
-    selenium: 11
-    vitA: 10
+    vitE: 10
     riboflavin: 10
+    manganese: 10
   processing:
-    minimallyProcessedPct: 64.7
-    ultraProcessedPct: 4.5
+    minimallyProcessedPct: 66
+    ultraProcessedPct: 4.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.825
+    load: 11.018
     ratios:
-      oligos: 6.175
+      oligos: 10.369
       fructose: 0.903
       polyols: 0
       lactose: 0.396
     perServing:
-      fructan_g: 1.199
-      gos_g: 0.152
+      fructan_g: 2.011
+      gos_g: 0.178
       excessFructose_g: 0.135
       lactose_g: 0.396
       sorbitol_g: 0
@@ -210,6 +213,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

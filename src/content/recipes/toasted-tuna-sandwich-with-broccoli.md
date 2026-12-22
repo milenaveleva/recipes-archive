@@ -23,7 +23,7 @@ ingredients:
     item: canned tuna in water
     note: drained
     grams: 150
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: high
     cooking: grilled
   - raw: 4 slices whole-wheat bread
@@ -101,20 +101,20 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1666
-    protein_g: 35
-    fat_g: 14.4
+    energyKcal: 383
+    energyKj: 1602
+    protein_g: 31.7
+    fat_g: 14.3
     satFat_g: 5.6
     carbs_g: 32.2
     fiber_g: 5
     sugar_g: 3.6
-    sodium_mg: 840
+    sodium_mg: 820
     availableCarb_g: 27.1
   glycemic:
-    gi: 54
+    gi: 56
     gl: 15
-    giBand: low
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -126,54 +126,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 34.1
-    nr: 51.6
-    lim: 17.5
+    nrf: 34.4
+    nr: 52.3
+    lim: 17.9
     penalties:
-      satFat: 7
-      freeSugar: 1.3
-      sodium: 9.2
+      satFat: 7.3
+      freeSugar: 1.4
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 44
+        pct: 46
       - name: "Edam cheese"
         pct: 23
       - name: "canned tuna in water"
-        pct: 20
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 152
-    vitB12: 115
-    niacin: 75
+    selenium: 137
+    vitB12: 89
     manganese: 71
+    niacin: 68
     vitK: 34
-    phosphorus: 34
+    phosphorus: 33
     copper: 27
+    thiamin: 26
+    vitB6: 26
     calcium: 26
-    thiamin: 25
-    zinc: 25
-    vitB6: 23
-    riboflavin: 22
-    magnesium: 22
-    vitE: 21
+    zinc: 26
+    riboflavin: 23
+    magnesium: 21
+    vitE: 20
+    iron: 19
     vitC: 16
-    iron: 16
-    folate: 15
     pantothenicAcid: 14
-    vitD: 12
-    potassium: 10
+    folate: 13
   processing:
-    minimallyProcessedPct: 10.2
-    ultraProcessedPct: 47.1
+    minimallyProcessedPct: 10.7
+    ultraProcessedPct: 49
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -200,7 +198,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

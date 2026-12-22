@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 400
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
@@ -159,80 +159,80 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 850
-    energyKj: 3555
-    protein_g: 72
-    fat_g: 31.9
-    satFat_g: 9.3
+    energyKcal: 713
+    energyKj: 2982
+    protein_g: 31.8
+    fat_g: 33.9
+    satFat_g: 9.7
     carbs_g: 71.4
     fiber_g: 5.3
     sugar_g: 6.2
-    sodium_mg: 939
+    sodium_mg: 947
     availableCarb_g: 66.1
   glycemic:
-    gi: 51
-    gl: 34
-    giBand: low
-    glBand: medium
+    gi: 63
+    gl: 41
+    giBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
-    nr: 38.5
-    lim: 11
+    score: 2
+    band: poor
+    nrf: 19.6
+    nr: 33.1
+    lim: 13.5
     penalties:
-      satFat: 5.5
-      freeSugar: 0.7
-      sodium: 4.8
-    coverage: 0.57
+      satFat: 6.8
+      freeSugar: 0.8
+      sodium: 5.8
+    coverage: 0.55
     energySources:
-      - name: "salmon fillet"
-        pct: 41
       - name: "short-grain brown rice"
-        pct: 32
+        pct: 38
+      - name: "salmon fillet"
+        pct: 29
       - name: "cream cheese"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 802
-    niacin: 150
-    selenium: 150
-    phosphorus: 79
-    pantothenicAcid: 71
-    riboflavin: 61
-    vitB6: 60
-    magnesium: 50
-    thiamin: 48
-    choline: 44
-    copper: 35
-    potassium: 33
+    vitB12: 162
+    niacin: 62
+    selenium: 55
+    vitB6: 46
+    phosphorus: 46
+    vitD: 44
+    magnesium: 42
+    pantothenicAcid: 41
+    vitE: 32
+    riboflavin: 31
     vitK: 28
-    iron: 22
-    vitE: 21
-    zinc: 18
-    vitA: 16
-    folate: 13
-    manganese: 13
-    vitC: 11
-    calcium: 11
+    thiamin: 24
+    copper: 24
+    potassium: 20
+    vitA: 18
+    iron: 18
+    folate: 17
+    choline: 17
+    vitC: 15
+    zinc: 11
+    manganese: 11
   processing:
-    minimallyProcessedPct: 50.2
-    ultraProcessedPct: 1
-    band: moderately-processed
+    minimallyProcessedPct: 89.1
+    ultraProcessedPct: 1.2
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

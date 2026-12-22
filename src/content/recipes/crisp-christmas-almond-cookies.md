@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: buckwheat flour
     grams: 90
-    fdcId: 170687
+    fdcId: 89000161
     matchConfidence: medium
     cooking: baked
   - raw: 100 g almond flour
@@ -82,14 +82,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 110
-    energyKj: 462
-    protein_g: 3
+    energyKj: 460
+    protein_g: 3.1
     fat_g: 7.5
     satFat_g: 0.9
-    carbs_g: 8.9
-    fiber_g: 1.6
-    sugar_g: 2.6
-    sodium_mg: 15
+    carbs_g: 8.6
+    fiber_g: 1.3
+    sugar_g: 2.4
+    sodium_mg: 14
     availableCarb_g: 7.3
   glycemic:
     gi: 55
@@ -112,11 +112,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.9
-    nr: 43.2
-    lim: 8.3
+    nrf: 32.7
+    nr: 40.8
+    lim: 8.2
     penalties:
-      satFat: 4
+      satFat: 3.9
       freeSugar: 3.7
       sodium: 0.6
     coverage: 1
@@ -124,16 +124,13 @@ nutrition:
       - name: "almond flour"
         pct: 46
       - name: "buckwheat flour"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 17
-    copper: 14
-    manganese: 14
-    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -143,15 +140,15 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.038
+    load: 1.033
     ratios:
-      oligos: 0.244
+      oligos: 0.241
       fructose: 0.866
-      polyols: 0.05
+      polyols: 0.047
       lactose: 0.001
     perServing:
-      fructan_g: 0.063
-      gos_g: 0.011
+      fructan_g: 0.062
+      gos_g: 0.01
       excessFructose_g: 0.13
       lactose_g: 0.001
       sorbitol_g: 0.003
@@ -163,10 +160,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

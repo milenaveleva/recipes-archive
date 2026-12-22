@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 23
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp honey
@@ -171,14 +171,14 @@ nutrition:
   perServing:
     energyKcal: 211
     energyKj: 884
-    protein_g: 7
+    protein_g: 6.8
     fat_g: 7.5
     satFat_g: 1.3
-    carbs_g: 29.9
+    carbs_g: 30
     fiber_g: 5
     sugar_g: 2
     sodium_mg: 248
-    availableCarb_g: 24.9
+    availableCarb_g: 25.1
   glycemic:
     gi: 67
     gl: 17
@@ -186,7 +186,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -200,8 +200,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28
-    nr: 36.8
+    nrf: 27.8
+    nr: 36.6
     lim: 8.8
     penalties:
       satFat: 3.1
@@ -220,15 +220,15 @@ nutrition:
   micronutrients:
     manganese: 56
     copper: 25
-    folate: 19
-    thiamin: 18
     selenium: 18
-    niacin: 17
+    thiamin: 17
+    niacin: 16
     magnesium: 14
     zinc: 14
+    pantothenicAcid: 13
     phosphorus: 13
-    pantothenicAcid: 12
-    riboflavin: 11
+    folate: 12
+    riboflavin: 10
     vitB6: 10
   processing:
     minimallyProcessedPct: 95
@@ -239,15 +239,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.828
+    load: 1.839
     ratios:
-      oligos: 1.655
+      oligos: 1.666
       fructose: 0.322
       polyols: 0.024
       lactose: 0
     perServing:
-      fructan_g: 0.368
-      gos_g: 0.126
+      fructan_g: 0.37
+      gos_g: 0.128
       excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0.002

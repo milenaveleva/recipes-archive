@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: parsley root
     grams: 150
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -168,7 +168,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1½ tsp honey
@@ -203,45 +203,45 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1745
-    protein_g: 15.1
-    fat_g: 16.1
-    satFat_g: 2.3
-    carbs_g: 56.8
-    fiber_g: 9
-    sugar_g: 15.5
+    energyKcal: 416
+    energyKj: 1742
+    protein_g: 15.4
+    fat_g: 16.2
+    satFat_g: 2.5
+    carbs_g: 56
+    fiber_g: 8.1
+    sugar_g: 14.8
     sodium_mg: 954
-    availableCarb_g: 46.9
+    availableCarb_g: 47
   glycemic:
-    gi: 58
-    gl: 27
+    gi: 59
+    gl: 28
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 8
     band: high
-    nrf: 67.7
-    nr: 82.1
-    lim: 14.4
+    nrf: 71.7
+    nr: 86.4
+    lim: 14.6
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 1.7
-      sodium: 9.9
+      sodium: 10
     coverage: 1
     energySources:
       - name: "whole-wheat bread rolls"
@@ -254,27 +254,27 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 112
-    manganese: 79
-    vitK: 73
-    copper: 54
-    vitE: 51
+    manganese: 77
+    vitK: 66
+    vitE: 56
+    copper: 51
+    vitC: 44
     selenium: 44
-    riboflavin: 34
-    vitC: 33
-    thiamin: 31
-    niacin: 28
-    phosphorus: 27
-    vitB6: 26
-    pantothenicAcid: 25
-    magnesium: 24
-    potassium: 24
-    folate: 22
-    iron: 22
-    zinc: 22
+    riboflavin: 32
+    thiamin: 29
+    phosphorus: 26
+    magnesium: 25
+    potassium: 25
+    niacin: 24
+    pantothenicAcid: 24
+    vitB6: 24
+    iron: 24
+    zinc: 21
+    folate: 18
     choline: 18
-    calcium: 13
+    calcium: 14
   processing:
-    minimallyProcessedPct: 69.5
+    minimallyProcessedPct: 69.4
     ultraProcessedPct: 29.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -282,19 +282,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.889
+    load: 14.245
     ratios:
-      oligos: 9.511
-      fructose: 3.937
-      polyols: 4.747
+      oligos: 9.015
+      fructose: 4.187
+      polyols: 5.516
       lactose: 0.071
     perServing:
-      fructan_g: 1.759
-      gos_g: 0.29
-      excessFructose_g: 0.59
+      fructan_g: 1.662
+      gos_g: 0.288
+      excessFructose_g: 0.628
       lactose_g: 0.071
       sorbitol_g: 0.055
-      mannitol_g: 1.844
+      mannitol_g: 2.151
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

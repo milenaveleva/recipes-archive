@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 20
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 350 g whole-grain spelt flour
@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 140
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 2 eggs (1 for the dough, 1 for brushing)
@@ -113,30 +113,30 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1008
-    protein_g: 6
-    fat_g: 10.3
+    energyKcal: 242
+    energyKj: 1010
+    protein_g: 5.8
+    fat_g: 10.4
     satFat_g: 1.5
     carbs_g: 33.2
-    fiber_g: 2.9
+    fiber_g: 3.7
     sugar_g: 8.1
     sodium_mg: 27
-    availableCarb_g: 30.3
+    availableCarb_g: 29.5
   glycemic:
     gi: 62
-    gl: 19
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 48
   nutriScore:
     grade: C
     points: 3
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
@@ -144,14 +144,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.9
-    nr: 23.5
-    lim: 9.6
+    nrf: 15.7
+    nr: 25.3
+    lim: 9.5
     penalties:
       satFat: 3.2
       freeSugar: 5.9
       sodium: 0.5
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 34
@@ -162,9 +162,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 26
-    selenium: 15
+    manganese: 24
     vitE: 10
+    magnesium: 10
+    copper: 10
   processing:
     minimallyProcessedPct: 96.9
     ultraProcessedPct: 3.1
@@ -174,16 +175,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.981
+    load: 3.963
     ratios:
-      oligos: 1.85
-      fructose: 3.052
+      oligos: 1.878
+      fructose: 3.021
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.335
-      gos_g: 0.22
-      excessFructose_g: 0.458
+      fructan_g: 0.34
+      gos_g: 0.223
+      excessFructose_g: 0.453
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -204,7 +205,6 @@ nutrition:
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

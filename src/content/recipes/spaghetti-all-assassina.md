@@ -34,7 +34,7 @@ ingredients:
     item: passata
     note: sieved tomatoes
     grams: 400
-    fdcId: 170460
+    fdcId: 82020170
     matchConfidence: medium
     cooking: boiled
   - raw: 70 g tomato paste
@@ -84,24 +84,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1933
-    protein_g: 13.9
+    energyKcal: 472
+    energyKj: 1974
+    protein_g: 13.7
     fat_g: 16.4
     satFat_g: 2.3
-    carbs_g: 72.5
-    fiber_g: 10.2
-    sugar_g: 9.5
-    sodium_mg: 624
-    availableCarb_g: 62.2
+    carbs_g: 73.5
+    fiber_g: 9.9
+    sugar_g: 7.9
+    sodium_mg: 764
+    availableCarb_g: 63.6
   glycemic:
-    gi: 47
+    gi: 46
     gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: B
     points: 2
@@ -116,43 +116,43 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 43.3
-    lim: 9.1
+    nrf: 32.8
+    nr: 42.8
+    lim: 10.1
     penalties:
-      satFat: 2.5
-      freeSugar: 0.8
-      sodium: 5.9
+      satFat: 2.4
+      freeSugar: 0.6
+      sodium: 7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 61
+        pct: 60
       - name: "extra virgin olive oil"
         pct: 26
       - name: "passata"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 117
-    manganese: 117
-    copper: 82
-    niacin: 39
-    vitE: 34
-    magnesium: 28
-    iron: 26
-    zinc: 26
-    vitB6: 24
+    selenium: 116
+    manganese: 116
+    copper: 66
+    niacin: 38
+    vitE: 36
+    magnesium: 30
+    vitB6: 27
+    thiamin: 25
+    zinc: 25
     phosphorus: 24
-    vitC: 23
-    pantothenicAcid: 22
-    thiamin: 19
-    riboflavin: 19
-    potassium: 16
+    potassium: 24
+    vitC: 21
+    pantothenicAcid: 19
+    iron: 19
+    riboflavin: 17
     vitK: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 88.7
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -160,14 +160,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.04
+    load: 5.052
     ratios:
-      oligos: 4.781
+      oligos: 4.792
       fructose: 0.506
       polyols: 0.013
       lactose: 0
     perServing:
-      fructan_g: 0.999
+      fructan_g: 1.002
       gos_g: 0.068
       excessFructose_g: 0.076
       lactose_g: 0

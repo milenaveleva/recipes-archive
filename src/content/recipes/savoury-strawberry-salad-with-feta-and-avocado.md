@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 200
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 100 g radishes
@@ -117,24 +117,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1889
-    protein_g: 12.8
-    fat_g: 37.5
+    energyKcal: 450
+    energyKj: 1881
+    protein_g: 13.7
+    fat_g: 37.3
     satFat_g: 10.8
-    carbs_g: 20.2
-    fiber_g: 7.2
-    sugar_g: 11.2
-    sodium_mg: 1053
-    availableCarb_g: 12.9
+    carbs_g: 19.3
+    fiber_g: 7.9
+    sugar_g: 10.4
+    sodium_mg: 1116
+    availableCarb_g: 11.3
   glycemic:
-    gi: 27
+    gi: 26
     gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 57
   nutriScore:
     grade: C
     points: 3
@@ -142,52 +142,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 38.8
-    nr: 62.1
-    lim: 23.4
+    nrf: 38.9
+    nr: 62.9
+    lim: 24.1
     penalties:
       satFat: 12
       freeSugar: 1.3
-      sodium: 10.1
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "feta cheese"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "pecans"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 120
-    vitC: 86
-    vitA: 50
-    manganese: 50
-    riboflavin: 47
-    copper: 37
+    vitC: 78
+    manganese: 57
+    riboflavin: 48
+    copper: 41
     vitB12: 35
-    folate: 33
-    vitB6: 31
+    folate: 34
     pantothenicAcid: 30
-    thiamin: 25
-    phosphorus: 24
-    zinc: 24
-    vitE: 23
-    calcium: 22
-    potassium: 18
-    selenium: 17
-    iron: 15
-    magnesium: 15
-    niacin: 14
+    magnesium: 30
+    vitB6: 29
+    vitA: 28
+    zinc: 27
+    calcium: 26
+    phosphorus: 25
+    vitE: 24
+    potassium: 23
+    thiamin: 20
+    iron: 19
+    selenium: 16
+    vitK: 15
+    niacin: 12
   processing:
-    minimallyProcessedPct: 70.1
+    minimallyProcessedPct: 70
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -195,16 +195,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.783
+    load: 5.187
     ratios:
-      oligos: 0.562
-      fructose: 5.195
+      oligos: 0.301
+      fructose: 4.728
       polyols: 0.3
       lactose: 0.015
     perServing:
       fructan_g: 0.067
-      gos_g: 0.07
-      excessFructose_g: 0.779
+      gos_g: 0.018
+      excessFructose_g: 0.709
       lactose_g: 0.015
       sorbitol_g: 0.07
       mannitol_g: 0.05

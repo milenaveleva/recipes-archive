@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 150
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 7 tbsp extra virgin olive oil
@@ -67,16 +67,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 281
-    protein_g: 0.9
-    fat_g: 3.8
+    energyKcal: 69
+    energyKj: 287
+    protein_g: 1
+    fat_g: 3.9
     satFat_g: 0.5
     carbs_g: 7.9
-    fiber_g: 0.7
-    sugar_g: 2.7
+    fiber_g: 0.8
+    sugar_g: 2.6
     sodium_mg: 6
-    availableCarb_g: 7.2
+    availableCarb_g: 7.1
   glycemic:
     gi: 65
     gl: 5
@@ -86,8 +86,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -98,19 +98,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.6
-    nr: 20.5
-    lim: 11.9
+    nrf: 9
+    nr: 20.7
+    lim: 11.7
     penalties:
-      satFat: 4
-      freeSugar: 7.5
+      satFat: 3.9
+      freeSugar: 7.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 47
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 31
       - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -124,14 +124,14 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.215
+    load: 1.214
     ratios:
-      oligos: 0.278
+      oligos: 0.276
       fructose: 1.076
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.063
+      fructan_g: 0.062
       gos_g: 0.02
       excessFructose_g: 0.161
       lactose_g: 0
@@ -144,7 +144,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

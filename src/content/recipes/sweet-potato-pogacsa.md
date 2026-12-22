@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 25
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 400 g whole-wheat flour
@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 400
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 1 egg yolk
@@ -93,76 +93,84 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1260
-    protein_g: 6.7
-    fat_g: 16.6
+    energyKcal: 310
+    energyKj: 1297
+    protein_g: 6.9
+    fat_g: 16.7
     satFat_g: 2.4
-    carbs_g: 33.8
-    fiber_g: 4.3
-    sugar_g: 2
+    carbs_g: 34
+    fiber_g: 4.8
+    sugar_g: 1.6
     sodium_mg: 394
-    availableCarb_g: 29.4
+    availableCarb_g: 29.1
   glycemic:
     gi: 67
-    gl: 20
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.8
-    nr: 30.7
-    lim: 9.9
+    score: 2
+    band: poor
+    nrf: 19.7
+    nr: 29.3
+    lim: 9.6
     penalties:
-      satFat: 4.1
+      satFat: 3.9
       freeSugar: 0.2
-      sodium: 5.7
-    coverage: 0.97
+      sodium: 5.5
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 46
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 43
       - name: "sweet potato"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 18
+    manganese: 65
+    copper: 24
+    thiamin: 19
+    selenium: 19
+    vitE: 17
+    niacin: 15
+    zinc: 15
     magnesium: 14
-    iron: 13
+    phosphorus: 13
+    pantothenicAcid: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 98.9
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 99
+    ultraProcessedPct: 1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.087
+    load: 2.096
     ratios:
-      oligos: 2.034
+      oligos: 2.044
       fructose: 0.104
-      polyols: 0.001
+      polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.455
-      gos_g: 0.144
+      fructan_g: 0.456
+      gos_g: 0.146
       excessFructose_g: 0.016
       lactose_g: 0.001
       sorbitol_g: 0
@@ -173,6 +181,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

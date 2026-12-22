@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: grated mozzarella or cheddar
     grams: 100
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 200 g cherry tomatoes, halved
@@ -150,24 +150,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1814
-    protein_g: 22.5
-    fat_g: 25.5
+    energyKcal: 427
+    energyKj: 1785
+    protein_g: 21.9
+    fat_g: 25.2
     satFat_g: 10.1
-    carbs_g: 29.1
+    carbs_g: 28.7
     fiber_g: 5
     sugar_g: 6.6
-    sodium_mg: 1168
-    availableCarb_g: 24.3
+    sodium_mg: 1152
+    availableCarb_g: 23.9
   glycemic:
-    gi: 54
+    gi: 55
     gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 6
@@ -183,37 +183,37 @@ nutrition:
     score: 2
     band: poor
     nrf: 19.3
-    nr: 43.4
-    lim: 24.2
+    nr: 43.7
+    lim: 24.4
     penalties:
-      satFat: 11.7
-      freeSugar: 0.7
+      satFat: 11.9
+      freeSugar: 0.8
       sodium: 11.7
     coverage: 0.94
     energySources:
       - name: "slices stale whole-wheat bread"
-        pct: 25
+        pct: 26
       - name: "feta"
         pct: 21
       - name: "eggs"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 63
+    selenium: 60
+    riboflavin: 52
     manganese: 52
-    riboflavin: 51
-    vitB12: 36
-    phosphorus: 32
+    vitB12: 34
+    phosphorus: 31
     zinc: 28
-    calcium: 27
     pantothenicAcid: 26
     choline: 25
+    calcium: 25
     thiamin: 24
-    iron: 24
     vitB6: 23
+    iron: 23
     copper: 23
-    vitA: 18
+    vitA: 20
     vitE: 18
     niacin: 16
     vitC: 15
@@ -221,8 +221,8 @@ nutrition:
     magnesium: 15
     vitK: 10
   processing:
-    minimallyProcessedPct: 30.7
-    ultraProcessedPct: 30.4
+    minimallyProcessedPct: 31.2
+    ultraProcessedPct: 30.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

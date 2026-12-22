@@ -83,7 +83,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 320
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: boiled
   - raw: 2 eggs
@@ -121,7 +121,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp salt, for the dumpling dough
@@ -193,16 +193,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2291
-    protein_g: 22.7
-    fat_g: 18.6
-    satFat_g: 2.7
-    carbs_g: 80.8
-    fiber_g: 18.2
-    sugar_g: 9.5
-    sodium_mg: 1071
-    availableCarb_g: 62.5
+    energyKcal: 568
+    energyKj: 2376
+    protein_g: 24.4
+    fat_g: 18.8
+    satFat_g: 2.9
+    carbs_g: 80.5
+    fiber_g: 18.8
+    sugar_g: 8.6
+    sodium_mg: 1073
+    availableCarb_g: 61.6
   glycemic:
     gi: 60
     gl: 37
@@ -218,69 +218,69 @@ nutrition:
     version: "2023"
     coverage: 0.95
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 8
     band: high
-    nrf: 76
-    nr: 87.1
-    lim: 11.1
+    nrf: 74.4
+    nr: 85.2
+    lim: 10.9
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 8.5
+      sodium: 8.2
     coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
-      - name: "Brussels sprouts"
-        pct: 11
+        pct: 52
       - name: "sunflower oil"
         pct: 11
+      - name: "Brussels sprouts"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 246
+    vitK: 247
     vitC: 179
+    manganese: 161
+    copper: 68
+    selenium: 54
     vitE: 49
-    magnesium: 38
-    manganese: 37
+    thiamin: 44
+    vitB6: 41
+    magnesium: 41
+    phosphorus: 38
+    zinc: 37
+    niacin: 36
     iron: 36
-    vitB6: 29
-    copper: 28
+    riboflavin: 31
+    folate: 29
     vitA: 27
     potassium: 27
-    riboflavin: 24
-    folate: 23
-    selenium: 20
-    thiamin: 18
-    pantothenicAcid: 17
-    choline: 17
-    phosphorus: 16
-    zinc: 13
-    niacin: 11
+    pantothenicAcid: 25
+    choline: 21
     calcium: 10
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 3.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.207
+    load: 15.188
     ratios:
-      oligos: 13.766
+      oligos: 13.747
       fructose: 1.664
       polyols: 1.128
       lactose: 0.09
     perServing:
-      fructan_g: 2.704
-      gos_g: 0.465
+      fructan_g: 2.699
+      gos_g: 0.463
       excessFructose_g: 0.25
       lactose_g: 0.09
       sorbitol_g: 0.226

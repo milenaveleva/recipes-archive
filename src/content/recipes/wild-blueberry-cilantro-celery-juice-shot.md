@@ -67,7 +67,7 @@ ingredients:
     item: orange, peeled
     note: optional
     grams: 65
-    fdcId: 169918
+    fdcId: 169097
     matchConfidence: high
     cooking: raw
     prep: juiced
@@ -84,23 +84,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 55
-    energyKj: 230
-    protein_g: 1.6
+    energyKj: 231
+    protein_g: 1.7
     fat_g: 0.4
     satFat_g: 0.1
     carbs_g: 10.6
     fiber_g: 0.6
-    sugar_g: 9.6
+    sugar_g: 9.7
     sodium_mg: 41
-    availableCarb_g: 9.7
+    availableCarb_g: 9.8
   glycemic:
-    gi: 60
-    gl: 6
-    giBand: medium
+    gi: 53
+    gl: 5
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 43
   nutriScore:
     grade: B
     points: 1
@@ -108,18 +108,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 92.8
-    nr: 131.6
+    nrf: 99.3
+    nr: 138
     lim: 38.8
     penalties:
-      satFat: 0.7
-      freeSugar: 34.9
+      satFat: 0.6
+      freeSugar: 35
       sodium: 3.2
     coverage: 1
     energySources:
@@ -134,9 +134,9 @@ nutrition:
   micronutrients:
     manganese: 68
     vitK: 51
-    vitC: 36
+    vitC: 39
     copper: 12
-    folate: 10
+    folate: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -146,16 +146,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.207
+    load: 3.287
     ratios:
-      oligos: 0.177
-      fructose: 1.745
+      oligos: 0.18
+      fructose: 1.823
       polyols: 1.374
       lactose: 0
     perServing:
-      fructan_g: 0.025
+      fructan_g: 0.026
       gos_g: 0.01
-      excessFructose_g: 0.262
+      excessFructose_g: 0.273
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0.264
@@ -165,6 +165,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -23,7 +23,7 @@ ingredients:
     unit: kg
     item: mixed sea fish
     grams: 1000
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: boiled
   - raw: 500 g mixed seafood (mussels, shrimp, crab)
@@ -138,15 +138,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2113
+    energyKcal: 490
+    energyKj: 2050
     protein_g: 72
-    fat_g: 13.4
-    satFat_g: 2.4
+    fat_g: 13
+    satFat_g: 2.3
     carbs_g: 21.3
     fiber_g: 3.3
     sugar_g: 6.4
-    sodium_mg: 2325
+    sodium_mg: 2350
     availableCarb_g: 17.9
   glycemic:
     gi: 31
@@ -163,55 +163,54 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 52.7
-    nr: 75.1
-    lim: 22.4
+    nrf: 51.9
+    nr: 75.2
+    lim: 23.2
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 20
+      sodium: 20.9
     coverage: 1
     energySources:
       - name: "mixed sea fish"
-        pct: 41
+        pct: 39
       - name: "mixed seafood"
         pct: 21
       - name: "fish stock"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 247
-    selenium: 224
-    copper: 130
-    manganese: 102
-    niacin: 77
+    vitB12: 166
+    copper: 122
+    manganese: 100
+    selenium: 88
     vitK: 71
-    phosphorus: 66
-    vitB6: 54
-    choline: 54
-    riboflavin: 42
-    potassium: 39
-    vitE: 38
-    vitC: 37
-    magnesium: 35
-    iron: 34
-    zinc: 33
-    thiamin: 27
-    folate: 24
+    niacin: 50
+    vitE: 37
+    potassium: 37
+    vitC: 35
+    iron: 33
+    magnesium: 31
+    riboflavin: 29
+    phosphorus: 29
+    vitB6: 25
+    choline: 25
+    zinc: 23
     calcium: 21
-    vitA: 20
-    pantothenicAcid: 17
-    vitD: 10
+    folate: 20
+    vitA: 19
+    thiamin: 14
+    pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 87.3
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,11 +238,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

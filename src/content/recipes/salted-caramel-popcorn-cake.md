@@ -70,7 +70,7 @@ ingredients:
     item: sunflower oil
     grams: 73.7
     milliliters: 80
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.7
     cooking: fried
@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 12
-    fdcId: 172803
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp salt
@@ -103,15 +103,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 669
-    energyKj: 2801
+    energyKj: 2799
     protein_g: 12.6
     fat_g: 40.8
     satFat_g: 6.2
     carbs_g: 67
     fiber_g: 4.9
     sugar_g: 33.8
-    sodium_mg: 367
-    availableCarb_g: 62.1
+    sodium_mg: 340
+    availableCarb_g: 62
   glycemic:
     gi: 64
     gl: 39
@@ -133,13 +133,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.8
-    nr: 21.7
-    lim: 16.9
+    nrf: 5.2
+    nr: 22
+    lim: 16.8
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 9.9
-      sodium: 2.4
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -152,10 +152,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 64
-    vitE: 47
+    vitE: 48
     selenium: 43
     copper: 29
-    phosphorus: 21
+    phosphorus: 28
     riboflavin: 20
     choline: 20
     zinc: 19
@@ -195,7 +195,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

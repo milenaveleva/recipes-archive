@@ -62,7 +62,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -80,7 +80,7 @@ ingredients:
     item: Grana Padano
     note: grated
     grams: 20
-    fdcId: 96162410
+    fdcId: 82012123
     matchConfidence: medium
     cooking: raw
   - raw: 30 g mixed salad leaves
@@ -114,16 +114,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1780
+    energyKcal: 426
+    energyKj: 1781
     protein_g: 21.8
     fat_g: 19.5
-    satFat_g: 5.7
-    carbs_g: 41.7
+    satFat_g: 5.6
+    carbs_g: 41.8
     fiber_g: 6.2
     sugar_g: 4.5
-    sodium_mg: 816
-    availableCarb_g: 35.4
+    sodium_mg: 800
+    availableCarb_g: 35.6
   glycemic:
     gi: 69
     gl: 24
@@ -144,16 +144,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 6
-    band: moderate
-    nrf: 46
-    nr: 61.1
-    lim: 15.1
+    score: 7
+    band: high
+    nrf: 46.8
+    nr: 61.7
+    lim: 14.8
     penalties:
       satFat: 6.6
       freeSugar: 0.1
-      sodium: 8.3
-    coverage: 0.97
+      sodium: 8.2
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 36
@@ -164,7 +164,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 128
+    vitK: 129
     selenium: 58
     vitC: 53
     choline: 50
@@ -173,20 +173,20 @@ nutrition:
     copper: 40
     pantothenicAcid: 36
     vitB12: 32
+    vitA: 29
     phosphorus: 28
-    vitA: 26
-    vitE: 25
+    vitE: 27
     iron: 25
     potassium: 25
     folate: 22
     manganese: 22
     magnesium: 20
     zinc: 20
-    calcium: 19
+    calcium: 18
     thiamin: 16
     niacin: 15
   processing:
-    minimallyProcessedPct: 90.8
+    minimallyProcessedPct: 90.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,7 +214,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -222,7 +221,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

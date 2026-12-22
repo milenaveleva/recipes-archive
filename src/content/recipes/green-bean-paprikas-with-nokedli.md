@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 600
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: boiled
   - raw: 2 onions
@@ -114,7 +114,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp sweet paprika
@@ -159,24 +159,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 526
-    energyKj: 2203
-    protein_g: 21.4
-    fat_g: 16.2
-    satFat_g: 2.2
-    carbs_g: 76.6
-    fiber_g: 15.1
-    sugar_g: 8
-    sodium_mg: 1208
-    availableCarb_g: 61.6
+    energyKcal: 538
+    energyKj: 2250
+    protein_g: 21.5
+    fat_g: 16.4
+    satFat_g: 2.4
+    carbs_g: 79.4
+    fiber_g: 15.5
+    sugar_g: 10.3
+    sodium_mg: 1215
+    availableCarb_g: 63.9
   glycemic:
-    gi: 59
-    gl: 36
+    gi: 57
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -184,51 +184,51 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.2
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.4
-    nr: 58.5
+    score: 7
+    band: high
+    nrf: 46.9
+    nr: 59
     lim: 12.2
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0
-      sodium: 10
+      sodium: 9.8
     coverage: 0.96
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 55
       - name: "sunflower oil"
         pct: 17
       - name: "green beans"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 137
-    vitK: 58
-    copper: 54
-    vitC: 51
-    selenium: 50
-    magnesium: 40
-    vitE: 38
-    thiamin: 32
-    iron: 31
-    phosphorus: 31
-    zinc: 30
-    niacin: 28
-    vitB6: 23
-    potassium: 22
-    riboflavin: 19
-    vitA: 18
-    pantothenicAcid: 18
-    folate: 16
-    choline: 16
-    calcium: 12
+    manganese: 150
+    vitK: 107
+    copper: 66
+    vitC: 57
+    selenium: 52
+    vitE: 42
+    magnesium: 41
+    thiamin: 40
+    phosphorus: 35
+    niacin: 34
+    vitB6: 34
+    zinc: 34
+    iron: 33
+    riboflavin: 30
+    folate: 24
+    pantothenicAcid: 23
+    choline: 21
+    potassium: 20
+    vitA: 16
+    calcium: 10
   processing:
     minimallyProcessedPct: 95.8
     ultraProcessedPct: 4.2
@@ -238,19 +238,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.055
+    load: 19.18
     ratios:
-      oligos: 18.327
-      fructose: 4.57
-      polyols: 0.795
+      oligos: 18.359
+      fructose: 0.57
+      polyols: 0.98
       lactose: 0.09
     perServing:
-      fructan_g: 3.543
-      gos_g: 0.536
-      excessFructose_g: 0.686
+      fructan_g: 3.548
+      gos_g: 0.537
+      excessFructose_g: 0.086
       lactose_g: 0.09
-      sorbitol_g: 0.195
-      mannitol_g: 0.123
+      sorbitol_g: 0.239
+      mannitol_g: 0.153
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -258,7 +258,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

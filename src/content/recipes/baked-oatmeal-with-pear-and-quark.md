@@ -97,7 +97,7 @@ ingredients:
     item: baking powder
     grams: 4
     milliliters: 4.92892
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for the dish
@@ -114,16 +114,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1811
-    protein_g: 19.4
+    energyKcal: 432
+    energyKj: 1806
+    protein_g: 19.3
     fat_g: 14.5
     satFat_g: 2.3
-    carbs_g: 60.8
+    carbs_g: 60.7
     fiber_g: 7.1
     sugar_g: 27.3
-    sodium_mg: 207
-    availableCarb_g: 52
+    sodium_mg: 168
+    availableCarb_g: 51.9
   glycemic:
     gi: 52
     gl: 27
@@ -143,15 +143,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.4
-    nr: 30.2
-    lim: 10.8
+    score: 3
+    band: low
+    nrf: 21.1
+    nr: 31.5
+    lim: 10.4
     penalties:
       satFat: 2.7
       freeSugar: 6
-      sodium: 2.1
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "fine rolled oats"
@@ -165,19 +165,19 @@ nutrition:
   micronutrients:
     manganese: 106
     copper: 59
-    phosphorus: 34
+    phosphorus: 35
     riboflavin: 27
     selenium: 27
     pantothenicAcid: 21
-    zinc: 21
+    zinc: 20
     magnesium: 19
     vitB12: 17
+    calcium: 16
     thiamin: 15
     vitB6: 14
     folate: 14
-    iron: 13
+    iron: 14
     choline: 12
-    calcium: 11
   processing:
     minimallyProcessedPct: 82.8
     ultraProcessedPct: 6.6
@@ -194,7 +194,7 @@ nutrition:
       polyols: 10.35
       lactose: 2.381
     perServing:
-      fructan_g: 0.251
+      fructan_g: 0.252
       gos_g: 0.153
       excessFructose_g: 4.264
       lactose_g: 2.381

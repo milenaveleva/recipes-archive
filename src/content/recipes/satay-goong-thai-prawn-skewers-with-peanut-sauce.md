@@ -85,7 +85,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 100 ml reduced-fat coconut milk, for the sauce
@@ -116,7 +116,7 @@ ingredients:
     unit: g
     item: smooth peanut butter
     grams: 100
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp honey
@@ -161,18 +161,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1021
-    energyKj: 4270
-    protein_g: 46.9
-    fat_g: 48.4
-    satFat_g: 12.1
-    carbs_g: 108.7
-    fiber_g: 7.2
-    sugar_g: 30.8
-    sodium_mg: 1030
-    availableCarb_g: 101.4
+    energyKcal: 1024
+    energyKj: 4286
+    protein_g: 47
+    fat_g: 49.3
+    satFat_g: 12.6
+    carbs_g: 107.8
+    fiber_g: 6.9
+    sugar_g: 32.8
+    sodium_mg: 801
+    availableCarb_g: 100.9
   glycemic:
-    gi: 57
+    gi: 58
     gl: 58
     giBand: medium
     glBand: high
@@ -193,13 +193,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.6
-    nr: 37.5
-    lim: 14.9
+    nrf: 24
+    nr: 38.2
+    lim: 14.2
     penalties:
-      satFat: 5.9
+      satFat: 6.2
       freeSugar: 4.6
-      sodium: 4.4
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
@@ -211,42 +211,42 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 149
-    vitE: 80
-    niacin: 75
-    copper: 75
-    magnesium: 72
-    selenium: 64
-    vitB6: 46
-    iron: 42
+    manganese: 156
+    vitE: 92
+    niacin: 74
+    magnesium: 71
+    copper: 67
+    vitB6: 43
+    iron: 41
+    thiamin: 40
     phosphorus: 39
-    thiamin: 38
-    pantothenicAcid: 33
-    zinc: 33
-    potassium: 30
-    calcium: 23
-    vitK: 21
+    pantothenicAcid: 34
+    zinc: 32
+    selenium: 31
+    potassium: 29
+    vitK: 22
+    calcium: 22
+    riboflavin: 18
+    folate: 17
     vitC: 15
-    riboflavin: 15
     choline: 12
-    folate: 11
   processing:
-    minimallyProcessedPct: 64.6
+    minimallyProcessedPct: 93.4
     ultraProcessedPct: 1.3
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.426
+    load: 12.428
     ratios:
-      oligos: 6.721
+      oligos: 6.724
       fructose: 8.568
       polyols: 0.498
       lactose: 0
     perServing:
-      fructan_g: 1.348
+      fructan_g: 1.349
       gos_g: 0.125
       excessFructose_g: 1.285
       lactose_g: 0

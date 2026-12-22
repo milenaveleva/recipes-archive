@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 80
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 53 g honey
@@ -124,24 +124,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1499
-    protein_g: 11.3
-    fat_g: 15.4
+    energyKcal: 362
+    energyKj: 1513
+    protein_g: 11.7
+    fat_g: 15.7
     satFat_g: 2.5
-    carbs_g: 45.4
-    fiber_g: 2.3
+    carbs_g: 45
+    fiber_g: 3.7
     sugar_g: 23.9
     sodium_mg: 125
-    availableCarb_g: 43.1
+    availableCarb_g: 41.2
   glycemic:
-    gi: 64
-    gl: 27
+    gi: 63
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: B
     points: 2
@@ -149,15 +149,15 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 32.4
-    lim: 11.8
+    nrf: 24.6
+    nr: 36.3
+    lim: 11.7
     penalties:
       satFat: 3.5
       freeSugar: 6.7
@@ -173,40 +173,41 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 52
-    selenium: 44
-    copper: 36
+    manganese: 48
+    copper: 37
+    selenium: 30
     vitE: 29
-    riboflavin: 23
+    riboflavin: 22
     choline: 18
     phosphorus: 18
     pantothenicAcid: 16
+    magnesium: 16
+    zinc: 15
     vitA: 14
-    zinc: 14
     thiamin: 13
-    vitB6: 12
+    iron: 12
+    niacin: 11
+    vitB6: 11
     vitB12: 11
-    magnesium: 11
-    niacin: 10
   processing:
-    minimallyProcessedPct: 81.5
-    ultraProcessedPct: 18.5
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 18.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.983
+    load: 12.935
     ratios:
-      oligos: 2.877
-      fructose: 5.162
+      oligos: 2.916
+      fructose: 5.095
       polyols: 6.382
       lactose: 0
     perServing:
-      fructan_g: 0.517
-      gos_g: 0.182
-      excessFructose_g: 0.774
+      fructan_g: 0.525
+      gos_g: 0.185
+      excessFructose_g: 0.764
       lactose_g: 0
       sorbitol_g: 1.276
       mannitol_g: 0
@@ -218,12 +219,10 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

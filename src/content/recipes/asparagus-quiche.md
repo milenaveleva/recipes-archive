@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 140
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 4 tbsp iced water
@@ -147,24 +147,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2302
-    protein_g: 20.9
-    fat_g: 38.1
+    energyKcal: 556
+    energyKj: 2326
+    protein_g: 21.6
+    fat_g: 38.5
     satFat_g: 10.4
-    carbs_g: 33.7
-    fiber_g: 4.1
+    carbs_g: 32.9
+    fiber_g: 6.6
     sugar_g: 3.5
-    sodium_mg: 361
-    availableCarb_g: 29.5
+    sodium_mg: 362
+    availableCarb_g: 26.3
   glycemic:
-    gi: 58
-    gl: 17
+    gi: 56
+    gl: 14
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 2
@@ -177,66 +177,66 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
-    nr: 38.1
-    lim: 12.3
+    nrf: 30.2
+    nr: 42.4
+    lim: 12.2
     penalties:
       satFat: 9.4
       freeSugar: 0
-      sodium: 2.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
       - name: "whole-wheat flour"
-        pct: 22
+        pct: 23
       - name: "gouda cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 129
-    manganese: 80
-    selenium: 79
-    copper: 50
+    manganese: 72
+    selenium: 55
+    copper: 52
     vitE: 45
-    riboflavin: 40
+    riboflavin: 39
     phosphorus: 36
-    zinc: 31
+    zinc: 33
+    iron: 30
     choline: 27
     thiamin: 26
     vitA: 25
     folate: 25
-    iron: 25
     pantothenicAcid: 24
-    vitB6: 24
     vitB12: 24
+    magnesium: 22
+    vitB6: 21
     calcium: 21
-    niacin: 17
+    niacin: 18
     vitC: 13
-    magnesium: 13
-    potassium: 11
+    potassium: 12
   processing:
-    minimallyProcessedPct: 71.8
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 10.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.168
+    load: 19.176
     ratios:
-      oligos: 17.675
-      fructose: 2.535
+      oligos: 17.742
+      fructose: 2.418
       polyols: 0.45
       lactose: 0
     perServing:
-      fructan_g: 3.408
-      gos_g: 0.286
-      excessFructose_g: 0.38
+      fructan_g: 3.423
+      gos_g: 0.291
+      excessFructose_g: 0.363
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.09

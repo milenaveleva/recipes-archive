@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 100
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: ½ cucumber
@@ -128,16 +128,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 865
-    energyKj: 3617
-    protein_g: 31.8
+    energyKcal: 864
+    energyKj: 3613
+    protein_g: 32.2
     fat_g: 47.9
     satFat_g: 6.9
-    carbs_g: 87.7
-    fiber_g: 18.6
-    sugar_g: 12.5
-    sodium_mg: 678
-    availableCarb_g: 69
+    carbs_g: 87.2
+    fiber_g: 19
+    sugar_g: 12.1
+    sodium_mg: 709
+    availableCarb_g: 68.2
   glycemic:
     gi: 41
     gl: 28
@@ -153,19 +153,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
     nrf: 51.5
-    nr: 59
-    lim: 7.5
+    nr: 59.2
+    lim: 7.6
     penalties:
       satFat: 4
       freeSugar: 0.1
-      sodium: 3.4
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "white quinoa"
@@ -177,26 +177,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 216
-    vitK: 132
-    copper: 120
-    vitC: 108
-    magnesium: 90
-    folate: 77
-    phosphorus: 58
+    manganese: 219
+    copper: 123
+    vitC: 104
+    magnesium: 98
+    vitK: 79
+    folate: 78
+    phosphorus: 59
     pantothenicAcid: 54
-    zinc: 51
-    thiamin: 49
-    vitB6: 49
-    iron: 48
+    zinc: 52
+    iron: 50
+    vitB6: 48
+    vitE: 47
+    thiamin: 47
     riboflavin: 47
-    vitE: 46
-    potassium: 41
-    vitA: 30
-    selenium: 29
-    niacin: 25
-    calcium: 16
-    choline: 14
+    potassium: 44
+    selenium: 28
+    niacin: 24
+    vitA: 18
+    calcium: 18
+    choline: 12
   processing:
     minimallyProcessedPct: 67.2
     ultraProcessedPct: 0
@@ -206,16 +206,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.471
+    load: 7.224
     ratios:
-      oligos: 5.672
-      fructose: 3.243
+      oligos: 5.542
+      fructose: 3.01
       polyols: 0.356
       lactose: 0
     perServing:
       fructan_g: 0.972
-      gos_g: 0.703
-      excessFructose_g: 0.486
+      gos_g: 0.677
+      excessFructose_g: 0.451
       lactose_g: 0
       sorbitol_g: 0.067
       mannitol_g: 0.075

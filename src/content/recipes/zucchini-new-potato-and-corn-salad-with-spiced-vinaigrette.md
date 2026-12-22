@@ -86,7 +86,7 @@ ingredients:
     item: white wine vinegar
     grams: 30
     milliliters: 29.5736
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp Dijon mustard
@@ -96,7 +96,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp honey
@@ -135,15 +135,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1541
-    protein_g: 12.6
-    fat_g: 21.5
+    energyKcal: 369
+    energyKj: 1543
+    protein_g: 12.7
+    fat_g: 21.6
     satFat_g: 7.4
     carbs_g: 34.6
     fiber_g: 4.2
     sugar_g: 9.1
-    sodium_mg: 1044
+    sodium_mg: 1029
     availableCarb_g: 30.4
   glycemic:
     gi: 58
@@ -167,13 +167,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.8
-    nr: 47.9
-    lim: 23.1
+    nrf: 25.1
+    nr: 48
+    lim: 22.9
     penalties:
       satFat: 10
       freeSugar: 0.8
-      sodium: 12.3
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -198,7 +198,7 @@ nutrition:
     zinc: 20
     pantothenicAcid: 17
     magnesium: 17
-    manganese: 17
+    manganese: 16
     calcium: 15
     copper: 14
     vitE: 13
@@ -206,7 +206,7 @@ nutrition:
     selenium: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 72.3
+    minimallyProcessedPct: 72.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,7 +217,7 @@ nutrition:
     load: 7.327
     ratios:
       oligos: 5.405
-      fructose: 2.682
+      fructose: 2.681
       polyols: 1.152
       lactose: 0.011
     perServing:

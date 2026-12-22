@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 75
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 2½ tbsp extra virgin olive oil
@@ -117,16 +117,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 191
-    energyKj: 799
-    protein_g: 1.8
-    fat_g: 6
+    energyKcal: 194
+    energyKj: 812
+    protein_g: 2.1
+    fat_g: 6.1
     satFat_g: 0.8
     carbs_g: 33.6
-    fiber_g: 1.6
-    sugar_g: 19.1
-    sodium_mg: 36
-    availableCarb_g: 32
+    fiber_g: 1.7
+    sugar_g: 19
+    sodium_mg: 37
+    availableCarb_g: 31.9
   glycemic:
     gi: 64
     gl: 20
@@ -134,7 +134,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 43
   nutriScore:
     grade: D
     points: 14
@@ -148,40 +148,43 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.6
-    nr: 15.1
-    lim: 22.7
+    nrf: -7
+    nr: 15.3
+    lim: 22.3
     penalties:
       satFat: 2.2
-      freeSugar: 19.7
+      freeSugar: 19.3
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "plum jam"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 26
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 21
+    copper: 10
   processing:
-    minimallyProcessedPct: 60
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 60.7
+    ultraProcessedPct: 1.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.748
+    load: 2.747
     ratios:
-      oligos: 0.606
+      oligos: 0.603
       fructose: 2.445
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.136
+      fructan_g: 0.135
       gos_g: 0.046
       excessFructose_g: 0.367
       lactose_g: 0
@@ -196,7 +199,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

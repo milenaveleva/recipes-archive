@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 30 g vanilla custard powder
@@ -100,7 +100,7 @@ ingredients:
     note: for dusting the tin
     grams: 8
     milliliters: 14.7868
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     eatenFraction: 0.5
     cooking: baked
@@ -202,16 +202,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2230
-    protein_g: 9.5
+    energyKcal: 535
+    energyKj: 2240
+    protein_g: 9.7
     fat_g: 29.4
     satFat_g: 10.8
-    carbs_g: 61
+    carbs_g: 60.9
     fiber_g: 6.4
-    sugar_g: 39
+    sugar_g: 38.9
     sodium_mg: 90
-    availableCarb_g: 54.5
+    availableCarb_g: 54.4
   glycemic:
     gi: 57
     gl: 31
@@ -227,18 +227,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 7.6
+    nrf: 7.8
     nr: 30.5
-    lim: 22.8
+    lim: 22.7
     penalties:
       satFat: 10.1
-      freeSugar: 12
+      freeSugar: 11.9
       sodium: 0.7
     coverage: 1
     energySources:
@@ -251,33 +251,33 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 96
-    manganese: 43
+    copper: 100
+    manganese: 56
     iron: 32
-    magnesium: 29
-    vitE: 27
-    phosphorus: 19
-    zinc: 18
-    selenium: 18
-    riboflavin: 12
+    magnesium: 30
+    vitE: 26
+    phosphorus: 22
+    selenium: 21
+    zinc: 20
+    riboflavin: 13
     pantothenicAcid: 12
-    potassium: 12
+    potassium: 11
     vitA: 10
     vitB12: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 47.2
-    ultraProcessedPct: 52.8
+    minimallyProcessedPct: 47.4
+    ultraProcessedPct: 52.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.434
+    load: 15.432
     ratios:
-      oligos: 2.351
-      fructose: 10.093
+      oligos: 2.35
+      fructose: 10.092
       polyols: 4.165
       lactose: 0
     perServing:
@@ -296,12 +296,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

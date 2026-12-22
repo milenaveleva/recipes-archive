@@ -66,7 +66,7 @@ ingredients:
     item: Tabasco sauce
     grams: 1.2
     milliliters: 1.23223
-    fdcId: 171604
+    fdcId: 9000165
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp Dijon mustard
@@ -141,10 +141,10 @@ nutrition:
     protein_g: 57.3
     fat_g: 17.2
     satFat_g: 3.3
-    carbs_g: 9.3
+    carbs_g: 9.2
     fiber_g: 4.6
     sugar_g: 2.6
-    sodium_mg: 593
+    sodium_mg: 604
     availableCarb_g: 4.7
   glycemic:
     gi: 19
@@ -168,13 +168,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.2
-    nr: 71.7
-    lim: 10.5
+    nrf: 61.1
+    nr: 71.6
+    lim: 10.6
     penalties:
       satFat: 4
       freeSugar: 0.2
-      sodium: 6.3
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "king prawns (or shrimp)"
@@ -214,7 +214,7 @@ nutrition:
     lowFodmap: false
     load: 2.141
     ratios:
-      oligos: 0.938
+      oligos: 0.939
       fructose: 1.476
       polyols: 0
       lactose: 0.391

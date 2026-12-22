@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: oyster mushrooms
     grams: 500
-    fdcId: 88658850
+    fdcId: 168580
     matchConfidence: high
     cooking: fried
   - raw: 2 shallots
@@ -127,29 +127,29 @@ ingredients:
     item: whole-wheat baguette
     note: about 250 g
     grams: 250
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 339
-    energyKj: 1420
-    protein_g: 15.5
-    fat_g: 16.9
-    satFat_g: 2.5
-    carbs_g: 35.5
-    fiber_g: 7.2
-    sugar_g: 8.4
-    sodium_mg: 819
-    availableCarb_g: 28.3
+    energyKcal: 345
+    energyKj: 1443
+    protein_g: 11.5
+    fat_g: 15.3
+    satFat_g: 1.9
+    carbs_g: 44
+    fiber_g: 6.2
+    sugar_g: 4.2
+    sodium_mg: 791
+    availableCarb_g: 37.3
   glycemic:
-    gi: 64
-    gl: 18
+    gi: 60
+    gl: 22
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 2
@@ -162,19 +162,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.1
-    nr: 47.9
-    lim: 15.8
+    score: 3
+    band: low
+    nrf: 24.6
+    nr: 37.6
+    lim: 13
     penalties:
-      satFat: 3.6
-      freeSugar: 1.6
-      sodium: 10.5
+      satFat: 2.8
+      freeSugar: 0.3
+      sodium: 10
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 46
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 22
       - name: "plant-based cooking cream"
@@ -182,43 +182,44 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 66
-    vitE: 33
-    selenium: 30
-    thiamin: 25
-    copper: 25
-    magnesium: 21
-    iron: 20
-    niacin: 19
-    vitB6: 14
-    phosphorus: 14
-    potassium: 14
-    zinc: 13
-    pantothenicAcid: 12
-    vitK: 11
-    riboflavin: 11
+    copper: 56
+    niacin: 52
+    riboflavin: 47
+    thiamin: 43
+    selenium: 42
+    pantothenicAcid: 33
+    folate: 31
+    vitE: 23
+    phosphorus: 23
+    vitB6: 19
+    zinc: 18
+    magnesium: 16
+    potassium: 16
+    iron: 15
+    manganese: 13
+    choline: 12
   processing:
-    minimallyProcessedPct: 34.4
-    ultraProcessedPct: 63.2
-    band: highly-processed
+    minimallyProcessedPct: 37.8
+    ultraProcessedPct: 16.5
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.968
+    load: 11.935
     ratios:
-      oligos: 11.456
-      fructose: 12.602
-      polyols: 0.759
-      lactose: 1.756
+      oligos: 11.444
+      fructose: 0.352
+      polyols: 0.629
+      lactose: 0
     perServing:
-      fructan_g: 2.091
-      gos_g: 0.294
-      excessFructose_g: 1.89
-      lactose_g: 1.756
-      sorbitol_g: 0.04
-      mannitol_g: 0.264
+      fructan_g: 2.089
+      gos_g: 0.292
+      excessFructose_g: 0.053
+      lactose_g: 0
+      sorbitol_g: 0.052
+      mannitol_g: 0.2
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

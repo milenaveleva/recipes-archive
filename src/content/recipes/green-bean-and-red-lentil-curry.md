@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 250
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: boiled
   - raw: 400 g canned chopped tomatoes
@@ -163,16 +163,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2815
+    energyKcal: 678
+    energyKj: 2836
     protein_g: 23.5
-    fat_g: 19.6
+    fat_g: 19.7
     satFat_g: 9.4
-    carbs_g: 107.9
-    fiber_g: 12.6
-    sugar_g: 9.1
-    sodium_mg: 773
-    availableCarb_g: 95.4
+    carbs_g: 109.1
+    fiber_g: 12.8
+    sugar_g: 10.1
+    sodium_mg: 776
+    availableCarb_g: 96.3
   glycemic:
     gi: 53
     gl: 51
@@ -180,7 +180,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 1
@@ -188,18 +188,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 39.7
-    lim: 12
+    nrf: 27.9
+    nr: 39.9
+    lim: 11.9
     penalties:
-      satFat: 7
+      satFat: 6.9
       freeSugar: 0
       sodium: 5
     coverage: 1
@@ -207,30 +207,31 @@ nutrition:
       - name: "brown basmati rice"
         pct: 42
       - name: "red lentils"
-        pct: 27
+        pct: 26
       - name: "reduced-fat coconut milk"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 127
-    copper: 115
-    iron: 53
-    niacin: 48
+    manganese: 132
+    copper: 120
+    iron: 54
+    niacin: 50
+    thiamin: 46
     magnesium: 43
-    thiamin: 42
-    phosphorus: 36
-    zinc: 34
-    vitB6: 27
-    selenium: 27
-    pantothenicAcid: 24
-    folate: 22
+    vitK: 39
+    phosphorus: 38
+    zinc: 35
+    vitB6: 31
+    selenium: 28
+    pantothenicAcid: 26
+    folate: 26
+    vitC: 24
+    vitE: 22
     potassium: 22
-    vitC: 21
-    vitE: 21
-    vitK: 18
+    riboflavin: 13
   processing:
-    minimallyProcessedPct: 83.4
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,19 +239,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.835
+    load: 11.054
     ratios:
-      oligos: 9.545
-      fructose: 4.068
-      polyols: 0.512
+      oligos: 9.558
+      fructose: 2.402
+      polyols: 0.59
       lactose: 0
     perServing:
-      fructan_g: 1.613
+      fructan_g: 1.615
       gos_g: 0.569
-      excessFructose_g: 0.61
+      excessFructose_g: 0.36
       lactose_g: 0
-      sorbitol_g: 0.154
-      mannitol_g: 0.051
+      sorbitol_g: 0.172
+      mannitol_g: 0.064
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 80 g olives, drained
@@ -49,7 +49,7 @@ ingredients:
     item: olives
     note: drained
     grams: 80
-    fdcId: 332791
+    fdcId: 82013033
     matchConfidence: high
     cooking: raw
   - raw: 50 g rocket (arugula)
@@ -132,78 +132,78 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2808
-    protein_g: 25
-    fat_g: 34.9
-    satFat_g: 10.1
-    carbs_g: 72
-    fiber_g: 10.1
-    sugar_g: 9.1
-    sodium_mg: 1147
-    availableCarb_g: 60.8
+    energyKcal: 652
+    energyKj: 2727
+    protein_g: 23.2
+    fat_g: 34.1
+    satFat_g: 10
+    carbs_g: 70.7
+    fiber_g: 10
+    sugar_g: 9.2
+    sodium_mg: 998
+    availableCarb_g: 59.6
   glycemic:
-    gi: 46
+    gi: 47
     gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
-    nr: 59.5
-    lim: 14.9
+    nrf: 45.7
+    nr: 60
+    lim: 14.3
     penalties:
-      satFat: 7.5
+      satFat: 7.6
       freeSugar: 0
-      sodium: 7.4
-    coverage: 1
+      sodium: 6.7
+    coverage: 0.95
     energySources:
       - name: "whole-wheat orzo"
-        pct: 42
+        pct: 43
       - name: "mozzarella"
-        pct: 22
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 153
+    vitC: 154
     manganese: 146
-    selenium: 129
+    selenium: 119
     copper: 62
-    vitB12: 48
-    zinc: 42
-    vitB6: 41
-    vitK: 40
-    phosphorus: 39
+    vitB6: 43
+    zinc: 41
+    riboflavin: 39
     vitE: 38
+    vitK: 38
     niacin: 38
-    riboflavin: 35
+    vitA: 36
+    phosphorus: 36
+    vitB12: 35
     magnesium: 33
-    vitA: 32
     thiamin: 27
-    folate: 26
-    calcium: 26
-    pantothenicAcid: 22
-    iron: 20
-    potassium: 11
+    folate: 27
+    pantothenicAcid: 24
+    calcium: 20
+    iron: 19
+    potassium: 10
   processing:
-    minimallyProcessedPct: 73.9
+    minimallyProcessedPct: 76.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,9 +211,9 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.744
+    load: 2.745
     ratios:
-      oligos: 2.179
+      oligos: 2.18
       fructose: 0.93
       polyols: 0.201
       lactose: 0

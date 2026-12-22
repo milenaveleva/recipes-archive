@@ -37,7 +37,7 @@ ingredients:
     item: Dijon mustard
     grams: 22
     milliliters: 22.1802
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 2 tsp honey
@@ -67,16 +67,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 730
-    energyKj: 3053
-    protein_g: 41.1
-    fat_g: 44
-    satFat_g: 23.9
-    carbs_g: 43.6
+    energyKcal: 740
+    energyKj: 3095
+    protein_g: 41.4
+    fat_g: 44.8
+    satFat_g: 24
+    carbs_g: 43.5
     fiber_g: 7.4
-    sugar_g: 12.3
-    sodium_mg: 2730
-    availableCarb_g: 36.2
+    sugar_g: 12.4
+    sodium_mg: 2862
+    availableCarb_g: 36
   glycemic:
     gi: 42
     gl: 15
@@ -98,44 +98,44 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.7
-    nr: 35.5
-    lim: 34.9
+    nrf: 0.5
+    nr: 35.7
+    lim: 35.2
     penalties:
-      satFat: 16.4
+      satFat: 16.2
       freeSugar: 2.2
-      sodium: 16.3
+      sodium: 16.8
     coverage: 0.68
     energySources:
       - name: "plain cream cheese"
-        pct: 48
+        pct: 47
       - name: "whole-wheat tortillas or lavash breads"
-        pct: 28
+        pct: 27
       - name: "smoked salmon"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 105
-    selenium: 67
+    selenium: 61
     thiamin: 49
     vitA: 47
-    riboflavin: 37
     folate: 37
+    riboflavin: 36
     phosphorus: 29
     copper: 27
-    calcium: 23
+    calcium: 24
+    magnesium: 23
     niacin: 22
-    magnesium: 21
     vitB6: 19
+    iron: 19
     potassium: 19
-    iron: 18
     zinc: 18
     vitE: 15
     manganese: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 3.7
+    minimallyProcessedPct: 5.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -143,11 +143,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.421
+    load: 5.422
     ratios:
       oligos: 1.208
       fructose: 2.506
-      polyols: 0.001
+      polyols: 0.002
       lactose: 3.564
     perServing:
       fructan_g: 0.213
@@ -161,6 +161,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

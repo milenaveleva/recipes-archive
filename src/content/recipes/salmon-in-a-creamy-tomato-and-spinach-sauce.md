@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 400
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: fried
   - raw: 1 small onion
@@ -126,15 +126,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 924
-    energyKj: 3864
-    protein_g: 125.3
-    fat_g: 42.4
-    satFat_g: 7.3
+    energyKcal: 650
+    energyKj: 2718
+    protein_g: 44.9
+    fat_g: 46.4
+    satFat_g: 8.2
     carbs_g: 12.1
     fiber_g: 2.5
     sugar_g: 6
-    sodium_mg: 770
+    sodium_mg: 786
     availableCarb_g: 9.6
   glycemic:
     gi: 20
@@ -145,62 +145,62 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 43.9
-    nr: 51.6
-    lim: 7.7
+    nrf: 33.3
+    nr: 45.1
+    lim: 11.8
     penalties:
-      satFat: 3.9
-      freeSugar: 0.1
-      sodium: 3.6
+      satFat: 6.3
+      freeSugar: 0.2
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 75
+        pct: 64
       - name: "plant-based cooking cream"
-        pct: 8
+        pct: 12
       - name: "rapeseed oil"
-        pct: 7
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1508
-    niacin: 290
-    selenium: 279
-    pantothenicAcid: 116
-    phosphorus: 111
-    vitB6: 109
-    thiamin: 91
-    riboflavin: 91
-    choline: 83
-    vitK: 80
-    copper: 54
-    vitE: 52
-    potassium: 51
-    magnesium: 37
-    zinc: 26
-    manganese: 26
-    vitA: 22
-    vitC: 22
-    iron: 20
-    folate: 15
-    calcium: 13
+    vitB12: 202
+    niacin: 113
+    selenium: 90
+    vitD: 88
+    vitK: 81
+    vitB6: 81
+    vitE: 74
+    pantothenicAcid: 56
+    phosphorus: 45
+    thiamin: 38
+    riboflavin: 32
+    copper: 32
+    choline: 30
+    vitC: 29
+    vitA: 26
+    potassium: 25
+    manganese: 23
+    folate: 22
+    magnesium: 22
+    iron: 12
+    zinc: 12
   processing:
-    minimallyProcessedPct: 15.5
-    ultraProcessedPct: 8.2
-    band: moderately-processed
+    minimallyProcessedPct: 86.1
+    ultraProcessedPct: 11.7
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -226,6 +226,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

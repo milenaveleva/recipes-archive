@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 5
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp honey
@@ -73,7 +73,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 100 g smoked parenica cheese
@@ -104,30 +104,30 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1157
-    energyKj: 4839
-    protein_g: 60.2
-    fat_g: 51.6
+    energyKcal: 1129
+    energyKj: 4724
+    protein_g: 57.7
+    fat_g: 50.4
     satFat_g: 24.1
-    carbs_g: 112.8
-    fiber_g: 16
+    carbs_g: 112
+    fiber_g: 16.7
     sugar_g: 2.4
-    sodium_mg: 2166
-    availableCarb_g: 96.8
+    sodium_mg: 2098
+    availableCarb_g: 95.3
   glycemic:
-    gi: 65
+    gi: 66
     gl: 63
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 97
   nutriScore:
     grade: D
     points: 17
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
@@ -137,44 +137,44 @@ nutrition:
     band: poor
     nrf: 18.8
     nr: 37.7
-    lim: 18.9
+    lim: 19
     penalties:
-      satFat: 10.5
+      satFat: 10.7
       freeSugar: 0.2
       sodium: 8.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 49
       - name: "mozzarella"
-        pct: 19
+        pct: 17
       - name: "smoked parenica cheese"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 236
-    selenium: 109
-    phosphorus: 95
+    selenium: 95
+    phosphorus: 91
     zinc: 85
-    calcium: 83
     copper: 81
-    vitB12: 62
-    magnesium: 60
-    thiamin: 53
-    riboflavin: 48
-    niacin: 48
-    iron: 41
-    vitA: 35
-    vitK: 29
-    vitB6: 26
-    vitE: 22
-    pantothenicAcid: 21
-    potassium: 16
-    folate: 15
-    choline: 11
+    thiamin: 76
+    calcium: 75
+    riboflavin: 62
+    magnesium: 58
+    niacin: 55
+    vitB12: 52
+    vitA: 42
+    iron: 37
+    folate: 31
+    vitB6: 30
+    pantothenicAcid: 29
+    vitK: 28
+    vitE: 23
+    potassium: 15
+    choline: 10
   processing:
-    minimallyProcessedPct: 59.2
+    minimallyProcessedPct: 61
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -182,15 +182,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.388
+    load: 7.445
     ratios:
-      oligos: 7.104
+      oligos: 7.162
       fructose: 0.536
-      polyols: 0.001
+      polyols: 0
       lactose: 0.03
     perServing:
-      fructan_g: 1.603
-      gos_g: 0.528
+      fructan_g: 1.613
+      gos_g: 0.536
       excessFructose_g: 0.08
       lactose_g: 0.03
       sorbitol_g: 0

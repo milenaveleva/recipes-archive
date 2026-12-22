@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: leeks
     grams: 400
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: boiled
   - raw: 400 g potatoes
@@ -123,24 +123,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1007
-    protein_g: 4.9
+    energyKcal: 270
+    energyKj: 1128
+    protein_g: 5.5
     fat_g: 11.1
     satFat_g: 1.5
-    carbs_g: 32.7
-    fiber_g: 6.1
-    sugar_g: 9.2
-    sodium_mg: 1312
-    availableCarb_g: 26.6
+    carbs_g: 39.4
+    fiber_g: 5.5
+    sugar_g: 8.8
+    sodium_mg: 1330
+    availableCarb_g: 33.9
   glycemic:
-    gi: 55
-    gl: 14
-    giBand: low
-    glBand: low
+    gi: 66
+    gl: 22
+    giBand: medium
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 55
   nutriScore:
     grade: C
     points: 3
@@ -148,63 +148,64 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 53.6
-    nr: 80.9
-    lim: 27.3
+    nrf: 52.4
+    nr: 77
+    lim: 24.6
     penalties:
-      satFat: 3.1
+      satFat: 2.8
       freeSugar: 0.4
-      sodium: 23.7
+      sodium: 21.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 32
+        pct: 29
+      - name: "leeks"
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 25
-      - name: "plant-based cooking cream"
-        pct: 16
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 88
-    vitA: 54
-    vitC: 42
-    vitB6: 28
-    copper: 23
-    vitE: 20
-    potassium: 19
-    manganese: 15
-    thiamin: 14
+    vitK: 121
+    vitA: 57
+    vitC: 36
+    vitB6: 36
+    copper: 33
+    manganese: 31
+    vitE: 24
+    iron: 20
+    folate: 19
+    thiamin: 17
+    potassium: 17
+    magnesium: 15
+    niacin: 14
     riboflavin: 11
-    niacin: 11
-    iron: 11
-    magnesium: 11
-    pantothenicAcid: 10
-    folate: 10
+    pantothenicAcid: 11
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 79.4
-    ultraProcessedPct: 15.8
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 14.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.682
+    load: 31.264
     ratios:
-      oligos: 17.099
+      oligos: 29.68
       fructose: 2.667
       polyols: 0.5
       lactose: 0
     perServing:
-      fructan_g: 3.222
-      gos_g: 0.198
+      fructan_g: 5.658
+      gos_g: 0.278
       excessFructose_g: 0.4
       lactose_g: 0
       sorbitol_g: 0
@@ -215,10 +216,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

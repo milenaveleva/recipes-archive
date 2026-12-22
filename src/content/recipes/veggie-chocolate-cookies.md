@@ -100,7 +100,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -126,14 +126,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 111
-    energyKj: 465
+    energyKj: 463
     protein_g: 3.6
     fat_g: 3.3
     satFat_g: 1.6
     carbs_g: 17.7
     fiber_g: 2.9
     sugar_g: 5.6
-    sodium_mg: 59
+    sodium_mg: 44
     availableCarb_g: 14.8
   glycemic:
     gi: 61
@@ -154,23 +154,23 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.2
-    nr: 47.9
-    lim: 17.6
+    score: 5
+    band: moderate
+    nrf: 32.8
+    nr: 49.9
+    lim: 17.1
     penalties:
       satFat: 7.1
-      freeSugar: 8.2
-      sodium: 2.3
+      freeSugar: 8.3
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 33
       - name: "dark chocolate"
-        pct: 22
-      - name: "honey"
-        pct: 11
+        pct: 23
+      - name: "quick-cooking rolled oats"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,9 +178,10 @@ nutrition:
     copper: 26
     vitK: 11
     magnesium: 11
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 75.1
-    ultraProcessedPct: 22.4
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 22.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

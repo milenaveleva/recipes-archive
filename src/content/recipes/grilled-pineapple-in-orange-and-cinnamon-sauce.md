@@ -21,7 +21,7 @@ ingredients:
     item: ripe pineapple
     note: about 900 g flesh
     grams: 900
-    fdcId: 89028923
+    fdcId: 169124
     matchConfidence: high
     cooking: grilled
   - raw: 200 ml orange juice
@@ -71,56 +71,63 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 928
-    protein_g: 2.5
-    fat_g: 7.3
-    satFat_g: 4.3
-    carbs_g: 37.9
-    fiber_g: 1.8
-    sugar_g: 35
-    sodium_mg: 26
-    availableCarb_g: 36.1
+    energyKcal: 268
+    energyKj: 1121
+    protein_g: 3.1
+    fat_g: 7.1
+    satFat_g: 4.4
+    carbs_g: 52.4
+    fiber_g: 3.3
+    sugar_g: 43.8
+    sodium_mg: 23
+    availableCarb_g: 49.1
   glycemic:
-    gi: 58
-    gl: 21
+    gi: 56
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.9
-    nr: 46.9
-    lim: 28
+    score: 6
+    band: moderate
+    nrf: 44.2
+    nr: 67.4
+    lim: 23.2
     penalties:
-      satFat: 9.8
-      freeSugar: 17.7
-      sodium: 0.5
+      satFat: 8.1
+      freeSugar: 14.7
+      sodium: 0.4
     coverage: 1
     energySources:
-      - name: "scoops vanilla ice cream"
-        pct: 34
       - name: "ripe pineapple"
-        pct: 30
+        pct: 42
+      - name: "scoops vanilla ice cream"
+        pct: 28
       - name: "honey"
-        pct: 25
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 61
+    vitC: 124
+    manganese: 92
+    copper: 28
+    thiamin: 17
+    vitB6: 17
+    riboflavin: 14
+    pantothenicAcid: 11
+    folate: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -130,16 +137,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.873
+    load: 14.723
     ratios:
       oligos: 0.14
-      fructose: 7.816
+      fructose: 13.666
       polyols: 0
       lactose: 1.975
     perServing:
       fructan_g: 0.028
       gos_g: 0
-      excessFructose_g: 1.172
+      excessFructose_g: 2.05
       lactose_g: 1.975
       sorbitol_g: 0
       mannitol_g: 0
@@ -148,7 +155,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

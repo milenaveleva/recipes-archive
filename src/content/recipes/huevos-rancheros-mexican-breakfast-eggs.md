@@ -42,7 +42,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 400 g canned chopped peeled tomatoes
@@ -131,11 +131,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1380
+    energyKcal: 329
+    energyKj: 1376
     protein_g: 16.1
     fat_g: 20.1
-    satFat_g: 5.5
+    satFat_g: 5.6
     carbs_g: 23.1
     fiber_g: 5.5
     sugar_g: 6.6
@@ -163,17 +163,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.6
-    nr: 54.5
-    lim: 17.9
+    nrf: 36.9
+    nr: 55.1
+    lim: 18.2
     penalties:
-      satFat: 8.3
+      satFat: 8.5
       freeSugar: 0
       sodium: 9.6
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 28
+        pct: 27
       - name: "eggs"
         pct: 22
       - name: "red kidney beans"
@@ -181,7 +181,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 39
+    vitE: 41
     riboflavin: 37
     copper: 37
     selenium: 36
@@ -197,10 +197,10 @@ nutrition:
     thiamin: 18
     vitA: 14
     vitC: 14
+    vitK: 13
     calcium: 13
     magnesium: 13
     potassium: 13
-    vitK: 12
     niacin: 11
   processing:
     minimallyProcessedPct: 73.9

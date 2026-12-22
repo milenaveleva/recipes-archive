@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: gorgonzola or another blue cheese
     grams: 100
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: high
     cooking: raw
   - raw: 50 g walnuts
@@ -103,15 +103,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2414
-    protein_g: 15.4
-    fat_g: 28.8
-    satFat_g: 7.5
+    energyKcal: 571
+    energyKj: 2388
+    protein_g: 15.2
+    fat_g: 28.3
+    satFat_g: 6.8
     carbs_g: 68.3
     fiber_g: 7.4
     sugar_g: 7.3
-    sodium_mg: 890
+    sodium_mg: 763
     availableCarb_g: 61
   glycemic:
     gi: 58
@@ -135,42 +135,42 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.1
-    nr: 24.9
-    lim: 14.7
+    nrf: 11.4
+    nr: 24.7
+    lim: 13.3
     penalties:
-      satFat: 6.5
+      satFat: 6
       freeSugar: 1.5
-      sodium: 6.7
-    coverage: 1
+      sodium: 5.8
+    coverage: 0.92
     energySources:
       - name: "pearl barley"
         pct: 46
       - name: "extra virgin olive oil"
         pct: 18
-      - name: "gorgonzola or another blue cheese"
+      - name: "walnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 87
-    copper: 71
+    copper: 72
     manganese: 62
-    niacin: 35
-    selenium: 30
+    niacin: 39
+    selenium: 27
     vitB6: 24
-    phosphorus: 23
-    vitE: 21
-    zinc: 21
+    phosphorus: 22
+    vitE: 20
     magnesium: 20
-    vitB12: 14
-    thiamin: 13
+    zinc: 19
+    thiamin: 14
     iron: 13
-    calcium: 12
-    riboflavin: 11
+    riboflavin: 10
+    pantothenicAcid: 10
+    calcium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 85.2
+    minimallyProcessedPct: 86.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

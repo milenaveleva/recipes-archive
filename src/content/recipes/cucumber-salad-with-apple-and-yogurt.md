@@ -25,7 +25,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 200
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 500 g tart apples
@@ -122,14 +122,14 @@ ingredients:
     cooking: blanched
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1617
-    protein_g: 7.8
-    fat_g: 1.5
-    satFat_g: 0.7
+    energyKcal: 399
+    energyKj: 1667
+    protein_g: 7.3
+    fat_g: 3.1
+    satFat_g: 1.3
     carbs_g: 94
     fiber_g: 13.7
-    sugar_g: 76.6
+    sugar_g: 76.8
     sodium_mg: 124
     availableCarb_g: 79
   glycemic:
@@ -139,7 +139,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -147,25 +147,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.9
-    nr: 42.7
-    lim: 2.9
+    nrf: 36.1
+    nr: 39.7
+    lim: 3.5
     penalties:
-      satFat: 1
+      satFat: 1.7
       freeSugar: 0.5
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "tart apples"
-        pct: 81
+        pct: 78
       - name: "Greek yogurt"
-        pct: 9
+        pct: 12
       - name: "cucumber"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,16 +175,16 @@ nutrition:
     copper: 32
     vitC: 27
     potassium: 25
+    riboflavin: 21
     manganese: 21
-    riboflavin: 19
-    pantothenicAcid: 18
+    pantothenicAcid: 17
     vitB6: 17
-    phosphorus: 15
+    vitB12: 16
     magnesium: 14
-    selenium: 13
-    folate: 11
-    vitB12: 11
+    phosphorus: 14
+    folate: 10
     calcium: 10
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -194,17 +194,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 138.774
+    load: 138.696
     ratios:
       oligos: 1.522
       fructose: 134.036
       polyols: 3.247
-      lactose: 1.46
+      lactose: 1.304
     perServing:
       fructan_g: 0.301
       gos_g: 0.004
       excessFructose_g: 20.105
-      lactose_g: 1.46
+      lactose_g: 1.304
       sorbitol_g: 0.661
       mannitol_g: 0.638
     method: FODMAP v1 (Varney 2017 cut-offs)

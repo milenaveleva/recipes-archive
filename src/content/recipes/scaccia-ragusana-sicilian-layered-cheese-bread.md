@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 5
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp honey
@@ -78,7 +78,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 50 g Parmesan, grated
@@ -97,7 +97,7 @@ ingredients:
     unit: g
     item: tomato passata
     grams: 150
-    fdcId: 170460
+    fdcId: 82020170
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -133,24 +133,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 728
-    energyKj: 3048
-    protein_g: 34.6
-    fat_g: 33.2
+    energyKcal: 713
+    energyKj: 2984
+    protein_g: 32.9
+    fat_g: 32.3
     satFat_g: 14.6
-    carbs_g: 73.6
-    fiber_g: 10.1
-    sugar_g: 3.8
-    sodium_mg: 1045
-    availableCarb_g: 63.4
+    carbs_g: 73.2
+    fiber_g: 10.4
+    sugar_g: 3.3
+    sodium_mg: 1052
+    availableCarb_g: 62.9
   glycemic:
-    gi: 61
-    gl: 38
+    gi: 62
+    gl: 39
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: D
     points: 11
@@ -158,52 +158,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 3
     band: low
-    nrf: 21.5
+    nrf: 21.3
     nr: 38.4
-    lim: 16.8
+    lim: 17.1
     penalties:
-      satFat: 10.1
+      satFat: 10.2
       freeSugar: 0.5
-      sodium: 6.2
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 45
       - name: "mozzarella"
-        pct: 21
-      - name: "ricotta"
+        pct: 18
+      - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 141
-    selenium: 65
-    copper: 60
-    phosphorus: 55
-    zinc: 47
-    calcium: 45
-    vitB12: 42
-    riboflavin: 39
+    selenium: 55
+    copper: 54
+    phosphorus: 52
+    riboflavin: 46
+    zinc: 46
+    thiamin: 45
+    calcium: 39
     magnesium: 38
-    thiamin: 32
-    niacin: 32
-    iron: 27
-    vitA: 23
-    vitE: 20
-    vitB6: 20
-    vitK: 19
-    pantothenicAcid: 18
-    potassium: 15
-    folate: 10
+    niacin: 35
+    vitB12: 35
+    vitA: 28
+    vitB6: 23
+    iron: 23
+    vitE: 22
+    pantothenicAcid: 20
+    vitK: 18
+    folate: 18
+    potassium: 18
   processing:
-    minimallyProcessedPct: 57.9
+    minimallyProcessedPct: 59.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,15 +211,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.565
+    load: 4.598
     ratios:
-      oligos: 4.167
+      oligos: 4.2
       fructose: 0.614
-      polyols: 0.001
+      polyols: 0
       lactose: 0.183
     perServing:
-      fructan_g: 0.94
-      gos_g: 0.308
+      fructan_g: 0.945
+      gos_g: 0.312
       excessFructose_g: 0.092
       lactose_g: 0.183
       sorbitol_g: 0

@@ -87,7 +87,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -173,10 +173,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 769
-    energyKj: 3219
+    energyKj: 3217
     protein_g: 26.8
     fat_g: 25.4
-    satFat_g: 9.5
+    satFat_g: 9.6
     carbs_g: 114.2
     fiber_g: 12.7
     sugar_g: 8.4
@@ -197,15 +197,15 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
-    nr: 44.6
+    nrf: 33.2
+    nr: 44.8
     lim: 11.6
     penalties:
       satFat: 6.2
@@ -229,7 +229,7 @@ nutrition:
     niacin: 48
     thiamin: 46
     magnesium: 45
-    vitE: 43
+    vitE: 44
     phosphorus: 42
     zinc: 40
     vitB6: 27

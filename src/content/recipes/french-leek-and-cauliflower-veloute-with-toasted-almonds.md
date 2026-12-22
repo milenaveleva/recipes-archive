@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: leeks
     grams: 400
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: boiled
   - raw: 500 g cauliflower
@@ -107,24 +107,24 @@ ingredients:
     unit: g
     item: flaked almonds
     grams: 40
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1159
+    energyKcal: 309
+    energyKj: 1293
     protein_g: 8.1
-    fat_g: 21.2
+    fat_g: 21.4
     satFat_g: 2.6
-    carbs_g: 18.7
+    carbs_g: 25.9
     fiber_g: 6
-    sugar_g: 9
-    sodium_mg: 1146
-    availableCarb_g: 10.9
+    sugar_g: 8.6
+    sodium_mg: 1162
+    availableCarb_g: 18.1
   glycemic:
-    gi: 18
-    gl: 2
+    gi: 53
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
@@ -137,63 +137,67 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
+    score: -1.2
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 7
     band: high
-    nrf: 52.2
-    nr: 75.2
-    lim: 23
+    nrf: 52.4
+    nr: 73.2
+    lim: 20.8
     penalties:
-      satFat: 4.7
+      satFat: 4.2
       freeSugar: 0.3
-      sodium: 18
+      sodium: 16.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
-      - name: "plant-based cooking cream"
-        pct: 21
-      - name: "flaked almonds"
+        pct: 29
+      - name: "leeks"
         pct: 20
+      - name: "flaked almonds"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 71
-    vitE: 40
-    vitK: 29
-    vitB6: 20
-    folate: 17
-    manganese: 17
-    pantothenicAcid: 16
-    potassium: 16
-    copper: 16
-    magnesium: 15
-    riboflavin: 11
-    vitA: 10
-    thiamin: 10
-    choline: 10
+    vitC: 66
+    vitK: 62
+    vitE: 47
+    manganese: 43
+    copper: 38
+    vitB6: 29
+    folate: 26
+    riboflavin: 19
+    iron: 19
+    magnesium: 19
+    pantothenicAcid: 18
+    thiamin: 14
+    potassium: 14
+    vitA: 13
+    choline: 13
+    phosphorus: 12
+    niacin: 10
+    calcium: 10
   processing:
-    minimallyProcessedPct: 76.1
-    ultraProcessedPct: 20.6
+    minimallyProcessedPct: 78.5
+    ultraProcessedPct: 18.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.672
+    load: 42.351
     ratios:
-      oligos: 19.242
+      oligos: 31.825
       fructose: 3.445
       polyols: 17.607
       lactose: 0
     perServing:
-      fructan_g: 3.604
-      gos_g: 0.268
+      fructan_g: 6.041
+      gos_g: 0.348
       excessFructose_g: 0.517
       lactose_g: 0
       sorbitol_g: 0

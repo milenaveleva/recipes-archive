@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: salted dark chocolate
     grams: 100
-    fdcId: 170272
+    fdcId: 170273
     matchConfidence: high
     cooking: raw
   - raw: 30 g plain peanuts
@@ -47,24 +47,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2102
-    protein_g: 11.6
-    fat_g: 28.3
-    satFat_g: 8.3
-    carbs_g: 58.3
-    fiber_g: 8.4
-    sugar_g: 45.3
-    sodium_mg: 9
-    availableCarb_g: 49.9
+    energyKcal: 507
+    energyKj: 2122
+    protein_g: 12
+    fat_g: 29.4
+    satFat_g: 8.9
+    carbs_g: 56.6
+    fiber_g: 9.1
+    sugar_g: 42.1
+    sodium_mg: 12
+    availableCarb_g: 47.5
   glycemic:
-    gi: 53
-    gl: 27
+    gi: 49
+    gl: 23
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 90
   nutriScore:
     grade: D
     points: 17
@@ -72,62 +72,62 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 28
-    lim: 12
+    nrf: 19.5
+    nr: 30.7
+    lim: 11.2
     penalties:
-      satFat: 8.2
-      freeSugar: 3.7
+      satFat: 8.7
+      freeSugar: 2.4
       sodium: 0.1
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "crunchy peanut butter"
         pct: 35
       - name: "salted dark chocolate"
         pct: 29
       - name: "Medjool dates"
-        pct: 28
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 84
-    manganese: 51
+    copper: 98
+    manganese: 57
     niacin: 38
-    magnesium: 31
-    pantothenicAcid: 19
+    magnesium: 34
+    iron: 24
+    pantothenicAcid: 20
+    phosphorus: 19
+    zinc: 19
     vitE: 18
-    phosphorus: 18
-    zinc: 18
     vitB6: 17
-    iron: 16
-    potassium: 16
+    potassium: 17
     folate: 13
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 28.8
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 29.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.83
+    load: 1.791
     ratios:
       oligos: 1.322
       fructose: 0
       polyols: 0.939
-      lactose: 0.078
+      lactose: 0
     perServing:
       fructan_g: 0.292
       gos_g: 0.061
       excessFructose_g: 0
-      lactose_g: 0.078
+      lactose_g: 0
       sorbitol_g: 0.188
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

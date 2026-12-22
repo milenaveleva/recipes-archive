@@ -58,7 +58,7 @@ ingredients:
     item: oyster sauce
     grams: 36
     milliliters: 29.5736
-    fdcId: 84008026
+    fdcId: 174529
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp low-sodium soy sauce
@@ -78,7 +78,7 @@ ingredients:
     item: fish sauce
     grams: 18
     milliliters: 14.7868
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp honey
@@ -98,7 +98,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 160 g brown jasmine rice, dry
@@ -141,96 +141,96 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 751
-    energyKj: 3141
-    protein_g: 42.8
+    energyKcal: 735
+    energyKj: 3074
+    protein_g: 41.9
     fat_g: 29.2
-    satFat_g: 4.5
-    carbs_g: 80.2
+    satFat_g: 4.8
+    carbs_g: 77.4
     fiber_g: 4
-    sugar_g: 14.3
-    sodium_mg: 2153
-    availableCarb_g: 76.1
+    sugar_g: 10.9
+    sodium_mg: 1811
+    availableCarb_g: 73.4
   glycemic:
-    gi: 60
-    gl: 45
+    gi: 59
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 83
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 29.3
-    nr: 47.7
-    lim: 18.4
+    nrf: 31.5
+    nr: 47.9
+    lim: 16.3
     penalties:
-      satFat: 3
-      freeSugar: 3
-      sodium: 12.5
+      satFat: 3.2
+      freeSugar: 2.4
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 39
+        pct: 40
       - name: "sunflower oil"
-        pct: 24
+        pct: 25
       - name: "peeled raw prawns"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 113
-    vitE: 81
-    selenium: 55
-    magnesium: 53
-    copper: 46
-    iron: 39
-    niacin: 36
-    vitB6: 36
+    manganese: 114
+    vitE: 83
+    selenium: 58
+    magnesium: 50
+    copper: 42
+    niacin: 38
+    vitB6: 38
+    iron: 35
     thiamin: 33
     vitC: 31
     phosphorus: 30
-    vitK: 28
+    vitK: 29
+    riboflavin: 28
     pantothenicAcid: 28
-    riboflavin: 27
     choline: 27
-    zinc: 25
+    zinc: 24
     calcium: 22
+    vitB12: 21
     potassium: 21
-    vitB12: 16
     vitA: 12
-    folate: 11
+    folate: 12
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 1.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.587
+    load: 6.415
     ratios:
-      oligos: 5.771
-      fructose: 1.592
+      oligos: 5.725
+      fructose: 1.34
       polyols: 0.04
       lactose: 0
     perServing:
-      fructan_g: 1.094
-      gos_g: 0.086
-      excessFructose_g: 0.239
+      fructan_g: 1.088
+      gos_g: 0.082
+      excessFructose_g: 0.201
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0
@@ -241,7 +241,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -22,7 +22,7 @@ ingredients:
     unit: large
     item: peaches
     grams: 350
-    fdcId: 88004037
+    fdcId: 169928
     matchConfidence: high
     cooking: baked
   - raw: 20 g ground almonds
@@ -79,7 +79,7 @@ ingredients:
     item: baking powder
     grams: 1.1
     milliliters: 1.23223
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 300 ml oat milk, unsweetened
@@ -126,15 +126,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 219
-    energyKj: 915
-    protein_g: 3.6
+    energyKj: 918
+    protein_g: 3.5
     fat_g: 9.2
-    satFat_g: 1.2
-    carbs_g: 33.6
-    fiber_g: 3.7
-    sugar_g: 15.9
-    sodium_mg: 61
-    availableCarb_g: 29
+    satFat_g: 1.1
+    carbs_g: 32.7
+    fiber_g: 2.6
+    sugar_g: 18.7
+    sodium_mg: 50
+    availableCarb_g: 29.8
   glycemic:
     gi: 62
     gl: 18
@@ -142,7 +142,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 61
   nutriScore:
     grade: C
     points: 3
@@ -150,55 +150,55 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 21.5
-    nr: 32.9
-    lim: 11.4
+    score: 2
+    band: poor
+    nrf: 18.8
+    nr: 29.9
+    lim: 11.1
     penalties:
-      satFat: 2.7
+      satFat: 2.6
       freeSugar: 7.5
-      sodium: 1.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
+      - name: "peaches"
+        pct: 16
       - name: "oat milk"
         pct: 16
-      - name: "peaches"
-        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 22
-    copper: 16
-    manganese: 14
+    vitE: 20
+    copper: 15
+    manganese: 13
   processing:
-    minimallyProcessedPct: 84.4
-    ultraProcessedPct: 15.6
+    minimallyProcessedPct: 84.5
+    ultraProcessedPct: 15.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.146
+    load: 5.443
     ratios:
-      oligos: 2.251
-      fructose: 5.211
-      polyols: 0.81
+      oligos: 2.111
+      fructose: 3.461
+      polyols: 0.927
       lactose: 0
     perServing:
-      fructan_g: 0.447
+      fructan_g: 0.419
       gos_g: 0.054
-      excessFructose_g: 0.782
+      excessFructose_g: 0.519
       lactose_g: 0
-      sorbitol_g: 0.175
-      mannitol_g: 0.149
+      sorbitol_g: 0.263
+      mannitol_g: 0.108
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

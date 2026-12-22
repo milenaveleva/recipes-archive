@@ -80,7 +80,7 @@ ingredients:
     note: for deep-frying
     grams: 920
     milliliters: 1000
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.06
     cooking: fried
@@ -189,11 +189,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1087
+    energyKcal: 259
+    energyKj: 1085
     protein_g: 9.5
     fat_g: 10.7
-    satFat_g: 2.4
+    satFat_g: 2.5
     carbs_g: 32.7
     fiber_g: 6.6
     sugar_g: 4.7
@@ -221,11 +221,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 41.3
-    lim: 9
+    nrf: 32.5
+    nr: 41.7
+    lim: 9.2
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0.5
       sodium: 3.9
     coverage: 1
@@ -244,7 +244,7 @@ nutrition:
     folate: 28
     copper: 24
     selenium: 23
-    vitE: 19
+    vitE: 20
     phosphorus: 15
     vitB6: 14
     riboflavin: 13

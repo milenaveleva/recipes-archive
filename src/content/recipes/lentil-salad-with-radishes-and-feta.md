@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 125
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 1 avocado (200 g)
@@ -113,24 +113,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 653
-    energyKj: 2733
-    protein_g: 25.4
-    fat_g: 42.1
-    satFat_g: 12
-    carbs_g: 51.7
-    fiber_g: 14.5
-    sugar_g: 19.1
-    sodium_mg: 2366
-    availableCarb_g: 37
+    energyKcal: 652
+    energyKj: 2728
+    protein_g: 25.9
+    fat_g: 42
+    satFat_g: 11.9
+    carbs_g: 51.1
+    fiber_g: 14.9
+    sugar_g: 18.6
+    sodium_mg: 2406
+    availableCarb_g: 36.1
   glycemic:
     gi: 43
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 41
   nutriScore:
     grade: B
     points: 2
@@ -138,7 +138,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -146,16 +146,16 @@ nutrition:
     score: 2
     band: poor
     nrf: 16.1
-    nr: 45.5
-    lim: 29.4
+    nr: 45.8
+    lim: 29.7
     penalties:
       satFat: 9.2
       freeSugar: 4.5
-      sodium: 15.8
+      sodium: 16
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 24
+        pct: 25
       - name: "feta cheese"
         pct: 21
       - name: "French lentils"
@@ -163,26 +163,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 89
-    riboflavin: 52
-    copper: 51
-    vitB6: 46
+    copper: 54
+    riboflavin: 53
     pantothenicAcid: 45
-    folate: 41
-    vitC: 39
+    vitB6: 45
+    folate: 42
+    manganese: 40
+    zinc: 36
     vitB12: 35
-    manganese: 35
-    vitA: 34
-    zinc: 34
-    phosphorus: 32
-    thiamin: 31
-    selenium: 29
-    potassium: 26
-    vitE: 25
-    magnesium: 25
-    calcium: 24
-    iron: 23
-    niacin: 21
+    vitC: 34
+    magnesium: 34
+    phosphorus: 33
+    thiamin: 28
+    potassium: 28
+    selenium: 28
+    calcium: 27
+    vitE: 26
+    iron: 26
+    vitK: 23
+    niacin: 20
+    vitA: 19
   processing:
     minimallyProcessedPct: 79.3
     ultraProcessedPct: 0
@@ -192,16 +192,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.631
+    load: 9.258
     ratios:
-      oligos: 4.296
-      fructose: 6.725
+      oligos: 4.134
+      fructose: 6.433
       polyols: 0.751
       lactose: 0.015
     perServing:
       fructan_g: 0.877
-      gos_g: 0.392
-      excessFructose_g: 1.009
+      gos_g: 0.36
+      excessFructose_g: 0.965
       lactose_g: 0.015
       sorbitol_g: 0.175
       mannitol_g: 0.125

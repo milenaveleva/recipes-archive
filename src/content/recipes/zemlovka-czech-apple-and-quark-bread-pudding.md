@@ -21,7 +21,7 @@ ingredients:
     item: quark
     note: curd cheese
     grams: 250
-    fdcId: 91000076
+    fdcId: 83120174
     matchConfidence: high
     cooking: baked
   - raw: 360 g whole-wheat braided sweet bread (challah)
@@ -104,16 +104,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1019
-    energyKj: 4265
-    protein_g: 27
-    fat_g: 36.9
-    satFat_g: 9.5
-    carbs_g: 156.5
+    energyKcal: 970
+    energyKj: 4060
+    protein_g: 28.1
+    fat_g: 30.6
+    satFat_g: 5.3
+    carbs_g: 157.1
     fiber_g: 9.7
-    sugar_g: 95.2
-    sodium_mg: 484
-    availableCarb_g: 145.8
+    sugar_g: 95.7
+    sodium_mg: 489
+    availableCarb_g: 146.4
   glycemic:
     gi: 57
     gl: 83
@@ -124,75 +124,74 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 1.9
-    nr: 21.3
-    lim: 19.3
+    nrf: 4.4
+    nr: 22.6
+    lim: 18.2
     penalties:
-      satFat: 4.6
-      freeSugar: 12.6
-      sodium: 2.1
+      satFat: 2.7
+      freeSugar: 13.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat braided sweet bread"
-        pct: 23
+        pct: 25
       - name: "honey"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 101
     manganese: 91
-    copper: 50
-    thiamin: 36
+    copper: 54
+    riboflavin: 44
+    thiamin: 37
+    phosphorus: 37
+    pantothenicAcid: 36
     vitE: 34
-    pantothenicAcid: 32
-    riboflavin: 30
+    vitB6: 27
     choline: 27
-    iron: 27
-    phosphorus: 27
-    vitB6: 25
+    zinc: 27
+    iron: 26
+    vitB12: 25
     magnesium: 22
-    zinc: 22
-    niacin: 19
+    niacin: 20
+    folate: 19
     vitK: 16
     calcium: 16
-    vitB12: 15
     potassium: 14
-    folate: 13
-    vitA: 10
   processing:
-    minimallyProcessedPct: 58.9
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 61.9
+    ultraProcessedPct: 8.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 64.814
+    load: 65.067
     ratios:
       oligos: 2.097
       fructose: 60.946
       polyols: 1.876
-      lactose: 1.887
+      lactose: 2.393
     perServing:
       fructan_g: 0.354
       gos_g: 0.263
       excessFructose_g: 9.142
-      lactose_g: 1.887
+      lactose_g: 2.393
       sorbitol_g: 0.375
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -205,7 +204,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

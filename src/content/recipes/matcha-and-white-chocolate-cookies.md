@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 270
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp baking powder
@@ -113,78 +113,78 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 885
-    protein_g: 3.4
-    fat_g: 10.7
-    satFat_g: 2.7
-    carbs_g: 26.5
-    fiber_g: 0.8
+    energyKcal: 214
+    energyKj: 897
+    protein_g: 3.7
+    fat_g: 10.9
+    satFat_g: 2.8
+    carbs_g: 26.1
+    fiber_g: 2
     sugar_g: 13.1
     sodium_mg: 153
-    availableCarb_g: 25.7
+    availableCarb_g: 24
   glycemic:
     gi: 66
-    gl: 17
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: E
-    points: 21
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -8.3
-    nr: 13.5
-    lim: 21.9
+    nrf: -1.9
+    nr: 19.7
+    lim: 21.6
     penalties:
       satFat: 6.5
-      freeSugar: 12.2
+      freeSugar: 12.1
       sodium: 3.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 31
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 31
       - name: "white chocolate"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 32
-    selenium: 23
+    manganese: 28
     vitK: 11
+    selenium: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 20.4
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 20.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.939
+    load: 3.896
     ratios:
-      oligos: 0.837
-      fructose: 3.52
+      oligos: 0.871
+      fructose: 3.46
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.188
-      gos_g: 0.063
-      excessFructose_g: 0.528
+      fructan_g: 0.195
+      gos_g: 0.065
+      excessFructose_g: 0.519
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,10 +196,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

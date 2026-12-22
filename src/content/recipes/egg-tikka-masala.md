@@ -47,7 +47,7 @@ ingredients:
     item: sunflower oil
     grams: 40
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 200 g onions
@@ -113,11 +113,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2602
+    energyKcal: 620
+    energyKj: 2595
     protein_g: 28.8
     fat_g: 45.8
-    satFat_g: 10.5
+    satFat_g: 10.7
     carbs_g: 24.4
     fiber_g: 5
     sugar_g: 10.3
@@ -145,11 +145,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
-    nr: 49.9
-    lim: 14.8
+    nrf: 35.4
+    nr: 50.5
+    lim: 15.1
     penalties:
-      satFat: 8.4
+      satFat: 8.6
       freeSugar: 0
       sodium: 6.4
     coverage: 1
@@ -165,7 +165,7 @@ nutrition:
   micronutrients:
     selenium: 117
     choline: 89
-    vitE: 81
+    vitE: 83
     riboflavin: 75
     vitB12: 63
     pantothenicAcid: 56
@@ -183,7 +183,7 @@ nutrition:
     magnesium: 17
     thiamin: 15
     calcium: 15
-    vitK: 12
+    vitK: 13
     niacin: 10
   processing:
     minimallyProcessedPct: 86.6

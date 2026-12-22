@@ -26,7 +26,7 @@ ingredients:
     unit: g
     item: gorgonzola or another blue cheese
     grams: 150
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp wholegrain mustard
@@ -66,7 +66,7 @@ ingredients:
     item: sunflower or grapeseed oil
     grams: 46
     milliliters: 50
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: medium
     cooking: raw
   - raw: a few drops walnut oil
@@ -116,18 +116,18 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2448
-    protein_g: 12.6
-    fat_g: 51.7
-    satFat_g: 11.4
+    energyKcal: 575
+    energyKj: 2407
+    protein_g: 12.3
+    fat_g: 51
+    satFat_g: 10.5
     carbs_g: 21
     fiber_g: 4.7
     sugar_g: 12.9
-    sodium_mg: 537
+    sodium_mg: 346
     availableCarb_g: 14.8
   glycemic:
-    gi: 35
+    gi: 36
     gl: 5
     giBand: low
     glBand: low
@@ -135,53 +135,55 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 13.4
-    nr: 28.7
-    lim: 15.3
+    nrf: 15.5
+    nr: 28.9
+    lim: 13.4
     penalties:
-      satFat: 9.7
+      satFat: 9.1
       freeSugar: 1.6
-      sodium: 4
-    coverage: 0.98
+      sodium: 2.6
+    coverage: 0.83
     energySources:
       - name: "walnuts"
-        pct: 30
+        pct: 31
       - name: "gorgonzola or another blue cheese"
-        pct: 22
-      - name: "sunflower or grapeseed oil"
+        pct: 21
+      - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 54
+    copper: 55
     vitE: 50
     manganese: 43
-    vitB12: 20
-    riboflavin: 19
-    phosphorus: 19
-    zinc: 19
-    calcium: 18
+    phosphorus: 18
+    riboflavin: 17
+    zinc: 16
+    vitA: 15
+    folate: 15
+    calcium: 15
     magnesium: 15
-    folate: 14
-    vitA: 13
     vitC: 13
     vitB6: 13
+    thiamin: 11
+    pantothenicAcid: 11
+    vitB12: 11
     vitK: 10
-    thiamin: 10
+    niacin: 10
   processing:
-    minimallyProcessedPct: 78.1
+    minimallyProcessedPct: 79.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,7 +218,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

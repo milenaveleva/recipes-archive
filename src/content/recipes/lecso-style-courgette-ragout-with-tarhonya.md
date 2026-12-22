@@ -89,7 +89,7 @@ ingredients:
     item: sunflower oil
     grams: 54.5
     milliliters: 59.1472
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp sweet paprika
@@ -144,11 +144,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2095
+    energyKcal: 500
+    energyKj: 2090
     protein_g: 15.5
     fat_g: 17.1
-    satFat_g: 1.8
+    satFat_g: 1.9
     carbs_g: 79.1
     fiber_g: 13.3
     sugar_g: 13.3
@@ -169,20 +169,20 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 7
     band: high
-    nrf: 55.8
-    nr: 67.9
-    lim: 12.1
+    nrf: 56.1
+    nr: 68.5
+    lim: 12.3
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 0
-      sodium: 10.1
+      sodium: 10.2
     coverage: 0.9
     energySources:
       - name: "whole-wheat tarhonya (egg barley pasta)"
@@ -197,9 +197,9 @@ nutrition:
     manganese: 128
     vitC: 125
     selenium: 115
-    vitK: 63
+    vitK: 64
     copper: 60
-    vitE: 44
+    vitE: 46
     niacin: 36
     vitB6: 35
     magnesium: 34

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 150
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 130 g whole-grain spelt flour
@@ -122,7 +122,7 @@ ingredients:
     unit: g
     item: kefir
     grams: 100
-    fdcId: 87006291
+    fdcId: 82019865
     matchConfidence: high
     cooking: baked
   - raw: 4 eggs
@@ -223,16 +223,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 484
-    energyKj: 2024
-    protein_g: 9.1
-    fat_g: 27.9
-    satFat_g: 6.1
+    energyKcal: 487
+    energyKj: 2037
+    protein_g: 9.4
+    fat_g: 28
+    satFat_g: 6.2
     carbs_g: 54.4
-    fiber_g: 5.1
-    sugar_g: 31.4
-    sodium_mg: 96
-    availableCarb_g: 49.3
+    fiber_g: 5.2
+    sugar_g: 31.2
+    sodium_mg: 97
+    availableCarb_g: 49.2
   glycemic:
     gi: 58
     gl: 29
@@ -254,55 +254,58 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.4
-    nr: 28.8
-    lim: 19.3
+    nrf: 9.5
+    nr: 28.7
+    lim: 19.2
     penalties:
       satFat: 6.3
-      freeSugar: 12.1
+      freeSugar: 12
       sodium: 0.9
-    coverage: 1
+    coverage: 0.94
     energySources:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "mixed nuts"
         pct: 16
       - name: "honey"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 50
-    manganese: 29
+    copper: 57
+    manganese: 48
     vitE: 23
     magnesium: 22
+    phosphorus: 19
+    selenium: 19
     vitA: 18
     iron: 18
-    phosphorus: 15
-    selenium: 14
-    riboflavin: 12
+    riboflavin: 15
+    zinc: 15
     vitK: 11
-    zinc: 11
+    niacin: 11
+    thiamin: 10
+    choline: 10
   processing:
-    minimallyProcessedPct: 89.7
-    ultraProcessedPct: 10.3
+    minimallyProcessedPct: 89.8
+    ultraProcessedPct: 10.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.681
+    load: 12.663
     ratios:
-      oligos: 1.825
+      oligos: 1.822
       fructose: 11.444
       polyols: 0.167
-      lactose: 0.315
+      lactose: 0.282
     perServing:
-      fructan_g: 0.377
-      gos_g: 0.148
+      fructan_g: 0.376
+      gos_g: 0.147
       excessFructose_g: 1.717
-      lactose_g: 0.315
+      lactose_g: 0.282
       sorbitol_g: 0
       mannitol_g: 0.033
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -316,7 +319,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -79,35 +79,35 @@ ingredients:
     unit: g
     item: desiccated coconut
     grams: 100
-    fdcId: 168585
+    fdcId: 170170
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 747
+    energyKcal: 178
+    energyKj: 744
     protein_g: 1.9
-    fat_g: 13
-    satFat_g: 4.5
-    carbs_g: 14.7
-    fiber_g: 1.4
-    sugar_g: 6.9
+    fat_g: 12.8
+    satFat_g: 4.3
+    carbs_g: 14.8
+    fiber_g: 2
+    sugar_g: 7.2
     sodium_mg: 3
-    availableCarb_g: 13.3
+    availableCarb_g: 12.8
   glycemic:
-    gi: 60
+    gi: 62
     gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 98
   nutriScore:
     grade: E
-    points: 20
+    points: 19
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory
@@ -115,14 +115,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2
-    nr: 19.1
-    lim: 21.1
+    nrf: 0.4
+    nr: 20.4
+    lim: 20
     penalties:
-      satFat: 12.5
-      freeSugar: 8.6
+      satFat: 12.1
+      freeSugar: 7.8
       sodium: 0.1
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 41
@@ -136,26 +136,26 @@ nutrition:
     manganese: 21
     copper: 17
   processing:
-    minimallyProcessedPct: 83.3
-    ultraProcessedPct: 16.7
+    minimallyProcessedPct: 83.2
+    ultraProcessedPct: 16.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.733
+    load: 2.731
     ratios:
-      oligos: 0.485
+      oligos: 0.483
       fructose: 2.377
-      polyols: 0.114
+      polyols: 0.112
       lactose: 0
     perServing:
       fructan_g: 0.111
       gos_g: 0.034
       excessFructose_g: 0.356
       lactose_g: 0
-      sorbitol_g: 0.023
+      sorbitol_g: 0.022
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

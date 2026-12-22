@@ -33,7 +33,7 @@ ingredients:
     unit: medium
     item: parsley roots
     grams: 210
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     cooking: fried
     proxyOk: true
@@ -60,7 +60,7 @@ ingredients:
     note: about 90 g absorbed
     grams: 90
     milliliters: 1000
-    fdcId: 172338
+    fdcId: 171017
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch salt (to taste)
@@ -76,24 +76,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1495
-    protein_g: 4.7
-    fat_g: 23.5
-    satFat_g: 2.3
-    carbs_g: 36.7
-    fiber_g: 10
-    sugar_g: 15.5
+    energyKcal: 358
+    energyKj: 1497
+    protein_g: 5.1
+    fat_g: 23.6
+    satFat_g: 2.4
+    carbs_g: 35.6
+    fiber_g: 8.7
+    sugar_g: 14.5
     sodium_mg: 207
-    availableCarb_g: 24.1
+    availableCarb_g: 24.3
   glycemic:
-    gi: 48
-    gl: 11
+    gi: 52
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 47
   nutriScore:
     grade: A
     points: -4
@@ -101,17 +101,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 57.6
-    nr: 63.3
-    lim: 5.7
+    nrf: 64
+    nr: 69.9
+    lim: 5.9
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 0
       sodium: 2.5
     coverage: 1
@@ -125,21 +125,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 66
-    vitK: 54
+    vitE: 72
+    vitK: 44
+    vitC: 37
     vitA: 36
-    folate: 31
-    potassium: 26
-    manganese: 26
-    copper: 25
-    vitC: 21
-    vitB6: 20
-    niacin: 19
-    pantothenicAcid: 16
-    magnesium: 16
-    phosphorus: 16
-    riboflavin: 14
-    thiamin: 12
+    potassium: 27
+    folate: 25
+    manganese: 22
+    copper: 21
+    magnesium: 18
+    vitB6: 17
+    niacin: 15
+    pantothenicAcid: 13
+    phosphorus: 13
+    riboflavin: 11
+    iron: 11
+    thiamin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -149,19 +150,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.51
+    load: 8.589
     ratios:
-      oligos: 4.424
-      fructose: 1.292
-      polyols: 4.006
+      oligos: 3.728
+      fructose: 1.642
+      polyols: 5.083
       lactose: 0
     perServing:
-      fructan_g: 0.805
-      gos_g: 0.08
-      excessFructose_g: 0.194
+      fructan_g: 0.669
+      gos_g: 0.077
+      excessFructose_g: 0.246
       lactose_g: 0
       sorbitol_g: 0.138
-      mannitol_g: 1.465
+      mannitol_g: 1.896
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -172,6 +173,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -48,7 +48,7 @@ ingredients:
     item: Dijon mustard
     grams: 10
     milliliters: 9.85784
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil, for frying
@@ -64,16 +64,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1806
-    protein_g: 14.8
-    fat_g: 22
-    satFat_g: 10.2
+    energyKcal: 436
+    energyKj: 1826
+    protein_g: 15
+    fat_g: 22.4
+    satFat_g: 10.3
     carbs_g: 48.6
     fiber_g: 10.9
     sugar_g: 6.3
-    sodium_mg: 1408
-    availableCarb_g: 37.7
+    sodium_mg: 1468
+    availableCarb_g: 37.6
   glycemic:
     gi: 53
     gl: 20
@@ -84,24 +84,24 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 50.5
-    lim: 26.9
+    nrf: 23.2
+    nr: 50.4
+    lim: 27.3
     penalties:
-      satFat: 11.9
+      satFat: 11.8
       freeSugar: 0.8
-      sodium: 14.2
+      sodium: 14.6
     coverage: 1
     energySources:
       - name: "slices whole-grain rye bread"
@@ -116,22 +116,22 @@ nutrition:
     vitC: 44
     manganese: 33
     vitA: 29
-    calcium: 27
+    calcium: 28
     riboflavin: 23
     phosphorus: 22
     zinc: 21
-    selenium: 18
     vitB12: 15
     iron: 15
-    thiamin: 14
+    selenium: 15
     pantothenicAcid: 14
-    magnesium: 13
+    magnesium: 14
+    thiamin: 13
     copper: 13
+    vitE: 12
     folate: 12
-    vitE: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 13.8
+    minimallyProcessedPct: 15.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -143,7 +143,7 @@ nutrition:
     ratios:
       oligos: 3.907
       fructose: 0
-      polyols: 0.503
+      polyols: 0.504
       lactose: 0
     perServing:
       fructan_g: 0.939
@@ -156,6 +156,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

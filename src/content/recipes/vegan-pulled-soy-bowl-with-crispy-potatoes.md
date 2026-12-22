@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 100
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 2 spring onions
@@ -139,16 +139,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 694
-    energyKj: 2903
-    protein_g: 29.5
+    energyKcal: 693
+    energyKj: 2901
+    protein_g: 29.7
     fat_g: 35.3
     satFat_g: 9.1
-    carbs_g: 68.1
-    fiber_g: 14.4
-    sugar_g: 7.5
-    sodium_mg: 980
-    availableCarb_g: 53.7
+    carbs_g: 67.8
+    fiber_g: 14.6
+    sugar_g: 7.3
+    sodium_mg: 996
+    availableCarb_g: 53.3
   glycemic:
     gi: 59
     gl: 31
@@ -156,7 +156,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 73
   nutriScore:
     grade: B
     points: 2
@@ -172,12 +172,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 36.9
-    nr: 52
-    lim: 15.1
+    nr: 52.1
+    lim: 15.2
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 8.5
+      sodium: 8.7
     coverage: 0.72
     energySources:
       - name: "extra virgin olive oil"
@@ -189,23 +189,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 135
-    manganese: 94
-    vitK: 75
-    vitB6: 62
-    vitC: 54
-    potassium: 47
-    magnesium: 46
-    iron: 42
+    copper: 136
+    manganese: 96
+    vitB6: 61
+    vitC: 52
+    magnesium: 50
+    potassium: 49
+    vitK: 48
+    iron: 43
     phosphorus: 40
     pantothenicAcid: 34
-    zinc: 32
+    zinc: 33
     vitE: 31
     folate: 31
-    thiamin: 27
-    niacin: 24
-    calcium: 16
-    vitA: 14
+    thiamin: 26
+    niacin: 23
+    calcium: 17
     riboflavin: 12
   processing:
     minimallyProcessedPct: 88.5
@@ -216,16 +215,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.377
+    load: 3.254
     ratios:
-      oligos: 3.191
-      fructose: 0.326
+      oligos: 3.126
+      fructose: 0.209
       polyols: 0.047
       lactose: 0
     perServing:
       fructan_g: 0.415
-      gos_g: 0.224
-      excessFructose_g: 0.049
+      gos_g: 0.211
+      excessFructose_g: 0.031
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0.002

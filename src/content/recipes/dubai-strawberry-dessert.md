@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 75 g cornstarch
@@ -41,7 +41,7 @@ ingredients:
     item: sunflower oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: ½ tbsp extra virgin olive oil
@@ -122,19 +122,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1083
-    energyKj: 4530
-    protein_g: 22.4
-    fat_g: 59.8
-    satFat_g: 16.6
-    carbs_g: 118.6
-    fiber_g: 17.2
-    sugar_g: 29.9
-    sodium_mg: 212
-    availableCarb_g: 101.4
+    energyKcal: 1096
+    energyKj: 4584
+    protein_g: 23.5
+    fat_g: 60
+    satFat_g: 16.7
+    carbs_g: 118.4
+    fiber_g: 17.5
+    sugar_g: 29.3
+    sodium_mg: 213
+    availableCarb_g: 100.9
   glycemic:
     gi: 58
-    gl: 59
+    gl: 58
     giBand: medium
     glBand: high
     glBasis: portion
@@ -153,60 +153,60 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.1
+    nrf: 21.2
     nr: 33.4
-    lim: 12.2
+    lim: 12.1
     penalties:
-      satFat: 7.7
+      satFat: 7.6
       freeSugar: 3.7
-      sodium: 0.9
+      sodium: 0.8
     coverage: 1
     energySources:
-      - name: "dark chocolate"
-        pct: 28
       - name: "shelled unsalted pistachios"
         pct: 27
+      - name: "dark chocolate"
+        pct: 27
       - name: "whole-wheat flour"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 182
-    manganese: 89
+    copper: 207
+    manganese: 166
     vitC: 66
-    magnesium: 59
+    vitB6: 62
+    magnesium: 61
     iron: 57
-    vitB6: 55
-    thiamin: 40
-    phosphorus: 35
-    vitE: 34
-    zinc: 28
-    potassium: 27
-    vitK: 20
-    selenium: 15
-    pantothenicAcid: 13
-    folate: 13
-    riboflavin: 11
-    niacin: 10
+    thiamin: 55
+    phosphorus: 50
+    zinc: 42
+    selenium: 37
+    vitE: 33
+    potassium: 26
+    niacin: 25
+    vitK: 21
+    pantothenicAcid: 18
+    folate: 17
+    riboflavin: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 68.9
-    ultraProcessedPct: 31.1
+    minimallyProcessedPct: 69.2
+    ultraProcessedPct: 30.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.096
+    load: 15.084
     ratios:
-      oligos: 11.705
+      oligos: 11.693
       fructose: 6.727
       polyols: 0.055
       lactose: 0
     perServing:
-      fructan_g: 0.989
-      gos_g: 2.47
+      fructan_g: 0.986
+      gos_g: 2.469
       excessFructose_g: 1.009
       lactose_g: 0
       sorbitol_g: 0.011
@@ -221,10 +221,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

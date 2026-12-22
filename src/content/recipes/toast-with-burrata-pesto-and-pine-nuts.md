@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 10
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 2 g chives
@@ -150,16 +150,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 989
-    energyKj: 4136
-    protein_g: 46.2
-    fat_g: 74.4
-    satFat_g: 35
+    energyKcal: 991
+    energyKj: 4146
+    protein_g: 46.1
+    fat_g: 74.7
+    satFat_g: 35.1
     carbs_g: 36.5
     fiber_g: 6.4
-    sugar_g: 6.4
+    sugar_g: 6.5
     sodium_mg: 1520
-    availableCarb_g: 30.1
+    availableCarb_g: 30.2
   glycemic:
     gi: 36
     gl: 10
@@ -182,8 +182,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.3
-    nr: 46.1
+    nrf: 21.1
+    nr: 45.8
     lim: 24.8
     penalties:
       satFat: 17.7
@@ -202,27 +202,27 @@ nutrition:
   micronutrients:
     vitK: 335
     manganese: 128
-    vitA: 87
+    vitA: 86
     calcium: 77
     copper: 53
     folate: 49
     vitE: 42
     magnesium: 42
-    vitC: 41
-    selenium: 41
-    riboflavin: 33
+    vitC: 40
+    selenium: 40
+    riboflavin: 34
     phosphorus: 33
     iron: 32
     thiamin: 28
     zinc: 28
     vitB6: 23
     niacin: 22
-    pantothenicAcid: 21
+    pantothenicAcid: 20
     potassium: 19
-    vitB12: 15
+    vitB12: 16
     choline: 10
   processing:
-    minimallyProcessedPct: 23.8
+    minimallyProcessedPct: 24
     ultraProcessedPct: 12.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -230,17 +230,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.6
+    load: 8.585
     ratios:
       oligos: 5.583
       fructose: 4.646
       polyols: 0.001
-      lactose: 1.388
+      lactose: 1.357
     perServing:
       fructan_g: 1.05
       gos_g: 0.166
       excessFructose_g: 0.697
-      lactose_g: 1.388
+      lactose_g: 1.357
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

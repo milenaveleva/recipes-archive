@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: desiccated coconut
     grams: 90
-    fdcId: 94458793
+    fdcId: 170170
     matchConfidence: high
     cooking: baked
   - raw: 90 g quick oats
@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: quick oats
     grams: 90
-    fdcId: 173904
+    fdcId: 82032140
     matchConfidence: medium
     cooking: baked
   - raw: 30 g dark chocolate, melted
@@ -73,15 +73,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 474
-    protein_g: 1.6
+    energyKcal: 112
+    energyKj: 468
+    protein_g: 1.4
     fat_g: 7.9
-    satFat_g: 4.6
-    carbs_g: 10
-    fiber_g: 2.1
+    satFat_g: 4.4
+    carbs_g: 10.1
+    fiber_g: 2.3
     sugar_g: 2.9
-    sodium_mg: 129
+    sodium_mg: 130
     availableCarb_g: 7.8
   glycemic:
     gi: 54
@@ -90,7 +90,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 94
   nutriScore:
     grade: D
     points: 15
@@ -98,23 +98,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -1
-    nr: 25.3
-    lim: 26.3
+    nrf: -0.8
+    nr: 24.8
+    lim: 25.6
     penalties:
-      satFat: 20.5
+      satFat: 19.7
       freeSugar: 0.9
-      sodium: 5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "desiccated coconut"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 21
       - name: "quick oats"
@@ -122,33 +122,35 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 13
+    manganese: 18
+    copper: 13
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 89.3
+    ultraProcessedPct: 10.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.749
+    load: 0.647
     ratios:
-      oligos: 0.547
-      fructose: 0.2
-      polyols: 0.204
+      oligos: 0.546
+      fructose: 0
+      polyols: 0.202
       lactose: 0
     perServing:
       fructan_g: 0.111
       gos_g: 0.026
-      excessFructose_g: 0.03
+      excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.041
+      sorbitol_g: 0.04
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -57,7 +57,7 @@ ingredients:
     item: whole-wheat flour
     note: for dusting
     grams: 60
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     eatenFraction: 0.5
     cooking: fried
@@ -101,24 +101,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
-    protein_g: 36.8
-    fat_g: 30.1
+    energyKcal: 450
+    energyKj: 1883
+    protein_g: 36.9
+    fat_g: 30.2
     satFat_g: 4.8
-    carbs_g: 6.1
-    fiber_g: 0.4
+    carbs_g: 6
+    fiber_g: 0.9
     sugar_g: 0.3
     sodium_mg: 206
-    availableCarb_g: 5.7
+    availableCarb_g: 5
   glycemic:
     gi: 45
-    gl: 3
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -2
@@ -132,17 +132,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.9
-    nr: 35.3
+    nrf: 29
+    nr: 36.4
     lim: 7.4
     penalties:
-      satFat: 5.4
+      satFat: 5.3
       freeSugar: 0.1
       sodium: 2
     coverage: 1
     energySources:
       - name: "skin-on carp fillets"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 37
       - name: "whole-wheat flour"
@@ -153,7 +153,7 @@ nutrition:
     vitD: 198
     vitB12: 108
     phosphorus: 69
-    selenium: 54
+    selenium: 49
     zinc: 29
     vitE: 25
     pantothenicAcid: 25
@@ -161,13 +161,13 @@ nutrition:
     niacin: 23
     thiamin: 22
     vitB6: 22
-    manganese: 18
-    copper: 17
-    iron: 15
-    magnesium: 15
+    copper: 18
+    magnesium: 17
+    manganese: 17
+    iron: 16
     potassium: 15
-    riboflavin: 11
     vitK: 10
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
@@ -177,16 +177,16 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.555
+    load: 0.557
     ratios:
-      oligos: 0.529
-      fructose: 0.053
+      oligos: 0.543
+      fructose: 0.028
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.113
-      gos_g: 0.027
-      excessFructose_g: 0.008
+      fructan_g: 0.116
+      gos_g: 0.028
+      excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -197,9 +197,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

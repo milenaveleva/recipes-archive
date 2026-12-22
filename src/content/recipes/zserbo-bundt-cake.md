@@ -81,7 +81,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 1 packet (12 g) baking powder
@@ -89,7 +89,7 @@ ingredients:
     quantity: 1
     item: packet (12 g) baking powder
     grams: 12
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 200 g honey
@@ -113,19 +113,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1632
-    energyKj: 6829
-    protein_g: 26.1
-    fat_g: 108.4
+    energyKcal: 1645
+    energyKj: 6884
+    protein_g: 27.3
+    fat_g: 108.5
     satFat_g: 23.6
-    carbs_g: 149.7
-    fiber_g: 15.3
-    sugar_g: 77.4
-    sodium_mg: 497
-    availableCarb_g: 134.5
+    carbs_g: 149.2
+    fiber_g: 15.7
+    sugar_g: 76.7
+    sodium_mg: 381
+    availableCarb_g: 133.5
   glycemic:
     gi: 60
-    gl: 81
+    gl: 80
     giBand: medium
     glBand: high
     glBasis: portion
@@ -144,61 +144,62 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.4
-    nr: 21.1
-    lim: 17.7
+    nrf: 5
+    nr: 22.3
+    lim: 17.3
     penalties:
       satFat: 7.2
-      freeSugar: 9.2
-      sodium: 1.3
+      freeSugar: 9.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 25
       - name: "ground walnuts"
-        pct: 22
+        pct: 21
       - name: "dark chocolate"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 198
-    manganese: 120
-    magnesium: 65
-    iron: 63
-    vitE: 58
-    phosphorus: 52
-    selenium: 41
-    zinc: 37
-    vitK: 28
-    riboflavin: 28
-    choline: 25
-    pantothenicAcid: 23
-    vitB6: 22
+    copper: 230
+    manganese: 217
+    phosphorus: 73
+    selenium: 68
+    magnesium: 67
+    iron: 64
+    vitE: 57
+    zinc: 55
+    thiamin: 36
+    riboflavin: 33
+    vitB6: 31
+    vitK: 29
+    pantothenicAcid: 29
+    choline: 29
+    calcium: 28
+    niacin: 27
     vitB12: 21
-    potassium: 21
-    thiamin: 15
-    folate: 15
-    calcium: 14
+    folate: 20
+    potassium: 20
     vitA: 10
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 18.3
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 18.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.854
+    load: 26.848
     ratios:
-      oligos: 7.007
+      oligos: 6.994
       fructose: 17.344
       polyols: 6.007
       lactose: 0
     perServing:
-      fructan_g: 1.398
-      gos_g: 0.391
+      fructan_g: 1.395
+      gos_g: 0.39
       excessFructose_g: 2.602
       lactose_g: 0
       sorbitol_g: 1.201

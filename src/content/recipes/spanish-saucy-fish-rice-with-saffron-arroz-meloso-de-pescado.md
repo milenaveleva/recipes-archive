@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 500
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: steamed
   - raw: 320 g brown arborio rice, dry
@@ -152,15 +152,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2285
+    energyKcal: 539
+    energyKj: 2254
     protein_g: 30.9
-    fat_g: 13.7
-    satFat_g: 2.2
+    fat_g: 13.5
+    satFat_g: 2.1
     carbs_g: 75.4
     fiber_g: 5.6
     sugar_g: 7.8
-    sodium_mg: 1426
+    sodium_mg: 1438
     availableCarb_g: 69.5
   glycemic:
     gi: 61
@@ -172,56 +172,53 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.4
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.6
-    nr: 53.2
-    lim: 13.6
+    nrf: 39.1
+    nr: 53
+    lim: 13.9
     penalties:
       satFat: 2
       freeSugar: 0.3
-      sodium: 11.3
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 53
+        pct: 54
       - name: "cod fillet"
-        pct: 19
+        pct: 18
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 147
-    vitC: 70
-    selenium: 69
-    vitK: 65
-    vitB6: 56
-    copper: 47
-    niacin: 44
-    magnesium: 42
-    thiamin: 40
-    vitB12: 40
-    phosphorus: 39
+    manganese: 146
+    vitC: 69
+    vitK: 64
+    copper: 43
+    vitB6: 41
+    magnesium: 41
+    thiamin: 33
     vitE: 32
-    pantothenicAcid: 31
-    zinc: 24
-    potassium: 22
-    riboflavin: 20
+    niacin: 31
+    pantothenicAcid: 28
+    potassium: 21
+    phosphorus: 20
     iron: 19
-    choline: 17
-    vitA: 16
-    folate: 13
+    zinc: 19
+    vitA: 15
+    riboflavin: 14
+    folate: 11
   processing:
     minimallyProcessedPct: 94.9
     ultraProcessedPct: 0
@@ -255,6 +252,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

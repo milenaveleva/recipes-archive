@@ -46,7 +46,7 @@ ingredients:
     item: whole-wheat flour
     grams: 16
     milliliters: 29.5736
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -64,7 +64,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch salt
@@ -79,16 +79,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 426
-    energyKj: 1783
-    protein_g: 9
-    fat_g: 23.2
-    satFat_g: 2.7
+    energyKcal: 427
+    energyKj: 1784
+    protein_g: 9.2
+    fat_g: 23.3
+    satFat_g: 2.9
     carbs_g: 46.9
-    fiber_g: 5.8
-    sugar_g: 2.8
+    fiber_g: 5.9
+    sugar_g: 2.7
     sodium_mg: 126
-    availableCarb_g: 41.1
+    availableCarb_g: 41
   glycemic:
     gi: 75
     gl: 31
@@ -111,17 +111,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 45.9
-    lim: 4.4
+    nrf: 41.9
+    nr: 46.7
+    lim: 4.7
     penalties:
-      satFat: 3.1
+      satFat: 3.5
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 43
+        pct: 42
       - name: "potatoes"
         pct: 41
       - name: "egg"
@@ -129,21 +129,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 55
-    vitB6: 41
+    vitE: 58
+    vitB6: 42
     vitC: 40
-    copper: 30
+    copper: 34
+    manganese: 29
     potassium: 22
     pantothenicAcid: 19
-    choline: 16
+    selenium: 19
+    niacin: 17
+    choline: 17
+    phosphorus: 17
+    thiamin: 16
     magnesium: 16
-    selenium: 16
-    manganese: 16
     iron: 15
-    phosphorus: 15
     riboflavin: 14
-    niacin: 14
-    thiamin: 13
+    zinc: 12
+    folate: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -153,9 +155,9 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.346
+    load: 3.344
     ratios:
-      oligos: 3.346
+      oligos: 3.344
       fructose: 0
       polyols: 0
       lactose: 0
@@ -171,9 +173,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

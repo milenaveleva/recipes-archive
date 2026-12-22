@@ -22,7 +22,7 @@ ingredients:
     item: grapes
     note: picked
     grams: 500
-    fdcId: 86000054
+    fdcId: 174683
     matchConfidence: high
     cooking: baked
   - raw: 300 g whole-wheat flour
@@ -131,19 +131,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1565
-    protein_g: 9.2
-    fat_g: 12.5
+    energyKcal: 375
+    energyKj: 1570
+    protein_g: 9.3
+    fat_g: 12.6
     satFat_g: 2.1
-    carbs_g: 58
+    carbs_g: 58.9
     fiber_g: 4.9
-    sugar_g: 29.5
+    sugar_g: 29.6
     sodium_mg: 174
-    availableCarb_g: 53.1
+    availableCarb_g: 54
   glycemic:
-    gi: 62
-    gl: 33
+    gi: 63
+    gl: 34
     giBand: medium
     glBand: high
     glBasis: portion
@@ -162,8 +162,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12
-    nr: 27.2
+    nrf: 12.1
+    nr: 27.3
     lim: 15.2
     penalties:
       satFat: 2.8
@@ -180,19 +180,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 63
+    manganese: 65
+    copper: 31
+    phosphorus: 27
     selenium: 27
-    phosphorus: 26
-    copper: 23
+    thiamin: 16
     magnesium: 15
-    zinc: 14
+    zinc: 15
+    vitK: 14
+    riboflavin: 14
     vitE: 13
-    thiamin: 13
+    niacin: 13
     iron: 13
-    niacin: 12
+    vitB6: 11
+    choline: 11
     calcium: 11
-    riboflavin: 10
-    choline: 10
   processing:
     minimallyProcessedPct: 97.8
     ultraProcessedPct: 2.2
@@ -202,16 +204,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.14
+    load: 13.151
     ratios:
-      oligos: 2.071
-      fructose: 10.087
+      oligos: 2.08
+      fructose: 12.094
       polyols: 0
       lactose: 0.034
     perServing:
-      fructan_g: 0.427
+      fructan_g: 0.429
       gos_g: 0.186
-      excessFructose_g: 1.513
+      excessFructose_g: 1.814
       lactose_g: 0.034
       sorbitol_g: 0
       mannitol_g: 0
@@ -224,7 +226,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

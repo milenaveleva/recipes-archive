@@ -30,7 +30,7 @@ ingredients:
     item: whole-wheat flour
     note: for coating
     grams: 60
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     eatenFraction: 0.3
     cooking: fried
@@ -81,7 +81,7 @@ ingredients:
     note: for frying
     grams: 276.4
     milliliters: 300
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.08
     cooking: fried
@@ -127,16 +127,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 653
-    energyKj: 2731
-    protein_g: 34.1
+    energyKcal: 654
+    energyKj: 2737
+    protein_g: 34.3
     fat_g: 27.8
-    satFat_g: 5.7
+    satFat_g: 5.9
     carbs_g: 69.4
     fiber_g: 9.3
-    sugar_g: 6.2
-    sodium_mg: 1208
-    availableCarb_g: 60.1
+    sugar_g: 6.1
+    sodium_mg: 1209
+    availableCarb_g: 60
   glycemic:
     gi: 57
     gl: 34
@@ -157,15 +157,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 45.4
-    lim: 13.5
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 45.7
+    lim: 13.6
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 1.1
-      sodium: 8.1
+      sodium: 8
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
@@ -177,45 +177,45 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 151
-    manganese: 108
-    choline: 62
-    copper: 57
-    riboflavin: 54
-    vitE: 51
-    pantothenicAcid: 50
-    phosphorus: 41
+    selenium: 155
+    manganese: 122
+    choline: 63
+    copper: 61
+    riboflavin: 55
+    vitE: 52
+    pantothenicAcid: 51
+    phosphorus: 44
+    thiamin: 40
     vitB12: 39
     iron: 39
-    thiamin: 37
-    zinc: 35
-    vitB6: 33
+    zinc: 37
+    vitB6: 34
+    folate: 30
+    magnesium: 30
     vitA: 29
-    folate: 29
-    magnesium: 29
-    niacin: 25
+    niacin: 28
     calcium: 17
     vitC: 16
     vitD: 15
     potassium: 14
   processing:
-    minimallyProcessedPct: 48.8
-    ultraProcessedPct: 18.7
+    minimallyProcessedPct: 48.9
+    ultraProcessedPct: 18.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.312
+    load: 7.31
     ratios:
-      oligos: 5.864
+      oligos: 5.862
       fructose: 2.681
       polyols: 0.023
       lactose: 0.19
     perServing:
       fructan_g: 0.955
-      gos_g: 0.536
+      gos_g: 0.535
       excessFructose_g: 0.402
       lactose_g: 0.19
       sorbitol_g: 0.005

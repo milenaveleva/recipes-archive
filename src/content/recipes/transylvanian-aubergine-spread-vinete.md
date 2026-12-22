@@ -39,7 +39,7 @@ ingredients:
     item: sunflower oil
     grams: 92.1
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
@@ -80,11 +80,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1634
+    energyKcal: 389
+    energyKj: 1626
     protein_g: 8.3
     fat_g: 25
-    satFat_g: 2.4
+    satFat_g: 2.7
     carbs_g: 36.7
     fiber_g: 11.1
     sugar_g: 13.3
@@ -112,17 +112,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 52.1
-    lim: 6.4
+    nrf: 46.3
+    nr: 53.2
+    lim: 6.8
     penalties:
-      satFat: 3.1
+      satFat: 3.5
       freeSugar: 0.8
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 53
+        pct: 52
       - name: "slices whole-grain sourdough bread"
         pct: 26
       - name: "aubergines"
@@ -130,7 +130,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 74
+    vitE: 77
     manganese: 67
     copper: 38
     thiamin: 24
@@ -142,14 +142,14 @@ nutrition:
     magnesium: 18
     potassium: 18
     vitC: 17
-    vitK: 14
+    vitK: 15
     riboflavin: 14
     phosphorus: 13
     zinc: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 25.8
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 25.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -173,7 +173,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

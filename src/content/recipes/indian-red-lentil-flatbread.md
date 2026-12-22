@@ -31,7 +31,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: ⅓ tsp salt
@@ -47,7 +47,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 120
-    energyKj: 501
+    energyKj: 500
     protein_g: 6
     fat_g: 3.9
     satFat_g: 0.4
@@ -77,11 +77,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 38.7
-    lim: 8.6
+    nrf: 30.3
+    nr: 39.1
+    lim: 8.8
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0
       sodium: 7
     coverage: 1
@@ -95,6 +95,7 @@ nutrition:
   micronutrients:
     copper: 25
     manganese: 19
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -122,9 +123,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

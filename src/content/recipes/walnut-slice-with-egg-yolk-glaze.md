@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 140
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract, for the glaze
@@ -76,16 +76,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1307
-    protein_g: 5.5
+    energyKcal: 315
+    energyKj: 1317
+    protein_g: 5.7
     fat_g: 23.5
     satFat_g: 3.2
     carbs_g: 21.6
-    fiber_g: 1.3
-    sugar_g: 14.9
+    fiber_g: 1.4
+    sugar_g: 14.8
     sodium_mg: 28
-    availableCarb_g: 20.3
+    availableCarb_g: 20.2
   glycemic:
     gi: 62
     gl: 13
@@ -107,12 +107,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.1
-    nr: 17.7
-    lim: 14.7
+    nrf: 3.2
+    nr: 17.8
+    lim: 14.6
     penalties:
       satFat: 5.1
-      freeSugar: 9.2
+      freeSugar: 9.1
       sodium: 0.4
     coverage: 1
     energySources:
@@ -126,7 +126,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 15
-    selenium: 11
+    selenium: 14
+    manganese: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -136,9 +137,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.366
+    load: 6.365
     ratios:
-      oligos: 0.622
+      oligos: 0.62
       fructose: 6.055
       polyols: 0
       lactose: 0
@@ -156,7 +157,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

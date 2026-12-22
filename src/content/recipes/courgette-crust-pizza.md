@@ -114,7 +114,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 115 g yellow bell pepper
@@ -147,16 +147,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1167
-    energyKj: 4883
-    protein_g: 84.2
-    fat_g: 64.4
-    satFat_g: 34.1
-    carbs_g: 73.4
+    energyKcal: 1115
+    energyKj: 4664
+    protein_g: 79.7
+    fat_g: 62.1
+    satFat_g: 34
+    carbs_g: 70.4
     fiber_g: 18.4
     sugar_g: 44.8
-    sodium_mg: 2693
-    availableCarb_g: 55
+    sodium_mg: 2579
+    availableCarb_g: 52
   glycemic:
     gi: 11
     gl: 6
@@ -179,48 +179,48 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.9
-    nr: 93.6
-    lim: 24.7
+    nrf: 71.4
+    nr: 96.7
+    lim: 25.3
     penalties:
-      satFat: 14.6
+      satFat: 15.2
       freeSugar: 0
-      sodium: 10
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 32
+        pct: 29
       - name: "parmesan"
-        pct: 25
-      - name: "courgettes"
-        pct: 12
+        pct: 26
+      - name: "eggs"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 359
-    riboflavin: 155
-    calcium: 144
-    vitB6: 140
-    phosphorus: 132
-    selenium: 132
-    copper: 127
-    vitK: 120
-    manganese: 119
-    vitB12: 117
-    zinc: 102
-    pantothenicAcid: 85
-    vitA: 82
-    potassium: 82
-    folate: 79
-    magnesium: 76
-    choline: 67
+    riboflavin: 166
+    vitB6: 143
+    calcium: 130
+    copper: 126
+    phosphorus: 123
+    manganese: 118
+    vitK: 117
+    selenium: 107
+    vitB12: 101
+    zinc: 99
+    vitA: 95
+    pantothenicAcid: 87
+    folate: 83
+    potassium: 81
+    magnesium: 74
     thiamin: 65
-    iron: 62
-    vitE: 54
+    choline: 65
+    iron: 59
+    vitE: 55
     niacin: 51
-    vitD: 13
+    vitD: 11
   processing:
-    minimallyProcessedPct: 37.6
+    minimallyProcessedPct: 39.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

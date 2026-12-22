@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 100 g plain cream cheese
@@ -94,16 +94,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 957
+    energyKcal: 230
+    energyKj: 962
     protein_g: 10.8
-    fat_g: 14.8
-    satFat_g: 5
-    carbs_g: 15.2
+    fat_g: 15
+    satFat_g: 9.3
+    carbs_g: 15
     fiber_g: 3.4
-    sugar_g: 3.2
-    sodium_mg: 187
-    availableCarb_g: 10.7
+    sugar_g: 3
+    sodium_mg: 248
+    availableCarb_g: 10.4
   glycemic:
     gi: 51
     gl: 5
@@ -111,28 +111,28 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 42.1
-    nr: 59.1
-    lim: 17.1
+    nrf: 37.8
+    nr: 62.8
+    lim: 25
     penalties:
-      satFat: 13.5
+      satFat: 20.3
       freeSugar: 0
-      sodium: 3.6
-    coverage: 0.82
+      sodium: 4.7
+    coverage: 1
     energySources:
       - name: "plain cream cheese"
         pct: 38
@@ -144,18 +144,21 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 44
-    vitB6: 19
-    pantothenicAcid: 15
-    vitA: 13
+    vitA: 22
+    riboflavin: 20
+    vitB6: 20
+    pantothenicAcid: 16
+    phosphorus: 14
+    folate: 13
+    vitB12: 13
     calcium: 13
+    zinc: 13
     vitK: 12
-    potassium: 12
     copper: 12
-    riboflavin: 11
-    folate: 11
+    potassium: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 27.4
+    minimallyProcessedPct: 27.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -163,17 +166,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.238
+    load: 12.134
     ratios:
       oligos: 0.368
       fructose: 0.907
       polyols: 10.597
-      lactose: 1.099
+      lactose: 0.891
     perServing:
       fructan_g: 0.062
       gos_g: 0.012
       excessFructose_g: 0.136
-      lactose_g: 1.099
+      lactose_g: 0.891
       sorbitol_g: 0.007
       mannitol_g: 2.113
     method: FODMAP v1 (Varney 2017 cut-offs)

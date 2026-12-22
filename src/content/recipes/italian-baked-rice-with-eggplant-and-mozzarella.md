@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: mozzarella cheese
     grams: 250
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 50 g Parmesan cheese
@@ -129,24 +129,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 773
-    energyKj: 3235
-    protein_g: 30.4
-    fat_g: 33.9
+    energyKcal: 747
+    energyKj: 3125
+    protein_g: 28.1
+    fat_g: 32.8
     satFat_g: 13.3
-    carbs_g: 91.3
+    carbs_g: 89.8
     fiber_g: 11.8
     sugar_g: 17
-    sodium_mg: 1961
-    availableCarb_g: 79.3
+    sodium_mg: 1905
+    availableCarb_g: 77.8
   glycemic:
-    gi: 56
+    gi: 57
     gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: B
     points: 2
@@ -161,46 +161,46 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 44.4
-    lim: 19.8
+    nrf: 25
+    nr: 45
+    lim: 20.1
     penalties:
-      satFat: 8.6
+      satFat: 8.9
       freeSugar: 0.1
-      sodium: 11
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 37
+        pct: 39
       - name: "mozzarella cheese"
-        pct: 24
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 169
     copper: 84
-    vitB6: 53
-    phosphorus: 51
+    vitB6: 54
     magnesium: 48
-    calcium: 47
+    phosphorus: 46
     niacin: 45
     thiamin: 44
-    zinc: 44
-    vitK: 42
-    pantothenicAcid: 42
-    vitE: 40
-    vitB12: 37
-    riboflavin: 35
-    iron: 29
-    selenium: 29
-    potassium: 28
+    pantothenicAcid: 43
+    zinc: 42
+    vitE: 41
+    vitK: 41
+    riboflavin: 40
+    calcium: 40
+    vitA: 28
+    vitB12: 28
     vitC: 27
-    vitA: 22
-    folate: 19
+    iron: 27
+    potassium: 27
+    folate: 21
+    selenium: 16
   processing:
-    minimallyProcessedPct: 59.8
+    minimallyProcessedPct: 61.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -225,6 +225,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

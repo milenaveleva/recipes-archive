@@ -108,7 +108,7 @@ ingredients:
     item: canned tuna in water
     note: drained
     grams: 300
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -140,15 +140,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2369
-    protein_g: 29.1
-    fat_g: 13.3
+    energyKcal: 551
+    energyKj: 2304
+    protein_g: 25.8
+    fat_g: 13.1
     satFat_g: 2.7
     carbs_g: 83.4
     fiber_g: 6
     sugar_g: 7.9
-    sodium_mg: 420
+    sodium_mg: 399
     availableCarb_g: 77.1
   glycemic:
     gi: 66
@@ -160,7 +160,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -176,43 +176,43 @@ nutrition:
     nr: 37.2
     lim: 5.6
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 52
+        pct: 53
       - name: "canned tuna in water"
-        pct: 14
+        pct: 12
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 140
+    selenium: 124
     manganese: 113
-    vitB12: 108
-    niacin: 92
-    vitB6: 42
-    copper: 39
-    thiamin: 37
-    phosphorus: 37
-    magnesium: 35
-    vitA: 25
-    zinc: 24
-    pantothenicAcid: 20
-    vitE: 18
+    niacin: 84
+    vitB12: 81
+    vitB6: 45
+    copper: 40
+    thiamin: 38
+    phosphorus: 35
+    magnesium: 34
+    vitA: 26
+    zinc: 25
+    pantothenicAcid: 21
     vitK: 18
-    riboflavin: 17
-    potassium: 16
-    iron: 15
+    riboflavin: 18
+    iron: 18
+    vitE: 17
+    potassium: 15
     vitC: 13
-    folate: 13
-    vitD: 11
+    folate: 10
+    calcium: 10
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 76.3
+    ultraProcessedPct: 8.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

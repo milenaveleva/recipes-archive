@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 250 ml oat milk, unsweetened, lukewarm
@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 25
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -107,7 +107,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 20
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -138,60 +138,64 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 920
+    energyKcal: 224
+    energyKj: 937
     protein_g: 5.2
-    fat_g: 7.3
+    fat_g: 7.7
     satFat_g: 1.1
-    carbs_g: 35.5
-    fiber_g: 1.2
+    carbs_g: 35.1
+    fiber_g: 3.3
     sugar_g: 13.5
     sodium_mg: 20
-    availableCarb_g: 34.3
+    availableCarb_g: 31.8
   glycemic:
     gi: 66
-    gl: 23
+    gl: 21
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.5
-    nr: 21.6
-    lim: 14.1
+    nrf: 15.7
+    nr: 29.6
+    lim: 13.9
     penalties:
       satFat: 2.5
-      freeSugar: 11.2
+      freeSugar: 11
       sodium: 0.4
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 23
       - name: "honey"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 54
-    selenium: 33
-    copper: 16
+    manganese: 49
+    copper: 19
+    selenium: 14
+    thiamin: 13
+    niacin: 11
+    magnesium: 11
+    zinc: 11
     vitE: 10
-    thiamin: 10
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 96.8
     ultraProcessedPct: 3.2
@@ -201,16 +205,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.553
+    load: 6.492
     ratios:
-      oligos: 1.41
-      fructose: 5.295
+      oligos: 1.474
+      fructose: 5.202
       polyols: 0.553
       lactose: 0
     perServing:
-      fructan_g: 0.312
-      gos_g: 0.102
-      excessFructose_g: 0.794
+      fructan_g: 0.326
+      gos_g: 0.108
+      excessFructose_g: 0.78
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.111
@@ -223,12 +227,11 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

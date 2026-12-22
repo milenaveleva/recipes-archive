@@ -79,7 +79,7 @@ ingredients:
     quantity: 1
     item: zest of lime
     grams: 2
-    fdcId: 83140132
+    fdcId: 168155
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp vanilla extract
@@ -123,7 +123,7 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 271
+    energyKcal: 272
     energyKj: 1136
     protein_g: 6.6
     fat_g: 20.5
@@ -132,7 +132,7 @@ nutrition:
     fiber_g: 2.6
     sugar_g: 14
     sodium_mg: 24
-    availableCarb_g: 15.1
+    availableCarb_g: 15.2
   glycemic:
     gi: 47
     gl: 7
@@ -189,7 +189,7 @@ nutrition:
     lowFodmap: false
     load: 5.2
     ratios:
-      oligos: 0.578
+      oligos: 0.577
       fructose: 4.904
       polyols: 0
       lactose: 0.015
@@ -206,6 +206,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

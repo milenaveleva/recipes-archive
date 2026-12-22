@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 5
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 5 g hazelnuts
@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 5
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
@@ -94,24 +94,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 764
-    protein_g: 5.8
+    energyKcal: 182
+    energyKj: 763
+    protein_g: 5.6
     fat_g: 5.5
     satFat_g: 0.6
-    carbs_g: 30
-    fiber_g: 4.6
+    carbs_g: 30.2
+    fiber_g: 4.8
     sugar_g: 9.7
-    sodium_mg: 112
-    availableCarb_g: 25.3
+    sodium_mg: 111
+    availableCarb_g: 25.4
   glycemic:
-    gi: 56
+    gi: 57
     gl: 14
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -125,11 +125,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
-    nr: 46.2
+    nrf: 42.1
+    nr: 46.5
     lim: 4.4
     penalties:
-      satFat: 1.8
+      satFat: 1.7
       freeSugar: 0
       sodium: 2.7
     coverage: 1
@@ -137,18 +137,18 @@ nutrition:
       - name: "fine rolled oats"
         pct: 31
       - name: "banana"
-        pct: 19
+        pct: 20
       - name: "oat milk"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 36
-    copper: 15
+    manganese: 37
+    copper: 19
     magnesium: 13
     vitC: 12
     vitE: 12
-    vitB6: 10
+    vitB6: 11
   processing:
     minimallyProcessedPct: 75.7
     ultraProcessedPct: 24.3
@@ -160,7 +160,7 @@ nutrition:
     lowFodmap: false
     load: 1.957
     ratios:
-      oligos: 1.669
+      oligos: 1.668
       fructose: 0.505
       polyols: 0
       lactose: 0.072
@@ -175,9 +175,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

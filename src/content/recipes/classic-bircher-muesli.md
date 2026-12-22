@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 30
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 30 g raisins
@@ -85,19 +85,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1555
-    protein_g: 13.4
-    fat_g: 10.2
-    satFat_g: 2.5
-    carbs_g: 62.3
-    fiber_g: 5.6
-    sugar_g: 36.2
-    sodium_mg: 58
-    availableCarb_g: 56.1
+    energyKcal: 374
+    energyKj: 1564
+    protein_g: 12.9
+    fat_g: 10.3
+    satFat_g: 2.6
+    carbs_g: 62.7
+    fiber_g: 6
+    sugar_g: 36.3
+    sodium_mg: 56
+    availableCarb_g: 55.9
   glycemic:
-    gi: 53
-    gl: 30
+    gi: 52
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
@@ -114,53 +114,54 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
-    nr: 32.1
-    lim: 12.6
+    score: 3
+    band: low
+    nrf: 20.4
+    nr: 32.9
+    lim: 12.5
     penalties:
       satFat: 3.4
-      freeSugar: 8.5
+      freeSugar: 8.4
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 26
       - name: "Greek yogurt"
-        pct: 20
+        pct: 19
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    riboflavin: 27
     vitB12: 23
-    riboflavin: 20
+    copper: 19
     magnesium: 18
-    vitE: 14
+    vitE: 17
+    manganese: 15
+    phosphorus: 14
     selenium: 14
-    phosphorus: 11
-    copper: 11
     vitC: 10
     iron: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 91.1
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 91.2
+    ultraProcessedPct: 8.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.305
+    load: 32.306
     ratios:
-      oligos: 0.991
+      oligos: 0.992
       fructose: 29.482
       polyols: 1.35
       lactose: 1.956
     perServing:
-      fructan_g: 0.173
+      fructan_g: 0.174
       gos_g: 0.115
       excessFructose_g: 4.422
       lactose_g: 1.956

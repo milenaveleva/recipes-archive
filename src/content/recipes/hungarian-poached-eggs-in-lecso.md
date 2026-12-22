@@ -74,7 +74,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch salt
@@ -126,11 +126,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2469
+    energyKcal: 589
+    energyKj: 2465
     protein_g: 28.4
     fat_g: 27.7
-    satFat_g: 5.1
+    satFat_g: 5.3
     carbs_g: 58.1
     fiber_g: 11.9
     sugar_g: 15.6
@@ -158,11 +158,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.6
-    nr: 88.5
-    lim: 11
+    nrf: 77.9
+    nr: 89
+    lim: 11.2
     penalties:
-      satFat: 5.4
+      satFat: 5.6
       freeSugar: 1
       sodium: 4.6
     coverage: 0.81
@@ -172,15 +172,15 @@ nutrition:
       - name: "eggs"
         pct: 24
       - name: "sunflower oil"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 211
-    vitK: 190
+    vitK: 191
     manganese: 97
     selenium: 96
-    vitE: 67
+    vitE: 69
     copper: 52
     riboflavin: 50
     choline: 50
@@ -199,8 +199,8 @@ nutrition:
     calcium: 20
     vitD: 11
   processing:
-    minimallyProcessedPct: 62.1
-    ultraProcessedPct: 37.9
+    minimallyProcessedPct: 62
+    ultraProcessedPct: 38
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -227,7 +227,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

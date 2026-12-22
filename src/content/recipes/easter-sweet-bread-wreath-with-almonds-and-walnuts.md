@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 100 g honey
@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 42
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 2 egg yolks
@@ -88,7 +88,7 @@ ingredients:
     item: ground star anise
     grams: 0.1
     milliliters: 0.3080575
-    fdcId: 171316
+    fdcId: 88713412
     matchConfidence: high
     cooking: baked
     proxyOk: true
@@ -114,7 +114,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 30
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 30 g walnuts
@@ -136,18 +136,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 794
-    protein_g: 4.8
-    fat_g: 8.7
+    energyKcal: 197
+    energyKj: 823
+    protein_g: 5.1
+    fat_g: 8.8
     satFat_g: 1.2
-    carbs_g: 25.2
-    fiber_g: 3
-    sugar_g: 6.3
+    carbs_g: 25.3
+    fiber_g: 3.2
+    sugar_g: 6
     sodium_mg: 17
-    availableCarb_g: 22.2
+    availableCarb_g: 22.1
   glycemic:
-    gi: 67
+    gi: 66
     gl: 15
     giBand: medium
     glBand: medium
@@ -161,50 +161,56 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 19.5
-    nr: 27.4
-    lim: 7.9
+    nrf: 19.9
+    nr: 27.6
+    lim: 7.7
     penalties:
-      satFat: 3.2
-      freeSugar: 4.3
+      satFat: 3.1
+      freeSugar: 4.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "honey"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    folate: 11
+    manganese: 44
+    copper: 19
+    selenium: 14
+    thiamin: 13
+    zinc: 11
     vitE: 10
+    niacin: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 2.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.935
+    load: 2.937
     ratios:
-      oligos: 1.299
+      oligos: 1.303
       fructose: 2.285
       polyols: 0
       lactose: 0.002
     perServing:
-      fructan_g: 0.29
-      gos_g: 0.097
+      fructan_g: 0.291
+      gos_g: 0.098
       excessFructose_g: 0.343
       lactose_g: 0.002
       sorbitol_g: 0
@@ -224,7 +230,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

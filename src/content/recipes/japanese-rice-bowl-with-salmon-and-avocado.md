@@ -73,7 +73,7 @@ ingredients:
     item: salmon fillets
     note: about 250 g
     grams: 250
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sunflower oil
@@ -83,7 +83,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 100 g cucumber (about half)
@@ -147,80 +147,81 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1004
-    energyKj: 4199
-    protein_g: 86.2
-    fat_g: 37.6
-    satFat_g: 6.9
+    energyKcal: 832
+    energyKj: 3480
+    protein_g: 35.9
+    fat_g: 40.1
+    satFat_g: 7.6
     carbs_g: 83.2
     fiber_g: 8.8
     sugar_g: 13
-    sodium_mg: 908
+    sodium_mg: 918
     availableCarb_g: 74.4
   glycemic:
-    gi: 50
-    gl: 37
-    giBand: low
-    glBand: medium
+    gi: 62
+    gl: 46
+    giBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 5
-    band: moderate
-    nrf: 34.4
-    nr: 43.5
-    lim: 9.1
+    score: 4
+    band: low
+    nrf: 27.4
+    nr: 38.8
+    lim: 11.5
     penalties:
-      satFat: 3.5
-      freeSugar: 1.7
-      sodium: 3.9
+      satFat: 4.6
+      freeSugar: 2.1
+      sodium: 4.8
     coverage: 1
     energySources:
-      - name: "salmon fillets"
-        pct: 43
       - name: "long-grain brown rice"
-        pct: 29
+        pct: 35
+      - name: "salmon fillets"
+        pct: 31
       - name: "ripe avocado"
-        pct: 14
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 943
-    niacin: 225
-    selenium: 199
-    manganese: 123
-    pantothenicAcid: 113
-    vitB6: 103
-    phosphorus: 93
-    thiamin: 90
-    riboflavin: 74
-    copper: 72
-    choline: 59
-    magnesium: 52
-    vitA: 47
-    potassium: 46
-    vitE: 45
-    zinc: 38
-    vitK: 34
-    folate: 30
-    iron: 19
-    vitC: 15
+    vitB12: 126
+    manganese: 120
+    niacin: 115
+    vitB6: 86
+    selenium: 81
+    pantothenicAcid: 76
+    vitE: 60
+    thiamin: 58
+    copper: 58
+    vitD: 55
+    phosphorus: 52
+    vitA: 50
+    magnesium: 42
+    riboflavin: 38
+    vitK: 35
+    folate: 35
+    potassium: 30
+    zinc: 29
+    choline: 26
+    vitC: 19
+    iron: 14
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

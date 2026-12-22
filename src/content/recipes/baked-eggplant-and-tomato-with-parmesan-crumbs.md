@@ -73,7 +73,7 @@ ingredients:
     unit: g
     item: mozzarella cheese
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: salt, 1 pinch
@@ -96,27 +96,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1261
-    protein_g: 15
-    fat_g: 20.8
+    energyKcal: 284
+    energyKj: 1188
+    protein_g: 13.5
+    fat_g: 20
     satFat_g: 8.3
-    carbs_g: 15.5
+    carbs_g: 14.5
     fiber_g: 4.9
     sugar_g: 6.7
-    sodium_mg: 420
-    availableCarb_g: 10.5
+    sodium_mg: 382
+    availableCarb_g: 9.5
   glycemic:
-    gi: 26
+    gi: 28
     gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 40
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -127,46 +127,46 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 50.4
-    lim: 20.1
+    nrf: 31.1
+    nr: 51.8
+    lim: 20.7
     penalties:
-      satFat: 13.8
+      satFat: 14.6
       freeSugar: 0.3
-      sodium: 6.1
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
-        pct: 41
+        pct: 38
       - name: "olive oil"
-        pct: 26
-      - name: "whole-wheat breadcrumbs"
-        pct: 9
+        pct: 28
+      - name: "grated parmesan cheese"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 27
     manganese: 27
-    calcium: 26
-    vitB12: 24
-    phosphorus: 21
-    selenium: 21
+    vitK: 26
+    riboflavin: 21
+    calcium: 21
+    vitA: 20
     copper: 20
-    zinc: 18
+    phosphorus: 19
+    vitB12: 18
     vitC: 17
     vitE: 17
-    riboflavin: 17
-    vitA: 16
-    vitB6: 12
-    potassium: 12
+    zinc: 17
+    vitB6: 13
+    selenium: 13
     thiamin: 11
     niacin: 11
+    folate: 11
     magnesium: 11
+    potassium: 11
     pantothenicAcid: 10
-    folate: 10
   processing:
-    minimallyProcessedPct: 40.9
-    ultraProcessedPct: 8.5
+    minimallyProcessedPct: 43.5
+    ultraProcessedPct: 9.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -190,6 +190,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

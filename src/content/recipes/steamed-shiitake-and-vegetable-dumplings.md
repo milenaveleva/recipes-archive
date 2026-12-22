@@ -23,7 +23,7 @@ ingredients:
     note: optional
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: 50 g spring onions, chopped
@@ -227,7 +227,7 @@ nutrition:
     nr: 27.2
     lim: 22.3
     penalties:
-      satFat: 0.4
+      satFat: 0.3
       freeSugar: 9
       sodium: 12.9
     coverage: 1

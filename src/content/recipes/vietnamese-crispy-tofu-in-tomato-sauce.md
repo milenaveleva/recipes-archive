@@ -85,7 +85,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -120,11 +120,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 885
-    energyKj: 3705
+    energyKcal: 884
+    energyKj: 3698
     protein_g: 44.8
     fat_g: 41
-    satFat_g: 4.9
+    satFat_g: 5.1
     carbs_g: 93.8
     fiber_g: 11.1
     sugar_g: 15.1
@@ -152,11 +152,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.4
-    nr: 54.6
-    lim: 7.2
+    nrf: 47.6
+    nr: 55
+    lim: 7.4
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 1.4
       sodium: 3.1
     coverage: 1
@@ -166,7 +166,7 @@ nutrition:
       - name: "brown jasmine rice"
         pct: 33
       - name: "sunflower oil"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -174,8 +174,8 @@ nutrition:
     copper: 129
     calcium: 109
     selenium: 90
-    vitK: 72
-    vitE: 66
+    vitK: 73
+    vitE: 69
     thiamin: 65
     magnesium: 60
     phosphorus: 57

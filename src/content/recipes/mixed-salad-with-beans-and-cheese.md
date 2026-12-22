@@ -90,7 +90,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 50
-    fdcId: 168397
+    fdcId: 169214
     matchConfidence: medium
     cooking: raw
   - raw: 50 g sun-dried tomatoes
@@ -156,16 +156,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1023
-    energyKj: 4280
+    energyKcal: 1024
+    energyKj: 4286
     protein_g: 39.1
-    fat_g: 51.3
+    fat_g: 51.2
     satFat_g: 16.9
-    carbs_g: 113.9
-    fiber_g: 16.5
-    sugar_g: 65.5
-    sodium_mg: 876
-    availableCarb_g: 97.4
+    carbs_g: 114.6
+    fiber_g: 16.6
+    sugar_g: 65.6
+    sodium_mg: 897
+    availableCarb_g: 97.9
   glycemic:
     gi: 55
     gl: 53
@@ -181,20 +181,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 3
     band: low
     nrf: 22.9
-    nr: 42.9
-    lim: 20
+    nr: 43
+    lim: 20.1
     penalties:
       satFat: 8.2
       freeSugar: 8
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -207,28 +207,28 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 118
-    manganese: 81
-    phosphorus: 60
+    manganese: 82
+    phosphorus: 61
+    riboflavin: 56
     potassium: 55
-    riboflavin: 54
     magnesium: 53
     calcium: 52
     iron: 50
     zinc: 49
-    folate: 47
-    thiamin: 42
+    folate: 48
+    thiamin: 43
     vitK: 40
     vitB12: 38
     selenium: 38
-    niacin: 36
+    niacin: 37
+    vitB6: 36
+    pantothenicAcid: 35
     vitA: 34
-    vitB6: 34
-    pantothenicAcid: 33
     vitE: 31
     vitC: 27
-    choline: 18
+    choline: 20
   processing:
-    minimallyProcessedPct: 70.6
+    minimallyProcessedPct: 70.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -236,18 +236,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.082
+    load: 46.151
     ratios:
-      oligos: 4.437
+      oligos: 4.441
       fructose: 43.011
-      polyols: 0.828
+      polyols: 0.895
       lactose: 0.048
     perServing:
       fructan_g: 0.698
-      gos_g: 0.606
+      gos_g: 0.607
       excessFructose_g: 6.452
       lactose_g: 0.048
-      sorbitol_g: 0.166
+      sorbitol_g: 0.179
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -54,7 +54,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 180 g whole spelt flour
@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 180
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp baking powder
@@ -88,24 +88,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 136
-    energyKj: 570
-    protein_g: 4.1
-    fat_g: 5.6
+    energyKcal: 138
+    energyKj: 578
+    protein_g: 3.7
+    fat_g: 5.7
     satFat_g: 0.8
-    carbs_g: 19
-    fiber_g: 2.8
+    carbs_g: 19.4
+    fiber_g: 2.7
     sugar_g: 3.9
     sodium_mg: 52
-    availableCarb_g: 16.1
+    availableCarb_g: 16.6
   glycemic:
-    gi: 62
-    gl: 10
-    giBand: medium
+    gi: 54
+    gl: 9
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 30
   nutriScore:
     grade: A
     points: -1
@@ -119,29 +119,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.9
-    nr: 43.3
-    lim: 4.4
+    nrf: 39.2
+    nr: 43.8
+    lim: 4.6
     penalties:
-      satFat: 2.8
+      satFat: 3
       freeSugar: 0
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 45
+        pct: 46
       - name: "sunflower oil"
-        pct: 27
+        pct: 26
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 33
-    copper: 16
-    selenium: 14
-    vitE: 12
-    phosphorus: 10
+    vitE: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -151,9 +147,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.084
+    load: 5.085
     ratios:
-      oligos: 1.121
+      oligos: 1.124
       fructose: 4.173
       polyols: 0.35
       lactose: 0
@@ -172,6 +168,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

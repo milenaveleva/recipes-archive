@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 40
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp sweet paprika
@@ -140,16 +140,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 347
-    energyKj: 1450
-    protein_g: 19.6
+    energyKcal: 349
+    energyKj: 1461
+    protein_g: 19.8
     fat_g: 5.3
     satFat_g: 0.8
-    carbs_g: 61.2
-    fiber_g: 14.8
-    sugar_g: 5.4
+    carbs_g: 61.1
+    fiber_g: 14.9
+    sugar_g: 5.3
     sodium_mg: 1413
-    availableCarb_g: 46.4
+    availableCarb_g: 46.2
   glycemic:
     gi: 37
     gl: 17
@@ -172,13 +172,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 64.4
-    lim: 19.3
+    nrf: 44.9
+    nr: 64.1
+    lim: 19.2
     penalties:
       satFat: 1.2
       freeSugar: 0.4
-      sodium: 17.7
+      sodium: 17.6
     coverage: 1
     energySources:
       - name: "red kidney beans"
@@ -186,28 +186,28 @@ nutrition:
       - name: "white beans"
         pct: 33
       - name: "whole-wheat flour"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 55
-    manganese: 55
+    manganese: 70
+    copper: 60
     vitK: 38
-    folate: 35
+    folate: 36
     iron: 32
-    thiamin: 27
+    thiamin: 30
     magnesium: 27
+    zinc: 25
+    phosphorus: 24
+    vitB6: 23
     potassium: 22
-    zinc: 22
-    vitB6: 21
-    phosphorus: 21
     vitA: 19
-    riboflavin: 18
-    vitE: 16
-    pantothenicAcid: 13
-    selenium: 12
-    niacin: 10
-    choline: 10
+    riboflavin: 19
+    selenium: 16
+    vitE: 15
+    pantothenicAcid: 14
+    niacin: 13
+    choline: 11
   processing:
     minimallyProcessedPct: 95.7
     ultraProcessedPct: 0
@@ -217,9 +217,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.346
+    load: 14.344
     ratios:
-      oligos: 13.565
+      oligos: 13.563
       fructose: 1.459
       polyols: 0.103
       lactose: 0

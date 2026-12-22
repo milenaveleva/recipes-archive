@@ -25,7 +25,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 125 g honey
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 827
-    protein_g: 3.6
-    fat_g: 9.3
+    energyKcal: 202
+    energyKj: 845
+    protein_g: 4
+    fat_g: 9.4
     satFat_g: 1.3
-    carbs_g: 27.3
-    fiber_g: 3
-    sugar_g: 9.1
+    carbs_g: 27.2
+    fiber_g: 3.1
+    sugar_g: 8.9
     sodium_mg: 119
-    availableCarb_g: 24.3
+    availableCarb_g: 24.1
   glycemic:
     gi: 63
     gl: 15
@@ -141,23 +141,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.4
-    nr: 25.1
-    lim: 14.7
+    nrf: 10.8
+    nr: 25.2
+    lim: 14.4
     penalties:
-      satFat: 3.3
-      freeSugar: 8.8
+      satFat: 3.2
+      freeSugar: 8.6
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 34
       - name: "whole-wheat flour"
-        pct: 29
+        pct: 31
       - name: "honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 29
+    copper: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -167,14 +170,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.184
+    load: 4.182
     ratios:
-      oligos: 1.065
+      oligos: 1.061
       fructose: 3.651
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.221
+      fructan_g: 0.22
       gos_g: 0.097
       excessFructose_g: 0.548
       lactose_g: 0

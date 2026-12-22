@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 50
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lime juice (from ½ lime)
@@ -108,7 +108,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 120
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
     proxyOk: true
@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 717
-    energyKj: 3000
-    protein_g: 34.5
-    fat_g: 53.1
+    energyKcal: 720
+    energyKj: 3013
+    protein_g: 34
+    fat_g: 53.3
     satFat_g: 23.6
-    carbs_g: 28.6
-    fiber_g: 7.3
-    sugar_g: 5.3
-    sodium_mg: 1583
-    availableCarb_g: 21.4
+    carbs_g: 28.9
+    fiber_g: 8.2
+    sugar_g: 5.2
+    sodium_mg: 1600
+    availableCarb_g: 20.7
   glycemic:
     gi: 34
     gl: 7
@@ -147,20 +147,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 52.7
+    nrf: 27.2
+    nr: 53.4
     lim: 26.3
     penalties:
-      satFat: 16.5
+      satFat: 16.4
       freeSugar: 0.2
-      sodium: 9.6
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -172,27 +172,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 192
-    calcium: 80
-    selenium: 72
-    phosphorus: 65
-    vitA: 57
-    vitE: 40
-    folate: 40
-    riboflavin: 38
-    zinc: 38
-    vitC: 36
-    thiamin: 36
-    magnesium: 35
-    copper: 28
+    vitK: 160
+    calcium: 81
+    selenium: 73
+    phosphorus: 71
+    vitA: 51
+    riboflavin: 49
+    vitE: 45
+    copper: 43
+    zinc: 42
+    folate: 41
+    magnesium: 39
+    thiamin: 37
+    manganese: 37
+    vitC: 33
     vitB12: 25
-    manganese: 23
-    iron: 19
+    iron: 21
+    niacin: 19
     vitB6: 18
-    niacin: 17
-    potassium: 15
+    potassium: 17
   processing:
-    minimallyProcessedPct: 32.5
+    minimallyProcessedPct: 32.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -200,16 +200,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.247
+    load: 3.101
     ratios:
-      oligos: 1.933
-      fructose: 1.615
+      oligos: 1.857
+      fructose: 1.475
       polyols: 0
       lactose: 1.014
     perServing:
-      fructan_g: 0.364
-      gos_g: 0.122
-      excessFructose_g: 0.242
+      fructan_g: 0.365
+      gos_g: 0.107
+      excessFructose_g: 0.221
       lactose_g: 1.014
       sorbitol_g: 0
       mannitol_g: 0

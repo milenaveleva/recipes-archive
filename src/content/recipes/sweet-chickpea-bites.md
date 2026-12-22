@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: peanut butter
     grams: 40
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch ground cinnamon
@@ -72,50 +72,50 @@ ingredients:
     item: desiccated coconut
     grams: 5
     milliliters: 14.7868
-    fdcId: 168585
+    fdcId: 170170
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 128
-    energyKj: 534
-    protein_g: 5.5
-    fat_g: 5.2
+    energyKj: 536
+    protein_g: 5.6
+    fat_g: 5.3
     satFat_g: 1.4
-    carbs_g: 16.3
-    fiber_g: 3.1
-    sugar_g: 4.6
-    sodium_mg: 36
-    availableCarb_g: 13.2
+    carbs_g: 16.2
+    fiber_g: 3.2
+    sugar_g: 5
+    sodium_mg: 6
+    availableCarb_g: 13.1
   glycemic:
-    gi: 41
+    gi: 42
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -5
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 34.2
-    lim: 7.5
+    nrf: 28.7
+    nr: 35.1
+    lim: 6.5
     penalties:
       satFat: 5.4
       freeSugar: 0.9
-      sodium: 1.2
-    coverage: 0.99
+      sodium: 0.2
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 55
@@ -127,12 +127,12 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 41
-    copper: 19
-    folate: 12
+    copper: 18
+    folate: 13
   processing:
-    minimallyProcessedPct: 69.3
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

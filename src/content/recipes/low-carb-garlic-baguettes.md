@@ -76,7 +76,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp herbes de Provence
@@ -111,18 +111,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 176
-    energyKj: 737
-    protein_g: 14.1
+    energyKcal: 175
+    energyKj: 734
+    protein_g: 14
     fat_g: 10.3
     satFat_g: 1.8
-    carbs_g: 10.1
+    carbs_g: 10
     fiber_g: 6.8
     sugar_g: 1.9
-    sodium_mg: 186
-    availableCarb_g: 3.3
+    sodium_mg: 156
+    availableCarb_g: 3.2
   glycemic:
-    gi: 24
+    gi: 23
     gl: 1
     giBand: low
     glBand: low
@@ -141,15 +141,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.2
-    nr: 76
-    lim: 9.8
+    nrf: 69.6
+    nr: 78.7
+    lim: 9.1
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 4.6
+      sodium: 3.9
     coverage: 0.98
     energySources:
       - name: "eggs"
@@ -162,23 +162,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 37
-    phosphorus: 25
+    phosphorus: 26
     manganese: 25
     selenium: 24
     riboflavin: 23
     vitE: 21
-    iron: 19
+    iron: 20
     vitB12: 17
     magnesium: 16
     zinc: 16
     choline: 15
+    calcium: 15
     pantothenicAcid: 13
     thiamin: 12
     folate: 12
-    calcium: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 82.6
+    minimallyProcessedPct: 82.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,7 +193,7 @@ nutrition:
       polyols: 0.001
       lactose: 1.587
     perServing:
-      fructan_g: 0.525
+      fructan_g: 0.526
       gos_g: 0.094
       excessFructose_g: 0.006
       lactose_g: 1.587

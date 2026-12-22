@@ -82,7 +82,7 @@ ingredients:
     item: Grana Padano
     note: grated
     grams: 40
-    fdcId: 96162410
+    fdcId: 82012123
     matchConfidence: medium
     cooking: raw
   - raw: 20 g sunflower seeds
@@ -116,16 +116,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 772
-    energyKj: 3232
+    energyKcal: 774
+    energyKj: 3238
     protein_g: 41.1
     fat_g: 46.9
-    satFat_g: 9.6
-    carbs_g: 49.6
+    satFat_g: 9.3
+    carbs_g: 49.8
     fiber_g: 6.7
     sugar_g: 4.1
-    sodium_mg: 1387
-    availableCarb_g: 42.9
+    sodium_mg: 1355
+    availableCarb_g: 43.1
   glycemic:
     gi: 64
     gl: 27
@@ -136,25 +136,25 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 28.8
-    nr: 42.8
-    lim: 14
+    nrf: 29.5
+    nr: 43.2
+    lim: 13.6
     penalties:
-      satFat: 6.2
+      satFat: 6
       freeSugar: 0
-      sodium: 7.8
-    coverage: 0.96
+      sodium: 7.6
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 31
@@ -168,17 +168,17 @@ nutrition:
     vitB12: 143
     niacin: 77
     vitB6: 76
-    vitE: 62
+    vitE: 63
     copper: 55
     vitK: 52
     vitC: 43
     phosphorus: 43
-    magnesium: 37
+    magnesium: 36
     potassium: 36
     thiamin: 34
     manganese: 32
-    calcium: 24
-    iron: 19
+    calcium: 22
+    iron: 20
     pantothenicAcid: 18
     zinc: 17
     vitD: 16
@@ -186,7 +186,7 @@ nutrition:
     riboflavin: 14
     selenium: 12
   processing:
-    minimallyProcessedPct: 86.9
+    minimallyProcessedPct: 86.8
     ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)

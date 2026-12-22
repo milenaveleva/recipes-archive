@@ -21,7 +21,7 @@ ingredients:
     quantity: 4
     item: buffalo mozzarella balls
     grams: 500
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: high
     cooking: raw
   - raw: 700 g tomatoes
@@ -69,16 +69,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2549
-    protein_g: 29.4
-    fat_g: 50.9
-    satFat_g: 20.6
-    carbs_g: 10.2
+    energyKcal: 557
+    energyKj: 2330
+    protein_g: 25
+    fat_g: 48.6
+    satFat_g: 20.4
+    carbs_g: 7.2
     fiber_g: 2.3
     sugar_g: 4.6
-    sodium_mg: 1094
-    availableCarb_g: 7.9
+    sodium_mg: 980
+    availableCarb_g: 4.9
   glycemic:
     gi: 11
     gl: 1
@@ -88,54 +88,56 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 39.2
-    lim: 24.7
+    nrf: 14.4
+    nr: 40.4
+    lim: 26
     penalties:
-      satFat: 16.9
+      satFat: 18.3
       freeSugar: 0
-      sodium: 7.8
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "buffalo mozzarella balls"
-        pct: 61
+        pct: 58
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 36
       - name: "tomatoes"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 119
-    calcium: 51
-    vitK: 39
-    phosphorus: 39
-    selenium: 39
-    zinc: 36
-    vitA: 34
-    vitE: 30
-    riboflavin: 30
+    vitB12: 89
+    vitA: 47
+    riboflavin: 41
+    vitK: 37
+    calcium: 37
+    zinc: 34
+    vitE: 31
+    phosphorus: 30
     vitC: 27
-    copper: 15
-    manganese: 15
-    vitB6: 12
-    magnesium: 11
+    vitB6: 16
+    selenium: 14
+    copper: 14
+    manganese: 14
+    folate: 13
     potassium: 11
+    pantothenicAcid: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 38.6
+    minimallyProcessedPct: 42.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -160,6 +162,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

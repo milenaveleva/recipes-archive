@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 80 g rocket
@@ -102,16 +102,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2661
-    protein_g: 20.4
-    fat_g: 31.9
-    satFat_g: 8.1
-    carbs_g: 71.2
+    energyKcal: 620
+    energyKj: 2596
+    protein_g: 19
+    fat_g: 31.2
+    satFat_g: 8
+    carbs_g: 70.3
     fiber_g: 8.4
     sugar_g: 8.5
-    sodium_mg: 771
-    availableCarb_g: 62.9
+    sodium_mg: 737
+    availableCarb_g: 62
   glycemic:
     gi: 58
     gl: 36
@@ -121,13 +121,13 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 10
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
@@ -137,41 +137,41 @@ nutrition:
     nr: 27.7
     lim: 11.6
     penalties:
-      satFat: 6.4
+      satFat: 6.5
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 43
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 19
       - name: "mozzarella"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 78
     copper: 57
-    zinc: 37
-    vitB12: 36
-    phosphorus: 32
+    zinc: 36
     niacin: 30
-    vitK: 29
+    phosphorus: 29
+    vitK: 28
+    vitB12: 27
     magnesium: 26
-    calcium: 21
-    selenium: 19
-    vitB6: 18
+    vitB6: 19
     vitE: 17
     thiamin: 17
-    iron: 16
-    riboflavin: 13
-    folate: 13
-    pantothenicAcid: 11
+    calcium: 17
+    riboflavin: 16
+    iron: 15
+    vitA: 14
+    folate: 14
+    pantothenicAcid: 12
+    selenium: 12
     potassium: 11
-    vitA: 10
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 84.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

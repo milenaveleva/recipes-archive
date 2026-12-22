@@ -109,7 +109,7 @@ ingredients:
     item: Dijon mustard
     grams: 10
     milliliters: 9.85784
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch black pepper
@@ -134,16 +134,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1349
-    protein_g: 11.1
-    fat_g: 13.8
+    energyKcal: 324
+    energyKj: 1355
+    protein_g: 11.2
+    fat_g: 13.9
     satFat_g: 4.2
     carbs_g: 42.6
     fiber_g: 5.7
-    sugar_g: 5.2
-    sodium_mg: 419
-    availableCarb_g: 36.9
+    sugar_g: 5.3
+    sodium_mg: 439
+    availableCarb_g: 36.8
   glycemic:
     gi: 47
     gl: 17
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.5
-    nr: 36.6
-    lim: 13.1
+    nrf: 23.3
+    nr: 36.7
+    lim: 13.4
     penalties:
       satFat: 6.5
       freeSugar: 0.9
-      sodium: 5.6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
-        pct: 55
+        pct: 54
       - name: "extra virgin olive oil"
         pct: 21
       - name: "feta cheese"
@@ -183,7 +183,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 77
+    selenium: 76
     manganese: 70
     vitK: 37
     copper: 31
@@ -201,7 +201,7 @@ nutrition:
     iron: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 83.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 110
-    fdcId: 89031226
+    fdcId: 91003786
     matchConfidence: medium
     cooking: fried
   - raw: 3 eggs
@@ -103,14 +103,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1288
-    protein_g: 9.6
-    fat_g: 9
+    energyKcal: 309
+    energyKj: 1291
+    protein_g: 9.3
+    fat_g: 9.2
     satFat_g: 1.8
-    carbs_g: 49.8
-    fiber_g: 5.4
-    sugar_g: 16.9
+    carbs_g: 50
+    fiber_g: 5.5
+    sugar_g: 16.8
     sodium_mg: 110
     availableCarb_g: 43.8
   glycemic:
@@ -134,8 +134,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.3
-    nr: 32
+    nrf: 24.1
+    nr: 30.8
     lim: 6.7
     penalties:
       satFat: 2.9
@@ -153,11 +153,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 17
-    magnesium: 16
     manganese: 16
+    magnesium: 15
     choline: 14
     riboflavin: 13
-    iron: 13
+    iron: 12
     vitE: 11
   processing:
     minimallyProcessedPct: 85.7
@@ -168,16 +168,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.377
+    load: 24.388
     ratios:
-      oligos: 1.296
-      fructose: 22.292
+      oligos: 1.298
+      fructose: 22.302
       polyols: 1.437
       lactose: 0
     perServing:
       fructan_g: 0.266
       gos_g: 0.123
-      excessFructose_g: 3.344
+      excessFructose_g: 3.345
       lactose_g: 0
       sorbitol_g: 0.275
       mannitol_g: 0.013
@@ -191,6 +191,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

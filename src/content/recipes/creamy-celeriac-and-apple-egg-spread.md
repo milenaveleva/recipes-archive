@@ -69,7 +69,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch salt
@@ -94,15 +94,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 762
-    protein_g: 5.9
-    fat_g: 12.7
+    energyKcal: 183
+    energyKj: 765
+    protein_g: 6
+    fat_g: 12.8
     satFat_g: 7.2
     carbs_g: 11.8
     fiber_g: 1.9
     sugar_g: 5
-    sodium_mg: 228
+    sodium_mg: 238
     availableCarb_g: 8.3
   glycemic:
     gi: 20
@@ -114,7 +114,7 @@ nutrition:
     measuredGiPct: 32
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -125,17 +125,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.1
-    nr: 37.4
-    lim: 25.3
+    nrf: 12
+    nr: 37.5
+    lim: 25.4
     penalties:
       satFat: 19.7
       freeSugar: 0.1
-      sodium: 5.4
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 64
+        pct: 63
       - name: "celeriac"
         pct: 15
       - name: "eggs"
@@ -144,15 +144,15 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 24
-    selenium: 16
     riboflavin: 15
+    selenium: 15
     vitA: 14
     pantothenicAcid: 13
     phosphorus: 12
     vitB6: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 36.1
+    minimallyProcessedPct: 36.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

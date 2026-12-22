@@ -75,7 +75,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp low-sodium soy sauce
@@ -100,11 +100,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1472
+    energyKcal: 351
+    energyKj: 1469
     protein_g: 30.4
     fat_g: 20.5
-    satFat_g: 2.6
+    satFat_g: 2.7
     carbs_g: 19.2
     fiber_g: 6.8
     sugar_g: 9.5
@@ -132,17 +132,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.1
-    nr: 90.7
-    lim: 21.6
+    nrf: 69.4
+    nr: 91.1
+    lim: 21.7
     penalties:
-      satFat: 3.7
+      satFat: 3.9
       freeSugar: 0.4
-      sodium: 17.4
+      sodium: 17.5
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 61
+        pct: 62
       - name: "sunflower oil"
         pct: 17
       - name: "tomatoes"
@@ -161,7 +161,7 @@ nutrition:
     magnesium: 30
     phosphorus: 30
     zinc: 27
-    vitE: 25
+    vitE: 26
     vitB6: 25
     riboflavin: 23
     folate: 22
@@ -170,7 +170,7 @@ nutrition:
     niacin: 13
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 32.1
+    minimallyProcessedPct: 32
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

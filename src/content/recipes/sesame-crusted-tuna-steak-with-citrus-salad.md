@@ -47,7 +47,7 @@ ingredients:
     quantity: 1
     item: grapefruit
     grams: 250
-    fdcId: 88152656
+    fdcId: 173033
     matchConfidence: high
     cooking: raw
   - raw: 1 orange
@@ -55,7 +55,7 @@ ingredients:
     quantity: 1
     item: orange
     grams: 140
-    fdcId: 169918
+    fdcId: 169097
     matchConfidence: high
     cooking: raw
   - raw: 1 lime
@@ -145,24 +145,24 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2483
-    protein_g: 44.5
-    fat_g: 34
-    satFat_g: 5.1
-    carbs_g: 33.1
+    energyKcal: 590
+    energyKj: 2470
+    protein_g: 44.6
+    fat_g: 33.8
+    satFat_g: 4.9
+    carbs_g: 31.8
     fiber_g: 7.9
-    sugar_g: 20.2
-    sodium_mg: 412
-    availableCarb_g: 25.2
+    sugar_g: 21
+    sodium_mg: 407
+    availableCarb_g: 23.9
   glycemic:
-    gi: 40
-    gl: 10
+    gi: 37
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 40
   nutriScore:
     grade: A
     points: -1
@@ -177,11 +177,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52
-    nr: 60.2
-    lim: 8.3
+    nrf: 53.7
+    nr: 61.9
+    lim: 8.2
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 1
       sodium: 3
     coverage: 1
@@ -195,30 +195,30 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 261
-    niacin: 178
+    selenium: 262
+    niacin: 177
     vitB12: 117
-    vitC: 101
-    vitB6: 87
-    copper: 56
-    phosphorus: 51
-    thiamin: 40
-    magnesium: 40
+    vitC: 104
+    vitB6: 89
+    copper: 58
+    phosphorus: 50
+    magnesium: 39
+    thiamin: 36
     vitK: 33
     vitE: 28
+    potassium: 28
     manganese: 28
-    potassium: 27
-    pantothenicAcid: 25
-    folate: 25
+    pantothenicAcid: 24
+    folate: 24
     riboflavin: 23
+    choline: 23
     iron: 23
     zinc: 22
-    choline: 21
-    calcium: 12
+    vitA: 15
     vitD: 11
-    vitA: 10
+    calcium: 11
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -226,16 +226,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.844
+    load: 15.823
     ratios:
-      oligos: 14.567
-      fructose: 4.553
+      oligos: 14.398
+      fructose: 2.849
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.69
+      fructan_g: 2.656
       gos_g: 0.349
-      excessFructose_g: 0.683
+      excessFructose_g: 0.427
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

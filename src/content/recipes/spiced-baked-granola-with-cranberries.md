@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 100
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 90 g apple purée, unsweetened
@@ -86,7 +86,7 @@ ingredients:
     unit: g
     item: sunflower oil
     grams: 25
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground ginger
@@ -119,62 +119,67 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2294
-    protein_g: 15.5
-    fat_g: 23.2
-    satFat_g: 2.5
-    carbs_g: 77.8
-    fiber_g: 9
-    sugar_g: 32.9
-    sodium_mg: 464
-    availableCarb_g: 68.8
+    energyKcal: 554
+    energyKj: 2317
+    protein_g: 14.2
+    fat_g: 23.6
+    satFat_g: 2.6
+    carbs_g: 78.8
+    fiber_g: 10.2
+    sugar_g: 33.1
+    sodium_mg: 460
+    availableCarb_g: 68.5
   glycemic:
     gi: 58
-    gl: 40
+    gl: 39
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 73
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.9
-    nr: 38.2
-    lim: 13.3
+    nrf: 26.6
+    nr: 39.8
+    lim: 13.2
     penalties:
       satFat: 2.3
       freeSugar: 7.3
-      sodium: 3.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 35
       - name: "almonds"
-        pct: 20
+        pct: 21
       - name: "honey"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 63
-    magnesium: 43
-    manganese: 39
-    copper: 28
-    iron: 21
-    pantothenicAcid: 10
+    vitE: 72
+    manganese: 58
+    copper: 51
+    magnesium: 42
+    iron: 22
+    riboflavin: 21
+    phosphorus: 14
+    zinc: 13
+    pantothenicAcid: 11
+    thiamin: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -184,15 +189,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.518
+    load: 14.519
     ratios:
-      oligos: 2.007
+      oligos: 2.01
       fructose: 13.514
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.372
-      gos_g: 0.228
+      fructan_g: 0.373
+      gos_g: 0.229
       excessFructose_g: 2.027
       lactose_g: 0
       sorbitol_g: 0
@@ -203,14 +208,12 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

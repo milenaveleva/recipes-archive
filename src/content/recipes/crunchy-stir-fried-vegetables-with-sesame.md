@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: mung bean sprouts
     grams: 100
-    fdcId: 81006291
+    fdcId: 169957
     matchConfidence: high
     cooking: fried
   - raw: 20 g sesame seeds
@@ -93,7 +93,7 @@ ingredients:
     item: sesame oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp water
@@ -109,18 +109,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 216
-    energyKj: 906
-    protein_g: 6.1
+    energyKcal: 224
+    energyKj: 936
+    protein_g: 6.7
     fat_g: 15.7
     satFat_g: 1.8
-    carbs_g: 16
-    fiber_g: 4.6
-    sugar_g: 8.5
-    sodium_mg: 700
-    availableCarb_g: 10.7
+    carbs_g: 17.8
+    fiber_g: 4.8
+    sugar_g: 9.9
+    sodium_mg: 702
+    availableCarb_g: 12.2
   glycemic:
-    gi: 35
+    gi: 33
     gl: 4
     giBand: low
     glBand: low
@@ -141,40 +141,43 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.8
-    nr: 98.8
-    lim: 20
+    nrf: 80.5
+    nr: 99.8
+    lim: 19.4
     penalties:
-      satFat: 4.3
+      satFat: 4.1
       freeSugar: 1.6
-      sodium: 14.1
+      sodium: 13.6
     coverage: 1
     energySources:
       - name: "sesame seeds"
-        pct: 29
+        pct: 28
       - name: "vegetable oil"
-        pct: 29
-      - name: "green beans"
+        pct: 28
+      - name: "red bell pepper"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 111
-    vitK: 29
-    copper: 28
-    vitB6: 22
-    vitE: 19
-    manganese: 19
-    magnesium: 18
-    riboflavin: 14
+    vitC: 114
+    vitK: 43
+    copper: 37
+    vitB6: 25
+    manganese: 23
+    vitE: 20
+    magnesium: 20
+    riboflavin: 18
+    folate: 18
+    thiamin: 15
+    niacin: 14
     vitA: 13
-    thiamin: 13
-    niacin: 12
-    folate: 12
-    iron: 11
-    phosphorus: 10
+    iron: 13
+    phosphorus: 13
+    pantothenicAcid: 12
+    zinc: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 92.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,16 +185,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.336
+    load: 4.298
     ratios:
       oligos: 3.546
-      fructose: 1.131
+      fructose: 1.055
       polyols: 0.449
       lactose: 0
     perServing:
       fructan_g: 0.651
       gos_g: 0.117
-      excessFructose_g: 0.17
+      excessFructose_g: 0.158
       lactose_g: 0
       sorbitol_g: 0.118
       mannitol_g: 0.061
@@ -202,11 +205,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

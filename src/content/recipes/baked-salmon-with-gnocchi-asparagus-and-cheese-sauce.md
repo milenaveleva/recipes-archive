@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 400
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -77,27 +77,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 866
-    energyKj: 3625
-    protein_g: 75.3
-    fat_g: 41.5
-    satFat_g: 8.2
+    energyKcal: 729
+    energyKj: 3052
+    protein_g: 35.1
+    fat_g: 43.5
+    satFat_g: 8.7
     carbs_g: 50.5
     fiber_g: 3.6
     sugar_g: 6.4
-    sodium_mg: 620
+    sodium_mg: 628
     availableCarb_g: 46.9
   glycemic:
-    gi: 39
-    gl: 18
+    gi: 50
+    gl: 23
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -106,49 +106,50 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 30
-    nr: 37.8
-    lim: 7.8
+    nrf: 22.7
+    nr: 32.4
+    lim: 9.7
     penalties:
-      satFat: 4.7
+      satFat: 5.9
       freeSugar: 0
-      sodium: 3.1
+      sodium: 3.7
     coverage: 1
     energySources:
-      - name: "salmon fillet"
-        pct: 40
       - name: "potato gnocchi"
-        pct: 25
+        pct: 30
+      - name: "salmon fillet"
+        pct: 29
       - name: "plant-based cooking cream"
-        pct: 18
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 758
-    niacin: 145
-    selenium: 145
-    phosphorus: 66
-    pantothenicAcid: 61
-    vitE: 57
-    vitB6: 53
-    riboflavin: 49
-    thiamin: 47
-    choline: 42
-    copper: 38
-    potassium: 28
-    magnesium: 26
-    vitK: 24
-    calcium: 19
-    zinc: 19
-    iron: 16
-    vitA: 15
-    manganese: 13
-    folate: 10
+    vitB12: 118
+    vitE: 68
+    niacin: 57
+    selenium: 51
+    vitD: 44
+    vitB6: 39
+    phosphorus: 33
+    pantothenicAcid: 31
+    copper: 27
+    vitK: 25
+    thiamin: 23
+    riboflavin: 20
+    magnesium: 18
+    vitA: 17
+    choline: 16
+    calcium: 15
+    potassium: 15
+    folate: 14
+    iron: 12
+    zinc: 12
+    manganese: 11
   processing:
-    minimallyProcessedPct: 11.3
-    ultraProcessedPct: 17.5
+    minimallyProcessedPct: 41.9
+    ultraProcessedPct: 20.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

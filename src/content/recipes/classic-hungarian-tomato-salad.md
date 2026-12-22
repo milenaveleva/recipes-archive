@@ -65,7 +65,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -100,11 +100,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1003
+    energyKcal: 239
+    energyKj: 999
     protein_g: 2.4
     fat_g: 14.1
-    satFat_g: 1.3
+    satFat_g: 1.4
     carbs_g: 27.9
     fiber_g: 3.2
     sugar_g: 24.2
@@ -132,17 +132,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.8
-    nr: 58.1
-    lim: 20.2
+    nrf: 38.5
+    nr: 59.1
+    lim: 20.7
     penalties:
-      satFat: 2.7
-      freeSugar: 14.5
-      sodium: 3
+      satFat: 3
+      freeSugar: 14.6
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 51
+        pct: 50
       - name: "honey"
         pct: 27
       - name: "tomatoes"
@@ -150,7 +150,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 44
+    vitE: 46
     vitC: 39
     vitK: 30
     copper: 18

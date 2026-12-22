@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: oyster mushrooms
     grams: 100
-    fdcId: 88658850
+    fdcId: 168580
     matchConfidence: high
     cooking: fried
   - raw: 150 g chestnut mushrooms
@@ -80,7 +80,7 @@ ingredients:
     item: dried apricots
     note: finely chopped
     grams: 50
-    fdcId: 94118662
+    fdcId: 173941
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp ground cumin
@@ -155,16 +155,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2300
-    protein_g: 23.2
+    energyKcal: 555
+    energyKj: 2320
+    protein_g: 22.7
     fat_g: 9.4
-    satFat_g: 1.3
-    carbs_g: 103.9
-    fiber_g: 16.6
-    sugar_g: 21.6
-    sodium_mg: 317
-    availableCarb_g: 86.4
+    satFat_g: 1.2
+    carbs_g: 105.5
+    fiber_g: 16.5
+    sugar_g: 22.9
+    sodium_mg: 322
+    availableCarb_g: 86.8
   glycemic:
     gi: 42
     gl: 36
@@ -172,7 +172,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -2
@@ -180,18 +180,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 48.4
+    nrf: 44.2
+    nr: 47.9
     lim: 3.7
     penalties:
-      satFat: 1.2
+      satFat: 1.1
       freeSugar: 0.1
       sodium: 2.5
     coverage: 1
@@ -206,25 +206,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 176
-    selenium: 138
-    copper: 118
-    niacin: 53
-    pantothenicAcid: 41
-    thiamin: 39
-    riboflavin: 38
-    zinc: 38
+    selenium: 141
+    copper: 126
+    niacin: 63
+    pantothenicAcid: 49
+    riboflavin: 47
+    thiamin: 42
+    zinc: 40
+    folate: 39
     vitB6: 37
-    folate: 37
+    iron: 37
     magnesium: 37
-    iron: 36
-    phosphorus: 35
-    potassium: 26
+    phosphorus: 37
+    potassium: 27
     vitE: 25
     vitC: 21
     vitK: 20
-    choline: 11
+    choline: 14
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 92.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -232,19 +232,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.833
+    load: 12.947
     ratios:
-      oligos: 9.741
-      fructose: 5.082
-      polyols: 4.634
-      lactose: 0.467
+      oligos: 9.687
+      fructose: 3.082
+      polyols: 3.438
+      lactose: 0
     perServing:
-      fructan_g: 1.783
-      gos_g: 0.449
-      excessFructose_g: 0.762
-      lactose_g: 0.467
-      sorbitol_g: 0.944
-      mannitol_g: 0.91
+      fructan_g: 1.774
+      gos_g: 0.447
+      excessFructose_g: 0.462
+      lactose_g: 0
+      sorbitol_g: 0.482
+      mannitol_g: 0.893
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -254,13 +254,9 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

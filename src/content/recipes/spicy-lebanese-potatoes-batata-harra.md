@@ -32,7 +32,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 10 g parsley, fresh
@@ -96,11 +96,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1367
+    energyKcal: 326
+    energyKj: 1362
     protein_g: 5.9
     fat_g: 14
-    satFat_g: 1.3
+    satFat_g: 1.5
     carbs_g: 46.6
     fiber_g: 6
     sugar_g: 2.5
@@ -128,11 +128,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.6
-    nr: 59.1
-    lim: 3.4
+    nrf: 56.1
+    nr: 59.8
+    lim: 3.7
     penalties:
-      satFat: 2
+      satFat: 2.3
       freeSugar: 0.2
       sodium: 1.3
     coverage: 1
@@ -144,10 +144,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 86
+    vitK: 87
     vitC: 58
     vitB6: 47
-    vitE: 38
+    vitE: 40
     copper: 34
     potassium: 25
     manganese: 22

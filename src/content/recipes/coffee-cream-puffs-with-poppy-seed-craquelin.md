@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 215
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 5 eggs
@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 50
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 12 g poppy seeds
@@ -254,16 +254,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1793
-    protein_g: 8.8
+    energyKcal: 434
+    energyKj: 1817
+    protein_g: 9.3
     fat_g: 25.2
     satFat_g: 5.6
-    carbs_g: 43.7
-    fiber_g: 3.5
-    sugar_g: 17.8
+    carbs_g: 43.6
+    fiber_g: 3.6
+    sugar_g: 17.6
     sodium_mg: 210
-    availableCarb_g: 40.2
+    availableCarb_g: 40
   glycemic:
     gi: 62
     gl: 25
@@ -274,7 +274,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 0.98
@@ -285,51 +285,56 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.6
-    nr: 25.2
-    lim: 15.6
+    nrf: 9.9
+    nr: 25.3
+    lim: 15.4
     penalties:
       satFat: 6.5
-      freeSugar: 7
+      freeSugar: 6.9
       sodium: 2.1
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 19
       - name: "dark chocolate"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 29
+    manganese: 52
+    copper: 40
     vitE: 28
-    selenium: 18
-    manganese: 18
+    selenium: 27
+    magnesium: 17
+    phosphorus: 17
     iron: 16
-    magnesium: 16
-    choline: 13
-    riboflavin: 10
+    zinc: 15
+    choline: 14
+    riboflavin: 12
+    thiamin: 11
+    niacin: 11
+    pantothenicAcid: 11
+    vitB6: 10
     vitB12: 10
-    phosphorus: 10
   processing:
-    minimallyProcessedPct: 69.5
-    ultraProcessedPct: 30.5
+    minimallyProcessedPct: 70
+    ultraProcessedPct: 30
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.354
+    load: 6.352
     ratios:
-      oligos: 1.977
+      oligos: 1.972
       fructose: 5.363
       polyols: 0.002
       lactose: 0.001
     perServing:
-      fructan_g: 0.313
+      fructan_g: 0.311
       gos_g: 0.211
       excessFructose_g: 0.804
       lactose_g: 0.001
@@ -345,7 +350,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

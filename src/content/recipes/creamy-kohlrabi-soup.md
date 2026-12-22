@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 40
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 5 g parsley, fresh
@@ -99,24 +99,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1139
-    protein_g: 6.5
-    fat_g: 19.1
+    energyKcal: 274
+    energyKj: 1146
+    protein_g: 6.7
+    fat_g: 19.2
     satFat_g: 2.5
-    carbs_g: 21.2
-    fiber_g: 3.5
+    carbs_g: 21
+    fiber_g: 4.2
     sugar_g: 7.2
-    sodium_mg: 920
-    availableCarb_g: 17.5
+    sodium_mg: 921
+    availableCarb_g: 16.6
   glycemic:
-    gi: 37
+    gi: 35
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 37
   nutriScore:
     grade: B
     points: 2
@@ -124,24 +124,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.2
-    nr: 57.9
-    lim: 19.7
+    nrf: 40.7
+    nr: 60.3
+    lim: 19.6
     penalties:
       satFat: 4.6
       freeSugar: 0.4
-      sodium: 14.7
+      sodium: 14.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "plant-based cooking cream"
         pct: 28
       - name: "peeled kohlrabi"
@@ -150,35 +150,34 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 63
-    copper: 32
-    manganese: 32
+    copper: 33
     vitE: 30
+    manganese: 30
     vitK: 27
-    vitB6: 18
+    vitB6: 17
     thiamin: 13
-    selenium: 13
-    potassium: 12
+    potassium: 13
+    magnesium: 12
     phosphorus: 11
-    magnesium: 10
   processing:
-    minimallyProcessedPct: 67.8
-    ultraProcessedPct: 27.9
+    minimallyProcessedPct: 68
+    ultraProcessedPct: 27.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.026
+    load: 9.029
     ratios:
-      oligos: 8.474
-      fructose: 0.167
+      oligos: 8.493
+      fructose: 0.133
       polyols: 0.938
       lactose: 0
     perServing:
-      fructan_g: 1.445
-      gos_g: 0.295
-      excessFructose_g: 0.025
+      fructan_g: 1.449
+      gos_g: 0.297
+      excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0.188
       mannitol_g: 0
@@ -191,13 +190,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

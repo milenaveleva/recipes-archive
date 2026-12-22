@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: desiccated coconut
     grams: 10
-    fdcId: 168585
+    fdcId: 170170
     matchConfidence: medium
     cooking: raw
   - raw: 10 g honey
@@ -62,29 +62,29 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 102
-    energyKj: 427
-    protein_g: 2.1
+    energyKj: 426
+    protein_g: 2.2
     fat_g: 7.3
     satFat_g: 3.1
     carbs_g: 7.5
-    fiber_g: 1.3
-    sugar_g: 3.2
+    fiber_g: 1.5
+    sugar_g: 3.3
     sodium_mg: 35
-    availableCarb_g: 6.2
+    availableCarb_g: 6
   glycemic:
-    gi: 56
+    gi: 58
     gl: 3
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 21
   nutriScore:
     grade: D
     points: 16
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
@@ -92,14 +92,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.2
-    nr: 22.8
-    lim: 22.6
+    nrf: 1.5
+    nr: 23.7
+    lim: 22.1
     penalties:
-      satFat: 15.4
-      freeSugar: 5.7
+      satFat: 15.2
+      freeSugar: 5.5
       sodium: 1.5
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "cocoa biscuits"
         pct: 61
@@ -110,7 +110,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 13.2
+    minimallyProcessedPct: 13
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -118,18 +118,18 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.689
+    load: 0.688
     ratios:
       oligos: 0.136
       fructose: 0.444
-      polyols: 0.043
+      polyols: 0.042
       lactose: 0.267
     perServing:
       fructan_g: 0.024
-      gos_g: 0.017
+      gos_g: 0.016
       excessFructose_g: 0.067
       lactose_g: 0.267
-      sorbitol_g: 0.009
+      sorbitol_g: 0.008
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -75,7 +75,7 @@ ingredients:
     item: whole-grain cornmeal
     note: dry
     grams: 200
-    fdcId: 169750
+    fdcId: 169697
     matchConfidence: high
     cooking: boiled
   - raw: 800 ml water
@@ -126,7 +126,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -180,24 +180,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 526
-    energyKj: 2202
-    protein_g: 17.2
-    fat_g: 28.4
-    satFat_g: 8.1
-    carbs_g: 56.4
-    fiber_g: 8.3
-    sugar_g: 8.2
-    sodium_mg: 1299
-    availableCarb_g: 47.6
+    energyKcal: 517
+    energyKj: 2162
+    protein_g: 17.3
+    fat_g: 28.6
+    satFat_g: 8.3
+    carbs_g: 54.2
+    fiber_g: 8.6
+    sugar_g: 8.7
+    sodium_mg: 1283
+    availableCarb_g: 45.1
   glycemic:
     gi: 53
-    gl: 25
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 9
+    measuredGiPct: 10
   nutriScore:
     grade: C
     points: 4
@@ -212,20 +212,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 60.1
-    lim: 18.4
+    nrf: 42.2
+    nr: 61
+    lim: 18.8
     penalties:
-      satFat: 7.7
+      satFat: 8
       freeSugar: 0
-      sodium: 10.7
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
-        pct: 34
+        pct: 33
       - name: "bryndza"
-        pct: 19
-      - name: "sunflower oil"
+        pct: 20
+      - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -236,23 +236,23 @@ nutrition:
     riboflavin: 63
     selenium: 51
     manganese: 51
-    vitA: 45
-    vitE: 39
+    vitA: 46
+    vitE: 40
     pantothenicAcid: 37
     phosphorus: 37
-    magnesium: 36
     vitB6: 35
     niacin: 34
     zinc: 34
+    magnesium: 33
     thiamin: 30
     vitB12: 28
-    iron: 25
+    iron: 23
     potassium: 23
     folate: 19
     calcium: 16
   processing:
-    minimallyProcessedPct: 78.6
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 200
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: boiled
   - raw: 300 g fresh tuna fillet
@@ -81,7 +81,7 @@ ingredients:
     quantity: 4
     item: anchovy fillets
     grams: 16
-    fdcId: 95027329
+    fdcId: 174183
     matchConfidence: high
     cooking: raw
   - raw: 50 g pitted black olives
@@ -128,7 +128,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp lemon juice
@@ -163,24 +163,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 804
-    energyKj: 3365
-    protein_g: 47.8
-    fat_g: 49.6
-    satFat_g: 10.6
-    carbs_g: 47.1
-    fiber_g: 9.9
-    sugar_g: 11.1
-    sodium_mg: 847
-    availableCarb_g: 37.5
+    energyKcal: 816
+    energyKj: 3415
+    protein_g: 48.2
+    fat_g: 49.9
+    satFat_g: 10.7
+    carbs_g: 48.9
+    fiber_g: 10.2
+    sugar_g: 12.7
+    sodium_mg: 861
+    availableCarb_g: 39.1
   glycemic:
-    gi: 41
-    gl: 15
+    gi: 40
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: 0
@@ -188,15 +188,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 59.6
-    nr: 70.8
+    nrf: 59.7
+    nr: 70.9
     lim: 11.2
     penalties:
       satFat: 6.6
@@ -205,57 +205,57 @@ nutrition:
     coverage: 0.8
     energySources:
       - name: "fresh tuna fillet"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 29
       - name: "potatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 178
-    vitA: 81
-    vitB6: 49
-    iron: 46
-    vitE: 42
-    potassium: 42
-    copper: 35
-    magnesium: 33
-    selenium: 31
-    riboflavin: 30
-    vitK: 28
-    pantothenicAcid: 28
-    choline: 26
-    manganese: 22
-    folate: 20
-    phosphorus: 20
-    thiamin: 18
-    calcium: 18
-    niacin: 16
-    vitB12: 16
-    zinc: 14
+    vitC: 181
+    vitA: 79
+    vitK: 61
+    vitB6: 58
+    iron: 48
+    copper: 46
+    vitE: 45
+    potassium: 41
+    selenium: 41
+    riboflavin: 40
+    magnesium: 34
+    pantothenicAcid: 33
+    niacin: 31
+    manganese: 31
+    choline: 30
+    folate: 26
+    thiamin: 24
+    phosphorus: 24
+    vitB12: 19
+    zinc: 18
+    calcium: 17
   processing:
-    minimallyProcessedPct: 92.5
+    minimallyProcessedPct: 92.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.51
+    load: 6.128
     ratios:
-      oligos: 4.83
-      fructose: 4.324
-      polyols: 0.771
+      oligos: 4.852
+      fructose: 1.657
+      polyols: 0.895
       lactose: 0
     perServing:
-      fructan_g: 0.91
-      gos_g: 0.056
-      excessFructose_g: 0.649
+      fructan_g: 0.913
+      gos_g: 0.057
+      excessFructose_g: 0.249
       lactose_g: 0
-      sorbitol_g: 0.151
-      mannitol_g: 0.157
+      sorbitol_g: 0.181
+      mannitol_g: 0.177
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -266,7 +266,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

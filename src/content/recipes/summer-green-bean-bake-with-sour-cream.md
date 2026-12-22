@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 600
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: baked
   - raw: 150 g brown rice, dry
@@ -86,7 +86,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -131,24 +131,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 424
-    energyKj: 1773
-    protein_g: 18.5
-    fat_g: 20.7
-    satFat_g: 7.3
-    carbs_g: 42.9
-    fiber_g: 6.6
-    sugar_g: 4.8
-    sodium_mg: 839
-    availableCarb_g: 36.2
+    energyKcal: 435
+    energyKj: 1821
+    protein_g: 18.6
+    fat_g: 20.8
+    satFat_g: 7.4
+    carbs_g: 45.7
+    fiber_g: 7.1
+    sugar_g: 7.2
+    sodium_mg: 847
+    availableCarb_g: 38.6
   glycemic:
-    gi: 56
-    gl: 20
-    giBand: medium
+    gi: 54
+    gl: 21
+    giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 71
   nutriScore:
     grade: B
     points: 2
@@ -156,20 +156,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 5
     band: moderate
-    nrf: 34.9
-    nr: 52.1
-    lim: 17.2
+    nrf: 35.8
+    nr: 52.8
+    lim: 17
     penalties:
-      satFat: 8.6
+      satFat: 8.5
       freeSugar: 0
-      sodium: 8.6
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -181,49 +181,49 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 90
-    manganese: 59
-    selenium: 35
-    vitC: 30
-    phosphorus: 28
-    copper: 27
-    vitE: 26
-    magnesium: 26
-    calcium: 24
-    zinc: 23
-    vitA: 21
-    riboflavin: 19
-    vitB6: 18
-    iron: 18
-    thiamin: 17
-    niacin: 17
-    pantothenicAcid: 16
+    vitK: 144
+    manganese: 74
+    copper: 39
+    vitC: 36
+    selenium: 36
+    phosphorus: 33
+    riboflavin: 30
+    vitB6: 30
+    vitE: 29
+    magnesium: 27
+    thiamin: 26
+    zinc: 26
+    niacin: 23
+    folate: 23
+    pantothenicAcid: 22
+    calcium: 22
+    iron: 20
+    vitA: 19
+    choline: 17
     vitB12: 16
-    potassium: 15
-    choline: 13
-    folate: 12
+    potassium: 14
   processing:
-    minimallyProcessedPct: 67.6
-    ultraProcessedPct: 9.2
+    minimallyProcessedPct: 68.4
+    ultraProcessedPct: 9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.256
+    load: 8.381
     ratios:
-      oligos: 7.693
-      fructose: 4.193
-      polyols: 0.775
+      oligos: 7.726
+      fructose: 0.193
+      polyols: 0.961
       lactose: 0.158
     perServing:
-      fructan_g: 1.308
-      gos_g: 0.32
-      excessFructose_g: 0.629
+      fructan_g: 1.313
+      gos_g: 0.321
+      excessFructose_g: 0.029
       lactose_g: 0.158
-      sorbitol_g: 0.187
-      mannitol_g: 0.123
+      sorbitol_g: 0.232
+      mannitol_g: 0.153
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

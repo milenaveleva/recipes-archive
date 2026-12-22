@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: gorgonzola or other blue cheese
     grams: 150
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: baked
   - raw: 50 g walnuts
@@ -102,15 +102,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1602
-    protein_g: 11.4
-    fat_g: 26.4
-    satFat_g: 9
+    energyKcal: 374
+    energyKj: 1564
+    protein_g: 11.1
+    fat_g: 25.7
+    satFat_g: 7.9
     carbs_g: 29
     fiber_g: 8.5
     sugar_g: 18.5
-    sodium_mg: 1034
+    sodium_mg: 843
     availableCarb_g: 18.6
   glycemic:
     gi: 35
@@ -122,7 +122,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.7
+    nrf: 12.7
     nr: 35.3
-    lim: 25.6
+    lim: 22.6
     penalties:
-      satFat: 11.7
-      freeSugar: 2.1
-      sodium: 11.7
-    coverage: 1
+      satFat: 10.6
+      freeSugar: 2.2
+      sodium: 9.8
+    coverage: 0.87
     energySources:
       - name: "gorgonzola or other blue cheese"
-        pct: 34
+        pct: 32
       - name: "walnuts"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,21 +154,22 @@ nutrition:
   micronutrients:
     copper: 45
     manganese: 40
-    riboflavin: 20
-    calcium: 17
-    phosphorus: 17
-    zinc: 17
-    vitB6: 14
-    vitE: 13
-    vitK: 13
-    pantothenicAcid: 13
-    folate: 13
+    riboflavin: 18
+    phosphorus: 16
+    niacin: 15
+    pantothenicAcid: 15
+    vitB6: 15
+    folate: 14
+    calcium: 14
+    zinc: 14
+    vitA: 13
     magnesium: 13
-    vitA: 12
+    vitE: 12
+    vitK: 12
     potassium: 12
-    vitB12: 11
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 66.5
+    minimallyProcessedPct: 68.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

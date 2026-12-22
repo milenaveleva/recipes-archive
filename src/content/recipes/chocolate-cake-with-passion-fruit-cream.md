@@ -31,7 +31,7 @@ ingredients:
     item: sunflower oil
     grams: 92
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 170 g whole-wheat flour
@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 170
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 30 g ground almonds
@@ -225,16 +225,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1880
-    protein_g: 7.2
+    energyKcal: 452
+    energyKj: 1893
+    protein_g: 7.6
     fat_g: 28
-    satFat_g: 7.9
+    satFat_g: 8
     carbs_g: 45.1
-    fiber_g: 3.7
-    sugar_g: 30.9
+    fiber_g: 3.8
+    sugar_g: 30.8
     sodium_mg: 190
-    availableCarb_g: 41.5
+    availableCarb_g: 41.3
   glycemic:
     gi: 61
     gl: 25
@@ -256,12 +256,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.7
-    nr: 26.9
+    nrf: 4
+    nr: 27.2
     lim: 23.2
     penalties:
-      satFat: 8.7
-      freeSugar: 12.6
+      satFat: 8.8
+      freeSugar: 12.5
       sodium: 1.8
     coverage: 0.98
     energySources:
@@ -274,31 +274,33 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 41
-    copper: 35
-    manganese: 21
+    copper: 43
+    manganese: 43
+    vitE: 42
+    phosphorus: 17
+    selenium: 17
     magnesium: 16
     iron: 14
-    phosphorus: 13
-    riboflavin: 12
-    selenium: 11
+    riboflavin: 13
+    zinc: 13
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 60.2
-    ultraProcessedPct: 39.8
+    minimallyProcessedPct: 60.4
+    ultraProcessedPct: 39.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.051
+    load: 8.05
     ratios:
-      oligos: 1.321
+      oligos: 1.317
       fructose: 7.317
       polyols: 0
       lactose: 0.148
     perServing:
-      fructan_g: 0.196
+      fructan_g: 0.195
       gos_g: 0.143
       excessFructose_g: 1.098
       lactose_g: 0.148
@@ -313,7 +315,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

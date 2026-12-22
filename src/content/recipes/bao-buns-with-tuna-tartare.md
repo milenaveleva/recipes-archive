@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 20
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: steamed
   - raw: 1¾ tsp salt
@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1034
-    protein_g: 12.2
+    energyKcal: 246
+    energyKj: 1027
+    protein_g: 11.6
     fat_g: 1.9
     satFat_g: 0.3
-    carbs_g: 45.3
-    fiber_g: 6.8
+    carbs_g: 45.6
+    fiber_g: 7
     sugar_g: 0.7
-    sodium_mg: 521
-    availableCarb_g: 38.5
+    sodium_mg: 520
+    availableCarb_g: 38.6
   glycemic:
     gi: 69
     gl: 27
@@ -129,28 +129,28 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.6
-    nr: 42.5
-    lim: 9.8
+    score: 4
+    band: low
+    nrf: 30.9
+    nr: 40.7
+    lim: 9.9
     penalties:
       satFat: 0.7
       freeSugar: 0
       sodium: 9.2
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 94
@@ -158,15 +158,17 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 98
-    selenium: 37
-    copper: 32
-    niacin: 27
-    magnesium: 23
-    thiamin: 22
+    selenium: 38
+    copper: 33
+    niacin: 29
+    thiamin: 26
+    magnesium: 22
+    zinc: 21
     phosphorus: 20
-    zinc: 19
-    iron: 17
-    vitB6: 13
+    iron: 15
+    vitB6: 14
+    pantothenicAcid: 10
+    folate: 10
   processing:
     minimallyProcessedPct: 99.8
     ultraProcessedPct: 0
@@ -176,15 +178,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.049
+    load: 3.068
     ratios:
-      oligos: 2.983
+      oligos: 3.001
       fructose: 0.075
-      polyols: 0.01
+      polyols: 0.008
       lactose: 0.049
     perServing:
-      fructan_g: 0.671
-      gos_g: 0.223
+      fructan_g: 0.675
+      gos_g: 0.225
       excessFructose_g: 0.011
       lactose_g: 0.049
       sorbitol_g: 0.002
@@ -193,7 +195,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

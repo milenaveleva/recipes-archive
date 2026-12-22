@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 230
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp baking soda
@@ -104,24 +104,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 890
-    protein_g: 4.8
-    fat_g: 10.8
+    energyKcal: 215
+    energyKj: 901
+    protein_g: 4.3
+    fat_g: 11
     satFat_g: 1.1
-    carbs_g: 25.6
+    carbs_g: 26.1
     fiber_g: 2.8
     sugar_g: 7
     sodium_mg: 169
-    availableCarb_g: 22.8
+    availableCarb_g: 23.4
   glycemic:
-    gi: 65
-    gl: 15
+    gi: 58
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 37
   nutriScore:
     grade: C
     points: 5
@@ -135,8 +135,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 24.7
+    nrf: 14.6
+    nr: 25
     lim: 10.4
     penalties:
       satFat: 2.6
@@ -145,18 +145,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 39
+        pct: 38
       - name: "whole-grain spelt flour"
-        pct: 37
+        pct: 38
       - name: "ripe bananas"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 42
-    copper: 20
-    selenium: 17
-    vitE: 12
+    vitE: 13
   processing:
     minimallyProcessedPct: 98.9
     ultraProcessedPct: 1.1
@@ -166,10 +163,10 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.442
+    load: 2.444
     ratios:
-      oligos: 1.4
-      fructose: 1.742
+      oligos: 1.404
+      fructose: 1.741
       polyols: 0
       lactose: 0
     perServing:
@@ -189,6 +186,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -152,7 +152,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sesame seeds
@@ -167,11 +167,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2711
+    energyKcal: 647
+    energyKj: 2707
     protein_g: 43.2
     fat_g: 36.9
-    satFat_g: 4.6
+    satFat_g: 4.8
     carbs_g: 48.7
     fiber_g: 12.6
     sugar_g: 29.7
@@ -199,17 +199,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80
-    nr: 95.5
-    lim: 15.6
+    nrf: 80.3
+    nr: 96
+    lim: 15.7
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 5.1
       sodium: 7
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 44
+        pct: 45
       - name: "sunflower oil"
         pct: 19
       - name: "honey"
@@ -222,10 +222,10 @@ nutrition:
     copper: 123
     calcium: 111
     selenium: 77
+    vitE: 52
     vitB6: 51
-    vitE: 50
+    vitK: 50
     phosphorus: 50
-    vitK: 49
     riboflavin: 49
     vitA: 48
     iron: 48
@@ -237,7 +237,7 @@ nutrition:
     folate: 35
     potassium: 28
   processing:
-    minimallyProcessedPct: 53.2
+    minimallyProcessedPct: 53.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

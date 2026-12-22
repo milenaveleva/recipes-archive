@@ -67,7 +67,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp rapeseed oil
@@ -108,15 +108,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1546
-    protein_g: 26
-    fat_g: 24
+    energyKcal: 371
+    energyKj: 1551
+    protein_g: 26.1
+    fat_g: 24.1
     satFat_g: 4.4
-    carbs_g: 11.5
+    carbs_g: 11.4
     fiber_g: 0.5
     sugar_g: 9.4
-    sodium_mg: 127
+    sodium_mg: 142
     availableCarb_g: 10.9
   glycemic:
     gi: 39
@@ -140,13 +140,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.1
-    nr: 36.3
-    lim: 12.3
+    nrf: 23.9
+    nr: 36.4
+    lim: 12.4
     penalties:
       satFat: 5.9
       freeSugar: 4.9
-      sodium: 1.5
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -160,7 +160,7 @@ nutrition:
   micronutrients:
     vitB12: 143
     niacin: 68
-    selenium: 57
+    selenium: 56
     vitD: 55
     vitB6: 47
     vitE: 33
@@ -173,7 +173,7 @@ nutrition:
     potassium: 11
     copper: 10
   processing:
-    minimallyProcessedPct: 99.8
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,11 +181,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.031
+    load: 6.032
     ratios:
       oligos: 4.079
       fructose: 3.9
-      polyols: 0.005
+      polyols: 0.006
       lactose: 0
     perServing:
       fructan_g: 0.8

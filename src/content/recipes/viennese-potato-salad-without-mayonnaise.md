@@ -65,7 +65,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: raw
   - raw: 75 ml sunflower oil
@@ -74,7 +74,7 @@ ingredients:
     item: sunflower oil
     grams: 69.1
     milliliters: 75
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: raw
   - raw: 30 ml apple cider vinegar
@@ -128,11 +128,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1768
+    energyKcal: 421
+    energyKj: 1761
     protein_g: 6.3
     fat_g: 21
-    satFat_g: 1.9
+    satFat_g: 2.2
     carbs_g: 53.9
     fiber_g: 6.6
     sugar_g: 9.2
@@ -160,23 +160,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
-    nr: 48.5
-    lim: 16.1
+    nrf: 32.9
+    nr: 49.4
+    lim: 16.5
     penalties:
-      satFat: 2.3
+      satFat: 2.6
       freeSugar: 2.5
-      sodium: 11.3
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "waxy potatoes"
         pct: 46
       - name: "sunflower oil"
-        pct: 44
+        pct: 43
+      - name: "honey"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 55
+    vitE: 57
     vitC: 49
     vitB6: 46
     copper: 33

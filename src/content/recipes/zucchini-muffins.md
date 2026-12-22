@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 200
-    fdcId: 89031226
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 50 g honey
@@ -100,14 +100,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 537
-    protein_g: 3.6
-    fat_g: 5.1
+    energyKcal: 129
+    energyKj: 540
+    protein_g: 3.3
+    fat_g: 5.2
     satFat_g: 0.9
-    carbs_g: 18.4
-    fiber_g: 1.9
-    sugar_g: 5.7
+    carbs_g: 18.6
+    fiber_g: 2
+    sugar_g: 5.6
     sodium_mg: 106
     availableCarb_g: 16.5
   glycemic:
@@ -125,14 +125,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 22.8
-    nr: 35.1
+    nrf: 20.6
+    nr: 32.9
     lim: 12.3
     penalties:
       satFat: 3.4
@@ -141,7 +141,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 45
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 26
       - name: "honey"
@@ -157,16 +157,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.934
+    load: 2.942
     ratios:
-      oligos: 0.904
-      fructose: 2.481
+      oligos: 0.906
+      fructose: 2.489
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.186
       gos_g: 0.072
-      excessFructose_g: 0.372
+      excessFructose_g: 0.373
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -178,8 +178,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

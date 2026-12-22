@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 520
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 20 g cocoa powder, for the layers
@@ -127,7 +127,7 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 60
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: fried
   - raw: 120 g dark chocolate
@@ -160,19 +160,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 798
-    energyKj: 3339
-    protein_g: 10.4
+    energyKcal: 807
+    energyKj: 3378
+    protein_g: 11.3
     fat_g: 50
     satFat_g: 9.2
-    carbs_g: 82.8
-    fiber_g: 7.2
-    sugar_g: 43.1
-    sodium_mg: 195
-    availableCarb_g: 75.6
+    carbs_g: 82.9
+    fiber_g: 7.6
+    sugar_g: 42.7
+    sodium_mg: 196
+    availableCarb_g: 75.3
   glycemic:
     gi: 63
-    gl: 48
+    gl: 47
     giBand: medium
     glBand: high
     glBasis: portion
@@ -191,51 +191,56 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4
-    nr: 21.4
-    lim: 17.3
+    nrf: 4.2
+    nr: 21.3
+    lim: 17.1
     penalties:
-      satFat: 5.8
-      freeSugar: 10.5
+      satFat: 5.7
+      freeSugar: 10.4
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 40
       - name: "whole-wheat flour"
-        pct: 19
+        pct: 20
       - name: "honey"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 54
-    vitE: 53
-    manganese: 34
-    magnesium: 27
+    manganese: 100
+    copper: 77
+    vitE: 50
+    selenium: 30
+    magnesium: 28
     iron: 24
+    zinc: 23
+    phosphorus: 22
     vitK: 21
-    selenium: 11
-    riboflavin: 10
-    zinc: 10
+    thiamin: 18
+    niacin: 16
+    riboflavin: 12
+    vitB6: 11
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 81.5
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 81.7
+    ultraProcessedPct: 10.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.324
+    load: 13.318
     ratios:
-      oligos: 2.579
+      oligos: 2.567
       fructose: 12.035
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.52
-      gos_g: 0.218
+      fructan_g: 0.517
+      gos_g: 0.217
       excessFructose_g: 1.805
       lactose_g: 0
       sorbitol_g: 0
@@ -246,10 +251,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

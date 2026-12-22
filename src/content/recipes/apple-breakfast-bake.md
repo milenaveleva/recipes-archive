@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 5
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 5 g ground cinnamon
@@ -106,22 +106,22 @@ ingredients:
     item: hazelnuts
     note: or any nuts
     grams: 100
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1585
-    protein_g: 11.5
+    energyKcal: 377
+    energyKj: 1579
+    protein_g: 11.4
     fat_g: 14.4
     satFat_g: 3.2
-    carbs_g: 55.1
+    carbs_g: 55
     fiber_g: 7.1
     sugar_g: 22.4
-    sodium_mg: 215
-    availableCarb_g: 47.3
+    sodium_mg: 167
+    availableCarb_g: 47.1
   glycemic:
     gi: 53
     gl: 25
@@ -131,8 +131,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -141,15 +141,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.9
-    nr: 32
-    lim: 12.1
+    score: 3
+    band: low
+    nrf: 22.3
+    nr: 33.9
+    lim: 11.6
     penalties:
       satFat: 4.2
       freeSugar: 5.4
-      sodium: 2.5
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "quick-cooking rolled oats"
@@ -162,12 +162,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 22
+    phosphorus: 19
     riboflavin: 18
     choline: 17
     magnesium: 17
-    phosphorus: 17
-    iron: 15
+    iron: 16
     vitB12: 14
+    calcium: 14
     vitE: 13
     pantothenicAcid: 12
     manganese: 12
@@ -182,12 +183,12 @@ nutrition:
     lowFodmap: false
     load: 29.788
     ratios:
-      oligos: 0.907
+      oligos: 0.908
       fructose: 27.464
       polyols: 1.501
       lactose: 0.739
     perServing:
-      fructan_g: 0.144
+      fructan_g: 0.145
       gos_g: 0.128
       excessFructose_g: 4.12
       lactose_g: 0.739

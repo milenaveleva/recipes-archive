@@ -42,7 +42,7 @@ ingredients:
     item: peanut butter
     grams: 16
     milliliters: 14.7868
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 2½ tbsp honey
@@ -93,7 +93,7 @@ ingredients:
     item: hazelnuts
     note: chopped
     grams: 20
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: raw
   - raw: pinch of salt
@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 733
+    energyKcal: 174
+    energyKj: 728
     protein_g: 3.2
     fat_g: 7.1
     satFat_g: 2.4
-    carbs_g: 25.4
+    carbs_g: 25.5
     fiber_g: 2
-    sugar_g: 9.3
-    sodium_mg: 42
-    availableCarb_g: 23.4
+    sugar_g: 9.4
+    sodium_mg: 30
+    availableCarb_g: 23.5
   glycemic:
     gi: 73
     gl: 17
@@ -125,27 +125,27 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 0.62
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 1.1
-    nr: 25.2
-    lim: 24.1
+    nrf: 1
+    nr: 24.9
+    lim: 23.9
     penalties:
       satFat: 6.8
-      freeSugar: 16.2
-      sodium: 1
+      freeSugar: 16.3
+      sodium: 0.7
     coverage: 0.62
     energySources:
       - name: "cocoa puffed crispbreads"
@@ -161,22 +161,22 @@ nutrition:
     manganese: 20
     magnesium: 12
   processing:
-    minimallyProcessedPct: 68.1
-    ultraProcessedPct: 23
-    band: moderately-processed
+    minimallyProcessedPct: 76.9
+    ultraProcessedPct: 23.1
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.156
+    load: 3.155
     ratios:
       oligos: 0.198
       fructose: 3.056
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.042
+      fructan_g: 0.041
       gos_g: 0.018
       excessFructose_g: 0.458
       lactose_g: 0
@@ -187,7 +187,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -38,7 +38,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -61,11 +61,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1753
+    energyKcal: 418
+    energyKj: 1748
     protein_g: 26.3
     fat_g: 32.8
-    satFat_g: 7.5
+    satFat_g: 7.7
     carbs_g: 3.2
     fiber_g: 1.1
     sugar_g: 1.5
@@ -93,13 +93,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 50.8
-    lim: 13.5
+    nrf: 37.7
+    nr: 51.4
+    lim: 13.7
     penalties:
-      satFat: 8.9
+      satFat: 9.2
       freeSugar: 0
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "eggs"
@@ -114,8 +114,8 @@ nutrition:
     vitK: 72
     riboflavin: 71
     vitB12: 63
+    vitE: 51
     pantothenicAcid: 51
-    vitE: 49
     vitA: 44
     phosphorus: 34
     zinc: 26
@@ -156,7 +156,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -164,7 +163,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

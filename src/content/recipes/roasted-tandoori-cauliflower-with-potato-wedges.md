@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 200
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp wholegrain mustard
@@ -121,27 +121,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2432
-    protein_g: 20.4
-    fat_g: 38.7
-    satFat_g: 5
+    energyKcal: 605
+    energyKj: 2532
+    protein_g: 19.4
+    fat_g: 41.8
+    satFat_g: 6.1
     carbs_g: 45.4
     fiber_g: 11.9
-    sugar_g: 15.4
-    sodium_mg: 730
-    availableCarb_g: 29.2
+    sugar_g: 15.8
+    sodium_mg: 731
+    availableCarb_g: 29.3
   glycemic:
-    gi: 52
-    gl: 15
+    gi: 49
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 26
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -153,65 +153,64 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.4
-    nr: 75.3
-    lim: 9.9
+    nrf: 59.5
+    nr: 70
+    lim: 10.5
     penalties:
-      satFat: 4.3
+      satFat: 5.1
       freeSugar: 0.2
-      sodium: 5.5
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 33
+        pct: 31
+      - name: "Greek yogurt"
+        pct: 16
       - name: "extra virgin olive oil"
         pct: 15
-      - name: "Greek yogurt"
-        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 157
     manganese: 109
     vitK: 56
-    vitE: 55
+    vitE: 54
     copper: 51
     vitB6: 50
-    pantothenicAcid: 48
+    pantothenicAcid: 46
     iron: 45
-    folate: 42
-    riboflavin: 39
+    riboflavin: 43
+    folate: 40
     potassium: 39
-    selenium: 33
     choline: 31
     phosphorus: 30
+    selenium: 28
     magnesium: 26
-    niacin: 22
-    zinc: 22
-    thiamin: 21
-    calcium: 20
-    vitB12: 17
-    vitA: 13
+    vitB12: 25
+    niacin: 23
+    zinc: 21
+    thiamin: 19
+    calcium: 19
   processing:
-    minimallyProcessedPct: 86.3
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 86.9
+    ultraProcessedPct: 10.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 49.413
+    load: 49.257
     ratios:
       oligos: 7.184
       fructose: 2.102
       polyols: 42.259
-      lactose: 2.92
+      lactose: 2.608
     perServing:
       fructan_g: 1.363
       gos_g: 0.074
       excessFructose_g: 0.315
-      lactose_g: 2.92
+      lactose_g: 2.608
       sorbitol_g: 0.001
       mannitol_g: 8.451
     method: FODMAP v1 (Varney 2017 cut-offs)

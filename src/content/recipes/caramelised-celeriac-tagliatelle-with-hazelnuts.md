@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 40
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: baked
   - raw: 50 g Parmesan, grated
@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 854
-    energyKj: 3572
-    protein_g: 27.4
-    fat_g: 49.6
-    satFat_g: 9.7
-    carbs_g: 83.1
-    fiber_g: 13.6
-    sugar_g: 6.5
+    energyKcal: 846
+    energyKj: 3539
+    protein_g: 27.1
+    fat_g: 49.1
+    satFat_g: 9.5
+    carbs_g: 84.1
+    fiber_g: 14
+    sugar_g: 6.6
     sodium_mg: 1773
-    availableCarb_g: 65.1
+    availableCarb_g: 65.7
   glycemic:
     gi: 44
     gl: 29
@@ -121,10 +121,10 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.8
-    nr: 38.5
+    nrf: 23.3
+    nr: 38
     lim: 14.7
     penalties:
-      satFat: 5.7
+      satFat: 5.6
       freeSugar: 0
-      sodium: 9
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -150,31 +150,31 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "hazelnuts"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 190
-    selenium: 127
-    copper: 94
+    manganese: 184
+    selenium: 128
+    copper: 101
     vitK: 87
-    vitE: 64
     phosphorus: 56
+    vitE: 54
     magnesium: 43
-    zinc: 40
-    niacin: 38
-    vitB6: 37
-    calcium: 37
-    riboflavin: 33
-    pantothenicAcid: 31
-    iron: 31
-    thiamin: 29
-    vitC: 22
+    vitB6: 41
+    zinc: 41
+    niacin: 40
+    calcium: 36
+    thiamin: 35
+    pantothenicAcid: 33
+    iron: 33
+    riboflavin: 29
+    vitC: 24
     potassium: 20
-    folate: 17
+    folate: 18
     vitB12: 15
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,15 +182,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.829
+    load: 15.826
     ratios:
-      oligos: 4.016
+      oligos: 4.009
       fructose: 1.702
       polyols: 12.1
       lactose: 0.038
     perServing:
-      fructan_g: 0.815
-      gos_g: 0.102
+      fructan_g: 0.813
+      gos_g: 0.101
       excessFructose_g: 0.255
       lactose_g: 0.038
       sorbitol_g: 0.44

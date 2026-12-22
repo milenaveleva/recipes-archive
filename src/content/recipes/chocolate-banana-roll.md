@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 50
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 30 g honey
@@ -112,23 +112,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 274
-    energyKj: 1145
-    protein_g: 11.6
-    fat_g: 16.2
+    energyKj: 1148
+    protein_g: 11.4
+    fat_g: 16.3
     satFat_g: 9.2
-    carbs_g: 22
+    carbs_g: 22.1
     fiber_g: 1.9
     sugar_g: 13.1
     sodium_mg: 158
-    availableCarb_g: 20.1
+    availableCarb_g: 20.2
   glycemic:
-    gi: 48
-    gl: 10
+    gi: 47
+    gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 68
   nutriScore:
     grade: D
     points: 11
@@ -142,8 +142,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.1
-    nr: 28.2
+    nrf: 4.2
+    nr: 28.3
     lim: 24.1
     penalties:
       satFat: 16.8
@@ -160,17 +160,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 26
+    selenium: 24
     riboflavin: 18
-    copper: 18
-    manganese: 16
     vitA: 15
     choline: 14
-    pantothenicAcid: 12
+    copper: 14
+    pantothenicAcid: 11
     vitB6: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 61.9
+    minimallyProcessedPct: 62
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -180,7 +179,7 @@ nutrition:
     lowFodmap: false
     load: 4.18
     ratios:
-      oligos: 0.828
+      oligos: 0.829
       fructose: 2.77
       polyols: 0
       lactose: 1.99

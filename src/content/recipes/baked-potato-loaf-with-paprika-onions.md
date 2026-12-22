@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 100
-    fdcId: 81001079
+    fdcId: 9000124
     matchConfidence: medium
     cooking: baked
   - raw: 2 onions
@@ -142,24 +142,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2041
-    protein_g: 15.6
-    fat_g: 17.7
-    satFat_g: 3.2
-    carbs_g: 70.1
-    fiber_g: 9.5
-    sugar_g: 5.7
-    sodium_mg: 1422
-    availableCarb_g: 60.6
+    energyKcal: 497
+    energyKj: 2080
+    protein_g: 16.6
+    fat_g: 18
+    satFat_g: 3.1
+    carbs_g: 69.6
+    fiber_g: 10.2
+    sugar_g: 6.8
+    sodium_mg: 1454
+    availableCarb_g: 59.5
   glycemic:
-    gi: 67
+    gi: 70
     gl: 41
-    giBand: medium
+    giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 4
@@ -167,69 +167,70 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 4
-    band: low
-    nrf: 31.5
-    nr: 47.4
-    lim: 15.9
+    score: 5
+    band: moderate
+    nrf: 35.1
+    nr: 51.5
+    lim: 16.4
     penalties:
-      satFat: 3.2
-      freeSugar: 0
+      satFat: 3.1
+      freeSugar: 0.6
       sodium: 12.7
     coverage: 1
     energySources:
       - name: "potatoes"
         pct: 39
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "whole-wheat breadcrumbs"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 86
+    vitK: 88
+    manganese: 68
     vitC: 57
-    vitB6: 52
-    copper: 44
-    manganese: 32
-    potassium: 27
-    iron: 23
-    magnesium: 22
-    pantothenicAcid: 20
-    phosphorus: 20
-    vitE: 19
-    niacin: 18
-    selenium: 18
-    thiamin: 17
-    riboflavin: 17
-    choline: 17
-    folate: 16
-    zinc: 14
+    vitB6: 57
+    copper: 54
+    selenium: 36
+    thiamin: 30
+    niacin: 29
+    potassium: 28
+    iron: 27
+    magnesium: 26
+    phosphorus: 26
+    vitE: 25
+    pantothenicAcid: 25
+    riboflavin: 22
+    folate: 20
+    zinc: 20
+    choline: 19
     vitA: 12
+    calcium: 11
   processing:
-    minimallyProcessedPct: 94.3
-    ultraProcessedPct: 5.7
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 25
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.856
+    load: 12.805
     ratios:
-      oligos: 12.45
-      fructose: 0.666
+      oligos: 12.483
+      fructose: 0.499
       polyols: 0.033
       lactose: 0.112
     perServing:
-      fructan_g: 2.254
-      gos_g: 0.347
-      excessFructose_g: 0.1
+      fructan_g: 2.26
+      gos_g: 0.351
+      excessFructose_g: 0.075
       lactose_g: 0.112
       sorbitol_g: 0.007
       mannitol_g: 0

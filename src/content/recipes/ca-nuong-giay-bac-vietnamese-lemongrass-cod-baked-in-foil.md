@@ -96,7 +96,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch salt
@@ -167,11 +167,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 887
-    energyKj: 3712
+    energyKcal: 886
+    energyKj: 3705
     protein_g: 55.9
     fat_g: 35.9
-    satFat_g: 4.7
+    satFat_g: 5
     carbs_g: 88.1
     fiber_g: 6.5
     sugar_g: 13.9
@@ -192,18 +192,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 40
-    lim: 12.9
+    nrf: 27.4
+    nr: 40.4
+    lim: 13
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 2
       sodium: 8.2
     coverage: 1
@@ -213,13 +213,13 @@ nutrition:
       - name: "cod fillet"
         pct: 21
       - name: "sunflower oil"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 147
-    vitE: 76
-    vitK: 59
+    vitE: 79
+    vitK: 60
     magnesium: 56
     copper: 41
     niacin: 38

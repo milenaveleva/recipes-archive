@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 150 g fruit spread (apricot, strawberry or rosehip), no added sugar
@@ -49,16 +49,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 508
-    protein_g: 4.5
-    fat_g: 2.6
+    energyKcal: 124
+    energyKj: 518
+    protein_g: 4.7
+    fat_g: 2.7
     satFat_g: 0.8
     carbs_g: 20.8
-    fiber_g: 1
-    sugar_g: 12.9
+    fiber_g: 1.1
+    sugar_g: 12.8
     sodium_mg: 36
-    availableCarb_g: 19.8
+    availableCarb_g: 19.7
   glycemic:
     gi: 64
     gl: 13
@@ -80,29 +80,31 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 68.7
-    lim: 25.6
+    nrf: 42.9
+    nr: 67.9
+    lim: 25.1
     penalties:
-      satFat: 3.4
-      freeSugar: 20.9
+      satFat: 3.3
+      freeSugar: 20.5
       sodium: 1.3
     coverage: 0.73
     energySources:
+      - name: "whole-wheat flour"
+        pct: 30
       - name: "eggs"
         pct: 29
-      - name: "whole-wheat flour"
-        pct: 28
       - name: "fruit spread (apricot"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 53
-    selenium: 14
+    selenium: 18
+    manganese: 16
     choline: 11
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 77.9
+    minimallyProcessedPct: 78.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -110,9 +112,9 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.006
+    load: 3.005
     ratios:
-      oligos: 0.476
+      oligos: 0.474
       fructose: 2.768
       polyols: 0
       lactose: 0
@@ -129,7 +131,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

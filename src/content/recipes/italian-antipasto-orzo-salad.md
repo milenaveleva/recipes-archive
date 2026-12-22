@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: raw
   - raw: 150 g marinated artichoke hearts, drained
@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: olives
     grams: 60
-    fdcId: 84006198
+    fdcId: 169094
     matchConfidence: medium
     cooking: raw
   - raw: 50 g rocket
@@ -141,75 +141,77 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 606
-    energyKj: 2535
-    protein_g: 22.5
-    fat_g: 27.7
-    satFat_g: 2.6
-    carbs_g: 76.1
-    fiber_g: 12.7
-    sugar_g: 12.2
-    sodium_mg: 1000
-    availableCarb_g: 63.4
+    energyKcal: 592
+    energyKj: 2478
+    protein_g: 22.3
+    fat_g: 26.1
+    satFat_g: 6.7
+    carbs_g: 76.3
+    fiber_g: 12.4
+    sugar_g: 12
+    sodium_mg: 954
+    availableCarb_g: 63.9
   glycemic:
-    gi: 51
+    gi: 50
     gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 43
-    lim: 9.5
+    nrf: 32.2
+    nr: 44.9
+    lim: 12.7
     penalties:
-      satFat: 2.4
+      satFat: 5.7
       freeSugar: 0
-      sodium: 7.2
-    coverage: 0.92
+      sodium: 7
+    coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 46
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 15
       - name: "mozzarella"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 156
-    selenium: 115
+    selenium: 119
     copper: 94
     niacin: 44
     magnesium: 40
+    zinc: 40
     vitK: 39
-    zinc: 32
-    thiamin: 31
-    iron: 31
-    phosphorus: 30
-    vitE: 29
+    phosphorus: 36
+    iron: 33
+    thiamin: 32
+    riboflavin: 31
     vitC: 27
-    pantothenicAcid: 25
-    folate: 24
+    pantothenicAcid: 27
+    folate: 26
+    vitE: 23
     potassium: 23
-    riboflavin: 21
-    vitB6: 18
+    vitB12: 22
+    vitB6: 19
     calcium: 16
+    vitA: 14
   processing:
-    minimallyProcessedPct: 80.2
+    minimallyProcessedPct: 82.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,17 +219,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.613
+    load: 20.492
     ratios:
-      oligos: 14.974
+      oligos: 14.956
       fructose: 11.07
       polyols: 0
-      lactose: 0.208
+      lactose: 0
     perServing:
-      fructan_g: 2.413
+      fructan_g: 2.41
       gos_g: 0.656
       excessFructose_g: 1.66
-      lactose_g: 0.208
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -240,7 +242,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

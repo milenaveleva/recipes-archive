@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: sun-dried tomatoes in oil
     grams: 50
-    fdcId: 82020256
+    fdcId: 169384
     matchConfidence: medium
     cooking: raw
   - raw: 3 tbsp extra virgin olive oil
@@ -97,24 +97,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1791
+    energyKcal: 436
+    energyKj: 1823
     protein_g: 10.8
-    fat_g: 25.7
+    fat_g: 26
     satFat_g: 3.7
-    carbs_g: 40.1
+    carbs_g: 42.5
     fiber_g: 8.3
-    sugar_g: 10.7
+    sugar_g: 14.2
     sodium_mg: 428
-    availableCarb_g: 31.8
+    availableCarb_g: 34.2
   glycemic:
-    gi: 57
-    gl: 18
+    gi: 58
+    gl: 20
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 65
   nutriScore:
     grade: B
     points: 2
@@ -127,33 +127,33 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.6
-    nr: 50.3
-    lim: 9.7
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 57.1
+    lim: 9.6
     penalties:
       satFat: 4.3
       freeSugar: 1
       sodium: 4.3
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 41
       - name: "slices whole-wheat bread"
         pct: 35
       - name: "sun-dried tomatoes in oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 78
+    vitC: 76
     vitK: 49
-    vitC: 48
     copper: 43
-    vitE: 33
+    vitE: 36
     thiamin: 31
-    selenium: 29
+    selenium: 30
     niacin: 27
     magnesium: 23
     vitB6: 22
@@ -166,24 +166,24 @@ nutrition:
     zinc: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 64.7
-    ultraProcessedPct: 35.3
+    minimallyProcessedPct: 65.3
+    ultraProcessedPct: 34.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.346
+    load: 14.497
     ratios:
       oligos: 7.015
-      fructose: 8.834
+      fructose: 10.986
       polyols: 0.001
       lactose: 0.006
     perServing:
       fructan_g: 1.321
       gos_g: 0.172
-      excessFructose_g: 1.325
+      excessFructose_g: 1.648
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0

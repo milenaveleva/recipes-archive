@@ -129,7 +129,7 @@ ingredients:
     item: oyster sauce
     grams: 90
     milliliters: 73.934
-    fdcId: 84008026
+    fdcId: 174529
     matchConfidence: high
     cooking: fried
   - raw: 4 tbsp sesame oil
@@ -168,7 +168,7 @@ ingredients:
     note: for deep-frying
     grams: 920
     milliliters: 1000
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.05
     cooking: fried
@@ -194,19 +194,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 599
-    energyKj: 2508
-    protein_g: 4.1
+    energyKcal: 588
+    energyKj: 2462
+    protein_g: 3.6
     fat_g: 23.7
-    satFat_g: 3
-    carbs_g: 95.3
+    satFat_g: 3.1
+    carbs_g: 93.2
     fiber_g: 5.2
-    sugar_g: 30.4
-    sodium_mg: 2227
-    availableCarb_g: 90
+    sugar_g: 27.4
+    sodium_mg: 1976
+    availableCarb_g: 87.9
   glycemic:
-    gi: 52
-    gl: 47
+    gi: 51
+    gl: 45
     giBand: low
     glBand: high
     glBasis: portion
@@ -226,17 +226,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9
-    nr: 34.3
-    lim: 25.3
+    nrf: 10.3
+    nr: 33.6
+    lim: 23.3
     penalties:
-      satFat: 2.5
-      freeSugar: 6.6
-      sodium: 16.2
+      satFat: 2.6
+      freeSugar: 6.1
+      sodium: 14.6
     coverage: 1
     energySources:
       - name: "rice paper sheets"
-        pct: 36
+        pct: 37
       - name: "sesame oil"
         pct: 16
       - name: "sunflower oil"
@@ -247,37 +247,38 @@ nutrition:
     vitK: 92
     vitC: 50
     vitA: 38
-    vitE: 36
+    vitE: 37
     manganese: 26
-    copper: 23
     vitB6: 19
-    folate: 16
-    magnesium: 16
-    potassium: 16
-    iron: 15
-    riboflavin: 14
+    copper: 19
+    folate: 17
+    riboflavin: 15
+    potassium: 15
+    magnesium: 13
     thiamin: 11
-    niacin: 10
-    pantothenicAcid: 10
+    niacin: 11
+    pantothenicAcid: 11
+    vitB12: 11
+    iron: 11
   processing:
-    minimallyProcessedPct: 90.6
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.958
+    load: 10.692
     ratios:
-      oligos: 4.63
-      fructose: 8.248
+      oligos: 4.601
+      fructose: 7.996
       polyols: 0.395
       lactose: 0
     perServing:
-      fructan_g: 0.868
-      gos_g: 0.065
-      excessFructose_g: 1.237
+      fructan_g: 0.865
+      gos_g: 0.062
+      excessFructose_g: 1.199
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0.09

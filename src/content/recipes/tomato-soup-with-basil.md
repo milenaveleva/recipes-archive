@@ -71,7 +71,7 @@ ingredients:
     quantity: 6
     item: thin slices whole-wheat baguette
     grams: 60
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp honey
@@ -106,24 +106,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1215
-    protein_g: 10.5
-    fat_g: 14.5
-    satFat_g: 2.1
-    carbs_g: 34.9
-    fiber_g: 13.1
-    sugar_g: 3.1
-    sodium_mg: 115
-    availableCarb_g: 21.8
+    energyKcal: 289
+    energyKj: 1208
+    protein_g: 10
+    fat_g: 14.2
+    satFat_g: 2
+    carbs_g: 35.6
+    fiber_g: 12.9
+    sugar_g: 2.5
+    sodium_mg: 105
+    availableCarb_g: 22.7
   glycemic:
-    gi: 38
-    gl: 8
+    gi: 40
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 29
   nutriScore:
     grade: A
     points: -5
@@ -131,20 +131,20 @@ nutrition:
     version: "2023"
     coverage: 0.14
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 7
     band: high
-    nrf: 55
-    nr: 68.4
-    lim: 13.4
+    nrf: 55.5
+    nr: 66.4
+    lim: 10.9
     penalties:
-      satFat: 3.6
-      freeSugar: 8.1
-      sodium: 1.7
+      satFat: 3.4
+      freeSugar: 5.9
+      sodium: 1.6
     coverage: 0.14
     energySources:
       - name: "extra virgin olive oil"
@@ -157,34 +157,33 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 57
-    vitK: 29
-    manganese: 22
-    potassium: 21
-    vitE: 16
+    vitK: 28
+    potassium: 20
     magnesium: 16
-    iron: 13
-    vitB6: 11
-    copper: 10
+    vitE: 14
+    iron: 12
+    manganese: 11
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 78.8
-    ultraProcessedPct: 21.2
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 10.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.747
+    load: 19.288
     ratios:
-      oligos: 15.064
-      fructose: 9.36
+      oligos: 15.062
+      fructose: 8.448
       polyols: 0.005
-      lactose: 0.001
+      lactose: 0
     perServing:
       fructan_g: 2.948
       gos_g: 0.082
-      excessFructose_g: 1.404
-      lactose_g: 0.001
+      excessFructose_g: 1.267
+      lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

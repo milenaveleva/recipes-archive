@@ -92,7 +92,7 @@ ingredients:
     item: whole-wheat baguette
     note: cubed for dipping
     grams: 250
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch freshly ground black pepper
@@ -107,24 +107,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 569
-    energyKj: 2380
-    protein_g: 37.3
-    fat_g: 33.3
-    satFat_g: 19.2
-    carbs_g: 29.9
-    fiber_g: 3.8
-    sugar_g: 3.3
-    sodium_mg: 975
-    availableCarb_g: 26
+    energyKcal: 561
+    energyKj: 2346
+    protein_g: 34.8
+    fat_g: 31.7
+    satFat_g: 18.8
+    carbs_g: 33.9
+    fiber_g: 2.7
+    sugar_g: 0.6
+    sodium_mg: 925
+    availableCarb_g: 31.2
   glycemic:
-    gi: 50
-    gl: 13
+    gi: 54
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: D
     points: 16
@@ -132,67 +132,63 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 2
     band: poor
-    nrf: 20.3
-    nr: 45.6
-    lim: 25.3
+    nrf: 16
+    nr: 40
+    lim: 24
     penalties:
-      satFat: 16.9
-      freeSugar: 0.9
-      sodium: 7.5
+      satFat: 16.7
+      freeSugar: 0.1
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "gruyère"
-        pct: 36
+        pct: 37
       - name: "emmental"
         pct: 34
       - name: "whole-wheat baguette"
-        pct: 28
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 88
-    manganese: 60
-    selenium: 43
-    phosphorus: 35
+    calcium: 83
+    selenium: 49
+    phosphorus: 32
+    thiamin: 30
     vitA: 29
-    zinc: 28
-    thiamin: 23
-    riboflavin: 20
-    magnesium: 20
-    copper: 19
-    niacin: 18
+    zinc: 25
+    riboflavin: 24
+    folate: 22
     vitB12: 18
-    vitE: 14
-    pantothenicAcid: 14
-    vitB6: 11
-    iron: 10
+    magnesium: 17
+    niacin: 16
+    copper: 16
   processing:
-    minimallyProcessedPct: 1.8
-    ultraProcessedPct: 27.7
+    minimallyProcessedPct: 1.9
+    ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 5.824
+    load: 2.029
     ratios:
-      oligos: 2.007
-      fructose: 4.817
+      oligos: 1.995
+      fructose: 0.067
       polyols: 0
-      lactose: 0.006
+      lactose: 0
     perServing:
-      fructan_g: 0.372
-      gos_g: 0.125
-      excessFructose_g: 0.723
-      lactose_g: 0.006
+      fructan_g: 0.37
+      gos_g: 0.124
+      excessFructose_g: 0.01
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: dark chocolate
     grams: 40
-    fdcId: 170272
+    fdcId: 170273
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp sunflower oil
@@ -78,7 +78,7 @@ ingredients:
     item: sunflower oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: raw
   - raw: 5 g freeze-dried raspberries, to decorate
@@ -93,24 +93,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 702
-    protein_g: 6.4
-    fat_g: 5.5
-    satFat_g: 2.4
-    carbs_g: 22.5
-    fiber_g: 3.6
-    sugar_g: 16.9
-    sodium_mg: 24
-    availableCarb_g: 18.9
+    energyKcal: 170
+    energyKj: 710
+    protein_g: 6.5
+    fat_g: 6
+    satFat_g: 2.6
+    carbs_g: 21.9
+    fiber_g: 3.9
+    sugar_g: 15.6
+    sodium_mg: 25
+    availableCarb_g: 17.9
   glycemic:
-    gi: 52
-    gl: 10
+    gi: 48
+    gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 3
@@ -124,49 +124,49 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.9
-    nr: 38.4
-    lim: 22.5
+    nrf: 20.1
+    nr: 41.7
+    lim: 21.5
     penalties:
-      satFat: 7.1
-      freeSugar: 14.7
+      satFat: 7.8
+      freeSugar: 13.1
       sodium: 0.6
-    coverage: 0.92
+    coverage: 0.99
     energySources:
       - name: "dark chocolate"
-        pct: 34
+        pct: 35
       - name: "honey"
         pct: 19
       - name: "plain skyr"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 19
-    manganese: 18
-    vitB12: 16
+    copper: 25
+    manganese: 21
+    vitB12: 17
     riboflavin: 13
-    selenium: 11
+    selenium: 10
   processing:
-    minimallyProcessedPct: 62.5
-    ultraProcessedPct: 37.5
+    minimallyProcessedPct: 61.8
+    ultraProcessedPct: 38.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.913
+    load: 5.898
     ratios:
       oligos: 0.025
       fructose: 5.062
       polyols: 0.188
-      lactose: 1.301
+      lactose: 1.27
     perServing:
       fructan_g: 0.004
       gos_g: 0.004
       excessFructose_g: 0.759
-      lactose_g: 1.301
+      lactose_g: 1.27
       sorbitol_g: 0
       mannitol_g: 0.038
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -175,7 +175,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

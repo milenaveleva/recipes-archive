@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 300
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: fried
   - raw: 160 g whole-wheat orzo, dry
@@ -132,27 +132,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1208
-    energyKj: 5053
-    protein_g: 114.5
-    fat_g: 56.7
-    satFat_g: 11.8
+    energyKcal: 1002
+    energyKj: 4193
+    protein_g: 54.2
+    fat_g: 59.7
+    satFat_g: 12.5
     carbs_g: 67.1
     fiber_g: 8.9
     sugar_g: 5.7
-    sodium_mg: 2179
+    sodium_mg: 2191
     availableCarb_g: 58.2
   glycemic:
-    gi: 32
-    gl: 19
+    gi: 40
+    gl: 23
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -162,51 +162,52 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 34.8
-    nr: 47.7
-    lim: 12.9
+    score: 4
+    band: low
+    nrf: 27.8
+    nr: 43.7
+    lim: 15.9
     penalties:
-      satFat: 4.9
-      freeSugar: 0.1
-      sodium: 7.8
+      satFat: 6.2
+      freeSugar: 0.2
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 43
+        pct: 31
       - name: "whole-wheat orzo"
-        pct: 23
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1143
-    selenium: 331
-    niacin: 247
     vitK: 218
-    manganese: 140
-    phosphorus: 115
-    pantothenicAcid: 103
-    vitB6: 96
-    riboflavin: 91
-    thiamin: 89
-    copper: 87
-    vitE: 69
-    choline: 64
-    magnesium: 58
-    zinc: 50
-    vitA: 47
-    potassium: 44
-    folate: 37
-    iron: 36
-    calcium: 34
-    vitC: 27
+    selenium: 189
+    vitB12: 163
+    manganese: 137
+    niacin: 114
+    vitE: 85
+    vitB6: 75
+    copper: 71
+    vitD: 66
+    phosphorus: 66
+    pantothenicAcid: 58
+    vitA: 50
+    thiamin: 49
+    riboflavin: 47
+    magnesium: 47
+    folate: 42
+    zinc: 39
+    vitC: 32
+    iron: 30
+    calcium: 29
+    potassium: 25
+    choline: 24
   processing:
-    minimallyProcessedPct: 40.1
-    ultraProcessedPct: 9.4
-    band: moderately-processed
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 11.4
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

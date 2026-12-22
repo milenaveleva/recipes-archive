@@ -96,7 +96,7 @@ ingredients:
     unit: g
     item: hazelnut butter
     grams: 190
-    fdcId: 170583
+    fdcId: 170582
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -126,7 +126,7 @@ ingredients:
     item: dark chocolate
     note: at least 50 %
     grams: 60
-    fdcId: 170271
+    fdcId: 170273
     matchConfidence: high
     cooking: raw
   - raw: 300 ml plant-based whipping cream
@@ -192,22 +192,22 @@ nutrition:
   perServing:
     energyKcal: 620
     energyKj: 2594
-    protein_g: 11.7
-    fat_g: 43.9
-    satFat_g: 11.1
-    carbs_g: 49.7
-    fiber_g: 6.4
-    sugar_g: 26.8
+    protein_g: 11.6
+    fat_g: 44.3
+    satFat_g: 11.4
+    carbs_g: 48.8
+    fiber_g: 6.8
+    sugar_g: 25.4
     sodium_mg: 172
-    availableCarb_g: 43.3
+    availableCarb_g: 42
   glycemic:
-    gi: 60
-    gl: 26
+    gi: 59
+    gl: 25
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 92
   nutriScore:
     grade: D
     points: 11
@@ -221,14 +221,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.4
-    nr: 31
-    lim: 17.6
+    nrf: 14.2
+    nr: 31.7
+    lim: 17.5
     penalties:
-      satFat: 8.9
-      freeSugar: 7.4
+      satFat: 9.2
+      freeSugar: 7.1
       sodium: 1.2
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 25
@@ -239,44 +239,44 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 96
-    copper: 78
-    vitE: 46
+    manganese: 146
+    copper: 80
+    vitE: 49
     magnesium: 26
     vitC: 24
-    phosphorus: 23
+    phosphorus: 24
     selenium: 21
     iron: 19
     zinc: 19
-    thiamin: 15
+    thiamin: 16
     vitK: 14
     vitA: 13
     riboflavin: 13
     vitB6: 13
     pantothenicAcid: 12
     niacin: 11
-    folate: 11
+    folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 75.9
-    ultraProcessedPct: 11.7
+    minimallyProcessedPct: 75.4
+    ultraProcessedPct: 12.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.209
+    load: 11.159
     ratios:
-      oligos: 2.266
+      oligos: 2.251
       fructose: 9.708
       polyols: 0
-      lactose: 0.735
+      lactose: 0.653
     perServing:
-      fructan_g: 0.394
+      fructan_g: 0.39
       gos_g: 0.233
       excessFructose_g: 1.456
-      lactose_g: 0.735
+      lactose_g: 0.653
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

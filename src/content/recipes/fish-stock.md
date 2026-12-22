@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: white fish heads and trimmings
     grams: 1500
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: high
     eatenFraction: 0.1
     cooking: boiled
@@ -31,7 +31,7 @@ ingredients:
     item: leek
     note: white part
     grams: 150
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     eatenFraction: 0.2
     cooking: boiled
@@ -50,7 +50,7 @@ ingredients:
     item: parsley root
     note: peeled
     grams: 100
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     eatenFraction: 0.2
     cooking: boiled
@@ -144,82 +144,82 @@ nutrition:
   perServing:
     energyKcal: 62
     energyKj: 260
-    protein_g: 4.7
-    fat_g: 4.1
+    protein_g: 4.8
+    fat_g: 4
     satFat_g: 0.6
-    carbs_g: 1.8
-    fiber_g: 0.4
-    sugar_g: 0.8
-    sodium_mg: 110
-    availableCarb_g: 1.3
+    carbs_g: 2.1
+    fiber_g: 0.3
+    sugar_g: 0.7
+    sodium_mg: 114
+    availableCarb_g: 1.7
   glycemic:
-    gi: 17
-    gl: 0
+    gi: 33
+    gl: 1
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.5
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
-    nr: 44.1
-    lim: 12.8
+    score: 5
+    band: moderate
+    nrf: 32.7
+    nr: 45.7
+    lim: 13
     penalties:
       satFat: 4.6
       freeSugar: 0.5
-      sodium: 7.7
+      sodium: 8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 55
       - name: "white fish heads and trimmings"
-        pct: 33
+        pct: 31
+      - name: "leek"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
-  micronutrients:
-    selenium: 14
   processing:
     minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.465
+    load: 2.129
     ratios:
-      oligos: 1.285
-      fructose: 0.161
-      polyols: 0.198
+      oligos: 1.87
+      fructose: 0.184
+      polyols: 0.335
       lactose: 0
     perServing:
-      fructan_g: 0.245
-      gos_g: 0.012
-      excessFructose_g: 0.024
+      fructan_g: 0.358
+      gos_g: 0.016
+      excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0.001
-      mannitol_g: 0.039
+      mannitol_g: 0.066
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

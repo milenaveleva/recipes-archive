@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 200
-    fdcId: 89031226
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 300 g whole-wheat flour
@@ -77,7 +77,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 300
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 20 g fresh yeast
@@ -86,7 +86,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 20
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -111,16 +111,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 848
-    protein_g: 5.7
-    fat_g: 6.9
-    satFat_g: 1.3
-    carbs_g: 31.4
-    fiber_g: 3.9
-    sugar_g: 6.3
+    energyKcal: 208
+    energyKj: 869
+    protein_g: 5.6
+    fat_g: 7.1
+    satFat_g: 1.4
+    carbs_g: 31.7
+    fiber_g: 4.3
+    sugar_g: 6
     sodium_mg: 133
-    availableCarb_g: 27.5
+    availableCarb_g: 27.4
   glycemic:
     gi: 64
     gl: 18
@@ -128,41 +128,44 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: C
     points: 7
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 21.1
-    nr: 32.8
-    lim: 11.6
+    score: 2
+    band: poor
+    nrf: 19.1
+    nr: 30.5
+    lim: 11.4
     penalties:
-      satFat: 3.4
-      freeSugar: 5.4
+      satFat: 3.3
+      freeSugar: 5.3
       sodium: 2.8
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 34
+        pct: 36
       - name: "whole spelt flour"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 15
-    copper: 15
-    iron: 12
+    manganese: 37
+    copper: 25
+    magnesium: 14
+    selenium: 11
+    iron: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 98.5
     ultraProcessedPct: 1.5
@@ -172,16 +175,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.092
+    load: 3.101
     ratios:
-      oligos: 1.569
-      fructose: 2.307
-      polyols: 0.001
+      oligos: 1.576
+      fructose: 2.313
+      polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.343
-      gos_g: 0.128
-      excessFructose_g: 0.346
+      fructan_g: 0.344
+      gos_g: 0.129
+      excessFructose_g: 0.347
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -191,10 +194,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

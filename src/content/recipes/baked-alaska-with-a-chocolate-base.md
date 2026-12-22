@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: dark chocolate
     grams: 50
-    fdcId: 170271
+    fdcId: 170273
     matchConfidence: high
     cooking: baked
   - raw: 7 tbsp extra virgin olive oil
@@ -113,24 +113,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1890
-    protein_g: 7.7
-    fat_g: 25.1
-    satFat_g: 9.2
-    carbs_g: 51.7
-    fiber_g: 2.2
-    sugar_g: 39.3
+    energyKcal: 455
+    energyKj: 1904
+    protein_g: 7.9
+    fat_g: 25.8
+    satFat_g: 9.6
+    carbs_g: 50.8
+    fiber_g: 2.4
+    sugar_g: 37.8
     sodium_mg: 108
-    availableCarb_g: 49.5
+    availableCarb_g: 48.3
   glycemic:
-    gi: 60
-    gl: 30
+    gi: 59
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 93
   nutriScore:
     grade: D
     points: 14
@@ -144,14 +144,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.6
-    nr: 18.8
-    lim: 27.4
+    nrf: -7.4
+    nr: 19.5
+    lim: 26.9
     penalties:
-      satFat: 10.2
-      freeSugar: 16.1
+      satFat: 10.6
+      freeSugar: 15.3
       sodium: 1
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 27
@@ -162,37 +162,38 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 30
+    manganese: 31
+    copper: 23
     riboflavin: 21
-    selenium: 19
-    copper: 18
-    phosphorus: 16
+    selenium: 20
+    phosphorus: 17
     vitE: 15
     vitB12: 15
     vitA: 11
+    iron: 11
+    magnesium: 11
+    zinc: 11
     calcium: 10
-    magnesium: 10
-    zinc: 10
   processing:
-    minimallyProcessedPct: 92.4
-    ultraProcessedPct: 7.6
+    minimallyProcessedPct: 91.8
+    ultraProcessedPct: 8.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.846
+    load: 15.794
     ratios:
       oligos: 0.752
       fructose: 14.056
       polyols: 0
-      lactose: 2.827
+      lactose: 2.724
     perServing:
       fructan_g: 0.169
       gos_g: 0.057
       excessFructose_g: 2.108
-      lactose_g: 2.827
+      lactose_g: 2.724
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

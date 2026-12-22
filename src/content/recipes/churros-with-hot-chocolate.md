@@ -58,7 +58,7 @@ ingredients:
     item: sunflower oil, for frying
     note: about 40 g absorbed
     grams: 40
-    fdcId: 172338
+    fdcId: 171017
     matchConfidence: medium
     cooking: fried
   - raw: 250 ml water

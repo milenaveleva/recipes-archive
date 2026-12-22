@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 150
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 80 g oat flour
@@ -121,24 +121,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 553
-    protein_g: 3.7
-    fat_g: 5.6
-    satFat_g: 0.8
-    carbs_g: 17.9
+    energyKcal: 133
+    energyKj: 558
+    protein_g: 3.5
+    fat_g: 5.7
+    satFat_g: 0.9
+    carbs_g: 18.1
     fiber_g: 2.2
     sugar_g: 5.1
     sodium_mg: 52
-    availableCarb_g: 15.5
+    availableCarb_g: 15.8
   glycemic:
-    gi: 58
-    gl: 9
-    giBand: medium
+    gi: 54
+    gl: 8
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 39
   nutriScore:
     grade: B
     points: 2
@@ -146,14 +146,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30.9
-    nr: 36.2
+    nrf: 31
+    nr: 36.3
     lim: 5.3
     penalties:
       satFat: 3.2
@@ -170,9 +170,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 29
-    copper: 13
-    selenium: 12
+    manganese: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -182,14 +180,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.657
+    load: 4.658
     ratios:
-      oligos: 0.826
+      oligos: 0.827
       fructose: 3.829
       polyols: 0.267
       lactose: 0.296
     perServing:
-      fructan_g: 0.162
+      fructan_g: 0.163
       gos_g: 0.06
       excessFructose_g: 0.574
       lactose_g: 0.296
@@ -204,6 +202,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

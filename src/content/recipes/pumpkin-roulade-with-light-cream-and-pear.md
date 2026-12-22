@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 130
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp baking soda
@@ -159,19 +159,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1228
-    protein_g: 6.9
-    fat_g: 15.2
+    energyKcal: 295
+    energyKj: 1236
+    protein_g: 7.1
+    fat_g: 15.3
     satFat_g: 4.8
-    carbs_g: 34.7
-    fiber_g: 2
+    carbs_g: 34.4
+    fiber_g: 2.8
     sugar_g: 22.5
     sodium_mg: 248
-    availableCarb_g: 32
+    availableCarb_g: 30.9
   glycemic:
     gi: 58
-    gl: 19
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -190,9 +190,9 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5
-    nr: 28.9
-    lim: 23.8
+    nrf: 8
+    nr: 31.7
+    lim: 23.7
     penalties:
       satFat: 8.2
       freeSugar: 11.9
@@ -202,20 +202,20 @@ nutrition:
       - name: "honey"
         pct: 22
       - name: "cream cheese"
-        pct: 22
+        pct: 21
       - name: "ground hazelnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 26
-    selenium: 24
+    manganese: 24
     vitE: 21
     vitA: 18
-    copper: 15
+    selenium: 16
+    copper: 16
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 69.1
+    minimallyProcessedPct: 69.3
     ultraProcessedPct: 9.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -223,16 +223,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.655
+    load: 18.626
     ratios:
-      oligos: 1.245
-      fructose: 15.517
+      oligos: 1.268
+      fructose: 15.477
       polyols: 2.191
       lactose: 0.648
     perServing:
-      fructan_g: 0.21
-      gos_g: 0.115
-      excessFructose_g: 2.327
+      fructan_g: 0.215
+      gos_g: 0.116
+      excessFructose_g: 2.322
       lactose_g: 0.648
       sorbitol_g: 0.732
       mannitol_g: 0.145
@@ -245,10 +245,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

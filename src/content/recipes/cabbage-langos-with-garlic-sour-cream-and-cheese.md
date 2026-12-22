@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 25 g fresh yeast
@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 25
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: fried
   - raw: 250 ml lukewarm water
@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: white cabbage
     grams: 400
-    fdcId: 84002015
+    fdcId: 169975
     matchConfidence: high
     cooking: fried
   - raw: 150 g Trappista cheese, finely grated
@@ -120,7 +120,7 @@ ingredients:
     note: for the cabbage
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 470 ml sunflower oil, for deep-frying
@@ -131,25 +131,25 @@ ingredients:
     note: for deep-frying
     grams: 433.1
     milliliters: 470
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.12
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 806
-    energyKj: 3371
-    protein_g: 31.9
-    fat_g: 34.1
-    satFat_g: 8.7
-    carbs_g: 98.7
-    fiber_g: 15.2
-    sugar_g: 6.7
-    sodium_mg: 1520
-    availableCarb_g: 83.4
+    energyKcal: 833
+    energyKj: 3485
+    protein_g: 33
+    fat_g: 34.6
+    satFat_g: 9.2
+    carbs_g: 99
+    fiber_g: 16.9
+    sugar_g: 4.7
+    sodium_mg: 1523
+    availableCarb_g: 82
   glycemic:
     gi: 67
-    gl: 56
+    gl: 55
     giBand: medium
     glBand: high
     glBasis: meal
@@ -160,7 +160,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -169,62 +169,65 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.6
-    nr: 45.5
-    lim: 13.9
+    nrf: 30.6
+    nr: 44.2
+    lim: 13.6
     penalties:
       satFat: 5.5
       freeSugar: 0.2
-      sodium: 8.2
-    coverage: 0.98
+      sodium: 7.9
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 53
+        pct: 56
       - name: "sunflower oil"
-        pct: 22
+        pct: 21
       - name: "Trappista cheese"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 62
-    vitK: 54
-    magnesium: 48
-    vitC: 41
-    iron: 38
-    calcium: 30
+    manganese: 211
+    copper: 74
+    vitK: 70
+    selenium: 67
+    vitE: 63
+    zinc: 59
+    phosphorus: 57
+    thiamin: 55
+    magnesium: 49
+    niacin: 46
+    vitC: 39
+    folate: 34
+    iron: 33
+    riboflavin: 31
+    calcium: 31
+    vitB6: 30
+    pantothenicAcid: 25
     vitB12: 24
-    folate: 22
-    potassium: 21
-    phosphorus: 20
-    thiamin: 19
-    zinc: 16
-    manganese: 15
-    riboflavin: 13
-    selenium: 13
-    copper: 12
-    vitB6: 10
+    potassium: 17
+    choline: 10
   processing:
-    minimallyProcessedPct: 80.5
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 81.1
+    ultraProcessedPct: 2.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.028
+    load: 8.827
     ratios:
-      oligos: 8.479
+      oligos: 8.493
       fructose: 0.305
-      polyols: 0.703
+      polyols: 0.273
       lactose: 0.09
     perServing:
-      fructan_g: 1.744
-      gos_g: 0.592
+      fructan_g: 1.746
+      gos_g: 0.595
       excessFructose_g: 0.046
       lactose_g: 0.09
-      sorbitol_g: 0.141
+      sorbitol_g: 0.055
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

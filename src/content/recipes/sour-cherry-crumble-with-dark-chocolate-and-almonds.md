@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 80
-    fdcId: 81001079
+    fdcId: 9000124
     matchConfidence: medium
     cooking: baked
   - raw: 70 g dark chocolate
@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: dark chocolate
     grams: 70
-    fdcId: 170272
+    fdcId: 170273
     matchConfidence: high
     cooking: baked
   - raw: 50 g sliced almonds
@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 50
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground cinnamon
@@ -98,86 +98,94 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 120
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2209
-    protein_g: 8.4
-    fat_g: 25.6
-    satFat_g: 5.4
-    carbs_g: 73
-    fiber_g: 5.8
-    sugar_g: 45.6
-    sodium_mg: 82
-    availableCarb_g: 67.3
+    energyKcal: 543
+    energyKj: 2271
+    protein_g: 9.1
+    fat_g: 26.5
+    satFat_g: 5.7
+    carbs_g: 72.3
+    fiber_g: 7.1
+    sugar_g: 44.5
+    sodium_mg: 99
+    availableCarb_g: 65.2
   glycemic:
     gi: 62
-    gl: 42
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 87
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 2.2
-    nr: 22
-    lim: 19.9
+    nrf: 6.7
+    nr: 26.2
+    lim: 19.4
     penalties:
-      satFat: 5.1
-      freeSugar: 14.1
-      sodium: 0.7
-    coverage: 0.94
+      satFat: 5.2
+      freeSugar: 13.4
+      sodium: 0.8
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "honey"
-        pct: 23
-      - name: "dark chocolate"
-        pct: 13
+        pct: 22
+      - name: "whole-wheat flour"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 28
-    copper: 25
-    magnesium: 20
-    iron: 15
-    manganese: 11
-    vitK: 10
+    manganese: 72
+    copper: 57
+    vitE: 35
+    magnesium: 24
+    selenium: 21
+    iron: 20
+    thiamin: 17
+    zinc: 17
+    phosphorus: 16
+    riboflavin: 15
+    niacin: 15
+    vitK: 11
+    pantothenicAcid: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 87.2
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 22.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.003
+    load: 19.903
     ratios:
-      oligos: 2.296
-      fructose: 13.929
+      oligos: 2.31
+      fructose: 13.84
       polyols: 4.908
-      lactose: 0.036
+      lactose: 0
     perServing:
-      fructan_g: 0.486
-      gos_g: 0.117
-      excessFructose_g: 2.089
-      lactose_g: 0.036
+      fructan_g: 0.488
+      gos_g: 0.119
+      excessFructose_g: 2.076
+      lactose_g: 0
       sorbitol_g: 0.982
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -190,7 +198,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

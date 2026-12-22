@@ -21,7 +21,7 @@ ingredients:
     item: canned tuna in water
     note: drained
     grams: 185
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: high
     cooking: fried
   - raw: 1 egg
@@ -111,18 +111,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1415
-    protein_g: 19
-    fat_g: 9.8
+    energyKcal: 329
+    energyKj: 1375
+    protein_g: 16.9
+    fat_g: 9.7
     satFat_g: 1.2
     carbs_g: 45.4
     fiber_g: 6.2
     sugar_g: 3.9
-    sodium_mg: 211
+    sodium_mg: 198
     availableCarb_g: 39.1
   glycemic:
-    gi: 64
+    gi: 65
     gl: 25
     giBand: medium
     glBand: medium
@@ -136,50 +136,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 7
     band: high
-    nrf: 49.8
-    nr: 54.2
-    lim: 4.5
+    nrf: 50.4
+    nr: 54.8
+    lim: 4.4
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "floury potatoes"
-        pct: 28
+        pct: 29
       - name: "whole-grain spelt flour"
-        pct: 26
+        pct: 27
       - name: "rapeseed oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 77
-    vitB12: 69
-    niacin: 44
-    vitB6: 35
+    selenium: 68
+    vitB12: 53
+    niacin: 39
+    vitB6: 37
     vitC: 29
+    vitA: 23
     copper: 23
-    vitA: 22
-    potassium: 20
     magnesium: 19
-    iron: 16
-    phosphorus: 16
-    vitE: 14
+    potassium: 19
+    iron: 17
+    phosphorus: 15
+    pantothenicAcid: 14
     manganese: 14
-    pantothenicAcid: 13
-    riboflavin: 12
+    vitE: 13
+    riboflavin: 13
+    choline: 12
+    thiamin: 11
     vitK: 10
-    thiamin: 10
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,7 +211,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

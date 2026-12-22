@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 315
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 1 egg
@@ -73,7 +73,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 5
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 20 g cornstarch
@@ -106,24 +106,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1365
-    protein_g: 7.7
-    fat_g: 12.9
+    energyKcal: 330
+    energyKj: 1382
+    protein_g: 6.7
+    fat_g: 13.3
     satFat_g: 2.3
-    carbs_g: 48.5
-    fiber_g: 4.5
-    sugar_g: 16.9
-    sodium_mg: 96
-    availableCarb_g: 44
+    carbs_g: 49.3
+    fiber_g: 4.4
+    sugar_g: 16.8
+    sodium_mg: 72
+    availableCarb_g: 44.9
   glycemic:
-    gi: 64
-    gl: 28
+    gi: 58
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 39
   nutriScore:
     grade: C
     points: 4
@@ -137,17 +137,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.4
-    nr: 23.8
-    lim: 12.4
+    nrf: 13.1
+    nr: 25.1
+    lim: 12
     penalties:
-      satFat: 3.5
-      freeSugar: 7.6
-      sodium: 1.3
+      satFat: 3.6
+      freeSugar: 7.5
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 41
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 28
       - name: "honey"
@@ -155,16 +155,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 69
-    copper: 32
-    selenium: 24
-    phosphorus: 18
-    zinc: 14
-    vitE: 12
-    thiamin: 12
-    vitK: 11
-    niacin: 11
-    magnesium: 10
+    vitE: 14
+    magnesium: 12
+    vitK: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -174,15 +168,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.688
+    load: 6.691
     ratios:
-      oligos: 1.827
+      oligos: 1.833
       fructose: 5.405
       polyols: 0
       lactose: 0.739
     perServing:
-      fructan_g: 0.383
-      gos_g: 0.165
+      fructan_g: 0.384
+      gos_g: 0.166
       excessFructose_g: 0.811
       lactose_g: 0.739
       sorbitol_g: 0
@@ -193,11 +187,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

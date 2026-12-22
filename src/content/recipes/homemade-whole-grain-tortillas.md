@@ -22,7 +22,7 @@ ingredients:
     item: whole spelt flour
     note: 15 g of it for rolling
     grams: 165
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: fried
   - raw: 30 g whole-grain cornmeal
@@ -61,7 +61,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch salt
@@ -87,62 +87,57 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1186
-    protein_g: 6.2
-    fat_g: 14.8
-    satFat_g: 1.7
-    carbs_g: 35.4
-    fiber_g: 6.9
-    sugar_g: 0.7
+    energyKcal: 291
+    energyKj: 1220
+    protein_g: 5.5
+    fat_g: 15.2
+    satFat_g: 1.8
+    carbs_g: 35.5
+    fiber_g: 4.4
+    sugar_g: 0.4
     sodium_mg: 84
-    availableCarb_g: 28.5
+    availableCarb_g: 31.2
   glycemic:
     gi: 59
-    gl: 17
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 29.3
-    nr: 33.6
-    lim: 4.3
+    nrf: 24.9
+    nr: 29.3
+    lim: 4.4
     penalties:
-      satFat: 3
+      satFat: 3.2
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 48
-      - name: "extra virgin olive oil"
-        pct: 21
+        pct: 50
       - name: "sunflower oil"
         pct: 21
+      - name: "extra virgin olive oil"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 43
-    vitE: 26
-    copper: 23
-    phosphorus: 19
-    magnesium: 14
-    zinc: 13
-    thiamin: 11
+    vitE: 27
+    magnesium: 13
     iron: 10
   processing:
     minimallyProcessedPct: 100
@@ -153,16 +148,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.018
+    load: 1.89
     ratios:
       oligos: 1.881
-      fructose: 0.275
+      fructose: 0.018
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.392
       gos_g: 0.172
-      excessFructose_g: 0.041
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -170,9 +165,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

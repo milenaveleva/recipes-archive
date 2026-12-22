@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 150
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp honey, for the cooking water
@@ -136,7 +136,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp red wine vinegar
@@ -168,16 +168,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 838
-    energyKj: 3505
-    protein_g: 50.6
-    fat_g: 50.6
-    satFat_g: 8.8
-    carbs_g: 47
-    fiber_g: 9.4
-    sugar_g: 11.1
-    sodium_mg: 790
-    availableCarb_g: 37.9
+    energyKcal: 846
+    energyKj: 3540
+    protein_g: 50.7
+    fat_g: 50.9
+    satFat_g: 8.9
+    carbs_g: 48.3
+    fiber_g: 9.6
+    sugar_g: 12.3
+    sodium_mg: 824
+    availableCarb_g: 39
   glycemic:
     gi: 40
     gl: 15
@@ -185,7 +185,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -1
@@ -193,24 +193,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 7
     band: high
-    nrf: 63
-    nr: 72.4
-    lim: 9.4
+    nrf: 62.8
+    nr: 72.3
+    lim: 9.5
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 4.1
+      sodium: 4.2
     coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 35
       - name: "bluefin tuna steak"
         pct: 26
       - name: "potatoes"
@@ -219,29 +219,29 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 549
-    vitC: 174
+    vitC: 177
     selenium: 141
-    vitA: 108
-    niacin: 108
-    vitB6: 89
-    riboflavin: 60
-    vitE: 59
-    pantothenicAcid: 54
-    copper: 54
-    phosphorus: 52
-    thiamin: 45
-    choline: 45
+    niacin: 111
+    vitA: 107
+    vitB6: 95
+    riboflavin: 65
+    vitE: 60
+    copper: 59
+    pantothenicAcid: 56
+    phosphorus: 54
+    vitK: 53
+    thiamin: 49
+    choline: 47
     vitD: 44
-    iron: 41
-    magnesium: 40
+    iron: 42
+    magnesium: 41
     potassium: 36
-    vitK: 29
-    manganese: 26
-    zinc: 24
-    folate: 22
+    manganese: 32
+    folate: 26
+    zinc: 26
     calcium: 13
   processing:
-    minimallyProcessedPct: 93.6
+    minimallyProcessedPct: 93.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -249,19 +249,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.8
+    load: 11.862
     ratios:
-      oligos: 10.788
-      fructose: 3.442
-      polyols: 0.58
+      oligos: 10.804
+      fructose: 1.442
+      polyols: 0.673
       lactose: 0
     perServing:
-      fructan_g: 2.043
-      gos_g: 0.114
-      excessFructose_g: 0.516
+      fructan_g: 2.046
+      gos_g: 0.115
+      excessFructose_g: 0.216
       lactose_g: 0
-      sorbitol_g: 0.12
-      mannitol_g: 0.112
+      sorbitol_g: 0.143
+      mannitol_g: 0.126
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -29,7 +29,7 @@ ingredients:
     item: whole-grain rye flour
     note: plus extra for dusting
     grams: 400
-    fdcId: 168885
+    fdcId: 89034247
     matchConfidence: medium
     cooking: baked
   - raw: 850 ml buttermilk
@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 30
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp caraway seeds
@@ -80,65 +80,62 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 687
-    protein_g: 8.1
-    fat_g: 1.5
+    energyKcal: 161
+    energyKj: 675
+    protein_g: 6.6
+    fat_g: 1.4
     satFat_g: 0.4
-    carbs_g: 31.1
-    fiber_g: 6.7
+    carbs_g: 32
+    fiber_g: 5.5
     sugar_g: 2.4
     sodium_mg: 453
-    availableCarb_g: 24.4
+    availableCarb_g: 26.5
   glycemic:
     gi: 66
-    gl: 16
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 57
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 38.1
-    nr: 51.4
-    lim: 13.2
+    score: 4
+    band: low
+    nrf: 27.9
+    nr: 41.3
+    lim: 13.4
     penalties:
       satFat: 1.2
       freeSugar: 0
-      sodium: 12
-    coverage: 0.98
+      sodium: 12.2
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 57
       - name: "whole-grain rye flour"
-        pct: 33
+        pct: 32
       - name: "buttermilk"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 83
-    copper: 24
-    selenium: 18
-    magnesium: 16
-    phosphorus: 16
-    zinc: 16
-    thiamin: 13
-    niacin: 12
-    iron: 12
-    riboflavin: 10
+    manganese: 39
+    magnesium: 13
+    copper: 13
+    selenium: 12
+    thiamin: 11
+    phosphorus: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -148,16 +145,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.616
+    load: 4.585
     ratios:
-      oligos: 3.626
-      fructose: 0.025
-      polyols: 0.001
+      oligos: 3.601
+      fructose: 0.014
+      polyols: 0
       lactose: 1.954
     perServing:
-      fructan_g: 0.947
-      gos_g: 0.14
-      excessFructose_g: 0.004
+      fructan_g: 0.939
+      gos_g: 0.141
+      excessFructose_g: 0.002
       lactose_g: 1.954
       sorbitol_g: 0
       mannitol_g: 0
@@ -165,10 +162,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -43,7 +43,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch salt
@@ -58,11 +58,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 686
+    energyKcal: 163
+    energyKj: 683
     protein_g: 5.6
     fat_g: 8.5
-    satFat_g: 0.8
+    satFat_g: 0.9
     carbs_g: 17.3
     fiber_g: 3.5
     sugar_g: 2.9
@@ -89,11 +89,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 37.3
-    lim: 3.5
+    nrf: 34.2
+    nr: 38
+    lim: 3.8
     penalties:
-      satFat: 2.4
+      satFat: 2.6
       freeSugar: 0
       sodium: 1.2
     coverage: 1
@@ -106,7 +106,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 49
-    vitE: 20
+    vitE: 21
     folate: 17
     copper: 14
   processing:
@@ -136,9 +136,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

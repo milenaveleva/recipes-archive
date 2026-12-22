@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 7
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 35 g honey
@@ -177,16 +177,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1021
-    energyKj: 4271
-    protein_g: 26.6
-    fat_g: 51.2
+    energyKcal: 1024
+    energyKj: 4286
+    protein_g: 26.7
+    fat_g: 51.3
     satFat_g: 14.6
-    carbs_g: 117.6
-    fiber_g: 12.5
+    carbs_g: 118.5
+    fiber_g: 13.1
     sugar_g: 41.6
     sodium_mg: 190
-    availableCarb_g: 105.1
+    availableCarb_g: 105.4
   glycemic:
     gi: 61
     gl: 64
@@ -194,13 +194,13 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 5
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 0.98
   inflammation:
     score: 0.2
     band: neutral
@@ -208,14 +208,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.3
-    nr: 29.2
+    nrf: 17.1
+    nr: 28.9
     lim: 11.8
     penalties:
-      satFat: 7.2
+      satFat: 7.1
       freeSugar: 3.9
       sodium: 0.8
-    coverage: 0.97
+    coverage: 0.98
     energySources:
       - name: "whole-wheat flour"
         pct: 30
@@ -227,23 +227,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 162
-    copper: 70
+    copper: 71
     selenium: 67
+    thiamin: 59
+    riboflavin: 58
     vitE: 51
-    riboflavin: 51
-    magnesium: 47
-    vitB6: 45
-    phosphorus: 45
-    zinc: 39
-    thiamin: 38
-    niacin: 34
-    iron: 31
-    pantothenicAcid: 30
+    vitB6: 47
+    magnesium: 46
+    phosphorus: 46
+    zinc: 41
+    niacin: 40
+    pantothenicAcid: 36
+    folate: 32
     vitB12: 30
+    iron: 29
     choline: 28
     vitA: 23
-    potassium: 23
-    folate: 18
+    potassium: 22
     calcium: 16
     vitK: 14
     vitC: 10
@@ -256,15 +256,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.476
+    load: 13.502
     ratios:
-      oligos: 6.358
+      oligos: 6.413
       fructose: 8.32
-      polyols: 0.002
+      polyols: 0.001
       lactose: 3.95
     perServing:
-      fructan_g: 1.379
-      gos_g: 0.325
+      fructan_g: 1.389
+      gos_g: 0.332
       excessFructose_g: 1.248
       lactose_g: 3.95
       sorbitol_g: 0

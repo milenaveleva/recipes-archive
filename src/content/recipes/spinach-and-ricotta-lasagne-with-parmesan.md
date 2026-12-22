@@ -76,7 +76,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 egg
@@ -121,7 +121,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 50
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: boiled
   - raw: 750 ml oat milk, unsweetened
@@ -154,24 +154,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 812
-    energyKj: 3396
-    protein_g: 33.4
-    fat_g: 36
-    satFat_g: 11.6
-    carbs_g: 95.6
-    fiber_g: 10.7
+    energyKcal: 813
+    energyKj: 3403
+    protein_g: 33.6
+    fat_g: 36.1
+    satFat_g: 11.7
+    carbs_g: 95.3
+    fiber_g: 11.5
     sugar_g: 11.2
-    sodium_mg: 846
-    availableCarb_g: 85
+    sodium_mg: 847
+    availableCarb_g: 83.8
   glycemic:
     gi: 52
-    gl: 44
+    gl: 43
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -179,18 +179,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
-    nr: 48.1
+    nrf: 37.6
+    nr: 49.3
     lim: 11.7
     penalties:
-      satFat: 7.1
+      satFat: 7.2
       freeSugar: 0
       sodium: 4.5
     coverage: 1
@@ -205,25 +205,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 398
-    manganese: 180
-    selenium: 154
+    manganese: 178
+    selenium: 146
     copper: 74
     vitA: 62
     phosphorus: 55
     riboflavin: 52
+    magnesium: 52
+    vitE: 50
     folate: 50
-    vitE: 49
-    magnesium: 49
     calcium: 45
     zinc: 44
-    niacin: 36
+    niacin: 37
     thiamin: 34
-    vitB6: 34
-    iron: 32
+    iron: 34
+    vitB6: 33
     vitC: 28
     pantothenicAcid: 27
     vitB12: 24
-    potassium: 20
+    potassium: 21
     choline: 12
   processing:
     minimallyProcessedPct: 65.2
@@ -234,16 +234,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.266
+    load: 10.269
     ratios:
-      oligos: 9.833
-      fructose: 0.66
+      oligos: 9.857
+      fructose: 0.619
       polyols: 0
       lactose: 0.206
     perServing:
-      fructan_g: 1.956
-      gos_g: 0.222
-      excessFructose_g: 0.099
+      fructan_g: 1.962
+      gos_g: 0.224
+      excessFructose_g: 0.093
       lactose_g: 0.206
       sorbitol_g: 0
       mannitol_g: 0

@@ -21,7 +21,7 @@ ingredients:
     unit: kg
     item: white cabbage
     grams: 1000
-    fdcId: 84002015
+    fdcId: 169975
     matchConfidence: high
     cooking: boiled
   - raw: 500 g tomato purée (passata)
@@ -79,7 +79,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp honey
@@ -114,24 +114,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1194
-    protein_g: 10.6
-    fat_g: 7.4
-    satFat_g: 0.7
-    carbs_g: 48.5
-    fiber_g: 9.6
-    sugar_g: 33.2
-    sodium_mg: 1112
-    availableCarb_g: 38.6
+    energyKcal: 286
+    energyKj: 1195
+    protein_g: 10.8
+    fat_g: 7.6
+    satFat_g: 0.8
+    carbs_g: 48
+    fiber_g: 10.4
+    sugar_g: 31.7
+    sodium_mg: 1117
+    availableCarb_g: 37.7
   glycemic:
-    gi: 50
+    gi: 51
     gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 24
   nutriScore:
     grade: A
     points: -1
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 95.6
-    nr: 119.9
-    lim: 24.3
+    nrf: 96.9
+    nr: 121.6
+    lim: 24.7
     penalties:
-      satFat: 1.2
+      satFat: 1.4
       freeSugar: 6.2
-      sodium: 16.9
+      sodium: 17
     coverage: 0.7
     energySources:
       - name: "tomato purée"
@@ -164,19 +164,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 126
-    vitC: 125
-    potassium: 46
-    thiamin: 44
-    iron: 38
-    folate: 36
-    manganese: 29
-    magnesium: 28
-    vitA: 19
+    vitK: 160
+    vitC: 122
+    potassium: 43
+    iron: 40
+    manganese: 33
+    magnesium: 27
+    vitE: 22
+    vitA: 21
     vitB6: 19
-    vitE: 18
-    copper: 15
-    calcium: 12
+    folate: 19
+    thiamin: 14
+    calcium: 13
+    copper: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -186,18 +186,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.196
+    load: 15.124
     ratios:
-      oligos: 5.332
+      oligos: 5.319
       fructose: 11.78
-      polyols: 1.75
+      polyols: 0.684
       lactose: 0
     perServing:
       fructan_g: 0.992
-      gos_g: 0.109
+      gos_g: 0.107
       excessFructose_g: 1.767
       lactose_g: 0
-      sorbitol_g: 0.35
+      sorbitol_g: 0.137
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -205,11 +205,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

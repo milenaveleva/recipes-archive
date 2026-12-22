@@ -22,7 +22,7 @@ ingredients:
     item: whole spelt flour
     note: plus extra for dusting
     grams: 540
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 4 tbsp extra virgin olive oil
@@ -69,7 +69,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 35
-    fdcId: 93000514
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 350 g frozen strawberries
@@ -113,27 +113,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2198
-    protein_g: 16
-    fat_g: 14.1
-    satFat_g: 2
-    carbs_g: 94.1
-    fiber_g: 17
-    sugar_g: 24.4
-    sodium_mg: 35
-    availableCarb_g: 77.1
+    energyKcal: 545
+    energyKj: 2279
+    protein_g: 14.1
+    fat_g: 15.1
+    satFat_g: 2.1
+    carbs_g: 95.1
+    fiber_g: 11.7
+    sugar_g: 23.5
+    sodium_mg: 34
+    availableCarb_g: 83.4
   glycemic:
     gi: 59
-    gl: 45
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 31
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -142,60 +142,57 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 31.2
-    nr: 40.3
-    lim: 9.1
+    nrf: 25.6
+    nr: 34.5
+    lim: 8.8
     penalties:
       satFat: 1.9
-      freeSugar: 6.9
+      freeSugar: 6.6
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 57
+        pct: 58
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 14
       - name: "honey"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 113
-    copper: 63
-    phosphorus: 35
-    magnesium: 33
-    zinc: 30
+    magnesium: 31
     vitC: 28
-    thiamin: 25
     iron: 25
-    selenium: 18
-    vitE: 15
-    vitB6: 15
-    folate: 14
-    pantothenicAcid: 12
+    manganese: 24
+    copper: 17
+    vitE: 16
+    folate: 15
+    thiamin: 13
     potassium: 12
     riboflavin: 10
+    pantothenicAcid: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 95.7
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.208
+    load: 11.669
     ratios:
-      oligos: 4.465
-      fructose: 9.974
-      polyols: 0.001
+      oligos: 4.509
+      fructose: 9.414
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.907
-      gos_g: 0.432
-      excessFructose_g: 1.496
+      fructan_g: 0.915
+      gos_g: 0.437
+      excessFructose_g: 1.412
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -206,6 +203,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -215,7 +213,6 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

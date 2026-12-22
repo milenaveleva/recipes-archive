@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: sunflower oil
     grams: 60
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 150 g whole spelt flour
@@ -62,7 +62,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 150
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 100 g honey
@@ -127,27 +127,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1257
-    protein_g: 7.2
-    fat_g: 13.7
-    satFat_g: 1.8
-    carbs_g: 40.5
-    fiber_g: 5.1
-    sugar_g: 15.6
-    sodium_mg: 370
-    availableCarb_g: 35.4
+    energyKcal: 305
+    energyKj: 1275
+    protein_g: 6.9
+    fat_g: 14
+    satFat_g: 1.9
+    carbs_g: 40.6
+    fiber_g: 3.6
+    sugar_g: 15.4
+    sodium_mg: 369
+    availableCarb_g: 37
   glycemic:
     gi: 59
-    gl: 21
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 37
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -158,35 +158,32 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 35.9
-    lim: 17.6
+    nrf: 16.2
+    nr: 33.7
+    lim: 17.5
     penalties:
-      satFat: 3
-      freeSugar: 9.2
+      satFat: 3.2
+      freeSugar: 9.1
       sodium: 5.3
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 30
+        pct: 29
       - name: "whole spelt flour"
-        pct: 28
+        pct: 29
       - name: "honey"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 35
-    vitE: 29
-    phosphorus: 22
-    copper: 22
-    selenium: 16
-    magnesium: 13
-    zinc: 13
-    thiamin: 11
-    riboflavin: 11
-    calcium: 11
+    vitE: 30
+    phosphorus: 14
+    selenium: 13
+    magnesium: 12
     iron: 11
+    riboflavin: 10
+    calcium: 10
+    manganese: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -196,16 +193,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.113
+    load: 6.957
     ratios:
       oligos: 1.291
-      fructose: 6.015
+      fructose: 5.859
       polyols: 0.006
       lactose: 0.893
     perServing:
       fructan_g: 0.266
       gos_g: 0.12
-      excessFructose_g: 0.902
+      excessFructose_g: 0.879
       lactose_g: 0.893
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -217,8 +214,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

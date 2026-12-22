@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: flaked almonds
     grams: 40
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: fried
   - raw: 3½ tbsp extra virgin olive oil
@@ -125,18 +125,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1208
-    protein_g: 6.2
-    fat_g: 22.4
-    satFat_g: 2.7
-    carbs_g: 18.9
-    fiber_g: 3.3
+    energyKcal: 292
+    energyKj: 1220
+    protein_g: 5.6
+    fat_g: 22.6
+    satFat_g: 2.8
+    carbs_g: 19.4
+    fiber_g: 3.9
     sugar_g: 8.5
-    sodium_mg: 1147
-    availableCarb_g: 15.6
+    sodium_mg: 1146
+    availableCarb_g: 15.5
   glycemic:
-    gi: 18
+    gi: 16
     gl: 3
     giBand: low
     glBand: low
@@ -157,13 +157,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 37.9
-    lim: 22.4
+    nrf: 17.1
+    nr: 39.2
+    lim: 22.2
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 0.4
-      sodium: 17.3
+      sodium: 17.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -175,25 +175,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 38
-    copper: 14
-    vitB6: 13
-    magnesium: 13
-    manganese: 13
+    vitE: 42
+    copper: 25
+    manganese: 22
+    riboflavin: 15
+    vitB6: 14
+    magnesium: 12
     vitC: 11
+    thiamin: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 77
-    ultraProcessedPct: 19.7
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 19.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.284
+    load: 29.285
     ratios:
-      oligos: 29.258
+      oligos: 29.259
       fructose: 0.052
       polyols: 0
       lactose: 0

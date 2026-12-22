@@ -75,7 +75,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp fish sauce
@@ -138,11 +138,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 800
-    energyKj: 3348
+    energyKcal: 799
+    energyKj: 3341
     protein_g: 45.8
     fat_g: 31.6
-    satFat_g: 3.7
+    satFat_g: 4
     carbs_g: 85.9
     fiber_g: 7
     sugar_g: 18.3
@@ -170,13 +170,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.6
-    nr: 45.9
-    lim: 19.2
+    nrf: 26.9
+    nr: 46.3
+    lim: 19.4
     penalties:
-      satFat: 2.3
+      satFat: 2.5
       freeSugar: 2.2
-      sodium: 14.7
+      sodium: 14.8
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -189,8 +189,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 150
-    vitE: 80
-    vitK: 65
+    vitE: 83
+    vitK: 66
     magnesium: 56
     vitB6: 45
     copper: 45

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: tomato passata
     grams: 500
-    fdcId: 96006670
+    fdcId: 82020170
     matchConfidence: high
     cooking: boiled
   - raw: 2 carrots
@@ -149,92 +149,93 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1106
-    protein_g: 7
+    energyKcal: 298
+    energyKj: 1245
+    protein_g: 7.2
     fat_g: 10
-    satFat_g: 1.4
-    carbs_g: 39.9
-    fiber_g: 6.6
-    sugar_g: 9.4
-    sodium_mg: 1361
-    availableCarb_g: 32.5
+    satFat_g: 1.5
+    carbs_g: 46.8
+    fiber_g: 6.7
+    sugar_g: 9.7
+    sodium_mg: 1551
+    availableCarb_g: 39.2
   glycemic:
-    gi: 49
-    gl: 16
+    gi: 43
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 53
   nutriScore:
     grade: B
     points: 2
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 7
     band: high
-    nrf: 51
+    nrf: 50.9
     nr: 77.2
-    lim: 26.3
+    lim: 26.2
     penalties:
-      satFat: 3.5
-      freeSugar: 0.4
-      sodium: 22.4
-    coverage: 0.78
+      satFat: 2.5
+      freeSugar: 1
+      sodium: 22.7
+    coverage: 1
     energySources:
       - name: "long-grain brown rice"
-        pct: 35
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 23
       - name: "tomato passata"
-        pct: 10
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 94
-    vitA: 81
-    manganese: 46
-    vitC: 27
-    copper: 23
-    vitB6: 21
-    thiamin: 19
-    niacin: 18
-    vitE: 17
-    magnesium: 14
-    phosphorus: 13
-    riboflavin: 12
-    pantothenicAcid: 12
-    iron: 11
-    potassium: 10
-    zinc: 10
-    selenium: 10
+    vitK: 98
+    manganese: 54
+    vitA: 49
+    copper: 44
+    vitE: 36
+    vitB6: 34
+    potassium: 32
+    vitC: 29
+    thiamin: 29
+    niacin: 28
+    magnesium: 23
+    pantothenicAcid: 19
+    phosphorus: 18
+    riboflavin: 17
+    iron: 15
+    zinc: 13
+    folate: 11
+    selenium: 11
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 72.3
+    ultraProcessedPct: 3.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.13
+    load: 10.468
     ratios:
-      oligos: 8.689
-      fructose: 4.343
+      oligos: 8.721
+      fructose: 0.954
       polyols: 2.493
       lactose: 0.045
     perServing:
-      fructan_g: 1.594
+      fructan_g: 1.6
       gos_g: 0.172
-      excessFructose_g: 0.652
+      excessFructose_g: 0.143
       lactose_g: 0.045
       sorbitol_g: 0.092
       mannitol_g: 0.905

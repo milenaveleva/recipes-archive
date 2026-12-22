@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 320
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 5 g active dry yeast
@@ -60,16 +60,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 787
-    protein_g: 7.2
-    fat_g: 1.4
+    energyKcal: 202
+    energyKj: 845
+    protein_g: 8.4
+    fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 39.1
-    fiber_g: 5.6
-    sugar_g: 1.4
-    sodium_mg: 192
-    availableCarb_g: 33.6
+    carbs_g: 38.9
+    fiber_g: 5.9
+    sugar_g: 0.8
+    sodium_mg: 193
+    availableCarb_g: 33
   glycemic:
     gi: 70
     gl: 23
@@ -80,7 +80,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -91,13 +91,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
-    nr: 38.3
-    lim: 5.5
+    nrf: 32.4
+    nr: 37.7
+    lim: 5.3
     penalties:
-      satFat: 0.5
-      freeSugar: 0.6
-      sodium: 4.4
+      satFat: 0.6
+      freeSugar: 0.5
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -105,7 +105,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 16
+    manganese: 83
+    copper: 27
+    thiamin: 24
+    selenium: 23
+    niacin: 18
+    magnesium: 17
+    phosphorus: 16
+    zinc: 16
+    folate: 12
     iron: 12
   processing:
     minimallyProcessedPct: 100
@@ -116,15 +124,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.66
+    load: 2.648
     ratios:
-      oligos: 2.545
+      oligos: 2.532
       fructose: 0.231
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.574
-      gos_g: 0.189
+      fructan_g: 0.571
+      gos_g: 0.188
       excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0
@@ -135,7 +143,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

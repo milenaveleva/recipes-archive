@@ -40,7 +40,7 @@ ingredients:
     quantity: 1
     item: leek
     grams: 150
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: fried
   - raw: 250 ml plant-based cooking cream
@@ -134,19 +134,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1414
-    protein_g: 5.6
+    energyKcal: 349
+    energyKj: 1460
+    protein_g: 5.8
     fat_g: 18.9
     satFat_g: 2.6
-    carbs_g: 40
-    fiber_g: 6.5
-    sugar_g: 8.1
-    sodium_mg: 418
-    availableCarb_g: 33.5
+    carbs_g: 42.5
+    fiber_g: 6.2
+    sugar_g: 8
+    sodium_mg: 425
+    availableCarb_g: 36.3
   glycemic:
-    gi: 27
-    gl: 9
+    gi: 33
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
@@ -159,61 +159,61 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 33.8
-    lim: 9.3
+    nrf: 25
+    nr: 34.1
+    lim: 9.1
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 0.1
-      sodium: 5.4
+      sodium: 5.3
     coverage: 0.7
     energySources:
       - name: "cooked chestnuts"
-        pct: 43
+        pct: 42
       - name: "plant-based cooking cream"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 31
-    vitB6: 25
+    vitE: 32
+    vitB6: 28
     pantothenicAcid: 24
-    folate: 20
-    niacin: 19
-    copper: 17
+    vitK: 23
+    folate: 23
+    copper: 21
+    niacin: 20
+    manganese: 19
     riboflavin: 15
-    potassium: 14
-    phosphorus: 12
-    manganese: 12
-    magnesium: 11
-    vitK: 10
+    magnesium: 13
+    phosphorus: 13
+    potassium: 13
   processing:
-    minimallyProcessedPct: 27.4
-    ultraProcessedPct: 28.1
+    minimallyProcessedPct: 29.7
+    ultraProcessedPct: 27.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.844
+    load: 15.562
     ratios:
-      oligos: 10.138
+      oligos: 14.856
       fructose: 1.024
       polyols: 0.387
       lactose: 0
     perServing:
-      fructan_g: 1.731
-      gos_g: 0.432
+      fructan_g: 2.644
+      gos_g: 0.462
       excessFructose_g: 0.154
       lactose_g: 0
       sorbitol_g: 0.013
@@ -222,12 +222,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

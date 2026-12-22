@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 25 g fresh yeast
@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 25
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: fried
   - raw: 7.5 g honey
@@ -92,7 +92,7 @@ ingredients:
     item: quark
     note: túró
     grams: 150
-    fdcId: 91000076
+    fdcId: 83120174
     matchConfidence: high
     cooking: fried
   - raw: 150 g Trappista cheese, grated
@@ -161,7 +161,7 @@ ingredients:
     note: for deep-frying
     grams: 460.7
     milliliters: 500
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.1
     cooking: fried
@@ -176,16 +176,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1028
-    energyKj: 4301
-    protein_g: 42.1
-    fat_g: 53.5
-    satFat_g: 20.9
-    carbs_g: 101.2
-    fiber_g: 13.7
-    sugar_g: 8.1
-    sodium_mg: 2404
-    availableCarb_g: 87.6
+    energyKcal: 1026
+    energyKj: 4294
+    protein_g: 43.8
+    fat_g: 50.1
+    satFat_g: 18.7
+    carbs_g: 102
+    fiber_g: 15
+    sugar_g: 7
+    sodium_mg: 2408
+    availableCarb_g: 86.9
   glycemic:
     gi: 68
     gl: 59
@@ -193,32 +193,32 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 2
     band: poor
-    nrf: 14.1
-    nr: 34.9
-    lim: 20.8
+    nrf: 15.4
+    nr: 35
+    lim: 19.6
     penalties:
-      satFat: 10.3
+      satFat: 9.1
       freeSugar: 0.3
       sodium: 10.2
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 45
       - name: "Trappista cheese"
         pct: 14
       - name: "sheep's curd cheese"
@@ -226,23 +226,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 53
-    magnesium: 47
-    calcium: 45
-    riboflavin: 44
-    iron: 42
-    vitB12: 33
-    phosphorus: 33
-    zinc: 29
-    selenium: 25
-    potassium: 19
+    manganese: 204
+    selenium: 79
+    copper: 77
+    phosphorus: 76
+    zinc: 74
+    riboflavin: 69
+    thiamin: 59
+    vitE: 52
+    niacin: 49
+    magnesium: 49
+    calcium: 46
+    vitB12: 39
+    vitB6: 35
+    iron: 35
+    pantothenicAcid: 32
+    folate: 31
     vitA: 17
-    vitB6: 14
-    pantothenicAcid: 11
-    copper: 11
-    manganese: 10
+    potassium: 16
+    vitK: 11
   processing:
-    minimallyProcessedPct: 69.1
+    minimallyProcessedPct: 66.4
     ultraProcessedPct: 3.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -250,18 +254,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.761
+    load: 13.929
     ratios:
-      oligos: 12.675
+      oligos: 12.693
       fructose: 0.979
-      polyols: 0.025
-      lactose: 1.167
+      polyols: 0.022
+      lactose: 1.471
     perServing:
-      fructan_g: 2.59
-      gos_g: 0.568
+      fructan_g: 2.592
+      gos_g: 0.572
       excessFructose_g: 0.147
-      lactose_g: 1.167
-      sorbitol_g: 0.005
+      lactose_g: 1.471
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

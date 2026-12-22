@@ -74,7 +74,7 @@ ingredients:
     item: hazelnuts
     grams: 9
     milliliters: 14.7868
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp pistachios
@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1284
-    protein_g: 10.9
-    fat_g: 9.5
+    energyKcal: 305
+    energyKj: 1277
+    protein_g: 10.8
+    fat_g: 9.4
     satFat_g: 2.3
-    carbs_g: 50.3
-    fiber_g: 9.3
+    carbs_g: 50.5
+    fiber_g: 9.4
     sugar_g: 29.9
     sodium_mg: 28
-    availableCarb_g: 41
+    availableCarb_g: 41.1
   glycemic:
     gi: 46
     gl: 19
@@ -127,7 +127,7 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.5
+    nrf: 78.6
     nr: 82.7
     lim: 4.2
     penalties:
@@ -145,21 +145,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 125
-    manganese: 64
-    vitB6: 39
-    copper: 37
-    riboflavin: 27
+    vitC: 126
+    manganese: 63
+    vitB6: 40
+    copper: 38
+    riboflavin: 26
     vitB12: 22
+    pantothenicAcid: 20
     potassium: 20
-    pantothenicAcid: 19
     folate: 19
     magnesium: 19
     phosphorus: 16
     selenium: 16
-    vitE: 13
-    thiamin: 11
-    niacin: 11
+    thiamin: 13
+    niacin: 12
+    vitE: 11
     zinc: 10
   processing:
     minimallyProcessedPct: 100
@@ -170,14 +170,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.28
+    load: 8.279
     ratios:
-      oligos: 2.849
+      oligos: 2.848
       fructose: 5.838
       polyols: 0.104
       lactose: 1.826
     perServing:
-      fructan_g: 0.469
+      fructan_g: 0.468
       gos_g: 0.18
       excessFructose_g: 0.876
       lactose_g: 1.826
@@ -187,7 +187,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 250
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: raw
   - raw: 3 tomatoes
@@ -87,16 +87,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1582
-    protein_g: 14.9
-    fat_g: 30.6
-    satFat_g: 3.1
-    carbs_g: 14
+    energyKcal: 381
+    energyKj: 1593
+    protein_g: 14.8
+    fat_g: 31.1
+    satFat_g: 11.7
+    carbs_g: 13.6
     fiber_g: 6.1
-    sugar_g: 6.5
-    sodium_mg: 175
-    availableCarb_g: 7.9
+    sugar_g: 6.1
+    sodium_mg: 296
+    availableCarb_g: 7.4
   glycemic:
     gi: 15
     gl: 1
@@ -106,27 +106,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.4
-    nr: 47.5
-    lim: 7.1
+    nrf: 33.3
+    nr: 52
+    lim: 18.8
     penalties:
-      satFat: 5.1
+      satFat: 15.4
       freeSugar: 0
-      sodium: 2
-    coverage: 0.81
+      sodium: 3.4
+    coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 42
@@ -137,22 +137,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitB12: 44
     vitC: 42
+    riboflavin: 29
+    pantothenicAcid: 29
     copper: 28
     vitK: 27
-    pantothenicAcid: 26
-    folate: 23
-    vitE: 20
+    folate: 26
+    vitA: 25
+    vitB6: 23
+    zinc: 23
+    vitE: 22
+    phosphorus: 21
     calcium: 20
-    vitB6: 19
-    potassium: 19
+    potassium: 18
+    manganese: 15
     niacin: 14
-    manganese: 14
+    thiamin: 12
     magnesium: 12
-    thiamin: 11
-    riboflavin: 10
   processing:
-    minimallyProcessedPct: 58.2
+    minimallyProcessedPct: 57.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -160,17 +164,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.848
+    load: 6.639
     ratios:
       oligos: 5.645
       fructose: 1.988
       polyols: 0
-      lactose: 0.417
+      lactose: 0
     perServing:
       fructan_g: 1.065
       gos_g: 0.064
       excessFructose_g: 0.298
-      lactose_g: 0.417
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -186,7 +190,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

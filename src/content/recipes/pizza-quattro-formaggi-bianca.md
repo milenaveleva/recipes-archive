@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 5
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 100 g ricotta
@@ -88,7 +88,7 @@ ingredients:
     unit: g
     item: gorgonzola
     grams: 80
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: baked
   - raw: 40 g Grana Padano, grated
@@ -132,16 +132,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1164
-    energyKj: 4872
-    protein_g: 56.5
+    energyKcal: 1162
+    energyKj: 4861
+    protein_g: 56.2
     fat_g: 54.6
-    satFat_g: 16.8
-    carbs_g: 112.2
-    fiber_g: 16.1
-    sugar_g: 1.3
-    sodium_mg: 1951
-    availableCarb_g: 96.1
+    satFat_g: 26
+    carbs_g: 112.6
+    fiber_g: 16.8
+    sugar_g: 0.8
+    sodium_mg: 1894
+    availableCarb_g: 95.8
   glycemic:
     gi: 66
     gl: 63
@@ -152,58 +152,58 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 2
     band: poor
-    nrf: 17.7
-    nr: 34.2
-    lim: 16.5
+    nrf: 17.4
+    nr: 35.7
+    lim: 18.3
     penalties:
-      satFat: 9.2
+      satFat: 11.2
       freeSugar: 0
-      sodium: 7.3
-    coverage: 0.78
+      sodium: 7.1
+    coverage: 0.89
     energySources:
       - name: "whole-wheat flour"
         pct: 48
       - name: "mozzarella"
-        pct: 16
+        pct: 17
       - name: "gorgonzola"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 235
-    copper: 77
-    selenium: 76
-    calcium: 64
-    phosphorus: 60
+    manganese: 236
+    copper: 80
+    selenium: 79
+    thiamin: 77
+    phosphorus: 76
+    zinc: 75
+    riboflavin: 66
+    calcium: 62
+    niacin: 61
     magnesium: 58
-    zinc: 58
-    thiamin: 52
-    niacin: 49
-    riboflavin: 38
-    iron: 38
-    vitB6: 28
-    vitA: 24
+    vitA: 48
+    vitB12: 46
+    vitB6: 34
+    iron: 34
+    folate: 33
+    pantothenicAcid: 32
     vitE: 23
-    vitB12: 22
-    pantothenicAcid: 21
-    potassium: 19
-    folate: 15
-    vitK: 11
+    potassium: 17
+    vitK: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 58.7
+    minimallyProcessedPct: 59.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,17 +211,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.134
+    load: 9.941
     ratios:
-      oligos: 9.792
+      oligos: 9.85
       fructose: 0.049
-      polyols: 0.001
-      lactose: 0.635
+      polyols: 0
+      lactose: 0.135
     perServing:
-      fructan_g: 2.13
-      gos_g: 0.539
+      fructan_g: 2.14
+      gos_g: 0.546
       excessFructose_g: 0.007
-      lactose_g: 0.635
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

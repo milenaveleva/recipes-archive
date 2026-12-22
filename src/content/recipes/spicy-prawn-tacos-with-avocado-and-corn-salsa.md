@@ -47,7 +47,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 150
-    fdcId: 168397
+    fdcId: 169214
     matchConfidence: medium
     cooking: raw
   - raw: 100 g cherry tomatoes
@@ -149,16 +149,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2807
-    protein_g: 29.9
-    fat_g: 35.1
-    satFat_g: 8.5
-    carbs_g: 64.7
-    fiber_g: 15.4
-    sugar_g: 13.2
-    sodium_mg: 889
-    availableCarb_g: 49.4
+    energyKcal: 673
+    energyKj: 2816
+    protein_g: 30
+    fat_g: 34.9
+    satFat_g: 8.6
+    carbs_g: 65.7
+    fiber_g: 15.6
+    sugar_g: 13.5
+    sodium_mg: 921
+    availableCarb_g: 50.1
   glycemic:
     gi: 50
     gl: 25
@@ -166,7 +166,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 17
+    measuredGiPct: 19
   nutriScore:
     grade: A
     points: 0
@@ -174,7 +174,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
@@ -182,12 +182,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 37.5
-    nr: 51.2
-    lim: 13.7
+    nr: 51.3
+    lim: 13.9
     penalties:
       satFat: 6.4
       freeSugar: 1.6
-      sodium: 5.8
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -199,26 +199,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    thiamin: 66
-    folate: 56
-    selenium: 56
+    thiamin: 67
+    folate: 58
+    selenium: 57
     copper: 53
     vitK: 50
     vitE: 45
-    magnesium: 40
-    niacin: 39
+    magnesium: 41
+    niacin: 40
     iron: 39
     vitC: 38
-    vitB6: 34
-    phosphorus: 32
-    riboflavin: 31
+    vitB6: 36
+    riboflavin: 35
+    phosphorus: 33
+    pantothenicAcid: 30
     calcium: 30
-    potassium: 29
-    pantothenicAcid: 27
+    potassium: 30
     zinc: 24
     manganese: 19
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 55.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -226,18 +226,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.549
+    load: 15.605
     ratios:
-      oligos: 14.384
+      oligos: 14.39
       fructose: 1.067
-      polyols: 1.263
+      polyols: 1.364
       lactose: 0
     perServing:
       fructan_g: 2.693
-      gos_g: 0.32
+      gos_g: 0.322
       excessFructose_g: 0.16
       lactose_g: 0
-      sorbitol_g: 0.253
+      sorbitol_g: 0.273
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

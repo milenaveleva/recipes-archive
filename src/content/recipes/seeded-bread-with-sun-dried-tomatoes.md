@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: flaked almonds
     grams: 50
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 30 g walnuts
@@ -119,18 +119,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 832
-    protein_g: 8.3
-    fat_g: 16.2
+    energyKcal: 200
+    energyKj: 838
+    protein_g: 8
+    fat_g: 16.3
     satFat_g: 1.8
-    carbs_g: 9.1
-    fiber_g: 5.4
-    sugar_g: 2.6
-    sodium_mg: 24
+    carbs_g: 9.4
+    fiber_g: 5.7
+    sugar_g: 2.7
+    sodium_mg: 23
     availableCarb_g: 3.7
   glycemic:
-    gi: 36
+    gi: 34
     gl: 1
     giBand: low
     glBand: low
@@ -150,8 +150,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.3
-    nr: 67.3
+    nrf: 63.1
+    nr: 68.1
     lim: 5
     penalties:
       satFat: 4.5
@@ -160,7 +160,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sunflower seeds"
-        pct: 35
+        pct: 34
       - name: "pumpkin seeds"
         pct: 14
       - name: "flaked almonds"
@@ -168,14 +168,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 55
-    vitE: 41
-    manganese: 36
-    magnesium: 29
-    thiamin: 18
+    copper: 61
+    vitE: 43
+    manganese: 41
+    magnesium: 28
+    thiamin: 19
+    phosphorus: 15
+    zinc: 15
     iron: 14
-    phosphorus: 14
-    zinc: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -185,14 +185,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.214
+    load: 3.215
     ratios:
       oligos: 1.39
       fructose: 2.517
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.218
+      fructan_g: 0.219
       gos_g: 0.196
       excessFructose_g: 0.378
       lactose_g: 0

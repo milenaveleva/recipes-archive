@@ -31,7 +31,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 150
-    fdcId: 82020066
+    fdcId: 169214
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp dried oregano
@@ -134,24 +134,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1533
-    protein_g: 8.3
-    fat_g: 9.7
+    energyKcal: 352
+    energyKj: 1474
+    protein_g: 8.2
+    fat_g: 9.5
     satFat_g: 1.5
-    carbs_g: 67.1
-    fiber_g: 8.9
-    sugar_g: 10.4
-    sodium_mg: 564
-    availableCarb_g: 58.1
+    carbs_g: 64.5
+    fiber_g: 8.5
+    sugar_g: 11.2
+    sodium_mg: 552
+    availableCarb_g: 56
   glycemic:
     gi: 53
-    gl: 31
+    gl: 29
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 17
+    measuredGiPct: 13
   nutriScore:
     grade: A
     points: 0
@@ -166,43 +166,43 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 39.1
-    lim: 10.3
+    nrf: 28.9
+    nr: 39.5
+    lim: 10.6
     penalties:
       satFat: 2.1
       freeSugar: 1.6
-      sodium: 6.7
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "whole-grain polenta"
-        pct: 59
+        pct: 61
       - name: "extra virgin olive oil"
         pct: 15
-      - name: "canned sweetcorn"
-        pct: 11
+      - name: "canned tomatoes"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 37
-    manganese: 28
+    manganese: 27
     thiamin: 25
-    vitB6: 25
-    magnesium: 24
     niacin: 23
-    iron: 21
-    selenium: 19
+    vitB6: 23
+    magnesium: 23
+    iron: 20
+    selenium: 20
     vitE: 17
     phosphorus: 17
-    riboflavin: 15
+    riboflavin: 16
     zinc: 15
-    pantothenicAcid: 14
-    folate: 14
     vitC: 13
-    potassium: 13
+    pantothenicAcid: 13
     vitK: 12
+    potassium: 12
+    folate: 11
   processing:
-    minimallyProcessedPct: 80.5
+    minimallyProcessedPct: 83.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,18 +210,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.218
+    load: 8.096
     ratios:
-      oligos: 6.119
+      oligos: 6.105
       fructose: 3.311
-      polyols: 0.887
+      polyols: 0.671
       lactose: 0
     perServing:
       fructan_g: 1.153
-      gos_g: 0.072
+      gos_g: 0.069
       excessFructose_g: 0.497
       lactose_g: 0
-      sorbitol_g: 0.177
+      sorbitol_g: 0.134
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

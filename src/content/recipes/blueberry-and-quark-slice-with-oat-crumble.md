@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: wholegrain spelt flour
     grams: 400
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 20 g fine rolled oats
@@ -62,7 +62,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 7
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 8 tbsp extra virgin olive oil
@@ -90,27 +90,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 341
-    energyKj: 1426
-    protein_g: 15.4
-    fat_g: 13.4
-    satFat_g: 2.1
-    carbs_g: 42.9
+    energyKcal: 345
+    energyKj: 1443
+    protein_g: 14.4
+    fat_g: 13.8
+    satFat_g: 2.2
+    carbs_g: 43.8
     fiber_g: 4.4
-    sugar_g: 12.6
-    sodium_mg: 127
-    availableCarb_g: 38.5
+    sugar_g: 12.5
+    sodium_mg: 100
+    availableCarb_g: 39.4
   glycemic:
-    gi: 64
-    gl: 24
+    gi: 57
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 30
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -119,19 +119,19 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
-    nr: 29
-    lim: 9.5
+    score: 3
+    band: low
+    nrf: 21.3
+    nr: 30.4
+    lim: 9.1
     penalties:
       satFat: 3.1
       freeSugar: 4.8
-      sodium: 1.6
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "wholegrain spelt flour"
-        pct: 40
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 28
       - name: "medium-fat quark"
@@ -139,22 +139,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 68
-    copper: 35
-    selenium: 27
-    phosphorus: 26
-    riboflavin: 18
-    zinc: 17
-    thiamin: 13
-    vitE: 12
-    niacin: 12
+    riboflavin: 17
+    phosphorus: 16
+    vitE: 14
+    magnesium: 13
     vitB12: 12
-    magnesium: 12
-    pantothenicAcid: 11
-    vitK: 10
-    iron: 10
+    iron: 12
+    calcium: 10
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -162,15 +155,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.488
+    load: 5.491
     ratios:
-      oligos: 1.865
+      oligos: 1.872
       fructose: 3.603
       polyols: 0
       lactose: 1.905
     perServing:
-      fructan_g: 0.387
-      gos_g: 0.172
+      fructan_g: 0.388
+      gos_g: 0.173
       excessFructose_g: 0.54
       lactose_g: 1.905
       sorbitol_g: 0
@@ -181,7 +174,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -78,7 +78,7 @@ ingredients:
     item: sunflower oil, for frying
     note: about 40 g absorbed
     grams: 40
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: medium
     cooking: fried
   - raw: freshly ground mixed peppercorns, to taste
@@ -100,7 +100,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 107
-    energyKj: 449
+    energyKj: 448
     protein_g: 3.8
     fat_g: 5.7
     satFat_g: 1.9
@@ -131,11 +131,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 30.4
-    lim: 13.7
+    nrf: 16.9
+    nr: 30.8
+    lim: 13.8
     penalties:
-      satFat: 8.8
+      satFat: 9
       freeSugar: 0.1
       sodium: 4.7
     coverage: 1
@@ -152,7 +152,7 @@ nutrition:
     copper: 12
     manganese: 12
   processing:
-    minimallyProcessedPct: 70.8
+    minimallyProcessedPct: 70.7
     ultraProcessedPct: 4.8
     band: minimally-processed
     method: NOVA (energy-weighted)

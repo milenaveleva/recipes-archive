@@ -50,7 +50,7 @@ ingredients:
     item: lamb’s lettuce
     note: fresh
     grams: 40
-    fdcId: 88493240
+    fdcId: 169247
     matchConfidence: high
     cooking: raw
     proxyOk: true
@@ -101,12 +101,12 @@ nutrition:
     energyKj: 1939
     protein_g: 17
     fat_g: 9.6
-    satFat_g: 2.7
+    satFat_g: 2.6
     carbs_g: 77
-    fiber_g: 4.9
-    sugar_g: 1.4
+    fiber_g: 5
+    sugar_g: 1.3
     sodium_mg: 151
-    availableCarb_g: 72.1
+    availableCarb_g: 71.9
   glycemic:
     gi: 67
     gl: 48
@@ -122,15 +122,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.8
-    nr: 29.2
-    lim: 4.4
+    nrf: 26.3
+    nr: 30.6
+    lim: 4.3
     penalties:
       satFat: 2.9
       freeSugar: 0.1
@@ -146,21 +146,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 100
+    manganese: 101
     selenium: 62
     niacin: 33
     choline: 32
     copper: 31
+    thiamin: 30
+    pantothenicAcid: 30
     magnesium: 30
     phosphorus: 30
-    thiamin: 29
-    pantothenicAcid: 29
     riboflavin: 28
     vitB6: 27
-    zinc: 23
+    zinc: 24
     vitB12: 20
+    vitA: 18
     iron: 17
-    vitA: 12
+    folate: 14
+    vitK: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -170,16 +172,16 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.156
+    load: 1.337
     ratios:
-      oligos: 1.126
-      fructose: 0.06
+      oligos: 1.125
+      fructose: 0.424
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.192
       gos_g: 0.141
-      excessFructose_g: 0.009
+      excessFructose_g: 0.064
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -191,7 +193,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Taiwan FDA Food Nutrition Database
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

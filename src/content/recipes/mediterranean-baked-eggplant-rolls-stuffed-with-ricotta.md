@@ -45,7 +45,7 @@ ingredients:
     unit: g
     item: mozzarella cheese
     grams: 100
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 40 g Parmesan cheese
@@ -111,16 +111,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1436
-    protein_g: 17.4
-    fat_g: 22.1
-    satFat_g: 10.3
-    carbs_g: 22.2
+    energyKcal: 333
+    energyKj: 1392
+    protein_g: 16.5
+    fat_g: 21.6
+    satFat_g: 10.2
+    carbs_g: 21.6
     fiber_g: 6.6
     sugar_g: 10
-    sodium_mg: 587
-    availableCarb_g: 15.5
+    sodium_mg: 565
+    availableCarb_g: 14.9
   glycemic:
     gi: 13
     gl: 2
@@ -131,7 +131,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -143,46 +143,46 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
-    nr: 54.9
-    lim: 22.4
+    nrf: 33
+    nr: 55.7
+    lim: 22.8
     penalties:
-      satFat: 15
+      satFat: 15.4
       freeSugar: 0
       sodium: 7.4
     coverage: 1
     energySources:
       - name: "ricotta cheese"
-        pct: 27
+        pct: 28
       - name: "mozzarella cheese"
-        pct: 22
+        pct: 19
       - name: "olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 37
-    calcium: 34
-    riboflavin: 31
-    vitB12: 28
-    manganese: 27
-    phosphorus: 26
+    riboflavin: 33
+    calcium: 31
+    manganese: 26
+    vitB12: 25
+    phosphorus: 25
     vitK: 23
+    vitA: 21
     vitB6: 21
-    selenium: 21
+    pantothenicAcid: 20
     vitE: 19
-    pantothenicAcid: 19
-    vitA: 18
-    zinc: 18
     potassium: 17
-    magnesium: 16
+    zinc: 17
+    selenium: 16
     niacin: 15
+    magnesium: 15
     vitC: 14
     thiamin: 13
-    folate: 12
-    iron: 12
+    folate: 13
+    iron: 11
   processing:
-    minimallyProcessedPct: 29.5
+    minimallyProcessedPct: 30.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -207,6 +207,7 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

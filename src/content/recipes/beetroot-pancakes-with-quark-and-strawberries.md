@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 100
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: fried
   - raw: 2 tsp vanilla extract
@@ -132,24 +132,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 390
-    energyKj: 1631
-    protein_g: 23.9
-    fat_g: 7.5
+    energyKcal: 394
+    energyKj: 1648
+    protein_g: 23.1
+    fat_g: 7.8
     satFat_g: 1.5
-    carbs_g: 58.2
-    fiber_g: 5
-    sugar_g: 27.9
+    carbs_g: 59
+    fiber_g: 4.9
+    sugar_g: 27.8
     sodium_mg: 249
-    availableCarb_g: 53.2
+    availableCarb_g: 54
   glycemic:
-    gi: 60
-    gl: 32
+    gi: 56
+    gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 49
   nutriScore:
     grade: B
     points: 1
@@ -163,17 +163,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.3
+    nrf: 31.4
     nr: 44.1
-    lim: 12.8
+    lim: 12.7
     penalties:
-      satFat: 1.9
-      freeSugar: 8.1
+      satFat: 2
+      freeSugar: 8
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 29
+        pct: 30
       - name: "semi-skimmed quark"
         pct: 16
       - name: "honey"
@@ -181,41 +181,40 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 77
-    copper: 45
-    vitC: 39
-    selenium: 36
+    vitC: 38
     vitB12: 35
     riboflavin: 34
-    phosphorus: 32
-    pantothenicAcid: 23
-    zinc: 23
-    folate: 22
-    thiamin: 17
+    phosphorus: 23
+    manganese: 23
+    copper: 21
+    selenium: 20
+    pantothenicAcid: 19
+    folate: 19
+    magnesium: 17
     choline: 16
     iron: 16
-    magnesium: 16
-    vitB6: 13
-    niacin: 12
-    calcium: 12
-    potassium: 10
+    zinc: 14
+    vitB6: 11
+    calcium: 11
+    potassium: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 66.1
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 66.4
+    ultraProcessedPct: 15.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.138
+    load: 11.141
     ratios:
-      oligos: 2.748
+      oligos: 2.753
       fructose: 8.146
       polyols: 0.001
       lactose: 3.235
     perServing:
-      fructan_g: 0.479
+      fructan_g: 0.48
       gos_g: 0.275
       excessFructose_g: 1.222
       lactose_g: 3.235
@@ -230,6 +229,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

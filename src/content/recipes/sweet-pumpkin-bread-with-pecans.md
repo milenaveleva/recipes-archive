@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 2 tsp baking powder
@@ -148,27 +148,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2254
-    protein_g: 10.9
-    fat_g: 29.6
-    satFat_g: 3.8
-    carbs_g: 63.4
-    fiber_g: 6
+    energyKcal: 546
+    energyKj: 2283
+    protein_g: 11.7
+    fat_g: 30.1
+    satFat_g: 3.9
+    carbs_g: 62.4
+    fiber_g: 8.9
     sugar_g: 25.2
-    sodium_mg: 168
-    availableCarb_g: 57.4
+    sodium_mg: 169
+    availableCarb_g: 53.5
   glycemic:
     gi: 61
-    gl: 35
+    gl: 32
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -180,62 +180,62 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.8
-    nr: 24.4
-    lim: 12.5
+    nrf: 17.4
+    nr: 29.9
+    lim: 12.4
     penalties:
       satFat: 3.6
-      freeSugar: 7.6
-      sodium: 1.4
+      freeSugar: 7.5
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 27
-      - name: "extra virgin olive oil"
-        pct: 21
+        pct: 28
       - name: "pecans"
         pct: 21
+      - name: "extra virgin olive oil"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 119
-    selenium: 58
-    copper: 50
+    manganese: 110
+    copper: 52
     phosphorus: 31
+    selenium: 29
     vitE: 26
+    zinc: 24
     thiamin: 23
-    zinc: 22
-    vitB6: 19
-    riboflavin: 17
-    niacin: 15
+    magnesium: 22
+    niacin: 17
+    iron: 17
+    riboflavin: 16
+    vitB6: 16
     pantothenicAcid: 15
     vitA: 12
     choline: 12
     calcium: 12
-    magnesium: 12
+    potassium: 12
     vitK: 10
     folate: 10
-    iron: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 93.6
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 6.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.54
+    load: 14.44
     ratios:
-      oligos: 3.332
-      fructose: 8.797
+      oligos: 3.412
+      fructose: 8.658
       polyols: 4.077
       lactose: 0
     perServing:
-      fructan_g: 0.661
-      gos_g: 0.244
-      excessFructose_g: 1.319
+      fructan_g: 0.679
+      gos_g: 0.25
+      excessFructose_g: 1.299
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.815
@@ -248,13 +248,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

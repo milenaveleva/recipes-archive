@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp phosphate-free baking powder
@@ -70,24 +70,24 @@ ingredients:
     item: phosphate-free baking powder
     grams: 4
     milliliters: 4.92892
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 679
-    protein_g: 3.1
-    fat_g: 6.9
+    energyKcal: 167
+    energyKj: 697
+    protein_g: 3.5
+    fat_g: 7
     satFat_g: 0.6
-    carbs_g: 23.3
-    fiber_g: 2.6
-    sugar_g: 5.4
-    sodium_mg: 107
-    availableCarb_g: 20.7
+    carbs_g: 23.1
+    fiber_g: 2.8
+    sugar_g: 5.2
+    sodium_mg: 76
+    availableCarb_g: 20.4
   glycemic:
     gi: 66
-    gl: 14
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -106,41 +106,45 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 27.2
-    lim: 5.2
+    nrf: 25.7
+    nr: 30
+    lim: 4.3
     penalties:
       satFat: 1.8
       freeSugar: 0.5
-      sodium: 2.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 44
       - name: "rapeseed oil"
-        pct: 33
+        pct: 32
       - name: "mashed banana"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 35
+    phosphorus: 13
+    copper: 13
   processing:
-    minimallyProcessedPct: 86.4
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 86.7
+    ultraProcessedPct: 8.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.979
+    load: 4.977
     ratios:
-      oligos: 1.367
+      oligos: 1.363
       fructose: 4.296
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.294
-      gos_g: 0.084
+      fructan_g: 0.293
+      gos_g: 0.083
       excessFructose_g: 0.644
       lactose_g: 0
       sorbitol_g: 0
@@ -149,13 +153,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

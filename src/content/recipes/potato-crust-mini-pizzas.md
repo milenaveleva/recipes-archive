@@ -194,7 +194,7 @@ ingredients:
     quantity: 3
     item: olives
     grams: 12
-    fdcId: 332791
+    fdcId: 82013033
     matchConfidence: high
     cooking: baked
   - raw: ¼ medium zucchini, cut into half moons
@@ -276,14 +276,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 710
-    energyKj: 2969
+    energyKj: 2971
     protein_g: 21.9
-    fat_g: 38.1
+    fat_g: 38.2
     satFat_g: 6.9
-    carbs_g: 83.7
-    fiber_g: 13.3
+    carbs_g: 83.6
+    fiber_g: 13.2
     sugar_g: 28.4
-    sodium_mg: 1311
+    sodium_mg: 1279
     availableCarb_g: 70.2
   glycemic:
     gi: 51
@@ -308,13 +308,13 @@ nutrition:
     score: 7
     band: high
     nrf: 47.2
-    nr: 62.5
-    lim: 15.3
+    nr: 62.3
+    lim: 15.1
     penalties:
       satFat: 4.8
       freeSugar: 2.5
-      sodium: 8
-    coverage: 1
+      sodium: 7.8
+    coverage: 0.99
     energySources:
       - name: "raw cashews"
         pct: 55
@@ -335,10 +335,10 @@ nutrition:
     potassium: 52
     zinc: 52
     phosphorus: 51
-    thiamin: 48
+    thiamin: 47
     pantothenicAcid: 40
-    vitE: 38
     niacin: 38
+    vitE: 37
     selenium: 35
     folate: 32
     riboflavin: 27
@@ -346,7 +346,7 @@ nutrition:
     choline: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

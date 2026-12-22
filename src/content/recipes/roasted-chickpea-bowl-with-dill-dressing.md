@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: cottage cheese
     grams: 150
-    fdcId: 173417
+    fdcId: 172179
     matchConfidence: high
     cooking: raw
   - raw: 1 bunch fresh dill
@@ -95,16 +95,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1980
-    protein_g: 19.6
-    fat_g: 4.9
-    satFat_g: 1
-    carbs_g: 88.7
+    energyKcal: 486
+    energyKj: 2034
+    protein_g: 19
+    fat_g: 6.6
+    satFat_g: 1.5
+    carbs_g: 89
     fiber_g: 8.6
     sugar_g: 9.9
-    sodium_mg: 275
-    availableCarb_g: 80.1
+    sodium_mg: 229
+    availableCarb_g: 80.4
   glycemic:
     gi: 60
     gl: 48
@@ -127,21 +127,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 39.7
+    nrf: 35.3
+    nr: 38.9
     lim: 3.6
     penalties:
-      satFat: 1.1
+      satFat: 1.6
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 62
+        pct: 60
       - name: "chickpeas"
-        pct: 22
+        pct: 21
       - name: "cottage cheese"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,22 +149,21 @@ nutrition:
     copper: 51
     thiamin: 42
     niacin: 38
-    vitB6: 35
-    phosphorus: 34
-    selenium: 34
+    phosphorus: 35
+    selenium: 35
+    vitB6: 34
     magnesium: 33
     vitC: 31
+    pantothenicAcid: 31
     folate: 31
-    pantothenicAcid: 27
     zinc: 27
     riboflavin: 19
     iron: 18
     potassium: 17
-    vitB12: 13
     vitK: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 92.4
+    minimallyProcessedPct: 89.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,17 +171,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.313
+    load: 12.301
     ratios:
       oligos: 10.555
       fructose: 1.822
       polyols: 0.334
-      lactose: 1.36
+      lactose: 1.335
     perServing:
       fructan_g: 1.876
       gos_g: 0.541
       excessFructose_g: 0.273
-      lactose_g: 1.36
+      lactose_g: 1.335
       sorbitol_g: 0
       mannitol_g: 0.067
     method: FODMAP v1 (Varney 2017 cut-offs)

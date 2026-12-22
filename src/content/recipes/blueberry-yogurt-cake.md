@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 130
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 150 g rolled oats
@@ -41,7 +41,7 @@ ingredients:
     item: baking powder
     grams: 9.2
     milliliters: 9.85784
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 60 ml oat milk, unsweetened
@@ -88,7 +88,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 100 g frozen blueberries
@@ -103,23 +103,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 309
-    energyKj: 1292
-    protein_g: 10.2
-    fat_g: 9.9
+    energyKj: 1294
+    protein_g: 9.6
+    fat_g: 10
     satFat_g: 2.1
-    carbs_g: 47.9
+    carbs_g: 48.3
     fiber_g: 4.9
     sugar_g: 13.6
-    sodium_mg: 226
-    availableCarb_g: 43
+    sodium_mg: 166
+    availableCarb_g: 43.4
   glycemic:
-    gi: 61
-    gl: 26
+    gi: 58
+    gl: 25
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 67
   nutriScore:
     grade: C
     points: 3
@@ -131,34 +131,32 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.6
-    nr: 32.3
-    lim: 12.7
+    score: 3
+    band: low
+    nrf: 23.5
+    nr: 35.5
+    lim: 12
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 6.2
-      sodium: 3.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 31
       - name: "whole-grain spelt flour"
-        pct: 24
+        pct: 25
       - name: "sunflower oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 39
-    phosphorus: 22
-    selenium: 21
-    copper: 19
-    vitE: 15
-    magnesium: 15
-    iron: 13
-    zinc: 11
+    phosphorus: 18
+    vitE: 17
+    magnesium: 16
+    calcium: 14
+    iron: 14
+    selenium: 11
     riboflavin: 10
   processing:
     minimallyProcessedPct: 98.5
@@ -169,15 +167,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.431
+    load: 5.433
     ratios:
-      oligos: 1.584
+      oligos: 1.589
       fructose: 4.146
       polyols: 0
       lactose: 0.985
     perServing:
-      fructan_g: 0.301
-      gos_g: 0.174
+      fructan_g: 0.302
+      gos_g: 0.175
       excessFructose_g: 0.622
       lactose_g: 0.985
       sorbitol_g: 0
@@ -188,10 +186,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

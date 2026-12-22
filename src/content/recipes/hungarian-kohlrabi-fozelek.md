@@ -59,7 +59,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp honey
@@ -116,7 +116,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 180
-    energyKj: 753
+    energyKj: 751
     protein_g: 6.7
     fat_g: 9.6
     satFat_g: 1.2
@@ -147,11 +147,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.4
-    nr: 109.3
-    lim: 26
+    nrf: 83.7
+    nr: 109.8
+    lim: 26.1
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0.7
       sodium: 22.1
     coverage: 1
@@ -166,7 +166,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 103
-    vitK: 73
+    vitK: 74
     copper: 36
     manganese: 28
     vitB6: 18
@@ -205,7 +205,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Fineli Finnish food composition database Release 20 (THL)

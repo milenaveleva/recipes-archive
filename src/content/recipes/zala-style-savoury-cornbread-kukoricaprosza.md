@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 300 g plain yogurt
@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 526
-    energyKj: 2201
-    protein_g: 21.7
-    fat_g: 23.3
+    energyKcal: 533
+    energyKj: 2229
+    protein_g: 22.2
+    fat_g: 23.4
     satFat_g: 9.4
-    carbs_g: 60.4
-    fiber_g: 7.1
-    sugar_g: 5.1
+    carbs_g: 60.3
+    fiber_g: 7.3
+    sugar_g: 4.8
     sodium_mg: 1356
-    availableCarb_g: 53.3
+    availableCarb_g: 53.1
   glycemic:
     gi: 58
     gl: 31
@@ -147,52 +147,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 13.9
+    nrf: 14.1
     nr: 34
-    lim: 20.1
+    lim: 19.9
     penalties:
-      satFat: 8.9
+      satFat: 8.8
       freeSugar: 0
-      sodium: 11.2
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "cornmeal"
-        pct: 33
+        pct: 32
       - name: "bryndza"
         pct: 19
       - name: "whole-wheat flour"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 48
-    selenium: 42
-    phosphorus: 32
+    manganese: 56
+    selenium: 53
+    riboflavin: 50
+    phosphorus: 39
+    zinc: 34
+    copper: 33
     vitB12: 31
-    zinc: 27
-    magnesium: 26
+    thiamin: 28
+    magnesium: 27
+    pantothenicAcid: 22
+    vitB6: 22
     calcium: 22
-    pantothenicAcid: 20
+    niacin: 21
     iron: 20
-    copper: 20
     vitK: 19
-    thiamin: 19
-    vitB6: 19
-    manganese: 17
-    choline: 15
+    choline: 17
     vitA: 13
-    niacin: 13
+    folate: 13
     vitE: 12
-    folate: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 76.8
     ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,14 +200,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.688
+    load: 4.682
     ratios:
-      oligos: 3.527
+      oligos: 3.521
       fructose: 0.005
       polyols: 0
       lactose: 2.318
     perServing:
-      fructan_g: 0.642
+      fructan_g: 0.641
       gos_g: 0.229
       excessFructose_g: 0.001
       lactose_g: 2.318
@@ -221,7 +221,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

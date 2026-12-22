@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -75,7 +75,7 @@ ingredients:
     unit: g
     item: basil pesto
     grams: 50
-    fdcId: 84008029
+    fdcId: 86001958
     matchConfidence: medium
     cooking: raw
   - raw: 30 g Parmesan, grated
@@ -110,16 +110,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 679
-    energyKj: 2842
-    protein_g: 33.4
-    fat_g: 49.8
-    satFat_g: 20.2
-    carbs_g: 28.6
-    fiber_g: 11.2
-    sugar_g: 14.5
-    sodium_mg: 2210
-    availableCarb_g: 17.1
+    energyKcal: 642
+    energyKj: 2685
+    protein_g: 29.5
+    fat_g: 48.6
+    satFat_g: 19.5
+    carbs_g: 26.3
+    fiber_g: 11.4
+    sugar_g: 14.8
+    sodium_mg: 2057
+    availableCarb_g: 14.5
   glycemic:
     gi: 12
     gl: 2
@@ -140,78 +140,79 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 2
-    band: poor
-    nrf: 17.2
-    nr: 46.2
-    lim: 29
+    score: 3
+    band: low
+    nrf: 23.5
+    nr: 52.6
+    lim: 29.2
     penalties:
-      satFat: 14.9
+      satFat: 15.2
       freeSugar: 0
-      sodium: 14.1
+      sodium: 13.9
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 44
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "basil pesto"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 61
-    calcium: 60
-    phosphorus: 46
-    manganese: 46
-    selenium: 42
-    riboflavin: 39
-    zinc: 38
-    copper: 38
-    vitE: 34
-    vitA: 30
-    vitK: 28
-    vitC: 24
-    vitB6: 24
+    vitE: 55
+    vitK: 50
+    riboflavin: 49
+    calcium: 49
+    vitB12: 48
+    copper: 48
+    manganese: 47
+    vitA: 42
+    phosphorus: 41
+    vitC: 37
+    zinc: 37
+    vitB6: 27
+    pantothenicAcid: 24
+    folate: 24
     potassium: 24
     magnesium: 22
-    pantothenicAcid: 21
-    folate: 19
+    selenium: 20
+    niacin: 18
     thiamin: 17
-    niacin: 17
-    iron: 12
   processing:
-    minimallyProcessedPct: 32.6
+    minimallyProcessedPct: 34.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.557
+    load: 4.853
     ratios:
-      oligos: 3.216
-      fructose: 1.009
+      oligos: 3.279
+      fructose: 1.175
       polyols: 1.65
-      lactose: 0.023
+      lactose: 0.323
     perServing:
-      fructan_g: 0.671
+      fructan_g: 0.634
       gos_g: 0.022
-      excessFructose_g: 0.151
-      lactose_g: 0.023
+      excessFructose_g: 0.176
+      lactose_g: 0.323
       sorbitol_g: 0.33
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

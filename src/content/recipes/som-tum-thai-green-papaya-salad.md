@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 100
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: raw
   - raw: 150 g roasted unsalted peanuts
@@ -108,73 +108,74 @@ ingredients:
     item: fish sauce
     grams: 54
     milliliters: 44.3604
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1009
-    protein_g: 8.8
-    fat_g: 10
-    satFat_g: 2.4
-    carbs_g: 32.9
-    fiber_g: 6.3
-    sugar_g: 18.7
-    sodium_mg: 1217
-    availableCarb_g: 26.6
+    energyKcal: 237
+    energyKj: 991
+    protein_g: 8.2
+    fat_g: 10.1
+    satFat_g: 2.5
+    carbs_g: 32.4
+    fiber_g: 6.4
+    sugar_g: 18.5
+    sodium_mg: 1082
+    availableCarb_g: 26
   glycemic:
-    gi: 50
-    gl: 13
+    gi: 48
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 17
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 67.2
-    nr: 98.4
-    lim: 31.2
+    nrf: 71.5
+    nr: 100.3
+    lim: 28.8
     penalties:
-      satFat: 5.1
-      freeSugar: 4.2
-      sodium: 22
+      satFat: 5.2
+      freeSugar: 3.8
+      sodium: 19.9
     coverage: 1
     energySources:
       - name: "roasted unsalted peanuts"
-        pct: 56
+        pct: 57
       - name: "green papaya"
-        pct: 22
+        pct: 23
       - name: "honey"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 118
+    vitC: 120
     magnesium: 28
-    folate: 16
+    vitK: 21
+    folate: 19
+    copper: 16
+    vitB6: 15
     potassium: 13
-    copper: 13
+    manganese: 13
     vitE: 12
-    vitK: 12
     vitA: 10
-    vitB6: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 95.5
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,19 +183,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.715
+    load: 5.13
     ratios:
-      oligos: 3.481
-      fructose: 3.836
-      polyols: 0.138
+      oligos: 3.46
+      fructose: 3.17
+      polyols: 0.169
       lactose: 0
     perServing:
-      fructan_g: 0.714
-      gos_g: 0.038
-      excessFructose_g: 0.575
+      fructan_g: 0.711
+      gos_g: 0.036
+      excessFructose_g: 0.475
       lactose_g: 0
-      sorbitol_g: 0.035
-      mannitol_g: 0.021
+      sorbitol_g: 0.042
+      mannitol_g: 0.025
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

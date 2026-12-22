@@ -164,7 +164,7 @@ ingredients:
     quantity: 2
     item: vegetable stock cubes
     grams: 20
-    fdcId: 84008933
+    fdcId: 82011041
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp cumin seeds
@@ -179,16 +179,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2428
+    energyKcal: 584
+    energyKj: 2443
     protein_g: 26.1
-    fat_g: 18.9
-    satFat_g: 3.5
-    carbs_g: 82.4
+    fat_g: 19.2
+    satFat_g: 3.7
+    carbs_g: 82.5
     fiber_g: 14.4
-    sugar_g: 16.5
-    sodium_mg: 1059
-    availableCarb_g: 68
+    sugar_g: 16.2
+    sodium_mg: 1094
+    availableCarb_g: 68.2
   glycemic:
     gi: 34
     gl: 23
@@ -202,7 +202,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -211,14 +211,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.4
-    nr: 64.4
-    lim: 10.9
+    nrf: 52.8
+    nr: 64.1
+    lim: 11.3
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0
-      sodium: 7.9
-    coverage: 1
+      sodium: 8.1
+    coverage: 0.99
     energySources:
       - name: "lentils"
         pct: 39
@@ -231,26 +231,26 @@ nutrition:
   micronutrients:
     vitA: 96
     copper: 91
-    manganese: 84
+    manganese: 83
     vitK: 72
     thiamin: 57
     folate: 51
     vitC: 46
     vitB6: 45
     pantothenicAcid: 43
-    phosphorus: 38
+    phosphorus: 37
     zinc: 36
-    riboflavin: 35
+    riboflavin: 34
     iron: 34
     potassium: 30
     magnesium: 29
-    niacin: 25
+    niacin: 24
+    vitE: 19
     choline: 19
-    vitE: 18
     calcium: 18
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -259,7 +259,7 @@ nutrition:
     lowFodmap: false
     load: 19.232
     ratios:
-      oligos: 16.355
+      oligos: 16.356
       fructose: 3.178
       polyols: 0.803
       lactose: 1.773

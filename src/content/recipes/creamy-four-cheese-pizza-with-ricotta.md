@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 100 g gorgonzola or other blue cheese
@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: gorgonzola or other blue cheese
     grams: 100
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: baked
   - raw: 50 g parmesan, grated
@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1202
-    energyKj: 5030
-    protein_g: 50.5
-    fat_g: 61.1
-    satFat_g: 19.8
-    carbs_g: 114.6
+    energyKcal: 1193
+    energyKj: 4990
+    protein_g: 49.9
+    fat_g: 60.6
+    satFat_g: 27
+    carbs_g: 114.1
     fiber_g: 4.5
-    sugar_g: 7.2
-    sodium_mg: 1624
-    availableCarb_g: 110.1
+    sugar_g: 6.8
+    sodium_mg: 1491
+    availableCarb_g: 109.6
   glycemic:
     gi: 56
     gl: 61
@@ -124,50 +124,53 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 2
     band: poor
-    nrf: 10.8
-    nr: 25.6
-    lim: 14.8
+    nrf: 10.2
+    nr: 27
+    lim: 16.8
     penalties:
-      satFat: 8.9
+      satFat: 11.3
       freeSugar: 0
-      sodium: 5.9
-    coverage: 0.92
+      sodium: 5.4
+    coverage: 0.94
     energySources:
       - name: "whole-wheat pizza dough"
         pct: 48
-      - name: "gorgonzola or other blue cheese"
-        pct: 14
       - name: "mozzarella"
+        pct: 13
+      - name: "gorgonzola or other blue cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 81
-    riboflavin: 34
-    phosphorus: 34
-    vitB12: 32
-    vitA: 29
-    vitK: 29
+    calcium: 78
+    riboflavin: 50
+    vitA: 49
+    vitB12: 49
+    phosphorus: 46
+    zinc: 34
     vitE: 28
-    zinc: 23
-    iron: 22
+    vitK: 28
     selenium: 22
+    iron: 21
     magnesium: 19
-    potassium: 11
+    pantothenicAcid: 14
+    niacin: 11
+    vitB6: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 58.2
+    minimallyProcessedPct: 58.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -175,17 +178,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.413
+    load: 2.205
     ratios:
       oligos: 2.123
       fructose: 0
       polyols: 0
-      lactose: 0.579
+      lactose: 0.163
     perServing:
       fructan_g: 0.533
       gos_g: 0.104
       excessFructose_g: 0
-      lactose_g: 0.579
+      lactose_g: 0.163
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -197,7 +200,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

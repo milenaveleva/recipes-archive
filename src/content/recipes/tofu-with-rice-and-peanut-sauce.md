@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: frozen green beans
     grams: 50
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: fried
   - raw: 1 medium onion
@@ -178,16 +178,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 741
-    energyKj: 3100
+    energyKcal: 742
+    energyKj: 3106
     protein_g: 29
-    fat_g: 31.9
+    fat_g: 32
     satFat_g: 4.9
-    carbs_g: 91.9
+    carbs_g: 92.2
     fiber_g: 10.5
-    sugar_g: 14.2
-    sodium_mg: 822
-    availableCarb_g: 80.8
+    sugar_g: 14.5
+    sodium_mg: 823
+    availableCarb_g: 81
   glycemic:
     gi: 61
     gl: 50
@@ -211,7 +211,7 @@ nutrition:
     score: 7
     band: high
     nrf: 49.1
-    nr: 58.2
+    nr: 58.3
     lim: 9.2
     penalties:
       satFat: 3.3
@@ -222,34 +222,34 @@ nutrition:
       - name: "long-grain brown rice"
         pct: 40
       - name: "peanut butter"
-        pct: 22
+        pct: 21
       - name: "plain firm tofu"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 178
-    vitC: 119
-    vitK: 102
-    copper: 79
-    niacin: 63
-    vitB6: 54
+    manganese: 180
+    vitC: 120
+    vitK: 108
+    copper: 80
+    niacin: 64
+    vitB6: 55
     magnesium: 53
     selenium: 53
-    thiamin: 50
+    thiamin: 51
     phosphorus: 46
-    calcium: 43
+    calcium: 42
     vitE: 41
     zinc: 38
-    pantothenicAcid: 34
-    riboflavin: 32
-    folate: 31
-    vitA: 30
+    pantothenicAcid: 35
+    riboflavin: 33
+    folate: 32
+    vitA: 29
     iron: 27
-    potassium: 24
+    potassium: 23
     choline: 11
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -257,19 +257,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.538
+    load: 16.33
     ratios:
-      oligos: 14.51
-      fructose: 3.013
-      polyols: 0.904
+      oligos: 14.513
+      fructose: 2.568
+      polyols: 0.925
       lactose: 0.14
     perServing:
-      fructan_g: 2.641
+      fructan_g: 2.642
       gos_g: 0.4
-      excessFructose_g: 0.452
+      excessFructose_g: 0.385
       lactose_g: 0.14
-      sorbitol_g: 0.301
-      mannitol_g: 0.06
+      sorbitol_g: 0.306
+      mannitol_g: 0.064
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

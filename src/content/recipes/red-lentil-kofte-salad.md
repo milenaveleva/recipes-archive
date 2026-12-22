@@ -126,7 +126,7 @@ ingredients:
     unit: head
     item: romaine or iceberg lettuce
     grams: 300
-    fdcId: 88493240
+    fdcId: 169247
     matchConfidence: high
     cooking: raw
   - raw: 200 g cherry tomatoes
@@ -171,22 +171,22 @@ nutrition:
   perServing:
     energyKcal: 434
     energyKj: 1817
-    protein_g: 18.1
-    fat_g: 13.6
+    protein_g: 18.2
+    fat_g: 13.7
     satFat_g: 2
-    carbs_g: 65.3
-    fiber_g: 11.1
-    sugar_g: 8.4
-    sodium_mg: 605
-    availableCarb_g: 54.2
+    carbs_g: 65
+    fiber_g: 11.7
+    sugar_g: 7.8
+    sodium_mg: 603
+    availableCarb_g: 53.3
   glycemic:
-    gi: 38
+    gi: 39
     gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 49
   nutriScore:
     grade: A
     points: -1
@@ -194,20 +194,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.1
-    nr: 52.7
+    score: 7
+    band: high
+    nrf: 52.8
+    nr: 61.4
     lim: 8.6
     penalties:
       satFat: 2.3
       freeSugar: 0.3
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -219,22 +219,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 143
-    copper: 71
-    manganese: 65
-    vitC: 45
-    iron: 33
-    zinc: 26
-    thiamin: 23
-    folate: 23
-    magnesium: 20
-    phosphorus: 20
-    potassium: 20
+    vitK: 207
+    copper: 75
+    manganese: 70
+    folate: 49
+    vitA: 43
+    vitC: 43
+    iron: 35
+    thiamin: 28
+    zinc: 27
+    phosphorus: 22
+    magnesium: 21
+    potassium: 21
+    vitB6: 20
+    niacin: 18
     vitE: 17
-    niacin: 17
-    vitB6: 17
-    pantothenicAcid: 11
-    vitA: 10
+    riboflavin: 13
+    pantothenicAcid: 13
   processing:
     minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
@@ -244,16 +245,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.755
+    load: 14.776
     ratios:
-      oligos: 12.568
-      fructose: 1.999
+      oligos: 12.564
+      fructose: 4.049
       polyols: 0.375
       lactose: 0
     perServing:
       fructan_g: 2.217
-      gos_g: 0.643
-      excessFructose_g: 0.3
+      gos_g: 0.642
+      excessFructose_g: 0.607
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.075

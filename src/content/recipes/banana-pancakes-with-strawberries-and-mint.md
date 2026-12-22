@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 200
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: fried
   - raw: 1 ripe banana
@@ -102,48 +102,48 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1910
-    protein_g: 15.5
-    fat_g: 6
-    satFat_g: 1.4
-    carbs_g: 91.6
-    fiber_g: 8.9
-    sugar_g: 35.1
-    sodium_mg: 184
-    availableCarb_g: 82.8
+    energyKcal: 464
+    energyKj: 1943
+    protein_g: 13.9
+    fat_g: 6.6
+    satFat_g: 1.5
+    carbs_g: 93.2
+    fiber_g: 8.7
+    sugar_g: 34.9
+    sodium_mg: 185
+    availableCarb_g: 84.5
   glycemic:
-    gi: 64
-    gl: 53
+    gi: 59
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 49
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 41.8
-    lim: 13.5
+    nrf: 28.5
+    nr: 41.9
+    lim: 13.3
     penalties:
       satFat: 1.6
-      freeSugar: 10.2
-      sodium: 1.8
+      freeSugar: 10
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 50
+        pct: 51
       - name: "honey"
         pct: 19
       - name: "eggs"
@@ -151,42 +151,38 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 131
-    copper: 63
-    selenium: 52
-    vitC: 48
-    phosphorus: 37
-    zinc: 25
-    thiamin: 23
-    niacin: 22
-    iron: 22
-    magnesium: 22
-    pantothenicAcid: 20
-    vitB6: 19
-    riboflavin: 17
+    vitC: 47
+    magnesium: 25
+    manganese: 24
+    iron: 23
+    phosphorus: 20
+    selenium: 20
     choline: 17
-    folate: 13
+    riboflavin: 16
+    pantothenicAcid: 14
+    vitB6: 14
+    copper: 14
+    potassium: 13
     calcium: 12
-    potassium: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 92
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 7.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.762
+    load: 13.767
     ratios:
-      oligos: 3.903
+      oligos: 3.913
       fructose: 11.81
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.799
-      gos_g: 0.304
+      fructan_g: 0.801
+      gos_g: 0.305
       excessFructose_g: 1.772
       lactose_g: 0
       sorbitol_g: 0
@@ -197,10 +193,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

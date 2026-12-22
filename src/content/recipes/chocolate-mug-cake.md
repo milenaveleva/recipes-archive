@@ -41,7 +41,7 @@ ingredients:
     item: baking powder
     grams: 4.6
     milliliters: 4.92892
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp extra virgin olive oil, melted, for greasing
@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 390
-    energyKj: 1632
-    protein_g: 14.1
+    energyKcal: 385
+    energyKj: 1611
+    protein_g: 13.9
     fat_g: 17.5
     satFat_g: 8
-    carbs_g: 46.7
+    carbs_g: 46.2
     fiber_g: 8.4
     sugar_g: 22.3
-    sodium_mg: 819
-    availableCarb_g: 38.3
+    sodium_mg: 640
+    availableCarb_g: 37.8
   glycemic:
     gi: 56
     gl: 21
@@ -133,10 +133,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -145,19 +145,19 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 12.8
-    nr: 41.2
-    lim: 28.4
+    score: 3
+    band: low
+    nrf: 21.5
+    nr: 48.2
+    lim: 26.7
     penalties:
-      satFat: 10.3
-      freeSugar: 9
-      sodium: 9.1
+      satFat: 10.4
+      freeSugar: 9.1
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 38
+        pct: 39
       - name: "whole-grain spelt flour"
         pct: 14
       - name: "honey"
@@ -167,32 +167,33 @@ nutrition:
   micronutrients:
     copper: 98
     manganese: 58
-    phosphorus: 45
+    phosphorus: 51
     magnesium: 34
+    iron: 31
+    calcium: 30
     selenium: 30
-    iron: 28
     riboflavin: 25
-    zinc: 16
+    zinc: 15
     potassium: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 59.9
-    ultraProcessedPct: 40.1
+    minimallyProcessedPct: 59.4
+    ultraProcessedPct: 40.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.409
+    load: 6.41
     ratios:
-      oligos: 0.973
+      oligos: 0.976
       fructose: 5.885
       polyols: 0
       lactose: 0.073
     perServing:
-      fructan_g: 0.172
-      gos_g: 0.114
+      fructan_g: 0.173
+      gos_g: 0.115
       excessFructose_g: 0.883
       lactose_g: 0.073
       sorbitol_g: 0
@@ -206,7 +207,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

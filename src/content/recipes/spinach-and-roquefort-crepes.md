@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 300 ml oat milk, unsweetened
@@ -151,19 +151,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2412
-    protein_g: 26.6
-    fat_g: 30.5
-    satFat_g: 12.2
-    carbs_g: 54.4
-    fiber_g: 8.9
-    sugar_g: 6.6
-    sodium_mg: 1148
-    availableCarb_g: 45.5
+    energyKcal: 590
+    energyKj: 2467
+    protein_g: 27.7
+    fat_g: 30.6
+    satFat_g: 12.3
+    carbs_g: 54.2
+    fiber_g: 9.3
+    sugar_g: 6.1
+    sodium_mg: 1149
+    availableCarb_g: 44.9
   glycemic:
     gi: 61
-    gl: 28
+    gl: 27
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -171,74 +171,74 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 66.8
-    lim: 19.2
+    nrf: 47.1
+    nr: 65.9
+    lim: 18.9
     penalties:
-      satFat: 10.6
+      satFat: 10.4
       freeSugar: 0
-      sodium: 8.7
+      sodium: 8.5
     coverage: 1
     energySources:
-      - name: "Roquefort"
-        pct: 32
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 31
+      - name: "Roquefort"
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 509
+    vitK: 510
+    manganese: 141
+    copper: 81
     vitA: 80
-    riboflavin: 68
-    manganese: 64
-    folate: 63
-    copper: 56
-    selenium: 55
-    magnesium: 45
-    pantothenicAcid: 41
+    selenium: 76
+    riboflavin: 72
+    folate: 67
+    magnesium: 47
+    phosphorus: 47
+    pantothenicAcid: 46
+    zinc: 40
     calcium: 39
+    vitB6: 38
     iron: 37
     vitC: 36
-    vitE: 34
-    phosphorus: 32
-    vitB6: 30
+    niacin: 35
+    vitE: 33
+    thiamin: 33
     potassium: 28
-    zinc: 25
     vitB12: 23
-    niacin: 19
-    thiamin: 18
-    choline: 18
+    choline: 21
   processing:
-    minimallyProcessedPct: 62.1
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 62.9
+    ultraProcessedPct: 5.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.072
+    load: 18.061
     ratios:
-      oligos: 16.562
+      oligos: 16.551
       fructose: 0.806
       polyols: 2.214
       lactose: 0
     perServing:
-      fructan_g: 3.31
+      fructan_g: 3.308
       gos_g: 0.257
       excessFructose_g: 0.121
       lactose_g: 0

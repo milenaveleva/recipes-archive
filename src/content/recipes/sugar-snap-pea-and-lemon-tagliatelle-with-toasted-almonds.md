@@ -88,7 +88,7 @@ ingredients:
     unit: g
     item: flaked almonds
     grams: 40
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan cheese, grated
@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 530
-    energyKj: 2216
-    protein_g: 20.9
-    fat_g: 22.6
+    energyKcal: 533
+    energyKj: 2228
+    protein_g: 20.2
+    fat_g: 22.8
     satFat_g: 4.6
-    carbs_g: 67.8
-    fiber_g: 10.2
-    sugar_g: 5.9
-    sodium_mg: 792
-    availableCarb_g: 57.6
+    carbs_g: 68.2
+    fiber_g: 10.8
+    sugar_g: 6
+    sodium_mg: 790
+    availableCarb_g: 57.5
   glycemic:
     gi: 47
     gl: 27
@@ -135,9 +135,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
-    nr: 46
-    lim: 10.9
+    nrf: 35.9
+    nr: 46.7
+    lim: 10.8
     penalties:
       satFat: 4.3
       freeSugar: 0.1
@@ -149,29 +149,29 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 20
       - name: "flaked almonds"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 120
-    manganese: 115
-    copper: 49
+    manganese: 124
+    selenium: 121
+    copper: 60
     vitC: 46
-    magnesium: 34
-    niacin: 31
-    phosphorus: 30
-    vitE: 29
-    thiamin: 27
-    zinc: 27
-    pantothenicAcid: 24
+    vitE: 33
+    niacin: 33
+    magnesium: 33
+    phosphorus: 33
+    zinc: 30
+    thiamin: 28
+    riboflavin: 27
+    pantothenicAcid: 25
     iron: 24
     vitK: 23
     vitB6: 20
     calcium: 19
-    riboflavin: 18
-    folate: 16
+    folate: 17
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,14 +179,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.91
+    load: 3.912
     ratios:
-      oligos: 3.657
+      oligos: 3.658
       fructose: 0.488
       polyols: 0
       lactose: 0.019
     perServing:
-      fructan_g: 0.742
+      fructan_g: 0.743
       gos_g: 0.069
       excessFructose_g: 0.073
       lactose_g: 0.019

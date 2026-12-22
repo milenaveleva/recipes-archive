@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: mini mozzarella balls
     grams: 150
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 200 g cherry tomatoes
@@ -125,24 +125,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2364
-    protein_g: 22.7
-    fat_g: 25.2
+    energyKcal: 549
+    energyKj: 2298
+    protein_g: 21.4
+    fat_g: 24.5
     satFat_g: 7.2
-    carbs_g: 69.5
+    carbs_g: 68.6
     fiber_g: 11.4
     sugar_g: 5
-    sodium_mg: 808
-    availableCarb_g: 58.1
+    sodium_mg: 773
+    availableCarb_g: 57.2
   glycemic:
-    gi: 46
+    gi: 47
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -157,46 +157,46 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 40.8
-    lim: 12.7
+    nrf: 28.5
+    nr: 41.2
+    lim: 12.8
     penalties:
-      satFat: 6.4
+      satFat: 6.5
       freeSugar: 0.1
-      sodium: 6.2
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 50
+        pct: 51
       - name: "mini mozzarella balls"
-        pct: 20
+        pct: 18
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 145
-    selenium: 125
-    copper: 70
-    zinc: 40
-    magnesium: 37
-    phosphorus: 37
-    vitB12: 36
+    selenium: 117
+    copper: 69
+    zinc: 39
+    magnesium: 36
     niacin: 35
+    phosphorus: 35
     vitK: 33
     vitC: 27
+    riboflavin: 27
+    vitB12: 27
     thiamin: 26
-    folate: 24
-    riboflavin: 23
-    iron: 22
-    pantothenicAcid: 20
-    calcium: 19
+    folate: 25
+    pantothenicAcid: 21
+    iron: 21
+    vitB6: 19
     vitE: 18
-    vitB6: 18
+    calcium: 15
+    vitA: 14
     potassium: 11
-    vitA: 10
   processing:
-    minimallyProcessedPct: 80.2
+    minimallyProcessedPct: 82.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -20,7 +20,7 @@ ingredients:
     item: peach
     note: sliced
     grams: 150
-    fdcId: 88004037
+    fdcId: 169928
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -79,16 +79,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 845
-    protein_g: 4.1
+    energyKcal: 203
+    energyKj: 848
+    protein_g: 4
     fat_g: 1.5
     satFat_g: 0.4
-    carbs_g: 49
-    fiber_g: 11.8
-    sugar_g: 28.9
+    carbs_g: 48.3
+    fiber_g: 10.9
+    sugar_g: 31.3
     sodium_mg: 128
-    availableCarb_g: 35.5
+    availableCarb_g: 36.2
   glycemic:
     gi: 45
     gl: 16
@@ -96,26 +96,26 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 64
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 88.9
-    nr: 104.9
-    lim: 16
+    score: 8
+    band: high
+    nrf: 84.6
+    nr: 101.1
+    lim: 16.5
     penalties:
-      satFat: 1
-      freeSugar: 12.3
+      satFat: 0.9
+      freeSugar: 12.8
       sodium: 2.8
     coverage: 1
     energySources:
@@ -128,19 +128,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 87
+    vitC: 86
     manganese: 45
-    copper: 35
+    copper: 34
     vitB6: 24
-    potassium: 22
+    potassium: 21
     magnesium: 20
     folate: 18
     pantothenicAcid: 17
     riboflavin: 16
-    vitE: 14
-    niacin: 12
-    thiamin: 11
-    iron: 10
+    niacin: 14
+    vitE: 13
+    thiamin: 13
+    vitK: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -150,19 +150,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.782
+    load: 17.322
     ratios:
-      oligos: 2.765
-      fructose: 16.37
-      polyols: 1.029
+      oligos: 2.645
+      fructose: 14.87
+      polyols: 1.13
       lactose: 0
     perServing:
-      fructan_g: 0.56
+      fructan_g: 0.536
       gos_g: 0.008
-      excessFructose_g: 2.455
+      excessFructose_g: 2.23
       lactose_g: 0
-      sorbitol_g: 0.192
-      mannitol_g: 0.22
+      sorbitol_g: 0.267
+      mannitol_g: 0.185
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -170,10 +170,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

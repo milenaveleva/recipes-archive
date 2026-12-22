@@ -50,7 +50,7 @@ ingredients:
     quantity: 3
     item: egg yolks
     grams: 51
-    fdcId: 748236
+    fdcId: 172184
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp white wine vinegar
@@ -114,24 +114,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 576
-    energyKj: 2409
-    protein_g: 16.1
-    fat_g: 41.9
+    energyKcal: 574
+    energyKj: 2402
+    protein_g: 16
+    fat_g: 41.6
     satFat_g: 6.6
-    carbs_g: 41.5
+    carbs_g: 41.8
     fiber_g: 13.3
     sugar_g: 10.1
     sodium_mg: 65
-    availableCarb_g: 27.8
+    availableCarb_g: 28.2
   glycemic:
-    gi: 55
+    gi: 54
     gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -1
@@ -145,8 +145,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.5
-    nr: 61.7
+    nrf: 55.1
+    nr: 61.4
     lim: 6.3
     penalties:
       satFat: 5.7
@@ -165,7 +165,7 @@ nutrition:
   micronutrients:
     vitK: 177
     copper: 100
-    vitE: 73
+    vitE: 71
     thiamin: 59
     vitC: 58
     iron: 58
@@ -192,17 +192,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 54.387
+    load: 54.391
     ratios:
       oligos: 47.596
       fructose: 11.278
       polyols: 2.304
-      lactose: 0
+      lactose: 0.009
     perServing:
       fructan_g: 9.518
       gos_g: 0.001
       excessFructose_g: 1.692
-      lactose_g: 0
+      lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0.461
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -213,6 +213,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

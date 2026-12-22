@@ -52,7 +52,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 300 ml oat milk, unsweetened
@@ -113,7 +113,7 @@ ingredients:
     note: for the pan
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.7
     cooking: fried
@@ -139,27 +139,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2256
-    protein_g: 32.9
-    fat_g: 25
-    satFat_g: 8.2
-    carbs_g: 47.6
-    fiber_g: 5.5
-    sugar_g: 7.6
-    sodium_mg: 909
-    availableCarb_g: 42
+    energyKcal: 552
+    energyKj: 2309
+    protein_g: 34
+    fat_g: 25.1
+    satFat_g: 8.3
+    carbs_g: 47.4
+    fiber_g: 5.9
+    sugar_g: 7.1
+    sodium_mg: 910
+    availableCarb_g: 41.5
   glycemic:
-    gi: 57
-    gl: 24
+    gi: 56
+    gl: 23
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -170,17 +170,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
-    nr: 39.9
-    lim: 14.9
+    nrf: 25.1
+    nr: 39.8
+    lim: 14.7
     penalties:
-      satFat: 7.6
+      satFat: 7.5
       freeSugar: 0
-      sodium: 7.3
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 34
       - name: "trappista cheese"
         pct: 18
       - name: "quark"
@@ -188,41 +188,44 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 40
-    phosphorus: 35
+    manganese: 91
+    selenium: 50
+    phosphorus: 49
+    riboflavin: 45
+    copper: 44
+    zinc: 38
     vitB12: 34
-    selenium: 29
-    vitE: 27
     calcium: 27
-    magnesium: 23
-    zinc: 23
+    vitE: 26
+    magnesium: 25
+    pantothenicAcid: 23
+    thiamin: 22
+    folate: 20
+    choline: 19
     iron: 19
-    copper: 19
-    pantothenicAcid: 18
-    folate: 17
-    choline: 17
+    niacin: 18
+    vitB6: 16
     vitA: 13
-    manganese: 13
     potassium: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 58.3
-    ultraProcessedPct: 11.5
+    minimallyProcessedPct: 59.3
+    ultraProcessedPct: 11.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.011
+    load: 5.005
     ratios:
-      oligos: 3.13
+      oligos: 3.118
       fructose: 0
       polyols: 0
       lactose: 3.446
     perServing:
-      fructan_g: 0.573
-      gos_g: 0.366
+      fructan_g: 0.57
+      gos_g: 0.365
       excessFructose_g: 0
       lactose_g: 3.446
       sorbitol_g: 0
@@ -237,10 +240,8 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

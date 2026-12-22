@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 220
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp baking powder
@@ -70,7 +70,7 @@ ingredients:
     item: baking powder
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch salt
@@ -106,24 +106,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1213
-    protein_g: 11.2
-    fat_g: 8.3
+    energyKcal: 296
+    energyKj: 1238
+    protein_g: 9.9
+    fat_g: 8.8
     satFat_g: 1.2
-    carbs_g: 46
-    fiber_g: 6.5
-    sugar_g: 4
-    sodium_mg: 118
-    availableCarb_g: 39.6
+    carbs_g: 47.3
+    fiber_g: 6.4
+    sugar_g: 3.9
+    sodium_mg: 96
+    availableCarb_g: 40.9
   glycemic:
-    gi: 62
-    gl: 25
-    giBand: medium
+    gi: 53
+    gl: 22
+    giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -2
@@ -131,41 +131,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
-    nr: 35.1
-    lim: 3.8
+    score: 5
+    band: moderate
+    nrf: 32.9
+    nr: 36.4
+    lim: 3.5
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 65
+        pct: 66
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
       - name: "onions"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 95
-    copper: 44
-    selenium: 31
-    phosphorus: 23
-    thiamin: 18
-    zinc: 18
-    iron: 17
-    vitK: 16
-    niacin: 16
-    magnesium: 15
+    iron: 18
+    magnesium: 17
+    vitK: 14
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -175,15 +169,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.414
+    load: 13.423
     ratios:
-      oligos: 13.084
+      oligos: 13.093
       fructose: 0.025
       polyols: 0
       lactose: 0.635
     perServing:
-      fructan_g: 2.517
-      gos_g: 0.349
+      fructan_g: 2.519
+      gos_g: 0.35
       excessFructose_g: 0.004
       lactose_g: 0.635
       sorbitol_g: 0
@@ -192,11 +186,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

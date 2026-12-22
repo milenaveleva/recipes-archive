@@ -30,7 +30,7 @@ ingredients:
     item: pearl barley
     note: dry
     grams: 200
-    fdcId: 86001730
+    fdcId: 84000379
     matchConfidence: medium
     cooking: baked
   - raw: 350 g pumpkin
@@ -139,24 +139,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1497
-    protein_g: 11.1
-    fat_g: 12.5
+    energyKcal: 356
+    energyKj: 1491
+    protein_g: 11.3
+    fat_g: 12.3
     satFat_g: 1.4
-    carbs_g: 57.7
-    fiber_g: 11.5
-    sugar_g: 8
+    carbs_g: 56.3
+    fiber_g: 8.8
+    sugar_g: 7.8
     sodium_mg: 973
-    availableCarb_g: 46.2
+    availableCarb_g: 47.5
   glycemic:
-    gi: 31
-    gl: 15
+    gi: 52
+    gl: 24
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 11
   nutriScore:
     grade: B
     points: 1
@@ -171,13 +171,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.1
-    nr: 74
-    lim: 13.9
+    nrf: 58.2
+    nr: 72.2
+    lim: 14
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0.1
-      sodium: 11.8
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -189,24 +189,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 152
-    copper: 78
-    selenium: 62
-    manganese: 55
-    vitA: 52
+    vitK: 151
+    copper: 77
+    vitA: 51
+    manganese: 50
     vitC: 43
-    vitE: 38
-    riboflavin: 35
-    niacin: 33
-    pantothenicAcid: 27
-    vitB6: 27
-    folate: 24
-    zinc: 23
-    phosphorus: 22
-    potassium: 22
+    selenium: 43
+    vitE: 39
+    niacin: 39
+    riboflavin: 32
+    pantothenicAcid: 26
+    vitB6: 26
+    folate: 23
+    potassium: 23
     thiamin: 21
     magnesium: 21
-    iron: 18
+    phosphorus: 21
+    iron: 19
+    zinc: 18
   processing:
     minimallyProcessedPct: 93.7
     ultraProcessedPct: 4.7
@@ -216,16 +216,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.543
+    load: 15.391
     ratios:
-      oligos: 12.144
-      fructose: 0.521
+      oligos: 13.075
+      fructose: 0.355
       polyols: 4.21
       lactose: 0.068
     perServing:
-      fructan_g: 2.478
-      gos_g: 0.287
-      excessFructose_g: 0.078
+      fructan_g: 2.823
+      gos_g: 0.221
+      excessFructose_g: 0.053
       lactose_g: 0.068
       sorbitol_g: 0.148
       mannitol_g: 1.536
@@ -238,10 +238,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

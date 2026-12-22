@@ -87,7 +87,7 @@ ingredients:
     unit: g
     item: peaches
     grams: 800
-    fdcId: 88004037
+    fdcId: 169928
     matchConfidence: high
     cooking: baked
   - raw: 60 g honey
@@ -139,24 +139,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1945
-    protein_g: 9.4
-    fat_g: 21.2
+    energyKcal: 466
+    energyKj: 1949
+    protein_g: 9.3
+    fat_g: 21.3
     satFat_g: 3.2
-    carbs_g: 63.2
-    fiber_g: 7.6
-    sugar_g: 23
+    carbs_g: 62.3
+    fiber_g: 6.4
+    sugar_g: 26.2
     sodium_mg: 90
-    availableCarb_g: 54.6
+    availableCarb_g: 55.6
   glycemic:
-    gi: 65
+    gi: 66
     gl: 36
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 79
   nutriScore:
     grade: C
     points: 3
@@ -164,17 +164,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16.4
-    nr: 28.2
-    lim: 11.8
+    nrf: 14.5
+    nr: 26.2
+    lim: 11.7
     penalties:
-      satFat: 3.5
+      satFat: 3.4
       freeSugar: 7.5
       sodium: 0.8
     coverage: 1
@@ -188,17 +188,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 75
-    copper: 33
-    vitE: 28
-    selenium: 26
+    manganese: 74
+    copper: 31
+    selenium: 27
+    vitE: 26
     phosphorus: 21
+    niacin: 18
     magnesium: 17
-    niacin: 16
-    iron: 16
+    thiamin: 16
     zinc: 16
-    thiamin: 15
-    vitK: 11
+    iron: 14
+    vitK: 12
     riboflavin: 11
     pantothenicAcid: 10
   processing:
@@ -210,19 +210,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.362
+    load: 10.416
     ratios:
-      oligos: 4.16
-      fructose: 9.354
-      polyols: 0.925
+      oligos: 4
+      fructose: 7.354
+      polyols: 1.059
       lactose: 0.006
     perServing:
-      fructan_g: 0.882
+      fructan_g: 0.85
       gos_g: 0.167
-      excessFructose_g: 1.403
+      excessFructose_g: 1.103
       lactose_g: 0.006
-      sorbitol_g: 0.2
-      mannitol_g: 0.17
+      sorbitol_g: 0.3
+      mannitol_g: 0.124
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -236,7 +236,6 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

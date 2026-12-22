@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 200
-    fdcId: 94181361
+    fdcId: 174290
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp low-sodium soy sauce
@@ -48,7 +48,7 @@ ingredients:
     item: sesame oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: 6 g fresh ginger, grated
@@ -93,16 +93,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 405
-    energyKj: 1693
-    protein_g: 15.5
-    fat_g: 8.6
-    satFat_g: 1.1
-    carbs_g: 69.5
-    fiber_g: 4.9
-    sugar_g: 2.4
-    sodium_mg: 306
-    availableCarb_g: 64.1
+    energyKcal: 386
+    energyKj: 1613
+    protein_g: 14.1
+    fat_g: 7.6
+    satFat_g: 1
+    carbs_g: 69.3
+    fiber_g: 4.8
+    sugar_g: 2.6
+    sodium_mg: 303
+    availableCarb_g: 64
   glycemic:
     gi: 49
     gl: 32
@@ -118,44 +118,44 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 49.4
+    nrf: 45.6
+    nr: 50.3
     lim: 4.7
     penalties:
-      satFat: 1.4
+      satFat: 1.3
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 71
+        pct: 74
       - name: "tofu"
-        pct: 15
+        pct: 11
       - name: "sesame oil"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 73
-    vitK: 43
-    magnesium: 31
-    manganese: 27
+    vitK: 37
+    magnesium: 27
+    manganese: 24
+    copper: 16
     iron: 15
-    copper: 14
-    pantothenicAcid: 11
-    vitB6: 11
-    phosphorus: 11
-    vitE: 10
+    pantothenicAcid: 14
+    selenium: 14
+    vitB6: 13
+    calcium: 13
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 84
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -163,15 +163,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.457
+    load: 4.394
     ratios:
-      oligos: 3.957
+      oligos: 3.894
       fructose: 0.381
       polyols: 0.567
       lactose: 0.053
     perServing:
-      fructan_g: 0.673
-      gos_g: 0.173
+      fructan_g: 0.669
+      gos_g: 0.158
       excessFructose_g: 0.057
       lactose_g: 0.053
       sorbitol_g: 0.113
@@ -183,13 +183,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

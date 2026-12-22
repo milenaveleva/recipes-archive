@@ -73,7 +73,7 @@ ingredients:
     item: frozen pineapple
     note: chopped
     grams: 660
-    fdcId: 89028923
+    fdcId: 169124
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -141,27 +141,27 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1849
-    protein_g: 5.2
-    fat_g: 2.3
-    satFat_g: 0.2
-    carbs_g: 108.5
-    fiber_g: 12.6
-    sugar_g: 89.7
-    sodium_mg: 13
-    availableCarb_g: 95.8
+    energyKcal: 476
+    energyKj: 1991
+    protein_g: 5.7
+    fat_g: 2.2
+    satFat_g: 0.3
+    carbs_g: 119.1
+    fiber_g: 13.7
+    sugar_g: 96.2
+    sodium_mg: 11
+    availableCarb_g: 105.3
   glycemic:
     gi: 51
-    gl: 49
+    gl: 54
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 6
+    grade: D
+    points: 7
     category: beverage
     version: "2023"
     coverage: 1
@@ -172,39 +172,41 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69
-    nr: 97.1
-    lim: 28.2
+    nrf: 77.6
+    nr: 104.5
+    lim: 26.8
     penalties:
       satFat: 0.3
-      freeSugar: 27.7
+      freeSugar: 26.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 26
+        pct: 24
       - name: "raw honey"
-        pct: 26
+        pct: 24
       - name: "frozen mango"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 277
-    copper: 47
-    folate: 44
-    manganese: 43
-    thiamin: 26
-    pantothenicAcid: 25
+    vitC: 335
+    manganese: 110
+    copper: 68
+    folate: 51
+    thiamin: 37
+    vitB6: 33
+    pantothenicAcid: 32
     potassium: 25
-    vitB6: 23
-    magnesium: 21
+    niacin: 23
+    magnesium: 23
+    riboflavin: 20
     vitE: 18
-    niacin: 18
-    riboflavin: 16
-    vitK: 14
-    vitA: 13
-    iron: 11
+    vitK: 15
+    vitA: 14
+    iron: 13
+    choline: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -214,16 +216,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 53.995
+    load: 58.285
     ratios:
       oligos: 0.699
-      fructose: 53.02
+      fructose: 57.31
       polyols: 0.625
       lactose: 0
     perServing:
       fructan_g: 0.14
       gos_g: 0
-      excessFructose_g: 7.953
+      excessFructose_g: 8.597
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.125
@@ -233,7 +235,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

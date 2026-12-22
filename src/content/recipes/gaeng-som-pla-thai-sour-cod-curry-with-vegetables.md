@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: white cabbage
     grams: 200
-    fdcId: 84002015
+    fdcId: 169975
     matchConfidence: high
     cooking: boiled
   - raw: 150 g carrots
@@ -140,15 +140,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 506
-    energyKj: 2116
-    protein_g: 31.4
+    energyKj: 2117
+    protein_g: 31.5
     fat_g: 6.8
     satFat_g: 1.2
-    carbs_g: 81.1
-    fiber_g: 7.1
-    sugar_g: 12.2
-    sodium_mg: 1173
-    availableCarb_g: 74
+    carbs_g: 81
+    fiber_g: 7.2
+    sugar_g: 11.9
+    sodium_mg: 1174
+    availableCarb_g: 73.8
   glycemic:
     gi: 64
     gl: 47
@@ -171,8 +171,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
-    nr: 50
+    nrf: 38
+    nr: 50.1
     lim: 12.1
     penalties:
       satFat: 1.2
@@ -189,22 +189,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 149
+    manganese: 150
+    vitK: 50
     magnesium: 47
-    vitK: 43
     vitB6: 40
-    thiamin: 37
-    copper: 35
     vitA: 34
+    copper: 34
+    thiamin: 31
     niacin: 29
     pantothenicAcid: 23
-    potassium: 22
     phosphorus: 21
-    vitC: 20
+    potassium: 21
+    vitC: 19
     zinc: 19
     iron: 18
-    vitE: 16
-    folate: 16
+    vitE: 17
+    folate: 13
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 99.1
     ultraProcessedPct: 0
@@ -214,18 +215,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.15
+    load: 13.095
     ratios:
-      oligos: 11.769
+      oligos: 11.766
       fructose: 2.12
-      polyols: 0.643
+      polyols: 0.536
       lactose: 0
     perServing:
       fructan_g: 2.265
-      gos_g: 0.106
+      gos_g: 0.105
       excessFructose_g: 0.318
       lactose_g: 0
-      sorbitol_g: 0.144
+      sorbitol_g: 0.101
       mannitol_g: 0.113
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

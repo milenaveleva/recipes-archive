@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: Little Gem lettuce
     grams: 200
-    fdcId: 88493240
+    fdcId: 169247
     matchConfidence: high
     cooking: raw
   - raw: 3 eggs
@@ -76,7 +76,7 @@ ingredients:
     item: canned tuna in water
     note: about 210 g drained
     grams: 210
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -105,7 +105,7 @@ ingredients:
     item: Dijon mustard
     grams: 15
     milliliters: 14.7868
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 4 tbsp extra virgin olive oil
@@ -141,24 +141,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1437
-    protein_g: 20.8
-    fat_g: 20.3
+    energyKcal: 336
+    energyKj: 1406
+    protein_g: 18.7
+    fat_g: 20.6
     satFat_g: 3.5
-    carbs_g: 20.9
-    fiber_g: 4.8
-    sugar_g: 4.6
-    sodium_mg: 419
-    availableCarb_g: 16.3
+    carbs_g: 20.7
+    fiber_g: 5.2
+    sugar_g: 4.2
+    sodium_mg: 448
+    availableCarb_g: 15.7
   glycemic:
-    gi: 46
-    gl: 7
+    gi: 48
+    gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -1
@@ -166,24 +166,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.5
-    nr: 52.9
-    lim: 10.4
+    score: 7
+    band: high
+    nrf: 49.9
+    nr: 60.9
+    lim: 11
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.8
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "baby potatoes"
         pct: 17
       - name: "eggs"
@@ -191,46 +191,45 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 102
-    vitB12: 86
-    niacin: 47
-    vitC: 30
-    vitB6: 30
-    vitE: 22
-    copper: 22
-    vitK: 21
-    iron: 21
-    riboflavin: 20
-    choline: 19
+    selenium: 90
+    vitB12: 68
+    vitK: 64
+    niacin: 43
+    vitA: 36
+    vitB6: 34
+    vitC: 29
+    folate: 27
+    copper: 25
+    iron: 24
+    riboflavin: 23
+    choline: 23
+    vitE: 21
     phosphorus: 19
+    pantothenicAcid: 18
     potassium: 17
-    pantothenicAcid: 16
+    manganese: 16
+    thiamin: 14
     magnesium: 14
-    vitA: 13
-    manganese: 13
-    folate: 12
-    vitD: 11
-    zinc: 11
-    thiamin: 10
+    zinc: 13
   processing:
-    minimallyProcessedPct: 76.8
+    minimallyProcessedPct: 80.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.28
+    load: 2.584
     ratios:
-      oligos: 0.894
-      fructose: 0.612
+      oligos: 0.891
+      fructose: 1.979
       polyols: 0.16
       lactose: 0
     perServing:
       fructan_g: 0.145
       gos_g: 0.033
-      excessFructose_g: 0.092
+      excessFructose_g: 0.297
       lactose_g: 0
       sorbitol_g: 0.038
       mannitol_g: 0.025

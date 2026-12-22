@@ -126,7 +126,7 @@ ingredients:
     item: sunflower oil
     grams: 41
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp water (for the sauce)
@@ -143,11 +143,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2726
+    energyKcal: 650
+    energyKj: 2719
     protein_g: 31.9
     fat_g: 23.3
-    satFat_g: 2.4
+    satFat_g: 2.6
     carbs_g: 83.2
     fiber_g: 5.2
     sugar_g: 12.2
@@ -168,18 +168,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 64.9
-    lim: 17.4
+    nrf: 47.9
+    nr: 65.5
+    lim: 17.6
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 2.2
       sodium: 13.4
     coverage: 1
@@ -194,8 +194,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 130
-    vitK: 96
-    vitE: 80
+    vitK: 97
+    vitE: 83
     magnesium: 46
     iron: 30
     manganese: 27
@@ -236,7 +236,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

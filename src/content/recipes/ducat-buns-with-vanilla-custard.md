@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 14
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 100 g honey
@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 330
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -115,24 +115,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1872
-    energyKj: 7831
-    protein_g: 43.3
-    fat_g: 116.6
-    satFat_g: 18.8
-    carbs_g: 174.4
-    fiber_g: 17.2
-    sugar_g: 51.4
-    sodium_mg: 239
-    availableCarb_g: 157.2
+    energyKcal: 1915
+    energyKj: 8011
+    protein_g: 46.3
+    fat_g: 117.1
+    satFat_g: 19
+    carbs_g: 174.1
+    fiber_g: 18.2
+    sugar_g: 49.4
+    sodium_mg: 241
+    availableCarb_g: 156
   glycemic:
     gi: 65
-    gl: 102
+    gl: 101
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 5
@@ -140,23 +140,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 17.8
+    nrf: 17.9
     nr: 27.7
-    lim: 10
+    lim: 9.8
     penalties:
       satFat: 5
-      freeSugar: 4.4
-      sodium: 0.6
+      freeSugar: 4.3
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 27
       - name: "plant-based cooking cream"
@@ -164,45 +164,45 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 168
-    choline: 77
-    selenium: 71
-    magnesium: 62
-    folate: 61
+    manganese: 284
+    vitE: 165
+    selenium: 143
+    copper: 126
+    choline: 86
+    phosphorus: 84
+    thiamin: 81
+    zinc: 80
+    magnesium: 68
+    pantothenicAcid: 63
+    niacin: 58
     iron: 57
+    folate: 54
+    riboflavin: 53
+    vitB6: 47
+    vitK: 45
     vitB12: 45
-    copper: 45
     vitA: 44
-    pantothenicAcid: 44
-    vitK: 43
-    riboflavin: 41
-    phosphorus: 37
-    zinc: 30
-    manganese: 29
-    thiamin: 28
-    potassium: 26
-    vitB6: 24
-    vitD: 17
-    calcium: 14
-    niacin: 11
+    potassium: 24
+    vitD: 16
+    calcium: 15
   processing:
-    minimallyProcessedPct: 77.6
-    ultraProcessedPct: 22.4
+    minimallyProcessedPct: 78.1
+    ultraProcessedPct: 21.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.986
+    load: 23.984
     ratios:
-      oligos: 13.334
+      oligos: 13.329
       fructose: 17.3
       polyols: 0
       lactose: 0.039
     perServing:
-      fructan_g: 2.009
-      gos_g: 1.463
+      fructan_g: 2.007
+      gos_g: 1.465
       excessFructose_g: 2.595
       lactose_g: 0.039
       sorbitol_g: 0
@@ -213,13 +213,12 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

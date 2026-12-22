@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 120
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 120 g buckwheat flour
@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 10
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: fried
   - raw: 240 ml oat milk, unsweetened
@@ -63,7 +63,7 @@ ingredients:
     note: for the pan
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.7
     cooking: fried
@@ -120,16 +120,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1172
-    protein_g: 16
-    fat_g: 8
-    satFat_g: 1.2
-    carbs_g: 38.5
-    fiber_g: 4
-    sugar_g: 2.8
+    energyKcal: 285
+    energyKj: 1192
+    protein_g: 15.9
+    fat_g: 8.1
+    satFat_g: 1.3
+    carbs_g: 38.7
+    fiber_g: 4.3
+    sugar_g: 2.5
     sodium_mg: 910
-    availableCarb_g: 34.5
+    availableCarb_g: 34.4
   glycemic:
     gi: 63
     gl: 22
@@ -143,26 +143,26 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 33.6
-    nr: 50.2
-    lim: 16.5
+    nrf: 32.3
+    nr: 48.7
+    lim: 16.3
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0.2
-      sodium: 14.1
-    coverage: 0.99
+      sodium: 13.9
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 29
+        pct: 31
       - name: "buckwheat flour"
         pct: 28
       - name: "salmon roe"
@@ -170,28 +170,35 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 44
     magnesium: 25
     vitE: 21
-    iron: 17
+    selenium: 17
+    copper: 17
+    iron: 15
+    thiamin: 13
+    phosphorus: 11
+    zinc: 11
     vitA: 10
+    niacin: 10
   processing:
-    minimallyProcessedPct: 89
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 89.2
+    ultraProcessedPct: 10.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.717
+    load: 1.726
     ratios:
-      oligos: 1.587
+      oligos: 1.597
       fructose: 0.073
-      polyols: 0.15
+      polyols: 0.149
       lactose: 0.036
     perServing:
-      fructan_g: 0.32
-      gos_g: 0.155
+      fructan_g: 0.321
+      gos_g: 0.156
       excessFructose_g: 0.011
       lactose_g: 0.036
       sorbitol_g: 0.008
@@ -200,7 +207,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: fine whole spelt flour
     grams: 80
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp baking powder
@@ -91,27 +91,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 710
-    protein_g: 3.9
-    fat_g: 9.3
+    energyKcal: 171
+    energyKj: 716
+    protein_g: 3.8
+    fat_g: 9.4
     satFat_g: 3.3
     carbs_g: 19
-    fiber_g: 2.9
+    fiber_g: 2.5
     sugar_g: 7.4
     sodium_mg: 55
-    availableCarb_g: 16.1
+    availableCarb_g: 16.5
   glycemic:
     gi: 53
-    gl: 8
+    gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 9
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -122,50 +122,48 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 39.8
-    lim: 18.2
+    nrf: 20.4
+    nr: 38.5
+    lim: 18.1
     penalties:
       satFat: 9.6
-      freeSugar: 7.2
+      freeSugar: 7.1
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 29
       - name: "extra virgin olive oil"
-        pct: 21
-      - name: "sweet potato"
-        pct: 13
+        pct: 20
+      - name: "fine whole spelt flour"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 34
-    manganese: 20
+    copper: 30
+    manganese: 13
     vitA: 11
-    phosphorus: 11
     iron: 10
     magnesium: 10
-    selenium: 10
   processing:
-    minimallyProcessedPct: 70.7
-    ultraProcessedPct: 29.3
+    minimallyProcessedPct: 70.9
+    ultraProcessedPct: 29.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.001
+    load: 1.959
     ratios:
       oligos: 0.452
-      fructose: 1.774
+      fructose: 1.733
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.093
       gos_g: 0.028
-      excessFructose_g: 0.266
+      excessFructose_g: 0.26
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -175,8 +173,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

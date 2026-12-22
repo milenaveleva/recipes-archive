@@ -96,7 +96,7 @@ ingredients:
     unit: g
     item: leek
     grams: 50
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
@@ -121,24 +121,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1463
-    protein_g: 22
+    energyKcal: 353
+    energyKj: 1478
+    protein_g: 22.1
     fat_g: 20.2
     satFat_g: 3.5
-    carbs_g: 22.9
-    fiber_g: 5.2
-    sugar_g: 9.7
-    sodium_mg: 615
-    availableCarb_g: 17.7
+    carbs_g: 23.8
+    fiber_g: 5.1
+    sugar_g: 9.6
+    sodium_mg: 617
+    availableCarb_g: 18.7
   glycemic:
-    gi: 28
-    gl: 5
+    gi: 32
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: -4
@@ -146,23 +146,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 61.2
-    nr: 74
-    lim: 12.8
+    nrf: 61
+    nr: 73.6
+    lim: 12.7
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 0.1
       sodium: 7.6
     coverage: 1
     energySources:
       - name: "smoked tofu"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 17
       - name: "quick-cooking oats"
@@ -170,44 +170,44 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 83
-    copper: 64
-    vitA: 51
-    magnesium: 44
-    vitE: 27
-    vitK: 27
-    iron: 26
-    phosphorus: 26
-    vitB6: 22
+    manganese: 85
+    copper: 65
+    vitA: 52
+    magnesium: 45
+    vitK: 31
+    vitE: 28
+    iron: 27
+    phosphorus: 27
+    vitB6: 23
     zinc: 22
+    selenium: 22
     pantothenicAcid: 21
-    selenium: 21
     potassium: 18
     vitC: 17
+    thiamin: 16
     riboflavin: 16
-    thiamin: 15
+    niacin: 15
+    folate: 15
     choline: 15
-    niacin: 14
-    folate: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 46.4
+    minimallyProcessedPct: 46.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.994
+    load: 6.567
     ratios:
-      oligos: 3.437
+      oligos: 5.01
       fructose: 2.55
       polyols: 0.563
       lactose: 0
     perServing:
-      fructan_g: 0.585
-      gos_g: 0.188
+      fructan_g: 0.89
+      gos_g: 0.198
       excessFructose_g: 0.383
       lactose_g: 0
       sorbitol_g: 0.003
@@ -216,11 +216,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

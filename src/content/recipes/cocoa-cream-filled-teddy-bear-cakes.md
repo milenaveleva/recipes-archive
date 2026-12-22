@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 140
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp baking powder
@@ -144,24 +144,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 442
-    protein_g: 3
-    fat_g: 5.7
+    energyKcal: 107
+    energyKj: 446
+    protein_g: 2.8
+    fat_g: 5.8
     satFat_g: 1
-    carbs_g: 11.5
+    carbs_g: 11.7
     fiber_g: 1.5
     sugar_g: 4.1
     sodium_mg: 42
-    availableCarb_g: 10
+    availableCarb_g: 10.2
   glycemic:
-    gi: 62
+    gi: 57
     gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 46
   nutriScore:
     grade: C
     points: 5
@@ -175,27 +175,23 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 30.6
-    lim: 12
+    nrf: 18.8
+    nr: 30.7
+    lim: 11.9
     penalties:
       satFat: 4.6
-      freeSugar: 5.7
+      freeSugar: 5.6
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "rapeseed oil"
         pct: 29
       - name: "whole-grain spelt flour"
-        pct: 25
+        pct: 26
       - name: "egg yolks"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
-  micronutrients:
-    manganese: 17
-    copper: 14
-    selenium: 11
   processing:
     minimallyProcessedPct: 98.3
     ultraProcessedPct: 1.7
@@ -207,7 +203,7 @@ nutrition:
     lowFodmap: false
     load: 1.414
     ratios:
-      oligos: 0.506
+      oligos: 0.507
       fructose: 1.157
       polyols: 0
       lactose: 0.008

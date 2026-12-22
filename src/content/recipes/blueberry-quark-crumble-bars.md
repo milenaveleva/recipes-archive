@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 7
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 8½ tbsp extra virgin olive oil
@@ -91,15 +91,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 345
-    energyKj: 1445
+    energyKj: 1441
     protein_g: 12.3
     fat_g: 14.6
     satFat_g: 2.3
-    carbs_g: 44.1
+    carbs_g: 44
     fiber_g: 4.4
     sugar_g: 12.6
-    sodium_mg: 126
-    availableCarb_g: 39.7
+    sodium_mg: 98
+    availableCarb_g: 39.6
   glycemic:
     gi: 57
     gl: 22
@@ -110,7 +110,7 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -121,13 +121,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 28.6
-    lim: 9.7
+    nrf: 20.3
+    nr: 29.7
+    lim: 9.4
     penalties:
       satFat: 3.4
       freeSugar: 4.8
-      sodium: 1.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -142,6 +142,7 @@ nutrition:
     vitE: 15
     magnesium: 13
     iron: 12
+    calcium: 10
   processing:
     minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
@@ -151,7 +152,7 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.549
+    load: 5.55
     ratios:
       oligos: 1.874
       fructose: 3.613

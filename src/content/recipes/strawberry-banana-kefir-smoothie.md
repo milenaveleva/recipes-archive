@@ -22,7 +22,7 @@ ingredients:
     item: kefir
     grams: 103
     milliliters: 100
-    fdcId: 87006291
+    fdcId: 82019865
     matchConfidence: high
     cooking: raw
   - raw: 80 g banana
@@ -77,16 +77,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 423
-    protein_g: 2.8
-    fat_g: 2.2
+    energyKcal: 100
+    energyKj: 419
+    protein_g: 2.6
+    fat_g: 2.1
     satFat_g: 1.3
-    carbs_g: 18.4
+    carbs_g: 18.5
     fiber_g: 3.2
-    sugar_g: 10.9
-    sodium_mg: 25
-    availableCarb_g: 15.2
+    sugar_g: 10.6
+    sodium_mg: 28
+    availableCarb_g: 15.3
   glycemic:
     gi: 46
     gl: 7
@@ -106,21 +106,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 86.8
-    nr: 98.3
-    lim: 11.5
+    score: 8
+    band: high
+    nrf: 85.7
+    nr: 97.5
+    lim: 11.8
     penalties:
-      satFat: 6.2
-      freeSugar: 4.2
-      sodium: 1.1
-    coverage: 1
+      satFat: 6.3
+      freeSugar: 4.3
+      sodium: 1.2
+    coverage: 0.78
     energySources:
       - name: "banana"
-        pct: 35
+        pct: 36
       - name: "kefir"
-        pct: 32
+        pct: 31
       - name: "strawberries"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -128,7 +128,9 @@ nutrition:
   micronutrients:
     vitC: 53
     manganese: 28
-    vitB6: 11
+    vitB6: 12
+    riboflavin: 11
+    copper: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -138,25 +140,25 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.569
+    load: 3.466
     ratios:
       oligos: 0.678
       fructose: 2.256
       polyols: 0.001
-      lactose: 1.947
+      lactose: 1.741
     perServing:
       fructan_g: 0.136
       gos_g: 0
       excessFructose_g: 0.338
-      lactose_g: 1.947
+      lactose_g: 1.741
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

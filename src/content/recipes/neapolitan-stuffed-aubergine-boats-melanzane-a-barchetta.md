@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 60 g pitted black olives
@@ -139,24 +139,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1685
-    protein_g: 18.1
-    fat_g: 24.9
-    satFat_g: 8.9
-    carbs_g: 30.6
+    energyKcal: 387
+    energyKj: 1619
+    protein_g: 16.8
+    fat_g: 24.2
+    satFat_g: 8.8
+    carbs_g: 29.7
     fiber_g: 12.4
     sugar_g: 13.6
-    sodium_mg: 1286
-    availableCarb_g: 18.1
+    sodium_mg: 1252
+    availableCarb_g: 17.2
   glycemic:
-    gi: 29
+    gi: 31
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 33
   nutriScore:
     grade: A
     points: 0
@@ -169,49 +169,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
-    nr: 57
-    lim: 25.2
+    score: 5
+    band: moderate
+    nrf: 32.4
+    nr: 58.2
+    lim: 25.8
     penalties:
-      satFat: 11
+      satFat: 11.4
       freeSugar: 0.3
-      sodium: 13.9
+      sodium: 14.1
     coverage: 0.97
     energySources:
       - name: "mozzarella"
-        pct: 28
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "aubergines"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 53
-    copper: 41
-    vitK: 32
-    calcium: 31
-    phosphorus: 27
-    selenium: 26
+    copper: 40
+    vitK: 31
+    riboflavin: 27
+    calcium: 27
     vitC: 25
-    riboflavin: 24
-    vitB12: 23
-    zinc: 22
+    phosphorus: 24
+    pantothenicAcid: 22
+    vitB6: 22
     vitE: 21
-    pantothenicAcid: 21
-    vitB6: 21
-    folate: 20
-    magnesium: 20
+    folate: 21
+    zinc: 21
     potassium: 20
-    iron: 19
+    magnesium: 19
     thiamin: 18
     niacin: 18
-    vitA: 13
+    vitB12: 18
+    iron: 18
+    selenium: 18
+    vitA: 17
   processing:
-    minimallyProcessedPct: 45.4
-    ultraProcessedPct: 9.6
+    minimallyProcessedPct: 47.3
+    ultraProcessedPct: 10
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 40
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 350 ml oat milk, unsweetened
@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 485
-    energyKj: 2028
-    protein_g: 29.3
+    energyKcal: 488
+    energyKj: 2042
+    protein_g: 29.6
     fat_g: 25.2
     satFat_g: 3.7
-    carbs_g: 39.6
-    fiber_g: 5.1
-    sugar_g: 16.2
-    sodium_mg: 895
-    availableCarb_g: 32.1
+    carbs_g: 39.5
+    fiber_g: 5.2
+    sugar_g: 16.1
+    sodium_mg: 896
+    availableCarb_g: 31.9
   glycemic:
     gi: 40
     gl: 13
@@ -153,9 +153,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 105.3
-    nr: 117.1
-    lim: 11.8
+    nrf: 104.7
+    nr: 116.5
+    lim: 11.7
     penalties:
       satFat: 3.8
       freeSugar: 0
@@ -174,18 +174,20 @@ nutrition:
     vitC: 329
     vitK: 68
     vitE: 56
-    vitB6: 46
+    vitB6: 48
+    manganese: 48
     vitA: 42
-    riboflavin: 27
-    manganese: 27
-    folate: 26
+    riboflavin: 28
+    folate: 27
     potassium: 25
-    magnesium: 21
-    copper: 19
-    thiamin: 17
-    niacin: 16
-    pantothenicAcid: 16
+    copper: 25
+    magnesium: 22
+    thiamin: 21
+    niacin: 20
+    pantothenicAcid: 17
     iron: 13
+    phosphorus: 13
+    zinc: 11
   processing:
     minimallyProcessedPct: 89.1
     ultraProcessedPct: 10.9
@@ -195,14 +197,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.124
+    load: 10.121
     ratios:
-      oligos: 9.808
+      oligos: 9.805
       fructose: 0.205
       polyols: 0.426
       lactose: 0
     perServing:
-      fructan_g: 1.885
+      fructan_g: 1.884
       gos_g: 0.167
       excessFructose_g: 0.031
       lactose_g: 0

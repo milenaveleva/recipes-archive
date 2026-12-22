@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 7
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: zest of 1 lemon
@@ -115,7 +115,7 @@ ingredients:
     item: baking powder
     grams: 8
     milliliters: 9.85784
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 20 g coconut chips
@@ -199,14 +199,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1132
-    energyKj: 4735
-    protein_g: 24.5
-    fat_g: 48.8
+    energyKj: 4738
+    protein_g: 24.4
+    fat_g: 49
     satFat_g: 13.6
-    carbs_g: 153.3
-    fiber_g: 15.5
+    carbs_g: 153.7
+    fiber_g: 16
     sugar_g: 42.8
-    sodium_mg: 380
+    sodium_mg: 302
     availableCarb_g: 137.7
   glycemic:
     gi: 67
@@ -229,13 +229,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.7
-    nr: 23
-    lim: 13.3
+    nrf: 10.8
+    nr: 23.8
+    lim: 13
     penalties:
       satFat: 6
       freeSugar: 5.8
-      sodium: 1.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -248,21 +248,22 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 223
-    copper: 85
+    copper: 86
     selenium: 72
-    phosphorus: 59
-    thiamin: 51
-    magnesium: 47
-    zinc: 45
+    thiamin: 67
+    phosphorus: 62
+    niacin: 46
+    magnesium: 46
+    zinc: 46
     vitE: 44
-    niacin: 41
-    iron: 36
-    vitB6: 24
+    iron: 35
+    pantothenicAcid: 27
+    vitB6: 26
+    riboflavin: 25
+    folate: 24
     choline: 23
-    pantothenicAcid: 22
-    riboflavin: 20
     vitK: 19
-    folate: 14
+    calcium: 18
     potassium: 14
   processing:
     minimallyProcessedPct: 91.2
@@ -273,15 +274,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.836
+    load: 17.856
     ratios:
-      oligos: 6.929
+      oligos: 6.971
       fructose: 13.945
       polyols: 0.422
       lactose: 0.009
     perServing:
-      fructan_g: 1.537
-      gos_g: 0.541
+      fructan_g: 1.544
+      gos_g: 0.547
       excessFructose_g: 2.092
       lactose_g: 0.009
       sorbitol_g: 0.084
@@ -296,7 +297,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

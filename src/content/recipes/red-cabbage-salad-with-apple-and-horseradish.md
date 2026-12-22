@@ -41,7 +41,7 @@ ingredients:
     item: white wine vinegar
     grams: 30
     milliliters: 29.5736
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -84,14 +84,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 162
-    energyKj: 679
+    energyKj: 677
     protein_g: 3.8
     fat_g: 8.8
     satFat_g: 1
     carbs_g: 20
     fiber_g: 5.4
     sugar_g: 11.3
-    sodium_mg: 643
+    sodium_mg: 614
     availableCarb_g: 14.3
   glycemic:
     gi: 27
@@ -115,13 +115,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 96.3
-    nr: 116.6
-    lim: 20.3
+    nrf: 97.5
+    nr: 117
+    lim: 19.5
     penalties:
       satFat: 3
       freeSugar: 0
-      sodium: 17.3
+      sodium: 16.5
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -152,10 +152,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.701
+    load: 11.7
     ratios:
       oligos: 0.222
-      fructose: 10.412
+      fructose: 10.41
       polyols: 1.179
       lactose: 0
     perServing:

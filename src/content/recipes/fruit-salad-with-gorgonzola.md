@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: Gorgonzola
     grams: 200
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -117,18 +117,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2007
-    protein_g: 14.5
-    fat_g: 35.7
-    satFat_g: 12.4
+    energyKcal: 468
+    energyKj: 1956
+    protein_g: 14
+    fat_g: 34.7
+    satFat_g: 11
     carbs_g: 29.3
     fiber_g: 5.1
     sugar_g: 24
-    sodium_mg: 714
+    sodium_mg: 459
     availableCarb_g: 24.3
   glycemic:
-    gi: 52
+    gi: 53
     gl: 13
     giBand: low
     glBand: low
@@ -136,29 +136,29 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 45
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 56.2
-    lim: 23.3
+    nrf: 36.6
+    nr: 56.7
+    lim: 20
     penalties:
-      satFat: 12.9
-      freeSugar: 3.9
-      sodium: 6.5
-    coverage: 0.97
+      satFat: 11.8
+      freeSugar: 4
+      sodium: 4.3
+    coverage: 0.87
     energySources:
       - name: "Gorgonzola"
-        pct: 36
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 16
       - name: "walnuts"
@@ -167,26 +167,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 94
-    vitA: 46
-    copper: 35
-    vitK: 29
+    vitA: 47
+    copper: 36
     folate: 29
-    vitB12: 27
+    vitK: 28
     manganese: 27
-    riboflavin: 25
-    calcium: 23
-    zinc: 22
-    phosphorus: 21
-    pantothenicAcid: 20
-    vitB6: 19
+    pantothenicAcid: 22
+    riboflavin: 21
+    niacin: 21
+    vitB6: 20
+    phosphorus: 20
+    calcium: 19
+    zinc: 18
+    thiamin: 17
     potassium: 17
-    vitE: 16
-    thiamin: 15
-    magnesium: 15
-    niacin: 14
+    vitB12: 15
+    vitE: 14
+    magnesium: 14
     iron: 12
   processing:
-    minimallyProcessedPct: 60.8
+    minimallyProcessedPct: 62.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

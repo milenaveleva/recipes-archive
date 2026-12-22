@@ -81,7 +81,7 @@ ingredients:
     item: whole-wheat flour
     grams: 7.5
     milliliters: 14.7868
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch salt
@@ -110,7 +110,7 @@ ingredients:
     item: whole-wheat baguette
     note: about 250 g
     grams: 250
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: high
     cooking: baked
   - raw: 150 g goat cheese
@@ -119,7 +119,7 @@ ingredients:
     unit: g
     item: goat cheese
     grams: 150
-    fdcId: 172197
+    fdcId: 87000098
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil, to drizzle
@@ -145,24 +145,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2462
-    protein_g: 23.2
-    fat_g: 32.7
-    satFat_g: 12.1
-    carbs_g: 53.2
-    fiber_g: 7.9
-    sugar_g: 15.4
-    sodium_mg: 1161
-    availableCarb_g: 45.3
+    energyKcal: 519
+    energyKj: 2172
+    protein_g: 15.7
+    fat_g: 26.8
+    satFat_g: 8.3
+    carbs_g: 56.9
+    fiber_g: 7
+    sugar_g: 12.5
+    sodium_mg: 1113
+    availableCarb_g: 50
   glycemic:
-    gi: 65
-    gl: 29
+    gi: 66
+    gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 60
   nutriScore:
     grade: C
     points: 4
@@ -170,70 +170,69 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 2
     band: poor
-    nrf: 20.3
-    nr: 40.4
-    lim: 20.1
+    nrf: 12
+    nr: 29.8
+    lim: 17.8
     penalties:
-      satFat: 10.3
-      freeSugar: 1.2
-      sodium: 8.6
+      satFat: 8
+      freeSugar: 0.5
+      sodium: 9.3
     coverage: 1
     energySources:
-      - name: "goat cheese"
+      - name: "extra virgin olive oil"
         pct: 29
       - name: "whole-wheat baguette"
-        pct: 27
-      - name: "extra virgin olive oil"
-        pct: 25
+        pct: 29
+      - name: "goat cheese"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 84
-    copper: 59
-    riboflavin: 48
-    phosphorus: 40
-    calcium: 38
-    selenium: 38
-    vitB6: 36
-    thiamin: 33
-    vitE: 29
-    niacin: 27
-    vitA: 23
-    iron: 23
-    magnesium: 23
-    zinc: 21
-    pantothenicAcid: 20
-    vitK: 16
-    folate: 15
-    potassium: 14
+    selenium: 46
+    thiamin: 37
+    vitB6: 32
+    copper: 31
+    folate: 29
+    riboflavin: 23
+    phosphorus: 21
+    manganese: 21
+    niacin: 19
+    vitE: 18
+    magnesium: 17
+    vitA: 15
+    iron: 14
+    zinc: 14
     vitC: 13
+    potassium: 13
+    vitK: 12
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 42.5
-    ultraProcessedPct: 26.8
+    minimallyProcessedPct: 48.3
+    ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 66.259
+    load: 63.751
     ratios:
-      oligos: 62.066
-      fructose: 7.566
+      oligos: 62.058
+      fructose: 2.81
       polyols: 0
-      lactose: 0.82
+      lactose: 0.578
     perServing:
-      fructan_g: 12.121
-      gos_g: 0.394
-      excessFructose_g: 1.135
-      lactose_g: 0.82
+      fructan_g: 12.12
+      gos_g: 0.393
+      excessFructose_g: 0.422
+      lactose_g: 0.578
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -243,10 +242,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

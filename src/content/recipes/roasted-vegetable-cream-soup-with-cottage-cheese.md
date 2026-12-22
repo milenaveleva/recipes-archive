@@ -77,7 +77,7 @@ ingredients:
     unit: g
     item: cottage cheese
     grams: 200
-    fdcId: 173417
+    fdcId: 172179
     matchConfidence: high
     cooking: raw
   - raw: 450 ml vegetable broth
@@ -140,16 +140,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1312
-    protein_g: 16
-    fat_g: 18.3
-    satFat_g: 2.2
-    carbs_g: 26.1
+    energyKcal: 331
+    energyKj: 1385
+    protein_g: 15.1
+    fat_g: 20.5
+    satFat_g: 2.9
+    carbs_g: 26.6
     fiber_g: 7.6
     sugar_g: 14.4
-    sodium_mg: 1106
-    availableCarb_g: 17.5
+    sodium_mg: 1045
+    availableCarb_g: 18
   glycemic:
     gi: 21
     gl: 4
@@ -157,7 +157,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 15
   nutriScore:
     grade: A
     points: 0
@@ -172,46 +172,46 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 109.3
-    nr: 128.4
-    lim: 19.1
+    nrf: 103.9
+    nr: 122.3
+    lim: 18.4
     penalties:
-      satFat: 3.5
+      satFat: 4.4
       freeSugar: 0.2
-      sodium: 15.3
+      sodium: 13.7
     coverage: 1
     energySources:
-      - name: "hazelnuts"
-        pct: 20
-      - name: "almonds"
-        pct: 18
       - name: "cottage cheese"
-        pct: 15
+        pct: 20
+      - name: "hazelnuts"
+        pct: 19
+      - name: "almonds"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 164
     manganese: 67
-    vitA: 57
+    vitA: 59
     copper: 57
     vitE: 46
-    riboflavin: 38
-    vitB6: 37
+    riboflavin: 37
+    vitB6: 36
     vitK: 26
+    pantothenicAcid: 25
     thiamin: 24
     folate: 24
     magnesium: 24
-    phosphorus: 23
+    phosphorus: 24
     potassium: 21
-    pantothenicAcid: 20
-    vitB12: 18
     niacin: 17
     iron: 17
     zinc: 17
-    calcium: 15
+    calcium: 16
     selenium: 14
+    vitB12: 12
   processing:
-    minimallyProcessedPct: 82.5
+    minimallyProcessedPct: 78.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -219,17 +219,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.431
+    load: 12.414
     ratios:
       oligos: 10.156
       fructose: 2.443
       polyols: 0.293
-      lactose: 1.813
+      lactose: 1.78
     perServing:
       fructan_g: 1.957
       gos_g: 0.14
       excessFructose_g: 0.366
-      lactose_g: 1.813
+      lactose_g: 1.78
       sorbitol_g: 0.037
       mannitol_g: 0.08
     method: FODMAP v1 (Varney 2017 cut-offs)

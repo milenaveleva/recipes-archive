@@ -129,7 +129,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 20 g coriander, fresh
@@ -144,11 +144,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2362
+    energyKcal: 564
+    energyKj: 2360
     protein_g: 23.4
     fat_g: 14.9
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 85.1
     fiber_g: 2.2
     sugar_g: 8.2
@@ -176,11 +176,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.4
-    nr: 33.2
-    lim: 13.8
+    nrf: 19.5
+    nr: 33.4
+    lim: 13.9
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 2.6
       sodium: 9.4
     coverage: 1
@@ -195,7 +195,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 67
-    vitE: 36
+    vitE: 37
     iron: 30
     manganese: 25
     magnesium: 20

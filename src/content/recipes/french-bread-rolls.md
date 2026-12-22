@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 450
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 280 ml oat milk, unsweetened, plus a little for brushing
@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 15
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -69,73 +69,80 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 730
-    protein_g: 5.2
-    fat_g: 4.6
-    satFat_g: 0.6
-    carbs_g: 29.9
-    fiber_g: 3.8
-    sugar_g: 2.5
-    sodium_mg: 295
-    availableCarb_g: 26.1
+    energyKcal: 184
+    energyKj: 771
+    protein_g: 6
+    fat_g: 4.7
+    satFat_g: 0.7
+    carbs_g: 29.8
+    fiber_g: 4.1
+    sugar_g: 2
+    sodium_mg: 296
+    availableCarb_g: 25.7
   glycemic:
-    gi: 70
+    gi: 69
     gl: 18
-    giBand: high
+    giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 21.1
-    nr: 31.5
-    lim: 10.3
+    nrf: 21.4
+    nr: 31.3
+    lim: 9.9
     penalties:
       satFat: 1.8
-      freeSugar: 1.2
-      sodium: 7.4
+      freeSugar: 1.1
+      sodium: 7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 74
+        pct: 75
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 16
       - name: "oat milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 11
+    manganese: 60
+    copper: 20
+    selenium: 16
+    thiamin: 15
+    niacin: 13
+    magnesium: 13
+    zinc: 12
+    phosphorus: 11
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 5.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.059
+    load: 2.056
     ratios:
-      oligos: 1.842
+      oligos: 1.84
       fructose: 0.432
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.412
+      fructan_g: 0.411
       gos_g: 0.141
       excessFructose_g: 0.065
       lactose_g: 0
@@ -147,13 +154,12 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

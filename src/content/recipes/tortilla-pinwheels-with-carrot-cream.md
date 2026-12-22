@@ -28,7 +28,7 @@ ingredients:
     quantity: 2
     item: whole-wheat tortillas
     grams: 100
-    fdcId: 87007258
+    fdcId: 174081
     matchConfidence: high
     cooking: raw
   - raw: 35 g Parmesan cheese, grated
@@ -89,42 +89,42 @@ nutrition:
   perServing:
     energyKcal: 572
     energyKj: 2393
-    protein_g: 18.9
-    fat_g: 37.8
-    satFat_g: 20.3
-    carbs_g: 38.7
-    fiber_g: 5.8
-    sugar_g: 9
-    sodium_mg: 952
-    availableCarb_g: 32.9
+    protein_g: 19
+    fat_g: 39.4
+    satFat_g: 21.8
+    carbs_g: 36.4
+    fiber_g: 7.2
+    sugar_g: 8.5
+    sodium_mg: 980
+    availableCarb_g: 29.2
   glycemic:
-    gi: 48
-    gl: 16
+    gi: 46
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 17
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16
-    nr: 41.5
-    lim: 25.5
+    nrf: 16.5
+    nr: 43.4
+    lim: 26.8
     penalties:
-      satFat: 17.8
-      freeSugar: 0.5
-      sodium: 7.2
+      satFat: 19.1
+      freeSugar: 0.3
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -137,19 +137,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 90
-    calcium: 29
-    riboflavin: 23
-    phosphorus: 20
-    selenium: 20
+    selenium: 54
+    thiamin: 41
+    riboflavin: 34
+    calcium: 34
+    phosphorus: 34
+    copper: 24
+    folate: 23
+    niacin: 21
+    vitB6: 20
+    zinc: 20
+    vitK: 19
     vitB12: 18
-    vitK: 17
     magnesium: 17
     vitE: 16
     pantothenicAcid: 16
-    potassium: 13
-    vitB6: 11
-    zinc: 11
-    iron: 10
+    potassium: 12
+    iron: 11
   processing:
     minimallyProcessedPct: 11.6
     ultraProcessedPct: 0
@@ -159,15 +163,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.379
+    load: 4.382
     ratios:
-      oligos: 1.756
+      oligos: 1.762
       fructose: 0.297
       polyols: 0.95
       lactose: 2.877
     perServing:
-      fructan_g: 0.323
-      gos_g: 0.113
+      fructan_g: 0.324
+      gos_g: 0.114
       excessFructose_g: 0.045
       lactose_g: 2.877
       sorbitol_g: 0

@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 400
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 500 ml lukewarm oat milk, unsweetened
@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 30
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: fried
   - raw: 4 eggs
@@ -96,19 +96,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 484
-    energyKj: 2025
-    protein_g: 15.6
-    fat_g: 9
-    satFat_g: 1.9
-    carbs_g: 89
-    fiber_g: 3.4
+    energyKcal: 492
+    energyKj: 2059
+    protein_g: 15.5
+    fat_g: 9.9
+    satFat_g: 2
+    carbs_g: 88.2
+    fiber_g: 8.4
     sugar_g: 35
-    sodium_mg: 107
-    availableCarb_g: 85.7
+    sodium_mg: 108
+    availableCarb_g: 79.8
   glycemic:
     gi: 66
-    gl: 57
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: portion
@@ -116,28 +116,28 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 3.9
-    nr: 19.9
-    lim: 16
+    nrf: 12
+    nr: 27.8
+    lim: 15.8
     penalties:
       satFat: 2
-      freeSugar: 13
+      freeSugar: 12.8
       sodium: 1
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 49
+        pct: 50
       - name: "honey"
         pct: 24
       - name: "eggs"
@@ -145,42 +145,43 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 137
-    selenium: 94
-    copper: 38
-    phosphorus: 26
-    thiamin: 25
-    riboflavin: 21
-    zinc: 21
-    niacin: 20
-    vitB6: 19
+    manganese: 123
+    selenium: 49
+    copper: 42
+    thiamin: 32
+    zinc: 30
+    phosphorus: 27
+    niacin: 26
+    magnesium: 24
+    riboflavin: 23
+    pantothenicAcid: 21
+    iron: 20
     choline: 19
-    pantothenicAcid: 16
-    iron: 14
+    folate: 18
+    vitB6: 15
     vitE: 11
     vitB12: 11
-    magnesium: 10
   processing:
-    minimallyProcessedPct: 92.2
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 92.3
+    ultraProcessedPct: 7.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.109
+    load: 14.967
     ratios:
-      oligos: 3.224
-      fructose: 13.493
-      polyols: 0.003
+      oligos: 3.389
+      fructose: 13.271
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.714
-      gos_g: 0.253
-      excessFructose_g: 2.024
+      fructan_g: 0.75
+      gos_g: 0.267
+      excessFructose_g: 1.991
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -189,15 +190,14 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

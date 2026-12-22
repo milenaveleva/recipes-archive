@@ -23,7 +23,7 @@ ingredients:
     item: mussels
     note: in the shell
     grams: 300
-    fdcId: 86000635
+    fdcId: 174216
     matchConfidence: high
     cooking: boiled
   - raw: 1 onion
@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 270
-    energyKj: 1128
-    protein_g: 16.3
-    fat_g: 19.9
-    satFat_g: 2.7
-    carbs_g: 7.9
+    energyKcal: 257
+    energyKj: 1076
+    protein_g: 11.8
+    fat_g: 19.3
+    satFat_g: 2.6
+    carbs_g: 9.9
     fiber_g: 2.1
-    sugar_g: 3.5
-    sodium_mg: 732
-    availableCarb_g: 5.8
+    sugar_g: 3.3
+    sodium_mg: 254
+    availableCarb_g: 7.8
   glycemic:
     gi: 10
     gl: 1
@@ -114,52 +114,59 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 7
-    band: high
-    nrf: 50.7
-    nr: 67.5
-    lim: 16.8
+    score: 6
+    band: moderate
+    nrf: 46.2
+    nr: 55.5
+    lim: 9.3
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 11.8
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
-      - name: "mussels"
-        pct: 29
+        pct: 35
       - name: "plant-based cooking cream"
-        pct: 28
+        pct: 30
+      - name: "mussels"
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitB12: 225
     vitK: 140
-    selenium: 79
-    vitE: 47
-    iron: 41
-    manganese: 34
-    zinc: 28
-    copper: 26
-    vitC: 17
-    phosphorus: 17
+    manganese: 111
+    selenium: 56
+    vitE: 32
+    vitC: 22
+    iron: 20
+    copper: 19
+    zinc: 15
     folate: 14
-    magnesium: 13
+    phosphorus: 14
+    thiamin: 12
+    riboflavin: 12
+    choline: 11
+    magnesium: 11
+    potassium: 11
+    vitA: 10
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 43.3
-    ultraProcessedPct: 28.2
-    band: moderately-processed
+    minimallyProcessedPct: 70.4
+    ultraProcessedPct: 29.6
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
@@ -185,10 +192,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

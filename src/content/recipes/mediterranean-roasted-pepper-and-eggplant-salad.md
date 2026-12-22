@@ -122,7 +122,7 @@ ingredients:
     note: about 45 g absorbed
     grams: 45
     milliliters: 500
-    fdcId: 172338
+    fdcId: 171017
     matchConfidence: medium
     cooking: fried
   - raw: 200 ml water
@@ -199,9 +199,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 109.2
+    nrf: 109.1
     nr: 123.1
-    lim: 13.9
+    lim: 14
     penalties:
       satFat: 4.8
       freeSugar: 0.1

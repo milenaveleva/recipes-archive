@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 60 g honey
@@ -94,16 +94,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 402
-    protein_g: 1.7
+    energyKcal: 97
+    energyKj: 406
+    protein_g: 1.8
     fat_g: 5.4
     satFat_g: 2.3
     carbs_g: 10.6
     fiber_g: 1.4
     sugar_g: 5.3
     sodium_mg: 46
-    availableCarb_g: 9.2
+    availableCarb_g: 9.1
   glycemic:
     gi: 57
     gl: 5
@@ -125,28 +125,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.8
+    nrf: 7.1
     nr: 29.3
-    lim: 22.5
+    lim: 22.3
     penalties:
-      satFat: 12
-      freeSugar: 8.4
+      satFat: 11.9
+      freeSugar: 8.3
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 50
+        pct: 49
       - name: "whole-wheat flour"
-        pct: 14
+        pct: 15
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 17
+    copper: 19
+    manganese: 15
   processing:
-    minimallyProcessedPct: 50.2
-    ultraProcessedPct: 49.8
+    minimallyProcessedPct: 50.7
+    ultraProcessedPct: 49.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -155,13 +156,13 @@ nutrition:
     lowFodmap: true
     load: 0.974
     ratios:
-      oligos: 0.198
+      oligos: 0.197
       fructose: 0.875
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.044
-      gos_g: 0.015
+      gos_g: 0.014
       excessFructose_g: 0.131
       lactose_g: 0
       sorbitol_g: 0
@@ -175,7 +176,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 145
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp baking powder
@@ -60,48 +60,48 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 880
-    protein_g: 12.4
-    fat_g: 5.3
+    energyKcal: 216
+    energyKj: 905
+    protein_g: 13.1
+    fat_g: 5.8
     satFat_g: 1.6
-    carbs_g: 29
-    fiber_g: 1.6
+    carbs_g: 28.1
+    fiber_g: 4.1
     sugar_g: 1.5
-    sodium_mg: 267
-    availableCarb_g: 27.4
+    sodium_mg: 268
+    availableCarb_g: 24
   glycemic:
-    gi: 66
-    gl: 18
+    gi: 65
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.5
-    nr: 29.7
-    lim: 9.3
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 41.6
+    lim: 9.1
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 61
+        pct: 62
       - name: "cottage cheese"
         pct: 23
       - name: "egg"
@@ -109,19 +109,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 66
-    selenium: 58
+    manganese: 58
+    selenium: 33
     phosphorus: 29
-    copper: 23
+    copper: 24
     thiamin: 15
-    riboflavin: 15
-    zinc: 13
-    niacin: 11
+    magnesium: 15
+    zinc: 15
+    riboflavin: 14
+    niacin: 12
     pantothenicAcid: 11
-    vitB6: 11
     calcium: 11
+    iron: 11
   processing:
-    minimallyProcessedPct: 76.7
+    minimallyProcessedPct: 77.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -129,16 +130,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.54
+    load: 2.548
     ratios:
-      oligos: 1.812
-      fructose: 0.121
+      oligos: 1.881
+      fructose: 0
       polyols: 0
       lactose: 1.335
     perServing:
-      fructan_g: 0.394
-      gos_g: 0.149
-      excessFructose_g: 0.018
+      fructan_g: 0.41
+      gos_g: 0.154
+      excessFructose_g: 0
       lactose_g: 1.335
       sorbitol_g: 0
       mannitol_g: 0
@@ -147,9 +148,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

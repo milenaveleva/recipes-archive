@@ -61,13 +61,13 @@ ingredients:
     item: a little oil
     note: for brushing
     grams: 1
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
     energyKcal: 225
-    energyKj: 940
+    energyKj: 939
     protein_g: 9.6
     fat_g: 6.7
     satFat_g: 1.8
@@ -164,7 +164,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

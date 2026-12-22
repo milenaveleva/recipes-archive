@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 300
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: fried
   - raw: 160 g brown rice noodles, dry
@@ -111,27 +111,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1019
-    energyKj: 4263
-    protein_g: 104.2
-    fat_g: 28.6
-    satFat_g: 5.3
+    energyKcal: 813
+    energyKj: 3403
+    protein_g: 43.9
+    fat_g: 31.6
+    satFat_g: 6
     carbs_g: 91.3
     fiber_g: 6.3
     sugar_g: 21.1
-    sodium_mg: 1061
+    sodium_mg: 1073
     availableCarb_g: 85
   glycemic:
-    gi: 39
-    gl: 33
+    gi: 49
+    gl: 42
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 21
   nutriScore:
-    grade: A
-    points: -1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -141,51 +141,51 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.4
-    nr: 42.9
-    lim: 10.6
+    score: 3
+    band: low
+    nrf: 23.1
+    nr: 36.9
+    lim: 13.7
     penalties:
-      satFat: 2.6
-      freeSugar: 3.4
-      sodium: 4.5
+      satFat: 3.7
+      freeSugar: 4.3
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 51
+        pct: 38
       - name: "brown rice noodles"
-        pct: 28
+        pct: 35
       - name: "honey"
-        pct: 6
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1131
-    niacin: 221
-    selenium: 213
-    pantothenicAcid: 96
-    phosphorus: 88
-    vitB6: 86
-    thiamin: 75
-    riboflavin: 74
-    choline: 66
-    magnesium: 54
-    vitC: 46
-    copper: 45
-    vitK: 42
-    potassium: 39
-    manganese: 31
-    iron: 29
-    zinc: 24
-    vitE: 18
-    folate: 15
-    calcium: 11
-    vitA: 10
+    vitB12: 151
+    niacin: 89
+    selenium: 71
+    vitD: 66
+    vitB6: 64
+    vitC: 51
+    pantothenicAcid: 51
+    vitK: 43
+    magnesium: 43
+    phosphorus: 39
+    vitE: 35
+    thiamin: 35
+    riboflavin: 30
+    copper: 29
+    manganese: 28
+    choline: 26
+    iron: 23
+    folate: 21
+    potassium: 20
+    vitA: 13
+    zinc: 13
   processing:
-    minimallyProcessedPct: 47.7
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -211,6 +211,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

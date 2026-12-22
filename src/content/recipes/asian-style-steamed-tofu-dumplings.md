@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 87004500
+    fdcId: 790085
     matchConfidence: medium
     cooking: steamed
   - raw: 20 g cornstarch
@@ -115,7 +115,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 65 ml low-sodium soy sauce, 15 ml for the filling, 50 ml for the dip
@@ -170,27 +170,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 669
-    energyKj: 2801
-    protein_g: 31.9
-    fat_g: 20.1
-    satFat_g: 2.5
-    carbs_g: 100.6
-    fiber_g: 14.5
-    sugar_g: 14.1
-    sodium_mg: 1168
-    availableCarb_g: 86.1
+    energyKcal: 712
+    energyKj: 2979
+    protein_g: 35.1
+    fat_g: 20.8
+    satFat_g: 2.8
+    carbs_g: 101.4
+    fiber_g: 15
+    sugar_g: 13.2
+    sodium_mg: 1169
+    availableCarb_g: 86.4
   glycemic:
-    gi: 56
-    gl: 48
+    gi: 64
+    gl: 55
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 10
+    measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -202,43 +202,43 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 45.8
-    lim: 12.1
+    nrf: 35
+    nr: 46.5
+    lim: 11.5
     penalties:
       satFat: 1.9
-      freeSugar: 2.6
-      sodium: 7.6
+      freeSugar: 2.4
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 49
+        pct: 52
       - name: "plain firm tofu"
-        pct: 19
+        pct: 18
       - name: "sunflower oil"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 156
-    copper: 90
+    manganese: 224
+    copper: 99
+    selenium: 75
+    magnesium: 54
     calcium: 53
-    vitK: 46
-    magnesium: 45
-    phosphorus: 44
-    thiamin: 42
-    vitB6: 42
-    selenium: 41
-    iron: 38
-    zinc: 36
-    niacin: 34
-    pantothenicAcid: 26
-    vitE: 25
-    riboflavin: 23
-    folate: 21
+    thiamin: 51
+    phosphorus: 49
+    vitK: 48
+    zinc: 48
+    iron: 42
+    niacin: 37
+    vitB6: 29
+    vitE: 27
+    riboflavin: 25
+    folate: 24
+    pantothenicAcid: 19
     potassium: 19
   processing:
-    minimallyProcessedPct: 78.1
+    minimallyProcessedPct: 79.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -246,15 +246,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.451
+    load: 23.616
     ratios:
-      oligos: 21.577
+      oligos: 21.742
       fructose: 3.745
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 4.222
-      gos_g: 0.676
+      fructan_g: 4.259
+      gos_g: 0.688
       excessFructose_g: 0.562
       lactose_g: 0
       sorbitol_g: 0.001
@@ -271,7 +271,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

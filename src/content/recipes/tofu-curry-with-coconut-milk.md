@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: tofu
     grams: 350
-    fdcId: 94181361
+    fdcId: 174290
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
@@ -126,19 +126,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 893
-    energyKj: 3736
-    protein_g: 31.8
-    fat_g: 53.2
-    satFat_g: 20.6
-    carbs_g: 77.3
-    fiber_g: 7.7
-    sugar_g: 7.6
-    sodium_mg: 618
-    availableCarb_g: 69.6
+    energyKcal: 828
+    energyKj: 3465
+    protein_g: 27.1
+    fat_g: 49.7
+    satFat_g: 20.1
+    carbs_g: 76.7
+    fiber_g: 7.5
+    sugar_g: 8.3
+    sodium_mg: 610
+    availableCarb_g: 69.2
   glycemic:
-    gi: 62
-    gl: 43
+    gi: 64
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
@@ -146,55 +146,56 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 2
     band: poor
-    nrf: 19.9
-    nr: 34.6
-    lim: 14.6
+    nrf: 19.4
+    nr: 34.9
+    lim: 15.5
     penalties:
-      satFat: 11.5
+      satFat: 12.1
       freeSugar: 0.1
-      sodium: 3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 33
-      - name: "tofu"
-        pct: 24
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 22
+      - name: "reduced-fat coconut milk"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 209
-    copper: 89
-    magnesium: 65
-    iron: 54
-    phosphorus: 54
-    niacin: 41
-    zinc: 41
-    thiamin: 39
-    vitE: 38
-    vitK: 38
-    pantothenicAcid: 38
-    selenium: 35
-    vitB6: 32
-    calcium: 31
+    manganese: 200
+    copper: 98
+    selenium: 70
+    iron: 53
+    magnesium: 51
+    pantothenicAcid: 47
+    phosphorus: 44
+    calcium: 43
+    niacin: 42
+    thiamin: 41
+    zinc: 40
+    vitB6: 38
+    vitE: 31
     potassium: 19
-    riboflavin: 15
-    folate: 12
+    vitK: 18
+    choline: 17
+    riboflavin: 16
+    folate: 13
   processing:
-    minimallyProcessedPct: 57.4
+    minimallyProcessedPct: 61.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -202,15 +203,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.092
+    load: 13.87
     ratios:
-      oligos: 13.653
+      oligos: 13.432
       fructose: 0.122
       polyols: 0.756
       lactose: 0
     perServing:
-      fructan_g: 2.463
-      gos_g: 0.435
+      fructan_g: 2.449
+      gos_g: 0.382
       excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0.151
@@ -224,10 +225,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

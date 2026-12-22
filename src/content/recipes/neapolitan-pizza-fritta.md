@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 400
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 250 ml lukewarm water
@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: fried
   - raw: 50 g parmesan
@@ -119,22 +119,22 @@ ingredients:
     note: for frying
     grams: 460.7
     milliliters: 500
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.15
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 744
-    energyKj: 3113
-    protein_g: 29.8
-    fat_g: 36.7
-    satFat_g: 7.7
-    carbs_g: 78.3
-    fiber_g: 10.5
-    sugar_g: 2.6
-    sodium_mg: 866
-    availableCarb_g: 67.8
+    energyKcal: 770
+    energyKj: 3223
+    protein_g: 32
+    fat_g: 37.2
+    satFat_g: 13.2
+    carbs_g: 77.6
+    fiber_g: 11.2
+    sugar_g: 1.2
+    sodium_mg: 941
+    availableCarb_g: 66.4
   glycemic:
     gi: 66
     gl: 44
@@ -144,11 +144,11 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: D
+    points: 11
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -156,38 +156,45 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.9
-    nr: 36.3
-    lim: 11.4
+    nrf: 23.8
+    nr: 37.9
+    lim: 14.1
     penalties:
-      satFat: 6.2
+      satFat: 8.6
       freeSugar: 0.2
-      sodium: 5.1
-    coverage: 0.84
+      sodium: 5.3
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 46
+        pct: 48
       - name: "sunflower oil"
-        pct: 21
-      - name: "ricotta"
+        pct: 20
+      - name: "mozzarella"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 52
-    magnesium: 35
-    calcium: 34
-    iron: 25
-    riboflavin: 23
-    folate: 18
-    vitB12: 16
-    phosphorus: 16
-    thiamin: 14
-    potassium: 14
-    vitA: 12
-    selenium: 12
+    manganese: 157
+    selenium: 59
+    vitE: 54
+    copper: 53
+    phosphorus: 52
+    thiamin: 46
+    zinc: 46
+    riboflavin: 43
+    magnesium: 39
+    niacin: 35
+    calcium: 35
+    vitB12: 30
+    folate: 26
+    iron: 24
+    vitA: 23
+    vitB6: 21
+    pantothenicAcid: 18
+    vitK: 12
+    potassium: 12
   processing:
-    minimallyProcessedPct: 68.1
+    minimallyProcessedPct: 69
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -195,17 +202,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.123
+    load: 4.975
     ratios:
-      oligos: 4.773
+      oligos: 4.75
       fructose: 0.268
       polyols: 0
-      lactose: 0.433
+      lactose: 0.183
     perServing:
-      fructan_g: 1.075
-      gos_g: 0.355
+      fructan_g: 1.07
+      gos_g: 0.353
       excessFructose_g: 0.04
-      lactose_g: 0.433
+      lactose_g: 0.183
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -216,8 +223,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

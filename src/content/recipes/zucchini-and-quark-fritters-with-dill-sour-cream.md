@@ -88,7 +88,7 @@ ingredients:
     note: for shallow-frying
     grams: 92.1
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -113,11 +113,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1318
+    energyKcal: 314
+    energyKj: 1314
     protein_g: 19
     fat_g: 15.8
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 24.7
     fiber_g: 3.9
     sugar_g: 4.9
@@ -145,17 +145,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 50.8
-    lim: 5.1
+    nrf: 46.2
+    nr: 51.5
+    lim: 5.3
     penalties:
-      satFat: 3.3
+      satFat: 3.5
       freeSugar: 0
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 33
+        pct: 32
       - name: "whole-wheat flour"
         pct: 29
       - name: "quark"
@@ -164,7 +164,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 52
-    vitE: 34
+    vitE: 36
     riboflavin: 31
     copper: 29
     selenium: 26
@@ -182,7 +182,7 @@ nutrition:
     iron: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 78.2
     ultraProcessedPct: 7.1
     band: minimally-processed
     method: NOVA (energy-weighted)

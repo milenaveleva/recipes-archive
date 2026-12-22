@@ -61,7 +61,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking powder
@@ -145,11 +145,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 521
-    energyKj: 2179
+    energyKcal: 520
+    energyKj: 2174
     protein_g: 25.9
     fat_g: 22.5
-    satFat_g: 3.5
+    satFat_g: 3.6
     carbs_g: 52.9
     fiber_g: 4.7
     sugar_g: 4.6
@@ -175,13 +175,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26.1
-    nr: 38.3
-    lim: 12.1
+    nrf: 26.4
+    nr: 38.7
+    lim: 12.3
     penalties:
-      satFat: 3.3
+      satFat: 3.5
       freeSugar: 0.4
       sodium: 8.4
     coverage: 1
@@ -199,7 +199,7 @@ nutrition:
     manganese: 91
     selenium: 83
     vitD: 66
-    vitE: 51
+    vitE: 53
     phosphorus: 51
     copper: 50
     niacin: 45
@@ -213,7 +213,7 @@ nutrition:
     calcium: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 76.4
+    minimallyProcessedPct: 76.3
     ultraProcessedPct: 6.8
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -245,7 +245,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

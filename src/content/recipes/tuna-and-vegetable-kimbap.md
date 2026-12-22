@@ -43,7 +43,7 @@ ingredients:
     item: canned tuna in water, drained
     note: 1 can
     grams: 112
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sriracha
@@ -113,7 +113,7 @@ ingredients:
     item: sunflower oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 375 ml water
@@ -139,27 +139,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2388
-    protein_g: 28.7
-    fat_g: 17.5
+    energyKcal: 559
+    energyKj: 2339
+    protein_g: 26.1
+    fat_g: 17.4
     satFat_g: 3.6
     carbs_g: 77.7
     fiber_g: 5.4
     sugar_g: 7.5
-    sodium_mg: 595
+    sodium_mg: 579
     availableCarb_g: 72.2
   glycemic:
     gi: 63
-    gl: 45
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -170,17 +170,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.8
-    nr: 46.8
+    nrf: 39
+    nr: 47.1
     lim: 8.1
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.4
       sodium: 4.5
     coverage: 0.62
     energySources:
       - name: "brown short-grain rice"
-        pct: 51
+        pct: 52
       - name: "eggs"
         pct: 13
       - name: "sesame oil"
@@ -188,29 +188,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 138
-    selenium: 116
-    niacin: 47
-    magnesium: 43
-    vitA: 42
-    phosphorus: 41
+    vitB12: 118
+    selenium: 105
+    vitA: 43
+    magnesium: 42
+    niacin: 41
+    phosphorus: 40
     vitK: 38
     vitC: 35
-    riboflavin: 33
-    vitB6: 27
-    choline: 26
-    iron: 26
-    pantothenicAcid: 25
+    riboflavin: 34
+    vitB6: 30
+    choline: 29
+    iron: 28
+    pantothenicAcid: 26
     copper: 20
-    potassium: 19
+    potassium: 18
     vitE: 17
     manganese: 17
     zinc: 15
-    folate: 13
-    vitD: 12
-    thiamin: 11
+    thiamin: 12
+    folate: 11
   processing:
-    minimallyProcessedPct: 88
+    minimallyProcessedPct: 89.8
     ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -240,7 +239,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

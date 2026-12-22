@@ -85,7 +85,7 @@ ingredients:
     item: Dijon mustard
     grams: 15
     milliliters: 14.7868
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp honey
@@ -129,16 +129,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2644
-    protein_g: 18.2
-    fat_g: 35.5
-    satFat_g: 7
+    energyKcal: 635
+    energyKj: 2658
+    protein_g: 18.3
+    fat_g: 35.8
+    satFat_g: 7.1
     carbs_g: 66.7
     fiber_g: 9.4
     sugar_g: 9.1
-    sodium_mg: 730
-    availableCarb_g: 57.3
+    sodium_mg: 775
+    availableCarb_g: 57.2
   glycemic:
     gi: 61
     gl: 35
@@ -161,19 +161,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.5
-    nr: 36.6
-    lim: 11.2
+    nrf: 25.3
+    nr: 36.7
+    lim: 11.4
     penalties:
       satFat: 5.6
-      freeSugar: 0.6
-      sodium: 5
+      freeSugar: 0.5
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,22 +184,22 @@ nutrition:
     copper: 71
     vitC: 36
     zinc: 35
+    magnesium: 34
     niacin: 33
-    magnesium: 33
     thiamin: 29
     phosphorus: 29
-    vitE: 25
+    vitE: 26
     calcium: 22
-    selenium: 22
     vitB6: 20
     iron: 20
+    selenium: 20
     riboflavin: 19
     pantothenicAcid: 19
     folate: 16
     potassium: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 88.8
+    minimallyProcessedPct: 89.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

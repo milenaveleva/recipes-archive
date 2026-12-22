@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: shelled hazelnuts
     grams: 100
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: baked
   - raw: 150 g wildflower honey
@@ -53,7 +53,7 @@ ingredients:
     item: whole-wheat flour
     grams: 16
     milliliters: 29.5736
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1 pinch salt
@@ -68,16 +68,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1091
-    protein_g: 5.5
-    fat_g: 8.3
-    satFat_g: 0.9
-    carbs_g: 44
-    fiber_g: 4.2
-    sugar_g: 20.5
+    energyKcal: 257
+    energyKj: 1075
+    protein_g: 5.4
+    fat_g: 8
+    satFat_g: 0.8
+    carbs_g: 44.5
+    fiber_g: 4.5
+    sugar_g: 20.6
     sodium_mg: 16
-    availableCarb_g: 39.8
+    availableCarb_g: 39.9
   glycemic:
     gi: 59
     gl: 23
@@ -99,28 +99,29 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.6
-    nr: 28.9
+    nrf: 17.1
+    nr: 28.5
     lim: 11.4
     penalties:
-      satFat: 1.6
-      freeSugar: 9.5
+      satFat: 1.5
+      freeSugar: 9.6
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "quick rolled oats"
         pct: 37
       - name: "shelled hazelnuts"
-        pct: 26
+        pct: 24
       - name: "dried cranberries"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 45
-    copper: 23
-    vitE: 21
+    manganese: 42
+    copper: 27
+    vitE: 17
     magnesium: 13
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -130,16 +131,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.65
+    load: 5.645
     ratios:
       oligos: 0.91
-      fructose: 5.195
+      fructose: 5.19
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.177
       gos_g: 0.096
-      excessFructose_g: 0.779
+      excessFructose_g: 0.778
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -148,12 +149,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

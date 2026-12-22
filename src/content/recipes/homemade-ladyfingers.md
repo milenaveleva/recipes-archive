@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 180
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 180 g honey
@@ -67,16 +67,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 680
-    protein_g: 5.5
-    fat_g: 3.1
+    energyKcal: 167
+    energyKj: 700
+    protein_g: 5.9
+    fat_g: 3.2
     satFat_g: 1
     carbs_g: 29.9
-    fiber_g: 1.8
-    sugar_g: 17
-    sodium_mg: 44
-    availableCarb_g: 28.1
+    fiber_g: 1.9
+    sugar_g: 16.8
+    sodium_mg: 45
+    availableCarb_g: 27.9
   glycemic:
     gi: 64
     gl: 18
@@ -98,26 +98,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.3
-    nr: 24.9
-    lim: 24.6
+    nrf: 1
+    nr: 25
+    lim: 24
     penalties:
       satFat: 3.1
-      freeSugar: 20.3
+      freeSugar: 19.8
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 40
       - name: "honey"
-        pct: 38
+        pct: 37
       - name: "egg yolks"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 16
-    choline: 12
+    manganese: 29
+    selenium: 23
+    choline: 13
+    riboflavin: 11
+    copper: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -127,15 +130,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.398
+    load: 7.396
     ratios:
-      oligos: 0.857
+      oligos: 0.852
       fructose: 6.962
       polyols: 0
       lactose: 0.017
     perServing:
-      fructan_g: 0.193
-      gos_g: 0.064
+      fructan_g: 0.192
+      gos_g: 0.063
       excessFructose_g: 1.044
       lactose_g: 0.017
       sorbitol_g: 0
@@ -148,7 +151,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

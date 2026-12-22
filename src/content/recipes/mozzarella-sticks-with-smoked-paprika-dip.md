@@ -62,7 +62,7 @@ ingredients:
     note: for deep-frying
     grams: 460.7
     milliliters: 500
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.1
     cooking: fried
@@ -135,11 +135,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2156
+    energyKcal: 514
+    energyKj: 2152
     protein_g: 26.2
     fat_g: 33
-    satFat_g: 10
+    satFat_g: 10.1
     carbs_g: 28.7
     fiber_g: 4.6
     sugar_g: 4.6
@@ -167,11 +167,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31
-    nr: 48
-    lim: 17.1
+    nrf: 31.2
+    nr: 48.4
+    lim: 17.3
     penalties:
-      satFat: 9.7
+      satFat: 9.8
       freeSugar: 0.7
       sodium: 6.7
     coverage: 1
@@ -179,15 +179,15 @@ nutrition:
       - name: "mozzarella"
         pct: 36
       - name: "whole-wheat breadcrumbs"
-        pct: 22
+        pct: 23
       - name: "sunflower oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 68
+    vitE: 53
     manganese: 53
-    vitE: 51
     calcium: 44
     phosphorus: 42
     riboflavin: 33
@@ -205,8 +205,8 @@ nutrition:
     vitB6: 14
     folate: 14
   processing:
-    minimallyProcessedPct: 35.9
-    ultraProcessedPct: 26.8
+    minimallyProcessedPct: 35.8
+    ultraProcessedPct: 26.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -232,7 +232,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

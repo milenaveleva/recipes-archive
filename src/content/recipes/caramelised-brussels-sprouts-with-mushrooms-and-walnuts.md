@@ -57,7 +57,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -111,11 +111,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 619
-    energyKj: 2589
+    energyKcal: 618
+    energyKj: 2585
     protein_g: 19
     fat_g: 46.7
-    satFat_g: 5
+    satFat_g: 5.2
     carbs_g: 41.4
     fiber_g: 16.2
     sugar_g: 14.8
@@ -143,11 +143,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.5
-    nr: 91.8
-    lim: 12.3
+    nrf: 79.8
+    nr: 92.3
+    lim: 12.5
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 0
       sodium: 8.2
     coverage: 1
@@ -156,18 +156,18 @@ nutrition:
         pct: 28
       - name: "extra virgin olive oil"
         pct: 21
-      - name: "sunflower oil"
-        pct: 20
+      - name: "Brussels sprouts"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 385
+    vitK: 386
     vitC: 289
     copper: 153
     manganese: 96
     selenium: 82
     riboflavin: 75
-    vitE: 67
+    vitE: 69
     pantothenicAcid: 60
     vitB6: 54
     thiamin: 45
@@ -209,7 +209,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

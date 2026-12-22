@@ -49,7 +49,7 @@ ingredients:
     item: sunflower oil
     grams: 170.5
     milliliters: 185
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 125 ml buttermilk
@@ -181,11 +181,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2240
+    energyKcal: 534
+    energyKj: 2235
     protein_g: 7.2
     fat_g: 44.7
-    satFat_g: 10.6
+    satFat_g: 10.8
     carbs_g: 28.3
     fiber_g: 2.2
     sugar_g: 17
@@ -212,11 +212,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.9
-    nr: 22
-    lim: 20.2
+    nrf: 2.1
+    nr: 22.4
+    lim: 20.4
     penalties:
-      satFat: 9.9
+      satFat: 10.1
       freeSugar: 5.3
       sodium: 4.9
     coverage: 1
@@ -230,7 +230,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 56
+    vitE: 58
     manganese: 24
     selenium: 14
     vitA: 12

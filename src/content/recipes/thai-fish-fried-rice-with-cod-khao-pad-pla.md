@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 400
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: high
     cooking: fried
   - raw: 160 g brown jasmine rice, dry
@@ -137,15 +137,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 707
-    energyKj: 2958
-    protein_g: 51.1
-    fat_g: 22.7
+    energyKcal: 695
+    energyKj: 2908
+    protein_g: 51
+    fat_g: 22.3
     satFat_g: 3.7
     carbs_g: 74
     fiber_g: 4.4
     sugar_g: 7
-    sodium_mg: 1915
+    sodium_mg: 1937
     availableCarb_g: 69.6
   glycemic:
     gi: 57
@@ -162,52 +162,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 30.4
-    nr: 45.8
-    lim: 15.4
+    nrf: 29.5
+    nr: 45.2
+    lim: 15.7
     penalties:
       satFat: 2.6
       freeSugar: 1
-      sodium: 11.8
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
         pct: 42
       - name: "cod fillet"
-        pct: 23
+        pct: 22
       - name: "sunflower oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 178
-    manganese: 116
-    vitB12: 88
-    vitB6: 65
-    niacin: 64
-    phosphorus: 64
-    vitK: 58
-    vitE: 55
-    choline: 52
-    magnesium: 52
-    copper: 47
-    thiamin: 45
-    riboflavin: 39
-    pantothenicAcid: 37
-    zinc: 34
-    potassium: 30
-    vitC: 26
-    iron: 20
-    folate: 19
-    vitA: 14
-    vitD: 13
+    manganese: 114
+    selenium: 58
+    vitK: 57
+    vitE: 54
+    magnesium: 49
+    copper: 40
+    niacin: 38
+    vitB6: 38
+    thiamin: 33
+    pantothenicAcid: 32
+    phosphorus: 31
+    riboflavin: 29
+    choline: 28
+    potassium: 28
+    zinc: 25
+    vitC: 24
+    vitB12: 19
+    iron: 19
+    folate: 16
+    vitA: 13
   processing:
     minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
@@ -241,6 +240,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

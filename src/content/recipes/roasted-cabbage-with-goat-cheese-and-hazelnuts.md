@@ -80,7 +80,7 @@ ingredients:
     note: for frying the sage
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.1
     cooking: fried
@@ -116,7 +116,7 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 559
+    energyKcal: 558
     energyKj: 2337
     protein_g: 20.9
     fat_g: 41.5
@@ -151,7 +151,7 @@ nutrition:
     nr: 53.7
     lim: 20.4
     penalties:
-      satFat: 13.4
+      satFat: 13.5
       freeSugar: 4.7
       sodium: 2.3
     coverage: 1
@@ -213,7 +213,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

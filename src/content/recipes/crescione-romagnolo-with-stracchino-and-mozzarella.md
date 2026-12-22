@@ -81,7 +81,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -106,16 +106,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 707
-    energyKj: 2960
+    energyKcal: 709
+    energyKj: 2968
     protein_g: 33.7
-    fat_g: 31.8
-    satFat_g: 1.4
-    carbs_g: 72
+    fat_g: 32.2
+    satFat_g: 8.2
+    carbs_g: 71.6
     fiber_g: 10.7
-    sugar_g: 0.8
-    sodium_mg: 754
-    availableCarb_g: 61.3
+    sugar_g: 0.4
+    sodium_mg: 852
+    availableCarb_g: 60.9
   glycemic:
     gi: 69
     gl: 42
@@ -123,29 +123,29 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 10
     category: general
     version: "2023"
-    coverage: 0.52
+    coverage: 0.76
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 3
-    band: low
-    nrf: 24.5
-    nr: 32.5
-    lim: 7.9
+    score: 2
+    band: poor
+    nrf: 20
+    nr: 34.5
+    lim: 14.5
     penalties:
-      satFat: 1.8
+      satFat: 7.6
       freeSugar: 0
-      sodium: 6.1
-    coverage: 0.52
+      sodium: 6.9
+    coverage: 0.76
     energySources:
       - name: "whole-wheat flour"
         pct: 52
@@ -158,19 +158,23 @@ nutrition:
   micronutrients:
     manganese: 156
     copper: 50
-    calcium: 44
-    selenium: 43
-    phosphorus: 36
+    selenium: 48
+    phosphorus: 47
+    calcium: 45
+    zinc: 42
+    thiamin: 34
     magnesium: 34
-    thiamin: 33
-    niacin: 31
-    zinc: 30
-    iron: 25
-    vitB6: 14
-    vitE: 11
-    potassium: 10
+    niacin: 32
+    riboflavin: 24
+    iron: 24
+    vitB12: 19
+    vitB6: 17
+    vitA: 15
+    vitE: 12
+    pantothenicAcid: 11
+    folate: 10
   processing:
-    minimallyProcessedPct: 60.9
+    minimallyProcessedPct: 60.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -178,23 +182,24 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.926
+    load: 4.76
     ratios:
       oligos: 4.759
       fructose: 0
       polyols: 0
-      lactose: 0.333
+      lactose: 0
     perServing:
       fructan_g: 1.073
       gos_g: 0.355
       excessFructose_g: 0
-      lactose_g: 0.333
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

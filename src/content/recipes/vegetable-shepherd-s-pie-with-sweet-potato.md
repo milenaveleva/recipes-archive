@@ -99,7 +99,7 @@ ingredients:
     item: sunflower oil
     grams: 28
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp paprika
@@ -194,11 +194,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1496
+    energyKcal: 357
+    energyKj: 1494
     protein_g: 15.8
     fat_g: 5.9
-    satFat_g: 0.6
+    satFat_g: 0.7
     carbs_g: 64.6
     fiber_g: 10.9
     sugar_g: 11.6
@@ -226,8 +226,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.7
-    nr: 63.9
+    nrf: 54.9
+    nr: 64.1
     lim: 9.2
     penalties:
       satFat: 0.9
@@ -244,7 +244,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 76
+    vitK: 77
     copper: 73
     manganese: 46
     vitC: 38
@@ -254,7 +254,7 @@ nutrition:
     pantothenicAcid: 27
     iron: 27
     potassium: 26
-    vitE: 23
+    vitE: 24
     riboflavin: 23
     niacin: 23
     phosphorus: 22
@@ -292,7 +292,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

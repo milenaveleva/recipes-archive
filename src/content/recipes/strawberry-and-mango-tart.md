@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 2 ripe mangoes
@@ -109,24 +109,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1169
-    protein_g: 4.7
+    energyKcal: 285
+    energyKj: 1190
+    protein_g: 5.2
     fat_g: 14.5
     satFat_g: 2
-    carbs_g: 35.8
-    fiber_g: 3.1
-    sugar_g: 19.7
-    sodium_mg: 28
-    availableCarb_g: 32.6
+    carbs_g: 35.7
+    fiber_g: 3.3
+    sugar_g: 19.5
+    sodium_mg: 29
+    availableCarb_g: 32.4
   glycemic:
-    gi: 61
+    gi: 60
     gl: 20
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 4
@@ -140,47 +140,48 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23
-    nr: 36.7
-    lim: 13.7
+    nrf: 23.1
+    nr: 36.6
+    lim: 13.5
     penalties:
       satFat: 3.5
-      freeSugar: 9.8
+      freeSugar: 9.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "plant-based whipping cream"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 41
     vitE: 26
     vitC: 25
-    copper: 12
+    copper: 22
     magnesium: 11
-    manganese: 10
+    selenium: 11
   processing:
-    minimallyProcessedPct: 78.2
-    ultraProcessedPct: 21.8
+    minimallyProcessedPct: 78.6
+    ultraProcessedPct: 21.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.808
+    load: 13.805
     ratios:
-      oligos: 1.794
+      oligos: 1.789
       fructose: 12.91
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.247
-      gos_g: 0.207
+      fructan_g: 0.246
+      gos_g: 0.206
       excessFructose_g: 1.937
       lactose_g: 0.001
       sorbitol_g: 0
@@ -194,7 +195,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 120
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 120 g whole-grain durum flour
@@ -56,16 +56,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 619
-    protein_g: 4
+    energyKcal: 152
+    energyKj: 635
+    protein_g: 4.4
     fat_g: 4.6
     satFat_g: 0.7
-    carbs_g: 24.2
-    fiber_g: 3.3
-    sugar_g: 2.5
+    carbs_g: 24.1
+    fiber_g: 3.5
+    sugar_g: 2.4
     sodium_mg: 1
-    availableCarb_g: 20.9
+    availableCarb_g: 20.7
   glycemic:
     gi: 63
     gl: 13
@@ -87,7 +87,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.9
+    nrf: 30.8
     nr: 33.1
     lim: 2.2
     penalties:
@@ -97,18 +97,21 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 37
       - name: "whole-grain durum flour"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 25
-    manganese: 21
-    magnesium: 11
-    copper: 10
+    manganese: 45
+    selenium: 31
+    copper: 17
+    niacin: 12
+    magnesium: 12
+    phosphorus: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -118,15 +121,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.662
+    load: 1.659
     ratios:
-      oligos: 1.662
+      oligos: 1.659
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.369
-      gos_g: 0.105
+      fructan_g: 0.368
+      gos_g: 0.104
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
@@ -137,7 +140,6 @@ nutrition:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: leeks
     grams: 170
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -114,87 +114,90 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 923
-    protein_g: 13
+    energyKcal: 233
+    energyKj: 975
+    protein_g: 13.3
     fat_g: 15.8
     satFat_g: 5.3
-    carbs_g: 6.6
-    fiber_g: 1.4
-    sugar_g: 2.9
-    sodium_mg: 548
-    availableCarb_g: 5.2
+    carbs_g: 9.5
+    fiber_g: 1.2
+    sugar_g: 2.7
+    sodium_mg: 556
+    availableCarb_g: 8.3
   glycemic:
-    gi: 25
-    gl: 1
+    gi: 44
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 17
   nutriScore:
     grade: C
-    points: 5
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 25.2
-    nr: 48.2
-    lim: 22.9
+    nrf: 26.1
+    nr: 48
+    lim: 21.9
     penalties:
-      satFat: 12.1
+      satFat: 11.5
       freeSugar: 0
-      sodium: 10.8
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 49
+        pct: 46
       - name: "cheddar"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 49
+    selenium: 50
     choline: 33
     riboflavin: 31
+    vitK: 30
     vitB12: 25
-    vitA: 20
-    pantothenicAcid: 20
+    vitA: 22
+    pantothenicAcid: 21
+    iron: 18
     phosphorus: 18
-    vitK: 16
-    iron: 14
+    vitB6: 15
+    manganese: 15
     zinc: 14
+    copper: 14
+    vitE: 13
+    folate: 13
     calcium: 13
-    vitE: 11
-    vitB6: 11
   processing:
-    minimallyProcessedPct: 73.6
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.693
+    load: 14.04
     ratios:
-      oligos: 8.1
+      oligos: 13.447
       fructose: 1.17
       polyols: 0
       lactose: 0.015
     perServing:
-      fructan_g: 1.572
-      gos_g: 0.055
+      fructan_g: 2.607
+      gos_g: 0.089
       excessFructose_g: 0.175
       lactose_g: 0.015
       sorbitol_g: 0

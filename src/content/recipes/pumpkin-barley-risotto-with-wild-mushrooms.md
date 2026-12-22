@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: wild mushrooms
     grams: 200
-    fdcId: 88658850
+    fdcId: 169403
     matchConfidence: high
     cooking: fried
     proxyOk: true
@@ -133,20 +133,20 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2239
-    protein_g: 18.8
-    fat_g: 22
+    energyKcal: 540
+    energyKj: 2258
+    protein_g: 17.5
+    fat_g: 21.9
     satFat_g: 4.8
-    carbs_g: 72.4
-    fiber_g: 8.7
-    sugar_g: 7
+    carbs_g: 74.7
+    fiber_g: 9
+    sugar_g: 6.9
     sodium_mg: 1278
-    availableCarb_g: 63.7
+    availableCarb_g: 65.7
   glycemic:
-    gi: 56
+    gi: 55
     gl: 36
-    giBand: medium
+    giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.5
-    nr: 44.6
-    lim: 15.1
+    nrf: 28.2
+    nr: 43.1
+    lim: 14.9
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 0.2
-      sodium: 10.4
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 22
       - name: "parmesan"
@@ -183,25 +183,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 63
-    manganese: 62
+    copper: 77
+    vitD: 71
+    manganese: 63
+    niacin: 59
     vitA: 48
-    niacin: 40
-    selenium: 32
-    magnesium: 31
-    phosphorus: 29
+    selenium: 34
+    phosphorus: 32
+    magnesium: 30
+    riboflavin: 26
+    thiamin: 24
+    zinc: 24
     vitE: 23
-    iron: 23
-    zinc: 21
-    thiamin: 19
-    potassium: 19
-    riboflavin: 17
-    vitB6: 17
+    iron: 20
+    vitB6: 19
+    potassium: 18
     calcium: 15
-    pantothenicAcid: 12
+    pantothenicAcid: 14
     vitC: 11
   processing:
-    minimallyProcessedPct: 89.1
+    minimallyProcessedPct: 89.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -209,19 +210,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.938
+    load: 17.215
     ratios:
       oligos: 14.771
-      fructose: 3.034
-      polyols: 4.586
-      lactose: 0.714
+      fructose: 0.034
+      polyols: 4.675
+      lactose: 0.179
     perServing:
       fructan_g: 3.416
       gos_g: 0.211
-      excessFructose_g: 0.455
-      lactose_g: 0.714
-      sorbitol_g: 0.016
-      mannitol_g: 0.901
+      excessFructose_g: 0.005
+      lactose_g: 0.179
+      sorbitol_g: 0.018
+      mannitol_g: 0.917
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

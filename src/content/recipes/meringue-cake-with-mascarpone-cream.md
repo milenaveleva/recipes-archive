@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 100
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp potato starch
@@ -98,16 +98,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 496
-    energyKj: 2077
-    protein_g: 9.7
-    fat_g: 34.6
-    satFat_g: 14.9
-    carbs_g: 39
-    fiber_g: 3.5
-    sugar_g: 32.4
+    energyKcal: 491
+    energyKj: 2056
+    protein_g: 9.5
+    fat_g: 34.3
+    satFat_g: 14.8
+    carbs_g: 39.6
+    fiber_g: 3.7
+    sugar_g: 32.5
     sodium_mg: 85
-    availableCarb_g: 35.5
+    availableCarb_g: 35.8
   glycemic:
     gi: 54
     gl: 19
@@ -115,7 +115,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: D
     points: 18
@@ -129,13 +129,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.4
-    nr: 27.5
-    lim: 27.9
+    nrf: -1.2
+    nr: 26.9
+    lim: 28.1
     penalties:
       satFat: 15
-      freeSugar: 12.2
-      sodium: 0.7
+      freeSugar: 12.3
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -147,34 +147,34 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 70
-    manganese: 61
-    vitE: 35
+    copper: 75
+    manganese: 57
+    vitE: 29
     magnesium: 21
-    iron: 19
-    riboflavin: 17
+    iron: 20
     vitA: 15
+    riboflavin: 15
     phosphorus: 13
-    zinc: 12
-    selenium: 12
+    zinc: 13
+    selenium: 13
     vitB12: 10
   processing:
-    minimallyProcessedPct: 38.2
-    ultraProcessedPct: 38.6
+    minimallyProcessedPct: 37.6
+    ultraProcessedPct: 39
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.518
+    load: 11.516
     ratios:
-      oligos: 1.15
+      oligos: 1.147
       fructose: 10.466
       polyols: 0
       lactose: 0.952
     perServing:
-      fructan_g: 0.123
+      fructan_g: 0.122
       gos_g: 0.143
       excessFructose_g: 1.57
       lactose_g: 0.952
@@ -187,6 +187,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

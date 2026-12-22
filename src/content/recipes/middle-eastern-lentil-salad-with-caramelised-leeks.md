@@ -31,7 +31,7 @@ ingredients:
     item: leeks
     note: about 300 g trimmed
     grams: 300
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     cooking: fried
   - raw: 150 g feta cheese
@@ -151,24 +151,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2762
-    protein_g: 27.4
+    energyKcal: 682
+    energyKj: 2853
+    protein_g: 27.9
     fat_g: 37.3
     satFat_g: 9.1
-    carbs_g: 59.4
-    fiber_g: 12.7
-    sugar_g: 10.5
-    sodium_mg: 1284
-    availableCarb_g: 46.7
+    carbs_g: 64.5
+    fiber_g: 12.2
+    sugar_g: 10.2
+    sodium_mg: 1298
+    availableCarb_g: 52.2
   glycemic:
-    gi: 34
-    gl: 16
+    gi: 42
+    gl: 22
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 63
   nutriScore:
     grade: B
     points: 2
@@ -176,24 +176,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 3
     band: low
-    nrf: 24.1
-    nr: 39.5
-    lim: 15.4
+    nrf: 24.7
+    nr: 39.7
+    lim: 15
     penalties:
-      satFat: 6.9
+      satFat: 6.6
       freeSugar: 0.1
-      sodium: 8.5
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 18
       - name: "feta cheese"
@@ -201,29 +201,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 123
-    copper: 90
-    manganese: 75
-    thiamin: 52
-    folate: 52
+    vitK: 147
+    copper: 98
+    manganese: 88
+    folate: 59
+    thiamin: 54
     riboflavin: 42
+    vitB6: 41
+    iron: 41
     zinc: 38
-    vitC: 35
-    vitB6: 35
-    phosphorus: 35
-    iron: 34
-    pantothenicAcid: 30
+    phosphorus: 36
+    vitC: 31
+    pantothenicAcid: 31
     vitB12: 26
+    vitE: 23
     calcium: 23
-    vitE: 21
-    magnesium: 18
-    potassium: 18
-    niacin: 16
-    choline: 14
-    vitA: 13
-    selenium: 12
+    magnesium: 22
+    niacin: 18
+    vitA: 16
+    potassium: 16
+    choline: 15
+    selenium: 14
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -231,15 +231,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.521
+    load: 27.958
     ratios:
-      oligos: 15.771
+      oligos: 25.207
       fructose: 5.489
       polyols: 0.001
       lactose: 0.011
     perServing:
-      fructan_g: 2.776
-      gos_g: 0.749
+      fructan_g: 4.604
+      gos_g: 0.809
       excessFructose_g: 0.823
       lactose_g: 0.011
       sorbitol_g: 0
@@ -255,7 +255,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

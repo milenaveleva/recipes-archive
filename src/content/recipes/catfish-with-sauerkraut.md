@@ -67,7 +67,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 600 g sauerkraut, rinsed
@@ -98,11 +98,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 975
+    energyKcal: 232
+    energyKj: 972
     protein_g: 13.7
     fat_g: 15.4
-    satFat_g: 2
+    satFat_g: 2.2
     carbs_g: 11.6
     fiber_g: 6.2
     sugar_g: 4.3
@@ -130,13 +130,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 72.3
-    lim: 29.5
+    nrf: 43.3
+    nr: 73.2
+    lim: 29.9
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0
-      sodium: 25.1
+      sodium: 25.2
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -149,7 +149,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 77
-    vitE: 37
+    vitE: 39
     vitC: 26
     vitB6: 25
     copper: 24
@@ -167,7 +167,7 @@ nutrition:
     vitA: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

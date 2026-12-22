@@ -45,7 +45,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 50
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 50 g walnuts
@@ -127,30 +127,30 @@ ingredients:
     item: quark
     note: optional, to serve
     grams: 100
-    fdcId: 91000076
+    fdcId: 83120174
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1264
-    protein_g: 8.8
-    fat_g: 25.1
+    energyKcal: 305
+    energyKj: 1274
+    protein_g: 8.3
+    fat_g: 25.3
     satFat_g: 5.2
-    carbs_g: 13.5
-    fiber_g: 5.8
+    carbs_g: 13.8
+    fiber_g: 6.3
     sugar_g: 4.7
-    sodium_mg: 6
-    availableCarb_g: 7.7
+    sodium_mg: 5
+    availableCarb_g: 7.5
   glycemic:
-    gi: 37
+    gi: 36
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 39
   nutriScore:
     grade: D
     points: 14
@@ -164,11 +164,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
-    nr: 46.5
-    lim: 10.1
+    nrf: 37.5
+    nr: 47.5
+    lim: 10
     penalties:
-      satFat: 8.7
+      satFat: 8.6
       freeSugar: 1.3
       sodium: 0.1
     coverage: 0.9
@@ -177,31 +177,32 @@ nutrition:
         pct: 19
       - name: "sunflower seeds"
         pct: 16
-      - name: "dark chocolate"
+      - name: "almonds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 62
-    manganese: 44
-    vitE: 38
+    copper: 72
+    manganese: 51
+    vitE: 41
     magnesium: 30
+    zinc: 17
     iron: 16
-    zinc: 14
-    thiamin: 13
-    phosphorus: 13
+    phosphorus: 15
+    thiamin: 14
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 83.5
-    ultraProcessedPct: 16.5
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 16.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.455
+    load: 1.456
     ratios:
-      oligos: 1.085
+      oligos: 1.086
       fructose: 0.684
       polyols: 0.056
       lactose: 0

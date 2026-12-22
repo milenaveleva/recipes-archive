@@ -41,7 +41,7 @@ ingredients:
     item: Dijon mustard
     grams: 15
     milliliters: 14.7868
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch black pepper
@@ -84,16 +84,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1749
-    protein_g: 35.9
-    fat_g: 16.7
-    satFat_g: 5.1
-    carbs_g: 29.9
+    energyKcal: 425
+    energyKj: 1778
+    protein_g: 36.1
+    fat_g: 17.2
+    satFat_g: 5.2
+    carbs_g: 29.8
     fiber_g: 4.1
     sugar_g: 5.7
-    sodium_mg: 676
-    availableCarb_g: 25.8
+    sodium_mg: 766
+    availableCarb_g: 25.7
   glycemic:
     gi: 47
     gl: 12
@@ -116,17 +116,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.2
-    nr: 52.5
-    lim: 14.3
+    nrf: 37.4
+    nr: 52.4
+    lim: 15
     penalties:
-      satFat: 6.2
+      satFat: 6.1
       freeSugar: 1.1
-      sodium: 7
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 51
+        pct: 50
       - name: "slices whole-wheat bread"
         pct: 36
       - name: "semi-fat quark"
@@ -134,12 +134,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 116
+    selenium: 113
     vitK: 73
     riboflavin: 73
-    choline: 68
+    choline: 67
     vitB12: 66
-    manganese: 61
+    manganese: 60
     pantothenicAcid: 51
     phosphorus: 45
     zinc: 33
@@ -148,23 +148,23 @@ nutrition:
     folate: 29
     thiamin: 27
     vitB6: 26
-    iron: 25
+    iron: 26
     vitE: 22
     calcium: 21
     niacin: 19
-    magnesium: 18
+    magnesium: 19
     vitD: 14
     potassium: 10
   processing:
-    minimallyProcessedPct: 51.8
-    ultraProcessedPct: 36.2
+    minimallyProcessedPct: 53.6
+    ultraProcessedPct: 35.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.202
+    load: 6.203
     ratios:
       oligos: 0.896
       fructose: 4.56

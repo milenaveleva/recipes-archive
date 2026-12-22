@@ -93,7 +93,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp salt
@@ -138,7 +138,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 293
-    energyKj: 1228
+    energyKj: 1226
     protein_g: 9.4
     fat_g: 15.7
     satFat_g: 2.1
@@ -169,11 +169,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.6
-    nr: 86.5
-    lim: 20.9
+    nrf: 65.7
+    nr: 86.8
+    lim: 21
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0.6
       sodium: 16.8
     coverage: 1
@@ -192,7 +192,7 @@ nutrition:
     manganese: 48
     copper: 41
     vitA: 39
-    vitE: 25
+    vitE: 26
     vitB6: 23
     thiamin: 19
     potassium: 18

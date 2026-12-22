@@ -50,7 +50,7 @@ ingredients:
     unit: medium
     item: pickled gherkins
     grams: 105
-    fdcId: 83130246
+    fdcId: 82011004
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice (1 small lemon)
@@ -107,16 +107,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 912
-    protein_g: 13.7
-    fat_g: 0.8
+    energyKcal: 217
+    energyKj: 908
+    protein_g: 13.8
+    fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 41.6
+    carbs_g: 40.6
     fiber_g: 7.9
-    sugar_g: 5.6
-    sodium_mg: 964
-    availableCarb_g: 33.7
+    sugar_g: 4.7
+    sodium_mg: 963
+    availableCarb_g: 32.7
   glycemic:
     gi: 30
     gl: 10
@@ -124,28 +124,28 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -3
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.81
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 7
     band: high
-    nrf: 53.2
-    nr: 73.1
-    lim: 19.9
+    nrf: 55.8
+    nr: 75.8
+    lim: 20
     penalties:
       satFat: 0.3
       freeSugar: 0.4
-      sodium: 19.2
+      sodium: 19.3
     coverage: 0.81
     energySources:
       - name: "brown lentils"
@@ -157,22 +157,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 108
-    copper: 38
-    manganese: 37
-    folate: 34
-    vitA: 32
-    thiamin: 26
-    vitC: 25
-    iron: 20
+    vitK: 127
+    manganese: 36
+    folate: 35
+    copper: 35
+    vitA: 34
+    thiamin: 31
+    vitC: 24
+    iron: 19
+    pantothenicAcid: 16
     vitB6: 16
-    zinc: 16
-    pantothenicAcid: 15
+    zinc: 15
     phosphorus: 13
     potassium: 11
     choline: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 95.8
+    minimallyProcessedPct: 96.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -180,19 +181,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.8
+    load: 9.273
     ratios:
       oligos: 8.602
-      fructose: 2.063
-      polyols: 0.333
+      fructose: 1.013
+      polyols: 0.33
       lactose: 0
     perServing:
       fructan_g: 1.441
       gos_g: 0.507
-      excessFructose_g: 0.309
+      excessFructose_g: 0.152
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.067
+      mannitol_g: 0.066
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

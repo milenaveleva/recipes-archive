@@ -731,7 +731,7 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   172232: [{ to: 171317, when: /\bdried\b/i }],
   167714: [{ to: 170148, when: /\bhemp\b/i }],
   84001971: [{ to: 172470, when: /\bpeanut butter\b/i }],
-  174294: [{ to: 172470, when: /\b(unsalted|no salt|without salt|salt-free)\b/i }],
+  174294: [{ to: 172470, unless: /\bsalted\b/i }], // salted smooth peanut butter only when named
   170053: [{ to: 168570, when: /\bdried (red )?chil/i }],
   170935: [{ to: 82011069, when: /\bfresh\b|\bleaves\b/i, unless: /\b(dried|ground|rubbed)\b/i }],
   // Salt and plain yogurt: the plain record over a variant listed under the same name.
@@ -762,7 +762,7 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   89000119: [{ to: 169738, unless: /\bmacaroni\b/i }],
   170027: [{ to: 170026, unless: /\brusset\b|\bbaking potato|\bidaho\b/i }], // russet → Potatoes, flesh and skin
   2346403: [{ to: 170026, unless: /\b(gold|golden|yukon|yellow)\b/i }], // gold → Potatoes, flesh and skin
-  170489: [{ to: 81006048, when: /\bkabocha\b/i }], // Squash, winter, all varieties → kabocha
+  170489: [{ to: 81006048, when: /\bkabocha\b/i }, { to: 168448, when: /\bpumpkin\b/i }], // Squash, winter, all varieties → kabocha, pumpkin
   172469: [{ to: 172470, unless: /\bchunk|\bcrunch/i }], // chunky → smooth peanut butter
   173474: [{ to: 173475, unless: /\bpeppermint\b/i }], // peppermint → spearmint, the plain mint
   9000130: [{ to: 171583, unless: /\b(low|reduced)[- ](sodium|salt)\b|\bno[- ]salt\b|\bunsalted\b/i }], // → the house vegetable broth
@@ -770,6 +770,62 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   87006298: [{ to: 169205, unless: /\bmarinated\b|\bjar(red)?\b/i }], // Artichoke, marinated → Artichokes, raw
   9000123: [{ to: 173756, unless: /\brice\b|\bpasta\b|\borzo\b/i }], // Chickpea rice → Chickpeas
   168556: [{ to: 9000121 }], // Catsup → Ketchup, unsweetened
+  // A second record of a food the recipes already use, kept for the variant only when the line names it.
+  173417: [{ to: 172179, unless: /\blight\b|low[- ]?fat|\blean\b|\b1 ?%/i }], // lowfat cottage cheese → creamed
+  170271: [{ to: 170273, when: /\bdark chocolate\b/i }], // dark chocolate 45-59 % → 70-85 %
+  170272: [{ to: 170273, when: /\bdark chocolate\b/i }], // dark chocolate 60-69 % → 70-85 %
+  95567626: [{ to: 170273, when: /\bdark chocolate\b/i, unless: /\b[45]\d ?%/i }], // dark chocolate about 50 % → 70-85 %
+  168585: [{ to: 170170, when: /\b(desiccated|shredded|grated)\b/i }], // creamed coconut → desiccated coconut
+  172234: [{ to: 82011013, when: /\bdijon\b/i }], // yellow mustard → Dijon (French) mustard
+  83170364: [{ to: 82011013, when: /\bdijon\b/i }], // smooth mustard → Dijon (French) mustard
+  81017071: [{ to: 170938, unless: /\bground\b/i }], // Thyme, ground → Spices, thyme, dried
+  748236: [{ to: 172184, when: /\byolks?\b/i }], // Eggs, Grade A, egg yolk → Egg, yolk, raw
+  82011194: [{ to: 174531, when: /\bfish sauce\b/i }], // Nuoc mam → Sauce, fish
+  83170379: [{ to: 175042, when: /\bfresh\b/i }, { to: 175043 }], // Yeast, dried → compressed yeast on a fresh-yeast line, else active dry
+  83120354: [{ to: 82012524, when: /\bgorgonzola\b/i }], // Danish blue → Gorgonzola
+  170903: [{ to: HOUSE_FOODS.greekYogurt, unless: /low[- ]?fat|\blight\b|non-?fat|fat-free|\b[0-2](\.\d)? ?%/i }],
+  94967865: [{ to: 169246, unless: /\bfrozen\b/i }], // Leek deep-frozen → Leeks, raw
+  169249: [{ to: 84009788, when: /\bmixed (salad )?(leaves|greens|salad)\b|\bsalad leaves\b/i }], // green leaf lettuce → mixed leaves
+  86000635: [{ to: 174216, unless: /\b(canned|tinned)\b/i }], // Mussels, canned → Mussel, blue, raw
+  168458: [{ to: 82020987, when: /\bnori\b/i }], // Laver, raw → dried laver (nori)
+  169918: [{ to: 169097, unless: /\bflorida\b/i }], // Oranges, Florida → all commercial varieties
+  88658850: [{ to: 168580, when: /\boyster mushrooms?\b/i }, { to: 169403, when: /\bwild mushrooms?\b/i }], // tian xi gu → oyster; wild-mushroom lines → maitake
+  84006328: [{ to: 91000296, when: /\bparsley roots?\b/i }], // Parsnip → Root parsley
+  9000158: [{ to: 81006019, when: /\bpea shoots?\b/i }], // Sunflower sprouts → Pea shoots
+  332791: [{ to: 82013033, unless: /\b(stuffed|pimiento|pimento)\b/i }], // Manzanilla stuffed → green olive in brine
+  167706: [{ to: 169641, unless: /\b(reduced|low)[- ]sugar\b|\bno[- ]added[- ]sugar\b|\bsugar[- ]free\b|\bfruit spread\b/i }], // reduced-sugar jam only when named
+  91000076: [{ to: 83120174, unless: /\b(semi|half)[- ]fat\b|\b10 ?%/i }], // Quark 10 % fat → Quark
+  85000070: [{ to: 83120174, when: /\bquark\b|\btúró\b/i, unless: /\bfull[- ]fat\b|\b40 ?%|\bbars?\b/i }], // full-fat curds → Quark
+  85000071: [{ to: 95583803, when: /\blow[- ]fat\b|\blean\b|\bskim/i }, { to: 91000076, when: /\b(semi|half)[- ]fat\b/i }, { to: 83120174 }], // curds ≤ 10 % fidm
+  169813: [{ to: 96122410, when: /\bsmoked\b/i }, { to: 175167 }], // smoked sockeye → Salmon, smoked; a fillet line → Salmon, Atlantic, raw
+  171316: [{ to: 88713412, when: /\bstar anise\b/i }], // anise seed → star anise
+  81014026: [{ to: 171017, unless: /\bmid[- ]oleic\b/i }], // mid-oleic → the house sunflower oil
+  171604: [{ to: 9000165, when: /\btabasco\b/i }], // canned hot chili sauce → Louisiana hot sauce
+  174523: [{ to: 9000165, when: /\btabasco\b|\bhot sauce\b/i }], // barbecue sauce → Louisiana hot sauce
+  88976827: [{ to: 86000483, when: /\bice cream\b/i }], // ice-cream lines share one cream record
+  84004004: [{ to: 91003786, when: /\bwhole/i }], // Flour, spelt → wholegrain spelt flour
+  169750: [{ to: 169697, unless: /\bwhite\b/i }], // white whole-grain cornmeal → yellow
+  168885: [{ to: 89034247, when: /\bwhole/i }], // dark rye flour → wholegrain rye flour
+  172688: [{ to: 174091, when: /\bbaguettes?\b/i }], // whole-wheat bread → whole-wheat french bread
+  86000688: [{ to: 174091, when: /\bwhole/i }], // white baguette → whole-wheat french bread
+  81001079: [{ to: HOUSE_FOODS.wholeWheatBreadcrumbs, when: /\bwhole/i, unless: /\bpanko\b/i }],
+  89000111: [{ to: HOUSE_FOODS.wholeWheatFlour, unless: /\bgraham\b/i }], // graham flour → whole wheat flour
+  94720223: [{ to: 89000113, when: /\bwhole/i }], // durum semolina → whole wheat semolina
+  88221195: [{ to: 170005, when: /\bspring onions?\b|\bscallions?\b/i }], // Scallion sauce → spring onions
+  172197: [{ to: 95710049, when: /\bfresh\b/i }, { to: 87000098, unless: /\b(hard|aged|mature)\b/i }], // hard goat cheese → fresh / soft
+  94741502: [{ to: HOUSE_FOODS.redWineVinegar, unless: /\bherb/i }], // herb vinegar → the house wine vinegar
+  89000929: [{ to: HOUSE_FOODS.redWineVinegar }], // Vinegar, wine vinegar → the house wine vinegar
+  84008933: [{ to: 82011041, when: /\bvegetable\b/i }], // Stock, dry powder or cube → dehydrated vegetable broth
+  168546: [{ to: 82020275, when: /\broasted\b/i }], // canned red peppers → the roasted red pepper record
+  170583: [{ to: 170582, when: /\bhazelnut butter\b/i }], // dry-roasted hazelnuts → the hazelnut-butter record
+  2779261: [{ to: 81001157, when: /\bbrown rice flour\b/i }, { to: 84003990, when: /\bgluten[- ]free\b.*\bflour\b/i }],
+  173904: [{ to: 82032140, when: /\bquick/i }], // oats, regular and quick → oat flakes
+  88214562: [{ to: 84003239, when: /\bcouscous\b/i }], // Dry lily bulb → Couscous
+  83140132: [{ to: 168155, when: /\bzest\b/i }], // lime flesh weighed with peel → Limes, raw
+  81007117: [{ to: 168164, when: /\bgolden\b|\bsultanas?\b/i }, { to: 168165 }], // Raisins → golden / dark seedless
+  89000541: [{ to: 84006159, when: /\brapeseed\b/i }], // cooking-oil blend → rapeseed oil
+  94730274: [{ to: 172751, when: /\bcroutons?\b/i }], // Seasoned salt → Croutons, plain
+  94383025: [{ to: 170580, when: /\bcoconut cream\b/i }], // Coconut milk → coconut cream
 };
 
 /**
@@ -839,6 +895,79 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   95579158: 169410, // Tahini (no density) → Seeds, sesame butter, tahini
   89034236: 81006019, // Pea shoot → Pea shoots
   89000433: 173933, // Apple juice, unsweetened, vitamin c (no density) → Apple juice, canned or bottled, unsweetened
+  86001692: 9000101, // Almond drink, unfortified → Milk, almond, unsweetened, unfortified
+  88553650: 170567, // Almond Slices (Raw) → Nuts, almonds
+  84000091: 171688, // Apple, fuji, unpeeled → Apples, raw, with skin
+  83170355: 172804, // Baking powder → Leavening agents, baking powder, straight phosphate
+  172803: 172804, // Baking powder, sodium aluminum sulfate → straight phosphate
+  84008029: 86001958, // Sauce, pasta, basil pesto → Pesto, basil (alla genovese)
+  82020066: 169214, // Corn, sweet, canned, drained → Corn, sweet, yellow, canned, whole kernel, drained solids
+  168397: 169214, // Corn, sweet, canned, rinsed → Corn, sweet, yellow, canned, whole kernel, drained solids
+  82002006: 170491, // Carrot juice, pure juice → Carrot juice, canned
+  96122100: 175165, // Catfish, raw → Fish, catfish, channel, raw
+  81006183: 84009190, // Tomato, cherry, red → Tomato, cherry, raw
+  84002982: 170580, // Coconut, cream, regular fat → Nuts, coconut cream, raw
+  171955: 95401253, // Fish, cod, Atlantic, raw → Cod, fresh, raw
+  2758997: 175036, // Tortilla, corn, shelf stable → Tortillas, corn
+  86000704: 170170, // Coconut, desiccated → Nuts, coconut meat, dried (desiccated)
+  94458793: 170170, // Coconut meat, grated, dried → Nuts, coconut meat, dried (desiccated)
+  94118662: 173941, // Apricot dried → Apricots, dried
+  92013069: 82018071, // Espresso, single → Espresso coffee
+  172885: 171606, // Soup, stock, fish → Fish broth
+  93000514: 175042, // Yeast, baker's, compressed (BR) → Leavening agents, yeast, compressed
+  81017082: 175042, // Yeast, baker's, fresh (JP) → Leavening agents, yeast, compressed
+  96162410: 82012123, // Cheese, Grana Padano (IT) → Grana Padano cheese
+  88152656: 173033, // Grapefruit → Grapefruit, raw
+  86000054: 174683, // Grapes, raw → Grapes, red or green
+  86001764: 171304, // Yogurt, Greek style, 10 % fat → Yogurt, Greek, plain, whole milk
+  81006010: 169961, // Green beans (JP) → Beans, snap, green, raw
+  88084189: 170392, // Kimchi, Korean → Cabbage, kimchi
+  88433061: 81016025, // Mirin → Mirin, hon-mirin
+  170845: 83120360, // Cheese, mozzarella, whole milk → Cheese, Mozzarella, fresh (the ball the recipes mean)
+  96164820: 83120360, // Mozzarella, cow milk (no saturated-fat value) → Cheese, Mozzarella, fresh
+  81006291: 169957, // Mung bean sprouts (JP) → Mung beans, sprouted, raw
+  84006198: 169094, // Olive, green or black, drained → Olives, ripe, canned
+  84008026: 174529, // Sauce, oyster, commercial → Sauce, oyster
+  84001301: 2685572, // Bok choy, raw → Cabbage, bok choy, raw
+  88699855: 2685572, // Pak-choi → Cabbage, bok choy, raw
+  83130531: 82020170, // Tomato puree (UK) → Tomato puree, canned
+  96006670: 82020170, // Tomato passata → Tomato puree, canned
+  170460: 82020170, // Tomato products, canned, puree, without salt → Tomato puree, canned
+  82013195: 169928, // Peach, yellow-flesh, without skin → Peaches, yellow, raw
+  88004037: 169928, // Peach → Peaches, yellow, raw
+  86001730: 84000379, // Barley, pearled → Barley, pearl, uncooked
+  89028923: 169124, // Pineapple, with skin → Pineapple, raw
+  86001751: 169336, // Cabbage, pointed, Danish → Cabbage, common (pointed types)
+  96006590: 82026264, // Potato gnocchi (IT) → Gnocchi, from potato
+  81006240: 169276, // Radish, red (JP) → Radishes, raw
+  82015021: 170190, // Chestnut, grilled → Nuts, chestnuts, roasted
+  88493240: 169247, // Romaine Lettuce (TW) → Lettuce, cos or romaine
+  83170043: 171016, // Oil, sesame (UK) → Oil, sesame, salad or cooking
+  81004033: 82020906, // Tofu, silken (JP) → Tofu, silky
+  86001552: 96122410, // Salmon, cold-smoked → Salmon, smoked
+  82011086: 170495, // Spirulina, dried (FR) → Seaweed, spirulina, dried
+  82020256: 169384, // Tomato, dried, in oil → Tomatoes, sun-dried, packed in oil
+  84006189: 171017, // Oil, sunflower (AU) → Oil, sunflower, linoleic
+  168400: 2710826, // Corn, sweet, frozen kernels → Corn, sweet, kernels, raw
+  89000363: 2710826, // Sweet corn kernels (FI) → Corn, sweet, kernels, raw
+  84002015: 169975, // Cabbage, white → Cabbage, raw
+  86001723: 91003786, // Spelt flour, wholemeal (DK) → Spelt flour wholegrain
+  89031226: 91003786, // Spelt flour, whole meal (FI) → Spelt flour wholegrain
+  168893: 790085, // Wheat flour, whole-grain → Flour, whole wheat, unenriched
+  87004500: 790085, // Grains, wheat flour, whole wheat → Flour, whole wheat, unenriched
+  87007258: 174081, // Tortilla, whole grain (CA) → Tortillas, whole wheat
+  94969080: 170581, // Hazelnut (DE) → Nuts, hazelnuts or filberts
+  86000825: 173709, // Tuna, canned in water (DK) → Fish, tuna, light, canned in water
+  85014282: 172238, // Capers, pickled in vinegar → Capers, canned
+  88312153: 171333, // Rosemary powder → Spices, rosemary, dried
+  83130246: 82011004, // Gherkins, pickled, drained → Gherkin, pickled in vinegar
+  170687: 89000161, // Buckwheat flour, whole-groat → Flour, buckwheat
+  92010133: 175040, // Baking soda (NO) → Leavening agents, baking soda
+  87006291: 82019865, // Kefir, 2-3.9% M.F. → Milk kefir
+  95027329: 174183, // Anchovies, canned in oil (PT) → Fish, anchovy, canned in oil
+  84008212: 170556, // Seed, pumpkin, hulled & dried → Seeds, pumpkin seed kernels, dried
+  81017077: 171317, // Basil, dried, ground → Spices, basil, dried
+  94181361: 174290, // Tofu (DE) → Tofu, extra firm
 };
 
 /** Dry/raw record and its cooked or canned counterpart, for converting a cooked staple to dry by dry matter. */

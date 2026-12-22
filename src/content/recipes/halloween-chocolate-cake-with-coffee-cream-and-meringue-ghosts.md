@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1½ tsp baking powder
@@ -83,7 +83,7 @@ ingredients:
     unit: g
     item: sunflower oil
     grams: 130
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 65 ml brewed espresso
@@ -231,19 +231,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 721
-    energyKj: 3018
-    protein_g: 17.9
-    fat_g: 38.1
-    satFat_g: 11
-    carbs_g: 82.3
-    fiber_g: 5.7
+    energyKcal: 724
+    energyKj: 3029
+    protein_g: 18.3
+    fat_g: 38.4
+    satFat_g: 11.2
+    carbs_g: 81.8
+    fiber_g: 7.1
     sugar_g: 57.2
     sodium_mg: 513
-    availableCarb_g: 76.6
+    availableCarb_g: 74.7
   glycemic:
     gi: 58
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: portion
@@ -262,17 +262,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.9
-    nr: 29.9
+    nrf: 7.1
+    nr: 32.2
     lim: 25
     penalties:
-      satFat: 7.6
-      freeSugar: 14.3
+      satFat: 7.7
+      freeSugar: 14.2
       sodium: 3.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 24
+        pct: 23
       - name: "dark chocolate"
         pct: 19
       - name: "plant-based whipping cream"
@@ -280,43 +280,43 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 104
-    manganese: 81
-    vitE: 60
-    selenium: 38
+    copper: 105
+    manganese: 76
+    vitE: 62
+    magnesium: 35
     phosphorus: 35
-    magnesium: 30
-    riboflavin: 26
-    iron: 26
-    zinc: 26
+    iron: 30
+    zinc: 27
+    riboflavin: 25
+    selenium: 24
     vitB12: 19
     pantothenicAcid: 15
     calcium: 13
     potassium: 13
     thiamin: 12
-    vitB6: 12
     folate: 12
+    niacin: 11
+    vitB6: 11
     vitA: 10
-    niacin: 10
   processing:
-    minimallyProcessedPct: 55.7
-    ultraProcessedPct: 36
+    minimallyProcessedPct: 55.9
+    ultraProcessedPct: 35.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.325
+    load: 22.275
     ratios:
-      oligos: 2.645
-      fructose: 19.722
+      oligos: 2.685
+      fructose: 19.653
       polyols: 0
       lactose: 2.559
     perServing:
-      fructan_g: 0.284
-      gos_g: 0.343
-      excessFructose_g: 2.958
+      fructan_g: 0.293
+      gos_g: 0.346
+      excessFructose_g: 2.948
       lactose_g: 2.559
       sorbitol_g: 0
       mannitol_g: 0
@@ -329,12 +329,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

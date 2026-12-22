@@ -33,7 +33,7 @@ ingredients:
     item: rapeseed or sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 89000541
+    fdcId: 84006159
     matchConfidence: medium
     cooking: fried
   - raw: 500 ml boiling water
@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: pickled gherkins
     grams: 200
-    fdcId: 83130246
+    fdcId: 82011004
     matchConfidence: high
     cooking: raw
   - raw: 5 g dill, fresh
@@ -165,29 +165,29 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 566
-    energyKj: 2368
-    protein_g: 21.8
-    fat_g: 16.5
+    energyKj: 2369
+    protein_g: 21.9
+    fat_g: 16.4
     satFat_g: 2.5
-    carbs_g: 85.9
+    carbs_g: 85
     fiber_g: 11.9
-    sugar_g: 8.6
+    sugar_g: 7.7
     sodium_mg: 467
-    availableCarb_g: 74
+    availableCarb_g: 73.1
   glycemic:
-    gi: 57
+    gi: 58
     gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.91
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -196,11 +196,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 42.7
-    lim: 5.8
+    nrf: 37.2
+    nr: 43.2
+    lim: 6
     penalties:
-      satFat: 2.2
+      satFat: 2.5
       freeSugar: 0
       sodium: 3.6
     coverage: 0.91
@@ -214,25 +214,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 86
+    copper: 83
     manganese: 60
     vitB6: 53
-    vitC: 46
-    iron: 31
-    thiamin: 30
+    vitC: 45
+    vitK: 39
+    thiamin: 35
+    iron: 29
     potassium: 29
     phosphorus: 28
-    zinc: 25
+    magnesium: 24
+    zinc: 24
     folate: 22
-    magnesium: 22
-    niacin: 20
-    riboflavin: 19
+    niacin: 21
     vitE: 18
-    vitK: 17
-    pantothenicAcid: 16
+    riboflavin: 18
+    pantothenicAcid: 17
     vitB12: 12
+    calcium: 10
   processing:
-    minimallyProcessedPct: 93.4
+    minimallyProcessedPct: 93.6
     ultraProcessedPct: 5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -240,16 +241,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.468
+    load: 6.966
     ratios:
       oligos: 6.331
-      fructose: 1.268
-      polyols: 0.027
+      fructose: 0.268
+      polyols: 0.024
       lactose: 0.978
     perServing:
       fructan_g: 1.013
       gos_g: 0.496
-      excessFructose_g: 0.19
+      excessFructose_g: 0.04
       lactose_g: 0.978
       sorbitol_g: 0
       mannitol_g: 0.005
@@ -257,13 +258,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

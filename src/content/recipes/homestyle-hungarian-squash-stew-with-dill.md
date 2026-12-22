@@ -64,7 +64,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp sweet paprika
@@ -139,8 +139,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 770
+    energyKcal: 183
+    energyKj: 768
     protein_g: 7
     fat_g: 9
     satFat_g: 1
@@ -171,13 +171,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 123.6
-    nr: 140.4
-    lim: 16.8
+    nrf: 124.2
+    nr: 141.3
+    lim: 17.1
     penalties:
-      satFat: 2.6
+      satFat: 2.8
       freeSugar: 0
-      sodium: 14.2
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -194,7 +194,7 @@ nutrition:
     manganese: 42
     copper: 36
     riboflavin: 35
-    vitE: 32
+    vitE: 33
     folate: 25
     potassium: 24
     vitA: 19

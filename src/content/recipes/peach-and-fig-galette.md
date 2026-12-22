@@ -77,7 +77,7 @@ ingredients:
     quantity: 3
     item: peaches
     grams: 450
-    fdcId: 88004037
+    fdcId: 169928
     matchConfidence: high
     cooking: baked
   - raw: 2 figs
@@ -100,42 +100,42 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1152
+    energyKcal: 276
+    energyKj: 1155
     protein_g: 6.7
-    fat_g: 12.1
-    satFat_g: 2
-    carbs_g: 37.4
-    fiber_g: 5.9
-    sugar_g: 9
+    fat_g: 12.2
+    satFat_g: 1.9
+    carbs_g: 36.7
+    fiber_g: 5
+    sugar_g: 11.4
     sodium_mg: 33
-    availableCarb_g: 30.7
+    availableCarb_g: 31.4
   glycemic:
     gi: 67
-    gl: 20
+    gl: 21
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 81
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.7
-    nr: 33.8
-    lim: 6.2
+    nrf: 25.2
+    nr: 31.3
+    lim: 6.1
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 2.1
       sodium: 0.5
     coverage: 1
@@ -145,55 +145,53 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "peaches"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 56
-    copper: 25
-    vitE: 18
+    manganese: 55
+    copper: 24
     selenium: 18
+    vitE: 16
+    niacin: 14
+    thiamin: 13
     magnesium: 13
-    thiamin: 12
-    niacin: 12
     phosphorus: 12
     zinc: 12
-    iron: 11
   processing:
     minimallyProcessedPct: 99.2
     ultraProcessedPct: 0.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.058
+    load: 4.109
     ratios:
-      oligos: 3.147
-      fructose: 2.711
-      polyols: 0.694
+      oligos: 3.027
+      fructose: 1.211
+      polyols: 0.794
       lactose: 0.159
     perServing:
-      fructan_g: 0.66
+      fructan_g: 0.636
       gos_g: 0.132
-      excessFructose_g: 0.407
+      excessFructose_g: 0.182
       lactose_g: 0.159
-      sorbitol_g: 0.15
-      mannitol_g: 0.128
+      sorbitol_g: 0.225
+      mannitol_g: 0.093
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

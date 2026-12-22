@@ -72,7 +72,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 60 g honey, for the cooking water
@@ -110,8 +110,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1137
+    energyKcal: 271
+    energyKj: 1135
     protein_g: 5
     fat_g: 18
     satFat_g: 2.4
@@ -142,11 +142,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.6
-    nr: 31.3
-    lim: 6.7
+    nrf: 24.8
+    nr: 31.7
+    lim: 6.8
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 0.2
       sodium: 2.2
     coverage: 1
@@ -160,7 +160,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 27
+    vitE: 28
     thiamin: 17
     pantothenicAcid: 15
     niacin: 14

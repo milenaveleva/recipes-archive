@@ -52,7 +52,7 @@ ingredients:
     item: sunflower oil
     grams: 18.4
     milliliters: 20
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried rosemary
@@ -87,11 +87,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 722
+    energyKcal: 172
+    energyKj: 720
     protein_g: 9
     fat_g: 5.1
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 26.1
     fiber_g: 6.4
     sugar_g: 1.8
@@ -119,17 +119,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.1
-    nr: 54
-    lim: 7.9
+    nrf: 46.4
+    nr: 54.5
+    lim: 8.1
     penalties:
-      satFat: 1.5
+      satFat: 1.7
       freeSugar: 0.2
       sodium: 6.2
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 71
+        pct: 72
       - name: "sunflower oil"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)

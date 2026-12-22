@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: mozzarella cheese
     grams: 200
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 40 g Parmesan cheese
@@ -122,24 +122,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1433
-    energyKj: 5996
-    protein_g: 68.8
-    fat_g: 61.9
-    satFat_g: 29.9
-    carbs_g: 151.1
+    energyKcal: 1391
+    energyKj: 5821
+    protein_g: 65.2
+    fat_g: 60.1
+    satFat_g: 29.7
+    carbs_g: 148.7
     fiber_g: 20.3
     sugar_g: 0.9
-    sodium_mg: 2707
-    availableCarb_g: 130.8
+    sodium_mg: 2616
+    availableCarb_g: 128.4
   glycemic:
-    gi: 66
+    gi: 67
     gl: 86
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 98
   nutriScore:
     grade: D
     points: 17
@@ -155,45 +155,45 @@ nutrition:
     score: 2
     band: poor
     nrf: 15.8
-    nr: 34.5
-    lim: 18.6
+    nr: 34.7
+    lim: 18.9
     penalties:
-      satFat: 10.4
+      satFat: 10.7
       freeSugar: 0
       sodium: 8.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 47
       - name: "mozzarella cheese"
-        pct: 21
+        pct: 18
       - name: "burrata"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 319
-    selenium: 115
-    copper: 99
-    phosphorus: 98
-    zinc: 92
+    copper: 98
+    selenium: 95
     thiamin: 91
-    calcium: 75
-    magnesium: 73
+    phosphorus: 91
+    zinc: 90
+    magnesium: 72
     niacin: 71
-    vitB12: 59
-    riboflavin: 52
-    iron: 47
-    vitA: 41
-    vitB6: 40
-    pantothenicAcid: 32
-    folate: 31
-    vitK: 29
-    vitE: 26
+    calcium: 64
+    riboflavin: 61
+    vitA: 52
+    vitB12: 45
+    iron: 45
+    vitB6: 43
+    pantothenicAcid: 34
+    folate: 34
+    vitE: 27
+    vitK: 27
     potassium: 18
-    choline: 12
+    choline: 10
   processing:
-    minimallyProcessedPct: 60.6
+    minimallyProcessedPct: 62.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -218,6 +218,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

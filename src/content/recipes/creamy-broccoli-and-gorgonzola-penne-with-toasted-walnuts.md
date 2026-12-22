@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: gorgonzola
     grams: 120
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: boiled
   - raw: 150 ml plant-based cooking cream
@@ -124,15 +124,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 944
-    energyKj: 3951
-    protein_g: 38.7
-    fat_g: 58.2
-    satFat_g: 18.1
+    energyKcal: 930
+    energyKj: 3891
+    protein_g: 38.1
+    fat_g: 57
+    satFat_g: 16.5
     carbs_g: 75
     fiber_g: 13
     sugar_g: 6.6
-    sodium_mg: 1931
+    sodium_mg: 1625
     availableCarb_g: 61.4
   glycemic:
     gi: 44
@@ -144,59 +144,59 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 4
     band: low
-    nrf: 29.7
-    nr: 48.2
-    lim: 18.5
+    nrf: 31.9
+    nr: 48.3
+    lim: 16.5
     penalties:
-      satFat: 9.6
+      satFat: 8.9
       freeSugar: 0
-      sodium: 8.9
-    coverage: 1
+      sodium: 7.6
+    coverage: 0.89
     energySources:
       - name: "whole-wheat penne"
         pct: 30
       - name: "gorgonzola"
-        pct: 22
+        pct: 21
       - name: "walnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 158
-    selenium: 136
-    vitK: 128
+    selenium: 128
+    vitK: 126
     vitC: 119
-    copper: 96
-    phosphorus: 59
-    zinc: 56
-    vitE: 50
-    riboflavin: 49
-    calcium: 46
+    copper: 97
+    phosphorus: 58
+    zinc: 51
+    vitE: 48
+    niacin: 46
+    riboflavin: 44
     magnesium: 43
-    vitB6: 39
-    niacin: 38
-    folate: 38
-    pantothenicAcid: 37
-    thiamin: 34
-    vitA: 31
-    vitB12: 25
-    iron: 24
-    potassium: 17
+    calcium: 41
+    pantothenicAcid: 40
+    vitB6: 40
+    folate: 39
+    thiamin: 35
+    vitA: 33
+    iron: 25
+    vitB12: 18
+    potassium: 18
   processing:
-    minimallyProcessedPct: 60
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 60.9
+    ultraProcessedPct: 12.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -48,7 +48,7 @@ ingredients:
     item: whole-wheat flour
     grams: 40
     milliliters: 73.934
-    fdcId: 87004500
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 2 large red onions
@@ -168,24 +168,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 747
-    energyKj: 3124
-    protein_g: 40.2
+    energyKcal: 751
+    energyKj: 3142
+    protein_g: 40.5
     fat_g: 25
     satFat_g: 8.6
     carbs_g: 99.6
-    fiber_g: 18.6
-    sugar_g: 16
+    fiber_g: 18.7
+    sugar_g: 15.9
     sodium_mg: 828
-    availableCarb_g: 80.9
+    availableCarb_g: 81
   glycemic:
     gi: 43
-    gl: 34
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 47
   nutriScore:
     grade: A
     points: -2
@@ -200,9 +200,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.7
+    nrf: 38.8
     nr: 49.9
-    lim: 11.2
+    lim: 11.1
     penalties:
       satFat: 5.8
       freeSugar: 0.6
@@ -218,27 +218,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 81
-    copper: 72
+    manganese: 87
+    copper: 73
+    selenium: 62
     riboflavin: 59
-    selenium: 58
     vitB12: 57
     folate: 44
-    magnesium: 43
+    magnesium: 44
     phosphorus: 43
-    zinc: 40
-    vitB6: 39
-    iron: 39
+    zinc: 42
+    iron: 40
     vitE: 38
+    vitB6: 38
     calcium: 36
     potassium: 32
-    thiamin: 30
+    thiamin: 31
     pantothenicAcid: 30
     choline: 26
     vitK: 22
     vitA: 20
     vitC: 18
-    niacin: 12
+    niacin: 13
   processing:
     minimallyProcessedPct: 91
     ultraProcessedPct: 0
@@ -248,15 +248,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.737
+    load: 25.753
     ratios:
-      oligos: 23.686
+      oligos: 23.703
       fructose: 1.427
       polyols: 0.059
       lactose: 2.616
     perServing:
-      fructan_g: 4.324
-      gos_g: 1.103
+      fructan_g: 4.327
+      gos_g: 1.104
       excessFructose_g: 0.214
       lactose_g: 2.616
       sorbitol_g: 0.012

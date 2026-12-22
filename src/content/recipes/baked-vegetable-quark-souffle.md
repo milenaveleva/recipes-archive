@@ -22,7 +22,7 @@ ingredients:
     item: quark
     note: túró
     grams: 500
-    fdcId: 85000070
+    fdcId: 83120174
     matchConfidence: medium
     cooking: baked
   - raw: 4 eggs
@@ -102,16 +102,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 431
-    energyKj: 1802
-    protein_g: 21.8
-    fat_g: 34.4
-    satFat_g: 19
-    carbs_g: 8.9
+    energyKcal: 294
+    energyKj: 1229
+    protein_g: 31.4
+    fat_g: 14.9
+    satFat_g: 7.3
+    carbs_g: 9
     fiber_g: 1.1
-    sugar_g: 6
-    sodium_mg: 890
-    availableCarb_g: 7.4
+    sugar_g: 6.8
+    sodium_mg: 910
+    availableCarb_g: 7.5
   glycemic:
     gi: 10
     gl: 1
@@ -121,85 +121,85 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 13
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 22.3
-    nr: 53.4
-    lim: 31.1
+    score: 7
+    band: high
+    nrf: 51.8
+    nr: 77.7
+    lim: 25.8
     penalties:
-      satFat: 22.1
+      satFat: 12.4
       freeSugar: 0
-      sodium: 9
+      sodium: 13.5
     coverage: 1
     energySources:
-      - name: "quark"
-        pct: 53
       - name: "trappista cheese"
-        pct: 23
+        pct: 33
+      - name: "quark"
+        pct: 31
       - name: "eggs"
-        pct: 17
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 96
     riboflavin: 59
-    vitC: 56
-    vitA: 52
-    vitB12: 39
+    vitC: 57
+    vitB12: 44
+    phosphorus: 41
     selenium: 35
-    phosphorus: 32
-    calcium: 28
+    vitA: 30
+    calcium: 30
+    folate: 29
+    zinc: 27
+    pantothenicAcid: 24
     choline: 23
-    folate: 22
-    pantothenicAcid: 21
-    zinc: 20
-    vitB6: 16
-    vitE: 15
+    vitB6: 19
+    copper: 19
+    vitE: 12
     iron: 11
     magnesium: 11
     manganese: 11
     potassium: 10
-    copper: 10
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 35.3
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.05
+    load: 5.812
     ratios:
       oligos: 1.95
       fructose: 0.083
       polyols: 0.067
-      lactose: 4
+      lactose: 4.762
     perServing:
       fructan_g: 0.382
       gos_g: 0.008
       excessFructose_g: 0.012
-      lactose_g: 4
+      lactose_g: 4.762
       sorbitol_g: 0.013
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

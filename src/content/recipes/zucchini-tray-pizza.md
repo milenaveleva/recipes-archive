@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 300
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 100 g whole-grain spelt flour
@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 100
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp honey
@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 20
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp rapeseed oil
@@ -127,7 +127,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 250
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: juice of 1 small lemon
@@ -159,30 +159,30 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 823
-    energyKj: 3443
-    protein_g: 32.9
-    fat_g: 44.7
-    satFat_g: 11.7
-    carbs_g: 77.9
-    fiber_g: 10.1
-    sugar_g: 6.1
-    sodium_mg: 858
-    availableCarb_g: 67.9
+    energyKcal: 834
+    energyKj: 3490
+    protein_g: 29.1
+    fat_g: 46.1
+    satFat_g: 20.4
+    carbs_g: 80.7
+    fiber_g: 10.3
+    sugar_g: 5.4
+    sodium_mg: 980
+    availableCarb_g: 70.4
   glycemic:
-    gi: 66
-    gl: 45
+    gi: 57
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 2
   nutriScore:
-    grade: C
-    points: 4
+    grade: D
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -191,17 +191,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 31
-    lim: 14.1
+    nrf: 14.6
+    nr: 32.3
+    lim: 17.7
     penalties:
-      satFat: 9.2
+      satFat: 12.2
       freeSugar: 0.4
-      sodium: 4.5
-    coverage: 0.77
+      sodium: 5.1
+    coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 41
+        pct: 42
       - name: "plain cream cheese"
         pct: 21
       - name: "mozzarella"
@@ -209,27 +209,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 171
-    copper: 81
-    selenium: 56
-    vitK: 38
-    phosphorus: 33
-    zinc: 32
-    magnesium: 31
-    thiamin: 30
-    niacin: 29
-    iron: 29
+    vitA: 38
+    riboflavin: 37
+    vitK: 36
+    magnesium: 33
+    vitB12: 27
+    vitE: 25
     calcium: 25
-    vitA: 19
-    vitE: 19
-    potassium: 17
-    pantothenicAcid: 16
-    vitB6: 16
-    vitC: 15
-    riboflavin: 14
-    folate: 12
+    iron: 25
+    zinc: 25
+    phosphorus: 21
+    folate: 17
+    selenium: 16
+    potassium: 15
+    pantothenicAcid: 14
+    vitC: 13
+    vitB6: 13
+    thiamin: 12
+    manganese: 11
   processing:
-    minimallyProcessedPct: 59.7
+    minimallyProcessedPct: 59.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -237,18 +236,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.545
+    load: 9.388
     ratios:
-      oligos: 7.546
+      oligos: 7.599
       fructose: 1.796
-      polyols: 0.003
-      lactose: 2.199
+      polyols: 0
+      lactose: 1.782
     perServing:
-      fructan_g: 1.539
-      gos_g: 0.421
+      fructan_g: 1.549
+      gos_g: 0.427
       excessFructose_g: 0.269
-      lactose_g: 2.199
-      sorbitol_g: 0.001
+      lactose_g: 1.782
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -260,7 +259,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: mozzarella cheese
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 30 g grated parmesan cheese
@@ -93,18 +93,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 603
-    energyKj: 2523
-    protein_g: 28.3
-    fat_g: 26.7
-    satFat_g: 12.2
-    carbs_g: 65.4
+    energyKcal: 577
+    energyKj: 2413
+    protein_g: 26.1
+    fat_g: 25.5
+    satFat_g: 12.1
+    carbs_g: 63.9
     fiber_g: 7.1
     sugar_g: 13.7
-    sodium_mg: 861
-    availableCarb_g: 58.3
+    sodium_mg: 804
+    availableCarb_g: 56.8
   glycemic:
-    gi: 50
+    gi: 51
     gl: 29
     giBand: low
     glBand: medium
@@ -113,57 +113,57 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 58.2
-    lim: 16.3
+    nrf: 43.1
+    nr: 59.6
+    lim: 16.6
     penalties:
-      satFat: 10.1
+      satFat: 10.5
       freeSugar: 0
-      sodium: 6.2
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 36
+        pct: 38
       - name: "mozzarella cheese"
-        pct: 31
+        pct: 28
       - name: "canola oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 138
-    calcium: 43
-    vitB12: 37
-    phosphorus: 34
-    selenium: 28
-    zinc: 26
-    riboflavin: 25
-    vitB6: 23
-    vitA: 20
-    vitE: 20
-    manganese: 20
+    calcium: 36
+    riboflavin: 31
+    vitB12: 29
+    phosphorus: 29
+    vitA: 26
+    vitB6: 25
+    zinc: 25
+    vitE: 21
+    manganese: 19
     copper: 18
     magnesium: 17
     potassium: 17
-    iron: 13
-    folate: 12
-    vitK: 11
+    selenium: 15
+    folate: 14
+    pantothenicAcid: 12
+    iron: 12
     thiamin: 11
-    pantothenicAcid: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 22.2
+    minimallyProcessedPct: 23.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

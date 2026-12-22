@@ -23,7 +23,7 @@ ingredients:
     item: whole-wheat couscous
     note: dry
     grams: 160
-    fdcId: 88214562
+    fdcId: 84003239
     matchConfidence: medium
     cooking: boiled
   - raw: 1 medium red bell pepper (about 250 g)
@@ -62,7 +62,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground chili
@@ -118,66 +118,71 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1577
-    protein_g: 11.2
-    fat_g: 14.5
-    satFat_g: 1.5
-    carbs_g: 66.9
-    fiber_g: 23.3
-    sugar_g: 8.6
-    sodium_mg: 646
-    availableCarb_g: 42.4
+    energyKcal: 456
+    energyKj: 1907
+    protein_g: 12
+    fat_g: 14.9
+    satFat_g: 1.6
+    carbs_g: 72.9
+    fiber_g: 6.1
+    sugar_g: 8.2
+    sodium_mg: 582
+    availableCarb_g: 65.5
   glycemic:
-    gi: 62
-    gl: 26
+    gi: 59
+    gl: 39
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 87
   nutriScore:
-    grade: A
-    points: -6
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 9
-    band: excellent
-    nrf: 101.4
-    nr: 110.8
-    lim: 9.4
+    score: 7
+    band: high
+    nrf: 65.5
+    nr: 72.8
+    lim: 7.3
     penalties:
-      satFat: 2
+      satFat: 1.8
       freeSugar: 0
-      sodium: 7.5
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "whole-wheat couscous"
-        pct: 54
+        pct: 62
       - name: "sunflower oil"
-        pct: 32
+        pct: 26
       - name: "red bell pepper"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 169
     vitE: 53
-    iron: 27
-    potassium: 26
-    vitB6: 25
+    manganese: 39
+    vitB6: 30
+    copper: 30
+    niacin: 26
+    pantothenicAcid: 23
     vitA: 22
-    riboflavin: 15
-    magnesium: 12
-    manganese: 12
-    folate: 11
+    riboflavin: 19
+    thiamin: 15
+    magnesium: 15
+    folate: 14
+    phosphorus: 14
+    iron: 13
+    potassium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -187,15 +192,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.402
+    load: 11.06
     ratios:
-      oligos: 7.052
+      oligos: 10.71
       fructose: 0.447
       polyols: 0.254
       lactose: 0
     perServing:
-      fructan_g: 1.326
-      gos_g: 0.085
+      fructan_g: 2.18
+      gos_g: 0.34
       excessFructose_g: 0.067
       lactose_g: 0
       sorbitol_g: 0.051
@@ -204,9 +209,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

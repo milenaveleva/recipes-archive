@@ -45,7 +45,7 @@ ingredients:
     item: Dijon mustard
     grams: 15
     milliliters: 14.7868
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 60 ml reduced-fat coconut milk
@@ -70,7 +70,7 @@ ingredients:
     quantity: 1
     item: whole-wheat baguette
     grams: 250
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -88,7 +88,7 @@ ingredients:
     unit: g
     item: pea shoots
     grams: 20
-    fdcId: 9000158
+    fdcId: 81006019
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -112,24 +112,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 782
-    protein_g: 9.3
-    fat_g: 9.9
-    satFat_g: 2.7
-    carbs_g: 15.5
-    fiber_g: 3
-    sugar_g: 1.9
-    sodium_mg: 236
-    availableCarb_g: 12.5
+    energyKcal: 185
+    energyKj: 772
+    protein_g: 8.1
+    fat_g: 9.3
+    satFat_g: 2.5
+    carbs_g: 17.5
+    fiber_g: 2.4
+    sugar_g: 0.6
+    sodium_mg: 234
+    availableCarb_g: 15
   glycemic:
-    gi: 63
-    gl: 8
+    gi: 65
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 3
@@ -143,17 +143,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.4
-    nr: 45.6
-    lim: 14.2
+    nrf: 26.2
+    nr: 38.7
+    lim: 12.5
     penalties:
-      satFat: 7.3
-      freeSugar: 1.4
+      satFat: 6.9
+      freeSugar: 0.1
       sodium: 5.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 42
+        pct: 40
       - name: "eggs"
         pct: 29
       - name: "ripe avocado"
@@ -161,42 +161,38 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 37
-    manganese: 33
-    riboflavin: 19
-    pantothenicAcid: 19
-    choline: 18
-    copper: 17
-    vitE: 13
-    vitK: 13
-    thiamin: 13
-    phosphorus: 13
-    folate: 12
+    selenium: 39
+    riboflavin: 21
+    folate: 19
+    vitK: 17
+    thiamin: 17
+    choline: 17
+    pantothenicAcid: 15
+    copper: 15
     vitB12: 12
-    niacin: 11
-    vitB6: 11
-    zinc: 11
-    iron: 10
+    phosphorus: 11
+    niacin: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 54.1
-    ultraProcessedPct: 42.1
-    band: highly-processed
+    minimallyProcessedPct: 56.3
+    ultraProcessedPct: 0
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 3.31
+    load: 1.661
     ratios:
-      oligos: 1.575
-      fructose: 2.493
-      polyols: 0.028
-      lactose: 0.003
+      oligos: 1.586
+      fructose: 0.12
+      polyols: 0.029
+      lactose: 0
     perServing:
-      fructan_g: 0.304
+      fructan_g: 0.306
       gos_g: 0.06
-      excessFructose_g: 0.374
-      lactose_g: 0.003
+      excessFructose_g: 0.018
+      lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -215,7 +211,6 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

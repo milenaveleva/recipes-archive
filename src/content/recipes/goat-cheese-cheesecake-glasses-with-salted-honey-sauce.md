@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: fresh goat cheese
     grams: 40
-    fdcId: 172197
+    fdcId: 95710049
     matchConfidence: high
     cooking: raw
   - raw: 30 g honey
@@ -94,16 +94,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 995
-    energyKj: 4163
-    protein_g: 20.2
-    fat_g: 77.8
-    satFat_g: 25.2
+    energyKcal: 941
+    energyKj: 3937
+    protein_g: 16.5
+    fat_g: 73.4
+    satFat_g: 22.2
     carbs_g: 58.6
     fiber_g: 5.1
     sugar_g: 42
-    sodium_mg: 423
-    availableCarb_g: 53.6
+    sodium_mg: 417
+    availableCarb_g: 53.5
   glycemic:
     gi: 56
     gl: 30
@@ -114,7 +114,7 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -125,57 +125,55 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1
-    nr: 23.1
-    lim: 22.1
+    nrf: 0
+    nr: 21.8
+    lim: 21.8
     penalties:
-      satFat: 12.7
-      freeSugar: 7.6
+      satFat: 11.8
+      freeSugar: 8
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "oat biscuits"
-        pct: 25
+        pct: 27
       - name: "cream cheese"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 59
-    vitA: 37
-    riboflavin: 31
-    copper: 29
-    magnesium: 25
-    calcium: 23
-    phosphorus: 22
-    vitK: 17
-    iron: 16
-    selenium: 12
-    pantothenicAcid: 11
-    manganese: 11
-    zinc: 10
+    vitA: 29
+    magnesium: 23
+    vitK: 16
+    calcium: 15
+    copper: 15
+    iron: 14
+    riboflavin: 12
+    pantothenicAcid: 10
+    phosphorus: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 29.5
-    ultraProcessedPct: 14.5
+    minimallyProcessedPct: 31.1
+    ultraProcessedPct: 15.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.517
+    load: 15.51
     ratios:
       oligos: 2.422
       fructose: 12.975
       polyols: 0
-      lactose: 2.662
+      lactose: 2.648
     perServing:
       fructan_g: 0.144
       gos_g: 0.382
       excessFructose_g: 1.946
-      lactose_g: 2.662
+      lactose_g: 2.648
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -187,6 +185,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 200
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -85,24 +85,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1169
-    protein_g: 11.1
-    fat_g: 22.4
-    satFat_g: 4.1
-    carbs_g: 10.5
+    energyKcal: 303
+    energyKj: 1269
+    protein_g: 10.2
+    fat_g: 25.5
+    satFat_g: 5.3
+    carbs_g: 10.6
     fiber_g: 0.9
-    sugar_g: 6.4
-    sodium_mg: 1183
+    sugar_g: 6.8
+    sodium_mg: 1184
     availableCarb_g: 9.6
   glycemic:
-    gi: 16
-    gl: 2
+    gi: 14
+    gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 41
+    measuredGiPct: 0
   nutriScore:
     grade: C
     points: 5
@@ -115,36 +115,35 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.5
-    nr: 35.4
-    lim: 25.9
+    nrf: 2.1
+    nr: 27.9
+    lim: 25.8
     penalties:
-      satFat: 7.3
+      satFat: 8.7
       freeSugar: 0.1
-      sodium: 18.4
+      sodium: 17
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 64
+        pct: 59
       - name: "Greek yogurt"
-        pct: 26
+        pct: 32
       - name: "cucumber"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 31
-    selenium: 24
-    riboflavin: 22
-    vitB12: 22
+    vitB12: 31
+    riboflavin: 26
     vitE: 20
-    pantothenicAcid: 18
+    selenium: 19
+    pantothenicAcid: 15
     phosphorus: 14
-    vitA: 11
-    calcium: 11
     vitC: 10
+    calcium: 10
     copper: 10
   processing:
     minimallyProcessedPct: 100
@@ -152,20 +151,20 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.792
+    load: 4.48
     ratios:
       oligos: 1.805
       fructose: 1.189
       polyols: 0.75
-      lactose: 2.92
+      lactose: 2.608
     perServing:
       fructan_g: 0.354
       gos_g: 0.007
       excessFructose_g: 0.178
-      lactose_g: 2.92
+      lactose_g: 2.608
       sorbitol_g: 0
       mannitol_g: 0.15
     method: FODMAP v1 (Varney 2017 cut-offs)

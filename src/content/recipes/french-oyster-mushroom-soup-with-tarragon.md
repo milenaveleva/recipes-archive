@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: oyster mushrooms
     grams: 500
-    fdcId: 88658850
+    fdcId: 168580
     matchConfidence: high
     cooking: fried
   - raw: 2 shallots
@@ -145,19 +145,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1041
-    protein_g: 8.3
-    fat_g: 21.7
-    satFat_g: 2.9
-    carbs_g: 9.7
-    fiber_g: 3.4
-    sugar_g: 6.3
-    sodium_mg: 676
-    availableCarb_g: 6.3
+    energyKcal: 263
+    energyKj: 1099
+    protein_g: 6.8
+    fat_g: 21.6
+    satFat_g: 2.8
+    carbs_g: 14.2
+    fiber_g: 3.5
+    sugar_g: 4.8
+    sodium_mg: 698
+    availableCarb_g: 10.2
   glycemic:
-    gi: 27
-    gl: 2
+    gi: 28
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
@@ -177,52 +177,61 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 42.8
-    lim: 18.2
+    nrf: 24
+    nr: 41.4
+    lim: 17.4
     penalties:
-      satFat: 5.9
+      satFat: 5.4
       freeSugar: 0.5
-      sodium: 11.8
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 45
       - name: "plant-based cooking cream"
-        pct: 31
+        pct: 29
       - name: "oyster mushrooms"
-        pct: 11
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    copper: 44
+    niacin: 37
+    riboflavin: 36
+    pantothenicAcid: 34
     vitE: 31
-    iron: 13
+    thiamin: 17
+    phosphorus: 16
+    vitB6: 15
+    potassium: 15
+    manganese: 15
+    iron: 14
+    folate: 12
+    zinc: 12
     vitK: 11
-    potassium: 11
-    copper: 11
-    magnesium: 10
+    choline: 11
   processing:
-    minimallyProcessedPct: 65.2
-    ultraProcessedPct: 30.5
-    band: highly-processed
+    minimallyProcessedPct: 67.1
+    ultraProcessedPct: 28.9
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.023
+    load: 12.332
     ratios:
       oligos: 11.826
-      fructose: 7.883
-      polyols: 0.759
-      lactose: 1.75
+      fructose: 0.383
+      polyols: 0.629
+      lactose: 0
     perServing:
       fructan_g: 2.14
       gos_g: 0.225
-      excessFructose_g: 1.183
-      lactose_g: 1.75
-      sorbitol_g: 0.04
-      mannitol_g: 0.264
+      excessFructose_g: 0.058
+      lactose_g: 0
+      sorbitol_g: 0.052
+      mannitol_g: 0.2
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

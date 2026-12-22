@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: oyster mushrooms
     grams: 300
-    fdcId: 88658850
+    fdcId: 168580
     matchConfidence: high
     cooking: baked
   - raw: 180 g Camembert (2 × 90 g)
@@ -122,24 +122,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 816
-    energyKj: 3415
-    protein_g: 31.5
-    fat_g: 50.3
-    satFat_g: 20.1
-    carbs_g: 66.8
-    fiber_g: 11.1
-    sugar_g: 12.1
-    sodium_mg: 662
-    availableCarb_g: 55.7
+    energyKcal: 833
+    energyKj: 3484
+    protein_g: 29.7
+    fat_g: 50.1
+    satFat_g: 20
+    carbs_g: 72.2
+    fiber_g: 11.3
+    sugar_g: 10.3
+    sodium_mg: 687
+    availableCarb_g: 60.3
   glycemic:
-    gi: 67
-    gl: 37
+    gi: 65
+    gl: 39
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 3
@@ -152,49 +152,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 5
-    band: moderate
-    nrf: 32
-    nr: 48
-    lim: 16
+    score: 4
+    band: low
+    nrf: 31.7
+    nr: 47.4
+    lim: 15.7
     penalties:
-      satFat: 12.3
+      satFat: 12
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "Camembert"
         pct: 36
       - name: "baby red potatoes"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 158
-    copper: 58
+    copper: 98
+    riboflavin: 82
+    pantothenicAcid: 74
+    niacin: 72
+    vitB6: 63
+    phosphorus: 59
     vitA: 56
-    vitB6: 54
     vitC: 53
-    potassium: 48
-    phosphorus: 44
-    riboflavin: 43
+    potassium: 52
+    folate: 45
+    zinc: 43
     calcium: 40
-    pantothenicAcid: 39
-    magnesium: 33
-    zinc: 33
-    folate: 32
-    manganese: 32
-    iron: 31
+    thiamin: 39
+    manganese: 39
+    selenium: 36
+    iron: 33
+    magnesium: 32
     vitE: 29
-    selenium: 29
-    niacin: 27
     vitB12: 27
-    thiamin: 24
-    choline: 13
+    choline: 26
   processing:
-    minimallyProcessedPct: 63.5
+    minimallyProcessedPct: 64.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -202,19 +202,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32
+    load: 26.372
     ratios:
       oligos: 25.422
-      fructose: 10.145
-      polyols: 0.911
-      lactose: 2.1
+      fructose: 1.145
+      polyols: 0.755
+      lactose: 0
     perServing:
       fructan_g: 4.978
       gos_g: 0.107
-      excessFructose_g: 1.522
-      lactose_g: 2.1
-      sorbitol_g: 0.048
-      mannitol_g: 0.316
+      excessFructose_g: 0.172
+      lactose_g: 0
+      sorbitol_g: 0.062
+      mannitol_g: 0.24
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

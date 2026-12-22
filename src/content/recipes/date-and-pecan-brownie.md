@@ -45,12 +45,11 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 50 g dark chocolate, unsweetened
+  - raw: 50 g sugar-free dark chocolate
     group: Main ingredients
     quantity: 50
     unit: g
-    item: dark chocolate
-    note: unsweetened
+    item: sugar-free dark chocolate
     grams: 50
     fdcId: 167568
     matchConfidence: medium
@@ -110,7 +109,7 @@ nutrition:
         pct: 52
       - name: "pecans"
         pct: 17
-      - name: "dark chocolate"
+      - name: "sugar-free dark chocolate"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28

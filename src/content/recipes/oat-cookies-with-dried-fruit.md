@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 220
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 14 tbsp extra virgin olive oil
@@ -105,16 +105,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 837
-    protein_g: 3.2
-    fat_g: 10.6
-    satFat_g: 1.5
-    carbs_g: 24.8
+    energyKcal: 203
+    energyKj: 849
+    protein_g: 3.4
+    fat_g: 10.7
+    satFat_g: 1.6
+    carbs_g: 24.7
     fiber_g: 2.3
-    sugar_g: 9.4
+    sugar_g: 9.3
     sodium_mg: 143
-    availableCarb_g: 22.5
+    availableCarb_g: 22.4
   glycemic:
     gi: 62
     gl: 14
@@ -136,24 +136,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.5
-    nr: 21.8
-    lim: 14.3
+    nrf: 7.7
+    nr: 21.9
+    lim: 14.2
     penalties:
       satFat: 3.8
-      freeSugar: 7.4
+      freeSugar: 7.3
       sodium: 3.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 41
       - name: "whole-wheat flour"
-        pct: 19
+        pct: 20
       - name: "rolled oats"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 19
     vitE: 11
   processing:
     minimallyProcessedPct: 100
@@ -164,15 +165,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.912
+    load: 3.911
     ratios:
-      oligos: 0.764
+      oligos: 0.762
       fructose: 3.53
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.156
-      gos_g: 0.072
+      gos_g: 0.071
       excessFructose_g: 0.529
       lactose_g: 0
       sorbitol_g: 0

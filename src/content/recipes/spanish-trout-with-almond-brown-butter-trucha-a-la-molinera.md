@@ -72,7 +72,7 @@ ingredients:
     note: for dusting
     grams: 16
     milliliters: 29.5736
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     eatenFraction: 0.7
     cooking: fried
@@ -119,24 +119,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 698
-    energyKj: 2921
-    protein_g: 42.3
-    fat_g: 55
+    energyKcal: 699
+    energyKj: 2925
+    protein_g: 42.4
+    fat_g: 55.1
     satFat_g: 7.7
-    carbs_g: 8.1
-    fiber_g: 0.6
+    carbs_g: 7.9
+    fiber_g: 1
     sugar_g: 1.7
     sodium_mg: 1246
-    availableCarb_g: 7.4
+    availableCarb_g: 6.9
   glycemic:
-    gi: 30
+    gi: 29
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 49
   nutriScore:
     grade: D
     points: 12
@@ -151,13 +151,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.2
-    nr: 42.7
+    nrf: 29.8
+    nr: 43.2
     lim: 13.5
     penalties:
       satFat: 5.5
       freeSugar: 0.2
-      sodium: 7.8
+      sodium: 7.7
     coverage: 0.9
     energySources:
       - name: "extra virgin olive oil"
@@ -173,23 +173,24 @@ nutrition:
     vitK: 152
     vitD: 114
     vitE: 92
-    selenium: 85
+    selenium: 81
     niacin: 70
     pantothenicAcid: 52
     phosphorus: 44
     copper: 43
     vitB6: 37
     vitC: 30
-    manganese: 30
-    magnesium: 29
+    magnesium: 30
+    manganese: 29
     riboflavin: 28
     thiamin: 22
     choline: 22
     potassium: 21
     vitA: 19
     zinc: 17
+    iron: 13
     folate: 12
-    iron: 12
+    calcium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -199,16 +200,16 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.997
+    load: 0.998
     ratios:
-      oligos: 0.899
-      fructose: 0.195
+      oligos: 0.91
+      fructose: 0.176
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.216
-      gos_g: 0.049
-      excessFructose_g: 0.029
+      fructan_g: 0.218
+      gos_g: 0.05
+      excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -220,9 +221,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 21
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 50 g honey
@@ -85,16 +85,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 479
-    protein_g: 3.8
+    energyKcal: 114
+    energyKj: 477
+    protein_g: 3.6
     fat_g: 3.4
     satFat_g: 0.5
-    carbs_g: 17.4
-    fiber_g: 2.3
+    carbs_g: 17.6
+    fiber_g: 2.4
     sugar_g: 2.1
     sodium_mg: 20
-    availableCarb_g: 15.1
+    availableCarb_g: 15.2
   glycemic:
     gi: 69
     gl: 10
@@ -105,10 +105,10 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
@@ -116,17 +116,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.9
-    nr: 31.9
-    lim: 6.1
+    nrf: 24.5
+    nr: 30.6
+    lim: 6
     penalties:
       satFat: 2.3
       freeSugar: 3
       sodium: 0.8
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 67
+        pct: 68
       - name: "extra virgin olive oil"
         pct: 20
       - name: "honey"
@@ -134,7 +134,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 34
+    manganese: 35
     copper: 11
     selenium: 10
   processing:
@@ -146,15 +146,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.367
+    load: 1.374
     ratios:
-      oligos: 1.006
+      oligos: 1.013
       fructose: 0.722
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.226
-      gos_g: 0.076
+      fructan_g: 0.227
+      gos_g: 0.077
       excessFructose_g: 0.108
       lactose_g: 0
       sorbitol_g: 0
@@ -166,6 +166,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

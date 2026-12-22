@@ -62,7 +62,7 @@ ingredients:
     note: for frying
     grams: 230
     milliliters: 250
-    fdcId: 84006189
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.2
     cooking: fried
@@ -126,8 +126,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1842
+    energyKcal: 438
+    energyKj: 1834
     protein_g: 18
     fat_g: 18.6
     satFat_g: 3.2
@@ -158,9 +158,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 52.6
-    lim: 15.1
+    nrf: 35
+    nr: 50.2
+    lim: 15.2
     penalties:
       satFat: 3.6
       freeSugar: 0.8
@@ -170,7 +170,7 @@ nutrition:
       - name: "whole-wheat breadcrumbs"
         pct: 26
       - name: "sunflower oil"
-        pct: 24
+        pct: 23
       - name: "celeriac"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,8 +178,8 @@ nutrition:
   micronutrients:
     manganese: 89
     vitK: 75
-    vitE: 59
     selenium: 52
+    vitE: 47
     copper: 42
     phosphorus: 39
     vitB6: 31
@@ -197,8 +197,8 @@ nutrition:
     vitB12: 16
     folate: 13
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 30.1
+    minimallyProcessedPct: 69.2
+    ultraProcessedPct: 30.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

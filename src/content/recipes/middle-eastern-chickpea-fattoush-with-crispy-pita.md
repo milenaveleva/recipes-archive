@@ -39,7 +39,7 @@ ingredients:
     unit: head
     item: romaine lettuce
     grams: 300
-    fdcId: 88493240
+    fdcId: 169247
     matchConfidence: medium
     cooking: raw
   - raw: 1 cucumber
@@ -185,38 +185,38 @@ nutrition:
   perServing:
     energyKcal: 885
     energyKj: 3703
-    protein_g: 31.4
-    fat_g: 44
+    protein_g: 31.6
+    fat_g: 44.1
     satFat_g: 11.9
-    carbs_g: 102.5
-    fiber_g: 20
-    sugar_g: 29.8
-    sodium_mg: 2363
-    availableCarb_g: 82.4
+    carbs_g: 101.9
+    fiber_g: 21.2
+    sugar_g: 28.5
+    sodium_mg: 2358
+    availableCarb_g: 80.6
   glycemic:
-    gi: 45
+    gi: 46
     gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 66
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.3
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 50.9
+    score: 6
+    band: moderate
+    nrf: 40.5
+    nr: 59.3
     lim: 18.9
     penalties:
       satFat: 6.7
@@ -233,27 +233,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 187
-    manganese: 154
-    vitC: 90
-    copper: 82
-    selenium: 68
-    folate: 64
-    riboflavin: 55
-    thiamin: 51
-    pantothenicAcid: 51
-    vitB6: 51
-    iron: 50
-    zinc: 43
-    phosphorus: 42
+    vitK: 314
+    manganese: 165
+    folate: 115
+    vitA: 93
+    copper: 90
+    vitC: 88
+    selenium: 70
+    riboflavin: 63
+    thiamin: 60
+    vitB6: 58
+    pantothenicAcid: 55
+    iron: 53
+    phosphorus: 46
+    zinc: 46
     vitE: 41
     magnesium: 39
-    potassium: 37
+    potassium: 39
     vitB12: 35
-    calcium: 33
-    vitA: 26
-    niacin: 26
-    choline: 16
+    calcium: 34
+    niacin: 29
+    choline: 19
   processing:
     minimallyProcessedPct: 65.6
     ultraProcessedPct: 0
@@ -263,16 +263,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.418
+    load: 23.459
     ratios:
-      oligos: 16.042
-      fructose: 9.982
+      oligos: 16.033
+      fructose: 14.082
       polyols: 0.747
       lactose: 0.023
     perServing:
       fructan_g: 2.842
-      gos_g: 0.818
-      excessFructose_g: 1.497
+      gos_g: 0.816
+      excessFructose_g: 2.112
       lactose_g: 0.023
       sorbitol_g: 0.089
       mannitol_g: 0.21

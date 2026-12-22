@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: pineapple
     grams: 200
-    fdcId: 89028923
+    fdcId: 169124
     matchConfidence: high
     cooking: fried
   - raw: 1 red bell pepper
@@ -124,7 +124,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 160 g brown jasmine rice, dry
@@ -147,24 +147,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 716
-    energyKj: 2994
-    protein_g: 38.6
+    energyKcal: 735
+    energyKj: 3075
+    protein_g: 38.9
     fat_g: 18
-    satFat_g: 2.5
-    carbs_g: 103.7
-    fiber_g: 7.5
-    sugar_g: 31.6
-    sodium_mg: 1508
-    availableCarb_g: 95.4
+    satFat_g: 2.6
+    carbs_g: 110.1
+    fiber_g: 8.1
+    sugar_g: 35.5
+    sodium_mg: 1507
+    availableCarb_g: 101.2
   glycemic:
-    gi: 57
-    gl: 54
+    gi: 56
+    gl: 57
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 1
@@ -179,42 +179,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.1
-    nr: 66.1
-    lim: 15.1
+    nrf: 54
+    nr: 68.8
+    lim: 14.8
     penalties:
-      satFat: 1.7
-      freeSugar: 4.2
-      sodium: 9.2
+      satFat: 1.8
+      freeSugar: 4.1
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 41
+        pct: 40
       - name: "peeled raw prawns"
-        pct: 20
+        pct: 19
       - name: "sunflower oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 131
-    manganese: 124
-    vitE: 72
-    magnesium: 59
-    vitK: 52
-    vitB6: 48
-    copper: 48
-    niacin: 44
-    thiamin: 40
-    iron: 36
-    potassium: 33
-    selenium: 30
-    pantothenicAcid: 28
-    phosphorus: 28
-    riboflavin: 24
-    zinc: 24
-    calcium: 23
-    folate: 19
+    manganese: 165
+    vitC: 156
+    vitE: 74
+    magnesium: 60
+    copper: 59
+    vitB6: 54
+    vitK: 53
+    niacin: 47
+    thiamin: 45
+    iron: 37
+    potassium: 34
+    pantothenicAcid: 32
+    selenium: 31
+    phosphorus: 29
+    riboflavin: 26
+    zinc: 25
+    calcium: 24
+    folate: 21
     vitA: 15
   processing:
     minimallyProcessedPct: 96.7
@@ -225,16 +225,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.833
+    load: 20.133
     ratios:
       oligos: 16.139
-      fructose: 4.947
+      fructose: 7.547
       polyols: 0.442
       lactose: 0
     perServing:
       fructan_g: 3.064
       gos_g: 0.198
-      excessFructose_g: 0.742
+      excessFructose_g: 1.132
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.15

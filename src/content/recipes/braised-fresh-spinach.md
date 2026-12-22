@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: whole-wheat breadcrumbs
     grams: 20
-    fdcId: 81001079
+    fdcId: 9000124
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -88,24 +88,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
-    protein_g: 11.6
+    energyKcal: 159
+    energyKj: 666
+    protein_g: 11.8
     fat_g: 7
     satFat_g: 1.5
-    carbs_g: 16.5
-    fiber_g: 6.5
-    sugar_g: 2.7
-    sodium_mg: 291
-    availableCarb_g: 9.9
+    carbs_g: 16.4
+    fiber_g: 6.7
+    sugar_g: 2.9
+    sodium_mg: 298
+    availableCarb_g: 9.7
   glycemic:
-    gi: 25
-    gl: 2
+    gi: 27
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 29
   nutriScore:
     grade: A
     points: -5
@@ -120,63 +120,63 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 239.8
-    nr: 252.6
-    lim: 12.8
+    nrf: 239.6
+    nr: 252.7
+    lim: 13.1
     penalties:
-      satFat: 4.8
-      freeSugar: 0
-      sodium: 8
+      satFat: 4.6
+      freeSugar: 0.4
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "fresh spinach"
-        pct: 37
+        pct: 36
       - name: "eggs"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 1008
+    vitK: 1009
     vitA: 128
-    manganese: 93
-    folate: 82
+    manganese: 100
+    folate: 83
     vitC: 49
-    magnesium: 47
-    riboflavin: 44
-    vitE: 39
-    iron: 39
-    copper: 39
-    vitB6: 33
+    magnesium: 48
+    riboflavin: 45
+    copper: 41
+    vitE: 40
+    iron: 40
+    vitB6: 34
     potassium: 29
+    selenium: 23
+    calcium: 21
     choline: 20
-    calcium: 20
-    selenium: 19
-    thiamin: 16
-    zinc: 15
-    phosphorus: 14
-    niacin: 11
-    pantothenicAcid: 10
+    thiamin: 19
+    zinc: 16
+    phosphorus: 15
+    niacin: 13
+    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 87.9
+    ultraProcessedPct: 12.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.654
+    load: 9.644
     ratios:
-      oligos: 9.28
-      fructose: 0.749
+      oligos: 9.286
+      fructose: 0.715
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.78
-      gos_g: 0.087
-      excessFructose_g: 0.112
+      fructan_g: 1.781
+      gos_g: 0.088
+      excessFructose_g: 0.107
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

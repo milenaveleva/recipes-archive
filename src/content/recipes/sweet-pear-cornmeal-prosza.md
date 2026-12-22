@@ -59,7 +59,7 @@ ingredients:
     item: baking powder
     grams: 4
     milliliters: 4.92892
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch salt
@@ -148,16 +148,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 592
-    energyKj: 2478
-    protein_g: 15.9
+    energyKcal: 591
+    energyKj: 2473
+    protein_g: 15.8
     fat_g: 18.1
     satFat_g: 4.4
-    carbs_g: 96.5
+    carbs_g: 96.4
     fiber_g: 10.5
     sugar_g: 35.2
-    sodium_mg: 246
-    availableCarb_g: 84
+    sodium_mg: 207
+    availableCarb_g: 83.9
   glycemic:
     gi: 57
     gl: 48
@@ -179,13 +179,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.4
-    nr: 28.9
-    lim: 12.5
+    nrf: 17.6
+    nr: 29.9
+    lim: 12.2
     penalties:
       satFat: 3.7
       freeSugar: 7
-      sodium: 1.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
@@ -200,19 +200,19 @@ nutrition:
     manganese: 62
     selenium: 43
     copper: 39
-    phosphorus: 36
+    phosphorus: 37
     riboflavin: 29
     magnesium: 27
     zinc: 25
     thiamin: 24
     niacin: 20
-    iron: 19
+    iron: 20
     pantothenicAcid: 18
     vitB6: 17
     vitB12: 17
     choline: 17
+    calcium: 17
     vitE: 15
-    calcium: 12
     potassium: 12
     vitK: 11
     folate: 10
@@ -225,7 +225,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.646
+    load: 47.647
     ratios:
       oligos: 1.561
       fructose: 34.223
@@ -248,7 +248,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

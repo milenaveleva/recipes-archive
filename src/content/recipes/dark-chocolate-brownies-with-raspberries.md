@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 150
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -82,16 +82,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1432
-    protein_g: 4.6
+    energyKcal: 346
+    energyKj: 1446
+    protein_g: 4.9
     fat_g: 22.4
     satFat_g: 6.4
-    carbs_g: 32.9
-    fiber_g: 3.6
-    sugar_g: 19.7
+    carbs_g: 32.8
+    fiber_g: 3.7
+    sugar_g: 19.5
     sodium_mg: 53
-    availableCarb_g: 29.2
+    availableCarb_g: 29.1
   glycemic:
     gi: 59
     gl: 17
@@ -113,17 +113,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.7
-    nr: 23.8
-    lim: 21.2
+    nrf: 2.9
+    nr: 23.9
+    lim: 21
     penalties:
-      satFat: 9.4
-      freeSugar: 11.1
+      satFat: 9.3
+      freeSugar: 11
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 35
       - name: "dark chocolate"
         pct: 29
       - name: "honey"
@@ -131,28 +131,31 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 35
-    manganese: 17
+    copper: 42
+    manganese: 37
     vitE: 16
     iron: 16
+    selenium: 15
     magnesium: 14
+    phosphorus: 13
+    zinc: 11
   processing:
-    minimallyProcessedPct: 70.9
-    ultraProcessedPct: 29.1
+    minimallyProcessedPct: 71.2
+    ultraProcessedPct: 28.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.959
+    load: 6.958
     ratios:
-      oligos: 0.604
+      oligos: 0.601
       fructose: 6.616
       polyols: 0.042
       lactose: 0
     perServing:
-      fructan_g: 0.136
+      fructan_g: 0.135
       gos_g: 0.045
       excessFructose_g: 0.992
       lactose_g: 0
@@ -164,7 +167,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

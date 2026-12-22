@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: gorgonzola or another blue cheese
     grams: 150
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: high
     cooking: raw
   - raw: 60 g walnuts
@@ -112,15 +112,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 679
-    energyKj: 2842
-    protein_g: 19
-    fat_g: 32.7
-    satFat_g: 9.8
+    energyKcal: 670
+    energyKj: 2804
+    protein_g: 18.6
+    fat_g: 31.9
+    satFat_g: 8.8
     carbs_g: 83.2
     fiber_g: 10.5
     sugar_g: 16.3
-    sodium_mg: 515
+    sodium_mg: 324
     availableCarb_g: 70.9
   glycemic:
     gi: 55
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 19
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -143,45 +143,45 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.3
-    nr: 28.1
-    lim: 11.8
+    nrf: 18
+    nr: 28
+    lim: 10
     penalties:
-      satFat: 7.2
+      satFat: 6.6
       freeSugar: 1.3
-      sodium: 3.3
-    coverage: 1
+      sodium: 2.1
+    coverage: 0.91
     energySources:
       - name: "pearl barley"
-        pct: 39
+        pct: 40
       - name: "gorgonzola or another blue cheese"
-        pct: 19
+        pct: 18
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 143
-    copper: 92
+    vitK: 142
+    copper: 93
     manganese: 67
-    niacin: 37
-    selenium: 32
+    niacin: 43
     vitB6: 28
-    phosphorus: 28
-    zinc: 28
-    vitE: 24
-    magnesium: 24
-    vitB12: 20
-    riboflavin: 18
-    calcium: 18
+    phosphorus: 27
+    selenium: 27
+    zinc: 25
+    vitE: 23
+    magnesium: 23
+    thiamin: 17
+    riboflavin: 16
     folate: 16
-    thiamin: 15
+    calcium: 15
     iron: 15
+    pantothenicAcid: 14
     potassium: 14
-    pantothenicAcid: 12
-    vitA: 11
+    vitA: 13
+    vitB12: 11
   processing:
-    minimallyProcessedPct: 81.1
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

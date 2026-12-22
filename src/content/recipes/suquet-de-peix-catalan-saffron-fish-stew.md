@@ -95,7 +95,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 40
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch saffron
@@ -160,27 +160,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
-    protein_g: 34
-    fat_g: 15.3
+    energyKcal: 396
+    energyKj: 1657
+    protein_g: 33.4
+    fat_g: 15.5
     satFat_g: 1.9
-    carbs_g: 33.7
-    fiber_g: 5.4
-    sugar_g: 6.2
-    sodium_mg: 1182
-    availableCarb_g: 28.3
+    carbs_g: 34.2
+    fiber_g: 6
+    sugar_g: 6.3
+    sodium_mg: 1180
+    availableCarb_g: 28.2
   glycemic:
-    gi: 47
+    gi: 46
     gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 69
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -192,13 +192,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.6
-    nr: 62.3
-    lim: 15.7
+    nrf: 47.5
+    nr: 63.1
+    lim: 15.6
     penalties:
-      satFat: 2.5
+      satFat: 2.4
       freeSugar: 0.2
-      sodium: 13.1
+      sodium: 13
     coverage: 1
     energySources:
       - name: "cod fillets"
@@ -211,19 +211,21 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 79
+    copper: 42
     vitC: 38
-    vitE: 34
-    vitB6: 32
-    copper: 30
-    magnesium: 27
-    potassium: 27
+    vitE: 38
+    vitB6: 33
+    potassium: 28
+    manganese: 27
+    magnesium: 26
+    riboflavin: 17
     iron: 17
-    manganese: 17
-    thiamin: 15
-    niacin: 14
-    pantothenicAcid: 12
+    thiamin: 16
+    niacin: 16
+    pantothenicAcid: 13
+    phosphorus: 12
   processing:
-    minimallyProcessedPct: 94.1
+    minimallyProcessedPct: 94.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -231,14 +233,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.964
+    load: 10.966
     ratios:
-      oligos: 10.402
+      oligos: 10.403
       fructose: 1.114
       polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 1.997
+      fructan_g: 1.998
       gos_g: 0.107
       excessFructose_g: 0.167
       lactose_g: 0

@@ -38,7 +38,7 @@ ingredients:
     item: pearl barley
     note: dry
     grams: 120
-    fdcId: 86001730
+    fdcId: 84000379
     matchConfidence: high
     cooking: boiled
   - raw: 1 onion
@@ -123,24 +123,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1139
-    protein_g: 10.9
-    fat_g: 8.5
-    satFat_g: 0.9
-    carbs_g: 43.7
-    fiber_g: 9.7
-    sugar_g: 9.6
+    energyKcal: 271
+    energyKj: 1136
+    protein_g: 11
+    fat_g: 8.4
+    satFat_g: 1
+    carbs_g: 42.9
+    fiber_g: 8
+    sugar_g: 9.5
     sodium_mg: 919
-    availableCarb_g: 33.8
+    availableCarb_g: 34.6
   glycemic:
-    gi: 24
-    gl: 8
+    gi: 41
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 0
   nutriScore:
     grade: B
     points: 1
@@ -155,11 +155,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.7
-    nr: 93.2
-    lim: 16.5
+    nrf: 75.2
+    nr: 91.9
+    lim: 16.6
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.2
       sodium: 14.7
     coverage: 1
@@ -176,21 +176,20 @@ nutrition:
     vitC: 110
     vitK: 106
     copper: 82
-    selenium: 51
-    manganese: 41
-    riboflavin: 30
-    vitB6: 29
-    niacin: 28
+    selenium: 40
+    manganese: 38
+    niacin: 32
+    riboflavin: 29
+    vitB6: 28
     potassium: 24
     vitE: 21
     pantothenicAcid: 21
-    phosphorus: 20
-    thiamin: 19
+    phosphorus: 19
+    thiamin: 18
     magnesium: 18
-    folate: 15
-    zinc: 15
-    iron: 13
-    choline: 10
+    folate: 14
+    iron: 14
+    zinc: 12
   processing:
     minimallyProcessedPct: 92.1
     ultraProcessedPct: 6.2
@@ -200,16 +199,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.639
+    load: 12.148
     ratios:
-      oligos: 9.672
-      fructose: 0.35
+      oligos: 10.23
+      fructose: 0.25
       polyols: 3.518
       lactose: 0.068
     perServing:
-      fructan_g: 1.9
-      gos_g: 0.25
-      excessFructose_g: 0.052
+      fructan_g: 2.106
+      gos_g: 0.211
+      excessFructose_g: 0.037
       lactose_g: 0.068
       sorbitol_g: 0.358
       mannitol_g: 1.05

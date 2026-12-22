@@ -42,7 +42,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: grilled
   - raw: 4 slices vegan cheddar
@@ -128,11 +128,11 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1924
+    energyKcal: 459
+    energyKj: 1922
     protein_g: 26.8
     fat_g: 17.9
-    satFat_g: 5.4
+    satFat_g: 5.5
     carbs_g: 50
     fiber_g: 6.2
     sugar_g: 8.6
@@ -160,11 +160,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.9
-    nr: 41.8
-    lim: 17.9
+    nrf: 24
+    nr: 42.1
+    lim: 18
     penalties:
-      satFat: 6
+      satFat: 6.1
       freeSugar: 0.9
       sodium: 11
     coverage: 0.93
@@ -179,7 +179,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 51
-    vitE: 47
+    vitE: 48
     niacin: 37
     manganese: 30
     copper: 26
@@ -217,13 +217,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -75,7 +75,7 @@ ingredients:
     item: baking powder
     grams: 3
     milliliters: 3.69669
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 60 ml sunflower oil
@@ -85,7 +85,7 @@ ingredients:
     item: sunflower oil
     grams: 55
     milliliters: 60
-    fdcId: 84006189
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 10 g dark chocolate buttons
@@ -109,15 +109,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 125
-    energyKj: 523
+    energyKcal: 124
+    energyKj: 519
     protein_g: 2.5
     fat_g: 6
     satFat_g: 1
     carbs_g: 16.1
     fiber_g: 2
     sugar_g: 6.2
-    sodium_mg: 48
+    sodium_mg: 38
     availableCarb_g: 14.1
   glycemic:
     gi: 60
@@ -140,13 +140,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 26
-    nr: 37.7
-    lim: 11.6
+    nrf: 24
+    nr: 35.4
+    lim: 11.4
     penalties:
-      satFat: 4.1
-      freeSugar: 5.8
-      sodium: 1.7
+      satFat: 4.2
+      freeSugar: 5.9
+      sodium: 1.3
     coverage: 0.98
     energySources:
       - name: "sunflower oil"
@@ -159,7 +159,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
-    vitE: 18
+    vitE: 14
     copper: 14
   processing:
     minimallyProcessedPct: 93.8
@@ -192,7 +192,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

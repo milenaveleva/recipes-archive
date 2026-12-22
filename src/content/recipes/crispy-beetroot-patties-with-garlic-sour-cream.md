@@ -87,7 +87,7 @@ ingredients:
     note: for frying
     grams: 92
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.3
     cooking: fried
@@ -141,11 +141,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2044
+    energyKcal: 488
+    energyKj: 2042
     protein_g: 23.7
     fat_g: 25
-    satFat_g: 10.1
+    satFat_g: 10.2
     carbs_g: 43.4
     fiber_g: 8.8
     sugar_g: 12
@@ -173,13 +173,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.9
-    nr: 48.4
-    lim: 21.5
+    nrf: 27
+    nr: 48.7
+    lim: 21.7
     penalties:
-      satFat: 10.3
+      satFat: 10.4
       freeSugar: 0.6
-      sodium: 10.6
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -187,19 +187,19 @@ nutrition:
       - name: "whole-wheat breadcrumbs"
         pct: 20
       - name: "sunflower oil"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 86
-    vitK: 75
+    vitK: 76
     selenium: 51
     copper: 41
     folate: 38
     phosphorus: 38
     zinc: 33
     calcium: 31
-    vitE: 29
+    vitE: 30
     riboflavin: 29
     magnesium: 25
     iron: 23

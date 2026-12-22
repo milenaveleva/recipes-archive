@@ -83,7 +83,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 250
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 10 g basil, fresh
@@ -115,16 +115,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1195
+    energyKcal: 288
+    energyKj: 1205
     protein_g: 15.1
-    fat_g: 19.5
-    satFat_g: 1.1
-    carbs_g: 14.9
+    fat_g: 20
+    satFat_g: 9.7
+    carbs_g: 14.5
     fiber_g: 3.9
-    sugar_g: 8.8
-    sodium_mg: 182
-    availableCarb_g: 10.7
+    sugar_g: 8.4
+    sodium_mg: 304
+    availableCarb_g: 10.3
   glycemic:
     gi: 16
     gl: 2
@@ -134,30 +134,30 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 1
   inflammation:
-    score: -2
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 69
-    nr: 74.2
-    lim: 5.2
+    nrf: 58.6
+    nr: 80
+    lim: 21.4
     penalties:
-      satFat: 2.4
+      satFat: 16.8
       freeSugar: 0
-      sodium: 2.8
-    coverage: 0.81
+      sodium: 4.6
+    coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 55
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 21
       - name: "zucchini"
@@ -166,21 +166,24 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 85
-    vitB6: 25
+    riboflavin: 34
+    vitA: 28
+    vitB6: 28
+    vitB12: 24
     vitK: 23
-    manganese: 22
-    calcium: 21
-    potassium: 17
+    zinc: 23
+    manganese: 23
+    calcium: 22
+    phosphorus: 22
+    folate: 18
     copper: 17
-    riboflavin: 15
-    folate: 15
-    vitE: 13
+    potassium: 16
+    vitE: 14
+    thiamin: 13
+    pantothenicAcid: 13
     magnesium: 13
-    thiamin: 11
-    pantothenicAcid: 10
-    iron: 10
   processing:
-    minimallyProcessedPct: 44.6
+    minimallyProcessedPct: 44.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -188,17 +191,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.024
+    load: 12.816
     ratios:
       oligos: 10.586
       fructose: 4.406
       polyols: 0.054
-      lactose: 0.417
+      lactose: 0
     perServing:
       fructan_g: 2.048
       gos_g: 0.07
       excessFructose_g: 0.661
-      lactose_g: 0.417
+      lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -209,7 +212,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 250
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 200 g ricotta
@@ -132,27 +132,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 784
-    energyKj: 3280
-    protein_g: 38.2
-    fat_g: 35.4
-    satFat_g: 15.9
-    carbs_g: 78.9
+    energyKcal: 758
+    energyKj: 3170
+    protein_g: 36
+    fat_g: 34.2
+    satFat_g: 15.8
+    carbs_g: 77.4
     fiber_g: 11.4
     sugar_g: 1.5
-    sodium_mg: 1435
-    availableCarb_g: 67.4
+    sodium_mg: 1378
+    availableCarb_g: 65.9
   glycemic:
-    gi: 64
+    gi: 65
     gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 93
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -164,45 +164,45 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.9
-    nr: 36.2
-    lim: 18.3
+    nrf: 18
+    nr: 36.5
+    lim: 18.6
     penalties:
-      satFat: 10.2
+      satFat: 10.4
       freeSugar: 0.2
-      sodium: 8
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 49
       - name: "mozzarella"
-        pct: 24
+        pct: 21
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 161
-    selenium: 73
-    phosphorus: 61
+    manganese: 160
+    selenium: 61
+    phosphorus: 56
     copper: 54
-    zinc: 53
+    zinc: 52
     thiamin: 48
-    calcium: 48
-    vitB12: 46
-    riboflavin: 43
+    riboflavin: 48
+    calcium: 41
     magnesium: 40
+    vitB12: 38
     niacin: 35
-    iron: 27
-    folate: 26
-    vitA: 23
-    vitB6: 20
-    pantothenicAcid: 17
-    vitE: 16
-    vitK: 15
-    potassium: 13
+    vitA: 29
+    folate: 28
+    iron: 25
+    vitB6: 22
+    pantothenicAcid: 18
+    vitE: 17
+    vitK: 14
+    potassium: 12
   processing:
-    minimallyProcessedPct: 60
+    minimallyProcessedPct: 62
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

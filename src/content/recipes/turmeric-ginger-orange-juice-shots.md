@@ -47,30 +47,30 @@ ingredients:
     unit: medium
     item: oranges
     grams: 260
-    fdcId: 169918
+    fdcId: 169097
     matchConfidence: high
     cooking: raw
     prep: juiced
 nutrition:
   perServing:
     energyKcal: 82
-    energyKj: 342
-    protein_g: 2.2
+    energyKj: 344
+    protein_g: 2.4
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 17.4
+    carbs_g: 17.5
     fiber_g: 0.4
-    sugar_g: 8.7
+    sugar_g: 8.8
     sodium_mg: 6
-    availableCarb_g: 16.9
+    availableCarb_g: 17.1
   glycemic:
-    gi: 68
-    gl: 12
+    gi: 60
+    gl: 10
     giBand: medium
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 47
   nutriScore:
     grade: B
     points: 2
@@ -78,19 +78,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 8
     band: high
-    nrf: 70.6
-    nr: 92.9
-    lim: 22.3
+    nrf: 79.4
+    nr: 101.8
+    lim: 22.4
     penalties:
       satFat: 0.7
-      freeSugar: 21.3
+      freeSugar: 21.4
       sodium: 0.3
     coverage: 1
     energySources:
@@ -103,10 +103,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 46
-    copper: 18
+    vitC: 54
+    copper: 19
     vitB6: 16
-    manganese: 14
+    manganese: 15
     thiamin: 10
   processing:
     minimallyProcessedPct: 100
@@ -117,16 +117,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.823
+    load: 12.906
     ratios:
-      oligos: 12.093
-      fructose: 1.459
+      oligos: 12.099
+      fructose: 1.615
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.37
+      fructan_g: 2.371
       gos_g: 0.049
-      excessFructose_g: 0.219
+      excessFructose_g: 0.242
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

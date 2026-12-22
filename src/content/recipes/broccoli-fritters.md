@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 100 ml plant-based cooking cream
@@ -78,7 +78,7 @@ ingredients:
     note: for frying
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: a pinch of black pepper
@@ -118,19 +118,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1264
-    protein_g: 14
-    fat_g: 16.3
-    satFat_g: 2.8
-    carbs_g: 28
-    fiber_g: 6.1
-    sugar_g: 3.1
-    sodium_mg: 689
-    availableCarb_g: 21.4
+    energyKcal: 308
+    energyKj: 1289
+    protein_g: 14.6
+    fat_g: 16.4
+    satFat_g: 2.9
+    carbs_g: 27.9
+    fiber_g: 6.3
+    sugar_g: 2.9
+    sodium_mg: 690
+    availableCarb_g: 21.1
   glycemic:
-    gi: 55
-    gl: 12
+    gi: 54
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
@@ -150,59 +150,61 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.4
-    nr: 85
-    lim: 14.6
+    nrf: 69.8
+    nr: 84.2
+    lim: 14.5
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0
-      sodium: 9.9
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 28
+        pct: 30
       - name: "eggs"
-        pct: 24
+        pct: 23
       - name: "sunflower oil"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 101
+    vitK: 102
     vitC: 99
+    manganese: 55
+    selenium: 44
     vitE: 39
-    selenium: 33
-    riboflavin: 28
-    choline: 27
-    pantothenicAcid: 23
-    folate: 20
-    vitB6: 19
+    riboflavin: 30
+    choline: 28
+    copper: 27
+    pantothenicAcid: 26
+    vitB6: 22
+    phosphorus: 22
+    folate: 21
+    zinc: 19
     iron: 17
+    magnesium: 17
+    thiamin: 16
     vitB12: 16
-    magnesium: 16
-    manganese: 16
-    phosphorus: 15
-    copper: 15
     vitA: 14
+    niacin: 13
     potassium: 12
-    zinc: 11
   processing:
-    minimallyProcessedPct: 87.4
-    ultraProcessedPct: 12.6
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 12.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.262
+    load: 6.259
     ratios:
-      oligos: 4.045
+      oligos: 4.039
       fructose: 1.608
       polyols: 2.5
       lactose: 0.263
     perServing:
-      fructan_g: 0.563
+      fructan_g: 0.561
       gos_g: 0.365
       excessFructose_g: 0.241
       lactose_g: 0.263
@@ -214,7 +216,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

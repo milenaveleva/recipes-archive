@@ -51,7 +51,7 @@ ingredients:
     item: desiccated coconut
     note: for coating
     grams: 10
-    fdcId: 94458793
+    fdcId: 170170
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp cocoa powder, unsweetened, for coating
@@ -68,14 +68,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 92
-    energyKj: 384
+    energyKj: 383
     protein_g: 1.5
     fat_g: 7.1
-    satFat_g: 4.2
-    carbs_g: 5.9
+    satFat_g: 4.1
+    carbs_g: 6
     fiber_g: 1.7
     sugar_g: 2.9
-    sodium_mg: 3
+    sodium_mg: 4
     availableCarb_g: 4.3
   glycemic:
     gi: 44
@@ -98,17 +98,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.7
-    nr: 33.4
-    lim: 28.7
+    nrf: 5
+    nr: 33.5
+    lim: 28.5
     penalties:
-      satFat: 22.7
+      satFat: 22.5
       freeSugar: 5.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 72
+        pct: 73
       - name: "peanuts"
         pct: 10
       - name: "desiccated coconut"
@@ -116,27 +116,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 27
-    manganese: 13
+    copper: 28
+    manganese: 14
   processing:
-    minimallyProcessedPct: 20.9
-    ultraProcessedPct: 72.4
+    minimallyProcessedPct: 20.7
+    ultraProcessedPct: 72.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.127
+    load: 0.12
     ratios:
       oligos: 0.086
-      fructose: 0.014
+      fructose: 0
       polyols: 0.067
       lactose: 0
     perServing:
       fructan_g: 0.022
       gos_g: 0.004
-      excessFructose_g: 0.006
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0
@@ -145,7 +145,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

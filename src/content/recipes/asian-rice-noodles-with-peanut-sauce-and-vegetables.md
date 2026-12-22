@@ -74,7 +74,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sesame oil
@@ -94,7 +94,7 @@ ingredients:
     item: peanut butter
     grams: 48.4
     milliliters: 44.3604
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 6 tbsp low-sodium soy sauce
@@ -186,18 +186,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 780
-    energyKj: 3265
+    energyKcal: 781
+    energyKj: 3269
     protein_g: 22.8
-    fat_g: 34.9
-    satFat_g: 6
-    carbs_g: 101.1
-    fiber_g: 9.7
-    sugar_g: 22.2
-    sodium_mg: 943
-    availableCarb_g: 91.5
+    fat_g: 35.1
+    satFat_g: 6.2
+    carbs_g: 100.9
+    fiber_g: 9.6
+    sugar_g: 22.7
+    sodium_mg: 887
+    availableCarb_g: 91.3
   glycemic:
-    gi: 48
+    gi: 49
     gl: 44
     giBand: low
     glBand: high
@@ -218,13 +218,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.9
-    nr: 40.4
-    lim: 12.5
+    nrf: 28.4
+    nr: 40.6
+    lim: 12.3
     penalties:
       satFat: 3.9
       freeSugar: 3.4
-      sodium: 5.3
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "wide brown rice noodles"
@@ -238,26 +238,26 @@ nutrition:
   micronutrients:
     vitA: 90
     vitK: 65
-    selenium: 44
     magnesium: 43
-    manganese: 41
-    vitE: 36
-    copper: 36
-    riboflavin: 30
+    manganese: 42
+    vitE: 39
+    selenium: 36
+    copper: 34
+    riboflavin: 31
     choline: 28
-    vitB6: 27
-    pantothenicAcid: 24
+    vitB6: 26
+    pantothenicAcid: 25
     iron: 23
     phosphorus: 23
     niacin: 22
-    folate: 19
+    folate: 20
     zinc: 19
     vitC: 17
+    thiamin: 17
     potassium: 17
-    thiamin: 16
     vitB12: 16
   processing:
-    minimallyProcessedPct: 89.4
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -265,9 +265,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.166
+    load: 23.167
     ratios:
-      oligos: 19.824
+      oligos: 19.825
       fructose: 5.629
       polyols: 1.055
       lactose: 0

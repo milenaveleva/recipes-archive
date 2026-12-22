@@ -48,7 +48,7 @@ ingredients:
     item: fish sauce
     grams: 54
     milliliters: 44.3604
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tbsp honey
@@ -78,7 +78,7 @@ ingredients:
     item: sunflower oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 84006189
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -119,49 +119,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 743
-    energyKj: 3110
-    protein_g: 51.8
+    energyKcal: 729
+    energyKj: 3049
+    protein_g: 50.6
     fat_g: 17.5
     satFat_g: 2.3
-    carbs_g: 97.8
+    carbs_g: 95.8
     fiber_g: 6.4
-    sugar_g: 27.5
-    sodium_mg: 2724
-    availableCarb_g: 90.8
+    sugar_g: 26.2
+    sodium_mg: 2452
+    availableCarb_g: 88.8
   glycemic:
-    gi: 60
-    gl: 55
+    gi: 59
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 45.3
-    lim: 23
+    nrf: 22.6
+    nr: 44.1
+    lim: 21.5
     penalties:
-      satFat: 1.5
-      freeSugar: 5.5
-      sodium: 15.9
+      satFat: 1.6
+      freeSugar: 5.3
+      sodium: 14.6
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 39
+        pct: 40
       - name: "peeled shrimp"
         pct: 23
       - name: "sunflower oil"
@@ -169,26 +169,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 131
-    manganese: 127
-    vitE: 68
+    copper: 132
+    manganese: 130
     magnesium: 62
     phosphorus: 60
+    vitE: 55
     vitK: 49
     zinc: 46
+    vitB6: 43
+    niacin: 39
     thiamin: 37
-    vitB6: 36
-    niacin: 35
+    selenium: 34
     potassium: 30
-    selenium: 29
-    pantothenicAcid: 24
+    pantothenicAcid: 25
     iron: 21
     calcium: 17
-    riboflavin: 15
+    riboflavin: 16
+    folate: 13
     vitC: 11
-    folate: 10
   processing:
-    minimallyProcessedPct: 97.1
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -196,15 +196,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.728
+    load: 27.677
     ratios:
-      oligos: 22.39
+      oligos: 22.339
       fructose: 10.234
       polyols: 0.441
       lactose: 0
     perServing:
-      fructan_g: 4.348
-      gos_g: 0.157
+      fructan_g: 4.342
+      gos_g: 0.152
       excessFructose_g: 1.535
       lactose_g: 0
       sorbitol_g: 0.026

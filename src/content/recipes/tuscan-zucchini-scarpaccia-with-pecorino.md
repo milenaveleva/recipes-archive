@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: whole-grain cornmeal
     grams: 40
-    fdcId: 169750
+    fdcId: 169697
     matchConfidence: high
     cooking: baked
   - raw: 100 g aged pecorino, grated
@@ -94,24 +94,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1664
+    energyKcal: 396
+    energyKj: 1657
     protein_g: 13
-    fat_g: 23.1
+    fat_g: 23.2
     satFat_g: 6.9
-    carbs_g: 35.7
-    fiber_g: 5.7
-    sugar_g: 4.5
-    sodium_mg: 1138
-    availableCarb_g: 30
+    carbs_g: 35.3
+    fiber_g: 5.8
+    sugar_g: 4.6
+    sodium_mg: 1135
+    availableCarb_g: 29.5
   glycemic:
     gi: 59
-    gl: 18
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 62
   nutriScore:
     grade: C
     points: 9
@@ -127,12 +127,12 @@ nutrition:
     score: 2
     band: poor
     nrf: 18.4
-    nr: 39.5
-    lim: 21.1
+    nr: 39.6
+    lim: 21.2
     penalties:
-      satFat: 8.7
+      satFat: 8.8
       freeSugar: 0
-      sodium: 12.4
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -162,7 +162,7 @@ nutrition:
     potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 75.3
+    minimallyProcessedPct: 75.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,6 +192,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

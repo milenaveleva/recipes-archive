@@ -79,7 +79,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp smoked paprika
@@ -134,11 +134,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1177
+    energyKcal: 280
+    energyKj: 1173
     protein_g: 9.2
     fat_g: 17.1
-    satFat_g: 2.2
+    satFat_g: 2.4
     carbs_g: 28.7
     fiber_g: 7
     sugar_g: 14.6
@@ -164,13 +164,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 8
-    band: high
-    nrf: 85.5
-    nr: 98
-    lim: 12.5
+    score: 9
+    band: excellent
+    nrf: 86.2
+    nr: 99.1
+    lim: 12.9
     penalties:
-      satFat: 3.9
+      satFat: 4.2
       freeSugar: 6.3
       sodium: 2.3
     coverage: 1
@@ -185,9 +185,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 121
-    vitE: 47
+    vitE: 49
     pantothenicAcid: 39
-    vitK: 35
+    vitK: 36
     vitB6: 35
     folate: 33
     choline: 31

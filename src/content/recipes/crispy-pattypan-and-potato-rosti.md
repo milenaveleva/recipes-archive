@@ -75,7 +75,7 @@ ingredients:
     note: for shallow-frying
     grams: 92.1
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -110,10 +110,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 278
-    energyKj: 1165
+    energyKj: 1161
     protein_g: 10
     fat_g: 15.6
-    satFat_g: 2
+    satFat_g: 2.2
     carbs_g: 26
     fiber_g: 4.6
     sugar_g: 3.8
@@ -141,11 +141,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 58
-    lim: 13.6
+    nrf: 44.9
+    nr: 58.8
+    lim: 13.9
     penalties:
-      satFat: 3.7
+      satFat: 4
       freeSugar: 0
       sodium: 9.9
     coverage: 1
@@ -161,7 +161,7 @@ nutrition:
   micronutrients:
     manganese: 45
     vitC: 36
-    vitE: 34
+    vitE: 36
     vitB6: 29
     copper: 29
     riboflavin: 24
@@ -177,8 +177,8 @@ nutrition:
     iron: 13
     niacin: 12
   processing:
-    minimallyProcessedPct: 92
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 8.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 300
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 5 g dried yeast
@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 5
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp extra virgin olive oil
@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 150
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 120 g gorgonzola
@@ -122,19 +122,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1314
-    energyKj: 5499
-    protein_g: 51.4
-    fat_g: 73
-    satFat_g: 23.4
-    carbs_g: 121.3
-    fiber_g: 16.6
-    sugar_g: 13.4
-    sodium_mg: 1738
-    availableCarb_g: 104.7
+    energyKcal: 1360
+    energyKj: 5692
+    protein_g: 54.7
+    fat_g: 74.2
+    satFat_g: 33.9
+    carbs_g: 121.1
+    fiber_g: 18.3
+    sugar_g: 11.2
+    sodium_mg: 1887
+    availableCarb_g: 102.8
   glycemic:
     gi: 67
-    gl: 70
+    gl: 69
     giBand: medium
     glBand: high
     glBasis: meal
@@ -142,54 +142,57 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 14
+    points: 17
     category: general
     version: "2023"
-    coverage: 0.79
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 11.6
-    nr: 29.9
-    lim: 18.3
+    nrf: 11.5
+    nr: 31.3
+    lim: 19.8
     penalties:
-      satFat: 11.2
+      satFat: 12.5
       freeSugar: 1.3
-      sodium: 5.7
-    coverage: 0.79
+      sodium: 6
+    coverage: 0.84
     energySources:
       - name: "whole-wheat flour"
-        pct: 39
-      - name: "gorgonzola"
-        pct: 15
+        pct: 41
       - name: "mozzarella"
+        pct: 14
+      - name: "gorgonzola"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 58
-    calcium: 48
-    iron: 42
-    copper: 38
-    vitA: 37
-    manganese: 31
-    vitE: 25
-    phosphorus: 23
-    riboflavin: 22
-    potassium: 22
-    zinc: 19
-    vitB12: 14
-    niacin: 13
-    pantothenicAcid: 12
-    vitB6: 11
-    folate: 10
+    manganese: 265
+    copper: 114
+    zinc: 84
+    thiamin: 83
+    phosphorus: 83
+    selenium: 75
+    riboflavin: 66
+    niacin: 66
+    magnesium: 63
+    vitA: 59
+    calcium: 49
+    vitB12: 44
+    folate: 39
+    vitB6: 38
+    iron: 37
+    pantothenicAcid: 35
+    vitE: 23
+    potassium: 18
+    choline: 10
   processing:
-    minimallyProcessedPct: 59.8
+    minimallyProcessedPct: 60.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -197,17 +200,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.156
+    load: 9.929
     ratios:
-      oligos: 7.474
+      oligos: 7.497
       fructose: 3.668
-      polyols: 0.002
-      lactose: 1.696
+      polyols: 0
+      lactose: 1.196
     perServing:
-      fructan_g: 1.685
-      gos_g: 0.558
+      fructan_g: 1.687
+      gos_g: 0.562
       excessFructose_g: 0.55
-      lactose_g: 1.696
+      lactose_g: 1.196
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

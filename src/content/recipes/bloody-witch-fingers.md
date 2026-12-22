@@ -89,7 +89,7 @@ ingredients:
     item: spirulina powder
     grams: 4
     milliliters: 7.39338
-    fdcId: 82011086
+    fdcId: 170495
     matchConfidence: high
     cooking: baked
   - raw: 40 g almonds, halved or whole
@@ -99,7 +99,7 @@ ingredients:
     item: almonds
     note: halved or whole
     grams: 40
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp strawberry jam
@@ -125,17 +125,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 232
-    energyKj: 969
-    protein_g: 5.2
-    fat_g: 13.6
+    energyKj: 972
+    protein_g: 5
+    fat_g: 13.7
     satFat_g: 1.9
-    carbs_g: 23.1
-    fiber_g: 2.6
-    sugar_g: 6.2
-    sodium_mg: 119
-    availableCarb_g: 20.5
+    carbs_g: 23.3
+    fiber_g: 2.8
+    sugar_g: 6.3
+    sodium_mg: 120
+    availableCarb_g: 20.4
   glycemic:
-    gi: 67
+    gi: 66
     gl: 14
     giBand: medium
     glBand: medium
@@ -155,8 +155,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.4
-    nr: 28.8
+    nrf: 15.4
+    nr: 26.8
     lim: 11.4
     penalties:
       satFat: 4
@@ -173,11 +173,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 36
-    vitE: 17
-    copper: 13
+    manganese: 39
+    copper: 19
+    vitE: 18
     selenium: 12
-    magnesium: 11
+    magnesium: 10
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 98
     ultraProcessedPct: 0
@@ -194,7 +195,7 @@ nutrition:
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.264
+      fructan_g: 0.265
       gos_g: 0.084
       excessFructose_g: 0.324
       lactose_g: 0
@@ -207,7 +208,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Taiwan FDA Food Nutrition Database
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

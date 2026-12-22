@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: olives
     grams: 80
-    fdcId: 84006198
+    fdcId: 169094
     matchConfidence: medium
     cooking: raw
   - raw: 150 g feta
@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 924
-    energyKj: 3865
-    protein_g: 34.1
-    fat_g: 63
-    satFat_g: 16.6
-    carbs_g: 61.5
-    fiber_g: 13.4
+    energyKcal: 884
+    energyKj: 3700
+    protein_g: 33.6
+    fat_g: 58.2
+    satFat_g: 16.1
+    carbs_g: 62.6
+    fiber_g: 12.7
     sugar_g: 14.1
-    sodium_mg: 2075
-    availableCarb_g: 47.4
+    sodium_mg: 1790
+    availableCarb_g: 49.1
   glycemic:
     gi: 35
     gl: 17
@@ -176,10 +176,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 75
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 0.97
@@ -191,62 +191,62 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 55.7
-    lim: 18.9
+    nrf: 39.1
+    nr: 57.1
+    lim: 18.1
     penalties:
-      satFat: 9
+      satFat: 9.1
       freeSugar: 0.2
-      sodium: 9.8
+      sodium: 8.8
     coverage: 0.97
     energySources:
       - name: "chickpeas"
-        pct: 29
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "feta"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 159
-    vitC: 149
+    manganese: 158
+    vitC: 150
     vitK: 145
-    vitE: 86
     riboflavin: 78
     copper: 78
+    vitE: 70
     folate: 70
     vitB6: 57
     vitB12: 53
+    iron: 50
     phosphorus: 45
     zinc: 45
-    iron: 41
     thiamin: 38
     pantothenicAcid: 38
-    vitA: 36
-    calcium: 35
+    vitA: 37
+    calcium: 36
     magnesium: 30
     selenium: 23
     potassium: 21
     niacin: 20
-    choline: 17
+    choline: 18
   processing:
-    minimallyProcessedPct: 69
+    minimallyProcessedPct: 72
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.881
+    load: 16.834
     ratios:
-      oligos: 16.613
+      oligos: 16.567
       fructose: 0.334
       polyols: 0.179
       lactose: 0.023
     perServing:
-      fructan_g: 3.005
+      fructan_g: 2.996
       gos_g: 0.927
       excessFructose_g: 0.05
       lactose_g: 0.023

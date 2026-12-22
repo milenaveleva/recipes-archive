@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: salad leaves
     grams: 100
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 1 avocado
@@ -105,24 +105,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 630
-    energyKj: 2636
-    protein_g: 36.2
-    fat_g: 41.2
-    satFat_g: 8.1
-    carbs_g: 30.7
-    fiber_g: 8.6
-    sugar_g: 8.6
-    sodium_mg: 1320
-    availableCarb_g: 22.1
+    energyKcal: 629
+    energyKj: 2632
+    protein_g: 36.6
+    fat_g: 41.1
+    satFat_g: 8
+    carbs_g: 30.3
+    fiber_g: 9
+    sugar_g: 8.2
+    sodium_mg: 1351
+    availableCarb_g: 21.3
   glycemic:
-    gi: 27
+    gi: 28
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 1
@@ -130,19 +130,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 58.9
-    lim: 15.5
+    nrf: 43.5
+    nr: 59.2
+    lim: 15.7
     penalties:
       satFat: 6.4
       freeSugar: 0
-      sodium: 9.1
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "salmon fillets"
@@ -155,26 +155,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 172
-    niacin: 100
-    vitK: 98
-    vitA: 87
-    vitB6: 81
+    niacin: 99
+    vitB6: 80
+    vitA: 76
     pantothenicAcid: 74
     selenium: 68
     vitD: 66
-    vitE: 52
-    vitC: 51
-    copper: 50
-    thiamin: 45
-    phosphorus: 40
+    vitE: 53
+    copper: 52
+    vitC: 47
+    vitK: 45
+    thiamin: 43
+    phosphorus: 41
+    folate: 39
     riboflavin: 38
-    folate: 38
-    potassium: 33
-    choline: 29
-    manganese: 29
-    magnesium: 24
-    zinc: 17
-    iron: 13
+    potassium: 35
+    manganese: 33
+    magnesium: 31
+    choline: 28
+    zinc: 19
+    iron: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -184,16 +184,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.459
+    load: 4.212
     ratios:
-      oligos: 3.758
-      fructose: 1.102
+      oligos: 3.628
+      fructose: 0.868
       polyols: 0.3
       lactose: 0
     perServing:
       fructan_g: 0.7
-      gos_g: 0.051
-      excessFructose_g: 0.165
+      gos_g: 0.025
+      excessFructose_g: 0.13
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.06

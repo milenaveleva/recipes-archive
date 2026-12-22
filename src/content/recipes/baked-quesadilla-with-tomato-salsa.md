@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 120
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 2 large whole-wheat tortillas (25-27 cm)
@@ -50,7 +50,7 @@ ingredients:
     item: whole-wheat tortillas
     note: 25-27 cm
     grams: 140
-    fdcId: 87007258
+    fdcId: 174081
     matchConfidence: high
     cooking: baked
   - raw: 30 g baby spinach
@@ -160,46 +160,46 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2002
+    energyKcal: 481
+    energyKj: 2012
     protein_g: 20.3
-    fat_g: 23.6
-    satFat_g: 2.4
-    carbs_g: 47.2
-    fiber_g: 7.7
-    sugar_g: 8.5
-    sodium_mg: 613
-    availableCarb_g: 39.2
+    fat_g: 26.2
+    satFat_g: 12.7
+    carbs_g: 43.6
+    fiber_g: 9.7
+    sugar_g: 7.4
+    sodium_mg: 770
+    availableCarb_g: 33.5
   glycemic:
-    gi: 52
-    gl: 20
+    gi: 50
+    gl: 17
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 3
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 7
-    band: high
-    nrf: 49.4
-    nr: 59.1
-    lim: 9.6
+    score: 6
+    band: moderate
+    nrf: 44.7
+    nr: 65.6
+    lim: 20.9
     penalties:
-      satFat: 3
-      freeSugar: 1
-      sodium: 5.6
-    coverage: 0.82
+      satFat: 13.2
+      freeSugar: 0.7
+      sodium: 7
+    coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
         pct: 45
@@ -210,20 +210,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 174
+    vitK: 177
     vitC: 87
-    calcium: 25
-    magnesium: 23
-    vitA: 21
-    vitE: 21
-    iron: 20
-    folate: 18
-    potassium: 18
-    vitB6: 16
-    manganese: 16
-    copper: 14
+    thiamin: 57
+    selenium: 55
+    folate: 44
+    riboflavin: 43
+    vitA: 39
+    phosphorus: 37
+    copper: 35
+    calcium: 34
+    vitB6: 31
+    zinc: 31
+    niacin: 29
+    magnesium: 25
+    vitB12: 23
+    vitE: 22
+    iron: 19
+    manganese: 17
+    potassium: 15
   processing:
-    minimallyProcessedPct: 22.9
+    minimallyProcessedPct: 22.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -231,17 +238,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.633
+    load: 7.44
     ratios:
-      oligos: 6.907
+      oligos: 6.914
       fructose: 0.987
       polyols: 0.064
-      lactose: 0.4
+      lactose: 0
     perServing:
-      fructan_g: 1.296
-      gos_g: 0.204
+      fructan_g: 1.297
+      gos_g: 0.205
       excessFructose_g: 0.148
-      lactose_g: 0.4
+      lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

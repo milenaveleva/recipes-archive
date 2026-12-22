@@ -62,7 +62,7 @@ ingredients:
     item: balls mozzarella
     note: 125 g each
     grams: 500
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 400 g canned chopped tomatoes
@@ -104,27 +104,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 719
-    energyKj: 3007
-    protein_g: 45.9
-    fat_g: 43.2
-    satFat_g: 23
-    carbs_g: 40.6
+    energyKcal: 666
+    energyKj: 2788
+    protein_g: 41.4
+    fat_g: 40.9
+    satFat_g: 22.8
+    carbs_g: 37.6
     fiber_g: 11.5
     sugar_g: 15.9
-    sodium_mg: 1404
-    availableCarb_g: 28.9
+    sodium_mg: 1290
+    availableCarb_g: 25.9
   glycemic:
-    gi: 26
+    gi: 27
     gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 43
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -135,48 +135,47 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.9
-    nr: 54.7
-    lim: 24.8
+    nrf: 31
+    nr: 56.9
+    lim: 25.9
     penalties:
-      satFat: 16
+      satFat: 17.1
       freeSugar: 0.3
-      sodium: 8.5
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "balls mozzarella"
-        pct: 52
+        pct: 48
       - name: "grated Parmesan"
-        pct: 14
+        pct: 16
       - name: "whole-wheat breadcrumbs"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 83
-    vitB12: 73
-    manganese: 71
-    vitK: 68
-    selenium: 66
-    phosphorus: 64
-    copper: 61
-    zinc: 53
-    riboflavin: 50
-    vitA: 40
-    vitB6: 31
-    magnesium: 31
-    vitE: 30
+    manganese: 70
+    calcium: 69
+    vitK: 65
+    riboflavin: 61
+    copper: 59
+    vitB12: 57
+    phosphorus: 55
+    vitA: 53
+    zinc: 51
+    selenium: 41
+    vitB6: 34
+    vitE: 31
     vitC: 29
     thiamin: 29
     niacin: 29
-    pantothenicAcid: 27
-    potassium: 26
-    folate: 23
-    iron: 22
-    choline: 11
+    pantothenicAcid: 29
+    magnesium: 29
+    folate: 26
+    potassium: 25
+    iron: 19
   processing:
-    minimallyProcessedPct: 18.4
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 19.8
+    ultraProcessedPct: 11.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -200,6 +199,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

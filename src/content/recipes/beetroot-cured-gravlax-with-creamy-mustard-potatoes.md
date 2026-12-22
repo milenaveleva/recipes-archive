@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 200
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: raw
   - raw: 10 ml beetroot juice
@@ -72,7 +72,7 @@ ingredients:
     item: Dijon mustard
     grams: 5
     milliliters: 4.92892
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp wholegrain mustard
@@ -150,81 +150,81 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1123
-    energyKj: 4698
-    protein_g: 128.2
-    fat_g: 51.2
-    satFat_g: 8.9
-    carbs_g: 39.9
-    fiber_g: 4.7
-    sugar_g: 5.4
-    sodium_mg: 2332
+    energyKcal: 853
+    energyKj: 3571
+    protein_g: 47.9
+    fat_g: 55.6
+    satFat_g: 9.8
+    carbs_g: 39.8
+    fiber_g: 4.8
+    sugar_g: 5.5
+    sodium_mg: 2408
     availableCarb_g: 35.1
   glycemic:
-    gi: 51
-    gl: 17
+    gi: 52
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
-    band: moderate
-    nrf: 35.9
-    nr: 49.2
-    lim: 13.4
+    score: 4
+    band: low
+    nrf: 26.5
+    nr: 45.1
+    lim: 18.5
     penalties:
-      satFat: 4
-      freeSugar: 0.4
-      sodium: 9
+      satFat: 5.8
+      freeSugar: 0.5
+      sodium: 12.3
     coverage: 0.99
     energySources:
       - name: "salmon fillet"
-        pct: 61
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 21
       - name: "baby potatoes"
-        pct: 14
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1508
-    niacin: 299
-    selenium: 282
-    vitB6: 133
-    pantothenicAcid: 124
-    phosphorus: 118
-    thiamin: 97
-    riboflavin: 92
-    choline: 86
-    copper: 68
-    potassium: 64
-    vitC: 57
-    vitE: 55
-    magnesium: 45
-    manganese: 32
-    zinc: 30
-    iron: 29
-    folate: 20
-    vitA: 16
-    vitK: 16
-    calcium: 15
+    vitB12: 269
+    niacin: 123
+    vitB6: 112
+    vitD: 110
+    selenium: 90
+    vitE: 86
+    pantothenicAcid: 76
+    vitC: 65
+    phosphorus: 52
+    thiamin: 50
+    copper: 47
+    potassium: 38
+    riboflavin: 33
+    choline: 33
+    magnesium: 31
+    folate: 28
+    manganese: 28
+    vitA: 22
+    iron: 21
+    vitK: 17
+    zinc: 16
   processing:
-    minimallyProcessedPct: 31.5
-    ultraProcessedPct: 6.8
-    band: moderately-processed
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 8.9
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
@@ -234,14 +234,14 @@ nutrition:
     ratios:
       oligos: 1.149
       fructose: 0.656
-      polyols: 0.002
+      polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.059
       gos_g: 0.171
       excessFructose_g: 0.098
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

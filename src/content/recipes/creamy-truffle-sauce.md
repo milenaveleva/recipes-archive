@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 20
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: boiled
   - raw: 250 ml vegetable broth
@@ -96,24 +96,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1293
-    protein_g: 6.3
-    fat_g: 26.2
+    energyKcal: 311
+    energyKj: 1300
+    protein_g: 6.5
+    fat_g: 26.3
     satFat_g: 3.2
-    carbs_g: 13.3
-    fiber_g: 0.9
+    carbs_g: 13.1
+    fiber_g: 1.6
     sugar_g: 2.8
     sodium_mg: 569
-    availableCarb_g: 12.4
+    availableCarb_g: 11.4
   glycemic:
-    gi: 52
+    gi: 51
     gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 54
   nutriScore:
     grade: C
     points: 4
@@ -126,53 +126,53 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 2
-    band: poor
-    nrf: 18.7
-    nr: 32
+    score: 3
+    band: low
+    nrf: 21
+    nr: 34.3
     lim: 13.3
     penalties:
-      satFat: 5.2
+      satFat: 5.1
       freeSugar: 0.2
       sodium: 8
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 62
+        pct: 61
       - name: "extra virgin olive oil"
         pct: 21
       - name: "whole-wheat flour"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 52
-    manganese: 36
-    copper: 26
-    selenium: 15
+    manganese: 34
+    copper: 27
     vitK: 12
     vitB6: 11
     phosphorus: 11
     vitA: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 36.6
-    ultraProcessedPct: 61.5
+    minimallyProcessedPct: 36.9
+    ultraProcessedPct: 61.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.509
+    load: 10.512
     ratios:
-      oligos: 10.263
-      fructose: 0.147
+      oligos: 10.282
+      fructose: 0.113
       polyols: 0.345
       lactose: 0
     perServing:
-      fructan_g: 1.606
-      gos_g: 0.492
-      excessFructose_g: 0.022
+      fructan_g: 1.61
+      gos_g: 0.494
+      excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.065
@@ -184,7 +184,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

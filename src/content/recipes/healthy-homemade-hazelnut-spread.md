@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 200
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: baked
   - raw: 3½ tbsp extra virgin olive oil
@@ -63,16 +63,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 505
-    protein_g: 2.2
-    fat_g: 11.1
-    satFat_g: 1.2
-    carbs_g: 3.9
-    fiber_g: 1.2
-    sugar_g: 2.5
+    energyKcal: 116
+    energyKj: 485
+    protein_g: 2.1
+    fat_g: 10.8
+    satFat_g: 1.1
+    carbs_g: 4.5
+    fiber_g: 1.4
+    sugar_g: 2.6
     sodium_mg: 0
-    availableCarb_g: 2.7
+    availableCarb_g: 3.1
   glycemic:
     gi: 47
     gl: 1
@@ -80,41 +80,41 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 66
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.2
-    nr: 35.6
-    lim: 8.3
+    nrf: 25.1
+    nr: 33.3
+    lim: 8.2
     penalties:
-      satFat: 4.9
-      freeSugar: 3.4
+      satFat: 4.7
+      freeSugar: 3.5
       sodium: 0
     coverage: 1
     energySources:
       - name: "hazelnuts"
-        pct: 69
+        pct: 68
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "honey"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 39
-    copper: 24
-    vitE: 21
+    manganese: 35
+    copper: 28
+    vitE: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -124,14 +124,14 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.045
+    load: 1.043
     ratios:
-      oligos: 0.361
+      oligos: 0.357
       fructose: 0.865
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.092
+      fructan_g: 0.091
       gos_g: 0.016
       excessFructose_g: 0.13
       lactose_g: 0
@@ -142,8 +142,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

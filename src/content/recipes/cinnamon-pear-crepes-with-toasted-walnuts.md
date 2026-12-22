@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 400 ml oat milk, unsweetened
@@ -133,16 +133,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2400
-    protein_g: 14
-    fat_g: 24.2
+    energyKcal: 587
+    energyKj: 2454
+    protein_g: 15.1
+    fat_g: 24.4
     satFat_g: 3.2
-    carbs_g: 81.4
-    fiber_g: 12.3
-    sugar_g: 29
-    sodium_mg: 112
-    availableCarb_g: 65.5
+    carbs_g: 81.2
+    fiber_g: 12.6
+    sugar_g: 28.4
+    sodium_mg: 113
+    availableCarb_g: 64.9
   glycemic:
     gi: 59
     gl: 38
@@ -158,64 +158,66 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 22.9
+    nrf: 23.1
     nr: 28.8
     lim: 5.8
     penalties:
-      satFat: 2.8
+      satFat: 2.7
       freeSugar: 2.2
-      sodium: 0.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 32
       - name: "walnuts"
-        pct: 25
+        pct: 24
       - name: "pears"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 56
-    manganese: 45
-    magnesium: 26
+    manganese: 122
+    copper: 81
+    selenium: 38
+    magnesium: 28
+    thiamin: 26
+    phosphorus: 26
+    zinc: 26
+    riboflavin: 20
+    niacin: 19
+    vitB6: 19
     iron: 19
-    vitE: 16
-    selenium: 16
-    riboflavin: 15
-    choline: 15
-    vitB6: 12
-    phosphorus: 12
+    choline: 17
+    pantothenicAcid: 16
+    vitE: 15
+    folate: 12
     potassium: 12
     vitK: 11
-    pantothenicAcid: 11
-    zinc: 11
     vitC: 10
-    thiamin: 10
   processing:
-    minimallyProcessedPct: 92.1
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 92.3
+    ultraProcessedPct: 7.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 70.675
+    load: 70.67
     ratios:
-      oligos: 2.961
+      oligos: 2.949
       fructose: 48.495
       polyols: 20.7
       lactose: 0
     perServing:
-      fructan_g: 0.65
-      gos_g: 0.237
+      fructan_g: 0.648
+      gos_g: 0.236
       excessFructose_g: 7.274
       lactose_g: 0
       sorbitol_g: 4.14

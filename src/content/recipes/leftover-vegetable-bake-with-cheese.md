@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 40
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 30 g whole-wheat breadcrumbs
@@ -144,22 +144,22 @@ ingredients:
     item: sunflower oil
     grams: 18.4
     milliliters: 20
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.75
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1738
-    protein_g: 20.4
-    fat_g: 21.1
-    satFat_g: 9.9
+    energyKcal: 418
+    energyKj: 1748
+    protein_g: 20.6
+    fat_g: 21.2
+    satFat_g: 10
     carbs_g: 37.5
-    fiber_g: 6.6
-    sugar_g: 5.9
+    fiber_g: 6.7
+    sugar_g: 5.8
     sodium_mg: 1072
-    availableCarb_g: 29.8
+    availableCarb_g: 29.7
   glycemic:
     gi: 56
     gl: 17
@@ -184,7 +184,7 @@ nutrition:
     band: moderate
     nrf: 44.8
     nr: 68
-    lim: 23.3
+    lim: 23.2
     penalties:
       satFat: 11.9
       freeSugar: 0.1
@@ -202,37 +202,37 @@ nutrition:
   micronutrients:
     vitK: 99
     vitA: 82
-    selenium: 37
-    phosphorus: 36
-    riboflavin: 31
+    manganese: 42
+    selenium: 41
+    phosphorus: 38
+    copper: 34
+    riboflavin: 32
+    vitB6: 32
     vitC: 30
-    vitB6: 30
     calcium: 30
-    copper: 29
-    zinc: 26
-    manganese: 26
-    pantothenicAcid: 24
+    zinc: 29
+    pantothenicAcid: 25
     vitB12: 24
-    choline: 21
+    choline: 22
+    vitE: 20
     potassium: 20
-    vitE: 19
     iron: 19
     magnesium: 19
-    thiamin: 15
-    folate: 15
-    niacin: 14
+    thiamin: 18
+    niacin: 17
+    folate: 16
   processing:
-    minimallyProcessedPct: 55.9
-    ultraProcessedPct: 8.6
+    minimallyProcessedPct: 56.2
+    ultraProcessedPct: 8.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.978
+    load: 5.977
     ratios:
-      oligos: 3.233
+      oligos: 3.231
       fructose: 0.928
       polyols: 3.4
       lactose: 0.068

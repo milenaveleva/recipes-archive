@@ -87,7 +87,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 18
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 50 g honey
@@ -124,7 +124,7 @@ ingredients:
     unit: g
     item: dark chocolate
     grams: 50
-    fdcId: 170271
+    fdcId: 170273
     matchConfidence: high
     cooking: raw
   - raw: 14 whole-wheat pretzel sticks
@@ -138,24 +138,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1235
+    energyKcal: 297
+    energyKj: 1243
     protein_g: 5.8
-    fat_g: 18.1
-    satFat_g: 3
-    carbs_g: 28.6
-    fiber_g: 3.6
-    sugar_g: 8.9
+    fat_g: 18.5
+    satFat_g: 3.2
+    carbs_g: 28.1
+    fiber_g: 3.7
+    sugar_g: 8
     sodium_mg: 30
-    availableCarb_g: 25
+    availableCarb_g: 24.4
   glycemic:
-    gi: 66
+    gi: 65
     gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 98
   nutriScore:
     grade: C
     points: 10
@@ -169,17 +169,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.3
-    nr: 22.4
-    lim: 11.1
+    nrf: 12.2
+    nr: 23
+    lim: 10.8
     penalties:
-      satFat: 5.1
-      freeSugar: 5.6
+      satFat: 5.4
+      freeSugar: 4.9
       sodium: 0.4
-    coverage: 0.94
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 37
       - name: "whole-wheat flour"
         pct: 30
       - name: "walnuts"
@@ -187,36 +187,35 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 52
-    copper: 26
-    selenium: 15
+    manganese: 53
+    copper: 29
+    selenium: 16
     vitE: 14
     thiamin: 12
-    magnesium: 11
-    zinc: 11
-    niacin: 10
-    folate: 10
-    phosphorus: 10
+    magnesium: 12
+    zinc: 12
+    phosphorus: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 90.7
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 90.1
+    ultraProcessedPct: 8.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.397
+    load: 3.37
     ratios:
-      oligos: 1.269
+      oligos: 1.275
       fructose: 2.731
       polyols: 0
-      lactose: 0.063
+      lactose: 0.004
     perServing:
-      fructan_g: 0.283
-      gos_g: 0.097
+      fructan_g: 0.284
+      gos_g: 0.098
       excessFructose_g: 0.41
-      lactose_g: 0.063
+      lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -226,6 +225,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

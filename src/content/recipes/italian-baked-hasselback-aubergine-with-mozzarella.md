@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 200
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 250 g tomatoes
@@ -111,16 +111,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 619
-    energyKj: 2590
-    protein_g: 30.5
-    fat_g: 45.6
-    satFat_g: 5.9
-    carbs_g: 26.2
+    energyKcal: 623
+    energyKj: 2607
+    protein_g: 30.4
+    fat_g: 46.4
+    satFat_g: 19.7
+    carbs_g: 25.5
     fiber_g: 11.3
-    sugar_g: 14.7
-    sodium_mg: 1593
-    availableCarb_g: 14.6
+    sugar_g: 14
+    sodium_mg: 1788
+    availableCarb_g: 13.9
   glycemic:
     gi: 14
     gl: 2
@@ -130,27 +130,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
-    score: -1.3
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.8
-    nr: 44.9
-    lim: 17
+    nrf: 21.1
+    nr: 49.4
+    lim: 28.3
     penalties:
-      satFat: 5.8
+      satFat: 15.8
       freeSugar: 0
-      sodium: 11.2
-    coverage: 0.82
+      sodium: 12.5
+    coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 41
@@ -161,27 +161,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 50
+    calcium: 51
     manganese: 50
     vitK: 49
+    riboflavin: 47
+    vitB12: 44
+    vitA: 42
+    phosphorus: 42
     copper: 41
-    vitE: 31
+    zinc: 37
+    vitE: 33
+    vitB6: 28
     vitC: 26
-    potassium: 26
-    vitB6: 24
-    pantothenicAcid: 20
-    magnesium: 20
-    phosphorus: 20
-    folate: 19
-    riboflavin: 17
-    niacin: 17
-    thiamin: 14
-    vitA: 12
-    iron: 12
-    zinc: 12
-    selenium: 11
+    potassium: 24
+    pantothenicAcid: 23
+    folate: 23
+    selenium: 22
+    magnesium: 21
+    niacin: 18
+    thiamin: 16
+    iron: 10
   processing:
-    minimallyProcessedPct: 46.5
+    minimallyProcessedPct: 46.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -189,23 +190,24 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.772
+    load: 5.438
     ratios:
       oligos: 4.066
       fructose: 1.073
       polyols: 1.65
-      lactose: 0.689
+      lactose: 0.022
     perServing:
       fructan_g: 0.798
       gos_g: 0.016
       excessFructose_g: 0.161
-      lactose_g: 0.689
+      lactose_g: 0.022
       sorbitol_g: 0.33
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

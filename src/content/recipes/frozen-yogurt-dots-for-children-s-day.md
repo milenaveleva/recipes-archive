@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 600
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 200 g dark chocolate
@@ -61,24 +61,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 594
-    energyKj: 2485
-    protein_g: 19.3
-    fat_g: 31.1
-    satFat_g: 15.1
-    carbs_g: 62.3
+    energyKcal: 630
+    energyKj: 2636
+    protein_g: 17.9
+    fat_g: 35.8
+    satFat_g: 16.8
+    carbs_g: 62.4
     fiber_g: 6.3
-    sugar_g: 50
-    sodium_mg: 63
-    availableCarb_g: 56
+    sugar_g: 50.7
+    sodium_mg: 64
+    availableCarb_g: 56.1
   glycemic:
     gi: 49
-    gl: 27
+    gl: 28
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 89
   nutriScore:
     grade: D
     points: 12
@@ -90,63 +90,61 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9
-    nr: 35.5
-    lim: 26.5
+    nrf: 3.8
+    nr: 30.1
+    lim: 26.4
     penalties:
-      satFat: 12.7
-      freeSugar: 13.3
-      sodium: 0.5
+      satFat: 13.3
+      freeSugar: 12.6
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 50
+        pct: 47
       - name: "Greek yogurt"
-        pct: 18
+        pct: 23
       - name: "honey"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 109
+    vitB12: 53
     manganese: 45
-    selenium: 41
-    vitB12: 38
-    iron: 35
-    riboflavin: 32
+    riboflavin: 38
+    iron: 34
+    selenium: 34
     magnesium: 32
     phosphorus: 29
-    zinc: 24
-    vitC: 22
-    pantothenicAcid: 21
-    vitA: 18
-    calcium: 17
+    zinc: 23
+    vitC: 20
+    pantothenicAcid: 17
+    calcium: 15
     potassium: 14
     vitE: 12
     vitB6: 10
-    folate: 10
   processing:
-    minimallyProcessedPct: 49.7
-    ultraProcessedPct: 50.3
+    minimallyProcessedPct: 52.5
+    ultraProcessedPct: 47.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.989
+    load: 21.755
     ratios:
       oligos: 0
       fructose: 19.799
       polyols: 0
-      lactose: 4.38
+      lactose: 3.912
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 2.97
-      lactose_g: 4.38
+      lactose_g: 3.912
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

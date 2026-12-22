@@ -18,7 +18,7 @@ ingredients:
     item: quark
     note: cottage cheese
     grams: 200
-    fdcId: 91000076
+    fdcId: 83120174
     matchConfidence: high
     cooking: raw
   - raw: 2 apricots
@@ -82,93 +82,94 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2324
-    protein_g: 23.4
-    fat_g: 26.5
-    satFat_g: 9.1
-    carbs_g: 58.6
+    energyKcal: 477
+    energyKj: 1996
+    protein_g: 25.3
+    fat_g: 16.5
+    satFat_g: 2.5
+    carbs_g: 59.5
     fiber_g: 5.6
-    sugar_g: 27.1
-    sodium_mg: 480
-    availableCarb_g: 53
+    sugar_g: 27.9
+    sodium_mg: 487
+    availableCarb_g: 53.9
   glycemic:
-    gi: 62
+    gi: 61
     gl: 33
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 7
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 11.1
-    nr: 30.3
-    lim: 19.3
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 36.1
+    lim: 15.6
     penalties:
-      satFat: 8.2
-      freeSugar: 7.3
-      sodium: 3.8
+      satFat: 2.6
+      freeSugar: 8.6
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
-        pct: 36
-      - name: "quark"
-        pct: 27
+        pct: 42
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 25
+      - name: "quark"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 80
     selenium: 38
+    riboflavin: 36
+    copper: 33
+    phosphorus: 31
     vitK: 30
+    thiamin: 30
     vitE: 29
-    thiamin: 27
-    copper: 26
-    niacin: 24
-    calcium: 19
+    vitB12: 29
+    niacin: 25
+    zinc: 22
+    pantothenicAcid: 21
+    folate: 21
+    calcium: 20
     magnesium: 19
-    phosphorus: 15
+    vitB6: 17
     iron: 14
-    zinc: 14
-    pantothenicAcid: 13
-    riboflavin: 12
-    vitB6: 12
-    folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 36.3
-    ultraProcessedPct: 36.3
+    minimallyProcessedPct: 42.3
+    ultraProcessedPct: 42.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.743
+    load: 16.147
     ratios:
       oligos: 1.646
       fructose: 13.415
       polyols: 0
-      lactose: 3.008
+      lactose: 3.818
     perServing:
       fructan_g: 0.284
       gos_g: 0.164
       excessFructose_g: 2.012
-      lactose_g: 3.008
+      lactose_g: 3.818
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -179,7 +180,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

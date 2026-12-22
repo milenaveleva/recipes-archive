@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 50
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 2 tsp ground paprika
@@ -121,24 +121,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1500
-    protein_g: 17.5
-    fat_g: 6.2
+    energyKcal: 363
+    energyKj: 1518
+    protein_g: 17.9
+    fat_g: 6.5
     satFat_g: 3.1
-    carbs_g: 65.2
-    fiber_g: 8.7
+    carbs_g: 64.6
+    fiber_g: 10.4
     sugar_g: 31.5
-    sodium_mg: 1864
-    availableCarb_g: 52.3
+    sodium_mg: 1865
+    availableCarb_g: 49.9
   glycemic:
-    gi: 56
-    gl: 29
-    giBand: medium
+    gi: 55
+    gl: 27
+    giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 61
   nutriScore:
     grade: C
     points: 3
@@ -153,63 +153,63 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.9
-    nr: 88.6
-    lim: 34.8
+    nrf: 58.4
+    nr: 92.8
+    lim: 34.4
     penalties:
       satFat: 4.3
-      freeSugar: 7.8
-      sodium: 22.6
+      freeSugar: 7.7
+      sodium: 22.4
     coverage: 1
     energySources:
-      - name: "plain yogurt"
-        pct: 25
       - name: "whole-wheat flour"
         pct: 25
+      - name: "plain yogurt"
+        pct: 24
       - name: "cauliflower"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 144
-    manganese: 83
+    manganese: 78
     pantothenicAcid: 50
-    vitB6: 47
+    vitB6: 45
     vitK: 44
     folate: 44
-    riboflavin: 38
-    selenium: 38
+    riboflavin: 37
+    copper: 33
     phosphorus: 32
-    copper: 32
     choline: 31
-    potassium: 29
+    magnesium: 30
+    potassium: 30
     thiamin: 25
-    zinc: 24
-    magnesium: 23
+    zinc: 25
     niacin: 21
+    selenium: 21
     calcium: 20
+    iron: 18
     vitB12: 15
-    iron: 14
     vitA: 12
   processing:
-    minimallyProcessedPct: 81.8
-    ultraProcessedPct: 13.9
+    minimallyProcessedPct: 82
+    ultraProcessedPct: 13.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 54.146
+    load: 54.086
     ratios:
-      oligos: 7.62
-      fructose: 6.19
+      oligos: 7.668
+      fructose: 6.106
       polyols: 42.299
       lactose: 3.694
     perServing:
-      fructan_g: 1.495
-      gos_g: 0.177
-      excessFructose_g: 0.928
+      fructan_g: 1.506
+      gos_g: 0.181
+      excessFructose_g: 0.916
       lactose_g: 3.694
       sorbitol_g: 0.009
       mannitol_g: 8.451
@@ -222,7 +222,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

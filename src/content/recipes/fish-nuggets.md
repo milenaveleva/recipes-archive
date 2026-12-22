@@ -71,7 +71,7 @@ ingredients:
     note: for frying
     grams: 27
     milliliters: 29.5736
-    fdcId: 84006189
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: salt, to taste
@@ -92,8 +92,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1710
+    energyKcal: 406
+    energyKj: 1701
     protein_g: 32.5
     fat_g: 25
     satFat_g: 5.4
@@ -124,9 +124,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
-    nr: 47.8
-    lim: 12.7
+    nrf: 32
+    nr: 44.8
+    lim: 12.8
     penalties:
       satFat: 6.6
       freeSugar: 0.4
@@ -136,7 +136,7 @@ nutrition:
       - name: "fish fillet"
         pct: 39
       - name: "cold-pressed sunflower oil"
-        pct: 30
+        pct: 29
       - name: "grated cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -146,7 +146,7 @@ nutrition:
     selenium: 93
     niacin: 70
     vitD: 62
-    vitE: 59
+    vitE: 46
     vitB6: 45
     vitK: 42
     phosphorus: 36
@@ -162,8 +162,8 @@ nutrition:
     potassium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 14.2
+    minimallyProcessedPct: 70.3
+    ultraProcessedPct: 14.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -188,8 +188,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

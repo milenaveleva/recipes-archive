@@ -39,7 +39,7 @@ ingredients:
     item: baking powder
     grams: 2
     milliliters: 2.46446
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp ground cinnamon
@@ -70,7 +70,7 @@ ingredients:
     item: sunflower oil
     grams: 46
     milliliters: 50
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 200 g whole-wheat flour
@@ -102,16 +102,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1845
+    energyKcal: 439
+    energyKj: 1839
     protein_g: 10.1
     fat_g: 14.9
-    satFat_g: 1.8
+    satFat_g: 1.9
     carbs_g: 69.8
     fiber_g: 10.3
     sugar_g: 24.9
-    sodium_mg: 384
-    availableCarb_g: 58.2
+    sodium_mg: 365
+    availableCarb_g: 58.1
   glycemic:
     gi: 58
     gl: 34
@@ -133,13 +133,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.2
-    nr: 33.9
-    lim: 7.7
+    nrf: 27.3
+    nr: 35
+    lim: 7.6
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 1.9
-      sodium: 3.8
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -152,10 +152,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 93
-    vitE: 37
+    vitE: 38
     copper: 34
     selenium: 29
-    phosphorus: 22
+    phosphorus: 23
     thiamin: 20
     magnesium: 19
     zinc: 18
@@ -174,7 +174,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.324
+    load: 47.325
     ratios:
       oligos: 2.496
       fructose: 43.376
@@ -198,7 +198,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

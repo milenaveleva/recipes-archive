@@ -74,7 +74,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 170
-    fdcId: 87004500
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp baking powder
@@ -122,24 +122,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1068
-    protein_g: 3.6
-    fat_g: 11.9
+    energyKcal: 261
+    energyKj: 1093
+    protein_g: 4
+    fat_g: 12
     satFat_g: 1.9
-    carbs_g: 36.3
+    carbs_g: 36.5
     fiber_g: 2.1
-    sugar_g: 25.1
+    sugar_g: 25
     sodium_mg: 307
     availableCarb_g: 34.3
   glycemic:
-    gi: 60
-    gl: 20
+    gi: 62
+    gl: 21
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 96
   nutriScore:
     grade: D
     points: 12
@@ -153,28 +153,31 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.2
-    nr: 25.2
-    lim: 25.4
+    nrf: 1.1
+    nr: 25.9
+    lim: 24.8
     penalties:
-      satFat: 3.7
-      freeSugar: 16.5
-      sodium: 5.2
+      satFat: 3.6
+      freeSugar: 16.1
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "honey"
-        pct: 30
+        pct: 29
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 24
     vitC: 17
-    manganese: 14
     vitE: 13
-    copper: 10
+    selenium: 12
+    copper: 11
+    thiamin: 10
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -184,15 +187,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.116
+    load: 10.127
     ratios:
-      oligos: 0.785
+      oligos: 0.808
       fructose: 9.377
       polyols: 0
       lactose: 0.692
     perServing:
-      fructan_g: 0.173
-      gos_g: 0.05
+      fructan_g: 0.178
+      gos_g: 0.052
       excessFructose_g: 1.407
       lactose_g: 0.692
       sorbitol_g: 0
@@ -203,13 +206,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

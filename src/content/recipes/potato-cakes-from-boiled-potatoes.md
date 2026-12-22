@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried marjoram
@@ -84,18 +84,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1035
-    protein_g: 9.7
-    fat_g: 3.7
-    satFat_g: 0.9
-    carbs_g: 45.4
-    fiber_g: 5.9
-    sugar_g: 1.7
+    energyKcal: 254
+    energyKj: 1062
+    protein_g: 10.2
+    fat_g: 3.8
+    satFat_g: 1
+    carbs_g: 45.3
+    fiber_g: 6.1
+    sugar_g: 1.5
     sodium_mg: 188
-    availableCarb_g: 39.5
+    availableCarb_g: 39.2
   glycemic:
-    gi: 74
+    gi: 75
     gl: 29
     giBand: high
     glBand: high
@@ -104,7 +104,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -116,37 +116,39 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 50.3
-    lim: 5.2
+    nrf: 44.6
+    nr: 49.8
+    lim: 5.1
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 47
+        pct: 46
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 36
       - name: "eggs"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 30
+    manganese: 52
+    vitB6: 33
+    copper: 33
+    selenium: 26
     vitC: 25
-    copper: 21
-    magnesium: 16
-    potassium: 16
-    selenium: 16
-    choline: 15
+    niacin: 18
+    phosphorus: 18
+    thiamin: 17
+    magnesium: 17
+    choline: 16
+    pantothenicAcid: 15
     iron: 15
-    pantothenicAcid: 13
-    manganese: 13
-    riboflavin: 12
-    phosphorus: 11
-    niacin: 10
+    potassium: 15
+    zinc: 15
+    riboflavin: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -156,15 +158,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.902
+    load: 3.896
     ratios:
-      oligos: 3.877
+      oligos: 3.872
       fructose: 0.049
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.796
-      gos_g: 0.099
+      fructan_g: 0.794
+      gos_g: 0.098
       excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0

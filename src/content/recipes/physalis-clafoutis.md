@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 50
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 150 g honey
@@ -97,14 +97,14 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 806
-    protein_g: 5
-    fat_g: 8
+    energyKcal: 194
+    energyKj: 813
+    protein_g: 5.1
+    fat_g: 8.1
     satFat_g: 1.5
     carbs_g: 26.8
     fiber_g: 2
-    sugar_g: 19.5
+    sugar_g: 19.4
     sodium_mg: 40
     availableCarb_g: 24.8
   glycemic:
@@ -128,30 +128,32 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9
+    nrf: 9.2
     nr: 29.8
-    lim: 20.8
+    lim: 20.6
     penalties:
       satFat: 3.9
-      freeSugar: 16
+      freeSugar: 15.8
       sodium: 0.9
     coverage: 0.78
     energySources:
       - name: "honey"
-        pct: 30
+        pct: 29
       - name: "plant-based cooking cream"
-        pct: 25
+        pct: 24
       - name: "whole-wheat flour"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 16
-    selenium: 12
-    choline: 10
+    vitE: 15
+    manganese: 15
+    selenium: 14
+    choline: 11
+    copper: 10
   processing:
-    minimallyProcessedPct: 68
-    ultraProcessedPct: 32
+    minimallyProcessedPct: 68.3
+    ultraProcessedPct: 31.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -160,13 +162,13 @@ nutrition:
     lowFodmap: false
     load: 7.685
     ratios:
-      oligos: 1.028
+      oligos: 1.027
       fructose: 7.17
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.104
-      gos_g: 0.139
+      gos_g: 0.138
       excessFructose_g: 1.075
       lactose_g: 0.003
       sorbitol_g: 0
@@ -180,7 +182,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

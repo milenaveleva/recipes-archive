@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 200
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp honey
@@ -87,7 +87,7 @@ ingredients:
     note: for frying
     grams: 27
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 10 g pea shoots, to serve
@@ -122,19 +122,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1660
-    protein_g: 16.3
-    fat_g: 14.6
-    satFat_g: 2.2
-    carbs_g: 56.5
-    fiber_g: 13.4
-    sugar_g: 5.2
+    energyKcal: 410
+    energyKj: 1715
+    protein_g: 15.3
+    fat_g: 15.3
+    satFat_g: 2.3
+    carbs_g: 56.7
+    fiber_g: 9.3
+    sugar_g: 4.7
     sodium_mg: 1331
-    availableCarb_g: 43.1
+    availableCarb_g: 47.5
   glycemic:
     gi: 56
-    gl: 24
+    gl: 27
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -142,7 +142,7 @@ nutrition:
     measuredGiPct: 4
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -151,46 +151,42 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 36.4
-    nr: 54.7
-    lim: 18.3
+    score: 4
+    band: low
+    nrf: 31
+    nr: 49
+    lim: 17.9
     penalties:
-      satFat: 2.7
-      freeSugar: 1
-      sodium: 14.6
+      satFat: 2.9
+      freeSugar: 0.9
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 56
+        pct: 57
       - name: "sunflower oil"
-        pct: 20
+        pct: 19
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 84
-    manganese: 74
-    riboflavin: 46
-    iron: 44
-    copper: 43
-    vitB6: 34
-    folate: 33
-    phosphorus: 32
-    vitE: 31
-    selenium: 29
-    magnesium: 28
-    zinc: 28
+    vitK: 82
+    iron: 43
+    riboflavin: 42
+    vitE: 33
+    magnesium: 27
+    vitB6: 26
+    folate: 25
     choline: 21
-    thiamin: 18
-    niacin: 16
-    pantothenicAcid: 16
+    selenium: 20
     potassium: 14
+    niacin: 13
     vitB12: 11
+    phosphorus: 11
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,16 +194,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.31
+    load: 5.102
     ratios:
       oligos: 4.501
-      fructose: 1.258
+      fructose: 0.843
       polyols: 0.358
       lactose: 0
     perServing:
       fructan_g: 0.912
       gos_g: 0.305
-      excessFructose_g: 0.189
+      excessFructose_g: 0.126
       lactose_g: 0
       sorbitol_g: 0.072
       mannitol_g: 0
@@ -217,9 +213,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

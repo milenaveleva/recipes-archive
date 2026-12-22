@@ -116,7 +116,7 @@ ingredients:
     item: Dijon mustard
     grams: 10
     milliliters: 9.85784
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 2 pinches salt
@@ -149,15 +149,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2125
-    protein_g: 14.1
-    fat_g: 27
-    satFat_g: 4
+    energyKcal: 510
+    energyKj: 2134
+    protein_g: 14.2
+    fat_g: 27.2
+    satFat_g: 4.1
     carbs_g: 57.6
     fiber_g: 10
     sugar_g: 10.3
-    sodium_mg: 149
+    sodium_mg: 179
     availableCarb_g: 47.6
   glycemic:
     gi: 46
@@ -181,17 +181,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
+    nrf: 42.1
     nr: 49.4
-    lim: 7
+    lim: 7.3
     penalties:
       satFat: 4
       freeSugar: 1.8
-      sodium: 1.3
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 18
+        pct: 17
       - name: "avocado"
         pct: 16
       - name: "extra virgin olive oil"
@@ -217,9 +217,8 @@ nutrition:
     riboflavin: 20
     niacin: 16
     choline: 11
-    selenium: 10
   processing:
-    minimallyProcessedPct: 99.7
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -231,7 +230,7 @@ nutrition:
     ratios:
       oligos: 3.809
       fructose: 1.949
-      polyols: 0.162
+      polyols: 0.163
       lactose: 0
     perServing:
       fructan_g: 0.617

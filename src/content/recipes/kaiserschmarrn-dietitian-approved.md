@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 30
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 1 g ground vanilla
@@ -96,16 +96,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1256
-    protein_g: 15.7
+    energyKcal: 308
+    energyKj: 1289
+    protein_g: 16.4
     fat_g: 10.8
-    satFat_g: 2.4
-    carbs_g: 36.1
-    fiber_g: 3
-    sugar_g: 12.5
-    sodium_mg: 260
-    availableCarb_g: 33.1
+    satFat_g: 2.5
+    carbs_g: 35.9
+    fiber_g: 3.2
+    sugar_g: 12.1
+    sodium_mg: 261
+    availableCarb_g: 32.7
   glycemic:
     gi: 63
     gl: 20
@@ -116,7 +116,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -127,51 +127,57 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.8
-    nr: 33.1
-    lim: 13.3
+    nrf: 20
+    nr: 33
+    lim: 13
     penalties:
       satFat: 4
-      freeSugar: 5.5
-      sodium: 3.8
+      freeSugar: 5.3
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 34
+        pct: 36
       - name: "egg"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 37
-    riboflavin: 28
+    manganese: 51
+    selenium: 50
+    riboflavin: 31
     vitB12: 28
-    choline: 24
-    pantothenicAcid: 15
-    phosphorus: 14
+    choline: 26
+    phosphorus: 23
+    copper: 22
+    pantothenicAcid: 18
+    zinc: 18
+    thiamin: 13
+    magnesium: 13
     iron: 12
-    magnesium: 12
-    vitE: 11
+    niacin: 11
+    vitB6: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 92.4
-    ultraProcessedPct: 7.6
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 7.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.868
+    load: 4.864
     ratios:
-      oligos: 1.545
+      oligos: 1.538
       fructose: 3.46
       polyols: 0
       lactose: 1.27
     perServing:
-      fructan_g: 0.341
-      gos_g: 0.123
+      fructan_g: 0.339
+      gos_g: 0.122
       excessFructose_g: 0.519
       lactose_g: 1.27
       sorbitol_g: 0
@@ -185,7 +191,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

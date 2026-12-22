@@ -160,7 +160,7 @@ ingredients:
     item: canned sweet corn
     note: drained
     grams: 60
-    fdcId: 168397
+    fdcId: 169214
     matchConfidence: high
     cooking: raw
     proxyOk: true
@@ -193,16 +193,16 @@ ingredients:
     cooking: blanched
 nutrition:
   perServing:
-    energyKcal: 645
-    energyKj: 2699
-    protein_g: 29.8
-    fat_g: 19.2
+    energyKcal: 646
+    energyKj: 2703
+    protein_g: 29.9
+    fat_g: 19.1
     satFat_g: 3.8
-    carbs_g: 96.5
-    fiber_g: 15.1
-    sugar_g: 14
-    sodium_mg: 2671
-    availableCarb_g: 81.4
+    carbs_g: 96.9
+    fiber_g: 15.2
+    sugar_g: 14.1
+    sodium_mg: 2684
+    availableCarb_g: 81.7
   glycemic:
     gi: 46
     gl: 37
@@ -218,8 +218,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
@@ -227,11 +227,11 @@ nutrition:
     band: low
     nrf: 26.8
     nr: 48.3
-    lim: 21.4
+    lim: 21.5
     penalties:
       satFat: 2.9
       freeSugar: 0.5
-      sodium: 18
+      sodium: 18.1
     coverage: 1
     energySources:
       - name: "whole-wheat ramen noodles"
@@ -246,26 +246,26 @@ nutrition:
     selenium: 174
     manganese: 155
     copper: 117
-    riboflavin: 66
+    riboflavin: 68
     niacin: 55
-    pantothenicAcid: 53
+    pantothenicAcid: 55
     vitK: 50
     zinc: 50
     phosphorus: 47
-    thiamin: 43
-    magnesium: 43
+    thiamin: 44
+    magnesium: 44
     vitB12: 42
+    folate: 40
     vitA: 39
-    folate: 39
     iron: 39
     vitB6: 38
     vitC: 30
-    choline: 29
+    choline: 30
     potassium: 21
     calcium: 16
     vitE: 10
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 85.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -273,18 +273,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.25
+    load: 29.263
     ratios:
-      oligos: 21.659
+      oligos: 21.661
       fructose: 12.538
-      polyols: 2.646
+      polyols: 2.666
       lactose: 0
     perServing:
       fructan_g: 4.178
-      gos_g: 0.369
+      gos_g: 0.37
       excessFructose_g: 1.881
       lactose_g: 0
-      sorbitol_g: 0.176
+      sorbitol_g: 0.184
       mannitol_g: 0.882
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

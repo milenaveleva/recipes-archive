@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 250
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: fried
   - raw: 550 g floury potatoes
@@ -89,7 +89,7 @@ ingredients:
     note: for frying
     grams: 40
     milliliters: 400
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 10 g Greek yogurt tartare sauce
@@ -113,15 +113,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 783
-    energyKj: 3275
+    energyKcal: 774
+    energyKj: 3237
     protein_g: 40.5
-    fat_g: 30.2
-    satFat_g: 3.9
+    fat_g: 29.9
+    satFat_g: 4.1
     carbs_g: 87.4
     fiber_g: 10.7
     sugar_g: 6.5
-    sodium_mg: 393
+    sodium_mg: 407
     availableCarb_g: 76.7
   glycemic:
     gi: 72
@@ -144,13 +144,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 46.2
-    lim: 5
+    nrf: 41
+    nr: 46.3
+    lim: 5.3
     penalties:
-      satFat: 2.5
+      satFat: 2.7
       freeSugar: 0.4
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -158,33 +158,32 @@ nutrition:
       - name: "sunflower oil"
         pct: 23
       - name: "cod fillet"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 120
-    manganese: 96
-    vitB6: 74
-    vitE: 72
-    copper: 63
-    niacin: 52
-    vitB12: 52
-    phosphorus: 51
-    vitC: 46
-    thiamin: 45
-    magnesium: 40
-    potassium: 39
-    choline: 36
-    riboflavin: 29
-    pantothenicAcid: 29
-    zinc: 29
-    iron: 28
-    folate: 18
+    manganese: 95
+    vitE: 75
+    vitB6: 58
+    copper: 58
+    vitC: 45
+    selenium: 45
+    thiamin: 38
+    magnesium: 38
+    potassium: 37
+    niacin: 36
+    phosphorus: 31
+    iron: 27
+    pantothenicAcid: 26
+    zinc: 24
+    riboflavin: 23
+    choline: 21
+    folate: 16
+    vitK: 11
     calcium: 11
-    vitK: 10
   processing:
-    minimallyProcessedPct: 84.2
-    ultraProcessedPct: 15.8
+    minimallyProcessedPct: 84
+    ultraProcessedPct: 16
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -209,7 +208,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

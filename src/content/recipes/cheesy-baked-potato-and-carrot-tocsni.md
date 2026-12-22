@@ -96,7 +96,7 @@ ingredients:
     note: for the tray
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
@@ -141,11 +141,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2031
+    energyKcal: 485
+    energyKj: 2030
     protein_g: 22.4
     fat_g: 22.7
-    satFat_g: 10
+    satFat_g: 10.1
     carbs_g: 49.3
     fiber_g: 8.3
     sugar_g: 6.5
@@ -173,11 +173,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
-    nr: 64.6
+    nrf: 45.4
+    nr: 64.8
     lim: 19.3
     penalties:
-      satFat: 10.3
+      satFat: 10.4
       freeSugar: 0
       sodium: 8.9
     coverage: 1
@@ -204,9 +204,9 @@ nutrition:
     calcium: 29
     pantothenicAcid: 25
     vitB12: 24
+    vitE: 23
     magnesium: 23
     potassium: 23
-    vitE: 22
     choline: 22
     thiamin: 21
     iron: 21

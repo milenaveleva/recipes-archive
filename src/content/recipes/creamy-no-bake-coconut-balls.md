@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: desiccated coconut
     grams: 300
-    fdcId: 168585
+    fdcId: 170170
     matchConfidence: medium
     cooking: raw
   - raw: 2¾ tbsp extra virgin olive oil
@@ -48,50 +48,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 551
-    protein_g: 0.9
-    fat_g: 10.9
-    satFat_g: 7.7
-    carbs_g: 9.3
-    fiber_g: 0
-    sugar_g: 6.7
+    energyKcal: 129
+    energyKj: 539
+    protein_g: 1.1
+    fat_g: 10.4
+    satFat_g: 7.2
+    carbs_g: 9.6
+    fiber_g: 2
+    sugar_g: 7.6
     sodium_mg: 7
-    availableCarb_g: 9.3
+    availableCarb_g: 7.6
   glycemic:
-    gi: 49
+    gi: 60
     gl: 5
-    giBand: low
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 86
   nutriScore:
-    grade: E
-    points: 21
+    grade: D
+    points: 18
     category: general
     version: "2023"
-    coverage: 0.59
+    coverage: 1
   inflammation:
-    score: 1.3
-    band: pro-inflammatory
+    score: 1
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -35.1
-    nr: 11.2
-    lim: 46.2
+    nrf: -21.1
+    nr: 17.3
+    lim: 38.4
     penalties:
-      satFat: 29.2
-      freeSugar: 16.8
+      satFat: 28
+      freeSugar: 10.2
       sodium: 0.2
-    coverage: 0.59
+    coverage: 1
     energySources:
       - name: "desiccated coconut"
-        pct: 62
+        pct: 61
       - name: "honey"
-        pct: 18
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -100,26 +100,26 @@ nutrition:
     manganese: 15
     copper: 12
   processing:
-    minimallyProcessedPct: 90.8
-    ultraProcessedPct: 9.2
+    minimallyProcessedPct: 90.6
+    ultraProcessedPct: 9.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.412
+    load: 3.404
     ratios:
-      oligos: 0.467
+      oligos: 0.463
       fructose: 2.768
-      polyols: 0.41
+      polyols: 0.405
       lactose: 0
     perServing:
-      fructan_g: 0.08
+      fructan_g: 0.079
       gos_g: 0.043
       excessFructose_g: 0.415
       lactose_g: 0
-      sorbitol_g: 0.082
+      sorbitol_g: 0.081
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

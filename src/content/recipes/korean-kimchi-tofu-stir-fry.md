@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: kimchi
     grams: 250
-    fdcId: 88084189
+    fdcId: 170392
     matchConfidence: high
     cooking: fried
   - raw: 3 spring onions
@@ -86,7 +86,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp toasted sesame oil
@@ -111,24 +111,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 561
-    energyKj: 2348
-    protein_g: 40.1
-    fat_g: 39.3
-    satFat_g: 5
-    carbs_g: 22.7
-    fiber_g: 9.7
-    sugar_g: 8.5
-    sodium_mg: 1130
-    availableCarb_g: 13
+    energyKcal: 541
+    energyKj: 2265
+    protein_g: 39
+    fat_g: 39.4
+    satFat_g: 5.1
+    carbs_g: 18.4
+    fiber_g: 8.2
+    sugar_g: 8.9
+    sodium_mg: 1144
+    availableCarb_g: 10.2
   glycemic:
-    gi: 27
-    gl: 4
+    gi: 32
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 43
   nutriScore:
     grade: A
     points: -4
@@ -143,42 +143,42 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56
-    nr: 70.7
-    lim: 14.7
+    nrf: 53.8
+    nr: 69.3
+    lim: 15.5
     penalties:
-      satFat: 4.4
+      satFat: 4.7
       freeSugar: 1.6
-      sodium: 8.8
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 51
+        pct: 53
       - name: "sunflower oil"
         pct: 22
-      - name: "kimchi"
+      - name: "toasted sesame oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 117
-    calcium: 113
-    copper: 99
-    selenium: 68
-    vitE: 47
-    iron: 42
-    magnesium: 41
-    vitK: 39
-    phosphorus: 36
-    zinc: 34
-    thiamin: 32
-    riboflavin: 20
-    folate: 20
-    potassium: 20
-    vitB6: 18
-    vitC: 11
+    calcium: 110
+    copper: 101
+    vitK: 85
+    selenium: 69
+    iron: 52
+    vitE: 41
+    magnesium: 40
+    riboflavin: 39
+    phosphorus: 39
+    zinc: 37
+    folate: 34
+    thiamin: 33
+    vitB6: 32
+    potassium: 18
+    niacin: 17
   processing:
-    minimallyProcessedPct: 40.6
+    minimallyProcessedPct: 41.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -186,18 +186,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.834
+    load: 12.697
     ratios:
-      oligos: 11.623
+      oligos: 11.586
       fructose: 1.972
-      polyols: 0.45
+      polyols: 0.249
       lactose: 0
     perServing:
       fructan_g: 2.056
-      gos_g: 0.458
+      gos_g: 0.451
       excessFructose_g: 0.296
       lactose_g: 0
-      sorbitol_g: 0.09
+      sorbitol_g: 0.05
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -206,7 +206,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: grapes
     grams: 350
-    fdcId: 86000054
+    fdcId: 174683
     matchConfidence: high
     cooking: baked
   - raw: 5 g rosemary, fresh
@@ -131,24 +131,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 987
-    energyKj: 4128
-    protein_g: 25.2
-    fat_g: 52.6
-    satFat_g: 9.9
-    carbs_g: 109.8
-    fiber_g: 11.3
-    sugar_g: 42.9
-    sodium_mg: 1594
-    availableCarb_g: 98.5
+    energyKcal: 990
+    energyKj: 4141
+    protein_g: 25.4
+    fat_g: 52.9
+    satFat_g: 10
+    carbs_g: 112.4
+    fiber_g: 11.4
+    sugar_g: 43.2
+    sodium_mg: 1595
+    availableCarb_g: 101
   glycemic:
-    gi: 56
-    gl: 55
+    gi: 57
+    gl: 57
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 39
   nutriScore:
     grade: C
     points: 4
@@ -163,11 +163,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.8
-    nr: 26.6
+    nrf: 12.9
+    nr: 26.7
     lim: 13.8
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 1.8
       sodium: 7
     coverage: 1
@@ -181,25 +181,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 99
-    copper: 82
-    vitK: 43
-    phosphorus: 41
-    zinc: 39
+    copper: 105
+    manganese: 105
+    vitK: 64
+    phosphorus: 43
+    zinc: 40
+    vitB6: 38
     magnesium: 36
     calcium: 35
     vitE: 32
-    niacin: 30
-    vitB6: 29
-    iron: 24
+    niacin: 32
+    thiamin: 27
+    iron: 25
+    riboflavin: 21
     potassium: 21
-    selenium: 20
-    thiamin: 19
+    selenium: 21
     folate: 19
+    pantothenicAcid: 16
     vitB12: 15
     vitC: 14
-    pantothenicAcid: 14
-    riboflavin: 12
     vitA: 11
   processing:
     minimallyProcessedPct: 89.5
@@ -210,16 +210,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.734
+    load: 22.951
     ratios:
-      oligos: 14.753
-      fructose: 9.923
+      oligos: 14.778
+      fructose: 15.542
       polyols: 0.002
       lactose: 0.038
     perServing:
-      fructan_g: 2.912
+      fructan_g: 2.917
       gos_g: 0.458
-      excessFructose_g: 1.488
+      excessFructose_g: 2.331
       lactose_g: 0.038
       sorbitol_g: 0
       mannitol_g: 0

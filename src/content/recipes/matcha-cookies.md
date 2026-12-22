@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 270
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp baking powder
@@ -124,16 +124,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 883
-    protein_g: 3.3
+    energyKcal: 216
+    energyKj: 903
+    protein_g: 3.7
     fat_g: 11
     satFat_g: 2.8
     carbs_g: 26.1
-    fiber_g: 1.9
-    sugar_g: 13.3
-    sodium_mg: 145
-    availableCarb_g: 24.2
+    fiber_g: 2
+    sugar_g: 13.1
+    sodium_mg: 146
+    availableCarb_g: 24
   glycemic:
     gi: 66
     gl: 16
@@ -144,7 +144,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: E
-    points: 20
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -155,43 +155,45 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.4
-    nr: 19.4
-    lim: 21.8
+    nrf: -1.7
+    nr: 19.6
+    lim: 21.4
     penalties:
-      satFat: 6.6
-      freeSugar: 12.3
-      sodium: 3
+      satFat: 6.5
+      freeSugar: 12
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 31
       - name: "whole-wheat flour"
-        pct: 29
+        pct: 31
       - name: "white chocolate"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 28
     vitK: 11
-    vitE: 10
+    selenium: 10
+    copper: 10
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 20.4
+    minimallyProcessedPct: 80
+    ultraProcessedPct: 20
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.898
+    load: 3.895
     ratios:
-      oligos: 0.875
+      oligos: 0.87
       fructose: 3.46
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.196
+      fructan_g: 0.195
       gos_g: 0.065
       excessFructose_g: 0.519
       lactose_g: 0
@@ -205,7 +207,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 200
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: boiled
   - raw: 1 onion
@@ -193,16 +193,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1903
+    energyKcal: 459
+    energyKj: 1920
     protein_g: 17.3
-    fat_g: 13.5
-    satFat_g: 2.6
-    carbs_g: 74.5
-    fiber_g: 15.1
-    sugar_g: 15.8
-    sodium_mg: 1070
-    availableCarb_g: 58.3
+    fat_g: 13.6
+    satFat_g: 2.7
+    carbs_g: 75.4
+    fiber_g: 15.2
+    sugar_g: 16.6
+    sodium_mg: 1073
+    availableCarb_g: 59
   glycemic:
     gi: 39
     gl: 23
@@ -210,7 +210,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: 0
@@ -225,9 +225,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.2
-    nr: 91.7
-    lim: 13.5
+    nrf: 78.1
+    nr: 91.5
+    lim: 13.4
     penalties:
       satFat: 2.9
       freeSugar: 0.3
@@ -239,31 +239,32 @@ nutrition:
       - name: "whole-wheat conchiglie"
         pct: 19
       - name: "red kidney beans"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 118
-    manganese: 76
-    copper: 70
-    vitK: 52
-    vitC: 49
-    selenium: 43
-    vitB6: 42
-    thiamin: 39
-    vitE: 38
+    vitA: 117
+    manganese: 81
+    copper: 74
+    vitK: 68
+    vitC: 51
+    vitB6: 45
+    selenium: 44
+    thiamin: 41
+    vitE: 39
+    niacin: 38
     magnesium: 37
-    niacin: 36
-    iron: 33
-    potassium: 33
-    phosphorus: 29
-    pantothenicAcid: 27
-    folate: 27
-    riboflavin: 23
-    zinc: 22
-    calcium: 21
+    iron: 34
+    potassium: 32
+    folate: 30
+    phosphorus: 30
+    pantothenicAcid: 28
+    riboflavin: 27
+    zinc: 23
+    calcium: 20
+    choline: 10
   processing:
-    minimallyProcessedPct: 84.5
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -271,19 +272,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.279
+    load: 17.654
     ratios:
-      oligos: 12.53
-      fructose: 3.935
-      polyols: 7.555
+      oligos: 12.54
+      fructose: 2.602
+      polyols: 7.617
       lactose: 0.008
     perServing:
-      fructan_g: 2.318
+      fructan_g: 2.32
       gos_g: 0.388
-      excessFructose_g: 0.59
+      excessFructose_g: 0.39
       lactose_g: 0.008
-      sorbitol_g: 0.172
-      mannitol_g: 2.85
+      sorbitol_g: 0.187
+      mannitol_g: 2.86
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

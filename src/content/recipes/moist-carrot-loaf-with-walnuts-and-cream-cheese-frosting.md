@@ -62,7 +62,7 @@ ingredients:
     item: sunflower oil
     grams: 73.7
     milliliters: 80
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground ginger
@@ -147,10 +147,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 415
-    energyKj: 1738
+    energyKj: 1735
     protein_g: 8.8
     fat_g: 29.1
-    satFat_g: 7.6
+    satFat_g: 7.7
     carbs_g: 31.1
     fiber_g: 3.3
     sugar_g: 15.8
@@ -171,18 +171,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 32.5
-    lim: 15.6
+    nrf: 17.1
+    nr: 32.8
+    lim: 15.7
     penalties:
-      satFat: 9.2
+      satFat: 9.3
       freeSugar: 4
       sodium: 2.4
     coverage: 1
@@ -197,7 +197,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 35
-    vitE: 33
+    vitE: 34
     copper: 23
     manganese: 22
     selenium: 19

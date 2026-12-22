@@ -65,7 +65,7 @@ ingredients:
     item: white wine vinegar
     grams: 15
     milliliters: 14.7868
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp chopped parsley
@@ -109,14 +109,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 586
-    energyKj: 2452
+    energyKj: 2451
     protein_g: 8.2
     fat_g: 59.9
     satFat_g: 8.6
     carbs_g: 6
     fiber_g: 2.5
     sugar_g: 0.9
-    sodium_mg: 548
+    sodium_mg: 533
     availableCarb_g: 3.5
   glycemic:
     gi: 32
@@ -140,13 +140,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.3
+    nrf: 6.5
     nr: 17.8
-    lim: 11.4
+    lim: 11.3
     penalties:
       satFat: 7.4
       freeSugar: 0
-      sodium: 4.1
+      sodium: 4
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -177,7 +177,7 @@ nutrition:
     load: 5.022
     ratios:
       oligos: 4.981
-      fructose: 0.082
+      fructose: 0.081
       polyols: 0
       lactose: 0
     perServing:
@@ -194,6 +194,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -57,7 +57,7 @@ ingredients:
     item: sunflower oil
     grams: 92
     milliliters: 100
-    fdcId: 84006189
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp smoked paprika
@@ -113,8 +113,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2070
+    energyKcal: 491
+    energyKj: 2055
     protein_g: 11.9
     fat_g: 25.6
     satFat_g: 2.8
@@ -143,11 +143,11 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.7
-    nr: 48
-    lim: 8.3
+    nrf: 35.4
+    nr: 43.7
+    lim: 8.4
     penalties:
       satFat: 2.8
       freeSugar: 0.1
@@ -155,15 +155,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 42
+        pct: 41
       - name: "corn tortillas"
         pct: 29
       - name: "black beans"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 92
+    vitE: 69
     copper: 40
     manganese: 31
     phosphorus: 29
@@ -180,7 +180,7 @@ nutrition:
     calcium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 71.4
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

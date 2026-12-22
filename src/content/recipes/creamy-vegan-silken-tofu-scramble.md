@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: silken tofu
     grams: 400
-    fdcId: 81004033
+    fdcId: 82020906
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp nutritional yeast flakes
@@ -82,21 +82,21 @@ ingredients:
     item: sunflower oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 176
-    energyKj: 737
-    protein_g: 13.4
-    fat_g: 9.6
-    satFat_g: 1.4
-    carbs_g: 12.6
-    fiber_g: 4.3
-    sugar_g: 3.9
-    sodium_mg: 987
-    availableCarb_g: 8.3
+    energyKcal: 173
+    energyKj: 722
+    protein_g: 11.9
+    fat_g: 8.4
+    satFat_g: 1.3
+    carbs_g: 12.8
+    fiber_g: 3.7
+    sugar_g: 4.8
+    sodium_mg: 965
+    availableCarb_g: 9.1
   glycemic:
     gi: 16
     gl: 1
@@ -107,45 +107,51 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 70.8
-    lim: 28.4
+    nrf: 40.9
+    nr: 68.9
+    lim: 27.9
     penalties:
-      satFat: 4.1
+      satFat: 3.6
       freeSugar: 0
       sodium: 24.3
     coverage: 0.99
     energySources:
       - name: "silken tofu"
-        pct: 64
+        pct: 63
       - name: "onion"
-        pct: 12
+        pct: 13
       - name: "sunflower oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    thiamin: 50
-    magnesium: 28
-    iron: 20
-    manganese: 20
-    calcium: 13
-    folate: 11
-    potassium: 11
+    thiamin: 56
+    copper: 49
+    manganese: 43
+    magnesium: 34
+    folate: 23
+    pantothenicAcid: 15
+    phosphorus: 15
+    iron: 14
+    zinc: 14
+    potassium: 13
+    vitE: 12
+    vitB6: 12
+    vitK: 10
   processing:
-    minimallyProcessedPct: 36.4
+    minimallyProcessedPct: 37.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -153,15 +159,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.779
+    load: 11.601
     ratios:
-      oligos: 11.636
+      oligos: 11.458
       fructose: 0.286
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.795
-      gos_g: 0.76
+      fructan_g: 1.792
+      gos_g: 0.709
       excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0
@@ -171,9 +177,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

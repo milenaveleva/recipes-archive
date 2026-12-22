@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: flaked almonds
     grams: 60
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 1 onion
@@ -132,24 +132,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1312
-    protein_g: 30.2
-    fat_g: 18.1
+    energyKcal: 318
+    energyKj: 1330
+    protein_g: 29.3
+    fat_g: 18.5
     satFat_g: 2.2
-    carbs_g: 9.8
-    fiber_g: 2.1
-    sugar_g: 2.3
-    sodium_mg: 921
-    availableCarb_g: 7.7
+    carbs_g: 10.5
+    fiber_g: 3
+    sugar_g: 2.4
+    sodium_mg: 918
+    availableCarb_g: 7.5
   glycemic:
-    gi: 28
+    gi: 25
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 32
+    measuredGiPct: 33
   nutriScore:
     grade: B
     points: 1
@@ -162,32 +162,34 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.7
-    nr: 54.1
-    lim: 16.4
+    nrf: 39.5
+    nr: 55.7
+    lim: 16.2
     penalties:
-      satFat: 3.5
+      satFat: 3.4
       freeSugar: 0.2
-      sodium: 12.8
+      sodium: 12.6
     coverage: 1
     energySources:
       - name: "hake fillet"
         pct: 34
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "flaked almonds"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 57
-    vitE: 34
-    magnesium: 21
-    potassium: 14
-    iron: 10
-    manganese: 10
+    vitE: 40
+    manganese: 24
+    copper: 23
+    magnesium: 20
+    riboflavin: 15
+    potassium: 15
+    iron: 11
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
@@ -197,14 +199,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.896
+    load: 7.898
     ratios:
-      oligos: 7.864
+      oligos: 7.866
       fructose: 0.065
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.527
+      fructan_g: 1.528
       gos_g: 0.1
       excessFructose_g: 0.01
       lactose_g: 0

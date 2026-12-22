@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -98,7 +98,7 @@ ingredients:
     note: for frying
     grams: 276.4
     milliliters: 300
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.15
     cooking: fried
@@ -123,19 +123,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1931
-    protein_g: 10.6
-    fat_g: 14.7
-    satFat_g: 2
-    carbs_g: 77.3
-    fiber_g: 11.2
-    sugar_g: 29.4
-    sodium_mg: 189
-    availableCarb_g: 62.5
+    energyKcal: 474
+    energyKj: 1982
+    protein_g: 11.7
+    fat_g: 14.8
+    satFat_g: 2.2
+    carbs_g: 77.1
+    fiber_g: 11.6
+    sugar_g: 28.8
+    sodium_mg: 190
+    availableCarb_g: 61.9
   glycemic:
     gi: 59
-    gl: 37
+    gl: 36
     giBand: medium
     glBand: high
     glBasis: portion
@@ -154,53 +154,57 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.5
-    nr: 35.5
+    nrf: 27.7
+    nr: 35.7
     lim: 8
     penalties:
-      satFat: 2.1
-      freeSugar: 4.1
-      sodium: 1.8
+      satFat: 2.3
+      freeSugar: 4
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 39
       - name: "pears"
         pct: 22
       - name: "sunflower oil"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 34
-    magnesium: 19
-    copper: 19
+    manganese: 94
+    copper: 44
+    selenium: 36
+    vitE: 35
+    phosphorus: 31
+    magnesium: 21
+    zinc: 20
+    thiamin: 19
+    niacin: 18
+    riboflavin: 17
     iron: 17
-    phosphorus: 16
-    manganese: 16
-    selenium: 15
-    riboflavin: 13
-    choline: 13
+    choline: 16
+    pantothenicAcid: 13
+    vitB6: 13
     calcium: 12
-    potassium: 10
   processing:
-    minimallyProcessedPct: 96.3
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 96.4
+    ultraProcessedPct: 3.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 71.774
+    load: 71.768
     ratios:
-      oligos: 2.497
+      oligos: 2.485
       fructose: 49.825
       polyols: 20.701
       lactose: 0
     perServing:
-      fructan_g: 0.556
-      gos_g: 0.193
+      fructan_g: 0.553
+      gos_g: 0.192
       excessFructose_g: 7.474
       lactose_g: 0
       sorbitol_g: 4.14
@@ -216,7 +220,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

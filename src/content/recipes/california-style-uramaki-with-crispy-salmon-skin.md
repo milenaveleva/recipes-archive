@@ -84,7 +84,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 50
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp low-sodium soy sauce
@@ -118,15 +118,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1048
-    protein_g: 9.2
-    fat_g: 6.2
-    satFat_g: 1.3
+    energyKcal: 254
+    energyKj: 1061
+    protein_g: 9
+    fat_g: 6.6
+    satFat_g: 1.5
     carbs_g: 42
     fiber_g: 3.5
-    sugar_g: 3.1
-    sodium_mg: 369
+    sugar_g: 3.2
+    sodium_mg: 370
     availableCarb_g: 38.6
   glycemic:
     gi: 65
@@ -135,7 +135,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -147,15 +147,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.6
-    nr: 50.1
-    lim: 9.5
+    nrf: 39.1
+    nr: 48.8
+    lim: 9.7
     penalties:
-      satFat: 2.6
+      satFat: 2.9
       freeSugar: 0.5
-      sodium: 6.4
+      sodium: 6.3
     coverage: 0.62
     energySources:
       - name: "short-grain brown rice"
@@ -168,18 +168,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 88
-    vitB12: 35
+    vitB12: 36
     magnesium: 27
     manganese: 23
     phosphorus: 20
-    vitA: 19
+    vitA: 18
     copper: 17
+    riboflavin: 14
     potassium: 14
     selenium: 14
-    riboflavin: 13
-    thiamin: 12
     vitB6: 12
     folate: 12
+    thiamin: 11
     iron: 11
     vitC: 10
     pantothenicAcid: 10
@@ -192,17 +192,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.476
+    load: 2.457
     ratios:
       oligos: 0.769
       fructose: 1.534
       polyols: 0.375
-      lactose: 0.365
+      lactose: 0.326
     perServing:
       fructan_g: 0.081
       gos_g: 0.114
       excessFructose_g: 0.23
-      lactose_g: 0.365
+      lactose_g: 0.326
       sorbitol_g: 0
       mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)

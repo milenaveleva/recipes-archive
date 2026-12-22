@@ -29,7 +29,7 @@ ingredients:
     quantity: 2
     item: nori sheets
     grams: 5
-    fdcId: 168458
+    fdcId: 82020987
     matchConfidence: high
     cooking: raw
   - raw: 100 g marinated tofu, thinly sliced
@@ -38,7 +38,7 @@ ingredients:
     item: marinated tofu
     note: thinly sliced
     grams: 100
-    fdcId: 94181361
+    fdcId: 174290
     matchConfidence: medium
     cooking: raw
   - raw: 100 g cucumber, sliced
@@ -115,27 +115,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2088
-    protein_g: 21.5
-    fat_g: 12.8
-    satFat_g: 2.4
-    carbs_g: 77.8
-    fiber_g: 5
-    sugar_g: 9
-    sodium_mg: 329
-    availableCarb_g: 72.8
+    energyKcal: 473
+    energyKj: 1980
+    protein_g: 20
+    fat_g: 10.9
+    satFat_g: 2.1
+    carbs_g: 79.6
+    fiber_g: 6.7
+    sugar_g: 9.3
+    sodium_mg: 416
+    availableCarb_g: 72.9
   glycemic:
     gi: 64
-    gl: 46
+    gl: 47
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -144,55 +144,59 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.1
-    nr: 44.8
-    lim: 6.7
+    nrf: 44.9
+    nr: 52.5
+    lim: 7.6
     penalties:
-      satFat: 2.4
+      satFat: 2.2
       freeSugar: 1.5
-      sodium: 2.9
+      sodium: 3.8
     coverage: 0.59
     energySources:
       - name: "short-grain brown rice"
-        pct: 58
+        pct: 61
       - name: "marinated tofu"
-        pct: 24
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 49
-    vitK: 47
-    manganese: 47
-    vitC: 40
-    phosphorus: 39
-    iron: 25
-    copper: 25
-    calcium: 21
-    pantothenicAcid: 20
-    riboflavin: 15
-    zinc: 15
-    potassium: 14
-    vitB6: 13
+    vitB12: 86
+    manganese: 48
+    magnesium: 47
+    vitC: 41
+    vitK: 36
+    phosphorus: 35
+    copper: 35
+    iron: 34
+    selenium: 32
+    calcium: 29
+    pantothenicAcid: 25
+    riboflavin: 21
+    vitB6: 18
+    potassium: 16
+    zinc: 16
+    vitA: 13
+    thiamin: 13
   processing:
-    minimallyProcessedPct: 74.7
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 81.2
+    ultraProcessedPct: 1.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.635
+    load: 3.576
     ratios:
-      oligos: 0.997
+      oligos: 0.878
       fructose: 2.59
       polyols: 0.351
       lactose: 0.391
     perServing:
-      fructan_g: 0.08
-      gos_g: 0.191
+      fructan_g: 0.072
+      gos_g: 0.163
       excessFructose_g: 0.388
       lactose_g: 0.391
       sorbitol_g: 0.04
@@ -205,10 +209,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

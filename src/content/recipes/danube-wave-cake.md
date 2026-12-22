@@ -159,7 +159,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch salt
@@ -174,7 +174,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 662
-    energyKj: 2771
+    energyKj: 2770
     protein_g: 9.1
     fat_g: 44.4
     satFat_g: 9.6
@@ -204,8 +204,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.8
-    nr: 21.6
+    nrf: 4.9
+    nr: 21.7
     lim: 16.8
     penalties:
       satFat: 8.4
@@ -224,12 +224,12 @@ nutrition:
   micronutrients:
     manganese: 65
     copper: 55
-    vitE: 40
+    vitE: 41
     selenium: 27
     phosphorus: 25
     iron: 23
     magnesium: 21
-    vitK: 19
+    vitK: 20
     zinc: 18
     thiamin: 13
     riboflavin: 13
@@ -270,7 +270,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

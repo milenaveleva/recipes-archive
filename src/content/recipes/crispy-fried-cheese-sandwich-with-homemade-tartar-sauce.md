@@ -97,7 +97,7 @@ ingredients:
     note: for frying
     grams: 184.3
     milliliters: 200
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.15
     cooking: fried
@@ -113,11 +113,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1037
-    energyKj: 4338
+    energyKcal: 1036
+    energyKj: 4333
     protein_g: 53.3
     fat_g: 59.2
-    satFat_g: 26.4
+    satFat_g: 26.6
     carbs_g: 72.8
     fiber_g: 10.7
     sugar_g: 9.3
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.9
-    nr: 40
-    lim: 20.1
+    nrf: 20
+    nr: 40.2
+    lim: 20.2
     penalties:
-      satFat: 12.7
+      satFat: 12.8
       freeSugar: 0.9
-      sodium: 6.4
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -168,8 +168,8 @@ nutrition:
     phosphorus: 84
     calcium: 80
     zinc: 70
+    vitE: 67
     riboflavin: 67
-    vitE: 65
     vitB12: 60
     copper: 58
     thiamin: 52
@@ -184,8 +184,8 @@ nutrition:
     potassium: 16
     vitK: 13
   processing:
-    minimallyProcessedPct: 28.6
-    ultraProcessedPct: 33.5
+    minimallyProcessedPct: 28.5
+    ultraProcessedPct: 33.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

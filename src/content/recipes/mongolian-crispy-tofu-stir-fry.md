@@ -125,7 +125,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 10 g sesame seeds
@@ -140,10 +140,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 721
-    energyKj: 3018
+    energyKj: 3015
     protein_g: 31.1
     fat_g: 31.8
-    satFat_g: 4.2
+    satFat_g: 4.3
     carbs_g: 83.7
     fiber_g: 7.5
     sugar_g: 9.3
@@ -171,11 +171,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 50
-    lim: 8.8
+    nrf: 41.4
+    nr: 50.3
+    lim: 8.9
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 1.3
       sodium: 4.6
     coverage: 1
@@ -199,7 +199,7 @@ nutrition:
     selenium: 43
     vitB6: 41
     phosphorus: 41
-    vitE: 39
+    vitE: 40
     zinc: 38
     iron: 32
     niacin: 30

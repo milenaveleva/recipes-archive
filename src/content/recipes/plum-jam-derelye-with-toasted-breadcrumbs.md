@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 300
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: boiled
   - raw: 1 egg
@@ -102,24 +102,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 689
-    energyKj: 2882
-    protein_g: 18.6
-    fat_g: 15.2
-    satFat_g: 2.4
-    carbs_g: 123.6
-    fiber_g: 11.8
-    sugar_g: 38.2
-    sodium_mg: 335
-    availableCarb_g: 111.8
+    energyKcal: 708
+    energyKj: 2964
+    protein_g: 20.3
+    fat_g: 15.4
+    satFat_g: 2.5
+    carbs_g: 123.3
+    fiber_g: 12.3
+    sugar_g: 37.4
+    sodium_mg: 336
+    availableCarb_g: 111
   glycemic:
     gi: 67
-    gl: 75
+    gl: 74
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 69
   nutriScore:
     grade: C
     points: 9
@@ -133,56 +133,60 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.8
+    nrf: 14.2
     nr: 28.4
-    lim: 14.5
+    lim: 14.2
     penalties:
       satFat: 1.8
-      freeSugar: 10.6
+      freeSugar: 10.4
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
-      - name: "whole-wheat breadcrumbs"
-        pct: 21
+        pct: 39
       - name: "thick plum jam"
+        pct: 20
+      - name: "whole-wheat breadcrumbs"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 61
-    selenium: 36
-    magnesium: 33
-    iron: 28
-    vitE: 26
-    copper: 22
-    thiamin: 20
-    niacin: 16
-    riboflavin: 15
-    phosphorus: 13
-    pantothenicAcid: 11
+    manganese: 177
+    selenium: 68
+    copper: 60
+    thiamin: 45
+    niacin: 40
+    magnesium: 36
+    phosphorus: 34
+    zinc: 33
+    iron: 27
+    vitE: 25
+    riboflavin: 22
+    vitB6: 20
+    pantothenicAcid: 19
+    folate: 14
+    choline: 13
     calcium: 11
     potassium: 11
-    zinc: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 58.8
-    ultraProcessedPct: 21
+    minimallyProcessedPct: 59.9
+    ultraProcessedPct: 20.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.591
+    load: 6.573
     ratios:
-      oligos: 4.427
+      oligos: 4.409
       fructose: 4.328
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.954
-      gos_g: 0.374
+      fructan_g: 0.95
+      gos_g: 0.372
       excessFructose_g: 0.649
       lactose_g: 0
       sorbitol_g: 0
@@ -196,7 +200,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

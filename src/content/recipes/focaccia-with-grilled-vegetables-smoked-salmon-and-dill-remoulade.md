@@ -101,7 +101,7 @@ ingredients:
     unit: g
     item: smoked salmon
     grams: 100
-    fdcId: 86001552
+    fdcId: 96122410
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
@@ -124,79 +124,78 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 718
-    energyKj: 3004
-    protein_g: 35.2
-    fat_g: 42.6
-    satFat_g: 6
-    carbs_g: 50.7
+    energyKcal: 695
+    energyKj: 2908
+    protein_g: 39.8
+    fat_g: 38.2
+    satFat_g: 5.7
+    carbs_g: 50.3
     fiber_g: 7.9
-    sugar_g: 8.6
-    sodium_mg: 1826
-    availableCarb_g: 42.4
+    sugar_g: 9.8
+    sodium_mg: 2499
+    availableCarb_g: 42
   glycemic:
-    gi: 59
+    gi: 57
     gl: 24
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
-    grade: C
-    points: 5
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 29.4
-    nr: 45.6
-    lim: 16.2
+    nrf: 24.8
+    nr: 46
+    lim: 21.2
     penalties:
       satFat: 4.1
-      freeSugar: 1
-      sodium: 11.1
+      freeSugar: 1.4
+      sodium: 15.6
     coverage: 0.7
     energySources:
       - name: "whole-wheat focaccia"
-        pct: 35
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "smoked salmon"
-        pct: 24
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 192
     manganese: 107
-    niacin: 79
-    selenium: 79
-    vitE: 71
     vitC: 64
-    vitB6: 64
-    thiamin: 59
-    phosphorus: 41
-    pantothenicAcid: 39
-    copper: 39
-    magnesium: 30
-    riboflavin: 28
-    vitK: 27
-    zinc: 22
+    vitE: 56
+    selenium: 47
+    thiamin: 37
+    copper: 35
+    niacin: 33
+    vitK: 25
+    vitB6: 25
+    magnesium: 23
+    iron: 22
+    riboflavin: 21
+    phosphorus: 21
     potassium: 21
-    iron: 20
+    pantothenicAcid: 19
     folate: 19
-    vitD: 18
-    calcium: 15
+    zinc: 19
+    calcium: 16
+    vitA: 11
   processing:
-    minimallyProcessedPct: 37
-    ultraProcessedPct: 39.3
+    minimallyProcessedPct: 38.2
+    ultraProcessedPct: 40.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -224,6 +223,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

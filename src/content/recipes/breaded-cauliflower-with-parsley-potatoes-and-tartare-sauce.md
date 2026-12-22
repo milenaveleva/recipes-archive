@@ -107,7 +107,7 @@ ingredients:
     note: for frying
     grams: 460.7
     milliliters: 500
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.1
     cooking: fried
@@ -133,11 +133,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 706
-    energyKj: 2953
+    energyKcal: 705
+    energyKj: 2949
     protein_g: 27.9
     fat_g: 30.9
-    satFat_g: 5.2
+    satFat_g: 5.3
     carbs_g: 84.4
     fiber_g: 14.9
     sugar_g: 11.1
@@ -165,11 +165,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    nr: 65.3
-    lim: 17
+    nrf: 48.4
+    nr: 65.6
+    lim: 17.1
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0.6
       sodium: 12.8
     coverage: 1
@@ -179,18 +179,18 @@ nutrition:
       - name: "whole-wheat breadcrumbs"
         pct: 19
       - name: "sunflower oil"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 159
-    vitK: 115
+    vitK: 116
     manganese: 111
     vitB6: 72
     copper: 65
     selenium: 64
     pantothenicAcid: 60
-    vitE: 55
+    vitE: 56
     riboflavin: 45
     folate: 45
     thiamin: 44
@@ -204,8 +204,8 @@ nutrition:
     vitB12: 24
     calcium: 19
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 21.5
+    minimallyProcessedPct: 78.4
+    ultraProcessedPct: 21.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -232,7 +232,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

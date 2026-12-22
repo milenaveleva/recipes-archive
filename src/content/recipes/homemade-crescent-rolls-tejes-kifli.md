@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 300 ml oat milk, unsweetened, lukewarm
@@ -40,7 +40,7 @@ ingredients:
     item: sunflower oil
     grams: 55.3
     milliliters: 60
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 21 g fresh yeast
@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 21
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 1/2 tsp honey
@@ -91,16 +91,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 152
-    energyKj: 635
-    protein_g: 4.5
-    fat_g: 4.7
+    energyKcal: 160
+    energyKj: 668
+    protein_g: 5.1
+    fat_g: 4.8
     satFat_g: 0.5
-    carbs_g: 24.4
-    fiber_g: 3.3
-    sugar_g: 1.4
+    carbs_g: 24.3
+    fiber_g: 3.5
+    sugar_g: 1
     sodium_mg: 294
-    availableCarb_g: 21
+    availableCarb_g: 20.8
   glycemic:
     gi: 70
     gl: 15
@@ -108,7 +108,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: C
     points: 3
@@ -122,29 +122,36 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.6
-    nr: 35.8
-    lim: 10.2
+    nrf: 25.8
+    nr: 35.7
+    lim: 9.9
     penalties:
-      satFat: 1.5
+      satFat: 1.7
       freeSugar: 0.2
-      sodium: 8.4
+      sodium: 8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 71
+        pct: 72
       - name: "sunflower oil"
-        pct: 20
+        pct: 19
       - name: "oat milk"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 12
-    magnesium: 10
+    manganese: 51
+    copper: 18
+    thiamin: 14
+    selenium: 14
+    vitE: 11
+    niacin: 11
+    magnesium: 11
+    zinc: 11
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 94.7
+    ultraProcessedPct: 5.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -153,7 +160,7 @@ nutrition:
     lowFodmap: false
     load: 1.595
     ratios:
-      oligos: 1.557
+      oligos: 1.556
       fructose: 0.076
       polyols: 0.001
       lactose: 0
@@ -174,10 +181,8 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

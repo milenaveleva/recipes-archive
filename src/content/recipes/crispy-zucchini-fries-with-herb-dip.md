@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 87004500
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 200 g whole-wheat breadcrumbs
@@ -59,7 +59,7 @@ ingredients:
     note: about 60 g absorbed
     grams: 60
     milliliters: 1000
-    fdcId: 172338
+    fdcId: 171017
     matchConfidence: medium
     cooking: fried
   - raw: 250 g plant-based sour cream
@@ -121,24 +121,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2087
-    protein_g: 20
-    fat_g: 22.3
+    energyKcal: 509
+    energyKj: 2132
+    protein_g: 20.8
+    fat_g: 22.4
     satFat_g: 3.2
-    carbs_g: 57.3
-    fiber_g: 9.3
-    sugar_g: 8
+    carbs_g: 57.5
+    fiber_g: 9.5
+    sugar_g: 7.8
     sodium_mg: 992
-    availableCarb_g: 48
+    availableCarb_g: 48.1
   glycemic:
-    gi: 61
-    gl: 29
+    gi: 65
+    gl: 31
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 3
@@ -150,63 +150,63 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 52.3
-    lim: 13
+    nrf: 39.6
+    nr: 52.4
+    lim: 12.8
     penalties:
       satFat: 3.2
       freeSugar: 1.1
-      sodium: 8.6
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
-        pct: 39
+        pct: 38
       - name: "sunflower oil, for deep-frying"
-        pct: 27
+        pct: 26
       - name: "whole-wheat flour"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 113
+    manganese: 130
+    selenium: 62
     vitE: 60
-    selenium: 54
-    vitK: 52
-    copper: 48
-    thiamin: 37
+    vitK: 53
+    copper: 50
+    thiamin: 39
     vitC: 36
     niacin: 33
-    vitB6: 32
+    magnesium: 32
     riboflavin: 31
-    phosphorus: 30
-    magnesium: 29
-    pantothenicAcid: 26
-    zinc: 26
-    iron: 23
-    folate: 22
-    choline: 18
+    phosphorus: 31
+    vitB6: 29
+    zinc: 29
+    pantothenicAcid: 25
+    iron: 24
+    folate: 23
+    choline: 19
     potassium: 17
     calcium: 14
   processing:
-    minimallyProcessedPct: 55.7
-    ultraProcessedPct: 44.3
+    minimallyProcessedPct: 56.6
+    ultraProcessedPct: 43.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.222
+    load: 6.263
     ratios:
-      oligos: 4.586
+      oligos: 4.627
       fructose: 3.159
       polyols: 0
       lactose: 0.112
     perServing:
-      fructan_g: 0.81
-      gos_g: 0.393
+      fructan_g: 0.819
+      gos_g: 0.397
       excessFructose_g: 0.474
       lactose_g: 0.112
       sorbitol_g: 0
@@ -226,7 +226,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

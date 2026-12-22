@@ -82,7 +82,7 @@ ingredients:
     note: for shallow-frying
     grams: 46.1
     milliliters: 50
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.4
     cooking: fried
@@ -134,11 +134,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3092
+    energyKcal: 738
+    energyKj: 3089
     protein_g: 44.6
     fat_g: 20.4
-    satFat_g: 2.7
+    satFat_g: 2.9
     carbs_g: 95.2
     fiber_g: 5.6
     sugar_g: 18.4
@@ -166,9 +166,9 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.3
-    nr: 34.4
-    lim: 13.1
+    nrf: 21.4
+    nr: 34.7
+    lim: 13.2
     penalties:
       satFat: 1.9
       freeSugar: 2.1
@@ -186,7 +186,7 @@ nutrition:
   micronutrients:
     manganese: 111
     magnesium: 48
-    vitE: 40
+    vitE: 42
     vitB6: 39
     niacin: 38
     thiamin: 36

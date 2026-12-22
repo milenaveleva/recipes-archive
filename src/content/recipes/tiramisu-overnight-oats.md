@@ -56,7 +56,7 @@ ingredients:
     item: espresso
     grams: 10
     milliliters: 10
-    fdcId: 92013069
+    fdcId: 82018071
     matchConfidence: high
     cooking: raw
   - raw: 100 g plain fat-free yogurt
@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1276
-    protein_g: 9.6
+    energyKcal: 304
+    energyKj: 1274
+    protein_g: 9.5
     fat_g: 8.2
     satFat_g: 3.4
-    carbs_g: 51
+    carbs_g: 50.9
     fiber_g: 5.9
     sugar_g: 14.7
     sodium_mg: 109
-    availableCarb_g: 45
+    availableCarb_g: 44.9
   glycemic:
     gi: 58
     gl: 26
@@ -128,7 +128,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.98
   inflammation:
     score: 0.2
     band: neutral
@@ -140,10 +140,10 @@ nutrition:
     nr: 33.8
     lim: 14.7
     penalties:
-      satFat: 5.5
+      satFat: 5.6
       freeSugar: 7.6
       sodium: 1.6
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "quick-cooking rolled oats"
         pct: 63
@@ -158,23 +158,23 @@ nutrition:
     iron: 16
     copper: 16
   processing:
-    minimallyProcessedPct: 89.2
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 89.1
+    ultraProcessedPct: 2.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.576
+    load: 5.574
     ratios:
-      oligos: 1.172
+      oligos: 1.168
       fructose: 4.89
       polyols: 0
       lactose: 0.199
     perServing:
       fructan_g: 0.187
-      gos_g: 0.164
+      gos_g: 0.163
       excessFructose_g: 0.734
       lactose_g: 0.199
       sorbitol_g: 0
@@ -186,7 +186,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

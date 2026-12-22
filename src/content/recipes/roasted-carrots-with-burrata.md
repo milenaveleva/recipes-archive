@@ -75,7 +75,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 30
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 30 g Kalamata olives
@@ -124,16 +124,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 958
-    energyKj: 4010
-    protein_g: 42
-    fat_g: 49.8
+    energyKcal: 963
+    energyKj: 4028
+    protein_g: 41
+    fat_g: 50.1
     satFat_g: 16.6
-    carbs_g: 95.6
-    fiber_g: 16.7
-    sugar_g: 25.6
-    sodium_mg: 1462
-    availableCarb_g: 78.9
+    carbs_g: 96.3
+    fiber_g: 17.6
+    sugar_g: 25.7
+    sodium_mg: 1459
+    availableCarb_g: 78.7
   glycemic:
     gi: 45
     gl: 36
@@ -156,17 +156,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.7
-    nr: 67.2
-    lim: 16.5
+    nrf: 51.3
+    nr: 67.7
+    lim: 16.4
     penalties:
-      satFat: 8.7
+      satFat: 8.6
       freeSugar: 1.2
       sodium: 6.6
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
-        pct: 27
+        pct: 26
       - name: "burrata"
         pct: 19
       - name: "Greek yogurt"
@@ -176,27 +176,27 @@ nutrition:
   micronutrients:
     vitK: 251
     vitA: 244
-    selenium: 104
-    manganese: 96
-    vitE: 62
-    copper: 62
-    riboflavin: 53
+    manganese: 110
+    selenium: 105
+    copper: 79
+    vitE: 68
+    riboflavin: 66
+    thiamin: 48
     vitB12: 47
-    thiamin: 46
+    phosphorus: 46
     vitC: 44
+    vitB6: 43
     calcium: 43
-    vitB6: 42
-    magnesium: 42
-    pantothenicAcid: 40
-    phosphorus: 40
-    niacin: 36
+    pantothenicAcid: 42
+    magnesium: 41
+    niacin: 39
     iron: 34
+    zinc: 34
     potassium: 32
-    zinc: 29
-    folate: 27
-    choline: 13
+    folate: 29
+    choline: 15
   processing:
-    minimallyProcessedPct: 42.6
+    minimallyProcessedPct: 42.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -204,9 +204,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.86
+    load: 11.861
     ratios:
-      oligos: 6.378
+      oligos: 6.38
       fructose: 4.119
       polyols: 2.5
       lactose: 4.104
@@ -226,8 +226,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

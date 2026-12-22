@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: pak choi
     grams: 100
-    fdcId: 88699855
+    fdcId: 2685572
     matchConfidence: high
     cooking: fried
   - raw: 100 g enoki mushrooms
@@ -102,16 +102,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1945
-    protein_g: 24.5
-    fat_g: 19.3
+    energyKcal: 468
+    energyKj: 1958
+    protein_g: 24.4
+    fat_g: 19.4
     satFat_g: 4
-    carbs_g: 50.5
-    fiber_g: 5.3
-    sugar_g: 2.8
-    sodium_mg: 1290
-    availableCarb_g: 45.2
+    carbs_g: 51.1
+    fiber_g: 5.2
+    sugar_g: 3.3
+    sodium_mg: 1272
+    availableCarb_g: 45.8
   glycemic:
     gi: 47
     gl: 21
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 44.4
-    lim: 16.6
+    nrf: 28.7
+    nr: 45
+    lim: 16.3
     penalties:
       satFat: 4.3
       freeSugar: 0.2
-      sodium: 12.1
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "soba noodles"
@@ -156,22 +156,21 @@ nutrition:
     choline: 48
     riboflavin: 46
     pantothenicAcid: 41
+    vitA: 34
     vitB12: 32
-    iron: 25
-    vitA: 23
-    vitC: 23
+    vitC: 26
     niacin: 23
-    magnesium: 22
-    phosphorus: 22
-    vitE: 21
-    copper: 20
+    iron: 23
+    phosphorus: 23
+    copper: 22
+    folate: 21
+    magnesium: 21
+    vitE: 19
     vitB6: 19
+    zinc: 18
     thiamin: 16
-    zinc: 16
-    folate: 14
+    manganese: 15
     potassium: 13
-    calcium: 11
-    manganese: 11
     vitD: 10
   processing:
     minimallyProcessedPct: 96.9
@@ -182,18 +181,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.462
+    load: 5.498
     ratios:
-      oligos: 5.217
+      oligos: 5.23
       fructose: 0.097
-      polyols: 0.391
+      polyols: 0.439
       lactose: 0
     perServing:
       fructan_g: 1.047
-      gos_g: 0.041
+      gos_g: 0.044
       excessFructose_g: 0.015
       lactose_g: 0
-      sorbitol_g: 0.048
+      sorbitol_g: 0.067
       mannitol_g: 0.109
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -23,7 +23,7 @@ ingredients:
     item: salmon fillet
     note: 3 pieces
     grams: 450
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 240 g whole-wheat couscous, dry
@@ -131,27 +131,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 842
-    energyKj: 3523
-    protein_g: 103.2
-    fat_g: 23
-    satFat_g: 4.6
+    energyKcal: 636
+    energyKj: 2663
+    protein_g: 42.9
+    fat_g: 26
+    satFat_g: 5.3
     carbs_g: 61.1
     fiber_g: 7.9
     sugar_g: 3
-    sodium_mg: 138
+    sodium_mg: 150
     availableCarb_g: 53.1
   glycemic:
-    gi: 34
-    gl: 18
+    gi: 44
+    gl: 23
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -160,48 +160,51 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 43.4
-    nr: 47
-    lim: 3.6
+    nrf: 35.2
+    nr: 40.5
+    lim: 5.3
     penalties:
-      satFat: 2.8
+      satFat: 4.2
       freeSugar: 0.1
-      sodium: 0.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 61
+        pct: 49
       - name: "whole-wheat couscous"
-        pct: 33
+        pct: 44
+      - name: "plant-based cooking cream"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1131
-    selenium: 320
-    niacin: 243
-    manganese: 113
-    phosphorus: 98
-    pantothenicAcid: 96
-    vitB6: 85
-    thiamin: 81
-    riboflavin: 74
-    copper: 71
-    choline: 61
+    selenium: 178
+    vitB12: 172
+    manganese: 111
+    niacin: 110
+    vitD: 66
+    vitB6: 63
+    copper: 54
+    pantothenicAcid: 51
     vitK: 49
-    magnesium: 45
-    zinc: 39
-    potassium: 35
-    iron: 27
-    vitE: 24
-    folate: 17
-    vitC: 11
-    calcium: 11
+    phosphorus: 49
+    thiamin: 44
+    vitE: 40
+    magnesium: 33
+    riboflavin: 30
+    zinc: 28
+    folate: 22
+    choline: 22
+    iron: 21
+    vitC: 17
+    potassium: 16
+    vitA: 11
   processing:
-    minimallyProcessedPct: 34.3
-    ultraProcessedPct: 4.2
-    band: moderately-processed
+    minimallyProcessedPct: 94.4
+    ultraProcessedPct: 5.6
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

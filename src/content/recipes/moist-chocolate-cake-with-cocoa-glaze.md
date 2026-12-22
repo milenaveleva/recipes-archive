@@ -71,7 +71,7 @@ ingredients:
     item: sunflower oil
     grams: 73.7
     milliliters: 80
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vinegar
@@ -81,7 +81,7 @@ ingredients:
     item: vinegar
     grams: 10
     milliliters: 9.85784
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: baked
   - raw: 250 ml water
@@ -98,14 +98,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 286
-    energyKj: 1198
+    energyKj: 1195
     protein_g: 5.3
     fat_g: 11.5
-    satFat_g: 1.9
+    satFat_g: 2
     carbs_g: 43.1
     fiber_g: 4.5
     sugar_g: 22.2
-    sodium_mg: 351
+    sodium_mg: 347
     availableCarb_g: 38.6
   glycemic:
     gi: 64
@@ -122,18 +122,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 6
-    nr: 30.1
-    lim: 24
+    nrf: 6.4
+    nr: 30.6
+    lim: 24.2
     penalties:
-      satFat: 3.3
-      freeSugar: 15.4
+      satFat: 3.5
+      freeSugar: 15.5
       sodium: 5.3
     coverage: 1
     energySources:
@@ -148,7 +148,7 @@ nutrition:
   micronutrients:
     manganese: 52
     copper: 45
-    vitE: 25
+    vitE: 27
     magnesium: 17
     zinc: 13
     selenium: 13
@@ -181,11 +181,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

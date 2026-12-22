@@ -35,7 +35,7 @@ ingredients:
     unit: g
     item: buckwheat flour
     grams: 30
-    fdcId: 170687
+    fdcId: 89000161
     matchConfidence: medium
     cooking: fried
   - raw: 140 ml oat milk, unsweetened
@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 10
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: fried
   - raw: 20 g honey
@@ -74,7 +74,7 @@ ingredients:
     item: sunflower oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch salt
@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 737
-    energyKj: 3083
-    protein_g: 25.8
-    fat_g: 53
-    satFat_g: 5.6
-    carbs_g: 46.3
-    fiber_g: 11
-    sugar_g: 18.1
-    sodium_mg: 786
-    availableCarb_g: 35.2
+    energyKcal: 730
+    energyKj: 3053
+    protein_g: 25.6
+    fat_g: 52.8
+    satFat_g: 5.7
+    carbs_g: 45.1
+    fiber_g: 10.4
+    sugar_g: 17.8
+    sodium_mg: 590
+    availableCarb_g: 34.7
   glycemic:
     gi: 45
     gl: 16
@@ -142,27 +142,27 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 49
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.5
-    nr: 49.2
-    lim: 10.7
+    nrf: 43.1
+    nr: 52.7
+    lim: 9.6
     penalties:
-      satFat: 3.8
-      freeSugar: 2.2
-      sodium: 4.6
+      satFat: 3.9
+      freeSugar: 2.3
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -174,54 +174,53 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 129
-    copper: 103
-    manganese: 101
-    phosphorus: 72
-    magnesium: 58
-    riboflavin: 55
-    zinc: 34
-    selenium: 32
-    choline: 26
-    iron: 25
-    niacin: 23
-    calcium: 21
-    thiamin: 19
-    pantothenicAcid: 18
-    vitB6: 16
+    vitE: 130
+    copper: 95
+    manganese: 88
+    phosphorus: 74
+    magnesium: 55
+    riboflavin: 53
+    calcium: 45
+    selenium: 31
+    zinc: 29
+    iron: 27
+    choline: 24
+    niacin: 17
+    pantothenicAcid: 17
     vitB12: 16
-    potassium: 16
     vitC: 15
-    folate: 15
+    thiamin: 15
+    potassium: 15
+    folate: 14
+    vitB6: 11
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 7.3
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 7.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.951
+    load: 5.943
     ratios:
-      oligos: 2.509
+      oligos: 2.506
       fructose: 4.427
-      polyols: 0.225
+      polyols: 0.218
       lactose: 0.09
     perServing:
-      fructan_g: 0.498
+      fructan_g: 0.497
       gos_g: 0.255
       excessFructose_g: 0.664
       lactose_g: 0.09
-      sorbitol_g: 0.006
-      mannitol_g: 0.039
+      sorbitol_g: 0.005
+      mannitol_g: 0.038
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

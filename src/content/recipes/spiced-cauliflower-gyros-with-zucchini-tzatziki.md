@@ -252,7 +252,7 @@ ingredients:
     item: black olives, pitted and chopped
     note: optional
     grams: 15
-    fdcId: 84006198
+    fdcId: 169094
     matchConfidence: high
     cooking: raw
   - raw: 6 g parsley leaves, fresh
@@ -267,16 +267,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1706
-    protein_g: 13.2
-    fat_g: 7.5
-    satFat_g: 1.3
-    carbs_g: 79.8
-    fiber_g: 12
+    energyKcal: 400
+    energyKj: 1675
+    protein_g: 13.1
+    fat_g: 6.6
+    satFat_g: 1.2
+    carbs_g: 80
+    fiber_g: 11.9
     sugar_g: 29.2
-    sodium_mg: 1289
-    availableCarb_g: 65.5
+    sodium_mg: 1236
+    availableCarb_g: 65.9
   glycemic:
     gi: 53
     gl: 34
@@ -299,32 +299,32 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.8
-    nr: 76.3
-    lim: 25.5
+    nrf: 51.9
+    nr: 77.2
+    lim: 25.3
     penalties:
-      satFat: 1.6
-      freeSugar: 10.2
-      sodium: 13.7
+      satFat: 1.5
+      freeSugar: 10.4
+      sodium: 13.4
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 37
+        pct: 38
       - name: "raw honey"
-        pct: 18
+        pct: 19
       - name: "small cauliflower florets"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 117
-    manganese: 95
+    manganese: 94
     vitK: 81
     copper: 58
     vitB6: 39
     pantothenicAcid: 37
     folate: 37
-    iron: 33
+    iron: 35
     magnesium: 32
     thiamin: 29
     phosphorus: 28
@@ -335,10 +335,9 @@ nutrition:
     choline: 16
     niacin: 14
     vitA: 11
-    vitE: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -346,14 +345,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.349
+    load: 43.344
     ratios:
-      oligos: 15.993
+      oligos: 15.985
       fructose: 12.704
       polyols: 22.648
       lactose: 0
     perServing:
-      fructan_g: 2.967
+      fructan_g: 2.965
       gos_g: 0.363
       excessFructose_g: 1.906
       lactose_g: 0

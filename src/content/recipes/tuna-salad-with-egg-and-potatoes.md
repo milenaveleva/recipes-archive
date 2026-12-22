@@ -52,7 +52,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 100
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: blanched
   - raw: 50 g mixed salad leaves
@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 50
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -90,7 +90,7 @@ ingredients:
     item: Dijon mustard
     grams: 15
     milliliters: 14.7868
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch salt
@@ -113,24 +113,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1387
-    protein_g: 24
-    fat_g: 12.7
-    satFat_g: 2.7
-    carbs_g: 33
-    fiber_g: 4.3
-    sugar_g: 12
-    sodium_mg: 418
-    availableCarb_g: 28.6
+    energyKcal: 342
+    energyKj: 1430
+    protein_g: 24.4
+    fat_g: 13.3
+    satFat_g: 2.8
+    carbs_g: 33.6
+    fiber_g: 4.7
+    sugar_g: 12.6
+    sodium_mg: 526
+    availableCarb_g: 28.9
   glycemic:
-    gi: 55
+    gi: 54
     gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: 0
@@ -145,46 +145,46 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 57
-    lim: 14.8
+    nrf: 41.4
+    nr: 57.2
+    lim: 15.8
     penalties:
       satFat: 4.1
-      freeSugar: 5.2
-      sodium: 5.5
+      freeSugar: 5
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "waxy potatoes"
         pct: 23
       - name: "eggs"
-        pct: 22
+        pct: 21
       - name: "canned tuna in water"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 124
+    selenium: 120
     vitB12: 90
-    niacin: 52
-    vitK: 42
-    vitB6: 38
-    choline: 29
-    riboflavin: 27
+    niacin: 54
+    vitB6: 41
+    vitK: 32
+    riboflavin: 31
+    choline: 30
+    copper: 30
     vitC: 25
-    copper: 25
-    pantothenicAcid: 24
-    vitA: 23
-    phosphorus: 23
-    iron: 21
+    pantothenicAcid: 25
+    phosphorus: 25
+    iron: 23
+    magnesium: 22
+    manganese: 21
     potassium: 19
-    magnesium: 17
-    zinc: 15
-    manganese: 14
-    vitE: 13
-    thiamin: 13
-    folate: 12
+    vitA: 17
+    zinc: 17
+    folate: 15
+    vitE: 14
+    thiamin: 14
   processing:
-    minimallyProcessedPct: 80.5
+    minimallyProcessedPct: 82.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,25 +192,26 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.134
+    load: 4.719
     ratios:
-      oligos: 0.112
-      fructose: 5.633
-      polyols: 0.444
+      oligos: 0.058
+      fructose: 4.183
+      polyols: 0.507
       lactose: 0
     perServing:
-      fructan_g: 0.007
-      gos_g: 0.015
-      excessFructose_g: 0.845
+      fructan_g: 0.009
+      gos_g: 0.002
+      excessFructose_g: 0.627
       lactose_g: 0
-      sorbitol_g: 0.062
-      mannitol_g: 0.116
+      sorbitol_g: 0.077
+      mannitol_g: 0.126
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

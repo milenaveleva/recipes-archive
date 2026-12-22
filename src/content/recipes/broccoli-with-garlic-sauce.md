@@ -66,7 +66,7 @@ ingredients:
     note: optional
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: boiled
   - raw: 160 ml water
@@ -119,8 +119,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 630
+    energyKcal: 150
+    energyKj: 629
     protein_g: 5.4
     fat_g: 4.7
     satFat_g: 0.8
@@ -151,8 +151,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 111.1
-    nr: 140.5
+    nrf: 111.2
+    nr: 140.7
     lim: 29.4
     penalties:
       satFat: 2.6
@@ -183,7 +183,7 @@ nutrition:
     phosphorus: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 71
+    minimallyProcessedPct: 70.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

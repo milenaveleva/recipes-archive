@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 240
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 50 g sun-dried tomatoes, finely chopped
@@ -95,27 +95,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1115
-    protein_g: 8.9
-    fat_g: 9.1
+    energyKcal: 272
+    energyKj: 1139
+    protein_g: 7.8
+    fat_g: 9.5
     satFat_g: 1.3
-    carbs_g: 41.6
-    fiber_g: 6.5
-    sugar_g: 5.6
+    carbs_g: 42.7
+    fiber_g: 6.4
+    sugar_g: 5.5
     sodium_mg: 44
-    availableCarb_g: 35.1
+    availableCarb_g: 36.3
   glycemic:
-    gi: 69
-    gl: 24
+    gi: 60
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 3
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -127,8 +127,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 38
+    nrf: 34.2
+    nr: 38.2
     lim: 4
     penalties:
       satFat: 2.4
@@ -137,26 +137,21 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 61
+        pct: 62
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "sun-dried tomatoes"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 86
-    copper: 51
-    thiamin: 29
-    selenium: 24
-    niacin: 20
-    folate: 20
-    iron: 17
-    phosphorus: 17
-    magnesium: 16
-    zinc: 16
+    iron: 18
+    magnesium: 18
+    folate: 17
+    copper: 17
+    thiamin: 16
     potassium: 12
-    pantothenicAcid: 10
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -166,15 +161,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.623
+    load: 6.627
     ratios:
-      oligos: 2.22
+      oligos: 2.227
       fructose: 5.513
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.462
-      gos_g: 0.198
+      fructan_g: 0.464
+      gos_g: 0.199
       excessFructose_g: 0.827
       lactose_g: 0
       sorbitol_g: 0
@@ -189,6 +184,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

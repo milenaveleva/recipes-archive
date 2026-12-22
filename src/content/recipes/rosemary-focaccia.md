@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 3.5 tbsp extra virgin olive oil, for the dough
@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 20
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 3 sprigs rosemary, fresh
@@ -82,16 +82,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
-    protein_g: 5.7
-    fat_g: 9.3
+    energyKcal: 229
+    energyKj: 959
+    protein_g: 6.4
+    fat_g: 9.4
     satFat_g: 1.3
-    carbs_g: 30.1
-    fiber_g: 4.3
-    sugar_g: 0.7
-    sodium_mg: 478
-    availableCarb_g: 25.8
+    carbs_g: 30
+    fiber_g: 4.6
+    sugar_g: 0.2
+    sodium_mg: 479
+    availableCarb_g: 25.4
   glycemic:
     gi: 70
     gl: 18
@@ -99,7 +99,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: D
     points: 13
@@ -107,30 +107,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 29.6
-    lim: 12.5
+    nrf: 17.5
+    nr: 29.5
+    lim: 12
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 9.5
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 66
+        pct: 67
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 12
-    vitE: 11
+    manganese: 65
+    copper: 21
+    selenium: 18
+    thiamin: 17
+    niacin: 14
+    magnesium: 14
+    zinc: 14
+    phosphorus: 12
+    vitE: 10
     iron: 10
   processing:
     minimallyProcessedPct: 100
@@ -141,14 +148,14 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.988
+    load: 1.986
     ratios:
-      oligos: 1.988
+      oligos: 1.986
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.448
+      fructan_g: 0.447
       gos_g: 0.148
       excessFructose_g: 0
       lactose_g: 0
@@ -164,10 +171,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

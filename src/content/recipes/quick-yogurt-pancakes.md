@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: fried
   - raw: 150 g plain yogurt (1 small pot)
@@ -81,19 +81,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1466
-    protein_g: 13.4
-    fat_g: 10
-    satFat_g: 2.4
-    carbs_g: 54.3
-    fiber_g: 6.2
-    sugar_g: 5.9
-    sodium_mg: 204
-    availableCarb_g: 48.1
+    energyKcal: 367
+    energyKj: 1534
+    protein_g: 14.7
+    fat_g: 10.2
+    satFat_g: 2.5
+    carbs_g: 54
+    fiber_g: 6.6
+    sugar_g: 5.2
+    sodium_mg: 206
+    availableCarb_g: 47.4
   glycemic:
     gi: 68
-    gl: 33
+    gl: 32
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -101,28 +101,28 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30.6
-    nr: 36.6
-    lim: 6
+    nrf: 30.5
+    nr: 36.3
+    lim: 5.8
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 61
+        pct: 63
       - name: "oat milk"
         pct: 11
       - name: "eggs"
@@ -130,33 +130,40 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 21
-    phosphorus: 21
+    manganese: 102
+    selenium: 42
+    phosphorus: 38
+    copper: 37
+    thiamin: 24
+    zinc: 24
+    magnesium: 23
+    niacin: 20
+    riboflavin: 19
     iron: 17
+    choline: 16
+    pantothenicAcid: 15
     calcium: 15
-    selenium: 15
-    riboflavin: 13
     vitB12: 13
-    vitE: 12
-    choline: 12
+    vitB6: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 88.6
-    ultraProcessedPct: 11.4
+    minimallyProcessedPct: 89.1
+    ultraProcessedPct: 10.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.768
+    load: 3.754
     ratios:
-      oligos: 3.214
+      oligos: 3.199
       fructose: 0
       polyols: 0
       lactose: 1.108
     perServing:
-      fructan_g: 0.71
-      gos_g: 0.255
+      fructan_g: 0.706
+      gos_g: 0.253
       excessFructose_g: 0
       lactose_g: 1.108
       sorbitol_g: 0
@@ -171,7 +178,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

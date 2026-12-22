@@ -23,7 +23,7 @@ ingredients:
     item: canned tuna in water
     note: drained
     grams: 150
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: high
     cooking: baked
   - raw: 60 g quick rolled oats
@@ -50,7 +50,7 @@ ingredients:
     item: whole-wheat flour
     grams: 8
     milliliters: 14.7868
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 3 tbsp water
@@ -66,18 +66,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 12
-    energyKj: 51
-    protein_g: 1.3
+    energyKcal: 11
+    energyKj: 48
+    protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0.1
     carbs_g: 1.2
     fiber_g: 0.2
     sugar_g: 0
-    sodium_mg: 12
+    sodium_mg: 11
     availableCarb_g: 1
   glycemic:
-    gi: 47
+    gi: 49
     gl: 0
     giBand: low
     glBand: low
@@ -91,33 +91,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    nr: 46.6
-    lim: 7
+    nrf: 41.4
+    nr: 48.5
+    lim: 7.1
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 0
-      sodium: 4.3
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "quick rolled oats"
-        pct: 47
+        pct: 50
       - name: "canned tuna in water"
-        pct: 33
+        pct: 28
       - name: "egg"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 67.3
+    minimallyProcessedPct: 71.9
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
@@ -141,11 +141,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

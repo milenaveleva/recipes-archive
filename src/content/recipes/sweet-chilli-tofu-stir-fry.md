@@ -84,7 +84,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp sweet chilli sauce
@@ -129,11 +129,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 644
-    energyKj: 2694
+    energyKcal: 643
+    energyKj: 2689
     protein_g: 41
     fat_g: 41.2
-    satFat_g: 5.3
+    satFat_g: 5.5
     carbs_g: 38.7
     fiber_g: 9.6
     sugar_g: 18.9
@@ -154,18 +154,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 8
     band: high
-    nrf: 81.6
-    nr: 92.7
-    lim: 11.1
+    nrf: 81.9
+    nr: 93.2
+    lim: 11.3
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 1.7
       sodium: 5.3
     coverage: 1
@@ -185,7 +185,7 @@ nutrition:
     calcium: 111
     copper: 107
     selenium: 72
-    vitE: 51
+    vitE: 53
     magnesium: 44
     phosphorus: 43
     iron: 40
@@ -199,8 +199,8 @@ nutrition:
     vitA: 17
     niacin: 17
   processing:
-    minimallyProcessedPct: 46.3
-    ultraProcessedPct: 7.7
+    minimallyProcessedPct: 46.2
+    ultraProcessedPct: 7.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

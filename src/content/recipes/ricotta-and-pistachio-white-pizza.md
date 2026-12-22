@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 5 g dried yeast
@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 5
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 3.8 g honey
@@ -88,7 +88,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 30 g Parmesan, finely grated
@@ -122,30 +122,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1022
-    energyKj: 4277
-    protein_g: 47
-    fat_g: 49.4
-    satFat_g: 20.5
-    carbs_g: 103.7
-    fiber_g: 13.7
-    sugar_g: 5.2
-    sodium_mg: 1816
-    availableCarb_g: 90
+    energyKcal: 1033
+    energyKj: 4320
+    protein_g: 47.6
+    fat_g: 48.7
+    satFat_g: 20.6
+    carbs_g: 102.7
+    fiber_g: 15.3
+    sugar_g: 3.8
+    sodium_mg: 1761
+    availableCarb_g: 87.4
   glycemic:
-    gi: 62
-    gl: 56
+    gi: 63
+    gl: 55
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
@@ -153,39 +153,46 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.7
-    nr: 36.8
-    lim: 18.1
+    nrf: 18.9
+    nr: 36.5
+    lim: 17.7
     penalties:
-      satFat: 10.1
+      satFat: 10
       freeSugar: 0.3
-      sodium: 7.7
-    coverage: 0.99
+      sodium: 7.4
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 45
       - name: "mozzarella"
-        pct: 18
+        pct: 16
       - name: "ricotta"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 60
-    vitB12: 57
-    magnesium: 53
-    riboflavin: 41
-    iron: 40
-    phosphorus: 39
-    selenium: 37
-    vitA: 31
-    zinc: 26
-    vitE: 25
-    vitK: 25
-    potassium: 22
-    pantothenicAcid: 10
+    manganese: 198
+    selenium: 78
+    phosphorus: 71
+    copper: 69
+    thiamin: 67
+    riboflavin: 66
+    zinc: 64
+    magnesium: 56
+    calcium: 54
+    vitB12: 49
+    niacin: 47
+    vitA: 38
+    iron: 36
+    pantothenicAcid: 29
+    folate: 29
+    vitB6: 28
+    vitK: 26
+    vitE: 23
+    potassium: 20
+    choline: 10
   processing:
-    minimallyProcessedPct: 61
+    minimallyProcessedPct: 63.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -193,15 +200,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.922
+    load: 8.95
     ratios:
-      oligos: 8.438
+      oligos: 8.467
       fructose: 0.657
-      polyols: 0.017
+      polyols: 0.016
       lactose: 0.293
     perServing:
-      fructan_g: 1.433
-      gos_g: 1.099
+      fructan_g: 1.436
+      gos_g: 1.104
       excessFructose_g: 0.099
       lactose_g: 0.293
       sorbitol_g: 0.003
@@ -214,7 +221,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

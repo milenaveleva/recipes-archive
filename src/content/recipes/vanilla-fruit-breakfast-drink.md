@@ -29,7 +29,7 @@ ingredients:
     quantity: 1
     item: orange
     grams: 130
-    fdcId: 169918
+    fdcId: 169097
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -76,24 +76,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1300
-    protein_g: 19.8
-    fat_g: 6.5
+    energyKcal: 312
+    energyKj: 1306
+    protein_g: 20.1
+    fat_g: 6.3
     satFat_g: 0.5
-    carbs_g: 46.9
+    carbs_g: 47.1
     fiber_g: 7.9
-    sugar_g: 28.9
+    sugar_g: 29.2
     sodium_mg: 579
-    availableCarb_g: 39
+    availableCarb_g: 39.2
   glycemic:
-    gi: 46
-    gl: 18
+    gi: 41
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 1
@@ -105,10 +105,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 85.8
-    nr: 98.7
+    score: 9
+    band: excellent
+    nrf: 89.4
+    nr: 102.3
     lim: 12.9
     penalties:
       satFat: 0.8
@@ -125,40 +125,40 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 77
+    vitC: 89
     vitA: 58
     iron: 36
+    copper: 29
     vitB6: 27
-    copper: 27
     manganese: 23
     vitE: 20
     magnesium: 20
-    potassium: 17
-    thiamin: 16
+    folate: 18
+    potassium: 18
     pantothenicAcid: 16
+    thiamin: 15
     riboflavin: 15
-    folate: 14
-    niacin: 13
+    niacin: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 53.3
-    ultraProcessedPct: 46.7
+    minimallyProcessedPct: 53.5
+    ultraProcessedPct: 46.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.125
+    load: 4.26
     ratios:
-      oligos: 3.076
-      fructose: 1.487
+      oligos: 3.088
+      fructose: 1.733
       polyols: 0.611
       lactose: 0
     perServing:
-      fructan_g: 0.597
+      fructan_g: 0.6
       gos_g: 0.076
-      excessFructose_g: 0.223
+      excessFructose_g: 0.26
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.122
@@ -166,6 +166,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables

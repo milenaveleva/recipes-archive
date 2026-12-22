@@ -94,7 +94,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 200
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 2 burrata (about 200 g)
@@ -136,24 +136,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 693
-    energyKj: 2901
-    protein_g: 29.1
-    fat_g: 40.8
+    energyKcal: 692
+    energyKj: 2893
+    protein_g: 30
+    fat_g: 40.6
     satFat_g: 18
-    carbs_g: 57.3
-    fiber_g: 13.1
-    sugar_g: 18.8
-    sodium_mg: 663
-    availableCarb_g: 43.2
+    carbs_g: 56.4
+    fiber_g: 13.8
+    sugar_g: 18
+    sodium_mg: 726
+    availableCarb_g: 41.6
   glycemic:
     gi: 46
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 57
   nutriScore:
     grade: B
     points: 1
@@ -161,20 +161,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 7
     band: high
-    nrf: 54.5
-    nr: 72.3
-    lim: 17.9
+    nrf: 54.6
+    nr: 72.9
+    lim: 18.3
     penalties:
       satFat: 13
       freeSugar: 0.7
-      sodium: 4.2
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "burrata"
@@ -186,28 +186,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 156
-    vitK: 127
-    manganese: 106
-    vitA: 81
-    vitB6: 55
-    copper: 48
-    thiamin: 42
-    vitE: 40
-    folate: 39
-    riboflavin: 35
-    niacin: 35
-    selenium: 33
-    calcium: 32
-    magnesium: 31
+    vitC: 148
+    manganese: 114
+    vitA: 58
+    copper: 53
+    vitB6: 52
+    magnesium: 46
+    vitE: 41
+    folate: 41
+    thiamin: 38
+    calcium: 37
+    riboflavin: 36
+    niacin: 33
+    potassium: 33
+    selenium: 32
+    iron: 31
     pantothenicAcid: 30
-    potassium: 29
-    iron: 27
-    phosphorus: 23
-    zinc: 20
-    choline: 10
+    phosphorus: 24
+    zinc: 23
+    vitK: 22
   processing:
-    minimallyProcessedPct: 34.5
+    minimallyProcessedPct: 34.3
     ultraProcessedPct: 23.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -215,16 +214,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.777
+    load: 12.18
     ratios:
-      oligos: 4.615
-      fructose: 9.507
+      oligos: 4.354
+      fructose: 9.04
       polyols: 0.959
       lactose: 0.006
     perServing:
       fructan_g: 0.833
-      gos_g: 0.185
-      excessFructose_g: 1.426
+      gos_g: 0.133
+      excessFructose_g: 1.356
       lactose_g: 0.006
       sorbitol_g: 0.192
       mannitol_g: 0

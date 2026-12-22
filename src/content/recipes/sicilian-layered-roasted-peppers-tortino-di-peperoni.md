@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 250
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 50 g Parmesan, grated
@@ -77,7 +77,7 @@ ingredients:
     item: capers
     note: drained
     grams: 25
-    fdcId: 85014282
+    fdcId: 172238
     matchConfidence: high
     cooking: baked
   - raw: 60 g olives, chopped
@@ -141,24 +141,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2034
-    protein_g: 23.6
-    fat_g: 33.7
+    energyKcal: 459
+    energyKj: 1920
+    protein_g: 21.4
+    fat_g: 32.5
     satFat_g: 12.6
-    carbs_g: 25.4
+    carbs_g: 23.8
     fiber_g: 4.2
     sugar_g: 10
-    sodium_mg: 1305
-    availableCarb_g: 20
+    sodium_mg: 1294
+    availableCarb_g: 18.4
   glycemic:
-    gi: 26
+    gi: 27
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 30
   nutriScore:
     grade: C
     points: 4
@@ -173,47 +173,47 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.4
-    nr: 106.3
-    lim: 24.9
+    nrf: 84.9
+    nr: 111.1
+    lim: 26.2
     penalties:
-      satFat: 13
+      satFat: 13.7
       freeSugar: 0.2
-      sodium: 11.7
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 38
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "Parmesan"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 284
     manganese: 61
+    riboflavin: 46
+    vitA: 45
     vitE: 43
-    vitB6: 41
-    calcium: 41
-    riboflavin: 40
-    vitA: 39
-    vitB12: 36
-    copper: 36
-    vitK: 35
-    phosphorus: 35
-    selenium: 32
-    zinc: 31
-    folate: 21
+    vitB6: 43
+    copper: 35
+    vitK: 34
+    calcium: 34
+    phosphorus: 31
+    zinc: 30
+    vitB12: 28
+    folate: 23
     niacin: 20
+    selenium: 20
     thiamin: 18
     magnesium: 18
-    iron: 17
-    pantothenicAcid: 15
+    pantothenicAcid: 16
+    iron: 16
     potassium: 13
   processing:
-    minimallyProcessedPct: 40.3
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 42.1
+    ultraProcessedPct: 8.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -242,7 +242,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: vanilla ice cream
     grams: 500
-    fdcId: 88976827
+    fdcId: 86000483
     matchConfidence: medium
     cooking: raw
   - raw: 175 g plant-based sour cream
@@ -93,7 +93,7 @@ ingredients:
     quantity: 1
     item: packet (12 g) baking powder
     grams: 12
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -118,89 +118,90 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2363
-    protein_g: 10
-    fat_g: 37.4
-    satFat_g: 14.4
-    carbs_g: 48.4
+    energyKcal: 492
+    energyKj: 2060
+    protein_g: 10.5
+    fat_g: 28.3
+    satFat_g: 7.6
+    carbs_g: 50.5
     fiber_g: 5.9
-    sugar_g: 11.3
-    sodium_mg: 182
-    availableCarb_g: 42.5
+    sugar_g: 13.2
+    sodium_mg: 140
+    availableCarb_g: 44.5
   glycemic:
-    gi: 67
-    gl: 28
+    gi: 64
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 93
   nutriScore:
-    grade: D
-    points: 14
+    grade: C
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 5.8
-    nr: 23.4
-    lim: 17.6
+    nrf: 13.3
+    nr: 26.3
+    lim: 13
     penalties:
-      satFat: 12.7
-      freeSugar: 3.5
-      sodium: 1.4
+      satFat: 7.7
+      freeSugar: 4
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 34
       - name: "vanilla ice cream"
-        pct: 26
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 83
-    copper: 32
-    phosphorus: 28
+    copper: 33
+    phosphorus: 29
     selenium: 26
-    vitE: 24
-    magnesium: 19
+    vitE: 23
+    magnesium: 20
+    thiamin: 19
     zinc: 19
-    vitA: 18
-    thiamin: 18
     niacin: 16
+    riboflavin: 14
     iron: 14
     vitK: 13
-    riboflavin: 12
-    pantothenicAcid: 11
+    calcium: 13
+    vitB6: 10
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 98.6
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.244
+    load: 6.495
     ratios:
       oligos: 2.557
       fructose: 4.212
       polyols: 0
-      lactose: 1.506
+      lactose: 2.009
     perServing:
-      fructan_g: 0.541
+      fructan_g: 0.542
       gos_g: 0.226
       excessFructose_g: 0.632
-      lactose_g: 1.506
+      lactose_g: 2.009
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -210,12 +211,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

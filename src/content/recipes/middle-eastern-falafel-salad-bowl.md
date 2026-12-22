@@ -77,7 +77,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 150
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -191,15 +191,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 419
-    energyKj: 1754
-    protein_g: 15.6
-    fat_g: 19
+    energyKj: 1751
+    protein_g: 16
+    fat_g: 18.9
     satFat_g: 2.6
-    carbs_g: 51.4
-    fiber_g: 11
-    sugar_g: 10.8
-    sodium_mg: 616
-    availableCarb_g: 40.5
+    carbs_g: 51.1
+    fiber_g: 11.2
+    sugar_g: 10.5
+    sodium_mg: 639
+    availableCarb_g: 39.9
   glycemic:
     gi: 36
     gl: 14
@@ -207,7 +207,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -3
@@ -215,20 +215,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 50.9
-    lim: 9.6
+    nrf: 41.4
+    nr: 51.2
+    lim: 9.8
     penalties:
       satFat: 3.1
       freeSugar: 0.1
-      sodium: 6.4
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -240,25 +240,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 121
-    vitK: 109
-    copper: 67
-    folate: 45
-    thiamin: 39
-    vitC: 36
-    iron: 25
-    phosphorus: 25
-    vitB6: 24
-    zinc: 24
-    magnesium: 21
-    vitA: 20
+    manganese: 124
+    vitK: 70
+    copper: 69
+    folate: 46
+    thiamin: 37
+    vitC: 33
+    iron: 26
+    magnesium: 26
+    phosphorus: 26
+    zinc: 25
+    vitB6: 23
     pantothenicAcid: 20
     riboflavin: 19
-    potassium: 17
-    niacin: 15
+    potassium: 19
+    niacin: 14
+    calcium: 14
     vitE: 13
-    calcium: 12
-    choline: 11
+    vitA: 11
+    choline: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -268,16 +268,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.872
+    load: 18.687
     ratios:
-      oligos: 17.75
-      fructose: 1.868
+      oligos: 17.653
+      fructose: 1.693
       polyols: 0.376
       lactose: 0
     perServing:
       fructan_g: 3.172
-      gos_g: 0.979
-      excessFructose_g: 0.28
+      gos_g: 0.959
+      excessFructose_g: 0.254
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.075

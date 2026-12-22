@@ -22,7 +22,7 @@ ingredients:
     item: salmon fillets
     note: 150–200 g each
     grams: 700
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 100 g celeriac, peeled
@@ -135,15 +135,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 927
-    energyKj: 3877
-    protein_g: 108.9
-    fat_g: 47.3
-    satFat_g: 8.3
+    energyKcal: 687
+    energyKj: 2874
+    protein_g: 38.6
+    fat_g: 50.8
+    satFat_g: 9.1
     carbs_g: 18.6
     fiber_g: 2.6
     sugar_g: 3.3
-    sodium_mg: 256
+    sodium_mg: 270
     availableCarb_g: 15.5
   glycemic:
     gi: 39
@@ -155,7 +155,7 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -165,50 +165,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 6
-    band: moderate
-    nrf: 39.6
-    nr: 45.3
-    lim: 5.7
+    score: 4
+    band: low
+    nrf: 29.4
+    nr: 37.7
+    lim: 8.4
     penalties:
-      satFat: 4.5
+      satFat: 6.6
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 65
+        pct: 53
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 35
       - name: "small new potatoes"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1320
-    niacin: 258
-    selenium: 242
-    vitB6: 110
-    pantothenicAcid: 100
-    phosphorus: 98
-    thiamin: 81
-    riboflavin: 78
-    choline: 72
-    potassium: 48
-    vitE: 42
-    copper: 34
+    vitB12: 200
+    niacin: 104
+    vitB6: 85
+    vitD: 77
+    selenium: 77
+    vitE: 61
+    pantothenicAcid: 47
+    phosphorus: 41
+    thiamin: 38
+    vitA: 32
     vitK: 32
-    magnesium: 31
-    vitA: 29
-    zinc: 22
-    vitC: 17
-    iron: 16
-    folate: 10
-    calcium: 10
+    riboflavin: 27
+    choline: 26
+    potassium: 26
+    vitC: 23
+    magnesium: 18
+    folate: 17
+    copper: 15
+    zinc: 10
   processing:
-    minimallyProcessedPct: 34.7
+    minimallyProcessedPct: 99.8
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

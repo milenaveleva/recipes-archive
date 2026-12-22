@@ -42,7 +42,7 @@ ingredients:
     note: for frying
     grams: 54.5
     milliliters: 59.1472
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.6
     cooking: fried
@@ -52,7 +52,7 @@ ingredients:
     unit: g
     item: pineapple
     grams: 150
-    fdcId: 89028923
+    fdcId: 169124
     matchConfidence: high
     cooking: fried
   - raw: 1 red bell pepper
@@ -127,7 +127,7 @@ ingredients:
     item: fish sauce
     grams: 18
     milliliters: 14.7868
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tbsp water
@@ -163,24 +163,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 790
-    energyKj: 3304
-    protein_g: 45.6
-    fat_g: 20.4
-    satFat_g: 2.2
-    carbs_g: 108
-    fiber_g: 6.1
-    sugar_g: 29
-    sodium_mg: 1195
-    availableCarb_g: 101.1
+    energyKcal: 800
+    energyKj: 3345
+    protein_g: 45.5
+    fat_g: 20.3
+    satFat_g: 2.4
+    carbs_g: 112.2
+    fiber_g: 6.6
+    sugar_g: 31.5
+    sodium_mg: 1104
+    availableCarb_g: 104.8
   glycemic:
-    gi: 62
-    gl: 62
+    gi: 61
+    gl: 64
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 81
   nutriScore:
     grade: B
     points: 2
@@ -188,20 +188,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 53.1
-    lim: 12.6
+    nrf: 43.5
+    nr: 55.5
+    lim: 12
     penalties:
-      satFat: 1.4
-      freeSugar: 4.6
-      sodium: 6.6
+      satFat: 1.5
+      freeSugar: 4.5
+      sodium: 6
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -213,26 +213,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 119
-    manganese: 115
-    vitE: 68
-    vitK: 57
-    magnesium: 46
-    niacin: 42
-    vitB6: 41
-    copper: 41
-    thiamin: 35
+    manganese: 146
+    vitC: 138
+    vitE: 70
+    vitK: 58
+    copper: 50
+    vitB6: 47
+    magnesium: 47
+    niacin: 45
+    thiamin: 39
     potassium: 31
-    selenium: 29
-    phosphorus: 24
-    zinc: 21
-    pantothenicAcid: 20
-    riboflavin: 19
-    iron: 18
-    vitA: 16
-    folate: 15
+    selenium: 30
+    phosphorus: 25
+    pantothenicAcid: 23
+    zinc: 22
+    riboflavin: 21
+    iron: 19
+    folate: 18
+    vitA: 17
   processing:
-    minimallyProcessedPct: 96.9
+    minimallyProcessedPct: 97.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -240,16 +240,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.992
+    load: 14.95
     ratios:
-      oligos: 10.136
-      fructose: 7.579
+      oligos: 10.119
+      fructose: 9.529
       polyols: 0.133
       lactose: 0
     perServing:
-      fructan_g: 1.962
-      gos_g: 0.108
-      excessFructose_g: 1.137
+      fructan_g: 1.96
+      gos_g: 0.107
+      excessFructose_g: 1.429
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0

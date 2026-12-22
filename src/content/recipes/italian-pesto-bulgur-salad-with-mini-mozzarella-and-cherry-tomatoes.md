@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: basil pesto
     grams: 100
-    fdcId: 84008029
+    fdcId: 86001958
     matchConfidence: medium
     cooking: raw
   - raw: 200 g mini mozzarella balls
@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: mini mozzarella balls
     grams: 200
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: raw
   - raw: 250 g cherry tomatoes
@@ -132,18 +132,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 657
-    energyKj: 2750
-    protein_g: 24.2
-    fat_g: 33.9
-    satFat_g: 10.3
-    carbs_g: 68.8
-    fiber_g: 8.3
-    sugar_g: 4.7
-    sodium_mg: 1489
-    availableCarb_g: 60.6
+    energyKcal: 640
+    energyKj: 2680
+    protein_g: 22.1
+    fat_g: 33.6
+    satFat_g: 9.6
+    carbs_g: 67.7
+    fiber_g: 8.5
+    sugar_g: 5
+    sodium_mg: 1381
+    availableCarb_g: 59.2
   glycemic:
-    gi: 54
+    gi: 55
     gl: 32
     giBand: low
     glBand: medium
@@ -152,7 +152,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -162,65 +162,65 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 2
-    band: poor
-    nrf: 17.2
-    nr: 35
-    lim: 17.8
+    score: 3
+    band: low
+    nrf: 23.5
+    nr: 40.5
+    lim: 17
     penalties:
-      satFat: 7.8
+      satFat: 7.5
       freeSugar: 0.1
-      sodium: 9.9
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 42
+        pct: 43
       - name: "mini mozzarella balls"
-        pct: 23
+        pct: 20
       - name: "basil pesto"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 95
-    vitB12: 48
-    copper: 48
-    zinc: 42
-    phosphorus: 37
-    niacin: 32
-    vitK: 30
+    manganese: 96
+    copper: 58
+    vitK: 53
+    zinc: 43
+    vitE: 42
+    vitC: 36
+    vitB12: 35
+    phosphorus: 35
+    niacin: 33
     magnesium: 29
-    calcium: 27
-    selenium: 25
-    vitC: 23
-    vitE: 22
+    vitA: 23
+    riboflavin: 23
+    calcium: 22
     thiamin: 20
-    iron: 20
-    riboflavin: 18
-    vitA: 16
+    iron: 19
+    folate: 16
     potassium: 14
-    folate: 13
-    pantothenicAcid: 11
+    pantothenicAcid: 13
+    selenium: 12
   processing:
-    minimallyProcessedPct: 61.6
+    minimallyProcessedPct: 63.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.096
+    load: 6.392
     ratios:
-      oligos: 5.457
-      fructose: 1.278
+      oligos: 5.519
+      fructose: 1.445
       polyols: 0
-      lactose: 0
+      lactose: 0.3
     perServing:
-      fructan_g: 1.214
+      fructan_g: 1.177
       gos_g: 0.323
-      excessFructose_g: 0.192
-      lactose_g: 0
+      excessFructose_g: 0.217
+      lactose_g: 0.3
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -234,6 +234,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

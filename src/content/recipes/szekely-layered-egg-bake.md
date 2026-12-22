@@ -87,7 +87,7 @@ ingredients:
     item: sunflower oil
     grams: 46.1
     milliliters: 50
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil
@@ -142,11 +142,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2770
+    energyKcal: 661
+    energyKj: 2767
     protein_g: 28.7
     fat_g: 39.8
-    satFat_g: 12.8
+    satFat_g: 12.9
     carbs_g: 48.2
     fiber_g: 5.9
     sugar_g: 8.3
@@ -174,11 +174,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 41.2
-    lim: 18.5
+    nrf: 22.9
+    nr: 41.5
+    lim: 18.7
     penalties:
-      satFat: 9.6
+      satFat: 9.8
       freeSugar: 0.6
       sodium: 8.3
     coverage: 1
@@ -192,7 +192,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 61
+    vitE: 62
     vitK: 58
     selenium: 57
     riboflavin: 38
@@ -246,7 +246,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -22,7 +22,7 @@ ingredients:
     item: canned tuna in water
     note: drained
     grams: 180
-    fdcId: 86000825
+    fdcId: 173709
     matchConfidence: high
     cooking: baked
   - raw: 240 g whole-wheat penne, dry
@@ -117,15 +117,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 457
-    energyKj: 1914
-    protein_g: 28.5
-    fat_g: 8.3
+    energyKcal: 445
+    energyKj: 1862
+    protein_g: 25.8
+    fat_g: 8.2
     satFat_g: 0.9
     carbs_g: 72.7
     fiber_g: 10.7
     sugar_g: 8.4
-    sodium_mg: 235
+    sodium_mg: 218
     availableCarb_g: 61.7
   glycemic:
     gi: 48
@@ -142,52 +142,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 7
     band: high
-    nrf: 50.2
-    nr: 53.4
-    lim: 3.3
+    nrf: 50.8
+    nr: 53.9
+    lim: 3.2
     penalties:
       satFat: 1
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 62
+        pct: 63
       - name: "canned tuna in water"
-        pct: 14
+        pct: 12
       - name: "rapeseed oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 204
+    selenium: 192
     manganese: 118
-    vitB12: 85
-    niacin: 79
+    niacin: 73
+    vitB12: 64
     vitC: 61
-    copper: 55
-    phosphorus: 32
+    copper: 56
+    vitB6: 34
     vitK: 31
-    vitB6: 31
-    magnesium: 30
-    zinc: 30
-    thiamin: 29
-    riboflavin: 21
-    folate: 21
-    iron: 21
+    phosphorus: 31
+    zinc: 31
+    thiamin: 30
+    magnesium: 29
+    iron: 23
+    riboflavin: 22
+    folate: 19
     pantothenicAcid: 18
-    vitE: 16
+    vitE: 15
     potassium: 10
   processing:
-    minimallyProcessedPct: 82.7
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 85
+    ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

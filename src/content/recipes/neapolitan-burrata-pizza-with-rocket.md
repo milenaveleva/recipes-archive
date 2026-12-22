@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 7 g dried yeast
@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 250
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 2 burrata (125 g each)
@@ -121,77 +121,78 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1844
-    energyKj: 7714
-    protein_g: 81.8
-    fat_g: 79.6
-    satFat_g: 23.1
-    carbs_g: 210
-    fiber_g: 15.7
-    sugar_g: 13.8
-    sodium_mg: 2097
-    availableCarb_g: 194.4
+    energyKcal: 1891
+    energyKj: 7911
+    protein_g: 86.4
+    fat_g: 83.6
+    satFat_g: 40.6
+    carbs_g: 203.3
+    fiber_g: 33.2
+    sugar_g: 13
+    sodium_mg: 2346
+    availableCarb_g: 170.2
   glycemic:
-    gi: 65
-    gl: 125
+    gi: 64
+    gl: 109
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 17.3
-    nr: 29.6
-    lim: 12.3
+    score: 3
+    band: low
+    nrf: 24.7
+    nr: 40.8
+    lim: 16.1
     penalties:
-      satFat: 7.4
+      satFat: 10.7
       freeSugar: 0
-      sodium: 4.9
-    coverage: 0.85
+      sodium: 5.4
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 49
       - name: "burrata"
-        pct: 20
+        pct: 19
       - name: "mozzarella"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 469
-    selenium: 283
-    copper: 163
-    thiamin: 126
-    niacin: 92
-    phosphorus: 82
-    vitB6: 79
-    folate: 69
-    calcium: 69
-    zinc: 68
+    manganese: 414
+    copper: 174
+    thiamin: 129
+    selenium: 123
+    zinc: 113
+    phosphorus: 108
+    magnesium: 104
+    niacin: 101
+    riboflavin: 82
+    iron: 81
+    vitA: 76
+    folate: 74
+    calcium: 74
+    vitB6: 66
     vitK: 63
-    vitE: 52
-    riboflavin: 50
+    vitE: 54
     vitC: 49
-    pantothenicAcid: 43
-    iron: 43
-    magnesium: 40
-    vitA: 39
-    potassium: 33
+    vitB12: 49
+    pantothenicAcid: 47
+    potassium: 42
     choline: 19
   processing:
-    minimallyProcessedPct: 59.5
+    minimallyProcessedPct: 60.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -199,17 +200,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.288
+    load: 14.932
     ratios:
-      oligos: 11.638
-      fructose: 6.467
+      oligos: 12.115
+      fructose: 5.633
       polyols: 0
-      lactose: 0.833
+      lactose: 0
     perServing:
-      fructan_g: 2.594
-      gos_g: 0.87
-      excessFructose_g: 0.97
-      lactose_g: 0.833
+      fructan_g: 2.702
+      gos_g: 0.905
+      excessFructose_g: 0.845
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -220,12 +221,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

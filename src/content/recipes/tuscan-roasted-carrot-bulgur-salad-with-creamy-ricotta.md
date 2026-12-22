@@ -95,7 +95,7 @@ ingredients:
     item: dried thyme
     grams: 1
     milliliters: 4.92892
-    fdcId: 81017071
+    fdcId: 170938
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp salt
@@ -120,12 +120,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 604
+    energyKcal: 603
     energyKj: 2525
     protein_g: 18.3
     fat_g: 26.6
     satFat_g: 6.4
-    carbs_g: 79.6
+    carbs_g: 79.5
     fiber_g: 10.1
     sugar_g: 10.7
     sodium_mg: 709
@@ -148,10 +148,11 @@ nutrition:
     score: -0.2
     band: neutral
     method: fii v5
+    aromaticAdjustment: -0.03
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
+    nrf: 37.5
     nr: 49.4
     lim: 12
     penalties:
@@ -169,20 +170,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 96
-    manganese: 85
+    vitA: 97
+    manganese: 86
     copper: 56
     magnesium: 40
     niacin: 37
     phosphorus: 36
     zinc: 36
-    vitK: 32
+    vitK: 35
     iron: 22
     vitE: 20
     thiamin: 19
     riboflavin: 19
-    potassium: 19
     vitB12: 18
+    potassium: 18
     pantothenicAcid: 17
     calcium: 15
     vitB6: 14
@@ -216,17 +217,18 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

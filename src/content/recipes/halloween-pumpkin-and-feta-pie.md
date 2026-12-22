@@ -68,7 +68,7 @@ ingredients:
     item: sunflower oil
     grams: 54.5
     milliliters: 59.1472
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the pie dish
@@ -120,7 +120,7 @@ ingredients:
     item: ground rosemary
     grams: 0.6
     milliliters: 2.46446
-    fdcId: 88312153
+    fdcId: 171333
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch salt
@@ -135,11 +135,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 562
-    energyKj: 2349
+    energyKcal: 561
+    energyKj: 2346
     protein_g: 11.7
     fat_g: 41.2
-    satFat_g: 13.6
+    satFat_g: 13.7
     carbs_g: 37.9
     fiber_g: 2.3
     sugar_g: 3.3
@@ -167,11 +167,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.1
-    nr: 37.1
-    lim: 15
+    nrf: 22.2
+    nr: 37.4
+    lim: 15.1
     penalties:
-      satFat: 12.1
+      satFat: 12.2
       freeSugar: 0
       sodium: 2.9
     coverage: 1
@@ -186,7 +186,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 73
-    vitE: 49
+    vitE: 50
     riboflavin: 26
     iron: 23
     selenium: 19
@@ -198,8 +198,8 @@ nutrition:
     zinc: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 27
-    ultraProcessedPct: 65
+    minimallyProcessedPct: 26.9
+    ultraProcessedPct: 65.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -228,11 +228,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

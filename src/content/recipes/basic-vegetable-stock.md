@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: parsley root
     grams: 200
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: leeks
     grams: 400
-    fdcId: 94967865
+    fdcId: 169246
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
@@ -96,7 +96,7 @@ ingredients:
     note: most is skimmed off
     grams: 15
     milliliters: 147.868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 6 sprigs thyme, fresh
@@ -146,11 +146,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 45
-    energyKj: 187
+    energyKcal: 44
+    energyKj: 185
     protein_g: 0
     fat_g: 5
-    satFat_g: 0.4
+    satFat_g: 0.5
     carbs_g: 0
     fiber_g: 0
     sugar_g: 0
@@ -158,7 +158,7 @@ nutrition:
     availableCarb_g: 0
   nutriScore:
     grade: E
-    points: 33
+    points: 34
     category: general
     version: "2023"
     coverage: 1
@@ -169,13 +169,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -49.7
-    nr: 29.6
-    lim: 79.3
+    nrf: -49.3
+    nr: 31.4
+    lim: 80.8
     penalties:
-      satFat: 5
+      satFat: 5.7
       freeSugar: 0
-      sodium: 74.4
+      sodium: 75.1
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -183,7 +183,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 13
+    vitE: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -210,9 +210,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

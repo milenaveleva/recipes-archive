@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 170845
+    fdcId: 83120360
     matchConfidence: medium
     cooking: baked
   - raw: 150 ml vegetable broth
@@ -138,7 +138,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 40
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: boiled
   - raw: 2¼ tbsp extra virgin olive oil
@@ -201,16 +201,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 699
-    energyKj: 2926
-    protein_g: 28.1
-    fat_g: 27.5
+    energyKcal: 692
+    energyKj: 2897
+    protein_g: 27.5
+    fat_g: 27.1
     satFat_g: 8.4
-    carbs_g: 94.3
-    fiber_g: 16.5
-    sugar_g: 18.3
-    sodium_mg: 1120
-    availableCarb_g: 77.6
+    carbs_g: 93.7
+    fiber_g: 16.6
+    sugar_g: 18.2
+    sodium_mg: 1101
+    availableCarb_g: 77
   glycemic:
     gi: 46
     gl: 36
@@ -218,10 +218,10 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -233,17 +233,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
-    nr: 44.1
+    nrf: 31.4
+    nr: 44.3
     lim: 13
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
-        pct: 40
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 18
       - name: "grated parmesan"
@@ -251,44 +251,44 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 145
-    selenium: 130
-    copper: 90
-    niacin: 45
+    manganese: 155
+    selenium: 129
+    copper: 94
+    niacin: 47
     phosphorus: 44
-    vitK: 43
+    vitK: 42
     magnesium: 41
-    zinc: 40
+    zinc: 41
+    thiamin: 37
+    vitB6: 36
     vitE: 35
-    vitB6: 35
-    thiamin: 34
-    calcium: 33
-    pantothenicAcid: 32
-    riboflavin: 31
-    iron: 31
-    folate: 22
+    riboflavin: 34
+    pantothenicAcid: 33
+    calcium: 31
+    iron: 30
+    folate: 23
     potassium: 22
     vitC: 20
-    vitB12: 16
-    vitA: 12
+    vitA: 14
+    vitB12: 13
   processing:
-    minimallyProcessedPct: 69.5
-    ultraProcessedPct: 5.4
-    band: moderately-processed
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 5.5
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.252
+    load: 9.251
     ratios:
-      oligos: 7.223
+      oligos: 7.222
       fructose: 3.116
       polyols: 0.917
       lactose: 0.025
     perServing:
-      fructan_g: 1.456
-      gos_g: 0.152
+      fructan_g: 1.455
+      gos_g: 0.151
       excessFructose_g: 0.467
       lactose_g: 0.025
       sorbitol_g: 0.183
@@ -297,6 +297,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

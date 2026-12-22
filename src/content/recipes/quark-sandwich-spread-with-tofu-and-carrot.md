@@ -29,7 +29,7 @@ ingredients:
     item: marinated tofu
     note: coarsely grated
     grams: 90
-    fdcId: 94181361
+    fdcId: 174290
     matchConfidence: medium
     cooking: fried
   - raw: 180 g carrot (about 1 large), finely grated
@@ -88,18 +88,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 992
-    protein_g: 19.6
-    fat_g: 7
-    satFat_g: 1
-    carbs_g: 25.1
-    fiber_g: 5.4
-    sugar_g: 8.1
-    sodium_mg: 308
-    availableCarb_g: 19.7
+    energyKcal: 220
+    energyKj: 922
+    protein_g: 18.3
+    fat_g: 6.1
+    satFat_g: 0.8
+    carbs_g: 24.9
+    fiber_g: 5.3
+    sugar_g: 8.3
+    sodium_mg: 305
+    availableCarb_g: 19.6
   glycemic:
-    gi: 46
+    gi: 47
     gl: 9
     giBand: low
     glBand: low
@@ -113,68 +113,68 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 79.8
-    nr: 88.4
-    lim: 8.6
+    nrf: 83.8
+    nr: 92.8
+    lim: 9
     penalties:
-      satFat: 2
-      freeSugar: 0.9
-      sodium: 5.6
+      satFat: 1.9
+      freeSugar: 1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "slices whole-grain bread"
-        pct: 32
-      - name: "marinated tofu"
-        pct: 23
+        pct: 34
       - name: "quark"
-        pct: 19
+        pct: 21
+      - name: "marinated tofu"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 71
-    manganese: 53
-    copper: 26
+    manganese: 51
+    copper: 28
+    selenium: 26
     riboflavin: 24
-    phosphorus: 24
-    vitK: 20
-    pantothenicAcid: 19
-    calcium: 19
+    pantothenicAcid: 22
+    calcium: 22
+    phosphorus: 22
     thiamin: 18
     vitB12: 18
-    magnesium: 17
     zinc: 17
-    selenium: 17
-    vitE: 16
+    vitB6: 16
+    vitK: 15
     niacin: 15
-    vitB6: 15
+    vitE: 14
     folate: 14
+    magnesium: 14
     iron: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 25.9
-    ultraProcessedPct: 31.9
+    minimallyProcessedPct: 27.9
+    ultraProcessedPct: 34.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.263
+    load: 5.234
     ratios:
-      oligos: 1.78
+      oligos: 1.723
       fructose: 2.28
       polyols: 0.9
       lactose: 2.384
     perServing:
-      fructan_g: 0.303
-      gos_g: 0.122
+      fructan_g: 0.299
+      gos_g: 0.109
       excessFructose_g: 0.342
       lactose_g: 2.384
       sorbitol_g: 0
@@ -188,10 +188,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

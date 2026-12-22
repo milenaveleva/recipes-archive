@@ -89,7 +89,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 red chilli
@@ -161,11 +161,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 750
-    energyKj: 3137
+    energyKcal: 749
+    energyKj: 3133
     protein_g: 33.9
     fat_g: 28.8
-    satFat_g: 4.2
+    satFat_g: 4.4
     carbs_g: 94.2
     fiber_g: 7.5
     sugar_g: 18.5
@@ -186,18 +186,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26
-    nr: 41.9
-    lim: 15.9
+    nrf: 26.2
+    nr: 42.2
+    lim: 16.1
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 3.5
       sodium: 9.6
     coverage: 1
@@ -211,9 +211,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 63
+    vitE: 65
+    vitK: 53
     magnesium: 53
-    vitK: 52
     iron: 41
     manganese: 32
     vitC: 20

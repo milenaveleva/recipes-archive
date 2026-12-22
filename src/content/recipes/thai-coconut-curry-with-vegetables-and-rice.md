@@ -193,7 +193,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chilli flakes
@@ -230,10 +230,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 670
-    energyKj: 2805
+    energyKj: 2802
     protein_g: 18.7
     fat_g: 33.3
-    satFat_g: 10.2
+    satFat_g: 10.3
     carbs_g: 78.9
     fiber_g: 6.7
     sugar_g: 7.5
@@ -254,18 +254,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 4
     band: low
-    nrf: 31.7
-    nr: 44.1
-    lim: 12.4
+    nrf: 31.8
+    nr: 44.2
+    lim: 12.5
     penalties:
-      satFat: 7.6
+      satFat: 7.7
       freeSugar: 0.2
       sodium: 4.6
     coverage: 1
@@ -282,13 +282,13 @@ nutrition:
     manganese: 155
     vitC: 74
     copper: 69
-    vitK: 56
+    vitK: 57
     thiamin: 44
     vitB6: 43
     selenium: 43
     niacin: 41
     magnesium: 41
-    vitE: 39
+    vitE: 40
     phosphorus: 35
     calcium: 31
     zinc: 29

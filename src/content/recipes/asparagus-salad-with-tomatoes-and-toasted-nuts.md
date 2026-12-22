@@ -34,7 +34,7 @@ ingredients:
     item: cherry tomatoes
     note: 8 red, 8 yellow
     grams: 270
-    fdcId: 81006183
+    fdcId: 84009190
     matchConfidence: high
     cooking: raw
   - raw: 30 g hazelnuts
@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: blanched almonds
     grams: 30
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 30 g raisins
@@ -175,24 +175,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1709
-    protein_g: 7.2
-    fat_g: 30.4
-    satFat_g: 3.5
-    carbs_g: 32.6
-    fiber_g: 5.5
-    sugar_g: 22.3
+    energyKcal: 406
+    energyKj: 1697
+    protein_g: 6.6
+    fat_g: 30.5
+    satFat_g: 3.4
+    carbs_g: 31.5
+    fiber_g: 6.1
+    sugar_g: 21.6
     sodium_mg: 79
-    availableCarb_g: 27.1
+    availableCarb_g: 25.4
   glycemic:
-    gi: 45
+    gi: 46
     gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 48
   nutriScore:
     grade: A
     points: -2
@@ -200,17 +200,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 46.1
-    lim: 8.4
+    nrf: 36.1
+    nr: 44.6
+    lim: 8.5
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 3.4
       sodium: 0.8
     coverage: 1
@@ -224,18 +224,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 48
-    manganese: 46
+    manganese: 57
+    copper: 55
     vitE: 45
-    copper: 43
+    vitC: 44
     vitK: 34
-    magnesium: 18
-    potassium: 16
-    thiamin: 14
-    vitB6: 13
-    vitA: 11
-    folate: 11
-    iron: 11
+    thiamin: 18
+    magnesium: 17
+    riboflavin: 16
+    vitB6: 16
+    folate: 16
+    potassium: 15
+    pantothenicAcid: 12
+    iron: 12
+    niacin: 11
+    phosphorus: 11
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -245,9 +249,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.319
+    load: 10.317
     ratios:
-      oligos: 4.634
+      oligos: 4.632
       fructose: 7.804
       polyols: 0.197
       lactose: 0

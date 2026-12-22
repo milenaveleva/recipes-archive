@@ -73,7 +73,7 @@ ingredients:
     item: fish sauce
     grams: 108
     milliliters: 88.7208
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: fried
   - raw: 6 tbsp honey
@@ -115,24 +115,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 751
-    energyKj: 3143
-    protein_g: 49.7
-    fat_g: 14.4
+    energyKcal: 739
+    energyKj: 3091
+    protein_g: 48.6
+    fat_g: 14.5
     satFat_g: 1.8
-    carbs_g: 107.9
-    fiber_g: 4.5
-    sugar_g: 39.4
-    sodium_mg: 2638
-    availableCarb_g: 103.4
+    carbs_g: 105.9
+    fiber_g: 4.4
+    sugar_g: 38.1
+    sodium_mg: 2366
+    availableCarb_g: 101.4
   glycemic:
     gi: 63
-    gl: 65
+    gl: 64
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 5
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.4
-    nr: 33.2
-    lim: 23.7
+    nrf: 11.2
+    nr: 33.4
+    lim: 22.2
     penalties:
       satFat: 1.2
-      freeSugar: 7.2
-      sodium: 15.3
+      freeSugar: 7.1
+      sodium: 13.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 39
+        pct: 40
       - name: "peeled raw shrimp"
         pct: 23
       - name: "honey"
@@ -165,22 +165,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 117
-    manganese: 104
+    copper: 118
+    manganese: 107
     magnesium: 56
     phosphorus: 56
     zinc: 41
+    niacin: 40
     thiamin: 37
-    niacin: 36
+    selenium: 31
+    vitB6: 30
     vitE: 27
-    selenium: 26
-    vitB6: 24
     potassium: 21
+    pantothenicAcid: 15
     iron: 15
-    pantothenicAcid: 14
     calcium: 13
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 97.1
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,15 +189,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.602
+    load: 17.577
     ratios:
-      oligos: 6.107
+      oligos: 6.055
       fructose: 14.467
       polyols: 0.082
       lactose: 0
     perServing:
-      fructan_g: 1.165
-      gos_g: 0.073
+      fructan_g: 1.159
+      gos_g: 0.069
       excessFructose_g: 2.17
       lactose_g: 0
       sorbitol_g: 0.016

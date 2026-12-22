@@ -57,7 +57,7 @@ ingredients:
     item: smooth peanut butter
     grams: 48
     milliliters: 44.3604
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp low-sodium soy sauce
@@ -98,7 +98,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 30 g unsalted roasted peanuts
@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2808
-    protein_g: 46.9
-    fat_g: 47.2
-    satFat_g: 7
-    carbs_g: 28.3
-    fiber_g: 11.3
-    sugar_g: 9.3
-    sodium_mg: 879
-    availableCarb_g: 17
+    energyKcal: 672
+    energyKj: 2813
+    protein_g: 47
+    fat_g: 47.6
+    satFat_g: 7.4
+    carbs_g: 27.9
+    fiber_g: 11.1
+    sugar_g: 10.2
+    sodium_mg: 775
+    availableCarb_g: 16.8
   glycemic:
-    gi: 20
-    gl: 3
+    gi: 21
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
@@ -144,13 +144,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.3
-    nr: 67.4
-    lim: 11
+    nrf: 57.4
+    nr: 68
+    lim: 10.6
     penalties:
-      satFat: 5.2
+      satFat: 5.5
       freeSugar: 0.1
-      sodium: 5.7
+      sodium: 5
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -162,26 +162,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 143
-    copper: 115
+    manganese: 146
     calcium: 112
+    copper: 111
     vitK: 84
-    selenium: 84
-    magnesium: 55
-    vitE: 53
-    iron: 45
+    selenium: 68
+    vitE: 60
+    magnesium: 54
+    iron: 44
     phosphorus: 43
     zinc: 40
-    thiamin: 38
-    vitB6: 33
-    riboflavin: 32
+    thiamin: 39
+    riboflavin: 33
+    vitB6: 32
     niacin: 31
-    folate: 28
+    folate: 31
     vitC: 24
     potassium: 23
-    pantothenicAcid: 18
+    pantothenicAcid: 19
   processing:
-    minimallyProcessedPct: 34.3
+    minimallyProcessedPct: 55.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -189,9 +189,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.799
+    load: 12.8
     ratios:
-      oligos: 12.296
+      oligos: 12.298
       fructose: 0.208
       polyols: 0.796
       lactose: 0
@@ -208,7 +208,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

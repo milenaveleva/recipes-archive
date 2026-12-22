@@ -39,7 +39,7 @@ ingredients:
     item: gorgonzola
     note: or other blue cheese
     grams: 200
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
@@ -89,15 +89,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3090
-    protein_g: 27.6
-    fat_g: 39.8
-    satFat_g: 14
+    energyKcal: 726
+    energyKj: 3040
+    protein_g: 27.1
+    fat_g: 38.8
+    satFat_g: 12.6
     carbs_g: 74.3
     fiber_g: 11.1
     sugar_g: 11
-    sodium_mg: 1260
+    sodium_mg: 1005
     availableCarb_g: 61.5
   glycemic:
     gi: 48
@@ -109,7 +109,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -121,44 +121,44 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 29.5
-    lim: 16.9
+    nrf: 14.7
+    nr: 29.4
+    lim: 14.7
     penalties:
-      satFat: 9.5
+      satFat: 8.7
       freeSugar: 0
-      sodium: 7.4
-    coverage: 1
+      sodium: 6
+    coverage: 0.87
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 38
+        pct: 39
       - name: "gorgonzola"
-        pct: 23
+        pct: 22
       - name: "walnuts"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 131
-    selenium: 125
-    copper: 75
-    phosphorus: 43
-    zinc: 43
-    riboflavin: 32
-    niacin: 32
-    calcium: 32
+    selenium: 119
+    copper: 76
+    phosphorus: 41
+    niacin: 39
+    zinc: 39
     magnesium: 31
-    thiamin: 23
-    vitB12: 21
-    pantothenicAcid: 20
-    vitB6: 19
-    vitA: 18
-    folate: 17
-    vitE: 16
+    riboflavin: 29
+    calcium: 28
+    thiamin: 25
+    pantothenicAcid: 22
+    vitB6: 20
+    vitA: 19
+    folate: 18
     iron: 16
-    vitK: 12
+    vitE: 15
+    vitB12: 14
+    vitK: 11
   processing:
-    minimallyProcessedPct: 71.2
+    minimallyProcessedPct: 72.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

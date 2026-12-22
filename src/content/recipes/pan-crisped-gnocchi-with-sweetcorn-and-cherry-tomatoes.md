@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: potato gnocchi
     grams: 500
-    fdcId: 96006590
+    fdcId: 82026264
     matchConfidence: high
     cooking: fried
   - raw: 210 g canned sweetcorn, drained
@@ -31,7 +31,7 @@ ingredients:
     item: canned sweetcorn
     note: drained
     grams: 210
-    fdcId: 82020066
+    fdcId: 169214
     matchConfidence: medium
     cooking: fried
   - raw: 250 g cherry tomatoes
@@ -103,94 +103,96 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 841
-    energyKj: 3518
-    protein_g: 21.2
-    fat_g: 31.2
-    satFat_g: 6.5
-    carbs_g: 121.8
-    fiber_g: 10.4
-    sugar_g: 10.4
-    sodium_mg: 579
-    availableCarb_g: 111.3
+    energyKcal: 831
+    energyKj: 3477
+    protein_g: 22.7
+    fat_g: 33.5
+    satFat_g: 7.2
+    carbs_g: 116.2
+    fiber_g: 10
+    sugar_g: 17.1
+    sodium_mg: 1120
+    availableCarb_g: 106.2
   glycemic:
     gi: 56
-    gl: 62
+    gl: 60
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 17
+    measuredGiPct: 12
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.32
+    coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 2
     band: poor
-    nrf: 13.7
-    nr: 28.7
-    lim: 15
+    nrf: 17.2
+    nr: 27.4
+    lim: 10.2
     penalties:
-      satFat: 12
+      satFat: 4.4
       freeSugar: 0
-      sodium: 3
-    coverage: 0.32
+      sodium: 5.9
+    coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 49
+        pct: 53
       - name: "extra virgin olive oil"
         pct: 25
-      - name: "canned sweetcorn"
-        pct: 13
+      - name: "Parmesan"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 48
+    vitC: 43
     vitK: 30
-    folate: 26
-    vitE: 25
-    calcium: 23
-    magnesium: 23
+    vitE: 26
+    calcium: 22
+    magnesium: 19
     phosphorus: 19
-    potassium: 18
-    manganese: 17
-    vitB6: 16
-    iron: 15
-    copper: 15
-    pantothenicAcid: 13
-    zinc: 12
-    riboflavin: 11
-    niacin: 11
+    folate: 17
+    potassium: 17
+    riboflavin: 15
+    manganese: 15
+    copper: 14
+    iron: 12
+    pantothenicAcid: 11
+    zinc: 11
+    thiamin: 10
+    niacin: 10
+    vitB6: 10
     vitB12: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 77.6
+    minimallyProcessedPct: 29.2
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.002
+    load: 12.579
     ratios:
-      oligos: 10.475
+      oligos: 10.355
       fructose: 2.549
-      polyols: 2.484
+      polyols: 1.877
       lactose: 0.022
     perServing:
-      fructan_g: 2.053
-      gos_g: 0.042
+      fructan_g: 2.037
+      gos_g: 0.034
       excessFructose_g: 0.382
       lactose_g: 0.022
-      sorbitol_g: 0.497
+      sorbitol_g: 0.375
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

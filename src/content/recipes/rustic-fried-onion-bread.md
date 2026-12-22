@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: whole-grain rye flour
     grams: 400
-    fdcId: 168885
+    fdcId: 89034247
     matchConfidence: medium
     cooking: baked
   - raw: 650 g onions
@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 30
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 25 ml vinegar
@@ -99,65 +99,61 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 706
-    protein_g: 7.2
-    fat_g: 2.1
+    energyKcal: 166
+    energyKj: 694
+    protein_g: 5.7
+    fat_g: 2
     satFat_g: 0.3
-    carbs_g: 31.9
-    fiber_g: 7.1
+    carbs_g: 32.7
+    fiber_g: 5.9
     sugar_g: 1.6
     sodium_mg: 400
-    availableCarb_g: 24.8
+    availableCarb_g: 26.8
   glycemic:
     gi: 62
-    gl: 15
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 57
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: 0
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 5
-    band: moderate
-    nrf: 37.7
-    nr: 48.9
-    lim: 11.2
+    score: 4
+    band: low
+    nrf: 27.8
+    nr: 39.1
+    lim: 11.3
     penalties:
       satFat: 0.9
       freeSugar: 0
-      sodium: 10.3
-    coverage: 0.98
+      sodium: 10.5
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 56
       - name: "whole-grain rye flour"
-        pct: 32
+        pct: 31
       - name: "onions"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 84
-    copper: 24
-    magnesium: 16
-    zinc: 16
-    selenium: 16
-    phosphorus: 14
-    thiamin: 13
-    niacin: 12
-    iron: 12
+    manganese: 41
+    copper: 14
+    magnesium: 12
+    thiamin: 11
+    selenium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -167,16 +163,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.228
+    load: 8.197
     ratios:
-      oligos: 8.215
-      fructose: 0.025
-      polyols: 0.001
+      oligos: 8.19
+      fructose: 0.014
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.812
+      fructan_g: 1.804
       gos_g: 0.193
-      excessFructose_g: 0.004
+      excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -184,10 +180,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

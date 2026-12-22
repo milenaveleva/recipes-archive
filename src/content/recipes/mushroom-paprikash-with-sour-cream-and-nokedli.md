@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 350
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: boiled
   - raw: 2 eggs
@@ -112,7 +112,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp sweet paprika
@@ -157,16 +157,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 576
-    energyKj: 2410
-    protein_g: 21.8
-    fat_g: 21.6
-    satFat_g: 2.9
-    carbs_g: 81.2
-    fiber_g: 12.9
-    sugar_g: 8.8
-    sodium_mg: 643
-    availableCarb_g: 68.3
+    energyKcal: 598
+    energyKj: 2502
+    protein_g: 23.8
+    fat_g: 21.9
+    satFat_g: 3.1
+    carbs_g: 80.9
+    fiber_g: 13.5
+    sugar_g: 7.8
+    sodium_mg: 645
+    availableCarb_g: 67.3
   glycemic:
     gi: 59
     gl: 40
@@ -177,7 +177,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -189,62 +189,62 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 52.6
-    lim: 7.4
+    nrf: 44.7
+    nr: 52.1
+    lim: 7.3
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0
-      sodium: 4.9
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 54
       - name: "sunflower oil"
-        pct: 16
+        pct: 15
       - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 98
-    selenium: 80
-    riboflavin: 69
-    vitK: 63
+    manganese: 159
+    copper: 142
+    selenium: 118
+    riboflavin: 76
+    niacin: 65
+    vitK: 64
+    pantothenicAcid: 52
     vitE: 49
-    pantothenicAcid: 43
+    zinc: 48
+    phosphorus: 47
+    thiamin: 46
+    vitB6: 41
     vitC: 40
-    niacin: 38
-    magnesium: 36
+    magnesium: 39
     iron: 33
-    vitB6: 29
-    potassium: 29
-    manganese: 24
-    phosphorus: 22
-    zinc: 22
+    potassium: 28
+    folate: 25
+    choline: 23
     vitA: 18
-    folate: 18
-    choline: 18
-    thiamin: 17
     vitB12: 14
   processing:
-    minimallyProcessedPct: 96.1
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 96.3
+    ultraProcessedPct: 3.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.194
+    load: 19.173
     ratios:
-      oligos: 15.182
+      oligos: 15.161
       fructose: 1.233
       polyols: 6.7
       lactose: 0.09
     perServing:
-      fructan_g: 2.967
-      gos_g: 0.52
+      fructan_g: 2.962
+      gos_g: 0.519
       excessFructose_g: 0.185
       lactose_g: 0.09
       sorbitol_g: 0.161
@@ -256,7 +256,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

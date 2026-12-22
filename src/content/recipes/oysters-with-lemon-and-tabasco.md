@@ -36,24 +36,24 @@ ingredients:
     item: Tabasco sauce
     grams: 5
     milliliters: 4.92892
-    fdcId: 174523
+    fdcId: 9000165
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 364
+    energyKcal: 80
+    energyKj: 333
     protein_g: 8.6
-    fat_g: 2.2
+    fat_g: 2.1
     satFat_g: 0.5
-    carbs_g: 8.4
+    carbs_g: 6.6
     fiber_g: 0.1
-    sugar_g: 2.2
-    sodium_mg: 133
-    availableCarb_g: 8.2
+    sugar_g: 0.8
+    sodium_mg: 286
+    availableCarb_g: 6.5
   glycemic:
-    gi: 19
-    gl: 2
+    gi: 10
+    gl: 1
     giBand: low
     glBand: low
     glBasis: portion
@@ -61,32 +61,30 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 0.29
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 69.8
-    nr: 96.3
-    lim: 26.5
+    nrf: 78.6
+    nr: 104
+    lim: 25.4
     penalties:
-      satFat: 2.7
-      freeSugar: 17.1
-      sodium: 6.7
+      satFat: 3
+      freeSugar: 6.9
+      sodium: 15.6
     coverage: 0.29
     energySources:
       - name: "oysters, shucked"
-        pct: 84
+        pct: 91
       - name: "lemon juice"
-        pct: 8
-      - name: "Tabasco sauce"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -97,29 +95,29 @@ nutrition:
     iron: 26
     manganese: 25
     vitC: 21
-    riboflavin: 17
-    niacin: 12
+    riboflavin: 16
     phosphorus: 12
+    niacin: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 91.5
-    ultraProcessedPct: 8.5
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.474
+    load: 0.123
     ratios:
-      oligos: 0.143
-      fructose: 0.402
+      oligos: 0.076
+      fructose: 0.085
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.027
+      fructan_g: 0.013
       gos_g: 0.002
-      excessFructose_g: 0.06
+      excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -127,11 +125,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

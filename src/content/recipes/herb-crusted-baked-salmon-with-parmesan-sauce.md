@@ -22,7 +22,7 @@ ingredients:
     item: salmon fillet
     note: 2 pieces
     grams: 400
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: baked
   - raw: 250 g fresh green beans
@@ -95,7 +95,7 @@ ingredients:
     unit: g
     item: plain Greek yogurt
     grams: 40
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp chopped fresh parsley
@@ -154,97 +154,98 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 972
-    energyKj: 4067
-    protein_g: 134.1
-    fat_g: 42.2
-    satFat_g: 10.1
+    energyKcal: 703
+    energyKj: 2940
+    protein_g: 53.5
+    fat_g: 46.8
+    satFat_g: 11.3
     carbs_g: 17.3
     fiber_g: 5.3
-    sugar_g: 7.6
-    sodium_mg: 469
+    sugar_g: 7.7
+    sodium_mg: 486
     availableCarb_g: 12
   glycemic:
-    gi: 13
+    gi: 14
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 7
+    measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 7
-    band: high
-    nrf: 48.3
-    nr: 55.7
-    lim: 7.4
+    score: 5
+    band: moderate
+    nrf: 39.3
+    nr: 50.5
+    lim: 11.2
     penalties:
-      satFat: 5.2
+      satFat: 8
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 3
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 71
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 17
       - name: "Parmesan"
-        pct: 6
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1517
-    niacin: 292
-    selenium: 291
-    phosphorus: 123
-    pantothenicAcid: 122
-    vitB6: 113
-    riboflavin: 102
-    thiamin: 94
-    choline: 86
-    vitK: 82
-    copper: 55
-    potassium: 53
-    vitC: 48
-    magnesium: 42
-    vitE: 35
-    zinc: 32
-    calcium: 31
-    manganese: 30
-    iron: 26
-    vitA: 19
-    folate: 19
+    vitB12: 240
+    niacin: 116
+    selenium: 101
+    vitD: 90
+    vitB6: 84
+    vitK: 83
+    pantothenicAcid: 61
+    vitE: 57
+    phosphorus: 57
+    vitC: 55
+    thiamin: 44
+    riboflavin: 44
+    choline: 33
+    copper: 33
+    magnesium: 28
+    potassium: 27
+    manganese: 27
+    folate: 26
+    calcium: 23
+    vitA: 21
+    iron: 18
+    zinc: 18
   processing:
-    minimallyProcessedPct: 20.3
-    ultraProcessedPct: 2.3
-    band: moderately-processed
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 3.2
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.058
+    load: 6.027
     ratios:
       oligos: 4.699
       fructose: 1.224
       polyols: 0.796
-      lactose: 0.696
+      lactose: 0.634
     perServing:
       fructan_g: 0.834
       gos_g: 0.152
       excessFructose_g: 0.184
-      lactose_g: 0.696
+      lactose_g: 0.634
       sorbitol_g: 0.191
       mannitol_g: 0.127
     method: FODMAP v1 (Varney 2017 cut-offs)

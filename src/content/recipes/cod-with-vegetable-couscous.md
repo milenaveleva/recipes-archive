@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 300
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: baked
   - raw: 160 g couscous, dry
@@ -63,7 +63,7 @@ ingredients:
     item: sunflower oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tomato
@@ -150,15 +150,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 606
-    energyKj: 2534
+    energyKcal: 596
+    energyKj: 2494
     protein_g: 39.7
-    fat_g: 19
-    satFat_g: 2.5
+    fat_g: 18.7
+    satFat_g: 2.6
     carbs_g: 71.3
     fiber_g: 6.7
     sugar_g: 7.4
-    sodium_mg: 180
+    sodium_mg: 196
     availableCarb_g: 64.6
   glycemic:
     gi: 58
@@ -175,51 +175,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 46.6
-    lim: 3.4
+    nrf: 42.7
+    nr: 46.3
+    lim: 3.6
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "couscous"
-        pct: 47
+        pct: 48
       - name: "cod fillet"
-        pct: 20
+        pct: 19
       - name: "red chilli"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 179
-    selenium: 99
-    vitB12: 51
-    vitC: 47
-    niacin: 42
-    manganese: 42
-    phosphorus: 41
-    copper: 41
-    vitB6: 37
-    vitE: 35
-    magnesium: 29
-    potassium: 29
-    thiamin: 25
-    pantothenicAcid: 25
-    choline: 20
-    iron: 20
-    riboflavin: 19
-    zinc: 18
-    folate: 17
-    vitA: 12
+    vitC: 45
+    manganese: 41
+    vitE: 36
+    copper: 36
+    magnesium: 27
+    potassium: 27
+    niacin: 23
+    pantothenicAcid: 22
+    iron: 19
+    vitB6: 17
+    thiamin: 16
+    phosphorus: 16
+    folate: 14
+    vitA: 11
+    riboflavin: 11
+    zinc: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -249,10 +246,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

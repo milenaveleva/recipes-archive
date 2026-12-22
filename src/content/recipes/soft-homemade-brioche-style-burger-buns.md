@@ -25,7 +25,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 7
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 150 ml oat milk, unsweetened, lukewarm
@@ -104,16 +104,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1442
-    protein_g: 12.5
+    energyKcal: 346
+    energyKj: 1448
+    protein_g: 12.6
     fat_g: 10.4
     satFat_g: 1.8
-    carbs_g: 50.8
-    fiber_g: 6.8
+    carbs_g: 51.2
+    fiber_g: 7
     sugar_g: 5.4
     sodium_mg: 466
-    availableCarb_g: 44
+    availableCarb_g: 44.1
   glycemic:
     gi: 69
     gl: 30
@@ -121,13 +121,13 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: C
     points: 3
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
@@ -135,14 +135,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.3
-    nr: 32.4
-    lim: 11.1
+    nrf: 21.1
+    nr: 32.1
+    lim: 11
     penalties:
       satFat: 2.6
       freeSugar: 2.5
       sodium: 5.9
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 67
@@ -156,16 +156,17 @@ nutrition:
     manganese: 99
     selenium: 38
     copper: 36
-    thiamin: 23
+    thiamin: 31
+    niacin: 22
     magnesium: 22
     phosphorus: 22
     zinc: 22
-    niacin: 20
-    iron: 17
-    riboflavin: 12
-    pantothenicAcid: 11
-    vitB6: 11
-    choline: 11
+    iron: 16
+    riboflavin: 15
+    pantothenicAcid: 13
+    vitB6: 12
+    folate: 12
+    choline: 12
     vitE: 10
   processing:
     minimallyProcessedPct: 97.3
@@ -176,15 +177,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.994
+    load: 4.014
     ratios:
-      oligos: 3.077
+      oligos: 3.097
       fructose: 1.834
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.684
-      gos_g: 0.239
+      fructan_g: 0.688
+      gos_g: 0.241
       excessFructose_g: 0.275
       lactose_g: 0
       sorbitol_g: 0
@@ -195,6 +196,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

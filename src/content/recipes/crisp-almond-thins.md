@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 100 g whole almonds
@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: whole almonds
     grams: 100
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 4 egg whites
@@ -64,62 +64,66 @@ ingredients:
     note: for dusting
     grams: 3
     milliliters: 4.92892
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 542
-    protein_g: 5.5
-    fat_g: 5.3
-    satFat_g: 0.4
-    carbs_g: 17.4
-    fiber_g: 1.7
+    energyKcal: 135
+    energyKj: 565
+    protein_g: 5.1
+    fat_g: 5.5
+    satFat_g: 0.5
+    carbs_g: 17.8
+    fiber_g: 2.4
     sugar_g: 8.8
-    sodium_mg: 24
-    availableCarb_g: 15.7
+    sodium_mg: 23
+    availableCarb_g: 15.5
   glycemic:
-    gi: 63
+    gi: 62
     gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 4
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24
-    nr: 39.2
-    lim: 15.2
+    nrf: 27.4
+    nr: 42
+    lim: 14.6
     penalties:
       satFat: 1.7
-      freeSugar: 12.7
-      sodium: 0.8
+      freeSugar: 12.2
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole almonds"
-        pct: 42
+        pct: 43
       - name: "whole-wheat flour"
-        pct: 27
+        pct: 28
       - name: "honey"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 14
+    manganese: 26
+    vitE: 18
+    copper: 17
+    riboflavin: 14
     magnesium: 10
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -129,10 +133,10 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.829
+    load: 3.828
     ratios:
-      oligos: 0.728
-      fructose: 3.461
+      oligos: 0.727
+      fructose: 3.46
       polyols: 0
       lactose: 0.009
     perServing:
@@ -148,11 +152,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

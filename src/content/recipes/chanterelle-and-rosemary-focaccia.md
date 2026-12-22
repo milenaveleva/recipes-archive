@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 450
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 9 g fresh yeast
@@ -25,7 +25,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 9
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 7 tbsp olive oil
@@ -86,16 +86,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1283
-    protein_g: 8.2
-    fat_g: 13.4
-    satFat_g: 1.8
-    carbs_g: 41.6
-    fiber_g: 6.4
-    sugar_g: 1.2
-    sodium_mg: 593
-    availableCarb_g: 35.2
+    energyKcal: 321
+    energyKj: 1342
+    protein_g: 9.1
+    fat_g: 13.6
+    satFat_g: 1.9
+    carbs_g: 41.5
+    fiber_g: 6.9
+    sugar_g: 0.6
+    sodium_mg: 594
+    availableCarb_g: 34.6
   glycemic:
     gi: 69
     gl: 24
@@ -109,7 +109,7 @@ nutrition:
     points: 9
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
@@ -117,25 +117,32 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21
-    nr: 32.5
-    lim: 11.4
+    nrf: 20.7
+    nr: 31.7
+    lim: 11
     penalties:
-      satFat: 3
+      satFat: 2.9
       freeSugar: 0
-      sodium: 8.4
-    coverage: 0.99
+      sodium: 8.1
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 63
+        pct: 65
       - name: "olive oil"
-        pct: 34
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 17
-    vitE: 15
-    iron: 15
+    manganese: 87
+    copper: 28
+    selenium: 24
+    thiamin: 21
+    magnesium: 19
+    niacin: 18
+    zinc: 18
+    phosphorus: 16
+    vitE: 14
+    iron: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -145,14 +152,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.859
+    load: 2.855
     ratios:
-      oligos: 2.677
+      oligos: 2.673
       fructose: 0
-      polyols: 0.365
+      polyols: 0.364
       lactose: 0
     perServing:
-      fructan_g: 0.604
+      fructan_g: 0.603
       gos_g: 0.199
       excessFructose_g: 0
       lactose_g: 0

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 120
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 80 g honey
@@ -54,16 +54,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 276
-    protein_g: 1
+    energyKcal: 67
+    energyKj: 282
+    protein_g: 0.9
     fat_g: 3.9
     satFat_g: 0.5
     carbs_g: 7.8
-    fiber_g: 1
+    fiber_g: 0.6
     sugar_g: 3.4
     sodium_mg: 0
-    availableCarb_g: 6.8
+    availableCarb_g: 7.2
   glycemic:
     gi: 60
     gl: 4
@@ -71,10 +71,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 46
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -85,19 +85,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.4
-    nr: 20.3
-    lim: 13.9
+    nrf: 3.9
+    nr: 17.6
+    lim: 13.7
     penalties:
-      satFat: 4
-      freeSugar: 9.9
+      satFat: 3.9
+      freeSugar: 9.8
       sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 44
       - name: "whole spelt flour"
-        pct: 30
+        pct: 31
       - name: "honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -111,16 +111,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.622
+    load: 1.585
     ratios:
       oligos: 0.387
-      fructose: 1.428
+      fructose: 1.39
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.061
       gos_g: 0.055
-      excessFructose_g: 0.214
+      excessFructose_g: 0.209
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -132,6 +132,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

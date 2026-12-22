@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 7
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 38 g honey
@@ -123,16 +123,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2605
+    energyKcal: 624
+    energyKj: 2613
     protein_g: 12.9
-    fat_g: 32.3
+    fat_g: 32.4
     satFat_g: 7.3
-    carbs_g: 73
-    fiber_g: 9.3
+    carbs_g: 73.4
+    fiber_g: 9.6
     sugar_g: 16.7
     sodium_mg: 51
-    availableCarb_g: 63.7
+    availableCarb_g: 63.8
   glycemic:
     gi: 67
     gl: 43
@@ -143,10 +143,10 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
@@ -154,17 +154,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.9
-    nr: 24.7
-    lim: 10.8
+    nrf: 13.8
+    nr: 24.5
+    lim: 10.7
     penalties:
-      satFat: 5.9
+      satFat: 5.8
       freeSugar: 4.6
       sodium: 0.4
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 35
       - name: "honey"
@@ -173,17 +173,20 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 141
-    copper: 40
+    copper: 41
+    thiamin: 37
     selenium: 32
     vitE: 30
-    thiamin: 26
-    magnesium: 26
-    niacin: 24
+    niacin: 27
+    magnesium: 25
+    phosphorus: 24
     zinc: 24
-    phosphorus: 23
-    iron: 20
+    iron: 19
     vitK: 15
-    vitB6: 11
+    riboflavin: 13
+    vitB6: 13
+    folate: 13
+    pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 88.7
     ultraProcessedPct: 3.4
@@ -193,15 +196,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.996
+    load: 8.009
     ratios:
-      oligos: 3.582
+      oligos: 3.609
       fructose: 6.004
-      polyols: 0.002
+      polyols: 0.001
       lactose: 0.399
     perServing:
-      fructan_g: 0.801
-      gos_g: 0.274
+      fructan_g: 0.806
+      gos_g: 0.277
       excessFructose_g: 0.901
       lactose_g: 0.399
       sorbitol_g: 0
@@ -213,6 +216,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

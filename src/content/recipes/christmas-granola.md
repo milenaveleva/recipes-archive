@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: hazelnuts
     grams: 50
-    fdcId: 94969080
+    fdcId: 170581
     matchConfidence: high
     cooking: baked
   - raw: 30 g almonds
@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: almonds
     grams: 30
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -85,16 +85,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1701
-    protein_g: 10.3
-    fat_g: 21.7
-    satFat_g: 2.5
-    carbs_g: 47.6
-    fiber_g: 6.2
-    sugar_g: 13.7
-    sodium_mg: 41
-    availableCarb_g: 41.4
+    energyKcal: 404
+    energyKj: 1690
+    protein_g: 9.7
+    fat_g: 21.5
+    satFat_g: 2.4
+    carbs_g: 48.5
+    fiber_g: 6.9
+    sugar_g: 13.8
+    sodium_mg: 40
+    availableCarb_g: 41.6
   glycemic:
     gi: 58
     gl: 24
@@ -102,43 +102,43 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.8
-    nr: 33.4
-    lim: 9.6
+    nrf: 24
+    nr: 33.5
+    lim: 9.5
     penalties:
-      satFat: 3.1
+      satFat: 3
       freeSugar: 6.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 42
+        pct: 43
       - name: "hazelnuts"
-        pct: 21
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 48
-    vitE: 37
-    magnesium: 26
-    copper: 21
-    iron: 17
+    manganese: 51
+    vitE: 35
+    copper: 34
+    magnesium: 25
+    iron: 18
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -148,14 +148,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.954
+    load: 5.953
     ratios:
-      oligos: 1.527
+      oligos: 1.525
       fructose: 5.19
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.294
+      fructan_g: 0.293
       gos_g: 0.164
       excessFructose_g: 0.778
       lactose_g: 0
@@ -166,11 +166,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

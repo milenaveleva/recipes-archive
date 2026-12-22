@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 175
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 5½ tbsp extra virgin olive oil
@@ -101,16 +101,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1050
-    protein_g: 7
-    fat_g: 13
+    energyKcal: 255
+    energyKj: 1069
+    protein_g: 7.4
+    fat_g: 13.1
     satFat_g: 3.3
-    carbs_g: 28.8
-    fiber_g: 5.1
-    sugar_g: 10.5
+    carbs_g: 28.7
+    fiber_g: 5.3
+    sugar_g: 10.3
     sodium_mg: 68
-    availableCarb_g: 23.6
+    availableCarb_g: 23.4
   glycemic:
     gi: 56
     gl: 13
@@ -126,53 +126,57 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 38.2
-    lim: 13.7
+    nrf: 24.6
+    nr: 38.1
+    lim: 13.5
     penalties:
       satFat: 6.5
-      freeSugar: 6
+      freeSugar: 5.9
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "whole-wheat flour"
-        pct: 24
+        pct: 25
       - name: "ricotta"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 16
+    manganese: 43
+    selenium: 19
+    copper: 16
     vitC: 15
+    riboflavin: 14
     vitE: 13
-    riboflavin: 13
-    selenium: 11
-    magnesium: 10
+    phosphorus: 12
+    magnesium: 11
+    pantothenicAcid: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 83.8
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 84.1
+    ultraProcessedPct: 1.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.616
+    load: 5.614
     ratios:
-      oligos: 1.098
+      oligos: 1.094
       fructose: 4.782
       polyols: 0.252
       lactose: 0.068
     perServing:
-      fructan_g: 0.2
+      fructan_g: 0.199
       gos_g: 0.13
       excessFructose_g: 0.717
       lactose_g: 0.068
@@ -188,7 +192,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

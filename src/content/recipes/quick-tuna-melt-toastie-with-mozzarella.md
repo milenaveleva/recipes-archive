@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: grilled
   - raw: 2 tomatoes
@@ -58,16 +58,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1560
-    protein_g: 29
-    fat_g: 13.9
-    satFat_g: 0.4
-    carbs_g: 36.3
+    energyKcal: 375
+    energyKj: 1571
+    protein_g: 28.9
+    fat_g: 14.4
+    satFat_g: 9
+    carbs_g: 35.8
     fiber_g: 5.1
-    sugar_g: 5.8
-    sodium_mg: 451
-    availableCarb_g: 31.2
+    sugar_g: 5.4
+    sodium_mg: 572
+    availableCarb_g: 30.8
   glycemic:
     gi: 45
     gl: 14
@@ -75,54 +75,57 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
-    grade: A
-    points: -3
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 41.9
-    nr: 48.7
-    lim: 6.8
+    nrf: 33.8
+    nr: 53.3
+    lim: 19.5
     penalties:
-      satFat: 0.6
+      satFat: 12
       freeSugar: 0.9
-      sodium: 5.3
-    coverage: 0.78
+      sodium: 6.6
+    coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 42
+        pct: 43
       - name: "slices whole-wheat sandwich bread"
         pct: 40
       - name: "canned tuna in water"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 109
-    vitB12: 53
-    manganese: 51
+    selenium: 116
+    vitB12: 77
+    manganese: 52
     niacin: 46
     copper: 31
+    phosphorus: 30
+    riboflavin: 28
+    zinc: 28
+    vitB6: 27
+    vitA: 26
     vitK: 26
-    vitB6: 24
     calcium: 23
-    thiamin: 21
+    thiamin: 22
     vitC: 19
-    iron: 19
-    magnesium: 17
-    phosphorus: 16
-    pantothenicAcid: 13
-    potassium: 13
-    zinc: 13
+    magnesium: 18
+    iron: 17
+    pantothenicAcid: 15
+    folate: 12
+    potassium: 12
   processing:
     minimallyProcessedPct: 6.2
     ultraProcessedPct: 0
@@ -132,26 +135,26 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.317
+    load: 3.109
     ratios:
       oligos: 0.993
       fructose: 2.608
       polyols: 0
-      lactose: 0.424
+      lactose: 0.007
     perServing:
       fructan_g: 0.174
       gos_g: 0.121
       excessFructose_g: 0.391
-      lactose_g: 0.424
+      lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

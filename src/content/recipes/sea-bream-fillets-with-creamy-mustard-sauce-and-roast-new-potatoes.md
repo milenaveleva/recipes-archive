@@ -43,7 +43,7 @@ ingredients:
     item: Dijon mustard
     grams: 45
     milliliters: 44.3604
-    fdcId: 172234
+    fdcId: 82011013
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tbsp mustard
@@ -78,7 +78,7 @@ ingredients:
     item: sunflower oil
     grams: 54.5
     milliliters: 59.1472
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil
@@ -107,16 +107,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1054
-    energyKj: 4411
-    protein_g: 52.1
-    fat_g: 77.8
-    satFat_g: 9.2
-    carbs_g: 40.3
-    fiber_g: 4.8
-    sugar_g: 7.4
-    sodium_mg: 958
-    availableCarb_g: 35.5
+    energyKcal: 1073
+    energyKj: 4488
+    protein_g: 52.8
+    fat_g: 79.5
+    satFat_g: 9.7
+    carbs_g: 39.9
+    fiber_g: 4.9
+    sugar_g: 7.6
+    sodium_mg: 1227
+    availableCarb_g: 35
   glycemic:
     gi: 40
     gl: 14
@@ -124,10 +124,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 73
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 0.99
@@ -139,48 +139,49 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 42.7
-    lim: 8.4
+    nrf: 33.7
+    nr: 43.3
+    lim: 9.6
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0.1
-      sodium: 4
+      sodium: 5
     coverage: 0.99
     energySources:
       - name: "plant-based cooking cream"
-        pct: 29
+        pct: 28
       - name: "gilthead sea bream fillets"
-        pct: 26
+        pct: 25
       - name: "sunflower oil"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 188
-    vitE: 159
+    vitE: 164
     niacin: 105
-    vitB6: 104
-    phosphorus: 61
-    potassium: 50
-    magnesium: 40
+    vitB6: 105
+    phosphorus: 62
+    potassium: 51
+    magnesium: 42
     vitC: 37
-    selenium: 36
-    thiamin: 35
+    thiamin: 33
     copper: 31
     folate: 26
     manganese: 26
+    selenium: 25
     vitD: 24
     zinc: 24
-    iron: 21
-    riboflavin: 18
+    iron: 22
     pantothenicAcid: 18
-    vitK: 14
+    riboflavin: 17
+    vitK: 16
     vitA: 13
+    calcium: 11
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 28.8
-    band: moderately-processed
+    minimallyProcessedPct: 70.8
+    ultraProcessedPct: 28.3
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -190,7 +191,7 @@ nutrition:
     ratios:
       oligos: 13.556
       fructose: 0.095
-      polyols: 0.038
+      polyols: 0.039
       lactose: 0
     perServing:
       fructan_g: 1.924
@@ -209,7 +210,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

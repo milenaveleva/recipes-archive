@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 500
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 355 g honey
@@ -77,7 +77,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 6
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 1 heaped tsp gingerbread spice mix
@@ -102,16 +102,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 109
-    energyKj: 458
-    protein_g: 2.7
-    fat_g: 1.7
-    satFat_g: 0.3
+    energyKcal: 114
+    energyKj: 475
+    protein_g: 3.1
+    fat_g: 1.8
+    satFat_g: 0.4
     carbs_g: 22.1
-    fiber_g: 1.8
-    sugar_g: 10
-    sodium_mg: 29
-    availableCarb_g: 20.3
+    fiber_g: 2
+    sugar_g: 9.9
+    sodium_mg: 22
+    availableCarb_g: 20.1
   glycemic:
     gi: 65
     gl: 13
@@ -121,35 +121,38 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 5.2
-    nr: 25.7
-    lim: 20.5
+    nrf: 7.3
+    nr: 26.9
+    lim: 19.6
     penalties:
       satFat: 1.6
-      freeSugar: 17.8
-      sodium: 1.2
+      freeSugar: 17.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 54
       - name: "honey"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 28
+    copper: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -159,15 +162,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.498
+    load: 4.496
     ratios:
-      oligos: 0.799
+      oligos: 0.795
       fructose: 4.099
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.18
-      gos_g: 0.06
+      fructan_g: 0.179
+      gos_g: 0.059
       excessFructose_g: 0.615
       lactose_g: 0
       sorbitol_g: 0
@@ -181,7 +184,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

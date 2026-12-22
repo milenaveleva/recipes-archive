@@ -126,14 +126,14 @@ ingredients:
     note: for frying
     grams: 54.5
     milliliters: 59.1472
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.3
     cooking: fried
 nutrition:
   perServing:
     energyKcal: 354
-    energyKj: 1482
+    energyKj: 1481
     protein_g: 21.5
     fat_g: 17
     satFat_g: 3.2
@@ -163,11 +163,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 44.7
-    lim: 10.5
+    nrf: 34.3
+    nr: 44.9
+    lim: 10.6
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 1.2
       sodium: 4.9
     coverage: 1
@@ -184,7 +184,7 @@ nutrition:
     manganese: 57
     selenium: 55
     riboflavin: 37
-    vitE: 32
+    vitE: 33
     vitB12: 30
     phosphorus: 27
     choline: 26
@@ -201,8 +201,8 @@ nutrition:
     magnesium: 15
     vitA: 13
   processing:
-    minimallyProcessedPct: 46.6
-    ultraProcessedPct: 43
+    minimallyProcessedPct: 46.5
+    ultraProcessedPct: 43.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -234,7 +234,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

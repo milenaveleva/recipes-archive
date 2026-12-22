@@ -29,7 +29,8 @@ ingredients:
   - raw: fish fillet (alternative to catfish)
     item: fish fillet
     note: alternative to catfish
-    matchConfidence: none
+    fdcId: 175165
+    matchConfidence: low
     excludeFromNutrition: true
     cooking: fried
   - raw: 500 g butternut squash

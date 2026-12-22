@@ -65,7 +65,7 @@ ingredients:
     unit: g
     item: phosphate-free baking powder
     grams: 8
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 30 g cocoa powder, unsweetened
@@ -90,15 +90,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 175
-    energyKj: 734
-    protein_g: 4.1
+    energyKj: 731
+    protein_g: 4
     fat_g: 6.1
     satFat_g: 1.2
-    carbs_g: 27.5
+    carbs_g: 27.4
     fiber_g: 2.6
     sugar_g: 12
-    sodium_mg: 96
-    availableCarb_g: 24.9
+    sodium_mg: 69
+    availableCarb_g: 24.8
   glycemic:
     gi: 65
     gl: 16
@@ -118,15 +118,15 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.4
-    nr: 25.7
-    lim: 18.3
+    nrf: 10.2
+    nr: 27.9
+    lim: 17.7
     penalties:
-      satFat: 3.3
-      freeSugar: 12.5
-      sodium: 2.4
+      satFat: 3.4
+      freeSugar: 12.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -140,7 +140,7 @@ nutrition:
   micronutrients:
     manganese: 35
     copper: 22
-    phosphorus: 12
+    phosphorus: 13
     selenium: 11
   processing:
     minimallyProcessedPct: 93.5
@@ -158,7 +158,7 @@ nutrition:
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.208
+      fructan_g: 0.209
       gos_g: 0.075
       excessFructose_g: 0.694
       lactose_g: 0
@@ -173,7 +173,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 400
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: boiled
   - raw: 400 g potatoes
@@ -122,15 +122,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 608
-    energyKj: 2545
-    protein_g: 41.7
-    fat_g: 29.1
-    satFat_g: 4.2
+    energyKcal: 596
+    energyKj: 2494
+    protein_g: 41.6
+    fat_g: 28.8
+    satFat_g: 4.1
     carbs_g: 45.9
     fiber_g: 7.2
     sugar_g: 5.3
-    sodium_mg: 1264
+    sodium_mg: 1284
     availableCarb_g: 38.7
   glycemic:
     gi: 55
@@ -147,51 +147,47 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 5
     band: moderate
-    nrf: 38.6
-    nr: 51
-    lim: 12.5
+    nrf: 37.8
+    nr: 50.6
+    lim: 12.8
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 9
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
-      - name: "cod fillet"
-        pct: 27
+        pct: 40
       - name: "potatoes"
+        pct: 26
+      - name: "cod fillet"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 122
-    selenium: 112
-    vitB6: 71
-    vitB12: 64
-    vitC: 50
-    vitE: 42
-    phosphorus: 41
-    copper: 39
-    niacin: 38
-    potassium: 37
-    choline: 30
-    magnesium: 29
-    thiamin: 26
-    manganese: 25
-    iron: 22
-    riboflavin: 20
-    pantothenicAcid: 17
-    zinc: 17
-    vitA: 15
-    folate: 14
+    vitC: 49
+    vitB6: 47
+    vitE: 41
+    potassium: 35
+    copper: 33
+    magnesium: 26
+    manganese: 23
+    iron: 21
+    thiamin: 16
+    niacin: 16
+    vitA: 14
+    pantothenicAcid: 12
+    phosphorus: 12
+    folate: 11
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -225,6 +221,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 250
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 35 g Dutch-process cocoa powder
@@ -85,7 +85,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 12
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp vanilla extract
@@ -129,16 +129,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 367
-    energyKj: 1535
-    protein_g: 7.9
+    energyKcal: 373
+    energyKj: 1562
+    protein_g: 8.5
     fat_g: 14.9
-    satFat_g: 2.8
-    carbs_g: 54.7
-    fiber_g: 6.8
-    sugar_g: 24.7
-    sodium_mg: 234
-    availableCarb_g: 46.2
+    satFat_g: 2.9
+    carbs_g: 54.4
+    fiber_g: 7.1
+    sugar_g: 24.4
+    sodium_mg: 176
+    availableCarb_g: 45.7
   glycemic:
     gi: 61
     gl: 28
@@ -146,7 +146,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 4
@@ -154,55 +154,60 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 12.9
-    nr: 28
-    lim: 15
+    nrf: 16.2
+    nr: 30.3
+    lim: 14.1
     penalties:
       satFat: 3.8
-      freeSugar: 8.4
-      sodium: 2.8
+      freeSugar: 8.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 29
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 26
       - name: "honey"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 28
-    phosphorus: 17
-    magnesium: 16
-    vitE: 15
-    manganese: 14
-    iron: 13
-    selenium: 12
-    riboflavin: 10
+    manganese: 62
+    copper: 44
+    phosphorus: 28
+    selenium: 25
+    magnesium: 18
+    zinc: 15
+    vitE: 14
+    iron: 14
+    thiamin: 13
+    riboflavin: 12
+    calcium: 12
+    niacin: 11
+    choline: 11
   processing:
-    minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 2.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.85
+    load: 36.846
     ratios:
-      oligos: 1.574
+      oligos: 1.568
       fructose: 26.862
       polyols: 9.2
       lactose: 0
     perServing:
-      fructan_g: 0.35
+      fructan_g: 0.348
       gos_g: 0.122
       excessFructose_g: 4.029
       lactose_g: 0
@@ -219,7 +224,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

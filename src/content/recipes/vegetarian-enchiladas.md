@@ -52,7 +52,7 @@ ingredients:
     quantity: 6
     item: whole-wheat tortillas
     grams: 300
-    fdcId: 87007258
+    fdcId: 174081
     matchConfidence: high
     cooking: baked
   - raw: 50 g cheddar cheese, grated
@@ -113,43 +113,43 @@ nutrition:
   perServing:
     energyKcal: 620
     energyKj: 2594
-    protein_g: 26.8
-    fat_g: 15.9
-    satFat_g: 5.6
-    carbs_g: 96.2
-    fiber_g: 19.4
-    sugar_g: 21.3
-    sodium_mg: 1202
-    availableCarb_g: 76.8
+    protein_g: 26.9
+    fat_g: 18.2
+    satFat_g: 7.8
+    carbs_g: 92.7
+    fiber_g: 21.6
+    sugar_g: 20.5
+    sodium_mg: 1245
+    availableCarb_g: 71.2
   glycemic:
-    gi: 42
-    gl: 33
+    gi: 41
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 38
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 7
     band: high
-    nrf: 51.2
-    nr: 65
-    lim: 13.8
+    nrf: 52
+    nr: 67.6
+    lim: 15.7
     penalties:
-      satFat: 4.5
-      freeSugar: 0.9
-      sodium: 8.4
+      satFat: 6.3
+      freeSugar: 0.6
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -161,26 +161,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 73
+    copper: 95
+    thiamin: 85
     vitA: 67
+    selenium: 65
+    folate: 57
+    vitB6: 52
+    phosphorus: 50
+    niacin: 49
     manganese: 46
-    iron: 41
-    magnesium: 41
-    vitB6: 39
-    potassium: 38
+    riboflavin: 45
+    iron: 42
+    magnesium: 42
+    calcium: 37
+    zinc: 37
+    potassium: 36
     vitE: 34
-    thiamin: 34
-    folate: 32
     vitC: 30
-    phosphorus: 30
-    calcium: 29
-    riboflavin: 28
-    niacin: 26
+    vitK: 25
     pantothenicAcid: 24
-    zinc: 24
-    vitK: 23
-    selenium: 15
-    choline: 14
+    choline: 17
   processing:
     minimallyProcessedPct: 42.9
     ultraProcessedPct: 0
@@ -190,14 +190,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.272
+    load: 19.279
     ratios:
-      oligos: 15.609
+      oligos: 15.617
       fructose: 5.107
       polyols: 0.726
       lactose: 1.493
     perServing:
-      fructan_g: 2.826
+      fructan_g: 2.827
       gos_g: 0.757
       excessFructose_g: 0.766
       lactose_g: 1.493

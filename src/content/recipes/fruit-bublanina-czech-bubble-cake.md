@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 12
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey, to drizzle
@@ -105,16 +105,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 998
+    energyKcal: 237
+    energyKj: 993
     protein_g: 6.7
     fat_g: 2.7
     satFat_g: 0.6
-    carbs_g: 48.7
+    carbs_g: 48.6
     fiber_g: 4
     sugar_g: 25.2
-    sodium_mg: 147
-    availableCarb_g: 44.8
+    sodium_mg: 108
+    availableCarb_g: 44.6
   glycemic:
     gi: 65
     gl: 29
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.3
-    nr: 29.4
-    lim: 20.2
+    nrf: 12.3
+    nr: 31.8
+    lim: 19.5
     penalties:
       satFat: 1.3
-      freeSugar: 16.1
-      sodium: 2.7
+      freeSugar: 16.2
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -156,12 +156,13 @@ nutrition:
   micronutrients:
     manganese: 49
     copper: 23
+    phosphorus: 19
     selenium: 19
-    phosphorus: 18
     thiamin: 12
     niacin: 11
     magnesium: 11
     zinc: 11
+    iron: 10
   processing:
     minimallyProcessedPct: 96
     ultraProcessedPct: 4
@@ -173,7 +174,7 @@ nutrition:
     lowFodmap: false
     load: 12.863
     ratios:
-      oligos: 2.064
+      oligos: 2.065
       fructose: 8.108
       polyols: 3.723
       lactose: 0
@@ -193,7 +194,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

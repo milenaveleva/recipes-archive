@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 80 g ground poppy seeds
@@ -121,48 +121,48 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1623
-    protein_g: 8.5
-    fat_g: 20.8
+    energyKcal: 393
+    energyKj: 1646
+    protein_g: 9.1
+    fat_g: 21.2
     satFat_g: 2.7
-    carbs_g: 45.2
-    fiber_g: 4.6
+    carbs_g: 44.5
+    fiber_g: 7
     sugar_g: 13.3
     sodium_mg: 37
-    availableCarb_g: 40.6
+    availableCarb_g: 37.5
   glycemic:
-    gi: 66
-    gl: 27
+    gi: 65
+    gl: 25
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 76
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21
-    nr: 29.2
-    lim: 8.2
+    nrf: 27
+    nr: 35.2
+    lim: 8.1
     penalties:
       satFat: 3.5
-      freeSugar: 4.3
+      freeSugar: 4.2
       sodium: 0.4
     coverage: 0.97
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 28
       - name: "ground poppy seeds"
@@ -170,19 +170,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 103
-    copper: 49
-    selenium: 43
+    manganese: 96
+    copper: 50
+    magnesium: 25
     thiamin: 22
     vitE: 21
     phosphorus: 21
-    zinc: 19
+    zinc: 21
+    selenium: 20
     calcium: 17
-    magnesium: 17
-    niacin: 12
-    vitB6: 11
-    iron: 11
-    riboflavin: 10
+    iron: 17
+    niacin: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -192,16 +190,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.21
+    load: 8.131
     ratios:
-      oligos: 2.718
-      fructose: 3.629
+      oligos: 2.782
+      fructose: 3.518
       polyols: 3.222
       lactose: 0
     perServing:
-      fructan_g: 0.581
-      gos_g: 0.179
-      excessFructose_g: 0.544
+      fructan_g: 0.595
+      gos_g: 0.183
+      excessFructose_g: 0.528
       lactose_g: 0
       sorbitol_g: 0.644
       mannitol_g: 0
@@ -213,10 +211,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

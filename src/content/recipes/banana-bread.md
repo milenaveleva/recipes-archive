@@ -31,7 +31,7 @@ ingredients:
     item: cold-pressed sunflower oil
     grams: 92.1
     milliliters: 100
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: medium
     cooking: baked
   - raw: 2 eggs
@@ -49,7 +49,7 @@ ingredients:
     item: whole-wheat flour
     note: a little more or less depending on the size of the bananas
     grams: 280
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp phosphate-free baking powder
@@ -86,16 +86,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 995
-    protein_g: 5.3
+    energyKcal: 244
+    energyKj: 1022
+    protein_g: 5.9
     fat_g: 11
-    satFat_g: 1.3
-    carbs_g: 31.9
-    fiber_g: 3.8
-    sugar_g: 8.3
-    sodium_mg: 51
-    availableCarb_g: 28.1
+    satFat_g: 1.4
+    carbs_g: 31.8
+    fiber_g: 4
+    sugar_g: 8
+    sodium_mg: 52
+    availableCarb_g: 27.8
   glycemic:
     gi: 64
     gl: 18
@@ -111,32 +111,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 28.5
-    nr: 35.1
-    lim: 6.5
+    nrf: 28.9
+    nr: 35.5
+    lim: 6.6
     penalties:
-      satFat: 2.6
+      satFat: 2.9
       freeSugar: 2.9
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 42
       - name: "cold-pressed sunflower oil"
-        pct: 35
+        pct: 33
       - name: "ripe bananas"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 49
     vitE: 27
-    magnesium: 11
+    selenium: 18
+    copper: 18
+    phosphorus: 14
+    vitB6: 12
+    magnesium: 12
+    thiamin: 10
+    niacin: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -146,14 +154,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.677
+    load: 2.671
     ratios:
-      oligos: 1.943
+      oligos: 1.937
       fructose: 1.468
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.423
+      fructan_g: 0.421
       gos_g: 0.1
       excessFructose_g: 0.22
       lactose_g: 0
@@ -166,10 +174,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -44,7 +44,7 @@ ingredients:
     unit: medium
     item: orange
     grams: 130
-    fdcId: 169918
+    fdcId: 169097
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -94,24 +94,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 323
-    protein_g: 0.7
-    fat_g: 0.3
+    energyKcal: 78
+    energyKj: 324
+    protein_g: 0.8
+    fat_g: 0.2
     satFat_g: 0
     carbs_g: 19.6
     fiber_g: 1.6
-    sugar_g: 16.2
+    sugar_g: 16.3
     sodium_mg: 7
     availableCarb_g: 17.7
   glycemic:
-    gi: 51
+    gi: 48
     gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 98
   nutriScore:
     grade: C
     points: 4
@@ -119,18 +119,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 68.1
-    nr: 94.9
-    lim: 26.8
+    nrf: 71.1
+    nr: 97.8
+    lim: 26.7
     penalties:
       satFat: 0.2
-      freeSugar: 26.2
+      freeSugar: 26.1
       sodium: 0.4
     coverage: 1
     energySources:
@@ -143,7 +143,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 51
+    vitC: 53
     manganese: 31
   processing:
     minimallyProcessedPct: 100
@@ -154,16 +154,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.017
+    load: 13.068
     ratios:
-      oligos: 0.264
-      fructose: 12.345
+      oligos: 0.266
+      fructose: 12.395
       polyols: 0.54
       lactose: 0
     perServing:
-      fructan_g: 0.052
+      fructan_g: 0.053
       gos_g: 0.001
-      excessFructose_g: 1.852
+      excessFructose_g: 1.859
       lactose_g: 0
       sorbitol_g: 0.108
       mannitol_g: 0

@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 40
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cinnamon
@@ -65,58 +65,59 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 127
-    energyKj: 532
-    protein_g: 3.6
-    fat_g: 4.3
+    energyKcal: 129
+    energyKj: 542
+    protein_g: 3.1
+    fat_g: 4.5
     satFat_g: 0.4
-    carbs_g: 21
-    fiber_g: 2.1
-    sugar_g: 8.2
-    sodium_mg: 2
-    availableCarb_g: 18.9
+    carbs_g: 21.3
+    fiber_g: 2.5
+    sugar_g: 8.3
+    sodium_mg: 1
+    availableCarb_g: 18.8
   glycemic:
     gi: 61
-    gl: 12
+    gl: 11
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
-    nr: 37.2
-    lim: 5.5
+    score: 5
+    band: moderate
+    nrf: 34.2
+    nr: 39.6
+    lim: 5.3
     penalties:
       satFat: 1.5
-      freeSugar: 3.9
-      sodium: 0.1
+      freeSugar: 3.8
+      sodium: 0
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 39
+        pct: 38
       - name: "sliced almonds"
-        pct: 35
+        pct: 36
       - name: "Medjool dates (about 2)"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 18
-    vitE: 11
-    magnesium: 11
+    manganese: 26
+    copper: 19
+    vitE: 14
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -126,15 +127,15 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.338
+    load: 1.339
     ratios:
-      oligos: 0.29
+      oligos: 0.291
       fructose: 1.043
       polyols: 0.151
       lactose: 0
     perServing:
       fructan_g: 0.058
-      gos_g: 0.022
+      gos_g: 0.023
       excessFructose_g: 0.156
       lactose_g: 0
       sorbitol_g: 0.03
@@ -147,9 +148,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

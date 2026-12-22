@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: dried yeast
     grams: 7
-    fdcId: 83170379
+    fdcId: 175043
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp ground cinnamon (dough and filling)
@@ -157,7 +157,7 @@ ingredients:
     note: for greasing the bowl
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.1
     cooking: baked
@@ -224,16 +224,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1463
+    energyKcal: 351
+    energyKj: 1467
     protein_g: 8.9
     fat_g: 19.8
     satFat_g: 2.8
-    carbs_g: 35.1
-    fiber_g: 4.3
+    carbs_g: 35.3
+    fiber_g: 4.5
     sugar_g: 7.3
     sodium_mg: 309
-    availableCarb_g: 30.7
+    availableCarb_g: 30.8
   glycemic:
     gi: 67
     gl: 21
@@ -247,7 +247,7 @@ nutrition:
     points: 11
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 0.96
   inflammation:
     score: 0
     band: neutral
@@ -256,14 +256,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 27
+    nrf: 15.3
+    nr: 26.8
     lim: 11.5
     penalties:
       satFat: 4
       freeSugar: 3.7
       sodium: 3.8
-    coverage: 0.95
+    coverage: 0.96
     energySources:
       - name: "whole-wheat flour"
         pct: 40
@@ -275,16 +275,16 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 68
+    copper: 25
     selenium: 24
-    copper: 24
     vitE: 21
-    magnesium: 17
-    thiamin: 14
+    thiamin: 19
+    magnesium: 16
+    niacin: 14
     phosphorus: 14
     zinc: 14
-    niacin: 13
-    iron: 13
-    riboflavin: 10
+    iron: 12
+    riboflavin: 11
   processing:
     minimallyProcessedPct: 98.5
     ultraProcessedPct: 1.5
@@ -294,15 +294,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.695
+    load: 3.701
     ratios:
-      oligos: 1.956
+      oligos: 1.969
       fructose: 2.716
-      polyols: 0.001
+      polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.441
-      gos_g: 0.145
+      fructan_g: 0.443
+      gos_g: 0.147
       excessFructose_g: 0.407
       lactose_g: 0.001
       sorbitol_g: 0

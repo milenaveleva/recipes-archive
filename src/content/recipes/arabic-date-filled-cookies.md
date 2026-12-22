@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: whole spelt flour
     grams: 100
-    fdcId: 86001723
+    fdcId: 91003786
     matchConfidence: medium
     cooking: baked
   - raw: 5 tbsp extra virgin olive oil
@@ -87,57 +87,54 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 165
-    energyKj: 690
-    protein_g: 2
-    fat_g: 8.8
+    energyKcal: 168
+    energyKj: 701
+    protein_g: 1.8
+    fat_g: 8.9
     satFat_g: 1.2
     carbs_g: 22.2
-    fiber_g: 2.9
-    sugar_g: 11.7
+    fiber_g: 2.1
+    sugar_g: 11.6
     sodium_mg: 47
-    availableCarb_g: 19.2
+    availableCarb_g: 20.1
   glycemic:
-    gi: 54
-    gl: 10
+    gi: 55
+    gl: 11
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 60
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 17.7
-    nr: 24.4
-    lim: 6.7
+    nrf: 15.4
+    nr: 22
+    lim: 6.6
     penalties:
-      satFat: 3.7
+      satFat: 3.6
       freeSugar: 1.7
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 45
-      - name: "pitted dates"
-        pct: 25
       - name: "whole spelt flour"
+        pct: 26
+      - name: "pitted dates"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
-  micronutrients:
-    manganese: 15
-    copper: 12
   processing:
     minimallyProcessedPct: 99
     ultraProcessedPct: 1
@@ -147,16 +144,16 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.33
+    load: 1.252
     ratios:
       oligos: 0.719
-      fructose: 0.689
+      fructose: 0.611
       polyols: 0.282
       lactose: 0
     perServing:
       fructan_g: 0.141
       gos_g: 0.062
-      excessFructose_g: 0.103
+      excessFructose_g: 0.092
       lactose_g: 0
       sorbitol_g: 0.056
       mannitol_g: 0
@@ -169,6 +166,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

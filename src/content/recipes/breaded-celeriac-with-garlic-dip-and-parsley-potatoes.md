@@ -108,7 +108,7 @@ ingredients:
     note: for frying
     grams: 184
     milliliters: 200
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.2
     cooking: fried
@@ -134,11 +134,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 655
-    energyKj: 2740
+    energyKcal: 654
+    energyKj: 2737
     protein_g: 23.9
     fat_g: 22.2
-    satFat_g: 3.5
+    satFat_g: 3.6
     carbs_g: 92.4
     fiber_g: 13.7
     sugar_g: 7.9
@@ -166,13 +166,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
-    nr: 52.3
-    lim: 10.6
+    nrf: 41.8
+    nr: 52.6
+    lim: 10.7
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0.6
-      sodium: 7.3
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -184,14 +184,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 149
+    vitK: 150
     manganese: 113
     copper: 72
     vitB6: 67
     vitC: 59
     selenium: 59
     phosphorus: 50
-    vitE: 48
+    vitE: 49
     thiamin: 43
     niacin: 42
     pantothenicAcid: 40
@@ -233,7 +233,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

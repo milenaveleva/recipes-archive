@@ -42,7 +42,7 @@ ingredients:
     item: sunflower oil
     grams: 55.3
     milliliters: 60
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp salt
@@ -74,11 +74,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1955
+    energyKcal: 466
+    energyKj: 1951
     protein_g: 11.3
     fat_g: 22.2
-    satFat_g: 6
+    satFat_g: 6.2
     carbs_g: 57.6
     fiber_g: 0
     sugar_g: 1.4
@@ -103,13 +103,13 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.4
-    nr: 21.7
-    lim: 13.3
+    nrf: 8.6
+    nr: 22.1
+    lim: 13.5
     penalties:
-      satFat: 6.4
+      satFat: 6.6
       freeSugar: 0
       sodium: 6.9
     coverage: 0.57
@@ -123,15 +123,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 38
+    vitE: 40
     calcium: 25
     selenium: 18
     phosphorus: 17
     vitB12: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 74.8
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 74.7
+    ultraProcessedPct: 3.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -162,7 +162,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

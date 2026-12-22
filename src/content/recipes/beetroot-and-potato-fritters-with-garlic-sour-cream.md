@@ -97,7 +97,7 @@ ingredients:
     note: about 40 % absorbed
     grams: 92.1
     milliliters: 100
-    fdcId: 172338
+    fdcId: 171017
     matchConfidence: medium
     eatenFraction: 0.4
     cooking: fried
@@ -158,7 +158,7 @@ nutrition:
     nr: 58.1
     lim: 12.4
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0
       sodium: 9.5
     coverage: 1

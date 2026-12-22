@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 10 g fresh yeast
@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 10
-    fdcId: 83170379
+    fdcId: 175042
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
@@ -162,24 +162,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1189
-    protein_g: 9.8
-    fat_g: 6.2
+    energyKcal: 289
+    energyKj: 1207
+    protein_g: 9.9
+    fat_g: 6.6
     satFat_g: 1
-    carbs_g: 51
-    fiber_g: 6.3
+    carbs_g: 50.4
+    fiber_g: 8.8
     sugar_g: 10
     sodium_mg: 1415
-    availableCarb_g: 43.9
+    availableCarb_g: 40.9
   glycemic:
-    gi: 56
-    gl: 25
-    giBand: medium
+    gi: 55
+    gl: 23
+    giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 76
   nutriScore:
     grade: C
     points: 3
@@ -187,24 +187,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65.2
-    nr: 89.1
-    lim: 23.9
+    nrf: 71.7
+    nr: 95.4
+    lim: 23.6
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.5
-      sodium: 21.7
+      sodium: 21.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 14
       - name: "carrots"
@@ -213,25 +213,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 124
-    manganese: 89
-    copper: 45
-    selenium: 43
-    vitB6: 35
+    manganese: 81
+    copper: 46
+    vitB6: 33
+    thiamin: 31
     vitK: 29
-    thiamin: 28
+    niacin: 24
     riboflavin: 22
-    niacin: 22
     phosphorus: 22
-    pantothenicAcid: 20
-    potassium: 20
+    pantothenicAcid: 21
+    potassium: 21
+    magnesium: 20
+    zinc: 20
+    selenium: 20
     vitC: 18
     vitE: 17
-    zinc: 16
-    iron: 13
-    magnesium: 13
-    folate: 11
+    iron: 17
+    folate: 14
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 92
     ultraProcessedPct: 2.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,16 +239,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.209
+    load: 24.23
     ratios:
-      oligos: 21.979
-      fructose: 0.581
+      oligos: 22.056
+      fructose: 0.47
       polyols: 3.849
       lactose: 0.03
     perServing:
-      fructan_g: 4.273
-      gos_g: 0.29
-      excessFructose_g: 0.087
+      fructan_g: 4.289
+      gos_g: 0.296
+      excessFructose_g: 0.07
       lactose_g: 0.03
       sorbitol_g: 0.076
       mannitol_g: 1.464
@@ -262,7 +262,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

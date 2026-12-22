@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: whole-grain spelt flour
     grams: 30
-    fdcId: 84004004
+    fdcId: 91003786
     matchConfidence: medium
     cooking: fried
   - raw: 80 ml oat milk, unsweetened
@@ -104,24 +104,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 395
+    energyKcal: 95
+    energyKj: 396
     protein_g: 2.6
     fat_g: 3.8
     satFat_g: 0.9
-    carbs_g: 13.8
+    carbs_g: 13.9
     fiber_g: 1.4
     sugar_g: 7.2
     sodium_mg: 47
     availableCarb_g: 12.4
   glycemic:
-    gi: 54
+    gi: 52
     gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 3
@@ -135,7 +135,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.2
+    nrf: 26.3
     nr: 36
     lim: 9.8
     penalties:
@@ -153,7 +153,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 14
+    manganese: 10
   processing:
     minimallyProcessedPct: 96.8
     ultraProcessedPct: 3.2
@@ -163,9 +163,9 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.341
+    load: 1.342
     ratios:
-      oligos: 0.85
+      oligos: 0.851
       fructose: 0.612
       polyols: 0
       lactose: 0.369
@@ -182,10 +182,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

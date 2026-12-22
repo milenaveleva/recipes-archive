@@ -110,7 +110,7 @@ ingredients:
     item: fish sauce
     grams: 72
     milliliters: 60
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: raw
   - raw: 23 g honey
@@ -144,7 +144,7 @@ ingredients:
     note: for frying
     grams: 460.7
     milliliters: 500
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     eatenFraction: 0.1
     cooking: fried
@@ -160,19 +160,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 762
-    energyKj: 3190
-    protein_g: 28.1
+    energyKcal: 753
+    energyKj: 3151
+    protein_g: 27.4
     fat_g: 24
-    satFat_g: 2.8
-    carbs_g: 114.9
+    satFat_g: 3
+    carbs_g: 113.6
     fiber_g: 7.2
-    sugar_g: 13.9
-    sodium_mg: 2017
-    availableCarb_g: 107.7
+    sugar_g: 13.1
+    sodium_mg: 1835
+    availableCarb_g: 106.4
   glycemic:
     gi: 49
-    gl: 53
+    gl: 52
     giBand: low
     glBand: high
     glBasis: meal
@@ -180,54 +180,54 @@ nutrition:
     measuredGiPct: 7
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 4
     band: low
-    nrf: 26.6
-    nr: 42.2
-    lim: 15.6
+    nrf: 28.1
+    nr: 42.8
+    lim: 14.7
     penalties:
-      satFat: 1.9
-      freeSugar: 2.3
-      sodium: 11.5
+      satFat: 2
+      freeSugar: 2.1
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 37
+        pct: 38
       - name: "rice paper wrappers"
         pct: 16
       - name: "sunflower oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 97
-    vitE: 55
+    vitE: 56
     vitA: 50
     magnesium: 49
     iron: 33
-    copper: 28
-    manganese: 28
-    folate: 26
+    manganese: 30
+    copper: 29
+    folate: 28
     potassium: 20
     vitC: 18
+    vitB6: 18
+    niacin: 17
     thiamin: 16
     calcium: 16
-    niacin: 15
     pantothenicAcid: 14
-    vitB6: 14
-    riboflavin: 10
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,15 +235,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.866
+    load: 7.832
     ratios:
-      oligos: 5.987
+      oligos: 5.952
       fructose: 2.927
       polyols: 0.833
       lactose: 0
     perServing:
-      fructan_g: 1.122
-      gos_g: 0.121
+      fructan_g: 1.118
+      gos_g: 0.118
       excessFructose_g: 0.439
       lactose_g: 0
       sorbitol_g: 0.017

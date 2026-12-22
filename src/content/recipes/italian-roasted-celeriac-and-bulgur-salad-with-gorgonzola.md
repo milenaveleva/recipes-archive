@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: gorgonzola or another blue cheese
     grams: 150
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: high
     cooking: raw
   - raw: 80 g walnuts
@@ -123,15 +123,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 747
-    energyKj: 3126
-    protein_g: 22.6
-    fat_g: 39.9
-    satFat_g: 10.6
+    energyKcal: 738
+    energyKj: 3088
+    protein_g: 22.2
+    fat_g: 39.1
+    satFat_g: 9.6
     carbs_g: 80.4
     fiber_g: 10.3
     sugar_g: 9.8
-    sodium_mg: 1172
+    sodium_mg: 980
     availableCarb_g: 67.3
   glycemic:
     gi: 54
@@ -155,46 +155,46 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 30.8
-    lim: 15.1
+    nrf: 17.2
+    nr: 30.7
+    lim: 13.5
     penalties:
-      satFat: 7.1
+      satFat: 6.5
       freeSugar: 1.2
-      sodium: 6.8
-    coverage: 1
+      sodium: 5.8
+    coverage: 0.93
     energySources:
       - name: "bulgur"
         pct: 37
       - name: "walnuts"
         pct: 19
       - name: "gorgonzola or another blue cheese"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 96
-    vitK: 79
-    copper: 77
-    phosphorus: 45
-    zinc: 43
-    niacin: 36
+    vitK: 78
+    copper: 78
+    phosphorus: 44
+    niacin: 41
+    zinc: 40
     magnesium: 34
-    vitB6: 30
-    calcium: 25
+    vitB6: 31
+    thiamin: 23
+    pantothenicAcid: 23
     iron: 23
-    thiamin: 22
-    riboflavin: 21
-    vitE: 20
-    pantothenicAcid: 20
-    vitB12: 20
-    folate: 19
+    calcium: 22
+    folate: 20
+    vitE: 19
+    riboflavin: 19
     potassium: 19
-    vitA: 15
-    selenium: 15
+    vitA: 16
     vitC: 13
+    vitB12: 11
+    selenium: 10
   processing:
-    minimallyProcessedPct: 82.8
+    minimallyProcessedPct: 83.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

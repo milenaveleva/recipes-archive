@@ -84,7 +84,7 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sweet paprika
@@ -129,11 +129,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1635
+    energyKcal: 390
+    energyKj: 1633
     protein_g: 15.3
     fat_g: 22.4
-    satFat_g: 9.4
+    satFat_g: 9.5
     carbs_g: 32.3
     fiber_g: 4
     sugar_g: 4.5
@@ -161,11 +161,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 65.3
-    lim: 27.8
+    nrf: 37.6
+    nr: 65.6
+    lim: 28
     penalties:
-      satFat: 17.8
+      satFat: 18
       freeSugar: 0
       sodium: 10
     coverage: 0.68
@@ -175,18 +175,18 @@ nutrition:
       - name: "brown rice"
         pct: 28
       - name: "sunflower oil"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 117
-    vitK: 54
+    vitK: 55
     manganese: 44
     phosphorus: 28
     selenium: 27
     calcium: 24
+    vitE: 23
     zinc: 23
-    vitE: 22
     copper: 19
     riboflavin: 17
     vitB12: 17
@@ -198,7 +198,7 @@ nutrition:
     pantothenicAcid: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 58
+    minimallyProcessedPct: 57.9
     ultraProcessedPct: 4.3
     band: moderately-processed
     method: NOVA (energy-weighted)

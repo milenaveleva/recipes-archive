@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 120
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 80 g ground hazelnuts
@@ -55,7 +55,7 @@ ingredients:
     item: sunflower oil
     grams: 161.2
     milliliters: 175
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -102,7 +102,7 @@ ingredients:
     note: for the tin
     grams: 8
     milliliters: 14.7868
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp honey, to finish
@@ -118,16 +118,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1112
-    protein_g: 4.3
-    fat_g: 19.7
-    satFat_g: 2.1
+    energyKcal: 267
+    energyKj: 1119
+    protein_g: 4.5
+    fat_g: 19.8
+    satFat_g: 2.2
     carbs_g: 19.6
-    fiber_g: 2.1
-    sugar_g: 9.5
+    fiber_g: 2.2
+    sugar_g: 9.4
     sodium_mg: 105
-    availableCarb_g: 17.6
+    availableCarb_g: 17.4
   glycemic:
     gi: 64
     gl: 11
@@ -149,40 +149,41 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 33.4
-    lim: 11.8
+    nrf: 22.3
+    nr: 34.4
+    lim: 12.1
     penalties:
-      satFat: 3.9
+      satFat: 4.2
       freeSugar: 6.2
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 45
+        pct: 44
       - name: "ground hazelnuts"
         pct: 17
       - name: "whole-wheat flour"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 47
-    manganese: 12
-    phosphorus: 11
+    vitE: 48
+    manganese: 28
+    phosphorus: 13
+    selenium: 12
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 96.5
+    ultraProcessedPct: 3.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.886
+    load: 3.884
     ratios:
-      oligos: 0.766
-      fructose: 3.503
+      oligos: 0.765
+      fructose: 3.5
       polyols: 0.001
       lactose: 0
     perServing:
@@ -199,17 +200,13 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

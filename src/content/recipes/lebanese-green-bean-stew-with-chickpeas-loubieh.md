@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: green beans
     grams: 400
-    fdcId: 81006010
+    fdcId: 169961
     matchConfidence: high
     cooking: boiled
   - raw: 86 g chickpeas, dry
@@ -149,24 +149,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1716
+    energyKcal: 418
+    energyKj: 1750
     protein_g: 13.2
-    fat_g: 21.1
+    fat_g: 21.2
     satFat_g: 2.6
-    carbs_g: 48.8
-    fiber_g: 10
-    sugar_g: 11.3
-    sodium_mg: 880
-    availableCarb_g: 38.8
+    carbs_g: 50.7
+    fiber_g: 10.3
+    sugar_g: 12.9
+    sodium_mg: 885
+    availableCarb_g: 40.3
   glycemic:
-    gi: 39
+    gi: 38
     gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: -2
@@ -174,51 +174,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
-    nr: 50.9
-    lim: 13.1
+    nrf: 38.3
+    nr: 51.2
+    lim: 12.9
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0.6
-      sodium: 9.3
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
       - name: "whole-wheat pitas"
-        pct: 21
-      - name: "chickpeas"
         pct: 20
+      - name: "chickpeas"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 104
-    vitK: 68
-    copper: 55
-    vitE: 30
-    vitC: 29
-    selenium: 28
-    iron: 27
-    thiamin: 25
-    magnesium: 24
-    vitB6: 23
-    folate: 23
-    potassium: 18
-    niacin: 17
-    zinc: 17
-    pantothenicAcid: 16
-    phosphorus: 15
-    riboflavin: 11
-    calcium: 11
+    manganese: 113
+    vitK: 100
+    copper: 62
+    vitC: 33
+    vitE: 31
+    thiamin: 30
+    vitB6: 30
+    folate: 29
+    iron: 29
+    selenium: 29
+    magnesium: 25
+    niacin: 22
+    pantothenicAcid: 20
+    zinc: 19
+    riboflavin: 18
+    phosphorus: 18
+    potassium: 17
+    choline: 12
+    calcium: 10
   processing:
-    minimallyProcessedPct: 71.5
+    minimallyProcessedPct: 72.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -226,19 +227,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.423
+    load: 11.173
     ratios:
-      oligos: 9.287
-      fructose: 5.755
-      polyols: 0.513
+      oligos: 9.309
+      fructose: 3.088
+      polyols: 0.637
       lactose: 0.004
     perServing:
-      fructan_g: 1.717
+      fructan_g: 1.721
       gos_g: 0.385
-      excessFructose_g: 0.863
+      excessFructose_g: 0.463
       lactose_g: 0.004
-      sorbitol_g: 0.123
-      mannitol_g: 0.082
+      sorbitol_g: 0.153
+      mannitol_g: 0.102
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

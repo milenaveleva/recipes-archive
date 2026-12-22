@@ -107,7 +107,7 @@ ingredients:
     item: sunflower oil
     grams: 40.9
     milliliters: 44.3604
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp sesame oil
@@ -117,7 +117,7 @@ ingredients:
     item: sesame oil
     grams: 9.1
     milliliters: 9.85784
-    fdcId: 83170043
+    fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp water
@@ -143,11 +143,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 758
-    energyKj: 3172
+    energyKcal: 756
+    energyKj: 3162
     protein_g: 47
     fat_g: 29.1
-    satFat_g: 3.3
+    satFat_g: 3.5
     carbs_g: 78.8
     fiber_g: 5.9
     sugar_g: 5.1
@@ -175,11 +175,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 39.1
-    lim: 8.8
+    nrf: 30.7
+    nr: 39.6
+    lim: 9
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0.7
       sodium: 6
     coverage: 1
@@ -194,9 +194,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 120
-    vitK: 87
+    vitK: 88
+    vitE: 70
     copper: 69
-    vitE: 67
     niacin: 53
     magnesium: 44
     selenium: 42

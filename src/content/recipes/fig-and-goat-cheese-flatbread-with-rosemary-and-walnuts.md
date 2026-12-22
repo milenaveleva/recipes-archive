@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 350
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 220 ml lukewarm water
@@ -139,16 +139,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 610
-    energyKj: 2551
-    protein_g: 19.9
-    fat_g: 23.8
+    energyKcal: 633
+    energyKj: 2647
+    protein_g: 21.8
+    fat_g: 24
     satFat_g: 6.3
-    carbs_g: 85
-    fiber_g: 11.7
-    sugar_g: 18.5
-    sodium_mg: 754
-    availableCarb_g: 73.3
+    carbs_g: 84.6
+    fiber_g: 12.3
+    sugar_g: 17.6
+    sodium_mg: 755
+    availableCarb_g: 72.3
   glycemic:
     gi: 66
     gl: 48
@@ -159,7 +159,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -171,17 +171,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.2
-    nr: 32.8
-    lim: 13.7
+    nrf: 19.5
+    nr: 32.7
+    lim: 13.2
     penalties:
-      satFat: 5.1
-      freeSugar: 3.2
-      sodium: 5.4
+      satFat: 5
+      freeSugar: 3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 49
+        pct: 51
       - name: "walnuts"
         pct: 14
       - name: "fresh goat cheese"
@@ -189,17 +189,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 35
-    copper: 29
-    manganese: 25
+    manganese: 161
+    copper: 73
+    thiamin: 48
+    selenium: 39
+    magnesium: 38
+    niacin: 32
+    zinc: 31
+    phosphorus: 30
+    folate: 27
     iron: 24
-    folate: 20
+    vitB6: 22
     calcium: 20
-    thiamin: 18
-    vitE: 16
-    potassium: 14
+    riboflavin: 17
+    pantothenicAcid: 15
+    vitE: 14
+    potassium: 13
   processing:
-    minimallyProcessedPct: 86.6
+    minimallyProcessedPct: 87.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -207,15 +214,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.056
+    load: 12.036
     ratios:
-      oligos: 9.56
+      oligos: 9.539
       fructose: 4.048
       polyols: 0
       lactose: 0.945
     perServing:
-      fructan_g: 1.959
-      gos_g: 0.391
+      fructan_g: 1.954
+      gos_g: 0.389
       excessFructose_g: 0.607
       lactose_g: 0.945
       sorbitol_g: 0

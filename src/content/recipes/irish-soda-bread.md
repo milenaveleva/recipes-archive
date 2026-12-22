@@ -43,7 +43,7 @@ ingredients:
     item: white vinegar
     grams: 5
     milliliters: 4.92892
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp baking soda
@@ -76,7 +76,7 @@ nutrition:
     carbs_g: 29.1
     fiber_g: 4
     sugar_g: 1.3
-    sodium_mg: 243
+    sodium_mg: 241
     availableCarb_g: 25.2
   glycemic:
     gi: 70
@@ -99,9 +99,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.5
+    nrf: 27.6
     nr: 35.1
-    lim: 7.6
+    lim: 7.5
     penalties:
       satFat: 0.7
       freeSugar: 0
@@ -149,7 +149,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

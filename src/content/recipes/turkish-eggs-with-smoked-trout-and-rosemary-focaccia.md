@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: Greek yogurt
     grams: 100
-    fdcId: 170903
+    fdcId: 171304
     matchConfidence: high
     cooking: raw
   - raw: 2 eggs
@@ -141,24 +141,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 965
-    energyKj: 4037
-    protein_g: 44.3
-    fat_g: 69.2
-    satFat_g: 12.7
+    energyKcal: 989
+    energyKj: 4137
+    protein_g: 43.3
+    fat_g: 72.3
+    satFat_g: 13.8
     carbs_g: 42.6
     fiber_g: 5.5
-    sugar_g: 8.1
-    sodium_mg: 1350
-    availableCarb_g: 37.1
+    sugar_g: 8.5
+    sodium_mg: 1351
+    availableCarb_g: 37.2
   glycemic:
-    gi: 53
-    gl: 19
+    gi: 49
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 80
   nutriScore:
     grade: C
     points: 6
@@ -171,68 +171,68 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 3
-    band: low
-    nrf: 20.8
-    nr: 34.1
-    lim: 13.3
+    score: 2
+    band: poor
+    nrf: 18.3
+    nr: 31.9
+    lim: 13.5
     penalties:
-      satFat: 6.6
+      satFat: 7
       freeSugar: 0.6
-      sodium: 6.1
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 46
       - name: "whole-wheat rosemary focaccia"
-        pct: 21
+        pct: 20
       - name: "eggs"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 138
-    vitB12: 120
+    selenium: 133
+    vitB12: 129
     manganese: 88
     vitE: 79
-    riboflavin: 68
-    pantothenicAcid: 66
-    phosphorus: 51
+    riboflavin: 72
+    pantothenicAcid: 63
     choline: 50
+    phosphorus: 50
     niacin: 47
     vitB6: 47
-    thiamin: 42
-    vitA: 35
+    thiamin: 41
     copper: 34
     zinc: 33
     vitK: 31
-    iron: 29
-    folate: 27
-    calcium: 25
+    iron: 28
+    folate: 26
+    vitA: 25
     magnesium: 25
+    calcium: 24
     vitD: 23
     potassium: 17
-    vitC: 11
+    vitC: 10
   processing:
-    minimallyProcessedPct: 70.2
-    ultraProcessedPct: 20.9
+    minimallyProcessedPct: 71
+    ultraProcessedPct: 20.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.029
+    load: 9.873
     ratios:
       oligos: 4.779
       fructose: 6.173
       polyols: 0.003
-      lactose: 2.928
+      lactose: 2.616
     perServing:
       fructan_g: 0.91
       gos_g: 0.165
       excessFructose_g: 0.926
-      lactose_g: 2.928
+      lactose_g: 2.616
       sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: baking powder
     grams: 20
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: high
     cooking: baked
   - raw: 10 g desiccated coconut
@@ -114,16 +114,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1379
-    protein_g: 7.2
+    energyKcal: 327
+    energyKj: 1368
+    protein_g: 7.1
     fat_g: 9.6
     satFat_g: 3
-    carbs_g: 59.7
-    fiber_g: 9.1
+    carbs_g: 59.4
+    fiber_g: 9.2
     sugar_g: 23.1
-    sodium_mg: 324
-    availableCarb_g: 50.2
+    sodium_mg: 226
+    availableCarb_g: 49.9
   glycemic:
     gi: 52
     gl: 26
@@ -133,8 +133,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -143,15 +143,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
-    nr: 46.4
-    lim: 15
+    score: 5
+    band: moderate
+    nrf: 37.1
+    nr: 50.9
+    lim: 13.8
     penalties:
       satFat: 4.6
-      freeSugar: 6.1
-      sodium: 4.3
+      freeSugar: 6.2
+      sodium: 3
     coverage: 1
     energySources:
       - name: "quick-cooking oats"
@@ -165,13 +165,14 @@ nutrition:
   micronutrients:
     manganese: 96
     copper: 70
-    phosphorus: 32
+    phosphorus: 35
     vitA: 29
     magnesium: 27
     vitB6: 25
+    calcium: 17
+    iron: 16
     pantothenicAcid: 15
     zinc: 15
-    iron: 14
     potassium: 14
     selenium: 14
     thiamin: 11
@@ -185,9 +186,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.844
+    load: 13.845
     ratios:
-      oligos: 2.765
+      oligos: 2.766
       fructose: 11.978
       polyols: 0.484
       lactose: 0
@@ -207,7 +208,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

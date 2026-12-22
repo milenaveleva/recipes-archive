@@ -103,7 +103,7 @@ ingredients:
     quantity: 1
     item: orange
     grams: 140
-    fdcId: 169918
+    fdcId: 169097
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -173,10 +173,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 401
+    energyKcal: 402
     energyKj: 1680
     protein_g: 9.3
-    fat_g: 23.1
+    fat_g: 23
     satFat_g: 2.8
     carbs_g: 41.6
     fiber_g: 6.6
@@ -190,7 +190,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 70
   nutriScore:
     grade: C
     points: 4
@@ -205,8 +205,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23
-    nr: 32.5
+    nrf: 23.1
+    nr: 32.6
     lim: 9.5
     penalties:
       satFat: 3.5
@@ -242,16 +242,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.701
+    load: 8.715
     ratios:
       oligos: 1.946
-      fructose: 7.399
+      fructose: 7.413
       polyols: 0.329
       lactose: 0
     perServing:
       fructan_g: 0.416
       gos_g: 0.162
-      excessFructose_g: 1.11
+      excessFructose_g: 1.112
       lactose_g: 0
       sorbitol_g: 0.066
       mannitol_g: 0

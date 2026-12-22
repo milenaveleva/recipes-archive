@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 100
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: fried
   - raw: 2 tsp baking powder
@@ -115,7 +115,7 @@ ingredients:
     note: for frying
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch salt
@@ -129,42 +129,42 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 557
-    protein_g: 6.1
-    fat_g: 6.5
+    energyKcal: 135
+    energyKj: 563
+    protein_g: 6.3
+    fat_g: 6.6
     satFat_g: 1.6
-    carbs_g: 13.7
-    fiber_g: 1.4
+    carbs_g: 13.5
+    fiber_g: 2.1
     sugar_g: 2.6
     sodium_mg: 231
-    availableCarb_g: 12.3
+    availableCarb_g: 11.3
   glycemic:
-    gi: 60
+    gi: 59
     gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
-    nr: 44.9
-    lim: 13.6
+    score: 5
+    band: moderate
+    nrf: 36.6
+    nr: 50.1
+    lim: 13.5
     penalties:
-      satFat: 6
+      satFat: 6.1
       freeSugar: 0
       sodium: 7.5
     coverage: 1
@@ -178,30 +178,30 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 22
-    selenium: 20
+    manganese: 20
     phosphorus: 16
-    copper: 11
-    calcium: 10
+    selenium: 13
+    copper: 12
+    calcium: 11
   processing:
-    minimallyProcessedPct: 64.2
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 64.6
+    ultraProcessedPct: 6.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.699
+    load: 1.676
     ratios:
-      oligos: 0.882
-      fructose: 0.728
+      oligos: 0.902
+      fructose: 0.695
       polyols: 0.509
       lactose: 0.041
     perServing:
-      fructan_g: 0.145
-      gos_g: 0.097
-      excessFructose_g: 0.109
+      fructan_g: 0.15
+      gos_g: 0.098
+      excessFructose_g: 0.104
       lactose_g: 0.041
       sorbitol_g: 0.102
       mannitol_g: 0
@@ -220,8 +220,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

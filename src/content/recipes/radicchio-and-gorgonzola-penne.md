@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: gorgonzola
     grams: 150
-    fdcId: 83120354
+    fdcId: 82012524
     matchConfidence: medium
     cooking: boiled
   - raw: 100 ml plant-based cooking cream
@@ -114,15 +114,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2715
-    protein_g: 25.8
-    fat_g: 34.7
-    satFat_g: 11.1
+    energyKcal: 640
+    energyKj: 2677
+    protein_g: 25.4
+    fat_g: 33.9
+    satFat_g: 10.1
     carbs_g: 64
     fiber_g: 8.7
     sugar_g: 3.3
-    sodium_mg: 1177
+    sodium_mg: 986
     availableCarb_g: 55.3
   glycemic:
     gi: 48
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -146,44 +146,44 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.4
+    nrf: 18.2
     nr: 32.8
-    lim: 16.5
+    lim: 14.6
     penalties:
-      satFat: 8.6
+      satFat: 7.9
       freeSugar: 0
-      sodium: 7.9
-    coverage: 1
+      sodium: 6.7
+    coverage: 0.89
     energySources:
       - name: "whole-wheat penne"
-        pct: 43
+        pct: 44
       - name: "gorgonzola"
-        pct: 20
+        pct: 19
       - name: "walnuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 129
-    selenium: 124
-    vitK: 114
-    copper: 85
-    zinc: 42
-    phosphorus: 40
-    niacin: 32
+    selenium: 119
+    vitK: 113
+    copper: 86
+    phosphorus: 39
+    zinc: 39
+    niacin: 37
     magnesium: 31
-    vitE: 28
-    riboflavin: 27
-    calcium: 27
-    thiamin: 23
-    pantothenicAcid: 22
-    folate: 22
-    vitB6: 20
+    vitE: 27
+    riboflavin: 25
+    thiamin: 24
+    pantothenicAcid: 24
+    calcium: 24
+    folate: 23
+    vitB6: 21
     iron: 17
-    vitB12: 16
-    vitA: 15
+    vitA: 16
+    vitB12: 11
   processing:
-    minimallyProcessedPct: 68.3
+    minimallyProcessedPct: 69.3
     ultraProcessedPct: 5.9
     band: moderately-processed
     method: NOVA (energy-weighted)

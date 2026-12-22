@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 300
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: fried
   - raw: ½ tbsp extra virgin olive oil
@@ -69,7 +69,7 @@ ingredients:
     unit: g
     item: mixed salad leaves
     grams: 60
-    fdcId: 169249
+    fdcId: 84009788
     matchConfidence: high
     cooking: raw
   - raw: ¾ tbsp extra virgin olive oil
@@ -105,27 +105,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3011
-    protein_g: 95.3
-    fat_g: 25.4
-    satFat_g: 5.1
-    carbs_g: 30.1
-    fiber_g: 5.2
-    sugar_g: 4.6
-    sodium_mg: 180
-    availableCarb_g: 24.8
+    energyKcal: 514
+    energyKj: 2149
+    protein_g: 35.3
+    fat_g: 28.4
+    satFat_g: 5.7
+    carbs_g: 29.8
+    fiber_g: 5.4
+    sugar_g: 4.3
+    sodium_mg: 211
+    availableCarb_g: 24.4
   glycemic:
-    gi: 44
+    gi: 46
     gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -136,64 +136,64 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.1
-    nr: 58.8
-    lim: 4.7
+    nrf: 48.2
+    nr: 55.7
+    lim: 7.5
     penalties:
-      satFat: 3.5
-      freeSugar: 0.1
-      sodium: 1.1
+      satFat: 5.6
+      freeSugar: 0.2
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 72
+        pct: 61
       - name: "potatoes"
-        pct: 13
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 10
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1131
-    niacin: 225
-    selenium: 209
-    vitK: 124
-    vitB6: 99
-    pantothenicAcid: 91
-    phosphorus: 87
-    thiamin: 75
-    riboflavin: 71
-    choline: 65
-    vitC: 55
-    potassium: 48
-    copper: 48
-    magnesium: 32
-    vitE: 23
-    folate: 22
-    iron: 22
-    zinc: 22
-    vitA: 21
+    vitB12: 151
+    vitK: 93
+    niacin: 92
+    vitB6: 77
+    selenium: 67
+    vitD: 66
+    vitC: 58
+    pantothenicAcid: 46
+    vitE: 40
+    phosphorus: 38
+    thiamin: 34
+    copper: 33
+    potassium: 30
+    riboflavin: 27
+    folate: 27
+    magnesium: 26
+    choline: 25
     manganese: 20
-    calcium: 12
+    vitA: 18
+    iron: 17
+    zinc: 12
   processing:
-    minimallyProcessedPct: 28.1
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.251
+    load: 13.103
     ratios:
-      oligos: 12.608
-      fructose: 1.287
+      oligos: 12.529
+      fructose: 1.147
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.454
-      gos_g: 0.067
-      excessFructose_g: 0.193
+      gos_g: 0.051
+      excessFructose_g: 0.172
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -204,6 +204,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

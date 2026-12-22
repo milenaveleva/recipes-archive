@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 300
-    fdcId: 168893
+    fdcId: 790085
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp baking powder
@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: dark chocolate chips
     grams: 200
-    fdcId: 170272
+    fdcId: 170273
     matchConfidence: medium
     cooking: baked
   - raw: 10 g freeze-dried strawberries
@@ -93,78 +93,77 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 633
-    protein_g: 2.2
-    fat_g: 8.8
-    satFat_g: 2.4
-    carbs_g: 16.7
-    fiber_g: 1
-    sugar_g: 8.1
-    sodium_mg: 21
-    availableCarb_g: 15.7
+    energyKcal: 154
+    energyKj: 646
+    protein_g: 2.5
+    fat_g: 9.2
+    satFat_g: 2.6
+    carbs_g: 16
+    fiber_g: 1.9
+    sugar_g: 7.3
+    sodium_mg: 22
+    availableCarb_g: 14.1
   glycemic:
-    gi: 65
-    gl: 10
+    gi: 62
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 18
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -2
-    nr: 17
-    lim: 19
+    nrf: 6.1
+    nr: 24.2
+    lim: 18.1
     penalties:
-      satFat: 7.9
-      freeSugar: 10.5
+      satFat: 8.3
+      freeSugar: 9.2
       sodium: 0.6
-    coverage: 0.8
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
         pct: 33
       - name: "dark chocolate chips"
         pct: 26
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 22
-    selenium: 14
-    copper: 14
+    manganese: 21
+    copper: 19
   processing:
-    minimallyProcessedPct: 74.5
-    ultraProcessedPct: 25.5
+    minimallyProcessedPct: 74.2
+    ultraProcessedPct: 25.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.624
+    load: 2.59
     ratios:
-      oligos: 0.458
-      fructose: 2.385
+      oligos: 0.477
+      fructose: 2.352
       polyols: 0
-      lactose: 0.021
+      lactose: 0
     perServing:
-      fructan_g: 0.103
-      gos_g: 0.034
-      excessFructose_g: 0.358
-      lactose_g: 0.021
+      fructan_g: 0.107
+      gos_g: 0.036
+      excessFructose_g: 0.353
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -174,9 +173,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

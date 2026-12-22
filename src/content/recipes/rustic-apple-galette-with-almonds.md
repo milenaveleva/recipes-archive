@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: sliced almonds
     grams: 20
-    fdcId: 88553650
+    fdcId: 170567
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp honey
@@ -109,15 +109,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2165
-    protein_g: 9.3
-    fat_g: 24.2
+    energyKcal: 519
+    energyKj: 2171
+    protein_g: 9
+    fat_g: 24.3
     satFat_g: 3.4
-    carbs_g: 71.3
-    fiber_g: 8.5
+    carbs_g: 71.5
+    fiber_g: 8.8
     sugar_g: 29.5
-    sodium_mg: 60
+    sodium_mg: 59
     availableCarb_g: 61.6
   glycemic:
     gi: 53
@@ -140,8 +140,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
-    nr: 25.7
+    nrf: 17.2
+    nr: 26.1
     lim: 8.9
     penalties:
       satFat: 3.3
@@ -158,10 +158,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 30
+    vitE: 32
     magnesium: 19
     iron: 14
     vitK: 12
+    riboflavin: 12
+    copper: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -171,9 +173,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.709
+    load: 43.71
     ratios:
-      oligos: 2.384
+      oligos: 2.385
       fructose: 40.267
       polyols: 2.25
       lactose: 0
@@ -193,7 +195,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Taiwan FDA Food Nutrition Database
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

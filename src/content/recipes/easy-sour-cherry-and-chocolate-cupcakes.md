@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 280
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 300 g honey
@@ -69,7 +69,7 @@ ingredients:
     unit: g
     item: baking soda
     grams: 4
-    fdcId: 92010133
+    fdcId: 175040
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -123,16 +123,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1227
-    protein_g: 4.9
+    energyKcal: 297
+    energyKj: 1242
+    protein_g: 5.2
     fat_g: 16
     satFat_g: 6.2
-    carbs_g: 34.5
-    fiber_g: 3.9
-    sugar_g: 19.5
+    carbs_g: 34.4
+    fiber_g: 4
+    sugar_g: 19.3
     sodium_mg: 170
-    availableCarb_g: 30.5
+    availableCarb_g: 30.4
   glycemic:
     gi: 59
     gl: 18
@@ -154,47 +154,50 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.3
-    nr: 28.1
-    lim: 24.8
+    nrf: 3.6
+    nr: 28.2
+    lim: 24.5
     penalties:
-      satFat: 10.5
-      freeSugar: 11.8
+      satFat: 10.4
+      freeSugar: 11.7
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 42
       - name: "whole-wheat flour"
-        pct: 16
+        pct: 17
       - name: "honey"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 45
-    manganese: 20
+    copper: 52
+    manganese: 42
     iron: 18
     magnesium: 17
-    vitE: 11
+    zinc: 12
+    selenium: 12
+    phosphorus: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 51.5
-    ultraProcessedPct: 48.5
+    minimallyProcessedPct: 52.1
+    ultraProcessedPct: 47.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.938
+    load: 6.939
     ratios:
-      oligos: 1.086
+      oligos: 1.088
       fructose: 5.19
       polyols: 0.957
       lactose: 0.496
     perServing:
       fructan_g: 0.194
-      gos_g: 0.09
+      gos_g: 0.091
       excessFructose_g: 0.778
       lactose_g: 0.496
       sorbitol_g: 0.191
@@ -205,9 +208,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

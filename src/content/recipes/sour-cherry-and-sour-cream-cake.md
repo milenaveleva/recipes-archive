@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 80
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 60 g honey
@@ -40,7 +40,7 @@ ingredients:
     item: sunflower oil
     grams: 23
     milliliters: 25
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -130,16 +130,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 872
-    protein_g: 6.5
+    energyKcal: 210
+    energyKj: 880
+    protein_g: 6.7
     fat_g: 10.7
     satFat_g: 1.4
-    carbs_g: 22.7
+    carbs_g: 22.6
     fiber_g: 1.8
-    sugar_g: 13.9
+    sugar_g: 13.8
     sodium_mg: 66
-    availableCarb_g: 20.9
+    availableCarb_g: 20.8
   glycemic:
     gi: 58
     gl: 12
@@ -161,12 +161,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 38.2
-    lim: 15.1
+    nrf: 23.3
+    nr: 38.3
+    lim: 15
     penalties:
       satFat: 3.3
-      freeSugar: 10.4
+      freeSugar: 10.3
       sodium: 1.4
     coverage: 1
     energySources:
@@ -179,21 +179,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 25
     vitE: 23
-    copper: 16
-    manganese: 13
+    copper: 20
+    selenium: 11
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 55.8
-    ultraProcessedPct: 44.2
+    minimallyProcessedPct: 56.2
+    ultraProcessedPct: 43.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.954
+    load: 6.953
     ratios:
-      oligos: 2.095
+      oligos: 2.093
       fructose: 4.567
       polyols: 1.277
       lactose: 0.126
@@ -210,9 +212,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -105,7 +105,7 @@ ingredients:
     unit: g
     item: mozzarella
     grams: 125
-    fdcId: 96164820
+    fdcId: 83120360
     matchConfidence: high
     cooking: baked
   - raw: 60 g Parmesan
@@ -129,18 +129,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1879
-    protein_g: 22.5
-    fat_g: 23.5
-    satFat_g: 4.5
-    carbs_g: 40.7
+    energyKcal: 450
+    energyKj: 1885
+    protein_g: 22.4
+    fat_g: 23.7
+    satFat_g: 8.8
+    carbs_g: 40.5
     fiber_g: 11.1
-    sugar_g: 13.8
-    sodium_mg: 1229
-    availableCarb_g: 29.4
+    sugar_g: 13.6
+    sodium_mg: 1290
+    availableCarb_g: 29.2
   glycemic:
-    gi: 45
+    gi: 46
     gl: 13
     giBand: low
     glBand: low
@@ -148,27 +148,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 58
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 5
     band: moderate
-    nrf: 35.2
-    nr: 53.3
-    lim: 18.1
+    nrf: 32.3
+    nr: 55.2
+    lim: 22.9
     penalties:
-      satFat: 5.4
+      satFat: 9.7
       freeSugar: 0.8
-      sodium: 11.9
-    coverage: 0.92
+      sodium: 12.4
+    coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
         pct: 26
@@ -179,51 +179,54 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 79
+    manganese: 80
     copper: 55
+    selenium: 41
     vitK: 38
-    selenium: 37
+    riboflavin: 34
     calcium: 34
     vitE: 32
+    phosphorus: 32
     thiamin: 29
     niacin: 29
-    vitB6: 28
-    pantothenicAcid: 26
-    phosphorus: 25
-    riboflavin: 24
+    vitB6: 29
+    pantothenicAcid: 28
+    zinc: 26
     magnesium: 24
-    iron: 21
-    potassium: 21
-    folate: 20
-    zinc: 19
+    folate: 21
+    vitB12: 20
+    iron: 20
+    potassium: 20
+    vitA: 18
     vitC: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 36.4
-    ultraProcessedPct: 25.8
+    minimallyProcessedPct: 36.3
+    ultraProcessedPct: 25.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.693
+    load: 4.589
     ratios:
       oligos: 2.754
       fructose: 2.103
       polyols: 1.1
-      lactose: 0.225
+      lactose: 0.017
     perServing:
       fructan_g: 0.525
       gos_g: 0.094
       excessFructose_g: 0.315
-      lactose_g: 0.225
+      lactose_g: 0.017
       sorbitol_g: 0.22
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

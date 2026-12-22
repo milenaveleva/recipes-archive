@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: peanut butter
     grams: 180
-    fdcId: 174294
+    fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 90 g fine rolled oats
@@ -97,7 +97,7 @@ ingredients:
     unit: g
     item: low-fat quark
     grams: 250
-    fdcId: 85000071
+    fdcId: 95583803
     matchConfidence: medium
     cooking: raw
   - raw: 50 ml water
@@ -113,18 +113,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1652
+    energyKcal: 396
+    energyKj: 1659
     protein_g: 13.8
-    fat_g: 25.9
-    satFat_g: 8.6
-    carbs_g: 30.2
-    fiber_g: 3.1
-    sugar_g: 10.7
-    sodium_mg: 200
-    availableCarb_g: 27.2
+    fat_g: 26.3
+    satFat_g: 8.8
+    carbs_g: 29.9
+    fiber_g: 2.9
+    sugar_g: 11.6
+    sodium_mg: 120
+    availableCarb_g: 26.9
   glycemic:
-    gi: 51
+    gi: 52
     gl: 14
     giBand: low
     glBand: medium
@@ -132,25 +132,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 50
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.4
-    nr: 26.5
-    lim: 16
+    nrf: 11.7
+    nr: 27.1
+    lim: 15.3
     penalties:
-      satFat: 10.9
+      satFat: 11.1
       freeSugar: 2.9
-      sodium: 2.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -162,40 +162,38 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 30
+    copper: 27
+    manganese: 26
     niacin: 25
-    manganese: 23
-    selenium: 20
-    vitE: 17
+    vitE: 21
     magnesium: 17
-    riboflavin: 16
-    phosphorus: 15
-    pantothenicAcid: 13
-    folate: 11
-    zinc: 11
+    pantothenicAcid: 12
+    folate: 12
+    phosphorus: 12
     vitA: 10
     thiamin: 10
-    vitB6: 10
+    riboflavin: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 43.4
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 66.5
+    ultraProcessedPct: 3.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.934
+    load: 3.997
     ratios:
-      oligos: 1.08
+      oligos: 1.081
       fructose: 2.422
       polyols: 0
-      lactose: 1.944
+      lactose: 2.069
     perServing:
       fructan_g: 0.253
       gos_g: 0.071
       excessFructose_g: 0.363
-      lactose_g: 1.944
+      lactose_g: 2.069
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

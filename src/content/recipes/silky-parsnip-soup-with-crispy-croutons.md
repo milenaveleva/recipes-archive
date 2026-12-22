@@ -30,7 +30,7 @@ ingredients:
     item: parsley root
     note: for the stock
     grams: 200
-    fdcId: 84006328
+    fdcId: 91000296
     matchConfidence: high
     eatenFraction: 0.1
     cooking: boiled
@@ -195,19 +195,19 @@ nutrition:
     protein_g: 9.9
     fat_g: 6.2
     satFat_g: 0.9
-    carbs_g: 48.5
-    fiber_g: 10.1
-    sugar_g: 11.6
+    carbs_g: 48.3
+    fiber_g: 9.9
+    sugar_g: 11.4
     sodium_mg: 1907
-    availableCarb_g: 37.3
+    availableCarb_g: 37.4
   glycemic:
     gi: 63
-    gl: 23
+    gl: 24
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 6
@@ -222,8 +222,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
-    nr: 64.8
+    nrf: 33.9
+    nr: 66.3
     lim: 32.4
     penalties:
       satFat: 1.6
@@ -240,24 +240,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 102
+    vitK: 100
     manganese: 48
-    vitC: 36
-    copper: 34
-    vitB6: 27
-    folate: 27
-    niacin: 26
-    potassium: 22
+    vitC: 38
+    copper: 33
+    vitB6: 26
+    folate: 26
+    niacin: 25
+    potassium: 23
     thiamin: 21
-    magnesium: 20
+    magnesium: 21
     phosphorus: 17
     selenium: 16
-    riboflavin: 14
     pantothenicAcid: 14
-    iron: 13
+    iron: 14
+    riboflavin: 13
     zinc: 13
+    vitE: 12
     vitA: 11
-    vitE: 11
     calcium: 10
   processing:
     minimallyProcessedPct: 64.6
@@ -268,19 +268,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.2
+    load: 12.306
     ratios:
-      oligos: 10.796
-      fructose: 2.58
-      polyols: 0.135
+      oligos: 10.664
+      fructose: 2.647
+      polyols: 0.545
       lactose: 0.093
     perServing:
-      fructan_g: 2.024
+      fructan_g: 1.998
       gos_g: 0.214
-      excessFructose_g: 0.387
+      excessFructose_g: 0.397
       lactose_g: 0.093
       sorbitol_g: 0.007
-      mannitol_g: 0.02
+      mannitol_g: 0.102
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -291,6 +291,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

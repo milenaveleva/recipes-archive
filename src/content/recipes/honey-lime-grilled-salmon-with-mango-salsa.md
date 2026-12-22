@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: salmon fillet
     grams: 300
-    fdcId: 169813
+    fdcId: 175167
     matchConfidence: high
     cooking: grilled
   - raw: 1 mango
@@ -109,81 +109,80 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 879
-    energyKj: 3678
-    protein_g: 94
-    fat_g: 42.6
-    satFat_g: 8
+    energyKcal: 674
+    energyKj: 2818
+    protein_g: 33.7
+    fat_g: 45.6
+    satFat_g: 8.7
     carbs_g: 35.9
     fiber_g: 6.2
     sugar_g: 25.5
-    sodium_mg: 1231
+    sodium_mg: 1243
     availableCarb_g: 29.7
   glycemic:
-    gi: 30
-    gl: 9
+    gi: 33
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: A
-    points: -1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 5
-    band: moderate
-    nrf: 36.4
-    nr: 49.2
-    lim: 12.7
+    score: 4
+    band: low
+    nrf: 26.5
+    nr: 43.7
+    lim: 17.2
     penalties:
-      satFat: 4.6
-      freeSugar: 2.1
-      sodium: 6.1
+      satFat: 6.5
+      freeSugar: 2.7
+      sodium: 8
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 59
+        pct: 46
       - name: "ripe avocado"
-        pct: 14
+        pct: 18
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 1131
-    niacin: 227
-    selenium: 210
-    pantothenicAcid: 110
-    vitB6: 95
-    phosphorus: 84
-    riboflavin: 76
-    thiamin: 72
-    vitC: 65
-    choline: 65
-    copper: 57
-    potassium: 46
-    vitK: 43
-    vitE: 42
-    folate: 35
-    magnesium: 30
-    zinc: 22
-    manganese: 16
-    iron: 15
-    vitA: 14
-    calcium: 10
+    vitB12: 151
+    niacin: 94
+    vitB6: 74
+    vitC: 70
+    selenium: 68
+    vitD: 66
+    pantothenicAcid: 65
+    vitE: 58
+    vitK: 44
+    copper: 41
+    folate: 40
+    thiamin: 35
+    phosphorus: 35
+    riboflavin: 32
+    potassium: 27
+    choline: 26
+    magnesium: 19
+    vitA: 17
+    manganese: 13
+    zinc: 12
   processing:
-    minimallyProcessedPct: 41.1
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -216,6 +215,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

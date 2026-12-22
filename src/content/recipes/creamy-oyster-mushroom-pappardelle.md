@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: oyster mushrooms
     grams: 400
-    fdcId: 88658850
+    fdcId: 168580
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves garlic
@@ -125,24 +125,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 526
-    energyKj: 2202
-    protein_g: 22.1
-    fat_g: 23.7
+    energyKcal: 537
+    energyKj: 2248
+    protein_g: 20.9
+    fat_g: 23.6
     satFat_g: 4.9
-    carbs_g: 64.3
-    fiber_g: 10
-    sugar_g: 5.5
-    sodium_mg: 876
-    availableCarb_g: 54.3
+    carbs_g: 67.9
+    fiber_g: 10.1
+    sugar_g: 4.4
+    sodium_mg: 893
+    availableCarb_g: 57.4
   glycemic:
-    gi: 49
-    gl: 26
+    gi: 47
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -157,64 +157,65 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.9
-    nr: 39.9
-    lim: 12
+    nrf: 27.6
+    nr: 39.4
+    lim: 11.8
     penalties:
-      satFat: 4.7
+      satFat: 4.5
       freeSugar: 0.1
       sodium: 7.2
     coverage: 1
     energySources:
       - name: "whole-wheat pappardelle"
-        pct: 54
+        pct: 52
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
       - name: "plant-based cooking cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 119
+    selenium: 124
+    manganese: 116
     vitK: 112
-    manganese: 111
-    copper: 48
+    copper: 75
+    niacin: 57
+    riboflavin: 40
+    pantothenicAcid: 40
+    phosphorus: 38
+    zinc: 35
+    thiamin: 30
     magnesium: 30
-    niacin: 29
-    phosphorus: 29
     vitE: 28
-    zinc: 28
-    iron: 23
-    thiamin: 20
-    pantothenicAcid: 16
-    riboflavin: 15
-    vitB6: 15
-    calcium: 15
-    folate: 14
+    iron: 24
+    vitB6: 21
+    folate: 21
+    calcium: 16
+    potassium: 14
     vitC: 13
-    potassium: 11
+    vitA: 10
   processing:
-    minimallyProcessedPct: 79.1
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 79.5
+    ultraProcessedPct: 10.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 9.831
+    load: 4.696
     ratios:
       oligos: 4.236
-      fructose: 6.397
-      polyols: 0.607
-      lactose: 1.419
+      fructose: 0.397
+      polyols: 0.503
+      lactose: 0.019
     perServing:
       fructan_g: 0.736
       gos_g: 0.167
-      excessFructose_g: 0.959
-      lactose_g: 1.419
-      sorbitol_g: 0.032
-      mannitol_g: 0.211
+      excessFructose_g: 0.059
+      lactose_g: 0.019
+      sorbitol_g: 0.041
+      mannitol_g: 0.16
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

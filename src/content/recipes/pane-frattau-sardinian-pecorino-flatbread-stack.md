@@ -20,7 +20,7 @@ ingredients:
     quantity: 4
     item: whole-wheat tortillas
     grams: 180
-    fdcId: 87007258
+    fdcId: 174081
     matchConfidence: high
     cooking: boiled
   - raw: 100 g aged pecorino
@@ -114,17 +114,17 @@ nutrition:
   perServing:
     energyKcal: 738
     energyKj: 3088
-    protein_g: 30.3
-    fat_g: 40.9
-    satFat_g: 14.7
-    carbs_g: 62.1
-    fiber_g: 10.6
-    sugar_g: 12.2
-    sodium_mg: 3192
-    availableCarb_g: 51.5
+    protein_g: 30.4
+    fat_g: 43.7
+    satFat_g: 17.4
+    carbs_g: 57.9
+    fiber_g: 13.1
+    sugar_g: 11.2
+    sodium_mg: 3244
+    availableCarb_g: 44.8
   glycemic:
-    gi: 50
-    gl: 26
+    gi: 48
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
@@ -137,20 +137,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 2
     band: poor
-    nrf: 14.1
-    nr: 43.5
-    lim: 29.4
+    nrf: 14.8
+    nr: 46.1
+    lim: 31.3
     penalties:
-      satFat: 10
-      freeSugar: 0.7
-      sodium: 18.8
+      satFat: 11.8
+      freeSugar: 0.4
+      sodium: 19.1
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -162,27 +162,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    calcium: 52
-    copper: 49
+    selenium: 92
+    thiamin: 77
+    copper: 76
+    calcium: 62
+    riboflavin: 45
+    niacin: 43
+    folate: 43
+    vitB6: 42
     vitE: 40
-    vitK: 35
-    iron: 34
-    magnesium: 34
-    selenium: 31
+    phosphorus: 39
+    vitK: 38
+    iron: 35
+    magnesium: 35
+    choline: 30
     manganese: 28
-    choline: 26
-    riboflavin: 25
-    vitB6: 25
+    zinc: 27
     pantothenicAcid: 24
-    potassium: 23
     vitC: 22
+    potassium: 21
     vitA: 18
-    niacin: 16
     vitB12: 16
-    thiamin: 15
-    phosphorus: 14
-    folate: 12
-    zinc: 12
   processing:
     minimallyProcessedPct: 26.9
     ultraProcessedPct: 0
@@ -192,15 +192,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.413
+    load: 6.422
     ratios:
-      oligos: 4.321
+      oligos: 4.331
       fructose: 4.182
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.814
-      gos_g: 0.203
+      fructan_g: 0.816
+      gos_g: 0.204
       excessFructose_g: 0.627
       lactose_g: 0
       sorbitol_g: 0
@@ -211,7 +211,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

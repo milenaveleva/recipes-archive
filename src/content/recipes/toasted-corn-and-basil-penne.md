@@ -32,7 +32,7 @@ ingredients:
     item: canned sweet corn
     note: drained
     grams: 340
-    fdcId: 168397
+    fdcId: 169214
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -105,19 +105,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2176
-    protein_g: 18.7
-    fat_g: 20.9
-    satFat_g: 4.6
-    carbs_g: 71.4
-    fiber_g: 9.2
-    sugar_g: 5.8
-    sodium_mg: 890
-    availableCarb_g: 62.3
+    energyKcal: 523
+    energyKj: 2186
+    protein_g: 18.8
+    fat_g: 20.7
+    satFat_g: 4.7
+    carbs_g: 72.6
+    fiber_g: 9.4
+    sugar_g: 6
+    sodium_mg: 926
+    availableCarb_g: 63.1
   glycemic:
     gi: 50
-    gl: 31
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -130,7 +130,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
@@ -138,41 +138,41 @@ nutrition:
     score: 2
     band: poor
     nrf: 18.4
-    nr: 30.3
-    lim: 11.9
+    nr: 30.6
+    lim: 12.2
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 7.4
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 54
       - name: "extra virgin olive oil"
         pct: 23
-      - name: "Parmesan"
+      - name: "canned sweet corn"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 120
+    selenium: 121
     manganese: 113
     copper: 47
-    niacin: 33
-    phosphorus: 30
+    niacin: 34
+    phosphorus: 31
     zinc: 28
     magnesium: 26
     vitK: 22
-    thiamin: 20
+    thiamin: 22
+    riboflavin: 20
+    folate: 19
+    pantothenicAcid: 18
     vitE: 17
-    folate: 17
-    riboflavin: 16
+    vitB6: 16
     calcium: 16
-    iron: 15
-    pantothenicAcid: 14
-    vitB6: 14
+    iron: 16
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 77.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -180,18 +180,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.554
+    load: 3.618
     ratios:
-      oligos: 2.662
+      oligos: 2.669
       fructose: 0.358
-      polyols: 1.411
+      polyols: 1.524
       lactose: 0.017
     perServing:
       fructan_g: 0.535
-      gos_g: 0.053
+      gos_g: 0.054
       excessFructose_g: 0.054
       lactose_g: 0.017
-      sorbitol_g: 0.282
+      sorbitol_g: 0.305
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

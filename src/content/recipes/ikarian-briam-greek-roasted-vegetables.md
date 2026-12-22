@@ -118,7 +118,7 @@ ingredients:
     item: white balsamic vinegar
     grams: 30
     milliliters: 29.5736
-    fdcId: 94741502
+    fdcId: 82011220
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp salt
@@ -144,14 +144,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 686
-    energyKj: 2872
+    energyKj: 2871
     protein_g: 5.6
     fat_g: 60.8
     satFat_g: 8.5
     carbs_g: 35.2
     fiber_g: 8.3
     sugar_g: 13.7
-    sodium_mg: 273
+    sodium_mg: 250
     availableCarb_g: 25.9
   glycemic:
     gi: 42
@@ -175,13 +175,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 52.3
-    lim: 7.9
+    nrf: 44.6
+    nr: 52.4
+    lim: 7.8
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -195,7 +195,7 @@ nutrition:
     vitK: 86
     vitE: 72
     vitB6: 46
-    manganese: 38
+    manganese: 37
     copper: 34
     folate: 25
     potassium: 25
@@ -220,7 +220,7 @@ nutrition:
     load: 14.737
     ratios:
       oligos: 13.346
-      fructose: 2.126
+      fructose: 2.125
       polyols: 0.655
       lactose: 0
     perServing:
@@ -237,6 +237,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

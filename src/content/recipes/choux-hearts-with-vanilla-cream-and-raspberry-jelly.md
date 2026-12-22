@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 215
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 15 g honey, for the pastry
@@ -227,16 +227,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 916
-    protein_g: 4.5
+    energyKcal: 222
+    energyKj: 928
+    protein_g: 4.8
     fat_g: 10.6
     satFat_g: 1.8
     carbs_g: 27.8
-    fiber_g: 2.3
-    sugar_g: 14.5
-    sodium_mg: 121
-    availableCarb_g: 25.5
+    fiber_g: 2.4
+    sugar_g: 14.4
+    sodium_mg: 122
+    availableCarb_g: 25.4
   glycemic:
     gi: 61
     gl: 16
@@ -258,12 +258,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.9
-    nr: 26.4
-    lim: 17.5
+    nrf: 9.2
+    nr: 26.5
+    lim: 17.3
     penalties:
-      satFat: 4.2
-      freeSugar: 10.9
+      satFat: 4.1
+      freeSugar: 10.8
       sodium: 2.4
     coverage: 1
     energySources:
@@ -272,26 +272,27 @@ nutrition:
       - name: "honey"
         pct: 20
       - name: "whole-wheat flour"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 27
     vitE: 15
-    selenium: 11
+    selenium: 15
+    copper: 12
     choline: 10
-    manganese: 10
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 16.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.097
+    load: 6.096
     ratios:
-      oligos: 0.949
+      oligos: 0.946
       fructose: 5.546
       polyols: 0.075
       lactose: 0.002
@@ -312,7 +313,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

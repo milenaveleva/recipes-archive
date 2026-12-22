@@ -21,7 +21,7 @@ ingredients:
     item: whole-wheat baguette
     note: 100 g
     grams: 100
-    fdcId: 172688
+    fdcId: 174091
     matchConfidence: medium
     cooking: raw
   - raw: 100 g light cottage cheese
@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: sliced smoked salmon
     grams: 50
-    fdcId: 169813
+    fdcId: 96122410
     matchConfidence: high
     cooking: raw
   - raw: ½ red onion, sliced into rings
@@ -104,95 +104,90 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2198
-    protein_g: 56.4
-    fat_g: 10.5
-    satFat_g: 2.7
-    carbs_g: 51.6
-    fiber_g: 7.4
-    sugar_g: 9.9
-    sodium_mg: 1052
-    availableCarb_g: 44.2
+    energyKcal: 413
+    energyKj: 1729
+    protein_g: 34.7
+    fat_g: 4.5
+    satFat_g: 1.1
+    carbs_g: 58.6
+    fiber_g: 5.6
+    sugar_g: 6.1
+    sodium_mg: 1886
+    availableCarb_g: 53
   glycemic:
-    gi: 48
-    gl: 21
-    giBand: low
+    gi: 58
+    gl: 30
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 86
   nutriScore:
-    grade: A
-    points: -3
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 5
-    band: moderate
-    nrf: 39.1
-    nr: 51.8
-    lim: 12.7
+    score: 2
+    band: poor
+    nrf: 17.2
+    nr: 38.7
+    lim: 21.5
     penalties:
-      satFat: 2.6
-      freeSugar: 1.4
-      sodium: 8.7
-    coverage: 1
+      satFat: 1.4
+      freeSugar: 0.3
+      sodium: 19.8
+    coverage: 0.85
     energySources:
       - name: "whole-wheat baguette"
-        pct: 48
+        pct: 58
       - name: "sliced smoked salmon"
-        pct: 33
+        pct: 18
       - name: "light cottage cheese"
-        pct: 14
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 403
-    selenium: 133
-    manganese: 103
-    niacin: 101
-    thiamin: 58
-    phosphorus: 56
-    riboflavin: 50
-    pantothenicAcid: 48
-    vitB6: 46
-    copper: 42
-    vitK: 31
-    choline: 30
-    magnesium: 30
-    zinc: 27
-    vitE: 23
-    folate: 23
-    calcium: 23
-    potassium: 21
-    iron: 20
+    selenium: 74
+    thiamin: 48
+    folate: 44
+    riboflavin: 35
+    copper: 30
+    niacin: 26
+    vitB12: 26
+    phosphorus: 26
+    vitK: 25
+    vitB6: 19
+    magnesium: 17
+    zinc: 16
+    potassium: 13
+    calcium: 12
   processing:
-    minimallyProcessedPct: 5.5
-    ultraProcessedPct: 48
-    band: highly-processed
+    minimallyProcessedPct: 7
+    ultraProcessedPct: 0
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.003
+    load: 13.178
     ratios:
-      oligos: 11.786
-      fructose: 7.7
+      oligos: 11.766
+      fructose: 0.1
       polyols: 0.004
-      lactose: 2.73
+      lactose: 2.72
     perServing:
-      fructan_g: 2.193
-      gos_g: 0.313
-      excessFructose_g: 1.155
-      lactose_g: 2.73
+      fructan_g: 2.19
+      gos_g: 0.311
+      excessFructose_g: 0.015
+      lactose_g: 2.72
       sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -208,6 +203,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

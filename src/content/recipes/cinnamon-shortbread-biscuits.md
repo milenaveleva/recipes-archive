@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 200
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 11 tbsp extra virgin olive oil
@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: whole-wheat flour
     grams: 75
-    fdcId: 89000111
+    fdcId: 790085
     matchConfidence: high
     cooking: baked
   - raw: 60 g honey
@@ -59,16 +59,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 341
-    protein_g: 1.2
+    energyKcal: 84
+    energyKj: 351
+    protein_g: 1.4
     fat_g: 5.2
     satFat_g: 0.7
-    carbs_g: 8.3
+    carbs_g: 8.2
     fiber_g: 1
-    sugar_g: 1.8
+    sugar_g: 1.7
     sodium_mg: 0
-    availableCarb_g: 7.3
+    availableCarb_g: 7.2
   glycemic:
     gi: 68
     gl: 5
@@ -79,7 +79,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -90,23 +90,25 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.7
-    nr: 21.1
-    lim: 8.4
+    nrf: 13.1
+    nr: 21.4
+    lim: 8.2
     penalties:
-      satFat: 4.4
-      freeSugar: 4
+      satFat: 4.3
+      freeSugar: 3.9
       sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 54
+        pct: 52
       - name: "whole-wheat flour"
-        pct: 39
+        pct: 40
       - name: "honey"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -116,9 +118,9 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.911
+    load: 0.91
     ratios:
-      oligos: 0.436
+      oligos: 0.434
       fructose: 0.692
       polyols: 0
       lactose: 0
@@ -136,7 +138,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

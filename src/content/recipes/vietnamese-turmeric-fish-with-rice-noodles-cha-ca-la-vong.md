@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: cod fillet
     grams: 400
-    fdcId: 171955
+    fdcId: 95401253
     matchConfidence: medium
     cooking: fried
   - raw: 160 g brown rice noodles, dry
@@ -87,7 +87,7 @@ ingredients:
     item: fish sauce
     grams: 36
     milliliters: 30
-    fdcId: 82011194
+    fdcId: 174531
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml lime juice (1 lime)
@@ -155,24 +155,24 @@ ingredients:
     item: sunflower oil
     grams: 27.2
     milliliters: 29.5736
-    fdcId: 81014026
+    fdcId: 171017
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 831
-    energyKj: 3478
-    protein_g: 51.7
-    fat_g: 34.2
-    satFat_g: 4
-    carbs_g: 83.5
-    fiber_g: 7.1
-    sugar_g: 10.7
-    sodium_mg: 1731
-    availableCarb_g: 76.4
+    energyKcal: 810
+    energyKj: 3389
+    protein_g: 50.9
+    fat_g: 33.8
+    satFat_g: 4.1
+    carbs_g: 82.1
+    fiber_g: 7
+    sugar_g: 9.8
+    sodium_mg: 1571
+    availableCarb_g: 75.1
   glycemic:
-    gi: 47
-    gl: 36
+    gi: 46
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -185,54 +185,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 31.5
+    score: 5
+    band: moderate
+    nrf: 32.1
     nr: 44.7
-    lim: 13.2
+    lim: 12.6
     penalties:
-      satFat: 2.4
-      freeSugar: 1.7
-      sodium: 9.1
+      satFat: 2.6
+      freeSugar: 1.6
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 34
+        pct: 35
       - name: "cod fillet"
-        pct: 20
+        pct: 19
       - name: "sunflower oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 125
-    vitK: 78
-    vitB12: 68
-    vitE: 66
+    vitK: 79
+    vitE: 68
     manganese: 60
-    magnesium: 56
-    copper: 46
-    niacin: 44
-    phosphorus: 42
-    vitB6: 37
+    magnesium: 54
+    copper: 41
     iron: 36
-    vitC: 30
-    potassium: 30
-    folate: 28
-    choline: 27
-    thiamin: 26
-    riboflavin: 20
-    zinc: 19
-    pantothenicAcid: 16
+    vitC: 28
+    potassium: 28
+    folate: 27
+    niacin: 21
+    thiamin: 15
+    vitB6: 15
     vitA: 13
+    pantothenicAcid: 12
+    riboflavin: 11
+    zinc: 11
     calcium: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -240,15 +237,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.363
+    load: 12.329
     ratios:
-      oligos: 10.91
+      oligos: 10.876
       fructose: 2.738
       polyols: 0.167
       lactose: 0
     perServing:
-      fructan_g: 2.127
-      gos_g: 0.117
+      fructan_g: 2.123
+      gos_g: 0.114
       excessFructose_g: 0.411
       lactose_g: 0
       sorbitol_g: 0.033
@@ -265,6 +262,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

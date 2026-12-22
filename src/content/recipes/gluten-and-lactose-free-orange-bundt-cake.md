@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: brown rice flour
     grams: 200
-    fdcId: 2779261
+    fdcId: 81001157
     matchConfidence: medium
     cooking: baked
   - raw: 150 g gluten-free oat flour
@@ -102,7 +102,7 @@ ingredients:
     quantity: 1
     item: packet baking powder
     grams: 12
-    fdcId: 83170355
+    fdcId: 172804
     matchConfidence: medium
     cooking: baked
   - raw: 1 pinch salt
@@ -117,61 +117,67 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1289
-    protein_g: 5.8
+    energyKcal: 304
+    energyKj: 1274
+    protein_g: 5.7
     fat_g: 16.1
     satFat_g: 2.7
-    carbs_g: 36.4
-    fiber_g: 1.5
-    sugar_g: 13.9
-    sodium_mg: 167
-    availableCarb_g: 34.9
+    carbs_g: 36.1
+    fiber_g: 1.7
+    sugar_g: 14
+    sodium_mg: 129
+    availableCarb_g: 34.4
   glycemic:
-    gi: 60
+    gi: 62
     gl: 21
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 77
   nutriScore:
     grade: D
     points: 14
     category: general
     version: "2023"
-    coverage: 0.79
+    coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 0.7
-    nr: 18.7
-    lim: 18
+    nrf: 6.2
+    nr: 21.5
+    lim: 15.2
     penalties:
       satFat: 4.4
-      freeSugar: 11.3
-      sodium: 2.4
-    coverage: 0.79
+      freeSugar: 9
+      sodium: 1.8
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 36
       - name: "brown rice flour"
-        pct: 21
+        pct: 20
       - name: "gluten-free oat flour"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 27
+    manganese: 56
+    phosphorus: 20
     selenium: 20
-    phosphorus: 15
-    vitE: 14
+    vitE: 15
+    copper: 13
+    thiamin: 11
+    riboflavin: 10
+    pantothenicAcid: 10
+    vitB6: 10
     choline: 10
     magnesium: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -181,15 +187,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.948
+    load: 5.947
     ratios:
-      oligos: 0.335
+      oligos: 0.334
       fructose: 5.78
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.048
-      gos_g: 0.053
+      gos_g: 0.052
       excessFructose_g: 0.867
       lactose_g: 0
       sorbitol_g: 0
@@ -204,7 +210,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
