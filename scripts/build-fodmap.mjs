@@ -24,6 +24,13 @@
  *                  of the category with a measured or species value (the onion family and the
  *                  inulin roots left out as outliers); 0 when the category has none.
  *
+ * A mixed product made with onion or garlic (scripts/lib/fodmap/composites.mjs: sauces, broths,
+ * bouillon, curry pastes, pesto, salsa, ketchup, seasoning blends) then adds, to its fructan and
+ * GOS from steps 1b–5 (a value measured on the product itself already holds them), its assumed
+ * share of each allium ingredient times that ingredient's species value (estimated, source
+ * "composite:<rule>"). Such a product never resolves to the allium species itself, so it neither
+ * takes nor lends the plain bulb's value.
+ *
  *   node scripts/build-fodmap.mjs --merged <dir>/merged.json --out <dir> [--bundled src/data/usda-foods.json]
  *
  * With --bundled, the bundled foods that have no merged food are filled too (as targets only).
@@ -39,6 +46,7 @@
 import { readdirSync, readFileSync, writeFileSync, writeSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { speciesOf, FAMILY_FALLBACK, SPECIES } from './lib/fodmap/species.mjs';
+import { compositeOf, INGREDIENTS } from './lib/fodmap/composites.mjs';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
 const log = (s) => writeSync(2, `${s}\n`);
@@ -78,7 +86,14 @@ const r4 = (x) => Math.round(x * 1e4) / 1e4;
 
 log('reading merged foods …');
 const merged = JSON.parse(readFileSync(mergedFile, 'utf8'));
-for (const f of merged) f.sp = speciesOf(f.name, f.category);
+/** The food's species, and its composite rule when it is a mixed product made with onion or garlic. */
+function resolve(f) {
+  f.sp = speciesOf(f.name, f.category);
+  f.comp = compositeOf(f.name);
+  if (f.comp && f.sp?.family === 'allium') f.sp = null;
+  return f;
+}
+for (const f of merged) resolve(f);
 
 // Bundled foods the merged list does not hold (src/data/usda-foods.json records with no merged
 // home: cooked forms, branded and custom records) are filled the same way, as targets only: they
@@ -92,7 +107,7 @@ if (bundledFile) {
   for (const b of JSON.parse(readFileSync(bundledFile, 'utf8'))) {
     if (home.has(b.fdcId)) continue;
     const per100g = Object.fromEntries([...FIELDS_ALL, 'sugar_g', 'carbs_g'].filter((k) => b.n?.[k] != null).map((k) => [k, b.n[k]]));
-    targets.push({ fdcId: b.fdcId, source: b.source ?? 'US-FDC', code: String(b.fdcId), name: b.description, category: b.category ?? null, per100g, sources: {}, sp: speciesOf(b.description, b.category) });
+    targets.push(resolve({ fdcId: b.fdcId, source: b.source ?? 'US-FDC', code: String(b.fdcId), name: b.description, category: b.category ?? null, per100g, sources: {} }));
   }
   log(`  ${targets.length - merged.length} bundled foods outside the merged list to fill`);
 }
@@ -326,6 +341,33 @@ for (const f of targets) {
   }
   delete rec.floor;
 }
+
+// --- mixed products with onion or garlic: add the allium ingredients' share
+const COMPOSITE_FIELDS = ['fructan_g', 'gos_g'];
+/** g of a field per 100 g of an allium ingredient (composites.mjs INGREDIENTS), from its species pool, else the onion family's. */
+function ingredientValue(key, field) {
+  const [sp, cls] = INGREDIENTS[key];
+  const p = pooled(pools.species.get(sp)?.[field]) ?? pooled(pools.family.get('allium')?.[field]);
+  if (!p) throw new Error(`no ${field} value for the composite ingredient ${key} (species ${sp})`);
+  const ws = waterBy.get(`${sp}|${cls}`);
+  return p.dm * (100 - (ws?.length ? median(ws) : DEFAULT_WATER[cls]));
+}
+let composites = 0;
+for (const f of targets) {
+  if (!f.comp) continue;
+  const rec = out[f.fdcId];
+  const shares = Object.entries(f.comp.shares).map(([k, g]) => `${k} ${g} g`).join(' + ');
+  for (const field of COMPOSITE_FIELDS) {
+    // A value measured on the product itself already holds its onion and garlic.
+    if (rec.q[field] === 'measured' && !rec.s[field].endsWith('lower bound)')) continue;
+    const add = Object.entries(f.comp.shares).reduce((sum, [k, g]) => sum + (g / 100) * ingredientValue(k, field), 0);
+    rec.v[field] = r4(rec.v[field] + add);
+    rec.q[field] = 'estimated';
+    rec.s[field] = `composite:${f.comp.id} (${shares} per 100 g; base ${rec.s[field]})`;
+  }
+  composites++;
+}
+log(`  ${composites} mixed products given their onion and garlic share (composites.mjs)`);
 
 writeFileSync(`${outDir}/fodmap.json`, JSON.stringify(out));
 log(`→ ${Object.keys(out).length} foods (${merged.length} merged) with all ${FIELDS.length} components → ${outDir}/fodmap.json`);
