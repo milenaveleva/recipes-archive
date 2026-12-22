@@ -738,6 +738,18 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   89035555: [{ to: 94402918 }],
   89000036: [{ to: 94402918, unless: /\blow[- ]sodium\b|\breduced[- ]salt\b/i }],
   9000159: [{ to: 94402918, unless: /\bblack salt\b|\bkala namak\b/i }],
+  // Spoon-measured spices, salts, oils and vinegars: the record with a volume density over a
+  // same-food record listed per 100 g only, so a "1 tsp" or "1 pinch" line gets a weight.
+  81017063: [{ to: 170931 }], // Pepper, black, ground → Spices, pepper, black
+  88756712: [{ to: 171326 }], // Nutmeg powder → Spices, nutmeg, ground
+  83130847: [{ to: 170932 }], // Pepper, cayenne, ground → Spices, pepper, red or cayenne
+  84002980: [{ to: 169593 }], // Cocoa powder → Cocoa, dry powder, unsweetened
+  92012026: [{ to: 94402918 }], // Salt, sea → Common salt/table salt
+  91001975: [{ to: 94402918 }], // Table salt w/ iodine → Common salt/table salt
+  81017013: [{ to: 94402918 }], // Salt, coarse (namishio) → Common salt/table salt
+  88928155: [{ to: 171016 }], // Sesame oil: black → Oil, sesame, salad or cooking
+  91001967: [{ to: 173469 }], // Cider vinegar acetic acid 7% → Vinegar, cider
+  85001068: [{ to: 172338 }], // Sunflower oil HO, refined → Oil, sunflower, high oleic
   170887: [{ to: 81013025, unless: /\bskim|non-?fat|fat-free|\b0 ?%/i }],
   170886: [{ to: 81013025, unless: /\blow[- ]?fat\b|\blight\b|\b[12](\.\d)? ?%/i }],
   // A form or variety the matcher prefers for a generic line: the plain record unless named.
