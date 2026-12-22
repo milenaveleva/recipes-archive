@@ -72,6 +72,9 @@ export interface Glycemics {
   glBand: Band;
   /** The cut-offs `glBand` was drawn with: 'meal' for a full meal, else 'portion'. */
   glBasis: GlBasis;
+  /** `gi` and `gl` before rounding: the recipe page's per-ingredient attribution reads these,
+   *  so a small ingredient's share is not lost to the whole-number rounding. Never stored. */
+  exact?: { gi: number; gl: number };
   /**
    * Share (%) of the recipe's available carbohydrate whose GI comes from a measured
    * table match (giConfidence high|medium), rather than a category median or a
@@ -179,5 +182,8 @@ export function computeGlycemics(
   const gl = round(adjusted / 100 / perServings, 0);
   const measuredGiPct = round((measuredCarb / totalCarb) * 100, 0);
   const glBasis = meal.glBasis ?? DEFAULT_GL_BASIS;
-  return { gi, gl, giBand: giBandOf(gi), glBand: glBandOf(gl, glBasis), glBasis, measuredGiPct };
+  return {
+    gi, gl, giBand: giBandOf(gi), glBand: glBandOf(gl, glBasis), glBasis, measuredGiPct,
+    exact: { gi: adjusted / carb, gl: adjusted / 100 / perServings },
+  };
 }

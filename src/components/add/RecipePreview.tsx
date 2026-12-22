@@ -1,8 +1,8 @@
 /**
  * Full client-side render of a recipe detail, used to preview an edit instantly
  * before the static rebuild lands. Mirrors the markup of the Astro detail page
- * (src/pages/recipes/[slug].astro) and its ScoreMedallions / IngredientList /
- * NutritionPanel components, driven by the stored RecipeDraft so every field —
+ * (src/pages/recipes/[slug].astro) and its IngredientPanel / LiveScores /
+ * NutritionFacts components, driven by the stored RecipeDraft so every field —
  * description, GI/GL, ingredients, nutrition, method, scores — reflects the
  * change. Pure + presentational; the rebuilt static page remains the source of truth.
  */

@@ -1,7 +1,7 @@
 /**
- * React mirror of ScoreDial.astro — one ring-dial score medallion. Used by the
- * instant edit preview (RecipePreview) and the authoring Scores panel so the
- * client-rendered scores match the static detail page exactly. Data comes from
+ * One ring-dial score medallion. Used by the recipe page's score rail (LiveScores), the
+ * instant edit preview (RecipePreview) and the authoring Scores panel, so every page draws
+ * the dials one way. Data comes from
  * `buildScoreDials`; this file is purely presentational.
  */
 import { toneText, tipAlignClass, type ScoreDial as ScoreDialData, type TooltipAlign } from '../../lib/recipe';

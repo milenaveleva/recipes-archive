@@ -468,16 +468,27 @@ export function processingRating(
   ultraProcessedPct?: number | null,
   band?: string | null,
 ): number | null {
+  const level = processingLevel(minimallyProcessedPct, ultraProcessedPct, band);
+  return level == null ? null : clampRating(level);
+}
+
+/** `processingRating` before clamping and rounding: the dial position as a continuous value,
+ *  which the recipe page's per-ingredient attribution reads. */
+export function processingLevel(
+  minimallyProcessedPct?: number | null,
+  ultraProcessedPct?: number | null,
+  band?: string | null,
+): number | null {
   if (minimallyProcessedPct == null || !band) return null;
   const upf = Math.min(100, Math.max(0, ultraProcessedPct ?? 0));
   if (band === 'highly-processed' || upf >= UPF_ALARM_PCT) {
-    return clampRating(7 + (Math.max(0, upf - UPF_ALARM_PCT) / (100 - UPF_ALARM_PCT)) * 3);
+    return 7 + (Math.max(0, upf - UPF_ALARM_PCT) / (100 - UPF_ALARM_PCT)) * 3;
   }
   const nonWhole = Math.min(100, Math.max(0, 100 - minimallyProcessedPct));
   // The UPF share is part of the non-whole-food share, so this term already rises with it.
-  if (band === 'minimally-processed') return clampRating(1 + Math.min(1, nonWhole / (100 - MINIMAL_GOOD)) * 2);
+  if (band === 'minimally-processed') return 1 + Math.min(1, nonWhole / (100 - MINIMAL_GOOD)) * 2;
   const wholeShort = Math.min(1, Math.max(0, (MINIMAL_GOOD - minimallyProcessedPct) / MINIMAL_GOOD));
-  return clampRating(4 + Math.max(wholeShort, upf / UPF_ALARM_PCT) * 2);
+  return 4 + Math.max(wholeShort, upf / UPF_ALARM_PCT) * 2;
 }
 
 /** Display label for a processing band ('minimally-processed' → 'Minimally Processed'). */
