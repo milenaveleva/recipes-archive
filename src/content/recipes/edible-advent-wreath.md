@@ -27,7 +27,7 @@ ingredients:
     unit: g
     item: fresh yeast
     grams: 50
-    fdcId: 81017082
+    fdcId: 175042
     matchConfidence: medium
     cooking: baked
   - raw: 100 g honey
@@ -102,17 +102,17 @@ ingredients:
     unit: g
     item: golden raisins
     grams: 50
-    fdcId: 81007117
-    matchConfidence: medium
+    fdcId: 168164
+    matchConfidence: high
     cooking: baked
-  - raw: 100 ml vegetable broth
+  - raw: 100 ml white grape juice
     group: Filling
     quantity: 100
     unit: ml
-    item: vegetable broth
-    grams: 100
+    item: white grape juice
+    grams: 106.9
     milliliters: 100
-    fdcId: 171583
+    fdcId: 173042
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp lemon juice
@@ -234,24 +234,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1620
-    protein_g: 7.8
+    energyKcal: 389
+    energyKj: 1627
+    protein_g: 7.7
     fat_g: 19.9
     satFat_g: 5.7
-    carbs_g: 46.6
+    carbs_g: 47.2
     fiber_g: 5.7
-    sugar_g: 18
-    sodium_mg: 192
-    availableCarb_g: 40.7
+    sugar_g: 18.4
+    sodium_mg: 183
+    availableCarb_g: 41.4
   glycemic:
     gi: 64
-    gl: 26
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: D
     points: 13
@@ -265,13 +265,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.9
-    nr: 23.4
-    lim: 14.5
+    nrf: 8.6
+    nr: 23.2
+    lim: 14.6
     penalties:
       satFat: 7.3
-      freeSugar: 5
-      sodium: 2.2
+      freeSugar: 5.3
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -283,37 +283,38 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 64
-    copper: 33
+    manganese: 65
+    copper: 32
     selenium: 21
     thiamin: 17
     magnesium: 16
     vitE: 15
-    niacin: 15
     phosphorus: 15
     zinc: 15
-    folate: 14
+    niacin: 14
     iron: 12
-    riboflavin: 11
+    riboflavin: 10
+    pantothenicAcid: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 86
-    ultraProcessedPct: 14
+    minimallyProcessedPct: 85.6
+    ultraProcessedPct: 13.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.127
+    load: 4.667
     ratios:
-      oligos: 2.091
-      fructose: 2.314
+      oligos: 2.078
+      fructose: 2.86
       polyols: 0.767
       lactose: 0.002
     perServing:
-      fructan_g: 0.437
-      gos_g: 0.168
-      excessFructose_g: 0.347
+      fructan_g: 0.435
+      gos_g: 0.169
+      excessFructose_g: 0.429
       lactose_g: 0.002
       sorbitol_g: 0.153
       mannitol_g: 0
@@ -343,6 +344,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method
@@ -351,7 +353,7 @@ createdAt: "2026-12-22"
 2. Sift the flour and salt into the milk mixture and add the honey. Knead on low speed for a few minutes, adding the olive oil gradually. Then raise the speed and knead until smooth.
 3. Turn the dough onto a floured board and weigh out 500 g for the wreath. Set the rest aside for decorating. Chill the dough for 1–2 hours.
 4. Toast the nuts separately. Set aside half the pistachios.
-5. Purée the figs, then add the chopped dates, the golden raisins soaked in the broth and lemon juice, the rest of the soaking liquid, the roughly chopped prunes, the dark chocolate and the vanilla, plus candied lemon and orange peel if you like. Mix with the toasted nuts into an even, putty-like filling.
+5. Purée the figs, then add the chopped dates, the golden raisins soaked in the grape juice and lemon juice, the rest of the soaking liquid, the roughly chopped prunes, the dark chocolate and the vanilla, plus candied lemon and orange peel if you like. Mix with the toasted nuts into an even, putty-like filling.
 6. Roll the chilled dough into a 2–3 mm thick rectangle and spread the fig filling evenly over it. Roll it up and shape into a wreath. Place on a lined baking tray, brush thoroughly with beaten egg and leave to rise in a warm place for 30 minutes.
 7. While it rises, make the caramel: heat the honey in a pan until it turns a light caramel. Carefully shape flames from it on 4 toothpicks and let them set.
 8. Melt the white chocolate over a water bath and temper it: heat a third to 45°C, add the rest and stir constantly until it cools to 32°C. Roll the cannoli shells in white chocolate, then in desiccated coconut.

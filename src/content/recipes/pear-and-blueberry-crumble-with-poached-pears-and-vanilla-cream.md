@@ -256,16 +256,16 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 150 ml vegetable broth
+  - raw: 150 ml red grape juice
     group: Poached pears
     quantity: 150
     unit: ml
-    item: vegetable broth
-    grams: 140.1
+    item: red grape juice
+    grams: 160.4
     milliliters: 150
-    fdcId: 171583
+    fdcId: 173042
     matchConfidence: medium
-    cooking: boiled
+    cooking: raw
   - raw: 1½ tbsp red wine vinegar
     group: Poached pears
     quantity: 1.5
@@ -289,8 +289,8 @@ ingredients:
     quantity: 2
     item: star anise
     grams: 1
-    fdcId: 171316
-    matchConfidence: medium
+    fdcId: 88713412
+    matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
   - raw: 500 ml water
@@ -306,27 +306,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 815
-    energyKj: 3412
+    energyKcal: 830
+    energyKj: 3474
     protein_g: 10.9
-    fat_g: 36.2
+    fat_g: 36.3
     satFat_g: 5
-    carbs_g: 120.7
+    carbs_g: 124.4
     fiber_g: 12.2
-    sugar_g: 67.5
-    sodium_mg: 103
-    availableCarb_g: 104
+    sugar_g: 71.1
+    sodium_mg: 35
+    availableCarb_g: 107.7
   glycemic:
     gi: 56
-    gl: 58
+    gl: 61
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 0.98
@@ -337,13 +337,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11
-    nr: 24.3
-    lim: 13.3
+    nrf: 10.5
+    nr: 24.1
+    lim: 13.6
     penalties:
-      satFat: 3.1
-      freeSugar: 9.7
-      sodium: 0.5
+      satFat: 3
+      freeSugar: 10.4
+      sodium: 0.2
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
@@ -351,39 +351,40 @@ nutrition:
       - name: "honey"
         pct: 18
       - name: "whole-wheat flour"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 54
     copper: 38
+    manganese: 29
     vitK: 27
-    manganese: 26
     magnesium: 25
     iron: 18
     riboflavin: 15
     potassium: 13
     vitC: 12
+    choline: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.3
-    ultraProcessedPct: 8.5
+    minimallyProcessedPct: 89.7
+    ultraProcessedPct: 8.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 100.165
+    load: 101.071
     ratios:
-      oligos: 2.858
-      fructose: 73.242
+      oligos: 2.709
+      fructose: 74.222
       polyols: 25.492
       lactose: 0.004
     perServing:
-      fructan_g: 0.484
-      gos_g: 0.285
-      excessFructose_g: 10.986
+      fructan_g: 0.456
+      gos_g: 0.283
+      excessFructose_g: 11.133
       lactose_g: 0.004
       sorbitol_g: 5.098
       mannitol_g: 0
@@ -411,6 +412,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method
@@ -422,6 +424,6 @@ createdAt: "2026-12-22"
 5. Bake in the preheated oven for about 30 minutes, until golden on top.
 6. For the vanilla cream, whisk 30 g cornstarch, 45 g honey, ½ tsp vanilla extract and the egg yolks smooth with a little of the oat milk. Bring the rest of the oat milk to the boil, then take it off the heat. Pour half the hot milk into the yolk mixture, stir, then pour it all back into the pan. Cook over low heat, stirring constantly, until thick (about 2 minutes). Take off the heat and blend in the 1⅓ tbsp olive oil with a stick blender. Cover with cling film touching the surface and cool to room temperature.
 7. When the custard has cooled, whisk it with a hand mixer until fluffy, then gently fold in the plant-based whipping cream, whipped until stiff.
-8. For the poached pears, bring the water, the vegetable broth, the red wine vinegar, 50 g honey and the spices to the boil and simmer for 5 minutes. Add the 800 g peeled whole pears and 90 g blueberries and cook over low heat for 25–30 minutes, until tender but not falling apart.
+8. For the poached pears, bring the water, the red grape juice, the red wine vinegar, 50 g honey and the spices to the boil and simmer for 5 minutes. Add the 800 g peeled whole pears and 90 g blueberries and cook over low heat for 25–30 minutes, until tender but not falling apart.
 9. Carefully lift out the pears, put them in iced water for 30 seconds, then drain. Keep boiling the poaching liquid until it reduces to a syrup.
 10. To serve, spoon some crumble into a bowl, add a large spoonful of vanilla cream and a poached pear, and drizzle with the reduced syrup.

@@ -225,7 +225,9 @@ export function buildRows(en, addLib, units) {
     }
     if (ing.exclude) row.excludeFromNutrition = true;
     if (ing.proxyOk) row.proxyFdcId = row.selectedFdcId;
-    if (typeof ing.eatenFraction === 'number') row.eatenFraction = ing.eatenFraction;
+    // A line none of which is eaten (e.g. vinegar in poaching water) is left out of nutrition.
+    if (ing.eatenFraction === 0) row.excludeFromNutrition = true;
+    else if (typeof ing.eatenFraction === 'number') row.eatenFraction = ing.eatenFraction;
     return row;
   });
 }

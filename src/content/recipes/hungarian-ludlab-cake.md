@@ -70,15 +70,15 @@ ingredients:
     fdcId: 173954
     matchConfidence: high
     cooking: raw
-  - raw: 30 ml vegetable broth
+  - raw: 30 ml tart cherry juice
     group: Sour cherry and chocolate cream
     quantity: 30
     unit: ml
-    item: vegetable broth
-    grams: 30
+    item: tart cherry juice
+    grams: 34.1
     milliliters: 30
-    fdcId: 171583
-    matchConfidence: medium
+    fdcId: 167807
+    matchConfidence: high
     cooking: raw
   - raw: 200 ml plant-based whipping cream
     group: Sour cherry and chocolate cream
@@ -131,16 +131,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1587
+    energyKcal: 381
+    energyKj: 1593
     protein_g: 5.5
     fat_g: 28.8
     satFat_g: 7.5
-    carbs_g: 26.6
+    carbs_g: 27
     fiber_g: 3.4
-    sugar_g: 17.1
-    sodium_mg: 54
-    availableCarb_g: 23.2
+    sugar_g: 17.5
+    sodium_mg: 47
+    availableCarb_g: 23.5
   glycemic:
     gi: 57
     gl: 13
@@ -148,13 +148,13 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 81
   nutriScore:
     grade: D
     points: 14
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.98
   inflammation:
     score: 0.2
     band: neutral
@@ -162,14 +162,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.3
-    nr: 26.4
-    lim: 18.1
+    nrf: 8
+    nr: 26.3
+    lim: 18.3
     penalties:
-      satFat: 9.9
-      freeSugar: 7.5
-      sodium: 0.6
-    coverage: 1
+      satFat: 10.1
+      freeSugar: 7.7
+      sodium: 0.5
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
         pct: 37
@@ -190,26 +190,26 @@ nutrition:
     zinc: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 67
-    ultraProcessedPct: 33
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 32.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.653
+    load: 6.854
     ratios:
-      oligos: 0.933
+      oligos: 0.947
       fructose: 4.325
-      polyols: 1.861
+      polyols: 2.055
       lactose: 0
     perServing:
-      fructan_g: 0.136
+      fructan_g: 0.139
       gos_g: 0.074
       excessFructose_g: 0.649
       lactose_g: 0
-      sorbitol_g: 0.372
+      sorbitol_g: 0.411
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -230,6 +230,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method
@@ -239,7 +240,7 @@ createdAt: "2026-12-22"
 3. In another bowl, beat the yolks with the rest of the honey until pale. Gently fold the yolk mixture into a third of the whisked whites.
 4. Sift the flour and cocoa powder together and fold them into the foamy mixture in several additions, together with the remaining whites, with gentle movements so the foam doesn't collapse.
 5. Spread the batter in the prepared tin and bake for 20–22 minutes until the sponge springs back when touched (check with a skewer). Take it out of the oven and let it cool completely on a rack.
-6. Drain the pitted sour cherries well in a sieve (if using preserved cherries, keep the juice), then toss them with the broth and leave for 20–30 minutes to soak up the flavour.
+6. Drain the pitted sour cherries well in a sieve (if using preserved cherries, keep the juice), then toss them with the cherry juice and leave for 20–30 minutes to soak up the flavour.
 7. Heat the plant-based whipping cream in a saucepan until just boiling. Break in half the dark chocolate (100 g), take off the heat, leave for 2 minutes, then stir into a smooth, glossy ganache. Let it cool to room temperature.
 8. Whisk the olive oil with the honey until smooth, then gradually add the cooled but still soft chocolate base while mixing, until you have a silky Parisian cream.
 9. Put the cooled sponge on a board or back into the springform ring. Carefully drizzle the liquid drained from the cherries over the sponge to keep it moist.

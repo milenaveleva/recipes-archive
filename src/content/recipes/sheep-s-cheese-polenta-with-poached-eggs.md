@@ -95,7 +95,7 @@ ingredients:
     milliliters: 14.7868
     fdcId: 173469
     matchConfidence: high
-    eatenFraction: 0
+    excludeFromNutrition: true
     cooking: boiled
   - raw: 100 g plant-based sour cream
     group: To serve
@@ -224,6 +224,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
 ---
 
 ## Method
