@@ -224,11 +224,16 @@ function zeroReason(f, field) {
     return null;
   }
   if (PURIFIED.test(f.name)) return 'purified';
+  // Koji fermentation hydrolyses the soybean's raffinose and stachyose (fermented soybeans fall
+  // below detection, Sarkar 1997), so miso and doenjang keep no GOS.
+  if (field === 'gos_g' && FERMENTED_SOY_PASTE.test(f.name) && !/\bpickled\b/i.test(f.name)) return 'fermented';
   if (ANIMAL.test(cat) || isEgg(f) || isDairy(f)) return 'animal';
   if (/Fats and Oils/.test(cat)) return 'fat';
   if (INERT.test(f.name)) return 'inert';
   return null;
 }
+
+const FERMENTED_SOY_PASTE = /\b(miso|doenjang|soybean paste)\b/i;
 
 const GRAIN_FAMILIES = new Set(['wheat', 'rice', 'oat', 'maize', 'millet', 'pseudocereal', 'gluten']);
 /** pasta | grain | pulse | nut | other (src/core/fodmap.ts FodmapFoodClass). */

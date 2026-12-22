@@ -279,7 +279,7 @@ nutrition:
     lowFodmap: false
     load: 6.1
     ratios:
-      oligos: 1.439
+      oligos: 1.438
       fructose: 5.23
       polyols: 0.151
       lactose: 0

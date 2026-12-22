@@ -103,6 +103,9 @@ export const SPECIES = [
   ['quinoa', 'pseudocereal', /\bquinoa\b/],
   ['amaranth', 'pseudocereal', /\bamaranth\b/, { cat: /Cereal|Nut/ }],
   ['rice-noodle', 'rice', /\brice (noodles?|sticks?|vermicelli|paper)|\bnoodles?,? rice\b|\bbee ?hoon|\bpho\b/],
+  // Miso named without its koji grain is rice miso, the common kind; the miso condiments are barley koji.
+  ['rice', 'rice', /^(miso|sumiso|karashi sumiso)\b(?!.*\b(barley|mugi|soy ?beans?|mame|hatcho|sesame|goma)\b)/],
+  ['barley', 'wheat', /\b(kinzanji|hishio) miso\b/],
   ['rice', 'rice', /\brice\b(?! ?beans?)/],
   ['oat', 'oat', /\boat(s|meal|bran)?\b|\boat\b/],
   ['sweetcorn', 'sweetcorn', /\b(sweet ?corn|corn,? sweet|baby corn|corn,? baby|corn on the cob)\b/],

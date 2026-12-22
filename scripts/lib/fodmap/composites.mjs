@@ -11,7 +11,7 @@
  * product as sold. `basis` says where the share comes from: a typical recipe or the ingredient
  * order of product labels. A strained broth keeps the onion's fructans, which are water-soluble.
  *
- * Ingredient keys: onion, garlic, shallot and spring-onion (fresh), onion-powder and
+ * Ingredient keys: onion, garlic, shallot, spring-onion and leek (fresh), onion-powder and
  * garlic-powder (dried).
  */
 
@@ -23,6 +23,7 @@ export const INGREDIENTS = {
   'spring-onion': ['spring-onion', 'fresh'],
   'onion-powder': ['onion', 'dry'],
   'garlic-powder': ['garlic', 'dry'],
+  leek: ['leek', 'fresh'],
 };
 
 /** Names that say the product is made without alliums, or that are dishes rather than products. */
@@ -30,6 +31,14 @@ export const NOT_COMPOSITE = /\b(low[- ]fodmap|onion[- ]free|garlic[- ]free|with
 
 /** [id, pattern, shares, basis] */
 export const COMPOSITES = [
+  // Frozen and canned vegetable mixes that name an allium among other vegetables: the allium is
+  // one of the listed vegetables, taken as an equal part unless the label gives the order.
+  ['peas-and-onions', /\bpeas and onions\b/, { onion: 20 }, 'label: peas with small whole onions, about one part onion to four of peas'],
+  ['mix-potato-onion', /\bvegetable mix, potato-onion\b/, { onion: 30 }, 'label: diced potato with onion, potato first'],
+  ['mix-three-onion', /\bvegetable mix, root vegetables, carrot-swede-onion\b/, { onion: 33 }, 'label: three vegetables in equal parts'],
+  ['mix-four-leek', /\bcarrot-swede-celeriac-leek\b|\bvegetable mix w\/ carrot parsnip leek celeriac\b/, { leek: 25 }, 'label: four vegetables in equal parts'],
+  ['mix-five-onion', /^swede, carrot, celeriac root, onion, parsnip\b|^spring vegetables, frozen\b.*\bonions\b/, { onion: 20 }, 'label: five vegetables in equal parts'],
+  ['mix-five-leek', /^potato, carrot, celeriac root, swede, leek\b/, { leek: 20 }, 'label: five vegetables in equal parts'],
   // Seasoning salts and blends (dry)
   ['ginger-garlic-paste', /\bginger[- ]garlic paste\b/, { garlic: 50 }, 'recipe: equal parts ginger and garlic ground with a little oil and salt'],
   ['garlic-salt', /\bgarlic salt\b/, { 'garlic-powder': 25 }, 'recipe: 3 parts salt to 1 part garlic powder'],
