@@ -147,7 +147,7 @@ function noteWords(note: string | null | undefined): string {
   return fold(note)
     .split(/[,;()]/)
     .map((seg) => seg.trim())
-    .filter((seg) => seg && !/^(for|to|plus|about|approx|optional|or|\d)/.test(seg))
+    .filter((seg) => seg && !/^(?:(?:for|to|plus|about|approx|optional|or)\b|\d)/.test(seg))
     .join(' ');
 }
 
@@ -159,8 +159,17 @@ function noteWords(note: string | null | undefined): string {
 export function forbiddenReason(itemText: string, food?: FoodRecord, note?: string | null): string | null {
   const t = ingredientCore(itemText);
   const why = itemReason(t, food);
-  const n = why ? noteWords(note) : '';
+  // An item that keeps a comma ("flour, whole-wheat" when the parser left a parenthetical as the
+  // note) carries descriptive words after it: they are read as note words.
+  const tail = /[,;](.*)$/.exec(fold(itemText).replace(/\([^)]*\)?/g, ' '))?.[1];
+  const n = why ? noteWords([tail, note].filter(Boolean).join(', ')) : '';
   return why && n && !itemReason(`${t} ${n}`, food) ? null : why;
+}
+
+/** forbiddenReason for a whole ingredient line as written ("200 g flour, whole-wheat"): its item and note read apart. */
+export function lineForbiddenReason(raw: string, food?: FoodRecord): string | null {
+  const p = parseIngredientLine(raw);
+  return forbiddenReason(p.item || raw, food, p.note);
 }
 
 function itemReason(t: string, food?: FoodRecord): string | null {
@@ -211,11 +220,14 @@ function itemReason(t: string, food?: FoodRecord): string | null {
   return null;
 }
 
+/** A rice, by name or by a white-rice variety ("basmati", "arborio"). */
+const WHITE_RICE_WORD = /\b(rice|risotto|basmati|jasmine|arborio|carnaroli)\b/;
+
 /** Why a grain/flour/bread line is a refined grain, or null. */
 function refinedGrain(t: string, d: string): string | null {
   const g = strip(t, NOT_GRAIN_RICE);
   const whole = WHOLE.test(g);
-  if (/\b(rice|risotto|basmati|jasmine|arborio|carnaroli|sushi rice)\b/.test(g) && !/\bnoodles?\b/.test(g) && !whole) {
+  if (WHITE_RICE_WORD.test(g) && !/\bnoodles?\b/.test(g) && !whole) {
     return 'white rice (use brown rice)';
   }
   if (/^rice, white\b/.test(d) && !whole) return 'white rice (use brown rice)';
@@ -336,28 +348,32 @@ const SIDE_GROUP = /\b(sides?|serv(e|ing)|accompaniments?)\b/;
 
 /**
  * Whether the main course's grain line is the base of the dish, so the 80 g-per-serving rule
- * applies. A separately cooked side grain (its own "Side" / "To serve" / "Rice" group, or a
- * "to serve" note) always counts, whatever the dish. Otherwise the title must not name a dish
+ * applies. A separately cooked side grain (its own "Side" / "To serve" / "For serving" group, or
+ * a "to serve" note) always counts, whatever the dish. Otherwise the title must not name a dish
  * that merely contains some grain (a bake, fritter, casserole, gratin, patty, croquette,
- * stuffed vegetable or soup), and either names the grain, pasta or a grain dish, or the grain
- * is the heaviest ingredient by dry weight. `dryGrams` gives each line's dry weight, or null
- * when unknown.
+ * stuffed vegetable or soup; a "Pasta" or "For the rice filling" group does not override it),
+ * and either the grain's group or the title names the grain, pasta or a grain dish, or the
+ * grain is the heaviest ingredient by dry weight. `dryGrams` gives each line's dry weight, or
+ * null when unknown (an unknown line is left out of the comparison).
  */
 export function grainIsBase(title: string | undefined, grainIndex: number, dryGrams: (number | null)[], grainGroup?: string | null): boolean {
   // `grainGroup`: the grain line's group name and note.
   const t = fold(title);
-  if (SIDE_GROUP.test(fold(grainGroup)) || GRAIN.test(fold(grainGroup))) return true;
+  const group = fold(grainGroup);
+  if (SIDE_GROUP.test(group)) return true;
   if (GRAIN_INSIDE_TITLE.test(t)) return false;
-  if (GRAIN_DISH_TITLE.test(t)) return true;
+  if (GRAIN.test(group) || GRAIN_DISH_TITLE.test(t)) return true;
   const g = dryGrams[grainIndex] ?? 0;
   return dryGrams.every((d, i) => i === grainIndex || d == null || d <= g);
 }
 
-/** Dry weight of a line: its grams less the matched food's water (the grams themselves when the food is unknown). */
+/**
+ * Dry weight of a line: its grams less the matched food's water, or null when the food's water
+ * is unknown (an unmatched 500 g of spinach is mostly water, so its wet weight would mislead).
+ */
 function dryWeight(grams: number | null | undefined, food?: FoodRecord): number | null {
-  if (grams == null) return null;
   const w = food?.n?.water_g;
-  return w != null ? grams * (1 - w / 100) : grams;
+  return grams == null || w == null ? null : grams * (1 - w / 100);
 }
 
 /** The house-rule findings for one recipe. `recipe.body` (method + tips markdown) feeds MEAT_SUGGESTION. */
@@ -407,6 +423,8 @@ export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number,
     const servings = recipe.servings ?? 4;
     const grain = portionGrainLine(ings, servings);
     const dry = ings.map((i) => (i.excludeFromNutrition ? null : dryWeight(i.grams, i.fdcId != null ? foodById.get(i.fdcId) : undefined)));
+    // A dry grain is nearly all dry matter: an unmatched grain line counts at its own weight.
+    if (grain) dry[grain.index] ??= grain.ing.grams ?? null;
     if (grain && grainIsBase(recipe.title, grain.index, dry, `${grain.ing.group ?? ''} ${grain.ing.note ?? ''}`)) {
       const want = servings * MAIN_GRAMS_PER_SERVING;
       if (Math.abs(grain.ing.grams! - want) > PORTION_TOLERANCE_G) {
@@ -856,13 +874,26 @@ const CAN_DRAINED_G = 240;
  */
 const CAN_GROSS_MIN_G = 320;
 
-/** Cans or tins a line names ("2 cans", "(2 × 400 g tins)", "1 can"), or null. */
-function canCount(raw: string, p: ReturnType<typeof parseIngredientLine>): number | null {
+/** Whether `grams` is a whole number (≥ 1) of `size`-gram cans, within 5 %. */
+const canMultiple = (grams: number, size: number) => grams / size >= 0.95 && Math.abs(grams / size - Math.round(grams / size)) <= 0.05;
+
+/**
+ * Cans or tins a canned line's weight spans ("2 cans", "(2 × 400 g tins)", "1 can"), or null when
+ * the line is not canned. Without a count, "drained" says the weight is already drained (one can
+ * per 240 g); otherwise a whole multiple of the standard can (400 g gross, then 240 g drained)
+ * gives the count, and any other weight is counted in 400 g cans.
+ */
+function canCount(raw: string, p: ReturnType<typeof parseIngredientLine>, grams: number | null): number | null {
   const t = fold(raw);
-  if (!/\b(cans?|tins?)\b/.test(t)) return null;
+  if (!/\b(cans?|tins?|canned|tinned)\b/.test(t)) return null;
   if (/^(cans?|tins?)$/i.test(p.unit ?? '') && p.quantity != null) return p.quantity;
   const n = /(\d+(?:[.,]\d+)?)\s*(?:x\s*[\d.,]+\s*g\s*)?(?:cans?|tins?)\b/.exec(t);
-  return n ? Number(n[1].replace(',', '.')) : 1;
+  if (n) return Number(n[1].replace(',', '.'));
+  if (grams == null) return 1;
+  if (/\bdrained\b/.test(t)) return Math.max(1, Math.round(grams / CAN_DRAINED_G));
+  if (canMultiple(grams, CAN_GROSS_G)) return Math.round(grams / CAN_GROSS_G);
+  if (canMultiple(grams, CAN_DRAINED_G)) return Math.round(grams / CAN_DRAINED_G);
+  return Math.max(1, Math.round(grams / CAN_GROSS_G));
 }
 
 /* ---- formatting ---- */
@@ -917,8 +948,16 @@ function honeyAmount(grams: number): string {
   return `${qty(Math.round(tbsp * 2) / 2)} tbsp`;
 }
 
-/** A sugar line used only for dusting ("icing sugar, for dusting"). */
+/** A dusting purpose ("for dusting", "to dust"). */
 const DUSTING = /\b(for|to) dust(ing)?\b|\bdusting\b/;
+/** A purpose clause that adds an amount on top of the line's own ("plus extra for dusting", "and more to dust"). */
+const EXTRA_AMOUNT = /\b(plus|and|with)\b[^,;]*\b(extra|more)\b|\bplus\b/;
+
+/** Whether a sugar line is used only for dusting ("icing sugar, for dusting"), not "100 g sugar, plus extra for dusting". */
+function onlyDusting(p: ReturnType<typeof parseIngredientLine>): boolean {
+  const text = fold(p.raw);
+  return DUSTING.test(text) && !EXTRA_AMOUNT.test(text);
+}
 /** One sachet of vanilla sugar and the vanilla extract that replaces it (1 tsp). */
 const VANILLA_SUGAR_SACHET_G = 8;
 const VANILLA_EXTRACT_G_PER_TSP = 4.2;
@@ -1053,7 +1092,7 @@ export function normalizeIngredient(
       // Fresh pasta converts from its own as-purchased record (≈ 31 % water).
       const rec = fresh && !approx ? { ...rec0, cookedId: FRESH_PASTA_ID, cookedDm: 69 } : rec0;
       let cookedG = lineGrams(p, 1);
-      const cans = canCount(line.raw, p);
+      const cans = canCount(line.raw, p, cookedG);
       if (cookedG != null && cans != null && cans > 0 && rec.legume && cookedG / cans >= CAN_GROSS_MIN_G) cookedG *= CAN_DRAINED_G / CAN_GROSS_G;
       if (cookedG == null && p.quantity != null && (/^(cans?|tins?)$/i.test(p.unit ?? '') || /^(cans?|tins?)\b/i.test(p.item))) {
         cookedG = p.quantity * CAN_DRAINED_G;
@@ -1277,8 +1316,11 @@ function swapForbidden(
   // its matched record ("water" on a rice record) is left for the gate and the author.
   const g = strip(t, NOT_GRAIN_RICE);
   if (why.startsWith('white rice')) {
-    if (!/\brice\b/.test(g)) return null;
-    const item = p.item.replace(/\b(white\s+)?((?:\w+\s+)?rice)\b/i, (_m, _w, r) => `brown ${r}`);
+    if (!WHITE_RICE_WORD.test(g)) return null;
+    // A rice named only by its variety ("300 g basmati") gains the word "rice".
+    const item = /\brice\b/i.test(p.item)
+      ? p.item.replace(/\b(white\s+)?((?:\w+\s+)?rice)\b/i, (_m, _w, r) => `brown ${r}`)
+      : p.item.replace(/\b(white\s+)?(basmati|jasmine|arborio|carnaroli|risotto)\b/i, (_m, _w, v) => `brown ${v} rice`);
     return { raw: lineText(amount, item.replace(/\bbrown (long-grain|short-grain)\b/i, '$1 brown'), note), fdcId: null };
   }
   if (why.startsWith('refined pasta')) {
@@ -1306,8 +1348,9 @@ function swapForbidden(
       return { raw: lineText(`${qty(tsp)} tsp`, 'vanilla extract', null), fdcId: HOUSE_FOODS.vanillaExtract, grams: round1(tsp * VANILLA_EXTRACT_G_PER_TSP), proxyOk: undefined };
     }
     // Sugar only for dusting has no honey counterpart: the line goes, the method drizzles honey.
-    if (/\bsugar\b/.test(t) && DUSTING.test(fold(p.raw))) return { drop: true, raw: p.raw };
-    const honeyNote = note && !/\b(sifted|packed|granulated|caster|for dusting)\b/i.test(note) ? note : null;
+    // A line with a main amount besides ("100 g sugar, plus extra for dusting") keeps that amount as honey.
+    if (/\bsugar\b/.test(t) && onlyDusting(p)) return { drop: true, raw: p.raw };
+    const honeyNote = note && !/\b(sifted|packed|granulated|caster|dusting)\b/i.test(note) ? note : null;
     // A dry sugar becomes honey by weight, not by the same spoon count.
     if (/\bsugars?\b/.test(t) && !/\b(syrups?|molasses|treacle)\b/.test(t)) {
       const mass = classifyUnit(p.unitId ?? p.unit) === 'mass';
@@ -1396,7 +1439,7 @@ export function normalizeRecipe(
       const why = forbiddenReason(p.item, line.fdcId != null ? foodById?.get(line.fdcId) : undefined, p.note);
       const kind = why ? kindOf(why) : null;
       if (kind && !drop) swappedKinds.add(kind);
-      if (kind === 'sweetener' && drop) swappedKinds.add('dusting');
+      if (kind === 'sweetener' && DUSTING.test(fold(line.raw))) swappedKinds.add('dusting');
       fat = !drop && (kind === 'butter' || kind === 'coconut oil') && value.fdcId === HOUSE_FOODS.oliveOil;
       const word = drop && kind === 'alcohol' ? ALCOHOL.exec(fold(p.item))?.[1] : null;
       if (word) droppedWords.push(word);
@@ -1412,11 +1455,14 @@ export function normalizeRecipe(
   }
 
   // A butter or coconut oil swapped onto olive oil joins the group's own olive-oil line with the
-  // same note, so the list names olive oil once ("for greasing the tin" stays its own line).
+  // same note, so the list names olive oil once ("for greasing the tin" stays its own line). Lines
+  // scored differently (eaten share, cooking, exclusion, proxy) stay apart.
+  const noteOf = (l: NormalizableLine) => fold(parseIngredientLine(l.raw).note).trim();
+  const scoredAlike = (a: NormalizableLine, b: NormalizableLine) =>
+    (a.eatenFraction ?? null) === (b.eatenFraction ?? null) && (a.cooking ?? null) === (b.cooking ?? null) && !!a.exclude === !!b.exclude && !!a.proxyOk === !!b.proxyOk;
   for (const fatLine of swappedFat) {
-    const noteOf = (l: NormalizableLine) => fold(parseIngredientLine(l.raw).note).trim();
     const into = ings.find(
-      (l) => l !== fatLine && !swappedFat.has(l) && l.group === fatLine.group && !l.exclude && /\bolive oil\b/i.test(l.raw) && noteOf(l) === noteOf(fatLine),
+      (l) => l !== fatLine && !swappedFat.has(l) && l.group === fatLine.group && /\bolive oil\b/i.test(l.raw) && noteOf(l) === noteOf(fatLine) && scoredAlike(l, fatLine),
     );
     if (!into || fatLine.grams == null) continue;
     const ip = parseIngredientLine(into.raw);
@@ -1437,6 +1483,7 @@ export function normalizeRecipe(
     const grain = portionGrainLine(parsed, servings);
     const want = servings * MAIN_GRAMS_PER_SERVING;
     const dry = ings.map((l, i) => (l.exclude ? null : dryWeight(parsed[i].grams ?? l.grams, l.fdcId != null ? foodById?.get(l.fdcId) : undefined)));
+    if (grain) dry[grain.index] ??= grain.ing.grams ?? null;
     if (grain && grainIsBase(recipe.title, grain.index, dry, `${ings[grain.index].group ?? ''} ${parsed[grain.index].note ?? ''}`) && Math.abs(grain.ing.grams! - want) > PORTION_TOLERANCE_G) {
       const old = ings[grain.index];
       const p = parseIngredientLine(old.raw);
