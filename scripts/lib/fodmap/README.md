@@ -16,6 +16,8 @@ Every merged food carries seven FODMAP components per 100 g raw food: fructans, 
 
 No table or paper measures the fructans of sauces, broths and stocks, bouillon, curry pastes, pesto, salsa, ketchup or seasoning blends, yet their onion and garlic make them a main fructan source in a dish. `composites.mjs` estimates them by recipe calculation, the rule Liljebo 2020 uses for composite foods: after steps 1–5 give the product its own value, its fructan and GOS each add the product's assumed share of every allium ingredient times that ingredient's value in the pools (the species median per gram of dry matter, at the species' fresh water for a fresh bulb and its dry water for a powder). The values are marked estimated, with source `composite:<rule> (<shares>; base <step 1–5 source>)`. A mixed product never resolves to the onion or garlic species itself ("garlic sauce", "onion relish"), so it neither takes nor lends the plain bulb's value. Free sugars are not adjusted: the tables measure them on the product itself. Names that say the product is made without alliums (low-FODMAP, onion-free, garlic-free) dashi, noodle-soup base, passata and tomato paste, and dishes such as beans in tomato sauce are left out.
 
+A chocolate-coated quark bar (túró rudi, Magija) is filed under sweets, which no dairy step reaches; its lactose is its quark share, about 63 g per 100 g by label, times the plain quark's lactose.
+
 The shares (g of ingredient as it goes in, per 100 g product as sold) come from a typical recipe or from the ingredient order of product labels; each rule in `composites.mjs` names its basis. The main ones:
 
 | Product | Onion | Garlic | Basis |

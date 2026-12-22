@@ -56,9 +56,8 @@ ingredients:
     item: chickpea cooking water
     grams: 100.2
     milliliters: 100
-    fdcId: 174158
+    fdcId: 9000184
     matchConfidence: medium
-    excludeFromNutrition: true
     cooking: raw
   - raw: 25 ml lemon juice
     quantity: 25
@@ -97,15 +96,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1059
-    protein_g: 7.3
-    fat_g: 15.2
+    energyKcal: 259
+    energyKj: 1082
+    protein_g: 7.8
+    fat_g: 15.5
     satFat_g: 2.1
-    carbs_g: 24.2
-    fiber_g: 5.7
+    carbs_g: 24.7
+    fiber_g: 6.1
     sugar_g: 7.7
-    sodium_mg: 499
+    sodium_mg: 579
     availableCarb_g: 18.5
   glycemic:
     gi: 44
@@ -129,51 +128,53 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.8
-    nr: 33.6
-    lim: 12.8
+    nrf: 22
+    nr: 35.8
+    lim: 13.9
     penalties:
-      satFat: 4.1
+      satFat: 4
       freeSugar: 0.1
-      sodium: 8.6
-    coverage: 1
+      sodium: 9.7
+    coverage: 0.85
     energySources:
       - name: "extra virgin olive oil"
         pct: 35
       - name: "chickpeas"
-        pct: 34
+        pct: 33
       - name: "tahini"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 57
+    manganese: 66
     folate: 33
     copper: 32
     thiamin: 15
+    phosphorus: 12
+    zinc: 12
     vitE: 11
-    phosphorus: 11
-    zinc: 11
+    iron: 11
+    magnesium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.306
+    load: 6.4
     ratios:
-      oligos: 5.763
-      fructose: 1.087
+      oligos: 5.85
+      fructose: 1.101
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.992
-      gos_g: 0.384
-      excessFructose_g: 0.163
+      fructan_g: 0.994
+      gos_g: 0.408
+      excessFructose_g: 0.165
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

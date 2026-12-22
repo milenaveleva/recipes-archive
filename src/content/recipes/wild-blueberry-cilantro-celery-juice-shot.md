@@ -66,8 +66,8 @@ ingredients:
     quantity: 0.5
     item: orange, peeled
     note: optional
-    grams: 65
-    fdcId: 169097
+    grams: 43
+    fdcId: 169098
     matchConfidence: high
     cooking: raw
     prep: juiced
@@ -83,16 +83,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 55
-    energyKj: 231
-    protein_g: 1.7
+    energyKcal: 56
+    energyKj: 236
+    protein_g: 1.6
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 10.6
-    fiber_g: 0.6
-    sugar_g: 9.7
+    carbs_g: 11
+    fiber_g: 0.5
+    sugar_g: 9.3
     sodium_mg: 41
-    availableCarb_g: 9.8
+    availableCarb_g: 10.2
   glycemic:
     gi: 53
     gl: 5
@@ -100,7 +100,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 45
   nutriScore:
     grade: B
     points: 1
@@ -108,25 +108,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 99.3
-    nr: 138
-    lim: 38.8
+    nrf: 94.1
+    nr: 130.9
+    lim: 36.8
     penalties:
       satFat: 0.6
-      freeSugar: 35
+      freeSugar: 33
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "wild blueberries"
-        pct: 44
+        pct: 43
       - name: "orange, peeled"
-        pct: 33
+        pct: 34
       - name: "cabbage"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,7 +134,7 @@ nutrition:
   micronutrients:
     manganese: 68
     vitK: 51
-    vitC: 39
+    vitC: 38
     copper: 12
     folate: 11
   processing:
@@ -143,19 +143,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.287
+    load: 3.858
     ratios:
-      oligos: 0.18
-      fructose: 1.823
+      oligos: 0.166
+      fructose: 2.401
       polyols: 1.374
       lactose: 0
     perServing:
-      fructan_g: 0.026
+      fructan_g: 0.023
       gos_g: 0.01
-      excessFructose_g: 0.273
+      excessFructose_g: 0.36
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0.264
@@ -165,7 +165,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

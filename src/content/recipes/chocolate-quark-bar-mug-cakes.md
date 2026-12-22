@@ -17,10 +17,9 @@ ingredients:
     item: chocolate quark bars
     note: Magija, 38 g each
     grams: 114
-    fdcId: 85000070
+    fdcId: 9000182
     matchConfidence: medium
     cooking: microwaved
-    proxyOk: true
   - raw: 200 g whole-wheat flour
     group: Main ingredients
     quantity: 200
@@ -77,27 +76,27 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2389
-    protein_g: 11.8
-    fat_g: 34.1
-    satFat_g: 8.1
-    carbs_g: 59.4
+    energyKcal: 609
+    energyKj: 2547
+    protein_g: 14.5
+    fat_g: 35.1
+    satFat_g: 8.8
+    carbs_g: 63.2
     fiber_g: 7.6
-    sugar_g: 28.3
-    sodium_mg: 169
-    availableCarb_g: 51.8
+    sugar_g: 32
+    sodium_mg: 172
+    availableCarb_g: 55.6
   glycemic:
-    gi: 63
-    gl: 33
+    gi: 64
+    gl: 36
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 86
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -106,60 +105,60 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 10.4
-    nr: 28.3
-    lim: 17.9
+    nrf: 7.9
+    nr: 26.7
+    lim: 18.8
     penalties:
-      satFat: 7.1
-      freeSugar: 9.6
-      sodium: 1.3
-    coverage: 1
+      satFat: 7.2
+      freeSugar: 10.4
+      sodium: 1.2
+    coverage: 0.87
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 36
       - name: "whole-wheat flour"
-        pct: 22
+        pct: 20
       - name: "honey"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 90
     manganese: 81
-    phosphorus: 37
-    magnesium: 32
+    phosphorus: 35
+    magnesium: 31
     selenium: 28
     vitE: 27
     zinc: 23
     iron: 22
-    riboflavin: 16
-    calcium: 14
     vitK: 13
     thiamin: 13
     niacin: 13
-    pantothenicAcid: 10
+    calcium: 13
+    riboflavin: 12
+    potassium: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 88.1
+    ultraProcessedPct: 11.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.646
+    load: 12.522
     ratios:
       oligos: 1.618
       fructose: 11.533
       polyols: 0
-      lactose: 0.608
+      lactose: 0.359
     perServing:
       fructan_g: 0.363
       gos_g: 0.122
       excessFructose_g: 1.73
-      lactose_g: 0.608
+      lactose_g: 0.359
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -168,7 +167,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Swiss Food Composition Database (FSVO)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

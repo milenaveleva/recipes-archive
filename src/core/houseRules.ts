@@ -797,7 +797,7 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   // Quark / túró: plain, semi-fat and semi-skimmed lines sit on the 10 % fat record (typical
   // Hungarian túró); full-fat and low-fat only when the line says so.
   83120174: [{ to: 85000070, when: /\bfull[- ]fat\b|\b40 ?%/i }, { to: 95583803, when: /\blow[- ]fat\b|\blean\b|\bskimmed\b|\bfat[- ]free\b|\b0 ?%/i, unless: /\bsemi[- ]skimmed\b/i }, { to: 91000076 }], // Quark (fat-free) → Quark 10 % fat
-  85000070: [{ to: 91000076, when: /\bquark\b|\btúró\b/i, unless: /\bfull[- ]fat\b|\b40 ?%|\bbars?\b/i }], // full-fat curds → Quark 10 % fat
+  85000070: [{ to: 9000182, when: /\bquark bars?\b|\bmagija\b/i }, { to: 91000076, when: /\bquark\b|\btúró\b/i, unless: /\bfull[- ]fat\b|\b40 ?%|\bbars?\b/i }], // chocolate-coated quark bars; full-fat curds → Quark 10 % fat
   85000071: [{ to: 95583803, when: /\blow[- ]fat\b|\blean\b|\bskimmed\b|\bfat[- ]free\b|\b0 ?%/i, unless: /\bsemi[- ]skimmed\b/i }, { to: 91000076 }], // curds ≤ 10 % fidm
   169813: [{ to: 96122410, when: /\bsmoked\b/i }, { to: 175167 }], // smoked sockeye → Salmon, smoked; a fillet line → Salmon, Atlantic, raw
   171316: [{ to: 88713412, when: /\bstar anise\b/i }], // anise seed → star anise
@@ -828,6 +828,14 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   89000541: [{ to: 84006159, when: /\brapeseed\b/i }], // cooking-oil blend → rapeseed oil
   94730274: [{ to: 172751, when: /\bcroutons?\b/i }], // Seasoned salt → Croutons, plain
   94383025: [{ to: 170580, when: /\bcoconut cream\b/i }], // Coconut milk → coconut cream
+  // A stand-in for a food that has its own record.
+  91006998: [{ to: 9000183, when: /\bparmesan\b/i }], // Nutritional yeast → vegan parmesan
+  174158: [{ to: 9000184, when: /\baquafaba\b|\bchickpea (cooking )?(liquid|water)\b/i, unless: /\bwater or\b/i }], // Water → aquafaba
+  175206: [{ to: 9000184, when: /\baquafaba\b|\bliquid (from|of)\b/i }], // canned chickpeas, solids and liquids → aquafaba
+  171686: [{ to: 89000455, when: /\bbuckthorn\b/i }], // Acerola → sea buckthorn berry
+  169703: [{ to: 88889317, when: /\btteok|\btopokki\b/i }], // brown rice → non-glutinous rice cake (tteok)
+  171597: [{ to: 82011132, when: /\bcurry sauce\b/i }], // marinara sauce → ready curry sauce
+  82011214: [{ to: 82011132, when: /\bcurry sauce\b/i }], // soy cream → ready curry sauce
 };
 
 /**
@@ -838,6 +846,7 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
  */
 export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   170108: 2258590, // Peppers, sweet, red, raw → Peppers, bell, red, raw
+  91004456: 89000455, // Sea Buckthorn (SE-SLV) → Sea buckthorn berry (FI-FINELI)
   168166: 168165, // Raisins, seeded → Raisins, dark, seedless
   168173: 167762, // Strawberries, frozen, unsweetened → Strawberries, raw
   168209: 167755, // Raspberries, frozen, red, unsweetened → Raspberries, raw

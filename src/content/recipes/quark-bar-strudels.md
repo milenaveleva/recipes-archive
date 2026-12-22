@@ -27,7 +27,7 @@ ingredients:
     item: poppy seed quark bars
     note: Magija, 38 g each
     grams: 342
-    fdcId: 85000070
+    fdcId: 9000182
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -52,77 +52,76 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1093
-    protein_g: 5.5
-    fat_g: 15.3
-    satFat_g: 4.9
-    carbs_g: 26.8
+    energyKcal: 337
+    energyKj: 1408
+    protein_g: 10.8
+    fat_g: 17.4
+    satFat_g: 6.3
+    carbs_g: 34.4
     fiber_g: 0.7
-    sugar_g: 10.7
-    sodium_mg: 173
-    availableCarb_g: 26
+    sugar_g: 18
+    sodium_mg: 179
+    availableCarb_g: 33.6
   glycemic:
-    gi: 55
-    gl: 14
-    giBand: low
-    glBand: medium
+    gi: 59
+    gl: 20
+    giBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 27
   nutriScore:
-    grade: D
-    points: 13
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -4.1
-    nr: 15.2
-    lim: 19.3
+    nrf: -9.7
+    nr: 12.5
+    lim: 22.2
     penalties:
-      satFat: 9.3
-      freeSugar: 7.1
-      sodium: 2.9
-    coverage: 1
+      satFat: 9.4
+      freeSugar: 10.5
+      sodium: 2.3
+    coverage: 0.55
     energySources:
-      - name: "filo pastry"
-        pct: 32
-      - name: "extra virgin olive oil"
-        pct: 28
       - name: "poppy seed quark bars"
-        pct: 27
+        pct: 43
+      - name: "filo pastry"
+        pct: 25
+      - name: "extra virgin olive oil"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 12
-    riboflavin: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 56.9
+    ultraProcessedPct: 43.1
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.716
+    load: 4.467
     ratios:
       oligos: 0.528
       fructose: 3.844
       polyols: 0
-      lactose: 1.216
+      lactose: 0.718
     perServing:
       fructan_g: 0.092
       gos_g: 0.067
       excessFructose_g: 0.577
-      lactose_g: 1.216
+      lactose_g: 0.718
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -131,7 +130,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Swiss Food Composition Database (FSVO)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

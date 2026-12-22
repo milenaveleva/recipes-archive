@@ -63,10 +63,9 @@ ingredients:
     unit: g
     item: vegan parmesan
     grams: 50
-    fdcId: 91006998
+    fdcId: 9000183
     matchConfidence: high
     cooking: raw
-    proxyOk: true
   - raw: 6 thin slices whole-wheat baguette
     quantity: 6
     item: thin slices whole-wheat baguette
@@ -106,24 +105,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1208
-    protein_g: 10
-    fat_g: 14.2
-    satFat_g: 2
-    carbs_g: 35.6
-    fiber_g: 12.9
+    energyKcal: 293
+    energyKj: 1227
+    protein_g: 5.4
+    fat_g: 16.5
+    satFat_g: 3.9
+    carbs_g: 35.5
+    fiber_g: 10.6
     sugar_g: 2.5
-    sodium_mg: 105
-    availableCarb_g: 22.7
+    sodium_mg: 233
+    availableCarb_g: 25
   glycemic:
     gi: 40
-    gl: 9
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 26
   nutriScore:
     grade: A
     points: -5
@@ -131,60 +130,60 @@ nutrition:
     version: "2023"
     coverage: 0.14
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 7
-    band: high
-    nrf: 55.5
-    nr: 66.4
-    lim: 10.9
+    score: 6
+    band: moderate
+    nrf: 39.9
+    nr: 55.9
+    lim: 16
     penalties:
-      satFat: 3.4
-      freeSugar: 5.9
-      sodium: 1.6
-    coverage: 0.14
+      satFat: 6.7
+      freeSugar: 5.8
+      sodium: 3.4
+    coverage: 0.12
     energySources:
       - name: "extra virgin olive oil"
         pct: 41
       - name: "beefsteak tomatoes"
         pct: 28
       - name: "vegan parmesan"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 57
     vitK: 28
-    potassium: 20
-    magnesium: 16
+    potassium: 16
     vitE: 14
-    iron: 12
+    magnesium: 13
     manganese: 11
     vitB6: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 79.2
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 78
+    ultraProcessedPct: 12.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.288
+    load: 19.711
     ratios:
-      oligos: 15.062
+      oligos: 15.488
       fructose: 8.448
-      polyols: 0.005
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.948
-      gos_g: 0.082
+      fructan_g: 2.964
+      gos_g: 0.151
       excessFructose_g: 1.267
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -195,7 +194,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

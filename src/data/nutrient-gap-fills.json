@@ -763,6 +763,8 @@
   "9000179": {"cholesterol_mg":[0,"ZERO:plant-food"],"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"vitD_ug":[0,"ZERO:plant-food"],"vitB12_ug":[0,"ZERO:plant-food"]},
   "9000180": {"cholesterol_mg":[0,"ZERO:plant-food"],"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"vitD_ug":[0,"ZERO:plant-food"],"vitB12_ug":[0,"ZERO:plant-food"]},
   "9000181": {"cholesterol_mg":[0,"ZERO:plant-food"],"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"vitD_ug":[0,"ZERO:plant-food"],"vitB12_ug":[0,"ZERO:plant-food"]},
+  "9000183": {"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"]},
+  "9000184": {"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"vitD_ug":[0,"ZERO:plant-food"],"vitB12_ug":[0,"ZERO:plant-food"],"epa_g":[0,"ZERO:plant-food"],"dha_g":[0,"ZERO:plant-food"]},
   "81001002": {"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"vitD_ug":[0,"ZERO:plant-food"],"vitB12_ug":[0,"ZERO:plant-food"]},
   "81001003": {"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"vitD_ug":[0,"ZERO:plant-food"],"vitB12_ug":[0,"ZERO:plant-food"]},
   "81001005": {"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"vitD_ug":[0,"ZERO:plant-food"],"vitB12_ug":[0,"ZERO:plant-food"],"epa_g":[0,"ZERO:plant-food"],"dha_g":[0,"ZERO:plant-food"]},

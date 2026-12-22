@@ -20,10 +20,9 @@ ingredients:
     quantity: 1
     item: pouch (300 g) ready-made creamy curry sauce
     grams: 300
-    fdcId: 171597
+    fdcId: 82011132
     matchConfidence: medium
     cooking: boiled
-    proxyOk: true
   - raw: 1 tbsp sunflower oil
     quantity: 1
     unit: tbsp
@@ -62,91 +61,88 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1253
-    protein_g: 25.7
-    fat_g: 15.9
-    satFat_g: 5.4
-    carbs_g: 12.9
-    fiber_g: 2.9
-    sugar_g: 8.8
-    sodium_mg: 135
-    availableCarb_g: 10
+    energyKcal: 339
+    energyKj: 1418
+    protein_g: 25.1
+    fat_g: 18.4
+    satFat_g: 8.3
+    carbs_g: 18.6
+    fiber_g: 2.1
+    sugar_g: 9.3
+    sodium_mg: 760
+    availableCarb_g: 16.6
   glycemic:
-    gi: 39
-    gl: 4
+    gi: 38
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.5
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 47.8
-    nr: 62.7
-    lim: 14.9
+    score: 3
+    band: low
+    nrf: 25.6
+    nr: 50.1
+    lim: 24.5
     penalties:
-      satFat: 9
-      freeSugar: 3.9
-      sodium: 2
-    coverage: 1
+      satFat: 12.3
+      freeSugar: 2.5
+      sodium: 9.8
+    coverage: 0.52
     energySources:
       - name: "sea fish fillet"
-        pct: 40
+        pct: 36
       - name: "pouch (300 g) ready-made creamy curry sauce"
-        pct: 26
+        pct: 34
       - name: "sunflower oil"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 86
-    vitE: 51
-    niacin: 50
-    vitB6: 42
+    selenium: 83
+    vitE: 55
     vitD: 32
-    vitK: 31
-    phosphorus: 25
-    copper: 22
-    magnesium: 21
-    riboflavin: 19
-    potassium: 19
-    choline: 18
-    manganese: 18
+    vitB6: 27
+    phosphorus: 21
+    magnesium: 19
     pantothenicAcid: 16
     vitB12: 14
-    thiamin: 13
-    iron: 13
-    vitA: 12
+    choline: 14
+    vitK: 13
+    niacin: 13
+    potassium: 13
+    riboflavin: 12
+    iron: 11
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 61.1
+    minimallyProcessedPct: 54
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
+    rating: 8
+    band: high
     lowFodmap: false
-    load: 1.228
+    load: 4.325
     ratios:
-      oligos: 1.133
+      oligos: 4.23
       fructose: 0
       polyols: 0.191
       lactose: 0
     perServing:
-      fructan_g: 0.316
-      gos_g: 0.024
+      fructan_g: 0.822
+      gos_g: 0.038
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.038

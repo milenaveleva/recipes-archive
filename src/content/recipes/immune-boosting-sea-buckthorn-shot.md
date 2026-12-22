@@ -58,31 +58,30 @@ ingredients:
     unit: g
     item: sea buckthorn purée
     grams: 150
-    fdcId: 171686
+    fdcId: 89000455
     matchConfidence: medium
     cooking: raw
-    proxyOk: true
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 538
-    protein_g: 2.1
-    fat_g: 0.8
-    satFat_g: 0.2
-    carbs_g: 28.6
-    fiber_g: 0.8
-    sugar_g: 18.4
-    sodium_mg: 91
-    availableCarb_g: 26.4
+    energyKcal: 139
+    energyKj: 580
+    protein_g: 2.6
+    fat_g: 2.3
+    satFat_g: 0.5
+    carbs_g: 26.6
+    fiber_g: 1
+    sugar_g: 18.1
+    sodium_mg: 88
+    availableCarb_g: 24.2
   glycemic:
-    gi: 41
-    gl: 11
+    gi: 43
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 1
@@ -90,42 +89,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 159.2
-    nr: 191.6
-    lim: 32.4
+    nrf: 127.9
+    nr: 158.7
+    lim: 30.9
     penalties:
-      satFat: 0.7
-      freeSugar: 28.6
-      sodium: 3.1
+      satFat: 1.9
+      freeSugar: 26.1
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 45
+        pct: 42
       - name: "carrots"
-        pct: 20
+        pct: 19
       - name: "ginger root"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 937
-    vitA: 71
-    copper: 23
+    vitC: 91
+    vitA: 73
     vitK: 20
+    copper: 18
+    vitE: 16
     vitB6: 14
     potassium: 14
-    pantothenicAcid: 12
     manganese: 12
-    riboflavin: 11
-    folate: 11
-    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -135,18 +131,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.839
+    load: 30.86
     ratios:
-      oligos: 1.25
-      fructose: 28.977
-      polyols: 3.237
+      oligos: 0.965
+      fructose: 28.119
+      polyols: 2.259
       lactose: 0
     perServing:
-      fructan_g: 0.238
+      fructan_g: 0.181
       gos_g: 0.012
-      excessFructose_g: 4.347
+      excessFructose_g: 4.218
       lactose_g: 0
-      sorbitol_g: 0.753
+      sorbitol_g: 0.362
       mannitol_g: 0.542
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -156,6 +152,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

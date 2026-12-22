@@ -53,7 +53,7 @@ ingredients:
     item: curry sauce
     note: plant-based cooking cream with curry powder
     grams: 150
-    fdcId: 82011214
+    fdcId: 82011132
     matchConfidence: medium
     proxyOk: true
     cooking: baked
@@ -75,91 +75,91 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1236
-    protein_g: 13.5
-    fat_g: 12.3
-    satFat_g: 2.1
-    carbs_g: 35.6
-    fiber_g: 7.5
-    sugar_g: 5.6
-    sodium_mg: 39
-    availableCarb_g: 25.9
+    energyKcal: 267
+    energyKj: 1119
+    protein_g: 12.7
+    fat_g: 7.9
+    satFat_g: 2.2
+    carbs_g: 39.3
+    fiber_g: 8
+    sugar_g: 7.1
+    sodium_mg: 197
+    availableCarb_g: 29.1
   glycemic:
-    gi: 59
-    gl: 15
+    gi: 61
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 67.6
-    nr: 71.7
-    lim: 4
+    nrf: 67.8
+    nr: 76
+    lim: 8.1
     penalties:
-      satFat: 3.5
-      freeSugar: 0
-      sodium: 0.6
-    coverage: 1
+      satFat: 4.2
+      freeSugar: 0.8
+      sodium: 3.2
+    coverage: 0.86
     energySources:
       - name: "whole-wheat self-raising flour"
-        pct: 44
-      - name: "curry sauce"
-        pct: 19
+        pct: 48
       - name: "plant-based cooking cream"
+        pct: 14
+      - name: "head cauliflower"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 74
+    manganese: 71
     vitC: 70
-    copper: 34
-    vitE: 27
-    pantothenicAcid: 25
-    vitK: 24
-    folate: 24
-    vitB6: 23
+    copper: 30
+    pantothenicAcid: 24
     selenium: 23
-    phosphorus: 22
-    magnesium: 21
-    thiamin: 19
-    zinc: 18
+    vitK: 22
+    vitB6: 22
+    folate: 22
+    vitE: 21
+    magnesium: 20
+    phosphorus: 20
+    thiamin: 18
     riboflavin: 17
+    zinc: 17
     niacin: 16
     choline: 15
     potassium: 15
     iron: 14
   processing:
-    minimallyProcessedPct: 67.8
-    ultraProcessedPct: 32.2
-    band: highly-processed
+    minimallyProcessedPct: 74.9
+    ultraProcessedPct: 25.1
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.285
+    load: 24.402
     ratios:
-      oligos: 3.687
+      oligos: 3.92
       fructose: 0.89
       polyols: 21.128
       lactose: 0.848
     perServing:
-      fructan_g: 0.548
-      gos_g: 0.355
+      fructan_g: 0.715
+      gos_g: 0.235
       excessFructose_g: 0.133
       lactose_g: 0.848
       sorbitol_g: 0

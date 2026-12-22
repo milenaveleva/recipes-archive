@@ -17,10 +17,9 @@ ingredients:
     item: chocolate-coated quark bars
     note: Magija, 38 g each
     grams: 152
-    fdcId: 85000070
+    fdcId: 9000182
     matchConfidence: medium
     cooking: raw
-    proxyOk: true
   - raw: 50 ml plant-based cooking cream
     group: Main ingredients
     quantity: 50
@@ -43,76 +42,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 512
-    protein_g: 3.4
-    fat_g: 11.3
-    satFat_g: 3.2
-    carbs_g: 2
+    energyKcal: 173
+    energyKj: 722
+    protein_g: 6.9
+    fat_g: 12.7
+    satFat_g: 4.2
+    carbs_g: 7
     fiber_g: 0
-    sugar_g: 1.6
-    sodium_mg: 20
-    availableCarb_g: 2
+    sugar_g: 6.5
+    sodium_mg: 24
+    availableCarb_g: 7
   glycemic:
-    gi: 10
-    gl: 0
-    giBand: low
+    gi: 57
+    gl: 4
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: 0.9
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 20.1
-    nr: 33.9
-    lim: 13.8
+    nrf: 5.7
+    nr: 25
+    lim: 19.2
     penalties:
-      satFat: 13.1
-      freeSugar: 0
-      sodium: 0.7
-    coverage: 1
+      satFat: 12.1
+      freeSugar: 6.6
+      sodium: 0.6
+    coverage: 0.66
     energySources:
-      - name: "plant-based whipping cream"
-        pct: 52
       - name: "chocolate-coated quark bars"
-        pct: 38
+        pct: 56
+      - name: "plant-based whipping cream"
+        pct: 37
       - name: "plant-based cooking cream"
-        pct: 10
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 18
   processing:
-    minimallyProcessedPct: 37.9
-    ultraProcessedPct: 62.1
+    minimallyProcessedPct: 0
+    ultraProcessedPct: 100
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.458
+    load: 1.292
     ratios:
       oligos: 1.053
       fructose: 0
       polyols: 0
-      lactose: 0.811
+      lactose: 0.479
     perServing:
       fructan_g: 0.041
       gos_g: 0.17
       excessFructose_g: 0
-      lactose_g: 0.811
+      lactose_g: 0.479
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -120,7 +119,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Swiss Food Composition Database (FSVO)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

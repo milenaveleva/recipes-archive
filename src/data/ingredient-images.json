@@ -2273,7 +2273,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "171597": {
-    "item": "pouch (300 g) ready-made creamy curry sauce",
+    "item": "marinara sauce",
     "image": "171597.webp",
     "file": "File:BV Whiskey Bar and Grill - April 2025 - Sarah Stierch 03.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:BV_Whiskey_Bar_and_Grill_-_April_2025_-_Sarah_Stierch_03.jpg",
@@ -2298,15 +2298,6 @@
     "author": "Ocdp",
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-  },
-  "171686": {
-    "item": "sea buckthorn purée",
-    "image": "171686.webp",
-    "file": "File:Malpighia glabra blossom and unripe fruits.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Malpighia_glabra_blossom_and_unripe_fruits.jpg",
-    "author": "Eric Gaba (Sting - fr:Sting)",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "171688": {
     "item": "apples",
@@ -4479,14 +4470,32 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
-  "81001131": {
-    "item": "popcorn kernels",
-    "image": "81001131.webp",
-    "file": "File:Kernels Popcorn, Scarborough Town Centre (54580911146).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Kernels_Popcorn,_Scarborough_Town_Centre_(54580911146).jpg",
-    "author": "Glenn Samonte - Own Work",
-    "licence": "CC BY 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+  "9000182": {
+    "item": "chocolate-coated quark bars",
+    "image": "9000182.webp",
+    "file": "File:Turo Rudi - Broken in half.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Turo_Rudi_-_Broken_in_half.jpg",
+    "author": "Gargaj / Conspiracy",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "9000183": {
+    "item": "vegan parmesan",
+    "image": "9000183.webp",
+    "file": "File:Vegan Pine Nut Parmesan (5573433262).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vegan_Pine_Nut_Parmesan_(5573433262).jpg",
+    "author": "Veganbaking.net from USA",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "9000184": {
+    "item": "chickpea cooking water",
+    "image": "9000184.webp",
+    "file": "File:Aquafaba 20210907 ubt.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aquafaba_20210907_ubt.jpg",
+    "author": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "81001157": {
     "item": "brown rice flour",
@@ -4949,6 +4958,15 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "82011132": {
+    "item": "curry sauce",
+    "image": "82011132.webp",
+    "file": "File:Curry in earthen pot.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Curry_in_earthen_pot.jpg",
+    "author": "Yashvi M",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
   "82011194": {
     "item": "shrimp paste",
     "image": "82011194.webp",
@@ -5280,15 +5298,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
-  "83120174": {
-    "item": "quark",
-    "image": "83120174.webp",
-    "file": "File:Skimmed milk quark on spoon.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Skimmed_milk_quark_on_spoon.jpg",
-    "author": "SKopp",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "83120354": {
     "item": "blue cheese",
     "image": "83120354.webp",
@@ -5581,15 +5590,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
-  "84005181": {
-    "item": "green lentils",
-    "image": "84005181.webp",
-    "file": "File:3 types of lentil.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:3_types_of_lentil.jpg",
-    "author": "User:Justinc",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
-  },
   "84005702": {
     "item": "Thai chilli paste",
     "image": "84005702.webp",
@@ -5760,15 +5760,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "84007608": {
-    "item": "watermelon radish",
-    "image": "84007608.webp",
-    "file": "File:Chinese radish p1150393.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Chinese_radish_p1150393.jpg",
-    "author": "David Monniaux",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-  },
   "84007612": {
     "item": "rambutans",
     "image": "84007612.webp",
@@ -5895,7 +5886,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
   "85000070": {
-    "item": "chocolate-coated quark bars",
+    "item": "full-fat quark",
     "image": "85000070.webp",
     "file": "File:Breakfast with quark and nuts 2015.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Breakfast_with_quark_and_nuts_2015.jpg",
@@ -6018,15 +6009,6 @@
     "author": "yoyo",
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-  },
-  "86000878": {
-    "item": "white asparagus",
-    "image": "86000878.webp",
-    "file": "File:Cooked white asparagus.png",
-    "source": "https://commons.wikimedia.org/wiki/File:Cooked_white_asparagus.png",
-    "author": "Necator",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "86001061": {
     "item": "snow peas",
@@ -6302,6 +6284,15 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "88889317": {
+    "item": "brown-rice cakes",
+    "image": "88889317.webp",
+    "file": "File:Garae-tteok.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Garae-tteok.jpg",
+    "author": "Sulkkun",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "88935404": {
     "item": "red rice",
     "image": "88935404.webp",
@@ -6442,6 +6433,15 @@
     "file": "File:Berberis thunbergii berries.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Berberis_thunbergii_berries.jpg",
     "author": "Petritap",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "89000455": {
+    "item": "sea buckthorn purée",
+    "image": "89000455.webp",
+    "file": "File:Hippophaë-rhamnoides-fruits2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippopha%C3%AB-rhamnoides-fruits2.jpg",
+    "author": "Sten Porse",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },

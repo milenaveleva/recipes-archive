@@ -46,67 +46,67 @@ ingredients:
     quantity: 2
     unit: medium
     item: oranges
-    grams: 260
-    fdcId: 169097
+    grams: 171
+    fdcId: 169098
     matchConfidence: high
     cooking: raw
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 344
-    protein_g: 2.4
+    energyKcal: 84
+    energyKj: 353
+    protein_g: 2.2
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 17.5
-    fiber_g: 0.4
-    sugar_g: 8.8
-    sodium_mg: 6
-    availableCarb_g: 17.1
+    carbs_g: 18.2
+    fiber_g: 0.3
+    sugar_g: 8
+    sodium_mg: 7
+    availableCarb_g: 17.8
   glycemic:
     gi: 60
-    gl: 10
+    gl: 11
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 49
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 8
     band: high
-    nrf: 79.4
-    nr: 101.8
-    lim: 22.4
+    nrf: 72.9
+    nr: 93
+    lim: 20.1
     penalties:
       satFat: 0.7
-      freeSugar: 21.4
-      sodium: 0.3
+      freeSugar: 19
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "oranges"
-        pct: 44
+        pct: 46
       - name: "fresh ginger"
-        pct: 25
+        pct: 24
       - name: "cloves garlic"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 54
-    copper: 19
-    vitB6: 16
-    manganese: 15
+    vitC: 51
+    copper: 18
+    vitB6: 15
+    manganese: 14
     thiamin: 10
   processing:
     minimallyProcessedPct: 100
@@ -117,16 +117,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.906
+    load: 13.448
     ratios:
-      oligos: 12.099
-      fructose: 1.615
+      oligos: 12.069
+      fructose: 2.758
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.371
+      fructan_g: 2.365
       gos_g: 0.049
-      excessFructose_g: 0.242
+      excessFructose_g: 0.414
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -27,10 +27,9 @@ ingredients:
     item: chocolate-coated quark bars
     note: Magija, 38 g each
     grams: 418
-    fdcId: 85000070
+    fdcId: 9000182
     matchConfidence: medium
     cooking: raw
-    proxyOk: true
   - raw: 250 g fresh strawberries
     group: Main ingredients
     quantity: 250
@@ -52,77 +51,76 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
-    protein_g: 3.8
-    fat_g: 29.3
-    satFat_g: 7.8
-    carbs_g: 5.7
+    energyKcal: 402
+    energyKj: 1680
+    protein_g: 11.2
+    fat_g: 32.2
+    satFat_g: 9.8
+    carbs_g: 16.2
     fiber_g: 0.6
-    sugar_g: 3.2
-    sodium_mg: 16
-    availableCarb_g: 5.1
+    sugar_g: 13.2
+    sodium_mg: 24
+    availableCarb_g: 15.5
   glycemic:
-    gi: 31
-    gl: 2
-    giBand: low
+    gi: 61
+    gl: 9
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 11
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 10.8
-    nr: 24.2
-    lim: 13.4
+    nrf: 0.4
+    nr: 18.7
+    lim: 18.3
     penalties:
-      satFat: 13.1
-      freeSugar: 0
-      sodium: 0.2
-    coverage: 1
+      satFat: 12.2
+      freeSugar: 5.8
+      sodium: 0.3
+    coverage: 0.52
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 63
       - name: "chocolate-coated quark bars"
-        pct: 32
+        pct: 50
+      - name: "extra virgin olive oil"
+        pct: 46
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 22
-    vitC: 21
-    riboflavin: 13
+    vitE: 21
+    vitC: 20
     vitK: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 50.4
+    ultraProcessedPct: 49.6
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.151
+    load: 1.467
     ratios:
       oligos: 0.021
       fructose: 0.938
       polyols: 0
-      lactose: 1.672
+      lactose: 0.988
     perServing:
       fructan_g: 0.005
       gos_g: 0.001
       excessFructose_g: 0.141
-      lactose_g: 1.672
+      lactose_g: 0.988
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -130,7 +128,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Swiss Food Composition Database (FSVO)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

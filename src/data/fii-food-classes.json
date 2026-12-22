@@ -6415,6 +6415,13 @@
    "fv": true,
    "age": "produce"
   },
+  "9000182": {
+   "fs": 1,
+   "fsRule": "sweetener"
+  },
+  "9000184": {
+   "age": "starch"
+  },
   "81001002": {
    "fs": 0,
    "fsRule": "intact-plant",

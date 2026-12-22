@@ -50,30 +50,29 @@ ingredients:
     item: chocolate-coated quark bars
     note: Magija, 38 g each
     grams: 114
-    fdcId: 85000070
+    fdcId: 9000182
     matchConfidence: medium
     cooking: raw
-    proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 865
-    energyKj: 3618
-    protein_g: 20.3
-    fat_g: 53.7
-    satFat_g: 14.8
-    carbs_g: 78.6
+    energyKcal: 1091
+    energyKj: 4565
+    protein_g: 36.3
+    fat_g: 59.8
+    satFat_g: 19.2
+    carbs_g: 101.4
     fiber_g: 9
-    sugar_g: 44.9
-    sodium_mg: 261
-    availableCarb_g: 69.6
+    sugar_g: 66.7
+    sodium_mg: 279
+    availableCarb_g: 92.4
   glycemic:
-    gi: 60
-    gl: 42
+    gi: 63
+    gl: 59
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 43
   nutriScore:
     grade: D
     points: 9
@@ -81,69 +80,66 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.4
-    nr: 38.4
-    lim: 11
+    score: 2
+    band: poor
+    nrf: 15.6
+    nr: 31.1
+    lim: 15.5
     penalties:
-      satFat: 8.6
-      freeSugar: 1.1
-      sodium: 1.3
-    coverage: 1
+      satFat: 8.8
+      freeSugar: 5.6
+      sodium: 1.1
+    coverage: 0.89
     energySources:
-      - name: "plant-based cooking cream"
-        pct: 35
-      - name: "oat milk"
-        pct: 26
       - name: "chocolate-coated quark bars"
-        pct: 24
+        pct: 40
+      - name: "plant-based cooking cream"
+        pct: 28
+      - name: "oat milk"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 132
-    vitE: 104
+    vitE: 101
     copper: 56
     vitC: 48
-    vitA: 34
-    phosphorus: 34
-    riboflavin: 31
-    folate: 30
-    pantothenicAcid: 28
-    thiamin: 26
-    magnesium: 25
-    vitB12: 18
-    potassium: 18
+    folate: 26
+    thiamin: 24
+    phosphorus: 24
+    magnesium: 23
+    pantothenicAcid: 22
+    potassium: 20
+    iron: 18
     vitK: 17
-    zinc: 17
-    calcium: 15
-    iron: 15
-    vitB6: 14
-    niacin: 10
+    vitA: 14
+    zinc: 14
+    vitB6: 12
+    calcium: 11
   processing:
-    minimallyProcessedPct: 38.6
-    ultraProcessedPct: 61.4
+    minimallyProcessedPct: 11.5
+    ultraProcessedPct: 88.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.957
+    load: 9.21
     ratios:
       oligos: 5.633
       fructose: 5
       polyols: 0
-      lactose: 3.648
+      lactose: 2.155
     perServing:
       fructan_g: 0.399
       gos_g: 0.844
       excessFructose_g: 0.75
-      lactose_g: 3.648
+      lactose_g: 2.155
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

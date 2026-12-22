@@ -30,11 +30,9 @@ ingredients:
     item: aquafaba
     note: liquid from canned chickpeas
     grams: 180
-    fdcId: 174158
+    fdcId: 9000184
     matchConfidence: medium
-    excludeFromNutrition: true
     cooking: raw
-    proxyOk: true
   - raw: 35 g honey
     quantity: 35
     unit: g
@@ -55,16 +53,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1154
-    protein_g: 3.3
-    fat_g: 17.3
-    satFat_g: 9.8
-    carbs_g: 27.3
-    fiber_g: 4.4
+    energyKcal: 286
+    energyKj: 1195
+    protein_g: 4.3
+    fat_g: 17.7
+    satFat_g: 9.9
+    carbs_g: 28.1
+    fiber_g: 5.2
     sugar_g: 17.6
-    sodium_mg: 16
-    availableCarb_g: 22.9
+    sodium_mg: 160
+    availableCarb_g: 23
   glycemic:
     gi: 51
     gl: 12
@@ -75,58 +73,58 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 18
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1.1
-    band: pro-inflammatory
+    score: 1
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -0.6
-    nr: 29.7
-    lim: 30.3
+    nrf: 2.1
+    nr: 33.5
+    lim: 31.5
     penalties:
-      satFat: 17.8
-      freeSugar: 12.2
-      sodium: 0.3
-    coverage: 1
+      satFat: 17.3
+      freeSugar: 11.8
+      sodium: 2.4
+    coverage: 0.61
     energySources:
       - name: "vegan dark chocolate"
-        pct: 87
+        pct: 84
       - name: "honey"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 80
-    manganese: 35
-    iron: 27
-    magnesium: 22
-    zinc: 12
-    phosphorus: 10
+    copper: 81
+    manganese: 51
+    iron: 30
+    magnesium: 25
+    zinc: 16
+    phosphorus: 13
   processing:
-    minimallyProcessedPct: 9.6
-    ultraProcessedPct: 90.4
+    minimallyProcessedPct: 9.3
+    ultraProcessedPct: 87.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.161
+    load: 3.157
     ratios:
-      oligos: 0.051
-      fructose: 1.135
+      oligos: 0.207
+      fructose: 3.053
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.008
-      gos_g: 0.007
-      excessFructose_g: 0.454
+      fructan_g: 0.012
+      gos_g: 0.05
+      excessFructose_g: 0.458
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

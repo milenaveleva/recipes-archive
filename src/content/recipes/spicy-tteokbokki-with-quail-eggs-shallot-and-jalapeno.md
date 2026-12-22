@@ -21,8 +21,8 @@ ingredients:
     unit: g
     item: brown-rice cakes
     note: tteok
-    grams: 250
-    fdcId: 169703
+    grams: 400
+    fdcId: 88889317
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -142,49 +142,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1485
-    protein_g: 9.3
-    fat_g: 9.8
-    satFat_g: 1.7
-    carbs_g: 57.5
-    fiber_g: 3.3
-    sugar_g: 5.8
-    sodium_mg: 743
-    availableCarb_g: 54.2
+    energyKcal: 344
+    energyKj: 1438
+    protein_g: 8.5
+    fat_g: 8.4
+    satFat_g: 1.5
+    carbs_g: 59.5
+    fiber_g: 1.6
+    sugar_g: 5.5
+    sodium_mg: 802
+    availableCarb_g: 57.9
   glycemic:
-    gi: 67
-    gl: 36
-    giBand: medium
+    gi: 55
+    gl: 31
+    giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 4
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 13.8
-    nr: 27.1
-    lim: 13.3
+    nrf: 5.3
+    nr: 19.4
+    lim: 14.1
     penalties:
-      satFat: 2.4
+      satFat: 2.2
       freeSugar: 1.8
-      sodium: 9.1
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "brown-rice cakes"
-        pct: 65
+        pct: 63
       - name: "quail eggs"
         pct: 10
       - name: "rapeseed oil"
@@ -192,24 +192,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 85
-    selenium: 34
-    thiamin: 28
-    niacin: 27
-    copper: 26
-    vitB6: 25
-    riboflavin: 21
-    magnesium: 21
-    phosphorus: 21
-    pantothenicAcid: 19
     vitK: 17
-    zinc: 17
+    riboflavin: 17
+    selenium: 14
     vitB12: 13
-    choline: 12
-    iron: 12
-    vitE: 10
+    iron: 11
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,9 +206,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.742
+    load: 9.74
     ratios:
-      oligos: 9.105
+      oligos: 9.103
       fructose: 1.27
       polyols: 0.005
       lactose: 0

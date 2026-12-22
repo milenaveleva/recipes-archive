@@ -350,6 +350,19 @@ for (const f of targets) {
   delete rec.floor;
 }
 
+// --- a chocolate-coated quark bar (túró rudi, Magija) is filed under sweets, so no dairy step
+// reaches it: its lactose is its quark share (about 63 % by label) times the plain quark's.
+const CURD_BAR = /\bquark bar\b|\bcurd snack\b|\btúró rudi\b|\bmagija\b/i;
+const QUARK_ID = 91000076;
+const QUARK_SHARE = 0.63;
+for (const f of targets) {
+  if (!CURD_BAR.test(f.name) || f.per100g.lactose_g != null || !out[QUARK_ID]) continue;
+  const rec = out[f.fdcId];
+  rec.v.lactose_g = r4(QUARK_SHARE * out[QUARK_ID].v.lactose_g);
+  rec.q.lactose_g = 'estimated';
+  rec.s.lactose_g = `composite:curd-bar (quark ${QUARK_SHARE * 100} g per 100 g; quark ${QUARK_ID})`;
+}
+
 // --- mixed products with onion or garlic: add the allium ingredients' share
 const COMPOSITE_FIELDS = ['fructan_g', 'gos_g'];
 /** g of a field per 100 g of an allium ingredient (composites.mjs INGREDIENTS), from its species pool, else the onion family's. */
