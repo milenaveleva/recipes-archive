@@ -12,6 +12,36 @@ Every merged food carries seven FODMAP components per 100 g raw food: fructans, 
 4. **None by nature** (estimated): lactose outside dairy, and fructans, GOS and polyols in animal foods, fats and oils, plain sugars, salt, water and spirits, and purified isolates and starches (protein isolates, arrowroot, psyllium). Plant-based dairy substitutes are plant foods, not dairy.
 5. **Category default** (estimated): the median per gram of dry matter over the food's USDA category, the onion family and inulin roots left out as outliers.
 
+### Mixed products made with onion or garlic
+
+No table or paper measures the fructans of sauces, broths and stocks, bouillon, curry pastes, pesto, salsa, ketchup or seasoning blends, yet their onion and garlic make them a main fructan source in a dish. `composites.mjs` estimates them by recipe calculation, the rule Liljebo 2020 uses for composite foods: after steps 1–5 give the product its own value, its fructan and GOS each add the product's assumed share of every allium ingredient times that ingredient's value in the pools (the species median per gram of dry matter, at the species' fresh water for a fresh bulb and its dry water for a powder). The values are marked estimated, with source `composite:<rule> (<shares>; base <step 1–5 source>)`. A mixed product never resolves to the onion or garlic species itself ("garlic sauce", "onion relish"), so it neither takes nor lends the plain bulb's value. Free sugars are not adjusted: the tables measure them on the product itself. Names that say the product is made without alliums (low-FODMAP, onion-free, garlic-free) dashi, noodle-soup base, passata and tomato paste, and dishes such as beans in tomato sauce are left out.
+
+The shares (g of ingredient as it goes in, per 100 g product as sold) come from a typical recipe or from the ingredient order of product labels; each rule in `composites.mjs` names its basis. The main ones:
+
+| Product | Onion | Garlic | Basis |
+|---|---|---|---|
+| Broth, stock, bouillon made up to strength; soup | 3 g | 0.3 g | recipe: about 1 part mirepoix (half onion) to 12 parts water, strained; the water-soluble fructans stay in the liquid |
+| Bouillon cube, powder, paste | 4 g powder | 1 g powder | label: onion powder 2–5 % |
+| Thai curry paste | 12 g shallot | 8 g | recipe: chili, shallot, garlic, lemongrass, galangal |
+| Indian curry paste | 5 g | 5 g | recipe |
+| Indian curry and simmer sauces | 8 g | 1.5 g | recipe: onion-based gravy |
+| Pesto | – | 2 g | recipe: 1–2 cloves per 100 g basil |
+| Salsa, taco sauce | 8 g | 1 g | label |
+| Ketchup | 0.4 g powder | 0.1 g powder | label: after salt and spices |
+| Italian tomato and pasta sauces | 5 g | 1 g | recipe |
+| US canned tomato sauce | 0.3 g powder | 0.1 g powder | label |
+| Worcestershire, tonkatsu, okonomiyaki sauce | 3 g | 1 g | label |
+| Barbecue, steak, burger sauce | 0.5 g powder | 0.3 g powder | label |
+| Aioli, rouille, garlic sauce | – | 5 g | recipe: about 4 cloves per 250 g |
+| Harissa; sriracha, sweet chili sauce | – | 5 g; 4 g | recipe; label |
+| Hoisin; teriyaki; gochujang | –; –; 1 g | 2 g; 1 g; 1 g | label |
+| Hummus, tzatziki | – | 1.5 g | recipe |
+| Wine and shallot sauces, béarnaise | 3 g shallot | – | recipe |
+| Taco seasoning; Cajun seasoning | 10 g powder | 8 g; 10 g powder | recipe |
+| US chili powder blend | – | 5 g powder | label |
+| Onion salt; garlic salt | 25 g powder; – | –; 25 g powder | recipe: 3 parts salt to 1 part powder |
+| Ginger-garlic paste | – | 50 g | recipe: equal parts ginger and garlic |
+
 `scripts/import-fodmap-open.mjs` converts the two compilations that ship as data files (IFCT 2017, the FiberTAG repertoire) into source files; the others are transcribed by hand from the papers' tables.
 
 ## Literature sources
@@ -49,7 +79,7 @@ Each file in `sources/` holds one publication's per-food values.
 - **Ferjančič, B., Korošec, M., Kočevar Baloh, A., Bertoncelj, J.** (2024). *Fructan content in most commonly consumed Slovenian foods and estimation of daily fructan consumption*. Frontiers in Nutrition 11:1446771. https://doi.org/10.3389/fnut.2024.1446771
 - **Pejcz, E., Wojciechowicz-Budzisz, A., Spychaj, R., Gil, Z., Harasym, J.** (2024). *Fructan concentrations in cooked cereal grains as a nutritional consideration for low-FODMAP diet*. Molecules 29(2):282. https://doi.org/10.3390/molecules29020282
 - **Pitsch, J., Sandner, G., Huemer, J., Huemer, M., Huemer, S., Weghuber, J.** (2021). *FODMAP fingerprinting of bakery products and sourdoughs: quantitative assessment and content reduction through fermentation*. Foods 10(4):894. https://doi.org/10.3390/foods10040894 — Austrian breads and flours (FOS fractions and free fructose), CC BY 4.0.
-- **Liljebo, T., Störsrud, S., Andreasson, A.** (2020). *Presence of FODMAPs in commonly eaten foods: extension of a database to indicate dietary FODMAP content and calculation of intake in the general population from food diary data*. BMC Nutrition 6:47. https://doi.org/10.1186/s40795-020-00374-3 — the compiler rules (same food in another form, botanical family, none by nature).
+- **Liljebo, T., Störsrud, S., Andreasson, A.** (2020). *Presence of FODMAPs in commonly eaten foods: extension of a database to indicate dietary FODMAP content and calculation of intake in the general population from food diary data*. BMC Nutrition 6:47. https://doi.org/10.1186/s40795-020-00374-3 — the compiler rules (same food in another form, botanical family, none by nature, recipe calculation for composite foods).
 - **Neyrinck, A.M., et al.** (2020). *Development of a repertoire and a food frequency questionnaire for estimating dietary fiber intake considering prebiotics: input from the FiberTAG project*. Nutrients 12(9):2824. https://doi.org/10.3390/nu12092824 — Table S2, CC BY 4.0.
 - **Pejcz, E., Spychaj, R., Gil, Z.** (2020). *Technological methods for reducing the content of fructan in rye bread*. European Food Research and Technology 246:1839–1846. https://doi.org/10.1007/s00217-020-03537-5 — rye flours and breads, total fructan, CC BY 4.0.
 - **Pejcz, E., Spychaj, R., Gil, Z.** (2019). *Technological methods for reducing the content of fructan in wheat bread*. Foods 8(12):663. https://doi.org/10.3390/foods8120663 — wheat flours, yeast and sourdough breads, total fructan, CC BY 4.0.
