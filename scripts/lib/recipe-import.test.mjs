@@ -28,3 +28,10 @@ describe('normalizeEn keeps the entry fields on a line the house rules rewrite',
     expect(out.ingredients[1].forceGrams).toBeGreaterThan(0);
   });
 });
+
+describe('normalizeEn reads a reworded line by its item and note', () => {
+  it('keeps the food hint on "200 g flour, whole-wheat (≈ 1½ cups)"', () => {
+    const out = normalizeEn(en([{ en: '200 g flour, whole-wheat (≈ 1½ cups)', food: 'whole-wheat flour' }], { title: 'Bread', course: 'Side Dish' }), house, foodById, null).en;
+    expect(out.ingredients[0]).toMatchObject({ en: '200 g flour, whole-wheat', food: 'whole-wheat flour' });
+  });
+});

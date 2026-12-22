@@ -170,7 +170,7 @@ export function normalizeEn(en, house, foodById, addLib) {
     const entry = {};
     for (const f of ORIGINAL_FIELDS) if (orig?.[f]) entry[f] = orig[f];
     Object.assign(entry, { en: line.raw, group: line.group });
-    if (orig?.food && line.fdcId == null && !house.forbiddenReason(orig.en, foodById.get(orig.fdcId))) entry.food = orig.food;
+    if (orig?.food && line.fdcId == null && !house.lineForbiddenReason(orig.en, foodById.get(orig.fdcId))) entry.food = orig.food;
     if (line.fdcId != null) entry.fdcId = line.fdcId;
     if (line.grams != null) entry.forceGrams = line.grams;
     if (line.cooking) entry.cooking = line.cooking;

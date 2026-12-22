@@ -739,3 +739,70 @@ describe('meat words in dish and shape names', () => {
     expect(meatSuggestions('Serve with roast goose.')).toEqual(['goose']);
   });
 });
+
+describe('code-review regressions on the house-rule swaps', () => {
+  const fix = (raw: string) => normalizeIngredient({ raw }, { foodById }).value;
+
+  it('drops a sugar line only when all of it is for dusting', () => {
+    expect(fix('100 g sugar, plus extra for dusting')).toMatchObject({ raw: '75 g honey', fdcId: HOUSE_FOODS.honey, grams: 75 });
+    expect(fix('100 g sugar, plus extra for dusting').drop).toBeUndefined();
+    expect(fix('icing sugar, for dusting').drop).toBe(true);
+    const r = normalizeRecipe(
+      main([{ raw: '100 g sugar, plus extra for dusting' }], { title: 'Sponge', course: 'Dessert', steps: ['Dust with icing sugar.'] }),
+      foodById,
+    );
+    expect(r.value.ingredients.map((l) => l.raw)).toEqual(['75 g honey']);
+    expect(r.value.steps).toEqual(['Drizzle with a little honey.']);
+  });
+
+  it('lets a bake or stuffed-vegetable title win over a grain group that is not a side', () => {
+    const bake = normalizeRecipe(main([{ raw: '200 g whole-wheat penne, dry', group: 'Pasta' }, { raw: '300 g spinach', group: 'Sauce' }], { title: 'Spinach pasta bake' }), foodById);
+    expect(bake.value.ingredients[0].raw).toBe('200 g whole-wheat penne, dry');
+    const peppers = normalizeRecipe(main([{ raw: '150 g brown rice, dry', group: 'For the rice filling' }, { raw: '600 g peppers' }], { title: 'Stuffed peppers' }), foodById);
+    expect(peppers.value.ingredients[0].raw).toBe('150 g brown rice, dry');
+    expect(codes(recipeOf(main([{ raw: '150 g brown rice, dry', group: 'For the rice filling', fdcId: HOUSE_FOODS.brownRice }, { raw: '600 g peppers' }], { title: 'Stuffed peppers' })))).not.toContain('PORTION_80');
+    // A side group still counts under a bake title.
+    const side = normalizeRecipe(main([{ raw: '600 g aubergine' }, { raw: '200 g brown rice, dry', group: 'To serve' }], { title: 'Aubergine bake' }), foodById);
+    expect(side.value.ingredients[1].raw).toBe('320 g brown rice, dry');
+  });
+
+  it('auto-fixes a white rice named only by its variety', () => {
+    expect(fix('300 g basmati').raw).toBe('300 g brown basmati rice');
+    expect(fix('250 g arborio').raw).toBe('250 g brown arborio rice');
+    expect(fix('200 g jasmine').raw).toBe('200 g brown jasmine rice');
+    expect(fix('250 g carnaroli').raw).toBe('250 g brown carnaroli rice');
+    const p = parseIngredientLine(fix('300 g basmati').raw);
+    expect(forbiddenReason(p.item, undefined, p.note)).toBeNull();
+  });
+
+  it('reads a note starting with a purpose-like word as descriptive ("organic", "toasted")', () => {
+    expect(forbiddenReason('flour', undefined, 'organic whole-wheat')).toBeNull();
+    expect(forbiddenReason('pasta', undefined, 'toasted wholegrain')).toBeNull();
+    expect(fix('200 g flour, organic whole-wheat').raw).toBe('200 g flour, organic whole-wheat');
+    expect(forbiddenReason('flour', undefined, 'for the whole-wheat dough')).not.toBeNull();
+  });
+
+  it('keeps a swapped butter apart from an olive-oil line scored differently', () => {
+    const r = normalizeRecipe(main([{ raw: '2 tbsp olive oil' }, { raw: '20 g butter', eatenFraction: 0.25, cooking: 'fried' }], { title: 'Fried fish' }), foodById);
+    const oils = r.value.ingredients.filter((l) => /olive oil/.test(l.raw));
+    expect(oils).toHaveLength(2);
+    expect(oils[1]).toMatchObject({ eatenFraction: 0.25, cooking: 'fried' });
+    for (const [field, value] of [['cooking', 'boiled'], ['exclude', true], ['proxyOk', true]] as const) {
+      const rr = normalizeRecipe(main([{ raw: '2 tbsp olive oil', [field]: value }, { raw: '20 g butter' }], { title: 'Onion sauce' }), foodById);
+      expect(rr.value.ingredients.filter((l) => /olive oil/.test(l.raw)), field).toHaveLength(2);
+    }
+  });
+
+  it('leaves an unmatched wet ingredient out of the heaviest-by-dry-weight test', () => {
+    const r = normalizeRecipe(main([{ raw: '500 g spinach' }, { raw: '200 g whole-wheat penne, dry' }], { title: 'Green weeknight dinner' }), foodById);
+    expect(r.value.ingredients[1].raw).toBe('320 g whole-wheat penne, dry');
+  });
+
+  it('reads a canned-pulse weight marked "drained" as drained, and infers the can count from a standard can', () => {
+    const drained = fix('480 g canned chickpeas, drained');
+    const plain240 = fix('480 g chickpeas, cooked');
+    expect(drained.grams).toBe(plain240.grams);
+    expect(fix('800 g canned chickpeas').grams).toBe(fix('480 g chickpeas, cooked').grams);
+    expect(fix('480 g canned chickpeas').grams).toBe(plain240.grams);
+  });
+});
