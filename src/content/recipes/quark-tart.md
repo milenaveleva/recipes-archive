@@ -48,7 +48,7 @@ ingredients:
     item: quark
     note: túró
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 6 tbsp extra virgin olive oil
@@ -110,67 +110,63 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1145
-    protein_g: 13
-    fat_g: 10.3
-    satFat_g: 1.7
-    carbs_g: 32.7
+    energyKcal: 313
+    energyKj: 1309
+    protein_g: 12.1
+    fat_g: 15.3
+    satFat_g: 5
+    carbs_g: 32.3
     fiber_g: 2.8
-    sugar_g: 11.2
-    sodium_mg: 84
-    availableCarb_g: 30
+    sugar_g: 10.8
+    sodium_mg: 80
+    availableCarb_g: 29.5
   glycemic:
-    gi: 61
+    gi: 62
     gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 17.3
-    nr: 28.4
-    lim: 11.1
+    nrf: 9.3
+    nr: 24.2
+    lim: 14.9
     penalties:
-      satFat: 3.1
-      freeSugar: 6.6
-      sodium: 1.3
+      satFat: 8
+      freeSugar: 5.8
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 34
-      - name: "extra virgin olive oil"
-        pct: 26
+        pct: 30
       - name: "quark"
-        pct: 13
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 39
-    riboflavin: 19
     selenium: 19
-    phosphorus: 18
-    copper: 18
-    zinc: 13
-    vitB12: 12
+    copper: 14
     vitE: 10
-    thiamin: 10
     magnesium: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 86.6
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -178,17 +174,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.395
+    load: 5.192
     ratios:
       oligos: 1.243
       fructose: 3.821
       polyols: 0
-      lactose: 1.905
+      lactose: 1.5
     perServing:
       fructan_g: 0.282
       gos_g: 0.091
       excessFructose_g: 0.573
-      lactose_g: 1.905
+      lactose_g: 1.5
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -199,6 +195,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

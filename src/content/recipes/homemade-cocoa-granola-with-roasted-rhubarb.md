@@ -99,7 +99,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 50 g honey
@@ -122,19 +122,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2221
-    protein_g: 15.8
-    fat_g: 23.3
-    satFat_g: 5.2
-    carbs_g: 70.9
+    energyKcal: 564
+    energyKj: 2358
+    protein_g: 15
+    fat_g: 27.5
+    satFat_g: 8
+    carbs_g: 70.5
     fiber_g: 8.7
-    sugar_g: 35.2
-    sodium_mg: 36
-    availableCarb_g: 62.2
+    sugar_g: 34.9
+    sodium_mg: 33
+    availableCarb_g: 61.8
   glycemic:
     gi: 57
-    gl: 36
+    gl: 35
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -142,68 +142,63 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 5
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.2
-    nr: 30.7
-    lim: 16.6
+    nrf: 10.6
+    nr: 28.6
+    lim: 18
     penalties:
-      satFat: 4.9
-      freeSugar: 11.3
+      satFat: 7.1
+      freeSugar: 10.7
       sodium: 0.3
     coverage: 0.98
     energySources:
       - name: "rolled oats"
-        pct: 30
+        pct: 28
       - name: "honey"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 39
     manganese: 39
+    copper: 36
     magnesium: 25
     vitE: 23
-    iron: 18
+    iron: 19
     vitK: 16
     vitC: 13
-    riboflavin: 13
-    vitB12: 12
-    phosphorus: 12
     potassium: 11
-    calcium: 10
-    zinc: 10
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 2.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.087
+    load: 14.919
     ratios:
       oligos: 1.579
       fructose: 13.334
       polyols: 0.141
-      lactose: 1.647
+      lactose: 1.31
     perServing:
       fructan_g: 0.239
       gos_g: 0.233
       excessFructose_g: 2
-      lactose_g: 1.647
+      lactose_g: 1.31
       sorbitol_g: 0.028
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -214,6 +209,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

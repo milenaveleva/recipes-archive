@@ -22,7 +22,7 @@ ingredients:
     item: quark
     note: túró
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: boiled
   - raw: 100 g whole-wheat semolina
@@ -121,105 +121,105 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 416
-    energyKj: 1739
-    protein_g: 31.2
-    fat_g: 15.4
-    satFat_g: 2.6
-    carbs_g: 38.5
+    energyKcal: 514
+    energyKj: 2149
+    protein_g: 28.9
+    fat_g: 27.9
+    satFat_g: 10.9
+    carbs_g: 37.3
     fiber_g: 5.4
-    sugar_g: 7.1
-    sodium_mg: 826
-    availableCarb_g: 33.1
+    sugar_g: 6.1
+    sodium_mg: 817
+    availableCarb_g: 31.9
   glycemic:
-    gi: 51
+    gi: 54
     gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 83
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: 0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.4
-    nr: 45.8
-    lim: 12.4
+    score: 2
+    band: poor
+    nrf: 18.2
+    nr: 36.2
+    lim: 18
     penalties:
-      satFat: 3.2
-      freeSugar: 0.6
-      sodium: 8.6
+      satFat: 10.6
+      freeSugar: 0.4
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 22
+        pct: 37
       - name: "whole-wheat semolina"
-        pct: 22
+        pct: 18
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 77
-    riboflavin: 46
     selenium: 40
-    phosphorus: 39
-    copper: 38
-    vitB12: 28
-    zinc: 28
-    pantothenicAcid: 24
-    folate: 24
+    copper: 29
     vitK: 23
-    thiamin: 23
     vitE: 21
     magnesium: 21
-    niacin: 19
-    calcium: 19
+    thiamin: 20
+    phosphorus: 19
+    niacin: 18
+    calcium: 18
+    riboflavin: 17
     iron: 17
-    vitB6: 16
+    zinc: 17
+    pantothenicAcid: 14
     choline: 14
-    vitC: 12
+    folate: 13
+    vitC: 11
+    vitB6: 11
     potassium: 11
+    vitA: 10
   processing:
-    minimallyProcessedPct: 53.9
-    ultraProcessedPct: 24
-    band: moderately-processed
+    minimallyProcessedPct: 80.6
+    ultraProcessedPct: 19.4
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.925
+    load: 5.98
     ratios:
       oligos: 3.973
       fructose: 0.162
       polyols: 0.012
-      lactose: 4.852
+      lactose: 3.84
     perServing:
       fructan_g: 0.72
       gos_g: 0.285
       excessFructose_g: 0.024
-      lactose_g: 4.852
+      lactose_g: 3.84
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

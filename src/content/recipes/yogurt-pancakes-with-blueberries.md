@@ -133,7 +133,7 @@ ingredients:
     item: quark
     note: túró
     grams: 100
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 100 g Greek yogurt
@@ -157,91 +157,90 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1663
-    protein_g: 19.3
-    fat_g: 11
-    satFat_g: 3.5
-    carbs_g: 55.8
+    energyKcal: 417
+    energyKj: 1745
+    protein_g: 18.8
+    fat_g: 13.5
+    satFat_g: 5.2
+    carbs_g: 55.6
     fiber_g: 6.1
-    sugar_g: 17.1
-    sodium_mg: 332
-    availableCarb_g: 49.7
+    sugar_g: 16.9
+    sodium_mg: 331
+    availableCarb_g: 49.5
   glycemic:
-    gi: 62
+    gi: 63
     gl: 31
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 22.9
-    nr: 35.2
-    lim: 12.2
+    score: 2
+    band: poor
+    nrf: 19.7
+    nr: 33.3
+    lim: 13.6
     penalties:
-      satFat: 4.5
-      freeSugar: 4.1
-      sodium: 3.6
+      satFat: 6.2
+      freeSugar: 3.9
+      sodium: 3.4
     coverage: 0.9
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 44
       - name: "eggs"
         pct: 9
-      - name: "extra virgin olive oil"
-        pct: 8
+      - name: "quark"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 84
     selenium: 42
-    phosphorus: 34
-    riboflavin: 33
-    copper: 33
-    vitB12: 29
-    zinc: 25
-    thiamin: 21
+    copper: 31
+    phosphorus: 30
+    riboflavin: 28
+    zinc: 23
+    vitB12: 22
     magnesium: 21
-    pantothenicAcid: 19
-    niacin: 18
+    thiamin: 20
+    niacin: 17
+    pantothenicAcid: 17
     choline: 16
     calcium: 16
     iron: 15
-    vitB6: 14
-    folate: 11
+    vitB6: 13
   processing:
-    minimallyProcessedPct: 92.6
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 2.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.659
+    load: 6.558
     ratios:
       oligos: 2.465
       fructose: 3.647
       polyols: 0
-      lactose: 3.558
+      lactose: 3.355
     perServing:
       fructan_g: 0.551
       gos_g: 0.187
       excessFructose_g: 0.547
-      lactose_g: 3.558
+      lactose_g: 3.355
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -253,6 +252,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

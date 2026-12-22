@@ -40,7 +40,7 @@ ingredients:
     item: quark
     note: cottage curd cheese
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: boiled
   - raw: 1½ tbsp extra virgin olive oil
@@ -120,88 +120,84 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1705
-    protein_g: 28.9
-    fat_g: 9.5
-    satFat_g: 1.8
-    carbs_g: 53
+    energyKcal: 505
+    energyKj: 2115
+    protein_g: 26.6
+    fat_g: 22
+    satFat_g: 10
+    carbs_g: 51.8
     fiber_g: 3.1
-    sugar_g: 25
-    sodium_mg: 218
-    availableCarb_g: 49.8
+    sugar_g: 24
+    sodium_mg: 209
+    availableCarb_g: 48.7
   glycemic:
-    gi: 52
+    gi: 54
     gl: 26
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 50
   nutriScore:
-    grade: A
-    points: -1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
+    score: 0.7
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.8
-    nr: 34.9
-    lim: 14
+    score: 1
+    band: poor
+    nrf: 7.8
+    nr: 27.2
+    lim: 19.4
     penalties:
-      satFat: 2.2
-      freeSugar: 9.5
-      sodium: 2.3
+      satFat: 9.9
+      freeSugar: 7.7
+      sodium: 1.8
     coverage: 1
     energySources:
-      - name: "whole-wheat semolina"
-        pct: 25
       - name: "quark"
-        pct: 23
+        pct: 38
+      - name: "whole-wheat semolina"
+        pct: 20
       - name: "honey"
-        pct: 17
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 40
-    vitB12: 28
-    phosphorus: 28
     selenium: 22
-    copper: 20
     manganese: 20
-    pantothenicAcid: 19
     magnesium: 19
-    folate: 17
-    zinc: 17
-    calcium: 16
+    calcium: 14
     choline: 12
+    copper: 12
     vitE: 11
+    riboflavin: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 62.7
-    ultraProcessedPct: 14.8
+    minimallyProcessedPct: 50.5
+    ultraProcessedPct: 11.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.531
+    load: 12.025
     ratios:
       oligos: 2.013
       fructose: 9.098
       polyols: 0
-      lactose: 4.853
+      lactose: 3.842
     perServing:
       fructan_g: 0.345
       gos_g: 0.258
       excessFructose_g: 1.365
-      lactose_g: 4.853
+      lactose_g: 3.842
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -211,6 +207,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -86,7 +86,7 @@ ingredients:
     unit: g
     item: quark
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 3 eggs
@@ -138,88 +138,83 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 922
-    protein_g: 13
-    fat_g: 6.9
-    satFat_g: 1.5
-    carbs_g: 28.9
+    energyKcal: 253
+    energyKj: 1058
+    protein_g: 12.3
+    fat_g: 11
+    satFat_g: 4.3
+    carbs_g: 28.5
     fiber_g: 3.8
-    sugar_g: 10.8
-    sodium_mg: 56
-    availableCarb_g: 25.1
+    sugar_g: 10.5
+    sodium_mg: 53
+    availableCarb_g: 24.7
   glycemic:
-    gi: 54
+    gi: 55
     gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 30.3
-    nr: 40.7
-    lim: 10.5
+    nrf: 20.4
+    nr: 34.9
+    lim: 14.5
     penalties:
-      satFat: 3.4
-      freeSugar: 5.9
-      sodium: 1.1
+      satFat: 8.4
+      freeSugar: 5.1
+      sodium: 0.9
     coverage: 1
     energySources:
+      - name: "quark"
+        pct: 25
       - name: "peanut butter"
-        pct: 23
+        pct: 20
       - name: "whole-wheat flour"
-        pct: 21
-      - name: "fine rolled oats"
-        pct: 14
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 47
-    copper: 22
-    riboflavin: 18
-    phosphorus: 17
+    copper: 20
     selenium: 16
-    niacin: 13
-    zinc: 13
-    pantothenicAcid: 12
+    niacin: 12
     magnesium: 12
-    vitB6: 10
-    folate: 10
-    vitB12: 10
+    phosphorus: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 83.6
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.037
+    load: 5.869
     ratios:
       oligos: 1.315
       fructose: 2.751
       polyols: 1.835
-      lactose: 1.587
+      lactose: 1.25
     perServing:
       fructan_g: 0.279
       gos_g: 0.088
       excessFructose_g: 0.413
-      lactose_g: 1.587
+      lactose_g: 1.25
       sorbitol_g: 0
       mannitol_g: 0.367
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -231,6 +226,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

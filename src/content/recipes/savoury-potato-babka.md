@@ -80,7 +80,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 2 red onions
@@ -128,16 +128,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1674
-    protein_g: 19.1
-    fat_g: 10.4
-    satFat_g: 1.8
-    carbs_g: 58.5
+    energyKcal: 433
+    energyKj: 1810
+    protein_g: 18.3
+    fat_g: 14.6
+    satFat_g: 4.5
+    carbs_g: 58.1
     fiber_g: 8.6
-    sugar_g: 5
-    sodium_mg: 438
-    availableCarb_g: 49.9
+    sugar_g: 4.6
+    sodium_mg: 435
+    availableCarb_g: 49.5
   glycemic:
     gi: 66
     gl: 33
@@ -145,77 +145,76 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.2
-    nr: 40.4
-    lim: 7.2
+    score: 4
+    band: low
+    nrf: 27.2
+    nr: 37
+    lim: 9.8
     penalties:
-      satFat: 2.2
+      satFat: 5.2
       freeSugar: 0.2
-      sodium: 4.8
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 54
-      - name: "extra virgin olive oil"
+        pct: 50
+      - name: "quark"
         pct: 15
-      - name: "floury potatoes"
-        pct: 10
+      - name: "extra virgin olive oil"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 98
-    copper: 43
+    copper: 40
     selenium: 36
-    thiamin: 32
-    phosphorus: 31
-    zinc: 29
-    riboflavin: 27
+    thiamin: 31
     niacin: 26
     magnesium: 25
-    vitB6: 24
-    folate: 21
-    pantothenicAcid: 20
+    zinc: 25
+    phosphorus: 24
+    vitB6: 23
     iron: 19
+    riboflavin: 17
+    pantothenicAcid: 17
+    folate: 17
     potassium: 13
     vitE: 12
-    vitB12: 12
     choline: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 90.4
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 98.3
+    ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.046
+    load: 9.878
     ratios:
       oligos: 9.054
       fructose: 0.383
       polyols: 0.015
-      lactose: 1.587
+      lactose: 1.25
     perServing:
       fructan_g: 1.806
       gos_g: 0.288
       excessFructose_g: 0.057
-      lactose_g: 1.587
+      lactose_g: 1.25
       sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -227,6 +226,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -152,7 +152,7 @@ ingredients:
     unit: g
     item: full-fat quark
     grams: 500
-    fdcId: 83120174
+    fdcId: 85000070
     matchConfidence: medium
     cooking: raw
   - raw: 100 g cream cheese
@@ -231,16 +231,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 724
-    energyKj: 3029
-    protein_g: 18.3
-    fat_g: 38.4
-    satFat_g: 11.2
+    energyKcal: 770
+    energyKj: 3220
+    protein_g: 15.1
+    fat_g: 44.9
+    satFat_g: 15.1
     carbs_g: 81.8
     fiber_g: 7.1
-    sugar_g: 57.2
-    sodium_mg: 513
-    availableCarb_g: 74.7
+    sugar_g: 57
+    sodium_mg: 507
+    availableCarb_g: 74.6
   glycemic:
     gi: 58
     gl: 43
@@ -251,73 +251,72 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 12
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 7.1
-    nr: 32.2
-    lim: 25
+    nrf: 4.3
+    nr: 30.3
+    lim: 26
     penalties:
-      satFat: 7.7
-      freeSugar: 14.2
-      sodium: 3.1
+      satFat: 9.8
+      freeSugar: 13.4
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 23
+        pct: 22
       - name: "dark chocolate"
-        pct: 19
+        pct: 18
       - name: "plant-based whipping cream"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 105
+    copper: 103
     manganese: 76
-    vitE: 62
+    vitE: 63
     magnesium: 35
-    phosphorus: 35
+    phosphorus: 32
     iron: 30
-    zinc: 27
     riboflavin: 25
+    zinc: 25
     selenium: 24
-    vitB12: 19
-    pantothenicAcid: 15
-    calcium: 13
+    vitA: 17
+    pantothenicAcid: 14
+    vitB12: 14
     potassium: 13
-    thiamin: 12
-    folate: 12
+    calcium: 12
+    thiamin: 11
     niacin: 11
-    vitB6: 11
-    vitA: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 55.9
-    ultraProcessedPct: 35.9
+    minimallyProcessedPct: 62.5
+    ultraProcessedPct: 33.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.275
+    load: 22.148
     ratios:
       oligos: 2.685
       fructose: 19.653
       polyols: 0
-      lactose: 2.559
+      lactose: 2.305
     perServing:
       fructan_g: 0.293
       gos_g: 0.346
       excessFructose_g: 2.948
-      lactose_g: 2.559
+      lactose_g: 2.305
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -329,6 +328,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

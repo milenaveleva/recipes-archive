@@ -22,7 +22,7 @@ ingredients:
     item: quark
     note: túró
     grams: 200
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 100 g whole-grain rye flour
@@ -93,18 +93,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 490
-    protein_g: 8.3
-    fat_g: 3.7
-    satFat_g: 0.7
-    carbs_g: 14.8
+    energyKcal: 143
+    energyKj: 599
+    protein_g: 7.7
+    fat_g: 7
+    satFat_g: 2.9
+    carbs_g: 14.5
     fiber_g: 3.8
-    sugar_g: 1.6
-    sodium_mg: 115
-    availableCarb_g: 11
+    sugar_g: 1.4
+    sodium_mg: 113
+    availableCarb_g: 10.7
   glycemic:
-    gi: 48
+    gi: 50
     gl: 5
     giBand: low
     glBand: low
@@ -113,40 +113,36 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 45
-    nr: 52.2
-    lim: 7.2
+    score: 4
+    band: low
+    nrf: 28.3
+    nr: 41.8
+    lim: 13.5
     penalties:
-      satFat: 2.9
+      satFat: 10
       freeSugar: 0
-      sodium: 4.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "whole-grain rye flour"
-        pct: 45
-      - name: "sesame seeds"
-        pct: 22
+        pct: 36
       - name: "quark"
-        pct: 21
+        pct: 35
+      - name: "sesame seeds"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
-  micronutrients:
-    phosphorus: 15
-    riboflavin: 11
-    copper: 10
   processing:
-    minimallyProcessedPct: 79.1
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -154,27 +150,27 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.3
+    load: 3.165
     ratios:
       oligos: 2.665
       fructose: 0
       polyols: 0
-      lactose: 1.27
+      lactose: 1
     perServing:
       fructan_g: 0.705
       gos_g: 0.094
       excessFructose_g: 0
-      lactose_g: 1.27
+      lactose_g: 1
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

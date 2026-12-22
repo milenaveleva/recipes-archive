@@ -22,7 +22,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: fried
   - raw: 100 g sheep's curd cheese (juhtúró)
@@ -121,96 +121,91 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 986
-    protein_g: 18.2
-    fat_g: 12.9
-    satFat_g: 4.9
-    carbs_g: 11.9
+    energyKcal: 285
+    energyKj: 1191
+    protein_g: 17
+    fat_g: 19.2
+    satFat_g: 9
+    carbs_g: 11.3
     fiber_g: 1.7
-    sugar_g: 3.2
-    sodium_mg: 562
-    availableCarb_g: 10.2
+    sugar_g: 2.7
+    sodium_mg: 558
+    availableCarb_g: 9.6
   glycemic:
-    gi: 34
+    gi: 35
     gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 64
   nutriScore:
-    grade: C
-    points: 3
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: 0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 3
-    band: low
-    nrf: 24.2
-    nr: 44.9
-    lim: 20.7
+    score: 2
+    band: poor
+    nrf: 12
+    nr: 36.4
+    lim: 24.3
     penalties:
-      satFat: 10.3
+      satFat: 15.8
       freeSugar: 0
-      sodium: 10.4
+      sodium: 8.5
     coverage: 1
     energySources:
-      - name: "sheep's curd cheese"
-        pct: 29
       - name: "quark"
-        pct: 20
+        pct: 33
+      - name: "sheep's curd cheese"
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 37
-    vitB12: 24
-    phosphorus: 24
     manganese: 24
+    riboflavin: 23
     selenium: 19
     vitK: 18
-    zinc: 18
-    copper: 17
-    calcium: 16
-    folate: 14
-    pantothenicAcid: 13
-    vitB6: 11
-    vitC: 10
+    calcium: 15
+    vitB12: 14
+    phosphorus: 14
+    zinc: 13
+    copper: 12
   processing:
-    minimallyProcessedPct: 44.7
-    ultraProcessedPct: 7.1
-    band: moderately-processed
+    minimallyProcessedPct: 70.4
+    ultraProcessedPct: 5.9
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.599
+    load: 4.346
     ratios:
       oligos: 3.362
       fructose: 0.017
       polyols: 0
-      lactose: 2.456
+      lactose: 1.95
     perServing:
       fructan_g: 0.61
       gos_g: 0.144
       excessFructose_g: 0.003
-      lactose_g: 2.456
+      lactose_g: 1.95
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

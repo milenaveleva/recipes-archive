@@ -96,7 +96,7 @@ ingredients:
     item: full-fat quark
     note: túró
     grams: 500
-    fdcId: 83120174
+    fdcId: 85000070
     matchConfidence: high
     cooking: raw
   - raw: 4.5 tbsp extra virgin olive oil
@@ -150,96 +150,96 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 752
-    energyKj: 3148
-    protein_g: 33.2
-    fat_g: 36.6
-    satFat_g: 5
-    carbs_g: 76.1
+    energyKcal: 889
+    energyKj: 3720
+    protein_g: 23.6
+    fat_g: 56.1
+    satFat_g: 16.7
+    carbs_g: 75.9
     fiber_g: 7
-    sugar_g: 38.3
-    sodium_mg: 278
-    availableCarb_g: 69
+    sugar_g: 37.5
+    sodium_mg: 258
+    availableCarb_g: 68.9
   glycemic:
-    gi: 58
-    gl: 40
+    gi: 60
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.1
-    nr: 39.8
-    lim: 12.7
+    score: 2
+    band: poor
+    nrf: 16.6
+    nr: 33.8
+    lim: 17.3
     penalties:
-      satFat: 3.3
-      freeSugar: 7.8
-      sodium: 1.6
+      satFat: 9.4
+      freeSugar: 6.6
+      sodium: 1.3
     coverage: 1
     energySources:
+      - name: "full-fat quark"
+        pct: 26
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 20
       - name: "rapeseed oil"
-        pct: 18
-      - name: "extra virgin olive oil"
-        pct: 18
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 139
     manganese: 99
     riboflavin: 56
-    phosphorus: 52
-    vitC: 51
-    vitB12: 51
+    vitC: 50
     selenium: 50
-    copper: 46
-    vitE: 43
-    folate: 37
-    zinc: 33
-    pantothenicAcid: 30
-    magnesium: 28
+    vitA: 46
+    vitE: 46
+    phosphorus: 43
+    copper: 38
+    vitB12: 35
+    folate: 28
+    magnesium: 27
+    pantothenicAcid: 26
     choline: 26
-    thiamin: 25
-    vitA: 24
-    calcium: 24
-    vitB6: 23
+    zinc: 26
+    thiamin: 23
     iron: 23
+    calcium: 21
     niacin: 20
+    vitB6: 20
     potassium: 15
   processing:
-    minimallyProcessedPct: 86.7
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 99.1
+    ultraProcessedPct: 0.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.866
+    load: 17.485
     ratios:
       oligos: 2.438
       fructose: 14.266
       polyols: 0
-      lactose: 4.762
+      lactose: 4
     perServing:
       fructan_g: 0.543
       gos_g: 0.176
       excessFructose_g: 2.14
-      lactose_g: 4.762
+      lactose_g: 4
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

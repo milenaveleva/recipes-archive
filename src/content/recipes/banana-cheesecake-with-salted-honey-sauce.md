@@ -42,7 +42,7 @@ ingredients:
     item: quark
     note: túró
     grams: 750
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: high
     cooking: baked
   - raw: 600 g bananas (450 g for the filling, 150 g to decorate)
@@ -150,16 +150,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 485
-    energyKj: 2028
-    protein_g: 16.7
-    fat_g: 19.7
-    satFat_g: 3.4
-    carbs_g: 65.3
+    energyKcal: 544
+    energyKj: 2274
+    protein_g: 15.3
+    fat_g: 27.2
+    satFat_g: 8.3
+    carbs_g: 64.6
     fiber_g: 3.8
-    sugar_g: 48.1
-    sodium_mg: 106
-    availableCarb_g: 61.6
+    sugar_g: 47.4
+    sodium_mg: 101
+    availableCarb_g: 60.9
   glycemic:
     gi: 57
     gl: 35
@@ -167,70 +167,66 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 80
   nutriScore:
-    grade: C
-    points: 7
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 3.4
-    nr: 23.3
-    lim: 19.9
+    nrf: -2
+    nr: 20.3
+    lim: 22.3
     penalties:
-      satFat: 3.5
-      freeSugar: 15.5
-      sodium: 1
+      satFat: 7.6
+      freeSugar: 13.8
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 27
+        pct: 24
+      - name: "quark"
+        pct: 21
       - name: "oat biscuits"
-        pct: 18
-      - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 27
-    copper: 21
-    vitB6: 19
-    phosphorus: 18
     manganese: 17
-    vitB12: 16
+    vitB6: 16
+    copper: 16
     vitE: 15
-    pantothenicAcid: 14
     magnesium: 14
-    folate: 12
-    zinc: 11
     selenium: 11
+    riboflavin: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 67.3
-    ultraProcessedPct: 3.8
-    band: moderately-processed
+    minimallyProcessedPct: 81
+    ultraProcessedPct: 3.4
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.016
+    load: 16.713
     ratios:
       oligos: 1.558
       fructose: 14.809
       polyols: 0
-      lactose: 2.857
+      lactose: 2.25
     perServing:
       fructan_g: 0.268
       gos_g: 0.072
       excessFructose_g: 2.221
-      lactose_g: 2.857
+      lactose_g: 2.25
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

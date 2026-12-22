@@ -22,7 +22,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 150 g fine rolled oats
@@ -114,90 +114,88 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1806
-    protein_g: 19.3
-    fat_g: 14.5
-    satFat_g: 2.3
-    carbs_g: 60.7
+    energyKcal: 481
+    energyKj: 2011
+    protein_g: 18.1
+    fat_g: 20.7
+    satFat_g: 6.4
+    carbs_g: 60.2
     fiber_g: 7.1
-    sugar_g: 27.3
-    sodium_mg: 168
-    availableCarb_g: 51.9
+    sugar_g: 26.8
+    sodium_mg: 164
+    availableCarb_g: 51.3
   glycemic:
-    gi: 52
+    gi: 53
     gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 21.1
-    nr: 31.5
-    lim: 10.4
+    score: 2
+    band: poor
+    nrf: 14.2
+    nr: 27.8
+    lim: 13.6
     penalties:
-      satFat: 2.7
-      freeSugar: 6
-      sodium: 1.7
+      satFat: 6.7
+      freeSugar: 5.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 33
+        pct: 30
+      - name: "quark"
+        pct: 20
       - name: "walnuts"
-        pct: 16
-      - name: "pears"
-        pct: 12
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 106
-    copper: 59
-    phosphorus: 35
-    riboflavin: 27
+    copper: 55
     selenium: 27
-    pantothenicAcid: 21
-    zinc: 20
+    phosphorus: 25
     magnesium: 19
-    vitB12: 17
-    calcium: 16
-    thiamin: 15
-    vitB6: 14
-    folate: 14
+    pantothenicAcid: 17
+    calcium: 15
+    zinc: 15
+    thiamin: 14
     iron: 14
+    riboflavin: 13
     choline: 12
+    vitB6: 11
   processing:
-    minimallyProcessedPct: 82.8
-    ultraProcessedPct: 6.6
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.639
+    load: 40.386
     ratios:
       oligos: 1.348
       fructose: 28.424
       polyols: 10.35
-      lactose: 2.381
+      lactose: 1.875
     perServing:
       fructan_g: 0.252
       gos_g: 0.153
       excessFructose_g: 4.264
-      lactose_g: 2.381
+      lactose_g: 1.875
       sorbitol_g: 2.07
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

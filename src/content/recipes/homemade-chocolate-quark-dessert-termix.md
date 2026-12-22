@@ -36,7 +36,7 @@ ingredients:
     item: quark
     note: curd cheese
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp honey, to taste
@@ -51,84 +51,80 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1203
-    protein_g: 12.7
-    fat_g: 18
-    satFat_g: 6.9
-    carbs_g: 19.2
+    energyKcal: 337
+    energyKj: 1408
+    protein_g: 11.5
+    fat_g: 24.3
+    satFat_g: 11.1
+    carbs_g: 18.7
     fiber_g: 2.7
-    sugar_g: 13.5
-    sodium_mg: 46
-    availableCarb_g: 16.5
+    sugar_g: 13
+    sodium_mg: 41
+    availableCarb_g: 15.9
   glycemic:
-    gi: 38
+    gi: 39
     gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 82
   nutriScore:
-    grade: C
-    points: 5
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 17.7
-    nr: 37.7
-    lim: 20
+    nrf: 8.3
+    nr: 31.5
+    lim: 23.1
     penalties:
-      satFat: 12.1
-      freeSugar: 7.2
-      sodium: 0.7
+      satFat: 16.4
+      freeSugar: 6.1
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 52
-      - name: "plant-based whipping cream"
-        pct: 26
+        pct: 44
       - name: "quark"
-        pct: 16
+        pct: 28
+      - name: "plant-based whipping cream"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 60
+    copper: 56
     manganese: 25
-    vitB12: 21
     vitE: 19
-    phosphorus: 19
     iron: 18
     magnesium: 17
-    riboflavin: 16
-    zinc: 14
   processing:
-    minimallyProcessedPct: 5.6
-    ultraProcessedPct: 78.4
+    minimallyProcessedPct: 4.8
+    ultraProcessedPct: 67
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.824
+    load: 3.318
     ratios:
       oligos: 1.053
       fructose: 1.834
       polyols: 0
-      lactose: 2.381
+      lactose: 1.875
     perServing:
       fructan_g: 0.041
       gos_g: 0.17
       excessFructose_g: 0.275
-      lactose_g: 2.381
+      lactose_g: 1.875
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -137,6 +133,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Livsmedelsverket Swedish food composition database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -42,7 +42,7 @@ ingredients:
     item: quark
     note: túró
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 150 g plant-based sour cream
@@ -140,16 +140,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2260
-    protein_g: 25.9
-    fat_g: 16.2
-    satFat_g: 2.8
-    carbs_g: 76.8
+    energyKcal: 605
+    energyKj: 2533
+    protein_g: 24.3
+    fat_g: 24.5
+    satFat_g: 8.3
+    carbs_g: 76.1
     fiber_g: 5.3
-    sugar_g: 32.2
-    sodium_mg: 315
-    availableCarb_g: 70.6
+    sugar_g: 31.5
+    sodium_mg: 309
+    availableCarb_g: 69.9
   glycemic:
     gi: 54
     gl: 38
@@ -157,76 +157,75 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 14.5
-    nr: 27.9
-    lim: 13.4
+    nrf: 7.9
+    nr: 24.4
+    lim: 16.5
     penalties:
-      satFat: 2.6
-      freeSugar: 8.3
-      sodium: 2.5
+      satFat: 6.9
+      freeSugar: 7.4
+      sodium: 2.2
     coverage: 1
     energySources:
+      - name: "quark"
+        pct: 21
       - name: "whole-wheat vermicelli"
-        pct: 22
-      - name: "sheets whole-wheat filo pastry"
         pct: 19
-      - name: "extra virgin olive oil"
+      - name: "sheets whole-wheat filo pastry"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 70
     manganese: 66
-    copper: 39
-    riboflavin: 38
-    phosphorus: 31
-    vitB12: 23
-    zinc: 23
-    pantothenicAcid: 21
-    niacin: 17
-    thiamin: 16
-    folate: 16
+    copper: 34
+    riboflavin: 18
+    phosphorus: 18
+    niacin: 16
+    pantothenicAcid: 16
     magnesium: 16
+    zinc: 16
     vitE: 15
     choline: 15
-    vitB6: 13
+    thiamin: 14
     iron: 13
     calcium: 11
     vitK: 10
+    vitB6: 10
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 86.6
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.278
+    load: 14.941
     ratios:
       oligos: 1.098
       fructose: 8.785
       polyols: 4.334
-      lactose: 3.22
+      lactose: 2.545
     perServing:
       fructan_g: 0.172
       gos_g: 0.157
       excessFructose_g: 1.318
-      lactose_g: 3.22
+      lactose_g: 2.545
       sorbitol_g: 0.867
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -238,6 +237,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -103,7 +103,7 @@ ingredients:
     item: semi-fat curd cheese
     note: quark
     grams: 150
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: high
     cooking: raw
     proxyOk: true
@@ -136,79 +136,79 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1607
-    protein_g: 22.4
-    fat_g: 19.2
-    satFat_g: 3.1
-    carbs_g: 31.4
+    energyKcal: 443
+    energyKj: 1853
+    protein_g: 20.9
+    fat_g: 26.7
+    satFat_g: 8
+    carbs_g: 30.7
     fiber_g: 5.7
-    sugar_g: 7.7
-    sodium_mg: 172
-    availableCarb_g: 25.7
+    sugar_g: 7.1
+    sodium_mg: 167
+    availableCarb_g: 25
   glycemic:
-    gi: 48
+    gi: 50
     gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 86
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 63.2
-    nr: 69.1
-    lim: 6
+    nrf: 48.6
+    nr: 59.3
+    lim: 10.7
     penalties:
-      satFat: 4
+      satFat: 9.1
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 31
+        pct: 27
+      - name: "semi-fat curd cheese"
+        pct: 26
       - name: "whole-wheat flour"
-        pct: 24
-      - name: "eggs"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 92
-    vitA: 83
+    vitA: 84
     manganese: 48
     vitE: 46
-    riboflavin: 42
     selenium: 40
-    vitB12: 38
-    phosphorus: 30
-    copper: 29
-    pantothenicAcid: 27
     choline: 26
-    vitB6: 22
-    zinc: 22
-    folate: 20
-    thiamin: 17
-    vitC: 15
-    niacin: 15
+    riboflavin: 24
+    copper: 24
+    pantothenicAcid: 20
+    vitB6: 18
+    phosphorus: 18
+    vitB12: 16
+    zinc: 16
+    thiamin: 15
     iron: 15
     magnesium: 15
-    calcium: 13
+    vitC: 14
+    niacin: 14
     potassium: 13
+    folate: 12
+    calcium: 12
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 74.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,17 +216,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.738
+    load: 8.435
     ratios:
       oligos: 6.833
       fructose: 0.054
       polyols: 0.9
-      lactose: 2.857
+      lactose: 2.25
     perServing:
       fructan_g: 1.371
       gos_g: 0.114
       excessFructose_g: 0.008
-      lactose_g: 2.857
+      lactose_g: 2.25
       sorbitol_g: 0
       mannitol_g: 0.18
     method: FODMAP v1 (Varney 2017 cut-offs)

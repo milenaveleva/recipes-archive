@@ -71,7 +71,7 @@ ingredients:
     unit: g
     item: semi-skimmed quark
     grams: 100
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 10 g garden cress
@@ -114,53 +114,53 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 453
-    protein_g: 4.5
-    fat_g: 4.2
-    satFat_g: 0.5
-    carbs_g: 13.9
+    energyKcal: 118
+    energyKj: 494
+    protein_g: 4.3
+    fat_g: 5.4
+    satFat_g: 1.4
+    carbs_g: 13.8
     fiber_g: 2.8
-    sugar_g: 4.3
-    sodium_mg: 141
-    availableCarb_g: 11.1
+    sugar_g: 4.2
+    sodium_mg: 140
+    availableCarb_g: 11
   glycemic:
-    gi: 55
+    gi: 56
     gl: 6
-    giBand: low
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 9
-    band: excellent
-    nrf: 93.3
-    nr: 102.7
-    lim: 9.4
+    score: 8
+    band: high
+    nrf: 81.7
+    nr: 93.8
+    lim: 12.1
     penalties:
-      satFat: 2.5
-      freeSugar: 1.2
-      sodium: 5.7
+      satFat: 5.8
+      freeSugar: 1.1
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "slices whole-grain bread"
-        pct: 37
+        pct: 34
       - name: "carrots"
-        pct: 24
-      - name: "sunflower oil"
-        pct: 14
+        pct: 22
+      - name: "semi-skimmed quark"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,32 +169,31 @@ nutrition:
     vitK: 15
     vitE: 12
   processing:
-    minimallyProcessedPct: 54.3
-    ultraProcessedPct: 37.2
+    minimallyProcessedPct: 65.8
+    ultraProcessedPct: 34.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.527
+    load: 3.477
     ratios:
       oligos: 2.349
       fructose: 1.255
       polyols: 0.625
-      lactose: 0.478
+      lactose: 0.377
     perServing:
       fructan_g: 0.452
       gos_g: 0.042
       excessFructose_g: 0.188
-      lactose_g: 0.478
+      lactose_g: 0.377
       sorbitol_g: 0
       mannitol_g: 0.125
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -38,7 +38,7 @@ ingredients:
     item: quark
     note: túró
     grams: 100
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 15 ml lemon juice
@@ -100,95 +100,94 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1462
-    protein_g: 17.7
-    fat_g: 17.7
-    satFat_g: 8.7
-    carbs_g: 30.9
+    energyKcal: 389
+    energyKj: 1626
+    protein_g: 16.7
+    fat_g: 22.7
+    satFat_g: 12
+    carbs_g: 30.4
     fiber_g: 5.3
-    sugar_g: 9
-    sodium_mg: 471
-    availableCarb_g: 25.6
+    sugar_g: 8.6
+    sodium_mg: 468
+    availableCarb_g: 25.2
   glycemic:
-    gi: 51
+    gi: 52
     gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 83
   nutriScore:
     grade: C
-    points: 4
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.8
-    nr: 60.2
-    lim: 19.4
+    nrf: 32
+    nr: 53.6
+    lim: 21.6
     penalties:
-      satFat: 12.5
-      freeSugar: 1
-      sodium: 5.9
+      satFat: 15.4
+      freeSugar: 0.9
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 40
+        pct: 36
       - name: "slices whole-wheat toast bread"
-        pct: 32
+        pct: 28
       - name: "quark"
-        pct: 11
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 78
+    vitA: 79
     manganese: 49
     selenium: 30
-    riboflavin: 28
-    copper: 27
-    thiamin: 24
-    phosphorus: 23
-    niacin: 19
-    pantothenicAcid: 19
-    vitB12: 18
-    vitB6: 17
-    zinc: 17
-    folate: 16
+    copper: 24
+    thiamin: 22
+    niacin: 18
+    riboflavin: 17
     magnesium: 16
     vitE: 15
+    pantothenicAcid: 15
     calcium: 15
-    vitC: 13
+    phosphorus: 15
+    vitB6: 14
+    zinc: 13
+    vitC: 12
     vitK: 11
+    folate: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 18.2
-    ultraProcessedPct: 31.5
-    band: highly-processed
+    minimallyProcessedPct: 35.9
+    ultraProcessedPct: 28.3
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.647
+    load: 6.444
     ratios:
       oligos: 1.806
       fructose: 3.377
       polyols: 0.7
-      lactose: 3.335
+      lactose: 2.93
     perServing:
       fructan_g: 0.319
       gos_g: 0.135
       excessFructose_g: 0.506
-      lactose_g: 3.335
+      lactose_g: 2.93
       sorbitol_g: 0
       mannitol_g: 0.14
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -199,6 +198,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

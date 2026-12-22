@@ -30,7 +30,7 @@ ingredients:
     item: medium-fat quark
     note: túró
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 400 g wholegrain spelt flour
@@ -90,16 +90,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1443
-    protein_g: 14.4
-    fat_g: 13.8
-    satFat_g: 2.2
-    carbs_g: 43.8
+    energyKcal: 384
+    energyKj: 1607
+    protein_g: 13.4
+    fat_g: 18.8
+    satFat_g: 5.5
+    carbs_g: 43.4
     fiber_g: 4.4
-    sugar_g: 12.5
-    sodium_mg: 100
-    availableCarb_g: 39.4
+    sugar_g: 12.1
+    sodium_mg: 97
+    availableCarb_g: 39
   glycemic:
     gi: 57
     gl: 22
@@ -109,45 +109,42 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 30
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 21.3
-    nr: 30.4
-    lim: 9.1
+    score: 2
+    band: poor
+    nrf: 14.4
+    nr: 26.9
+    lim: 12.5
     penalties:
-      satFat: 3.1
-      freeSugar: 4.8
-      sodium: 1.3
+      satFat: 7.1
+      freeSugar: 4.3
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "wholegrain spelt flour"
-        pct: 41
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 25
       - name: "medium-fat quark"
-        pct: 11
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 17
-    phosphorus: 16
     vitE: 14
     magnesium: 13
-    vitB12: 12
     iron: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -155,17 +152,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.491
+    load: 5.289
     ratios:
       oligos: 1.872
       fructose: 3.603
       polyols: 0
-      lactose: 1.905
+      lactose: 1.5
     perServing:
       fructan_g: 0.388
       gos_g: 0.173
       excessFructose_g: 0.54
-      lactose_g: 1.905
+      lactose_g: 1.5
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

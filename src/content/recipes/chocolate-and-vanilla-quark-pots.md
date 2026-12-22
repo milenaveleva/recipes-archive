@@ -22,7 +22,7 @@ ingredients:
     item: semi-fat quark
     note: 250 g for the dark layer, 200 g for the light layer
     grams: 450
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 100 g dark chocolate (80% cocoa)
@@ -53,86 +53,80 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1114
-    protein_g: 18.5
-    fat_g: 10.7
-    satFat_g: 6.1
-    carbs_g: 24.8
+    energyKcal: 354
+    energyKj: 1483
+    protein_g: 16.4
+    fat_g: 21.9
+    satFat_g: 13.5
+    carbs_g: 23.8
     fiber_g: 2.8
-    sugar_g: 19
-    sodium_mg: 56
-    availableCarb_g: 22
+    sugar_g: 18.1
+    sodium_mg: 48
+    availableCarb_g: 20.9
   glycemic:
-    gi: 39
-    gl: 8
+    gi: 41
+    gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 83
   nutriScore:
-    grade: C
-    points: 4
+    grade: D
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
-    band: mildly-pro-inflammatory
+    score: 1.1
+    band: pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 15.2
-    nr: 38.7
-    lim: 23.5
+    nrf: -0.2
+    nr: 27.8
+    lim: 28
     penalties:
-      satFat: 11.5
-      freeSugar: 11
-      sodium: 0.9
+      satFat: 19.1
+      freeSugar: 8.3
+      sodium: 0.6
     coverage: 1
     energySources:
-      - name: "dark chocolate"
-        pct: 56
       - name: "semi-fat quark"
-        pct: 31
+        pct: 48
+      - name: "dark chocolate"
+        pct: 42
       - name: "honey"
-        pct: 12
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 57
-    vitB12: 36
-    riboflavin: 28
-    phosphorus: 24
+    copper: 50
     manganese: 22
-    iron: 17
+    iron: 18
     magnesium: 17
-    zinc: 17
-    folate: 13
-    pantothenicAcid: 12
-    calcium: 12
+    calcium: 11
   processing:
-    minimallyProcessedPct: 12.7
-    ultraProcessedPct: 56.2
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 42.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.146
+    load: 5.381
     ratios:
       oligos: 0.052
       fructose: 3.668
       polyols: 0
-      lactose: 4.286
+      lactose: 3.375
     perServing:
       fructan_g: 0.008
       gos_g: 0.007
       excessFructose_g: 0.55
-      lactose_g: 4.286
+      lactose_g: 3.375
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -140,6 +134,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Livsmedelsverket Swedish food composition database
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

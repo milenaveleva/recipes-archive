@@ -22,7 +22,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 10 whole-wheat bread rolls
@@ -117,16 +117,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1084
-    energyKj: 4534
-    protein_g: 26.7
-    fat_g: 35.8
-    satFat_g: 6.1
-    carbs_g: 174.1
+    energyKcal: 1133
+    energyKj: 4739
+    protein_g: 25.5
+    fat_g: 42
+    satFat_g: 10.2
+    carbs_g: 173.5
     fiber_g: 9.9
-    sugar_g: 106.2
-    sodium_mg: 617
-    availableCarb_g: 163.2
+    sugar_g: 105.7
+    sodium_mg: 613
+    availableCarb_g: 162.6
   glycemic:
     gi: 59
     gl: 96
@@ -137,73 +137,71 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 5.4
-    nr: 23.9
-    lim: 18.5
+    nrf: 3.2
+    nr: 22.7
+    lim: 19.5
     penalties:
-      satFat: 2.8
-      freeSugar: 13.2
-      sodium: 2.5
+      satFat: 4.5
+      freeSugar: 12.6
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat bread rolls"
-        pct: 31
+        pct: 29
       - name: "honey"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 65
-    riboflavin: 37
     magnesium: 28
     selenium: 28
     calcium: 24
     iron: 24
-    copper: 24
     manganese: 23
-    vitB12: 22
+    riboflavin: 22
     choline: 22
-    phosphorus: 22
-    pantothenicAcid: 18
+    copper: 20
     potassium: 16
     vitK: 15
-    thiamin: 13
-    zinc: 13
-    vitB6: 12
-    folate: 12
+    pantothenicAcid: 14
+    vitB12: 12
+    phosphorus: 12
+    thiamin: 11
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 87.9
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 92.5
+    ultraProcessedPct: 7.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 65.181
+    load: 64.928
     ratios:
       oligos: 2.338
       fructose: 60.931
       polyols: 1.876
-      lactose: 2.41
+      lactose: 1.904
     perServing:
       fructan_g: 0.396
       gos_g: 0.294
       excessFructose_g: 9.14
-      lactose_g: 2.41
+      lactose_g: 1.904
       sorbitol_g: 0.375
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -216,6 +214,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

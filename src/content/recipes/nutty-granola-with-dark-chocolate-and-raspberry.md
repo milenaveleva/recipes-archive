@@ -127,7 +127,7 @@ ingredients:
     item: quark
     note: optional, to serve
     grams: 100
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw

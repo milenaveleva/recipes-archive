@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: quark
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 2¾ tbsp extra virgin olive oil
@@ -98,88 +98,80 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1466
-    protein_g: 19.9
-    fat_g: 10.3
-    satFat_g: 1.5
-    carbs_g: 46.7
+    energyKcal: 429
+    energyKj: 1794
+    protein_g: 18
+    fat_g: 20.3
+    satFat_g: 8.1
+    carbs_g: 45.8
     fiber_g: 4
-    sugar_g: 8.8
-    sodium_mg: 153
-    availableCarb_g: 42.7
+    sugar_g: 8
+    sodium_mg: 146
+    availableCarb_g: 41.8
   glycemic:
-    gi: 52
-    gl: 22
+    gi: 54
+    gl: 23
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 8
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: 0.1
+    band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 24.9
-    nr: 31
-    lim: 6.1
+    score: 2
+    band: poor
+    nrf: 11.8
+    nr: 24.4
+    lim: 12.6
     penalties:
-      satFat: 2.2
-      freeSugar: 2
-      sodium: 1.9
+      satFat: 9.5
+      freeSugar: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
-      - name: "whole-grain cornmeal"
-        pct: 39
       - name: "quark"
-        pct: 21
+        pct: 35
+      - name: "whole-grain cornmeal"
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 29
-    vitB12: 29
-    phosphorus: 25
-    copper: 19
-    zinc: 16
-    folate: 15
     magnesium: 15
-    thiamin: 14
+    copper: 13
     manganese: 13
-    pantothenicAcid: 12
     selenium: 12
-    vitB6: 11
-    calcium: 10
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 73.9
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.927
+    load: 4.118
     ratios:
       oligos: 0.624
       fructose: 1.467
       polyols: 0
-      lactose: 3.882
+      lactose: 3.072
     perServing:
       fructan_g: 0.049
       gos_g: 0.138
       excessFructose_g: 0.22
-      lactose_g: 3.882
+      lactose_g: 3.072
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -189,6 +181,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

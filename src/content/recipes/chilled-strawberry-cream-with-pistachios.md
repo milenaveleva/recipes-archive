@@ -29,7 +29,7 @@ ingredients:
     item: full-fat quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 85000070
     matchConfidence: medium
     cooking: raw
   - raw: 200 ml plant-based cooking cream
@@ -89,18 +89,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 885
-    protein_g: 12.4
-    fat_g: 9.3
-    satFat_g: 1
+    energyKcal: 280
+    energyKj: 1171
+    protein_g: 7.5
+    fat_g: 19
+    satFat_g: 6.9
     carbs_g: 21.8
     fiber_g: 2.8
-    sugar_g: 16.6
-    sodium_mg: 51
-    availableCarb_g: 19.1
+    sugar_g: 16.2
+    sodium_mg: 41
+    availableCarb_g: 19
   glycemic:
-    gi: 41
+    gi: 44
     gl: 8
     giBand: low
     glBand: low
@@ -108,66 +108,65 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 72.6
-    nr: 81.9
-    lim: 9.3
+    score: 6
+    band: moderate
+    nrf: 44.7
+    nr: 62.1
+    lim: 17.4
     penalties:
-      satFat: 2.4
-      freeSugar: 5.9
-      sodium: 1
+      satFat: 12.3
+      freeSugar: 4.4
+      sodium: 0.6
     coverage: 1
     energySources:
-      - name: "plant-based cooking cream"
-        pct: 36
       - name: "full-fat quark"
-        pct: 22
+        pct: 41
+      - name: "plant-based cooking cream"
+        pct: 27
       - name: "fresh strawberries"
-        pct: 19
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 83
     manganese: 28
-    copper: 22
-    vitE: 21
-    vitB12: 18
+    vitE: 23
+    copper: 18
     riboflavin: 17
-    folate: 17
-    phosphorus: 16
-    pantothenicAcid: 11
-    vitB6: 11
+    vitA: 15
+    folate: 13
+    phosphorus: 12
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 37.1
-    ultraProcessedPct: 41.2
+    minimallyProcessedPct: 68.9
+    ultraProcessedPct: 31.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.317
+    load: 8.127
     ratios:
       oligos: 1.528
       fructose: 6.36
       polyols: 0.003
-      lactose: 2.381
+      lactose: 2
     perServing:
       fructan_g: 0.066
       gos_g: 0.287
       excessFructose_g: 0.954
-      lactose_g: 2.381
+      lactose_g: 2
       sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

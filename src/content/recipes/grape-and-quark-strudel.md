@@ -31,7 +31,7 @@ ingredients:
     item: quark
     note: túró
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 300 g seedless grapes
@@ -130,18 +130,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 579
-    energyKj: 2421
-    protein_g: 28.7
-    fat_g: 20.1
-    satFat_g: 3.2
-    carbs_g: 72.7
+    energyKcal: 677
+    energyKj: 2831
+    protein_g: 26.3
+    fat_g: 32.6
+    satFat_g: 11.4
+    carbs_g: 71.5
     fiber_g: 3.2
-    sugar_g: 42.3
-    sodium_mg: 366
-    availableCarb_g: 69.5
+    sugar_g: 41.3
+    sodium_mg: 357
+    availableCarb_g: 68.3
   glycemic:
-    gi: 56
+    gi: 57
     gl: 39
     giBand: medium
     glBand: high
@@ -150,72 +150,66 @@ nutrition:
     measuredGiPct: 45
   nutriScore:
     grade: C
-    points: 3
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 12.4
-    nr: 26.6
-    lim: 14.2
+    nrf: 3.9
+    nr: 22
+    lim: 18.2
     penalties:
-      satFat: 2.8
-      freeSugar: 8.7
-      sodium: 2.8
+      satFat: 8.5
+      freeSugar: 7.4
+      sodium: 2.3
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 23
-      - name: "sheets filo pastry"
-        pct: 20
       - name: "quark"
-        pct: 16
+        pct: 28
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "sheets filo pastry"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 40
     manganese: 37
-    phosphorus: 32
-    copper: 28
-    vitB12: 27
     selenium: 23
     vitE: 21
-    zinc: 19
-    pantothenicAcid: 16
-    folate: 16
-    calcium: 14
-    iron: 13
-    thiamin: 12
+    copper: 20
+    iron: 14
+    calcium: 13
     magnesium: 12
+    phosphorus: 12
+    riboflavin: 11
     choline: 11
-    vitB6: 10
-    potassium: 10
+    potassium: 11
   processing:
-    minimallyProcessedPct: 81.2
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.726
+    load: 14.22
     ratios:
       oligos: 1.654
       fructose: 11.484
       polyols: 0
-      lactose: 4.829
+      lactose: 3.818
     perServing:
       fructan_g: 0.26
       gos_g: 0.224
       excessFructose_g: 1.723
-      lactose_g: 4.829
+      lactose_g: 3.818
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -227,6 +221,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

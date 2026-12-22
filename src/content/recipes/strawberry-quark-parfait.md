@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: semi-skimmed quark
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -69,72 +69,65 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 967
-    protein_g: 17.2
-    fat_g: 6.2
-    satFat_g: 0.7
-    carbs_g: 29.3
+    energyKcal: 297
+    energyKj: 1241
+    protein_g: 15.6
+    fat_g: 14.5
+    satFat_g: 6.2
+    carbs_g: 28.6
     fiber_g: 5.1
-    sugar_g: 11.8
-    sodium_mg: 41
-    availableCarb_g: 24.3
+    sugar_g: 11.2
+    sodium_mg: 35
+    availableCarb_g: 23.5
   glycemic:
-    gi: 39
+    gi: 41
     gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 88
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 83.5
-    nr: 85.8
-    lim: 2.2
+    nrf: 54.8
+    nr: 65.7
+    lim: 10.9
     penalties:
-      satFat: 1.5
+      satFat: 10.4
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.5
     coverage: 0.98
     energySources:
-      - name: "gluten-free rolled oats"
-        pct: 33
       - name: "semi-skimmed quark"
-        pct: 27
+        pct: 43
+      - name: "gluten-free rolled oats"
+        pct: 26
       - name: "frozen strawberries"
-        pct: 18
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 84
+    vitC: 83
     manganese: 76
-    copper: 35
-    riboflavin: 25
-    vitB12: 24
-    phosphorus: 24
-    folate: 18
+    copper: 29
     magnesium: 17
-    pantothenicAcid: 16
-    zinc: 15
     vitE: 14
-    vitB6: 11
     calcium: 11
-    thiamin: 10
+    phosphorus: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 73.5
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -142,17 +135,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.937
+    load: 6.6
     ratios:
       oligos: 0.7
       fructose: 5
       polyols: 0
-      lactose: 3.175
+      lactose: 2.5
     perServing:
       fructan_g: 0.14
       gos_g: 0.07
       excessFructose_g: 0.75
-      lactose_g: 3.175
+      lactose_g: 2.5
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -163,6 +156,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

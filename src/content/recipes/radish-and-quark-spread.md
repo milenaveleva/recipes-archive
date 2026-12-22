@@ -37,7 +37,7 @@ ingredients:
     item: quark
     note: túró
     grams: 50
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 4 slices whole-wheat bread
@@ -68,93 +68,92 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1488
-    protein_g: 15.8
-    fat_g: 18.5
-    satFat_g: 10.4
-    carbs_g: 31.8
+    energyKcal: 375
+    energyKj: 1570
+    protein_g: 15.3
+    fat_g: 21
+    satFat_g: 12
+    carbs_g: 31.6
     fiber_g: 4.8
-    sugar_g: 6.8
-    sodium_mg: 1612
-    availableCarb_g: 26.9
+    sugar_g: 6.6
+    sodium_mg: 1610
+    availableCarb_g: 26.6
   glycemic:
-    gi: 59
+    gi: 60
     gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 4.2
-    nr: 39.8
-    lim: 35.5
+    nrf: 1.6
+    nr: 37.4
+    lim: 35.8
     penalties:
-      satFat: 14.6
-      freeSugar: 1.3
-      sodium: 19.7
+      satFat: 16
+      freeSugar: 1.2
+      sodium: 18.7
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 49
+        pct: 46
       - name: "slices whole-wheat bread"
-        pct: 43
+        pct: 40
       - name: "quark"
-        pct: 5
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 59
     selenium: 37
-    riboflavin: 25
-    copper: 23
-    thiamin: 22
-    phosphorus: 20
+    thiamin: 21
+    copper: 21
+    riboflavin: 19
     niacin: 18
-    pantothenicAcid: 18
     vitA: 17
-    zinc: 16
-    folate: 15
+    pantothenicAcid: 16
+    phosphorus: 16
     calcium: 15
     vitE: 14
-    vitB6: 14
     magnesium: 14
+    zinc: 14
     vitC: 13
-    vitB12: 12
+    vitB6: 13
+    folate: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 3.5
-    ultraProcessedPct: 42.5
+    minimallyProcessedPct: 13.4
+    ultraProcessedPct: 40.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.087
+    load: 6.986
     ratios:
       oligos: 1.343
       fructose: 4.596
       polyols: 0.45
-      lactose: 2.74
+      lactose: 2.538
     perServing:
       fructan_g: 0.242
       gos_g: 0.116
       excessFructose_g: 0.689
-      lactose_g: 2.74
+      lactose_g: 2.538
       sorbitol_g: 0.105
       mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)

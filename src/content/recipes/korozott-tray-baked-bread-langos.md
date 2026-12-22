@@ -91,7 +91,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 150 g plant-based sour cream
@@ -163,18 +163,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1001
-    energyKj: 4187
-    protein_g: 48.4
-    fat_g: 45.4
-    satFat_g: 18.3
-    carbs_g: 101.9
+    energyKcal: 1050
+    energyKj: 4392
+    protein_g: 47.2
+    fat_g: 51.7
+    satFat_g: 22.4
+    carbs_g: 101.4
     fiber_g: 16.4
-    sugar_g: 6.7
-    sodium_mg: 2121
-    availableCarb_g: 85.5
+    sugar_g: 6.2
+    sodium_mg: 2116
+    availableCarb_g: 84.9
   glycemic:
-    gi: 63
+    gi: 64
     gl: 54
     giBand: medium
     glBand: high
@@ -183,77 +183,76 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 2
     band: poor
-    nrf: 20
-    nr: 38.5
-    lim: 18.5
+    nrf: 16.9
+    nr: 36.4
+    lim: 19.6
     penalties:
-      satFat: 9.1
-      freeSugar: 0.2
-      sodium: 9.2
+      satFat: 10.7
+      freeSugar: 0.1
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 46
+        pct: 44
       - name: "trappista cheese"
-        pct: 15
+        pct: 14
       - name: "sheep's curd cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 205
-    phosphorus: 81
-    copper: 81
     selenium: 80
-    zinc: 78
-    riboflavin: 77
-    thiamin: 62
+    copper: 77
+    zinc: 73
+    phosphorus: 71
+    riboflavin: 63
+    thiamin: 60
     magnesium: 51
     niacin: 50
-    calcium: 49
-    vitB12: 43
+    calcium: 48
     vitE: 41
-    vitB6: 40
-    folate: 38
+    vitB6: 38
     iron: 38
-    pantothenicAcid: 34
-    vitA: 22
+    vitB12: 33
+    folate: 32
+    pantothenicAcid: 30
+    vitA: 23
     vitK: 21
     potassium: 18
-    vitC: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 65.5
-    ultraProcessedPct: 1.7
-    band: moderately-processed
+    minimallyProcessedPct: 71.5
+    ultraProcessedPct: 1.6
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.918
+    load: 18.665
     ratios:
       oligos: 17.091
       fructose: 1.141
       polyols: 0.05
-      lactose: 2.463
+      lactose: 1.958
     perServing:
       fructan_g: 3.393
       gos_g: 0.656
       excessFructose_g: 0.171
-      lactose_g: 2.463
+      lactose_g: 1.958
       sorbitol_g: 0.01
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

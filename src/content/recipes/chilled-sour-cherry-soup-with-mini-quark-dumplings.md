@@ -95,7 +95,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tbsp whole-wheat semolina
@@ -169,16 +169,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1668
-    protein_g: 17.3
-    fat_g: 11.9
-    satFat_g: 1.8
-    carbs_g: 60.1
+    energyKcal: 448
+    energyKj: 1873
+    protein_g: 16.1
+    fat_g: 18.1
+    satFat_g: 5.9
+    carbs_g: 59.6
     fiber_g: 4.3
-    sugar_g: 43.8
-    sodium_mg: 162
-    availableCarb_g: 55.8
+    sugar_g: 43.3
+    sodium_mg: 158
+    availableCarb_g: 55.2
   glycemic:
     gi: 59
     gl: 33
@@ -188,74 +188,70 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 68
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16.5
-    nr: 35.6
-    lim: 19
+    nrf: 9.7
+    nr: 31.2
+    lim: 21.5
     penalties:
-      satFat: 2.3
-      freeSugar: 15
-      sodium: 1.8
+      satFat: 6.6
+      freeSugar: 13.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 27
-      - name: "pitted sour cherries"
-        pct: 16
+        pct: 24
       - name: "quark"
-        pct: 12
+        pct: 21
+      - name: "pitted sour cherries"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 41
-    copper: 34
-    riboflavin: 25
-    phosphorus: 21
+    copper: 30
     vitC: 19
     vitE: 18
     selenium: 17
-    pantothenicAcid: 15
-    zinc: 15
-    folate: 14
-    vitB12: 14
     magnesium: 13
     vitA: 11
-    thiamin: 11
-    calcium: 11
-    vitB6: 10
+    riboflavin: 11
+    phosphorus: 11
+    pantothenicAcid: 10
+    calcium: 10
     iron: 10
     potassium: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 66.5
-    ultraProcessedPct: 21.9
-    band: moderately-processed
+    minimallyProcessedPct: 80.5
+    ultraProcessedPct: 19.5
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.007
+    load: 22.754
     ratios:
       oligos: 2.799
       fructose: 12.394
       polyols: 7.978
-      lactose: 2.471
+      lactose: 1.965
     perServing:
       fructan_g: 0.416
       gos_g: 0.23
       excessFructose_g: 1.859
-      lactose_g: 2.471
+      lactose_g: 1.965
       sorbitol_g: 1.596
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -267,6 +263,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

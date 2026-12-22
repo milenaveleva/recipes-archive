@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: quark
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 100 g honey, for the filling
@@ -161,16 +161,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1406
-    protein_g: 11.8
-    fat_g: 13.1
-    satFat_g: 2
-    carbs_g: 45.3
+    energyKcal: 369
+    energyKj: 1542
+    protein_g: 11
+    fat_g: 17.2
+    satFat_g: 4.7
+    carbs_g: 44.9
     fiber_g: 4.5
-    sugar_g: 23.4
-    sodium_mg: 57
-    availableCarb_g: 39.4
+    sugar_g: 23
+    sodium_mg: 54
+    availableCarb_g: 39
   glycemic:
     gi: 57
     gl: 22
@@ -178,67 +178,64 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 28.1
-    lim: 12.2
+    nrf: 10.3
+    nr: 25.2
+    lim: 14.8
     penalties:
-      satFat: 2.9
-      freeSugar: 8.6
-      sodium: 0.7
+      satFat: 6.4
+      freeSugar: 7.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 23
-      - name: "extra virgin olive oil"
         pct: 21
-      - name: "honey"
-        pct: 16
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "quark"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 36
-    copper: 23
+    copper: 21
     vitE: 18
-    riboflavin: 18
-    phosphorus: 16
     selenium: 16
-    zinc: 13
-    vitB12: 10
     magnesium: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 9.4
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 8.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.782
+    load: 33.613
     ratios:
       oligos: 1.479
       fructose: 24.103
       polyols: 8.146
-      lactose: 1.587
+      lactose: 1.25
     perServing:
       fructan_g: 0.253
       gos_g: 0.146
       excessFructose_g: 3.615
-      lactose_g: 1.587
+      lactose_g: 1.25
       sorbitol_g: 1.629
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -249,6 +246,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

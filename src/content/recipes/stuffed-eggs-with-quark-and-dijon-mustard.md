@@ -31,7 +31,7 @@ ingredients:
     item: semi-fat quark
     note: túró
     grams: 125
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp Dijon mustard
@@ -84,97 +84,97 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1778
-    protein_g: 36.1
-    fat_g: 17.2
-    satFat_g: 5.2
-    carbs_g: 29.8
+    energyKcal: 474
+    energyKj: 1983
+    protein_g: 34.9
+    fat_g: 23.5
+    satFat_g: 9.3
+    carbs_g: 29.2
     fiber_g: 4.1
-    sugar_g: 5.7
-    sodium_mg: 766
-    availableCarb_g: 25.7
+    sugar_g: 5.2
+    sodium_mg: 761
+    availableCarb_g: 25.1
   glycemic:
-    gi: 47
+    gi: 48
     gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 88
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
-    band: moderate
-    nrf: 37.4
-    nr: 52.4
-    lim: 15
+    score: 4
+    band: low
+    nrf: 28.7
+    nr: 46.5
+    lim: 17.8
     penalties:
-      satFat: 6.1
-      freeSugar: 1.1
-      sodium: 7.8
+      satFat: 9.9
+      freeSugar: 0.9
+      sodium: 7
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 50
+        pct: 45
       - name: "slices whole-wheat bread"
-        pct: 36
+        pct: 32
       - name: "semi-fat quark"
-        pct: 11
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 113
     vitK: 73
-    riboflavin: 73
     choline: 67
-    vitB12: 66
     manganese: 60
-    pantothenicAcid: 51
-    phosphorus: 45
-    zinc: 33
-    copper: 33
-    vitA: 29
-    folate: 29
-    thiamin: 27
-    vitB6: 26
+    riboflavin: 59
+    vitB12: 47
+    pantothenicAcid: 45
+    phosphorus: 35
+    vitA: 30
+    copper: 29
+    zinc: 28
     iron: 26
+    thiamin: 25
+    vitB6: 23
     vitE: 22
+    folate: 22
     calcium: 21
-    niacin: 19
     magnesium: 19
+    niacin: 18
     vitD: 14
-    potassium: 10
+    potassium: 11
   processing:
-    minimallyProcessedPct: 53.6
-    ultraProcessedPct: 35.6
+    minimallyProcessedPct: 68.1
+    ultraProcessedPct: 31.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.203
+    load: 5.95
     ratios:
       oligos: 0.896
       fructose: 4.56
       polyols: 0.001
-      lactose: 2.387
+      lactose: 1.881
     perServing:
       fructan_g: 0.156
       gos_g: 0.113
       excessFructose_g: 0.684
-      lactose_g: 2.387
+      lactose_g: 1.881
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -184,6 +184,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

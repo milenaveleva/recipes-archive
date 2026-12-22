@@ -79,7 +79,7 @@ ingredients:
     item: semi-skimmed quark
     note: curd cheese
     grams: 600
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 4 tbsp honey
@@ -154,85 +154,81 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1014
-    protein_g: 11.3
-    fat_g: 12.3
-    satFat_g: 1.7
-    carbs_g: 24.9
+    energyKcal: 282
+    energyKj: 1178
+    protein_g: 10.3
+    fat_g: 17.3
+    satFat_g: 5
+    carbs_g: 24.4
     fiber_g: 3.1
-    sugar_g: 17.7
-    sodium_mg: 31
-    availableCarb_g: 21.8
+    sugar_g: 17.3
+    sodium_mg: 28
+    availableCarb_g: 21.3
   glycemic:
-    gi: 44
+    gi: 45
     gl: 10
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 26.6
-    nr: 37.3
-    lim: 10.7
+    score: 2
+    band: poor
+    nrf: 16.4
+    nr: 31.4
+    lim: 15
     penalties:
-      satFat: 3.6
-      freeSugar: 6.6
-      sodium: 0.6
+      satFat: 9
+      freeSugar: 5.7
+      sodium: 0.4
     coverage: 1
     energySources:
-      - name: "cashews"
-        pct: 29
       - name: "semi-skimmed quark"
-        pct: 15
+        pct: 27
+      - name: "cashews"
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 48
+    copper: 45
     manganese: 25
-    riboflavin: 18
     magnesium: 17
-    phosphorus: 17
-    vitB12: 15
-    zinc: 14
     vitE: 13
     vitK: 11
-    pantothenicAcid: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 84.3
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 72.6
+    ultraProcessedPct: 0.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.58
+    load: 4.378
     ratios:
       oligos: 1.695
       fructose: 2.623
       polyols: 0.157
-      lactose: 1.905
+      lactose: 1.5
     perServing:
       fructan_g: 0.124
       gos_g: 0.378
       excessFructose_g: 0.393
-      lactose_g: 1.905
+      lactose_g: 1.5
       sorbitol_g: 0.031
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -93,7 +93,7 @@ ingredients:
     item: semi-fat quark
     note: túró
     grams: 200
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 200 g plain cream cheese
@@ -107,16 +107,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 969
-    protein_g: 6.9
-    fat_g: 11.2
-    satFat_g: 4.6
-    carbs_g: 26.7
+    energyKcal: 247
+    energyKj: 1034
+    protein_g: 6.5
+    fat_g: 13.2
+    satFat_g: 5.9
+    carbs_g: 26.6
     fiber_g: 1.2
-    sugar_g: 10.4
-    sodium_mg: 93
-    availableCarb_g: 25.5
+    sugar_g: 10.2
+    sodium_mg: 91
+    availableCarb_g: 25.3
   glycemic:
     gi: 58
     gl: 15
@@ -124,60 +124,59 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 66
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 4.9
-    nr: 22.2
-    lim: 17.3
+    nrf: 1.6
+    nr: 20.4
+    lim: 18.8
     penalties:
-      satFat: 9.8
-      freeSugar: 5.7
-      sodium: 1.7
+      satFat: 11.9
+      freeSugar: 5.3
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "plain cream cheese"
-        pct: 30
+        pct: 28
       - name: "rolled oats"
-        pct: 15
+        pct: 14
       - name: "vanilla pudding powder"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 10
-    riboflavin: 10
   processing:
-    minimallyProcessedPct: 52.2
-    ultraProcessedPct: 11.4
+    minimallyProcessedPct: 61.2
+    ultraProcessedPct: 10.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.755
+    load: 3.674
     ratios:
       oligos: 0.499
       fructose: 2.768
       polyols: 0
-      lactose: 1.475
+      lactose: 1.313
     perServing:
       fructan_g: 0.094
       gos_g: 0.055
       excessFructose_g: 0.415
-      lactose_g: 1.475
+      lactose_g: 1.313
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

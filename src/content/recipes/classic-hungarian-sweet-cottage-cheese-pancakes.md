@@ -93,7 +93,7 @@ ingredients:
     item: quark
     note: túró
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 150 g plant-based sour cream
@@ -137,93 +137,91 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2331
-    protein_g: 32.9
-    fat_g: 15
-    satFat_g: 2.2
-    carbs_g: 73.4
+    energyKcal: 655
+    energyKj: 2741
+    protein_g: 30.6
+    fat_g: 27.5
+    satFat_g: 10.5
+    carbs_g: 72.3
     fiber_g: 7
-    sugar_g: 24.8
-    sodium_mg: 172
-    availableCarb_g: 66.4
+    sugar_g: 23.8
+    sodium_mg: 163
+    availableCarb_g: 65.3
   glycemic:
-    gi: 61
+    gi: 62
     gl: 41
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.5
-    nr: 36.8
-    lim: 9.2
+    score: 2
+    band: poor
+    nrf: 16.4
+    nr: 30.5
+    lim: 14.1
     penalties:
-      satFat: 2
-      freeSugar: 5.9
-      sodium: 1.3
+      satFat: 8
+      freeSugar: 5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 35
       - name: "quark"
-        pct: 17
+        pct: 29
       - name: "sunflower oil"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 106
-    copper: 49
-    phosphorus: 45
-    riboflavin: 44
-    vitB12: 44
     selenium: 42
-    zinc: 34
+    copper: 41
     vitE: 33
-    thiamin: 27
     magnesium: 27
-    pantothenicAcid: 25
-    folate: 23
-    niacin: 22
-    vitB6: 18
-    iron: 17
+    phosphorus: 25
+    thiamin: 23
+    zinc: 23
+    niacin: 20
+    iron: 18
+    riboflavin: 15
     choline: 15
-    calcium: 15
+    pantothenicAcid: 14
+    calcium: 14
+    vitB6: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 7.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.107
+    load: 10.601
     ratios:
       oligos: 3.487
       fructose: 6.948
       polyols: 0
-      lactose: 4.829
+      lactose: 3.818
     perServing:
       fructan_g: 0.702
       gos_g: 0.343
       excessFructose_g: 1.042
-      lactose_g: 4.829
+      lactose_g: 3.818
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -234,6 +232,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

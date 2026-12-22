@@ -69,7 +69,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tbsp whole-wheat semolina
@@ -113,89 +113,88 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1058
-    protein_g: 18.1
-    fat_g: 8
-    satFat_g: 2.1
-    carbs_g: 29.4
+    energyKcal: 302
+    energyKj: 1263
+    protein_g: 16.9
+    fat_g: 14.2
+    satFat_g: 6.2
+    carbs_g: 28.9
     fiber_g: 3.4
-    sugar_g: 19.8
-    sodium_mg: 72
-    availableCarb_g: 26.1
+    sugar_g: 19.3
+    sodium_mg: 67
+    availableCarb_g: 25.5
   glycemic:
-    gi: 42
+    gi: 43
     gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 80
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 63
-    nr: 75.3
-    lim: 12.3
+    score: 6
+    band: moderate
+    nrf: 45.3
+    nr: 62.3
+    lim: 17.1
     penalties:
-      satFat: 4.1
-      freeSugar: 7
-      sodium: 1.2
+      satFat: 10.2
+      freeSugar: 5.9
+      sodium: 1
     coverage: 1
     energySources:
-      - name: "Greek yogurt"
-        pct: 19
       - name: "quark"
-        pct: 18
-      - name: "strawberries"
+        pct: 31
+      - name: "Greek yogurt"
         pct: 16
+      - name: "strawberries"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 85
     manganese: 36
-    riboflavin: 32
-    vitB12: 30
-    phosphorus: 23
-    copper: 21
+    vitB12: 20
     selenium: 20
-    folate: 17
-    pantothenicAcid: 16
-    zinc: 14
+    riboflavin: 18
+    copper: 17
     vitE: 13
+    phosphorus: 13
+    pantothenicAcid: 12
     calcium: 12
-    vitB6: 11
+    folate: 11
     magnesium: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 66.8
-    ultraProcessedPct: 15
-    band: moderately-processed
+    minimallyProcessedPct: 87.4
+    ultraProcessedPct: 12.6
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.717
+    load: 9.464
     ratios:
       oligos: 0.901
       fructose: 7.423
       polyols: 0
-      lactose: 3.685
+      lactose: 3.179
     perServing:
       fructan_g: 0.104
       gos_g: 0.111
       excessFructose_g: 1.114
-      lactose_g: 3.685
+      lactose_g: 3.179
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -206,6 +205,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

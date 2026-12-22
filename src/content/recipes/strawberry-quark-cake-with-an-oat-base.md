@@ -79,7 +79,7 @@ ingredients:
     item: semi-skimmed quark
     note: curd cheese
     grams: 750
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 300 g plain yogurt (3.5% fat)
@@ -113,90 +113,83 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1382
-    protein_g: 19.5
-    fat_g: 14.9
-    satFat_g: 3
-    carbs_g: 32.8
+    energyKcal: 404
+    energyKj: 1689
+    protein_g: 17.8
+    fat_g: 24.2
+    satFat_g: 9.2
+    carbs_g: 32
     fiber_g: 3.1
-    sugar_g: 17.9
-    sodium_mg: 65
-    availableCarb_g: 29.8
+    sugar_g: 17.1
+    sodium_mg: 58
+    availableCarb_g: 28.9
   glycemic:
-    gi: 45
-    gl: 13
+    gi: 47
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.4
-    nr: 43.4
-    lim: 11
+    score: 2
+    band: poor
+    nrf: 18
+    nr: 34.5
+    lim: 16.6
     penalties:
-      satFat: 4.6
-      freeSugar: 5.6
-      sodium: 0.8
+      satFat: 11.4
+      freeSugar: 4.6
+      sodium: 0.6
     coverage: 1
     energySources:
-      - name: "fine rolled oats"
-        pct: 21
       - name: "semi-skimmed quark"
-        pct: 21
+        pct: 35
+      - name: "fine rolled oats"
+        pct: 18
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 55
-    vitC: 34
-    vitB12: 33
-    riboflavin: 28
-    copper: 27
-    phosphorus: 25
-    pantothenicAcid: 20
-    folate: 19
-    zinc: 16
+    vitC: 33
+    copper: 21
     vitE: 14
-    calcium: 14
     magnesium: 14
-    thiamin: 11
-    vitB6: 11
-    niacin: 10
+    calcium: 13
+    pantothenicAcid: 11
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 79.1
+    minimallyProcessedPct: 64.7
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.075
+    load: 7.695
     ratios:
       oligos: 0.685
       fructose: 5.392
       polyols: 0
-      lactose: 4.68
+      lactose: 3.921
     perServing:
       fructan_g: 0.14
       gos_g: 0.065
       excessFructose_g: 0.809
-      lactose_g: 4.68
+      lactose_g: 3.921
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -208,6 +201,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

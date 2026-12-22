@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: low-fat quark
     grams: 30
-    fdcId: 83120174
+    fdcId: 95583803
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp rapeseed oil
@@ -99,18 +99,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 625
-    energyKj: 2615
-    protein_g: 20.7
-    fat_g: 39.9
+    energyKcal: 621
+    energyKj: 2598
+    protein_g: 19.4
+    fat_g: 40
     satFat_g: 8.1
-    carbs_g: 50.7
+    carbs_g: 50.8
     fiber_g: 9
     sugar_g: 8.5
-    sodium_mg: 474
-    availableCarb_g: 41.7
+    sodium_mg: 473
+    availableCarb_g: 41.8
   glycemic:
-    gi: 49
+    gi: 50
     gl: 21
     giBand: low
     glBand: medium
@@ -119,7 +119,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -131,11 +131,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
-    nr: 45.7
-    lim: 9.7
+    nrf: 35.7
+    nr: 45.6
+    lim: 9.9
     penalties:
-      satFat: 6.4
+      satFat: 6.5
       freeSugar: 0
       sodium: 3.3
     coverage: 1
@@ -145,30 +145,30 @@ nutrition:
       - name: "whole spelt flour"
         pct: 28
       - name: "mozzarella or maasdam cheese"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 57
     vitE: 51
     vitC: 39
-    phosphorus: 37
+    phosphorus: 32
     calcium: 31
     vitA: 24
-    riboflavin: 24
     iron: 24
-    copper: 24
     magnesium: 23
-    vitB12: 20
+    copper: 22
     potassium: 19
-    vitB6: 17
-    zinc: 17
+    riboflavin: 17
+    vitB6: 16
+    vitB12: 16
+    zinc: 15
     manganese: 14
-    folate: 13
-    thiamin: 11
+    thiamin: 10
     niacin: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 75.9
+    minimallyProcessedPct: 76.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -176,17 +176,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.458
+    load: 10.487
     ratios:
       oligos: 8.846
       fructose: 2.081
       polyols: 0
-      lactose: 1.143
+      lactose: 1.2
     perServing:
       fructan_g: 1.763
       gos_g: 0.238
       excessFructose_g: 0.312
-      lactose_g: 1.143
+      lactose_g: 1.2
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -199,6 +199,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

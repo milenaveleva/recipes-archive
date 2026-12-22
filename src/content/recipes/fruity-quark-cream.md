@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: low-fat quark
     grams: 250
-    fdcId: 83120174
+    fdcId: 95583803
     matchConfidence: medium
     cooking: raw
   - raw: 50 g fresh strawberries, to decorate
@@ -69,24 +69,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
-    protein_g: 11.1
-    fat_g: 7.5
-    satFat_g: 0.8
-    carbs_g: 12.5
+    energyKcal: 149
+    energyKj: 622
+    protein_g: 8.4
+    fat_g: 7.7
+    satFat_g: 1
+    carbs_g: 12.6
     fiber_g: 0.9
-    sugar_g: 10.9
-    sodium_mg: 41
-    availableCarb_g: 11.6
+    sugar_g: 11
+    sodium_mg: 39
+    availableCarb_g: 11.7
   glycemic:
-    gi: 35
+    gi: 37
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: 0
@@ -94,58 +94,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 48.4
-    nr: 59.1
-    lim: 10.7
+    nrf: 47.2
+    nr: 58.8
+    lim: 11.7
     penalties:
-      satFat: 2.6
-      freeSugar: 6.9
+      satFat: 3.2
+      freeSugar: 7.3
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
-        pct: 48
+        pct: 51
       - name: "low-fat quark"
-        pct: 29
+        pct: 25
       - name: "blossom honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 26
+    vitC: 25
     vitE: 19
-    vitB12: 18
-    riboflavin: 15
-    phosphorus: 13
-    copper: 13
     manganese: 12
-    folate: 11
   processing:
-    minimallyProcessedPct: 22.4
-    ultraProcessedPct: 48.3
+    minimallyProcessedPct: 23.7
+    ultraProcessedPct: 51.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.049
+    load: 5.109
     ratios:
       oligos: 1.053
       fructose: 3.332
       polyols: 0
-      lactose: 2.381
+      lactose: 2.5
     perServing:
       fructan_g: 0.041
       gos_g: 0.17
       excessFructose_g: 0.5
-      lactose_g: 2.381
+      lactose_g: 2.5
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -155,6 +150,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

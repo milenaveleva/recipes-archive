@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: quark
     grams: 120
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 40 g honey
@@ -113,16 +113,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2114
-    protein_g: 9.3
-    fat_g: 34.8
-    satFat_g: 8.4
-    carbs_g: 39.5
+    energyKcal: 515
+    energyKj: 2153
+    protein_g: 9.1
+    fat_g: 36
+    satFat_g: 9.2
+    carbs_g: 39.4
     fiber_g: 1.4
-    sugar_g: 5
-    sodium_mg: 229
-    availableCarb_g: 38.1
+    sugar_g: 4.9
+    sodium_mg: 228
+    availableCarb_g: 38
   glycemic:
     gi: 55
     gl: 21
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.1
-    nr: 11.4
-    lim: 11.6
+    nrf: -1
+    nr: 11.1
+    lim: 12.1
     penalties:
-      satFat: 8.3
+      satFat: 8.9
       freeSugar: 1.3
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
-        pct: 82
+        pct: 80
       - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,33 +162,33 @@ nutrition:
   micronutrients:
     selenium: 42
     thiamin: 26
-    folate: 26
-    riboflavin: 25
-    niacin: 21
+    folate: 25
+    riboflavin: 22
+    niacin: 20
     manganese: 17
     vitK: 13
     iron: 13
-    copper: 12
+    copper: 11
   processing:
-    minimallyProcessedPct: 16.4
-    ultraProcessedPct: 81.8
+    minimallyProcessedPct: 19.7
+    ultraProcessedPct: 80.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.699
+    load: 2.651
     ratios:
       oligos: 1.686
       fructose: 1.447
       polyols: 0.123
-      lactose: 0.457
+      lactose: 0.36
     perServing:
       fructan_g: 0.292
       gos_g: 0.213
       excessFructose_g: 0.217
-      lactose_g: 0.457
+      lactose_g: 0.36
       sorbitol_g: 0.025
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -199,6 +199,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -108,7 +108,7 @@ ingredients:
     item: crumbled quark (túró)
     note: to serve
     grams: 100
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 100 g plant-based sour cream, to serve
@@ -132,16 +132,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2004
-    protein_g: 18.8
-    fat_g: 7.7
-    satFat_g: 1.3
-    carbs_g: 83.9
+    energyKcal: 499
+    energyKj: 2086
+    protein_g: 18.4
+    fat_g: 10.2
+    satFat_g: 3
+    carbs_g: 83.7
     fiber_g: 8.6
-    sugar_g: 20.2
-    sodium_mg: 130
-    availableCarb_g: 75.3
+    sugar_g: 20
+    sodium_mg: 128
+    availableCarb_g: 75
   glycemic:
     gi: 67
     gl: 50
@@ -157,66 +157,65 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 22.7
-    nr: 31.2
-    lim: 8.4
+    score: 2
+    band: poor
+    nrf: 20
+    nr: 29.7
+    lim: 9.7
     penalties:
-      satFat: 1.4
-      freeSugar: 5.9
-      sodium: 1.2
+      satFat: 3
+      freeSugar: 5.6
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 58
+        pct: 56
       - name: "oat milk"
-        pct: 12
+        pct: 11
       - name: "plum jam"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 127
-    copper: 50
+    copper: 48
     selenium: 41
-    thiamin: 33
-    phosphorus: 32
-    zinc: 30
+    thiamin: 32
     magnesium: 28
-    niacin: 27
-    riboflavin: 21
-    iron: 19
-    pantothenicAcid: 17
-    folate: 16
-    vitB6: 15
-    vitB12: 11
+    phosphorus: 28
+    zinc: 28
+    niacin: 26
+    iron: 20
+    riboflavin: 15
+    pantothenicAcid: 14
+    vitB6: 14
+    folate: 13
     vitE: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 14.2
+    minimallyProcessedPct: 75.2
+    ultraProcessedPct: 13.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.517
+    load: 5.416
     ratios:
       oligos: 4.096
       fructose: 1.846
       polyols: 0
-      lactose: 0.997
+      lactose: 0.795
     perServing:
       fructan_g: 0.855
       gos_g: 0.373
       excessFructose_g: 0.277
-      lactose_g: 0.997
+      lactose_g: 0.795
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -229,6 +228,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: quark
     grams: 750
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 8 tbsp extra virgin olive oil
@@ -111,80 +111,77 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 790
-    protein_g: 8.2
-    fat_g: 12.1
-    satFat_g: 3.2
-    carbs_g: 12.2
+    energyKcal: 218
+    energyKj: 913
+    protein_g: 7.5
+    fat_g: 15.9
+    satFat_g: 5.7
+    carbs_g: 11.8
     fiber_g: 1.5
-    sugar_g: 6.7
-    sodium_mg: 58
-    availableCarb_g: 10.6
+    sugar_g: 6.4
+    sodium_mg: 55
+    availableCarb_g: 10.3
   glycemic:
-    gi: 47
+    gi: 48
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 5
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 15.9
-    nr: 31.2
-    lim: 15.3
+    nrf: 7.5
+    nr: 26.3
+    lim: 18.8
     penalties:
-      satFat: 8.5
-      freeSugar: 5.4
-      sodium: 1.3
+      satFat: 13.1
+      freeSugar: 4.7
+      sodium: 1.1
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 26
-      - name: "dark chocolate"
-        pct: 24
       - name: "quark"
-        pct: 15
+        pct: 26
+      - name: "extra virgin olive oil"
+        pct: 23
+      - name: "dark chocolate"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 25
-    vitB12: 15
+    copper: 22
     manganese: 15
-    phosphorus: 14
-    riboflavin: 13
   processing:
-    minimallyProcessedPct: 60.9
-    ultraProcessedPct: 24.5
-    band: moderately-processed
+    minimallyProcessedPct: 78.8
+    ultraProcessedPct: 21.2
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.234
+    load: 2.06
     ratios:
       oligos: 0.227
       fructose: 1.384
       polyols: 0
-      lactose: 1.429
+      lactose: 1.125
     perServing:
       fructan_g: 0.05
       gos_g: 0.018
       excessFructose_g: 0.208
-      lactose_g: 1.429
+      lactose_g: 1.125
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -196,6 +193,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

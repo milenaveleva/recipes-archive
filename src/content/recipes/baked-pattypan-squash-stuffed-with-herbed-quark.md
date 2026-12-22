@@ -26,7 +26,7 @@ ingredients:
     item: quark
     note: túró
     grams: 400
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 150 g plant-based sour cream
@@ -101,16 +101,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1224
-    protein_g: 25.2
-    fat_g: 16.3
-    satFat_g: 6.6
-    carbs_g: 14.2
+    energyKcal: 371
+    energyKj: 1553
+    protein_g: 23.3
+    fat_g: 26.3
+    satFat_g: 13.2
+    carbs_g: 13.2
     fiber_g: 3.3
-    sugar_g: 9.8
-    sodium_mg: 298
-    availableCarb_g: 10.9
+    sugar_g: 9
+    sodium_mg: 291
+    availableCarb_g: 9.9
   glycemic:
     gi: 12
     gl: 1
@@ -120,75 +120,73 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 7
-    band: high
-    nrf: 55
-    nr: 70.6
-    lim: 15.7
+    score: 5
+    band: moderate
+    nrf: 33.6
+    nr: 54.7
+    lim: 21.2
     penalties:
-      satFat: 11.2
+      satFat: 17.8
       freeSugar: 0
-      sodium: 4.4
+      sodium: 3.4
     coverage: 1
     energySources:
-      - name: "trappista cheese"
-        pct: 34
       - name: "quark"
-        pct: 25
+        pct: 41
+      - name: "trappista cheese"
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 63
-    riboflavin: 56
     vitC: 51
-    vitB6: 37
-    phosphorus: 36
-    folate: 29
-    calcium: 28
-    copper: 27
+    riboflavin: 33
+    vitB6: 33
+    calcium: 27
     manganese: 26
-    vitB12: 25
-    zinc: 25
+    folate: 20
+    phosphorus: 20
+    copper: 20
     potassium: 19
     magnesium: 17
-    pantothenicAcid: 16
-    thiamin: 13
-    vitA: 10
+    zinc: 17
+    vitA: 11
     vitE: 10
+    thiamin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 35.6
-    ultraProcessedPct: 5.7
+    minimallyProcessedPct: 69
+    ultraProcessedPct: 4.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.263
+    load: 6.627
     ratios:
       oligos: 3.415
       fructose: 3.358
       polyols: 0
-      lactose: 3.877
+      lactose: 3.068
     perServing:
       fructan_g: 0.614
       gos_g: 0.104
       excessFructose_g: 0.504
-      lactose_g: 3.877
+      lactose_g: 3.068
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

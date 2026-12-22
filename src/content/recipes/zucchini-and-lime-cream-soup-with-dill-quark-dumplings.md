@@ -77,7 +77,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: boiled
   - raw: 40 g whole-wheat semolina
@@ -140,104 +140,102 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1362
-    protein_g: 17.3
-    fat_g: 19.8
-    satFat_g: 2.9
-    carbs_g: 22.2
+    energyKcal: 374
+    energyKj: 1567
+    protein_g: 16.1
+    fat_g: 26
+    satFat_g: 7
+    carbs_g: 21.6
     fiber_g: 3.7
-    sugar_g: 10.7
-    sodium_mg: 1169
-    availableCarb_g: 18.5
+    sugar_g: 10.2
+    sodium_mg: 1165
+    availableCarb_g: 17.9
   glycemic:
-    gi: 30
+    gi: 31
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 34
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 38
-    nr: 58.4
-    lim: 20.4
+    score: 4
+    band: low
+    nrf: 27
+    nr: 50.1
+    lim: 23.1
     penalties:
-      satFat: 4.4
+      satFat: 9.4
       freeSugar: 0.3
-      sodium: 15.6
+      sodium: 13.5
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 27
-      - name: "plant-based cooking cream"
-        pct: 23
       - name: "quark"
-        pct: 14
+        pct: 25
+      - name: "extra virgin olive oil"
+        pct: 24
+      - name: "plant-based cooking cream"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 41
     manganese: 40
-    riboflavin: 37
-    copper: 32
     vitE: 31
-    vitB6: 28
-    phosphorus: 24
-    folate: 21
-    pantothenicAcid: 19
-    thiamin: 18
+    copper: 27
+    vitB6: 26
+    riboflavin: 23
     magnesium: 18
-    zinc: 18
     potassium: 17
     vitK: 16
-    vitB12: 14
+    thiamin: 16
+    pantothenicAcid: 15
+    folate: 15
+    phosphorus: 14
+    vitA: 13
+    zinc: 13
     selenium: 13
-    vitA: 12
     iron: 12
-    niacin: 11
     calcium: 11
+    niacin: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 59.8
-    ultraProcessedPct: 23.3
-    band: moderately-processed
+    minimallyProcessedPct: 77.4
+    ultraProcessedPct: 20.3
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.512
+    load: 13.259
     ratios:
       oligos: 10.241
       fructose: 4.161
       polyols: 0
-      lactose: 2.381
+      lactose: 1.875
     perServing:
       fructan_g: 1.818
       gos_g: 0.278
       excessFructose_g: 0.624
-      lactose_g: 2.381
+      lactose_g: 1.875
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

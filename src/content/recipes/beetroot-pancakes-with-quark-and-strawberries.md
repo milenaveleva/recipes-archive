@@ -99,7 +99,7 @@ ingredients:
     item: semi-skimmed quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 100 g plant-based sour cream
@@ -132,92 +132,90 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1648
-    protein_g: 23.1
-    fat_g: 7.8
-    satFat_g: 1.5
-    carbs_g: 59
+    energyKcal: 459
+    energyKj: 1921
+    protein_g: 21.5
+    fat_g: 16.1
+    satFat_g: 7
+    carbs_g: 58.2
     fiber_g: 4.9
-    sugar_g: 27.8
-    sodium_mg: 249
-    availableCarb_g: 54
+    sugar_g: 27.1
+    sodium_mg: 243
+    availableCarb_g: 53.3
   glycemic:
-    gi: 56
+    gi: 57
     gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 50
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
-    nr: 44.1
-    lim: 12.7
+    score: 2
+    band: poor
+    nrf: 20.3
+    nr: 37.1
+    lim: 16.8
     penalties:
-      satFat: 2
-      freeSugar: 8
-      sodium: 2.8
+      satFat: 7.7
+      freeSugar: 6.8
+      sodium: 2.3
     coverage: 1
     energySources:
-      - name: "whole-grain spelt flour"
-        pct: 30
       - name: "semi-skimmed quark"
-        pct: 16
+        pct: 28
+      - name: "whole-grain spelt flour"
+        pct: 26
       - name: "honey"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 38
-    vitB12: 35
-    riboflavin: 34
-    phosphorus: 23
+    vitC: 37
     manganese: 23
-    copper: 21
     selenium: 20
-    pantothenicAcid: 19
-    folate: 19
+    iron: 17
     magnesium: 17
     choline: 16
-    iron: 16
-    zinc: 14
-    vitB6: 11
+    copper: 15
+    riboflavin: 14
+    pantothenicAcid: 12
+    vitB12: 11
     calcium: 11
     potassium: 11
     vitE: 10
+    folate: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 66.4
-    ultraProcessedPct: 15.4
-    band: moderately-processed
+    minimallyProcessedPct: 84.6
+    ultraProcessedPct: 13.2
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.141
+    load: 10.803
     ratios:
       oligos: 2.753
       fructose: 8.146
       polyols: 0.001
-      lactose: 3.235
+      lactose: 2.56
     perServing:
       fructan_g: 0.48
       gos_g: 0.275
       excessFructose_g: 1.222
-      lactose_g: 3.235
+      lactose_g: 2.56
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

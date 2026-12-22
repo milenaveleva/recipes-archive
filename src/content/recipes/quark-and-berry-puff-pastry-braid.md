@@ -32,7 +32,7 @@ ingredients:
     item: quark
     grams: 125
     milliliters: 73.934
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: high
     cooking: baked
   - raw: 51 g honey (50 g for the filling, 1 g to finish)
@@ -75,16 +75,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1083
-    protein_g: 7
-    fat_g: 10.7
-    satFat_g: 5.1
-    carbs_g: 34.4
+    energyKcal: 275
+    energyKj: 1152
+    protein_g: 6.6
+    fat_g: 12.8
+    satFat_g: 6.4
+    carbs_g: 34.2
     fiber_g: 1.9
-    sugar_g: 11.5
-    sodium_mg: 229
-    availableCarb_g: 32.5
+    sugar_g: 11.3
+    sodium_mg: 228
+    availableCarb_g: 32.3
   glycemic:
     gi: 57
     gl: 18
@@ -94,57 +94,57 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -0.5
-    nr: 19.1
-    lim: 19.6
+    nrf: -3.2
+    nr: 17.7
+    lim: 20.9
     penalties:
-      satFat: 9.8
-      freeSugar: 5.9
-      sodium: 3.9
+      satFat: 11.7
+      freeSugar: 5.6
+      sodium: 3.6
     coverage: 0.63
     energySources:
       - name: "sheet puff pastry"
-        pct: 68
-      - name: "honey"
-        pct: 10
+        pct: 64
       - name: "quark"
-        pct: 6
+        pct: 12
+      - name: "honey"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 12
   processing:
-    minimallyProcessedPct: 25.9
-    ultraProcessedPct: 68.2
+    minimallyProcessedPct: 35.9
+    ultraProcessedPct: 64.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.479
+    load: 4.394
     ratios:
       oligos: 0.871
       fructose: 3.608
       polyols: 0
-      lactose: 0.872
+      lactose: 0.703
     perServing:
       fructan_g: 0.156
       gos_g: 0.102
       excessFructose_g: 0.541
-      lactose_g: 0.872
+      lactose_g: 0.703
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -154,6 +154,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

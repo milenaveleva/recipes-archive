@@ -31,7 +31,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 400 ml oat milk, unsweetened
@@ -138,16 +138,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2897
-    protein_g: 24.3
-    fat_g: 13.7
-    satFat_g: 2.9
-    carbs_g: 123.5
+    energyKcal: 741
+    energyKj: 3102
+    protein_g: 23.1
+    fat_g: 20
+    satFat_g: 7
+    carbs_g: 122.9
     fiber_g: 5.8
-    sugar_g: 58.6
-    sodium_mg: 193
-    availableCarb_g: 117.6
+    sugar_g: 58.1
+    sodium_mg: 188
+    availableCarb_g: 117.1
   glycemic:
     gi: 62
     gl: 73
@@ -157,75 +157,74 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 18.7
-    nr: 31
-    lim: 12.2
+    nrf: 14.4
+    nr: 28.6
+    lim: 14.2
     penalties:
-      satFat: 2.1
-      freeSugar: 8.9
-      sodium: 1.2
+      satFat: 4.7
+      freeSugar: 8.3
+      sodium: 1.1
     coverage: 0.7
     energySources:
       - name: "short-grain brown rice"
-        pct: 37
+        pct: 34
       - name: "honey"
-        pct: 16
-      - name: "fresh apricots"
-        pct: 12
+        pct: 15
+      - name: "quark"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    phosphorus: 41
-    riboflavin: 39
     magnesium: 34
+    phosphorus: 31
     selenium: 30
-    copper: 30
-    pantothenicAcid: 27
-    vitA: 25
-    vitB12: 25
+    vitA: 26
+    copper: 26
+    riboflavin: 25
+    pantothenicAcid: 23
     choline: 23
     vitE: 21
     iron: 18
     potassium: 18
     manganese: 18
     vitC: 17
-    zinc: 17
-    vitB6: 14
-    folate: 13
-    calcium: 12
-    thiamin: 11
+    vitB12: 15
+    vitB6: 12
+    calcium: 11
+    zinc: 11
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 85.8
-    ultraProcessedPct: 7.5
+    minimallyProcessedPct: 93
+    ultraProcessedPct: 7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.639
+    load: 17.386
     ratios:
       oligos: 2.763
       fructose: 15.067
       polyols: 0
-      lactose: 2.381
+      lactose: 1.875
     perServing:
       fructan_g: 0.439
       gos_g: 0.156
       excessFructose_g: 2.26
-      lactose_g: 2.381
+      lactose_g: 1.875
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -238,6 +237,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

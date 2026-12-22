@@ -30,7 +30,7 @@ ingredients:
     item: quark
     note: túró
     grams: 150
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: fried
   - raw: 50 g plant-based sour cream
@@ -113,105 +113,105 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1587
-    protein_g: 31
-    fat_g: 25.3
-    satFat_g: 9.6
-    carbs_g: 6.8
+    energyKcal: 438
+    energyKj: 1833
+    protein_g: 29.6
+    fat_g: 32.8
+    satFat_g: 14.5
+    carbs_g: 6.1
     fiber_g: 1.2
-    sugar_g: 4.3
-    sodium_mg: 958
-    availableCarb_g: 5.6
+    sugar_g: 3.7
+    sodium_mg: 952
+    availableCarb_g: 4.9
   glycemic:
     gi: 10
-    gl: 1
+    gl: 0
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 4
-    band: low
-    nrf: 26.4
-    nr: 50
-    lim: 23.6
+    score: 2
+    band: poor
+    nrf: 16.6
+    nr: 42.7
+    lim: 26
     penalties:
-      satFat: 12.6
+      satFat: 16.6
       freeSugar: 0
-      sodium: 11
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 38
-      - name: "trappista cheese"
+        pct: 33
+      - name: "quark"
         pct: 26
-      - name: "extra virgin olive oil"
-        pct: 16
+      - name: "trappista cheese"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 64
-    riboflavin: 61
-    vitB12: 52
     choline: 46
-    phosphorus: 41
+    riboflavin: 44
+    vitB12: 40
     vitK: 32
-    pantothenicAcid: 32
     vitA: 30
-    zinc: 29
-    calcium: 28
-    folate: 22
-    copper: 20
+    phosphorus: 29
+    pantothenicAcid: 27
+    calcium: 27
+    zinc: 23
+    iron: 18
     vitE: 17
-    iron: 17
-    vitB6: 16
+    folate: 16
+    copper: 15
+    vitB6: 13
     vitC: 12
     vitD: 11
     manganese: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 56.6
-    ultraProcessedPct: 2.9
-    band: moderately-processed
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 2.6
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.598
+    load: 5.294
     ratios:
       oligos: 3.974
       fructose: 0.323
       polyols: 0.023
-      lactose: 2.902
+      lactose: 2.295
     perServing:
       fructan_g: 0.737
       gos_g: 0.081
       excessFructose_g: 0.048
-      lactose_g: 2.902
+      lactose_g: 2.295
       sorbitol_g: 0.005
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

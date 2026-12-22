@@ -65,7 +65,7 @@ ingredients:
     unit: g
     item: quark
     grams: 100
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 200 g ground almonds
@@ -108,16 +108,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1366
-    protein_g: 11.9
-    fat_g: 19.3
-    satFat_g: 5.5
-    carbs_g: 30
+    energyKcal: 334
+    energyKj: 1398
+    protein_g: 11.7
+    fat_g: 20.3
+    satFat_g: 6.2
+    carbs_g: 29.9
     fiber_g: 4.7
-    sugar_g: 17.6
-    sodium_mg: 247
-    availableCarb_g: 25.3
+    sugar_g: 17.5
+    sodium_mg: 246
+    availableCarb_g: 25.2
   glycemic:
     gi: 49
     gl: 12
@@ -125,10 +125,10 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 66
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -139,13 +139,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.7
-    nr: 58.5
-    lim: 19.8
+    nrf: 36.7
+    nr: 57
+    lim: 20.4
     penalties:
-      satFat: 8.5
-      freeSugar: 8.1
-      sodium: 3.3
+      satFat: 9.3
+      freeSugar: 7.9
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "ground almonds"
@@ -159,20 +159,19 @@ nutrition:
   micronutrients:
     vitA: 55
     vitE: 40
-    riboflavin: 34
+    riboflavin: 31
     copper: 29
-    phosphorus: 24
+    phosphorus: 23
     manganese: 23
     selenium: 19
     magnesium: 18
     calcium: 16
-    pantothenicAcid: 14
     choline: 14
-    vitB12: 12
-    zinc: 12
+    pantothenicAcid: 13
+    zinc: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 79.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -180,17 +179,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.323
+    load: 7.283
     ratios:
       oligos: 1.474
       fructose: 5.54
       polyols: 0.5
-      lactose: 1.094
+      lactose: 1.013
     perServing:
       fructan_g: 0.317
       gos_g: 0.065
       excessFructose_g: 0.831
-      lactose_g: 1.094
+      lactose_g: 1.013
       sorbitol_g: 0
       mannitol_g: 0.1
     method: FODMAP v1 (Varney 2017 cut-offs)

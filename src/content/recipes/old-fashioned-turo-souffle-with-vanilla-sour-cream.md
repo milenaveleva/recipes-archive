@@ -22,7 +22,7 @@ ingredients:
     item: quark
     note: túró
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: high
     cooking: baked
   - raw: 4 eggs
@@ -126,91 +126,90 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1876
-    protein_g: 30
-    fat_g: 16.5
-    satFat_g: 3.2
-    carbs_g: 45.6
+    energyKcal: 546
+    energyKj: 2286
+    protein_g: 27.7
+    fat_g: 29
+    satFat_g: 11.4
+    carbs_g: 44.5
     fiber_g: 2.4
-    sugar_g: 29.7
-    sodium_mg: 227
-    availableCarb_g: 43.2
+    sugar_g: 28.7
+    sodium_mg: 218
+    availableCarb_g: 42.1
   glycemic:
-    gi: 47
+    gi: 49
     gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 66
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 21
-    nr: 33.7
-    lim: 12.7
+    score: 2
+    band: poor
+    nrf: 8.9
+    nr: 26.9
+    lim: 17.9
     penalties:
-      satFat: 3.6
-      freeSugar: 7
-      sodium: 2.2
+      satFat: 10.5
+      freeSugar: 5.7
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 21
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 20
-      - name: "eggs"
         pct: 16
+      - name: "eggs"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 49
-    vitB12: 35
-    phosphorus: 33
     selenium: 33
-    copper: 25
-    pantothenicAcid: 23
     choline: 22
-    folate: 20
-    zinc: 20
-    calcium: 16
+    riboflavin: 20
+    copper: 17
     manganese: 16
     vitE: 15
+    vitB12: 15
+    calcium: 15
+    pantothenicAcid: 14
     magnesium: 14
-    vitB6: 12
-    iron: 10
-    potassium: 10
+    phosphorus: 13
+    vitA: 11
+    iron: 11
+    potassium: 11
+    zinc: 10
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 10.5
-    band: moderately-processed
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 8.6
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.104
+    load: 12.598
     ratios:
       oligos: 1.423
       fructose: 9.954
       polyols: 0.001
-      lactose: 4.874
+      lactose: 3.863
     perServing:
       fructan_g: 0.184
       gos_g: 0.231
       excessFructose_g: 1.493
-      lactose_g: 4.874
+      lactose_g: 3.863
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -220,6 +219,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

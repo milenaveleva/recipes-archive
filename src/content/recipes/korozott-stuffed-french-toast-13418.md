@@ -29,7 +29,7 @@ ingredients:
     item: medium-fat quark
     note: túró
     grams: 200
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 4 eggs
@@ -132,105 +132,105 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1481
-    protein_g: 21.5
-    fat_g: 17
-    satFat_g: 3.2
-    carbs_g: 29
+    energyKcal: 393
+    energyKj: 1645
+    protein_g: 20.6
+    fat_g: 22
+    satFat_g: 6.5
+    carbs_g: 28.5
     fiber_g: 4.3
-    sugar_g: 5.4
-    sodium_mg: 397
-    availableCarb_g: 24.7
+    sugar_g: 5
+    sodium_mg: 394
+    availableCarb_g: 24.3
   glycemic:
-    gi: 58
+    gi: 59
     gl: 14
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 34.3
-    nr: 44.9
-    lim: 10.6
+    score: 4
+    band: low
+    nrf: 26.2
+    nr: 40
+    lim: 13.7
     penalties:
-      satFat: 4.6
-      freeSugar: 1.2
-      sodium: 4.9
+      satFat: 8.3
+      freeSugar: 1.1
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "slices whole-wheat sandwich bread"
-        pct: 40
+        pct: 36
+      - name: "medium-fat quark"
+        pct: 19
       - name: "eggs"
-        pct: 20
-      - name: "extra virgin olive oil"
-        pct: 14
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 57
     selenium: 55
-    riboflavin: 37
     vitE: 33
-    vitB12: 30
-    phosphorus: 27
+    riboflavin: 26
     choline: 26
-    pantothenicAcid: 25
-    copper: 25
-    thiamin: 23
+    copper: 22
     vitK: 21
-    zinc: 20
-    niacin: 18
-    folate: 18
-    vitB6: 16
-    calcium: 15
-    iron: 15
+    thiamin: 21
+    pantothenicAcid: 20
+    phosphorus: 19
+    niacin: 17
+    vitB12: 16
+    iron: 16
+    zinc: 16
     magnesium: 15
+    vitB6: 14
+    calcium: 14
     vitA: 13
+    folate: 12
   processing:
-    minimallyProcessedPct: 46.5
-    ultraProcessedPct: 43.1
+    minimallyProcessedPct: 61.2
+    ultraProcessedPct: 38.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.987
+    load: 6.785
     ratios:
       oligos: 2.863
       fructose: 4.567
       polyols: 0.022
-      lactose: 1.933
+      lactose: 1.528
     perServing:
       fructan_g: 0.518
       gos_g: 0.152
       excessFructose_g: 0.685
-      lactose_g: 1.933
+      lactose_g: 1.528
       sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

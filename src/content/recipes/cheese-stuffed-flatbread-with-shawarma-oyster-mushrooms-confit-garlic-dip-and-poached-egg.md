@@ -121,7 +121,7 @@ ingredients:
     unit: g
     item: semi-fat quark (túró) or Greek yogurt
     grams: 140
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 5 g chives, fresh
@@ -212,16 +212,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1012
-    energyKj: 4234
-    protein_g: 52.5
-    fat_g: 45
-    satFat_g: 13.7
-    carbs_g: 104.3
+    energyKcal: 1067
+    energyKj: 4464
+    protein_g: 51.1
+    fat_g: 52
+    satFat_g: 18.3
+    carbs_g: 103.7
     fiber_g: 15.7
-    sugar_g: 18.2
-    sodium_mg: 1015
-    availableCarb_g: 88
+    sugar_g: 17.7
+    sodium_mg: 1010
+    availableCarb_g: 87.4
   glycemic:
     gi: 60
     gl: 52
@@ -231,78 +231,78 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.3
-    nr: 39.2
-    lim: 13
+    nrf: 22.5
+    nr: 36.9
+    lim: 14.4
     penalties:
-      satFat: 6.8
-      freeSugar: 1.8
-      sodium: 4.4
+      satFat: 8.6
+      freeSugar: 1.7
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
       - name: "gouda"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 179
-    phosphorus: 110
-    copper: 110
-    riboflavin: 108
     selenium: 105
-    niacin: 78
-    pantothenicAcid: 71
-    zinc: 69
-    vitB12: 67
-    thiamin: 54
+    copper: 105
+    phosphorus: 99
+    riboflavin: 92
+    niacin: 77
+    pantothenicAcid: 64
+    zinc: 64
     calcium: 53
+    thiamin: 52
     magnesium: 50
     iron: 48
-    vitB6: 42
+    vitB12: 46
     choline: 42
+    vitB6: 39
     vitE: 34
-    folate: 33
     potassium: 30
-    vitA: 19
+    folate: 25
+    vitA: 20
     vitK: 19
     vitD: 11
   processing:
-    minimallyProcessedPct: 82.7
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.806
+    load: 17.523
     ratios:
       oligos: 13.051
       fructose: 3.991
       polyols: 0.766
-      lactose: 4.753
+      lactose: 4.186
     perServing:
       fructan_g: 2.704
       gos_g: 0.41
       excessFructose_g: 0.599
-      lactose_g: 4.753
+      lactose_g: 4.186
       sorbitol_g: 0.066
       mannitol_g: 0.24
     method: FODMAP v1 (Varney 2017 cut-offs)

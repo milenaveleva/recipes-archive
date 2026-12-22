@@ -31,7 +31,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 125 g sheep curd cheese (juhtúró)
@@ -146,96 +146,96 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2438
-    protein_g: 31.6
-    fat_g: 28.7
-    satFat_g: 14
-    carbs_g: 51.9
+    energyKcal: 632
+    energyKj: 2643
+    protein_g: 30.4
+    fat_g: 34.9
+    satFat_g: 18.1
+    carbs_g: 51.4
     fiber_g: 7.4
-    sugar_g: 6.2
-    sodium_mg: 1504
-    availableCarb_g: 44.6
+    sugar_g: 5.7
+    sodium_mg: 1500
+    availableCarb_g: 44
   glycemic:
-    gi: 65
+    gi: 66
     gl: 29
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 3
-    band: low
-    nrf: 24.9
-    nr: 48.2
-    lim: 23.2
+    score: 2
+    band: poor
+    nrf: 19.4
+    nr: 44.1
+    lim: 24.7
     penalties:
-      satFat: 12
+      satFat: 14.4
       freeSugar: 0
-      sodium: 11.2
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 33
+        pct: 30
       - name: "Trappist cheese"
-        pct: 25
-      - name: "sheep curd cheese"
-        pct: 14
+        pct: 23
+      - name: "quark"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 55
-    riboflavin: 52
-    vitC: 51
-    phosphorus: 50
-    copper: 48
+    vitB6: 53
+    vitC: 50
+    copper: 43
     calcium: 41
-    zinc: 36
-    vitB12: 35
+    phosphorus: 40
+    riboflavin: 37
+    zinc: 31
     manganese: 28
     potassium: 27
-    pantothenicAcid: 24
+    vitB12: 25
     magnesium: 23
     vitK: 22
     selenium: 22
-    folate: 21
-    thiamin: 20
     niacin: 20
-    iron: 19
-    vitA: 17
+    pantothenicAcid: 20
+    iron: 20
+    thiamin: 19
+    vitA: 18
+    folate: 16
     vitE: 13
   processing:
-    minimallyProcessedPct: 47.5
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 58.9
+    ultraProcessedPct: 4.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.177
+    load: 8.924
     ratios:
       oligos: 7.618
       fructose: 0.581
       polyols: 0.033
-      lactose: 2.503
+      lactose: 1.997
     perServing:
       fructan_g: 1.35
       gos_g: 0.231
       excessFructose_g: 0.087
-      lactose_g: 2.503
+      lactose_g: 1.997
       sorbitol_g: 0.007
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

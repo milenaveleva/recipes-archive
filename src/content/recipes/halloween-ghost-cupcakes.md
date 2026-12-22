@@ -107,7 +107,7 @@ ingredients:
     item: quark
     note: túró
     grams: 225
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 75 ml plant-based whipping cream
@@ -140,16 +140,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 176
-    energyKj: 736
-    protein_g: 6.7
-    fat_g: 5.9
-    satFat_g: 1.5
-    carbs_g: 24.7
+    energyKcal: 191
+    energyKj: 798
+    protein_g: 6.4
+    fat_g: 7.8
+    satFat_g: 2.7
+    carbs_g: 24.5
     fiber_g: 2.1
-    sugar_g: 10.9
-    sodium_mg: 212
-    availableCarb_g: 22.6
+    sugar_g: 10.8
+    sodium_mg: 210
+    availableCarb_g: 22.5
   glycemic:
     gi: 57
     gl: 13
@@ -159,59 +159,57 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 46
   nutriScore:
-    grade: C
-    points: 6
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 35.7
-    lim: 19.6
+    nrf: 11.2
+    nr: 32.5
+    lim: 21.3
     penalties:
-      satFat: 4.2
-      freeSugar: 10.2
-      sodium: 5.2
+      satFat: 7.1
+      freeSugar: 9.4
+      sodium: 4.8
     coverage: 0.86
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 35
+        pct: 32
       - name: "honey"
-        pct: 18
-      - name: "extra virgin olive oil"
-        pct: 13
+        pct: 17
+      - name: "quark"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 10
-    riboflavin: 10
-    phosphorus: 10
   processing:
-    minimallyProcessedPct: 81.1
-    ultraProcessedPct: 11.1
+    minimallyProcessedPct: 89.8
+    ultraProcessedPct: 10.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.801
+    load: 4.726
     ratios:
       oligos: 1.058
       fructose: 3.612
       polyols: 0.092
-      lactose: 1.137
+      lactose: 0.985
     perServing:
       fructan_g: 0.196
       gos_g: 0.097
       excessFructose_g: 0.542
-      lactose_g: 1.137
+      lactose_g: 0.985
       sorbitol_g: 0
       mannitol_g: 0.018
     method: FODMAP v1 (Varney 2017 cut-offs)

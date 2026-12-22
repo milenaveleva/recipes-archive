@@ -23,7 +23,7 @@ ingredients:
     item: semi-skimmed quark
     note: túró
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 100 ml plant-based cooking cream
@@ -56,83 +56,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 677
-    protein_g: 19.1
-    fat_g: 3.7
-    satFat_g: 0.4
-    carbs_g: 13.6
+    energyKcal: 260
+    energyKj: 1087
+    protein_g: 16.7
+    fat_g: 16.2
+    satFat_g: 8.7
+    carbs_g: 12.4
     fiber_g: 0
-    sugar_g: 13.4
-    sodium_mg: 63
-    availableCarb_g: 13.6
+    sugar_g: 12.4
+    sodium_mg: 54
+    availableCarb_g: 12.4
   glycemic:
-    gi: 30
+    gi: 31
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 67
   nutriScore:
-    grade: A
-    points: -1
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: 0.6
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.5
-    nr: 44.6
-    lim: 13.1
+    score: 1
+    band: poor
+    nrf: 2
+    nr: 25.9
+    lim: 23.9
     penalties:
-      satFat: 1.3
-      freeSugar: 10.1
-      sodium: 1.7
+      satFat: 16.7
+      freeSugar: 6.3
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "semi-skimmed quark"
-        pct: 57
+        pct: 73
       - name: "plant-based cooking cream"
-        pct: 23
+        pct: 15
       - name: "honey"
-        pct: 19
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB12: 36
-    riboflavin: 29
-    phosphorus: 21
-    folate: 15
-    pantothenicAcid: 12
-    calcium: 12
-    copper: 12
-    zinc: 11
+    calcium: 11
   processing:
-    minimallyProcessedPct: 19.7
-    ultraProcessedPct: 23.5
-    band: moderately-processed
+    minimallyProcessedPct: 85.4
+    ultraProcessedPct: 14.6
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.755
+    load: 5.743
     ratios:
       oligos: 0.526
       fructose: 3.46
       polyols: 0
-      lactose: 4.762
+      lactose: 3.75
     perServing:
       fructan_g: 0.02
       gos_g: 0.085
       excessFructose_g: 0.519
-      lactose_g: 4.762
+      lactose_g: 3.75
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -141,6 +134,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Livsmedelsverket Swedish food composition database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

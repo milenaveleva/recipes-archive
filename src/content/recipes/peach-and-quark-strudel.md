@@ -31,7 +31,7 @@ ingredients:
     item: medium-fat quark
     note: túró
     grams: 400
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 250 g filo pastry (1 packet)
@@ -130,18 +130,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 552
-    energyKj: 2308
-    protein_g: 25.6
-    fat_g: 15.7
-    satFat_g: 2.4
-    carbs_g: 81
+    energyKcal: 630
+    energyKj: 2636
+    protein_g: 23.7
+    fat_g: 25.7
+    satFat_g: 9
+    carbs_g: 80.1
     fiber_g: 4.3
-    sugar_g: 38.3
-    sodium_mg: 436
-    availableCarb_g: 76.4
+    sugar_g: 37.5
+    sodium_mg: 429
+    availableCarb_g: 75.5
   glycemic:
-    gi: 56
+    gi: 57
     gl: 43
     giBand: medium
     glBand: high
@@ -150,72 +150,67 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: C
-    points: 3
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 12.9
-    nr: 26.8
-    lim: 13.9
+    nrf: 5.5
+    nr: 22.9
+    lim: 17.3
     penalties:
-      satFat: 2.1
-      freeSugar: 8.3
-      sodium: 3.4
+      satFat: 7.1
+      freeSugar: 7.3
+      sodium: 3
     coverage: 1
     energySources:
       - name: "filo pastry"
-        pct: 34
+        pct: 30
+      - name: "medium-fat quark"
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 18
-      - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 34
-    copper: 33
-    riboflavin: 32
-    phosphorus: 27
-    vitB12: 20
+    copper: 26
     vitE: 19
-    zinc: 15
     selenium: 15
-    pantothenicAcid: 14
-    vitC: 13
     magnesium: 13
-    thiamin: 12
-    folate: 12
-    calcium: 12
-    niacin: 11
+    vitC: 12
+    calcium: 11
+    phosphorus: 11
     potassium: 11
-    vitB6: 10
+    thiamin: 10
+    niacin: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 84.6
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.814
+    load: 14.41
     ratios:
       oligos: 4.022
       fructose: 9.552
       polyols: 1.324
-      lactose: 3.855
+      lactose: 3.045
     perServing:
       fructan_g: 0.739
       gos_g: 0.238
       excessFructose_g: 1.433
-      lactose_g: 3.855
+      lactose_g: 3.045
       sorbitol_g: 0.375
       mannitol_g: 0.155
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -225,6 +220,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

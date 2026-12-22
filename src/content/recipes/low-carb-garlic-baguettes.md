@@ -22,7 +22,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 20 g psyllium husk
@@ -111,18 +111,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 734
-    protein_g: 14
-    fat_g: 10.3
-    satFat_g: 1.8
-    carbs_g: 10
+    energyKcal: 208
+    energyKj: 870
+    protein_g: 13.2
+    fat_g: 14.5
+    satFat_g: 4.6
+    carbs_g: 9.6
     fiber_g: 6.8
-    sugar_g: 1.9
-    sodium_mg: 156
-    availableCarb_g: 3.2
+    sugar_g: 1.6
+    sodium_mg: 153
+    availableCarb_g: 2.8
   glycemic:
-    gi: 23
+    gi: 25
     gl: 1
     giBand: low
     glBand: low
@@ -131,79 +131,77 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -2
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 69.6
-    nr: 78.7
-    lim: 9.1
+    nrf: 51.4
+    nr: 65.6
+    lim: 14.2
     penalties:
-      satFat: 5.2
+      satFat: 11
       freeSugar: 0
-      sodium: 3.9
+      sodium: 3.2
     coverage: 0.98
     energySources:
-      - name: "eggs"
-        pct: 27
-      - name: "sunflower seeds"
-        pct: 22
       - name: "quark"
-        pct: 17
+        pct: 30
+      - name: "eggs"
+        pct: 23
+      - name: "sunflower seeds"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 37
-    phosphorus: 26
+    copper: 34
     manganese: 25
     selenium: 24
-    riboflavin: 23
     vitE: 21
     iron: 20
-    vitB12: 17
+    phosphorus: 19
     magnesium: 16
-    zinc: 16
     choline: 15
     calcium: 15
-    pantothenicAcid: 13
-    thiamin: 12
-    folate: 12
-    vitB6: 11
+    riboflavin: 13
+    zinc: 12
+    thiamin: 11
+    pantothenicAcid: 10
+    vitB6: 10
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 82.5
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.575
+    load: 3.406
     ratios:
       oligos: 2.762
       fructose: 0.038
       polyols: 0.001
-      lactose: 1.587
+      lactose: 1.25
     perServing:
       fructan_g: 0.526
       gos_g: 0.094
       excessFructose_g: 0.006
-      lactose_g: 1.587
+      lactose_g: 1.25
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

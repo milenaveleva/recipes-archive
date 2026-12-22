@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: semi-skimmed quark
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp cornflour
@@ -121,16 +121,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1265
-    protein_g: 9
-    fat_g: 13
-    satFat_g: 1.9
-    carbs_g: 39.1
+    energyKcal: 315
+    energyKj: 1316
+    protein_g: 8.7
+    fat_g: 14.6
+    satFat_g: 3
+    carbs_g: 39
     fiber_g: 3.1
-    sugar_g: 20
-    sodium_mg: 92
-    availableCarb_g: 35.6
+    sugar_g: 19.8
+    sodium_mg: 91
+    availableCarb_g: 35.4
   glycemic:
     gi: 63
     gl: 22
@@ -141,30 +141,30 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 19.2
-    nr: 33.6
-    lim: 14.5
+    nrf: 16.6
+    nr: 32.1
+    lim: 15.5
     penalties:
-      satFat: 3.2
-      freeSugar: 9.9
+      satFat: 4.7
+      freeSugar: 9.6
       sodium: 1.3
     coverage: 0.98
     energySources:
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 29
       - name: "sunflower oil"
-        pct: 26
+        pct: 25
       - name: "honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,17 +172,16 @@ nutrition:
   micronutrients:
     manganese: 42
     vitE: 31
-    copper: 21
-    phosphorus: 20
+    copper: 20
+    phosphorus: 18
     selenium: 17
-    riboflavin: 14
     magnesium: 12
-    zinc: 12
-    thiamin: 11
-    niacin: 10
+    riboflavin: 11
+    zinc: 11
+    thiamin: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 96.2
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,17 +189,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.63
+    load: 9.567
     ratios:
       oligos: 1.284
       fructose: 6.336
       polyols: 2.031
-      lactose: 1.242
+      lactose: 1.115
     perServing:
       fructan_g: 0.291
       gos_g: 0.094
       excessFructose_g: 0.95
-      lactose_g: 1.242
+      lactose_g: 1.115
       sorbitol_g: 0.406
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -211,6 +210,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

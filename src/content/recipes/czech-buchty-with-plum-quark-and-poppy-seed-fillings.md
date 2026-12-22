@@ -149,7 +149,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 2 egg yolks
@@ -191,16 +191,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2805
-    protein_g: 15.3
-    fat_g: 37.5
-    satFat_g: 5.3
-    carbs_g: 72.5
+    energyKcal: 687
+    energyKj: 2874
+    protein_g: 14.9
+    fat_g: 39.6
+    satFat_g: 6.6
+    carbs_g: 72.3
     fiber_g: 8.7
-    sugar_g: 33.3
-    sodium_mg: 65
-    availableCarb_g: 63.8
+    sugar_g: 33.2
+    sodium_mg: 63
+    availableCarb_g: 63.6
   glycemic:
     gi: 65
     gl: 41
@@ -208,7 +208,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 6
@@ -216,25 +216,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 41.1
-    lim: 13
+    nrf: 26.3
+    nr: 40
+    lim: 13.7
     penalties:
-      satFat: 3.9
-      freeSugar: 8.7
+      satFat: 4.8
+      freeSugar: 8.4
       sodium: 0.4
     coverage: 0.89
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 33
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 22
       - name: "ground poppy seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -242,42 +242,42 @@ nutrition:
   micronutrients:
     manganese: 130
     vitC: 88
-    copper: 64
+    copper: 63
     thiamin: 34
-    phosphorus: 34
-    zinc: 33
     magnesium: 32
     vitE: 31
+    zinc: 31
     selenium: 31
+    phosphorus: 30
     calcium: 27
     iron: 23
-    riboflavin: 17
     niacin: 16
     vitK: 14
-    folate: 14
-    pantothenicAcid: 12
-    vitB6: 12
+    riboflavin: 12
+    folate: 12
+    pantothenicAcid: 11
+    vitB6: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 87.1
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 89.6
+    ultraProcessedPct: 3.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.086
+    load: 10.002
     ratios:
       oligos: 2.959
       fructose: 8.16
       polyols: 0.048
-      lactose: 0.796
+      lactose: 0.627
     perServing:
       fructan_g: 0.625
       gos_g: 0.262
       excessFructose_g: 1.224
-      lactose_g: 0.796
+      lactose_g: 0.627
       sorbitol_g: 0.01
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -289,6 +289,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

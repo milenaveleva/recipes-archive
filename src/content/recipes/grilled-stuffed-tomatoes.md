@@ -32,7 +32,7 @@ ingredients:
     item: quark
     note: túró
     grams: 200
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: grilled
   - raw: 100 g parmesan
@@ -102,16 +102,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 454
-    protein_g: 9.3
-    fat_g: 5
-    satFat_g: 2.1
-    carbs_g: 7.1
+    energyKcal: 128
+    energyKj: 536
+    protein_g: 8.9
+    fat_g: 7.5
+    satFat_g: 3.8
+    carbs_g: 6.9
     fiber_g: 1.5
-    sugar_g: 4.2
-    sodium_mg: 183
-    availableCarb_g: 5.5
+    sugar_g: 4
+    sodium_mg: 181
+    availableCarb_g: 5.3
   glycemic:
     gi: 23
     gl: 1
@@ -122,44 +122,41 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 7
-    band: high
-    nrf: 57.3
-    nr: 74.4
-    lim: 17.1
+    score: 6
+    band: moderate
+    nrf: 41.4
+    nr: 62.3
+    lim: 20.9
     penalties:
-      satFat: 9.8
+      satFat: 14.7
       freeSugar: 0
-      sodium: 7.3
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "parmesan"
-        pct: 45
+        pct: 38
       - name: "quark"
-        pct: 17
+        pct: 30
       - name: "tomatoes"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 15
     calcium: 15
     vitK: 13
-    phosphorus: 13
-    riboflavin: 11
-    copper: 10
   processing:
-    minimallyProcessedPct: 37.9
+    minimallyProcessedPct: 61.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -167,17 +164,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.696
+    load: 8.595
     ratios:
       oligos: 7.701
       fructose: 1.023
       polyols: 0
-      lactose: 0.966
+      lactose: 0.764
     perServing:
       fructan_g: 1.512
       gos_g: 0.028
       excessFructose_g: 0.154
-      lactose_g: 0.966
+      lactose_g: 0.764
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

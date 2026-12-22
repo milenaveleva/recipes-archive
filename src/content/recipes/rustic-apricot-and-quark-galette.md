@@ -66,7 +66,7 @@ ingredients:
     item: quark
     note: túró
     grams: 250
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: baked
   - raw: 300 g apricots
@@ -109,74 +109,73 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 506
-    energyKj: 2115
-    protein_g: 20.4
-    fat_g: 24.2
-    satFat_g: 3.4
-    carbs_g: 53
+    energyKcal: 555
+    energyKj: 2320
+    protein_g: 19.2
+    fat_g: 30.5
+    satFat_g: 7.5
+    carbs_g: 52.5
     fiber_g: 6.8
-    sugar_g: 16.1
-    sodium_mg: 88
-    availableCarb_g: 46.2
+    sugar_g: 15.5
+    sodium_mg: 83
+    availableCarb_g: 45.7
   glycemic:
-    gi: 61
+    gi: 62
     gl: 28
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: 0
+    band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.8
-    nr: 34.3
-    lim: 6.6
+    nrf: 21.2
+    nr: 30.9
+    lim: 9.7
     penalties:
-      satFat: 3.4
-      freeSugar: 2.4
-      sodium: 0.8
+      satFat: 6.8
+      freeSugar: 2.2
+      sodium: 0.7
     coverage: 0.98
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 30
       - name: "quark"
-        pct: 9
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 84
-    copper: 42
+    copper: 38
     vitE: 33
-    phosphorus: 29
     selenium: 29
-    riboflavin: 28
-    zinc: 24
     magnesium: 23
-    thiamin: 21
-    niacin: 20
-    pantothenicAcid: 16
-    iron: 15
-    vitB12: 14
-    vitB6: 13
+    thiamin: 19
+    niacin: 19
+    phosphorus: 19
+    zinc: 19
+    iron: 16
+    riboflavin: 14
     vitK: 12
-    folate: 12
+    pantothenicAcid: 12
+    vitB6: 11
     potassium: 11
+    vitA: 10
   processing:
-    minimallyProcessedPct: 90.9
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,17 +183,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.947
+    load: 5.694
     ratios:
       oligos: 3.459
       fructose: 2.595
       polyols: 0
-      lactose: 2.381
+      lactose: 1.875
     perServing:
       fructan_g: 0.729
       gos_g: 0.212
       excessFructose_g: 0.389
-      lactose_g: 2.381
+      lactose_g: 1.875
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -205,6 +204,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

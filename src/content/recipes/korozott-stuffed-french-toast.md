@@ -22,7 +22,7 @@ ingredients:
     item: quark
     note: túró
     grams: 200
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: fried
   - raw: 50 g plant-based sour cream
@@ -141,97 +141,96 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 708
-    energyKj: 2963
-    protein_g: 36.4
-    fat_g: 41.7
-    satFat_g: 6.5
-    carbs_g: 48.3
+    energyKcal: 787
+    energyKj: 3291
+    protein_g: 34.5
+    fat_g: 51.7
+    satFat_g: 13.1
+    carbs_g: 47.4
     fiber_g: 7
-    sugar_g: 11.4
-    sodium_mg: 613
-    availableCarb_g: 41.2
+    sugar_g: 10.6
+    sodium_mg: 606
+    availableCarb_g: 40.3
   glycemic:
-    gi: 51
+    gi: 53
     gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 79
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.9
-    nr: 42.1
-    lim: 9.2
+    score: 3
+    band: low
+    nrf: 25
+    nr: 37.5
+    lim: 12.5
     penalties:
-      satFat: 4.6
+      satFat: 8.4
       freeSugar: 0.8
-      sodium: 3.8
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
-        pct: 28
-      - name: "sunflower oil"
         pct: 26
-      - name: "eggs"
-        pct: 15
+      - name: "sunflower oil"
+        pct: 23
+      - name: "quark"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 88
     manganese: 87
     selenium: 81
-    riboflavin: 62
-    phosphorus: 45
-    copper: 42
-    vitB12: 40
+    riboflavin: 39
     choline: 39
-    pantothenicAcid: 38
-    thiamin: 35
-    zinc: 33
-    folate: 29
+    copper: 36
+    thiamin: 32
+    pantothenicAcid: 32
+    phosphorus: 29
     vitK: 27
-    vitB6: 27
-    niacin: 26
-    calcium: 25
+    zinc: 25
+    niacin: 24
+    vitB6: 24
+    vitB12: 24
+    calcium: 24
     iron: 23
     magnesium: 23
-    vitA: 18
-    potassium: 13
-    vitC: 10
+    folate: 20
+    vitA: 19
+    potassium: 14
   processing:
-    minimallyProcessedPct: 58
-    ultraProcessedPct: 31.6
-    band: highly-processed
+    minimallyProcessedPct: 71.5
+    ultraProcessedPct: 28.5
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.051
+    load: 18.646
     ratios:
       oligos: 13.823
       fructose: 6.571
       polyols: 0.023
-      lactose: 3.863
+      lactose: 3.053
     perServing:
       fructan_g: 2.567
       gos_g: 0.345
       excessFructose_g: 0.986
-      lactose_g: 3.863
+      lactose_g: 3.053
       sorbitol_g: 0.005
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

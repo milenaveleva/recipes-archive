@@ -114,7 +114,7 @@ ingredients:
     item: quark
     note: túró
     grams: 500
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: medium
     cooking: raw
   - raw: 300 ml plant-based whipping cream
@@ -194,82 +194,79 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 966
-    protein_g: 9.1
-    fat_g: 11.4
-    satFat_g: 1.5
-    carbs_g: 24.2
+    energyKcal: 259
+    energyKj: 1083
+    protein_g: 8.4
+    fat_g: 15
+    satFat_g: 3.9
+    carbs_g: 23.9
     fiber_g: 3.4
-    sugar_g: 12.7
-    sodium_mg: 39
-    availableCarb_g: 20.9
+    sugar_g: 12.4
+    sodium_mg: 36
+    availableCarb_g: 20.5
   glycemic:
-    gi: 58
+    gi: 59
     gl: 12
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 26.3
-    nr: 36.9
-    lim: 10.6
+    score: 2
+    band: poor
+    nrf: 18.4
+    nr: 32.4
+    lim: 14
     penalties:
-      satFat: 3.3
-      freeSugar: 6.6
-      sodium: 0.7
+      satFat: 7.5
+      freeSugar: 5.9
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 23
+      - name: "quark"
+        pct: 21
       - name: "whole-wheat flour"
-        pct: 20
-      - name: "plant-based whipping cream"
-        pct: 14
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 41
     vitE: 19
-    copper: 18
-    riboflavin: 12
-    phosphorus: 12
+    copper: 16
     vitK: 11
-    vitB12: 11
   processing:
-    minimallyProcessedPct: 72
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 85.2
+    ultraProcessedPct: 14.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.968
+    load: 11.823
     ratios:
       oligos: 1.179
       fructose: 3.288
       polyols: 7.398
-      lactose: 1.385
+      lactose: 1.095
     perServing:
       fructan_g: 0.157
       gos_g: 0.151
       excessFructose_g: 0.493
-      lactose_g: 1.385
+      lactose_g: 1.095
       sorbitol_g: 1.476
       mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -279,6 +276,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

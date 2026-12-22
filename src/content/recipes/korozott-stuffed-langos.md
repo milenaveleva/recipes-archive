@@ -92,7 +92,7 @@ ingredients:
     item: quark
     note: túró
     grams: 150
-    fdcId: 83120174
+    fdcId: 91000076
     matchConfidence: high
     cooking: fried
   - raw: 150 g Trappista cheese, grated
@@ -176,16 +176,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1026
-    energyKj: 4294
-    protein_g: 43.8
-    fat_g: 50.1
-    satFat_g: 18.7
-    carbs_g: 102
+    energyKcal: 1056
+    energyKj: 4417
+    protein_g: 43.1
+    fat_g: 53.8
+    satFat_g: 21.2
+    carbs_g: 101.6
     fiber_g: 15
-    sugar_g: 7
-    sodium_mg: 2408
-    availableCarb_g: 86.9
+    sugar_g: 6.7
+    sodium_mg: 2405
+    availableCarb_g: 86.6
   glycemic:
     gi: 68
     gl: 59
@@ -196,29 +196,29 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 35
-    lim: 19.6
+    nrf: 13.7
+    nr: 33.9
+    lim: 20.2
     penalties:
-      satFat: 9.1
+      satFat: 10
       freeSugar: 0.3
-      sodium: 10.2
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 44
       - name: "Trappista cheese"
         pct: 14
       - name: "sheep's curd cheese"
@@ -228,43 +228,43 @@ nutrition:
   micronutrients:
     manganese: 204
     selenium: 79
-    copper: 77
-    phosphorus: 76
-    zinc: 74
-    riboflavin: 69
-    thiamin: 59
+    copper: 74
+    zinc: 71
+    phosphorus: 70
+    riboflavin: 60
+    thiamin: 58
     vitE: 52
     niacin: 49
     magnesium: 49
-    calcium: 46
-    vitB12: 39
-    vitB6: 35
+    calcium: 45
     iron: 35
-    pantothenicAcid: 32
-    folate: 31
+    vitB6: 34
+    vitB12: 33
+    pantothenicAcid: 30
+    folate: 27
     vitA: 17
     potassium: 16
     vitK: 11
   processing:
-    minimallyProcessedPct: 66.4
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 69.9
+    ultraProcessedPct: 3.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.929
+    load: 13.777
     ratios:
       oligos: 12.693
       fructose: 0.979
       polyols: 0.022
-      lactose: 1.471
+      lactose: 1.167
     perServing:
       fructan_g: 2.592
       gos_g: 0.572
       excessFructose_g: 0.147
-      lactose_g: 1.471
+      lactose_g: 1.167
       sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

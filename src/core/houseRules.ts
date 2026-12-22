@@ -794,9 +794,11 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   9000158: [{ to: 81006019, when: /\bpea shoots?\b/i }], // Sunflower sprouts → Pea shoots
   332791: [{ to: 82013033, unless: /\b(stuffed|pimiento|pimento)\b/i }], // Manzanilla stuffed → green olive in brine
   167706: [{ to: 169641, unless: /\b(reduced|low)[- ]sugar\b|\bno[- ]added[- ]sugar\b|\bsugar[- ]free\b|\bfruit spread\b/i }], // reduced-sugar jam only when named
-  91000076: [{ to: 83120174, unless: /\b(semi|half)[- ]fat\b|\b10 ?%/i }], // Quark 10 % fat → Quark
-  85000070: [{ to: 83120174, when: /\bquark\b|\btúró\b/i, unless: /\bfull[- ]fat\b|\b40 ?%|\bbars?\b/i }], // full-fat curds → Quark
-  85000071: [{ to: 95583803, when: /\blow[- ]fat\b|\blean\b|\bskim/i }, { to: 91000076, when: /\b(semi|half)[- ]fat\b/i }, { to: 83120174 }], // curds ≤ 10 % fidm
+  // Quark / túró: plain, semi-fat and semi-skimmed lines sit on the 10 % fat record (typical
+  // Hungarian túró); full-fat and low-fat only when the line says so.
+  83120174: [{ to: 85000070, when: /\bfull[- ]fat\b|\b40 ?%/i }, { to: 95583803, when: /\blow[- ]fat\b|\blean\b|\bskimmed\b|\bfat[- ]free\b|\b0 ?%/i, unless: /\bsemi[- ]skimmed\b/i }, { to: 91000076 }], // Quark (fat-free) → Quark 10 % fat
+  85000070: [{ to: 91000076, when: /\bquark\b|\btúró\b/i, unless: /\bfull[- ]fat\b|\b40 ?%|\bbars?\b/i }], // full-fat curds → Quark 10 % fat
+  85000071: [{ to: 95583803, when: /\blow[- ]fat\b|\blean\b|\bskimmed\b|\bfat[- ]free\b|\b0 ?%/i, unless: /\bsemi[- ]skimmed\b/i }, { to: 91000076 }], // curds ≤ 10 % fidm
   169813: [{ to: 96122410, when: /\bsmoked\b/i }, { to: 175167 }], // smoked sockeye → Salmon, smoked; a fillet line → Salmon, Atlantic, raw
   171316: [{ to: 88713412, when: /\bstar anise\b/i }], // anise seed → star anise
   81014026: [{ to: 171017, unless: /\bmid[- ]oleic\b/i }], // mid-oleic → the house sunflower oil
