@@ -1,6 +1,6 @@
 ---
 title: Nutty Granola with Dark Chocolate and Raspberry
-description: Grain-free granola of seeds, almonds and walnuts toasted in coconut oil and cinnamon, coated in dark chocolate and finished with freeze-dried raspberries.
+description: Grain-free granola of seeds, almonds and walnuts toasted in olive oil and cinnamon, coated in dark chocolate and finished with freeze-dried raspberries.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12675_1777224591104_nutty-granola-with-raspberries-and-dark-chocolate_1ebc5fc5.jpg
 source:
   name: kifli.hu

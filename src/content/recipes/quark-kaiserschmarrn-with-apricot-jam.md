@@ -230,12 +230,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Separate the eggs. Beat the yolks with the honey and the vanilla honey, then add the pressed quark, the finely grated lemon zest and the salt.
+1. Separate the eggs. Beat the yolks with the 45 g honey and the vanilla extract, then add the pressed quark, the finely grated lemon zest and the salt.
 2. Sprinkle the semolina and the whole-wheat flour over the quark base, mix thoroughly, then leave to rest for 15–20 minutes so the semolina absorbs some moisture.
 3. Whisk the egg whites to stiff peaks, then fold them gently into the quark and semolina mixture, taking care not to knock out the air.
 4. Heat the olive oil in a large pan over medium heat. Pour in the quark mixture and cook the underside for a few minutes until it forms a golden-brown crust.
 5. When the underside is browned, turn it in large pieces with a wooden spoon or spatula, then break it into bite-sized crumbs. Keep stirring and cook for 8–10 minutes, until golden all over, crisp outside and soft inside.
-6. Dust the finished Kaiserschmarrn generously with honey and serve with apricot jam.
+6. Drizzle the finished Kaiserschmarrn with the 23 g honey and serve with apricot jam.
 
 ## Tips
 

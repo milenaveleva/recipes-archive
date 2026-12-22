@@ -225,7 +225,7 @@ createdAt: "2026-12-22"
 2. Pat the cod fillets dry with kitchen paper and cut into two equal portions. Slice the red chilli into very thin strips, cut the lime into wedges and finely chop the coriander.
 3. Heat 1 tablespoon of the sunflower oil in a frying pan over medium heat. Add the cod fillets and fry for 2–3 minutes on each side until nicely golden but still juicy inside. Carefully lift the fish onto a plate.
 4. Add the remaining tablespoon of oil to the same pan, add the red curry paste and fry for 1 minute, stirring constantly, until it gives off an intense, spicy aroma.
-5. Pour in the thick coconut milk, the fish sauce and the cane honey. Stir the sauce smooth, then simmer over low heat for 3–4 minutes until it becomes a thick, glossy sauce.
+5. Pour in the thick coconut milk, the fish sauce and the honey. Stir the sauce smooth, then simmer over low heat for 3–4 minutes until it becomes a thick, glossy sauce.
 6. Return the seared fish fillets to the pan and turn them gently in the creamy chu chee sauce for 1–2 minutes so the flavours come together.
 7. Serve the fish with the jasmine rice, spoon over plenty of the hot coconut curry sauce and garnish with the thin chilli strips, fresh coriander and lime wedges.
 

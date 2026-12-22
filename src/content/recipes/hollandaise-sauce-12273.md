@@ -193,7 +193,7 @@ createdAt: "2026-12-22"
 
 1. Heat the olive oil in a small pan over a medium heat until hot, then take it off the heat and set aside.
 2. In a stainless steel or glass bowl, mix the egg yolks with 2 tablespoons of water and a pinch of salt.
-3. Pour the vinegar and the wine into another pan and add the pepper. Boil until the liquid has reduced to about 2 tablespoons. Add this reduction to the egg yolks, stirring constantly.
+3. Pour the vinegar and the broth into another pan and add the pepper. Boil until the liquid has reduced to about 2 tablespoons. Add this reduction to the egg yolks, stirring constantly.
 4. Pour water about 2 cm deep into the pan, bring it to the boil, then turn the heat to minimum. Set the bowl of yolks over the pan, making sure the bottom of the bowl does not touch the water. Whisk constantly until the yolks start to thicken, then take the bowl off the steam.
 5. Whisking constantly, gradually add the hot olive oil to the egg mixture, at first only drop by drop, then in a thin stream, until you have a silky sauce.
 6. Finally, stir in the lemon juice and season with a little more salt if needed.

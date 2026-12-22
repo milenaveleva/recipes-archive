@@ -1,5 +1,5 @@
 ---
-title: Sweet Potato Shakshuka with Sriracha Butter
+title: Sweet Potato Shakshuka with Sriracha Oil
 description: A crisp-bottomed cheddar sweet potato mash baked with eggs, topped with quick-pickled red onion, feta, coriander and a spicy sriracha drizzle.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11679_1777021792959_sweet-potato-shakshuka-with-sriracha-butter_1c862463.jpg
 source:

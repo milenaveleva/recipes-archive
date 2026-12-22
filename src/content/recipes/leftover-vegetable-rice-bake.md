@@ -257,11 +257,11 @@ createdAt: "2026-12-22"
 
 1. Cook the brown rice in twice its volume of lightly salted water until tender, then let it cool; leftover rice from the day before is ideal.
 2. Preheat the oven to 180 °C (top and bottom heat). Finely chop the onion and coarsely grate the peeled carrots.
-3. Melt 15 g of the olive oil in a frying pan and cook the onion for 3–4 minutes until translucent. Add the grated carrot, sprinkle with the sweet paprika and cook for another 4–5 minutes until the vegetables are tender but still have some bite. Take off the heat and let cool until lukewarm.
+3. Heat the 1 tbsp olive oil in a frying pan and cook the onion for 3–4 minutes until translucent. Add the grated carrot, sprinkle with the sweet paprika and cook for another 4–5 minutes until the vegetables are tender but still have some bite. Take off the heat and let cool until lukewarm.
 4. Separate the eggs. Whisk the whites with a pinch of salt to stiff, glossy peaks. In a large bowl, beat the yolks with the sour cream, the salt and the freshly ground black pepper until smooth.
 5. Fold the room-temperature rice into the yolk mixture, together with the onion and carrot, the finely chopped parsley and two thirds of the grated trappista (about 100 g).
 6. With a spatula, gently fold in the whisked egg whites in loose strokes, taking care not to knock out the air: this gives the bake its light, airy texture.
-7. Grease a roughly 20 × 25 cm tin or ovenproof dish with the remaining 15 g of olive oil and sprinkle it evenly with the breadcrumbs. Spread the rice mixture in it and scatter the reserved 50 g of trappista over the top.
+7. Grease a roughly 20 × 25 cm tin or ovenproof dish with the olive oil for the dish and sprinkle it evenly with the breadcrumbs. Spread the rice mixture in it and scatter the reserved 50 g of trappista over the top.
 8. Bake at 180 °C for about 30–35 minutes, until the cheese on top is golden brown, the edges are crisp and the middle is still soft and juicy. Let it rest for 5–10 minutes before slicing, and serve with a crisp green salad.
 
 ## Tips

@@ -1,6 +1,6 @@
 ---
 title: Creamy Brussels Sprout Paprikash with Homemade Nokedli
-description: Brussels sprouts braised in a Hungarian paprika and pepper sauce, finished with a creamy sour cream thickener and served over buttery homemade dumplings.
+description: Brussels sprouts braised in a Hungarian paprika and pepper sauce, finished with a creamy sour cream thickener and served over homemade dumplings.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14529_1791968723648_creamy-brussels-sprouts-paprikash-with-dumplings_1d0fe337.jpg
 source:
   name: kifli.hu
@@ -323,8 +323,8 @@ createdAt: "2026-12-22"
 5. Add the Brussels sprouts, stir well into the paprika base, then cover and braise over medium heat for 12–15 minutes until the sprouts are tender but still have a bite in the centre.
 6. For the thickener, whisk the sour cream smooth with 20 g of the flour and a little water. Stir in a spoonful of the hot paprika sauce to temper it, then pour it into the pan while stirring constantly. Simmer for 2–3 minutes until the sauce is silky and creamy.
 7. For the dumpling dough, mix the remaining 300 g flour with the 2 eggs, 1 tsp salt and gradually enough water (about 180–200 ml) to make a soft but not runny dough. Mix only until it comes together; do not overwork it.
-8. Press the dough through a dumpling maker into the boiling salted water. When the dumplings rise to the surface, cook them 1–2 minutes more, then lift them out with a slotted spoon into a bowl. Heat the olive oil over them and toss so they do not stick together.
-9. To serve, put a generous portion of buttery dumplings on each plate, spoon over the hot, creamy Brussels sprout paprikash and scatter generously with freshly chopped parsley.
+8. Press the dough through a dumpling maker into the boiling salted water. When the dumplings rise to the surface, cook them 1–2 minutes more, then lift them out with a slotted spoon into a bowl. Drizzle the olive oil over them and toss so they do not stick together.
+9. To serve, put a generous portion of dumplings on each plate, spoon over the hot, creamy Brussels sprout paprikash and scatter generously with freshly chopped parsley.
 
 ## Tips
 

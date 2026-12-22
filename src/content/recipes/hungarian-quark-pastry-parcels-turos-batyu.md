@@ -246,16 +246,16 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Warm the milk in a small saucepan until lukewarm. Add 1 tablespoon (about 15 g) of the honey, crumble in the yeast and leave in a warm place for 8–10 minutes, until a nice foam forms on top.
-2. Sift the whole-wheat flour into a large mixing bowl and mix in the salt and another 15 g of the honey. Make a well in the centre, pour in the frothy yeast milk, crack in 1 whole egg and finally add the melted (but not hot) olive oil.
+1. Warm the milk in a small saucepan until lukewarm. Add about 11 g of the honey, crumble in the yeast and leave in a warm place for 8–10 minutes, until a nice foam forms on top.
+2. Sift the whole-wheat flour into a large mixing bowl and mix in the salt and another 11 g of the honey. Make a well in the centre, pour in the frothy yeast milk, crack in 1 whole egg and finally add the olive oil.
 3. Knead the dough thoroughly by hand or with a stand mixer for about 8–10 minutes, until glossy, elastic and coming away cleanly from the sides of the bowl.
 4. Leave the dough to rise in a lightly floured bowl, covered with a tea towel, in a warm, draught-free place until doubled, about 45–50 minutes.
-5. Meanwhile make the filling: mash the quark with a fork in a bowl. Mix in the remaining 50 g of honey, the vanilla honey, the semolina (it absorbs the excess moisture) and the finely grated zest of the washed lemon. Separate the second egg, work the yolk into the quark mixture and set the white aside.
+5. Meanwhile make the filling: mash the quark with a fork in a bowl. Mix in the remaining 38 g of honey, the vanilla extract, the semolina (it absorbs the excess moisture) and the finely grated zest of the washed lemon. Separate the second egg, work the yolk into the quark mixture and set the white aside.
 6. Turn the risen dough onto a lightly floured surface and roll it out into a rectangle 3–4 mm thick. Cut it with a sharp knife or pizza cutter into equal squares of about 10 × 10 cm (about 12 squares).
 7. Put a generous tablespoon of filling in the centre of each square. Pull the four corners up over the filling, pinch them together firmly and give them a small twist so the parcels do not open while baking.
 8. Place the parcels on a baking tray lined with baking paper, 3–4 cm apart, and cover to rest for another 15 minutes. Preheat the oven to 180 °C (top and bottom heat).
 9. Beat the third egg (or the reserved white mixed with it) with a fork and brush the tops of the parcels thinly and evenly. Bake in the preheated oven for 22–25 minutes, until golden brown.
-10. Leave to cool on a rack until warm, then dust with honey before serving. Lovely with fresh fruit, milky coffee or hot tea for breakfast.
+10. Leave to cool on a rack until warm, then drizzle with the 23 g honey before serving. Lovely with fresh fruit, milky coffee or hot tea for breakfast.
 
 ## Tips
 

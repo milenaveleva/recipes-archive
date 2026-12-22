@@ -265,7 +265,7 @@ createdAt: "2026-12-22"
 1. Rinse the jasmine rice thoroughly under cold running water, then cook it covered over low heat in twice its volume of lightly salted water for 12–15 minutes until tender. Take off the heat and leave to rest, covered.
 2. Rinse the cod fillet, pat it thoroughly dry with paper towels and cut it into large bite-sized cubes of about 3–4 cm.
 3. Peel the ginger with the edge of a spoon and cut it into fine matchsticks. Finely chop the garlic, clean the mushrooms and cut them into thick slices, and cut the spring onions into 3 cm lengths, keeping the white and green parts separate.
-4. In a small bowl, mix the wok sauce: stir the soy sauce, oyster sauce and cane honey with 2 tablespoons of water until smooth.
+4. In a small bowl, mix the wok sauce: stir the soy sauce, oyster sauce and honey with 2 tablespoons of water until smooth.
 5. Heat a wok or heavy deep frying pan over high heat until smoking. Add two thirds of the sunflower oil (about 30 ml), then carefully add the cod cubes. Fry without moving for 1.5–2 minutes, until a golden crust forms, then turn carefully, fry for another minute and transfer to a clean plate.
 6. Add the remaining 15 ml of sunflower oil to the hot wok. Add the chopped garlic, the ginger matchsticks and the white parts of the spring onions and stir-fry for about 30–45 seconds until intensely fragrant.
 7. Add the sliced mushrooms and stir-fry over high heat for 1.5–2 minutes, until lightly browned and softened.

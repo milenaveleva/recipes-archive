@@ -259,7 +259,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the sauce, beat the eggs in a bowl with the coconut milk, the curry powder, the oyster sauce, the soy sauce and the cane honey until smooth.
+1. For the sauce, beat the eggs in a bowl with the coconut milk, the curry powder, the oyster sauce, the soy sauce and the honey until smooth.
 2. Prepare the vegetables: finely chop the garlic, cut the pepper into strips, slice the celery thinly on the diagonal and cut the spring onions into 3–4 cm pieces. Clean the shrimp and pat them dry.
 3. Cook the jasmine rice in twice its volume of lightly salted water, covered, until tender.
 4. Heat 1 tablespoon of sunflower oil in a wok or deep pan over high heat. Add the shrimp and fry for 1–2 minutes on each side until nicely pink, then lift them out onto a plate.

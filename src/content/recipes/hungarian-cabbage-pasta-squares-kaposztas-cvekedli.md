@@ -190,7 +190,7 @@ createdAt: "2026-12-22"
 
 1. Remove the damaged outer leaves of the cabbage, cut out the core, then grate the cabbage on the coarse side of a grater or shred it finely.
 2. Sprinkle the grated cabbage with the salt, toss well and leave for 15–20 minutes to release its juices. Then squeeze out the excess liquid thoroughly by hand.
-3. Heat the sunflower oil in a large, wide frying pan or saucepan, sprinkle in the tablespoon of honey and caramelise it lightly over medium heat, stirring.
+3. Heat the sunflower oil in a large, wide frying pan or saucepan, add the tablespoon of honey and caramelise it lightly over medium heat, stirring.
 4. Add the squeezed cabbage and fry over medium heat, stirring often, for 25–30 minutes until evenly golden brown and soft.
 5. Meanwhile, bring a large pot of salted water to the boil and cook the pasta squares for the time on the packet, then drain.
 6. Take the golden cabbage off the heat, season generously with freshly ground black pepper and toss thoroughly with the warm pasta.

@@ -253,10 +253,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the celeriac carefully and cut it into small cubes, about 1 cm. Finely chop the shallots and garlic. Toast the walnuts in a dry pan for 2–3 minutes until fragrant, then set aside and chop roughly.
-2. Heat the olive oil and 20 g olive oil in a deep pan. Add the shallots and celeriac cubes and fry over medium heat for 6–8 minutes until lightly browned. Stir in the crushed garlic and the picked fresh thyme leaves, and season with salt and pepper to taste.
+2. Heat most of the olive oil in a deep pan. Add the shallots and celeriac cubes and fry over medium heat for 6–8 minutes until lightly browned. Stir in the crushed garlic and the picked fresh thyme leaves, and season with salt and pepper to taste.
 3. Pour 200 ml water under the browned celeriac, cover, and braise over low heat for 10–12 minutes until olive oil-soft. Transfer half of the softened celeriac to a jug, blend it with a little cooking liquid into a silky purée with a stick blender, then stir it back into the pan with the remaining whole cubes.
 4. Meanwhile, bring plenty of salted water to the boil in a large pot and cook the tagliatelle al dente. Before draining, scoop out 150 ml of the starchy pasta water.
-5. Toss the drained hot tagliatelle straight into the celeriac cream in the pan. Add the remaining 20 g olive oil, the grated Parmesan, a few drops of fresh lemon juice and the finely grated lemon zest. Add pasta water as needed until a glossy, silky sauce coats the pasta. Serve at once, hot, topped with the toasted walnuts, extra Parmesan and thyme.
+5. Toss the drained hot tagliatelle straight into the celeriac cream in the pan. Add the remaining olive oil, the grated Parmesan, a few drops of fresh lemon juice and the finely grated lemon zest. Add pasta water as needed until a glossy, silky sauce coats the pasta. Serve at once, hot, topped with the toasted walnuts, extra Parmesan and thyme.
 
 ## Tips
 

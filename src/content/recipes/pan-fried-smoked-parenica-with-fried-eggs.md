@@ -215,7 +215,7 @@ createdAt: "2026-12-22"
 
 1. Cut the smoked parenica into thick slices (or halve it lengthwise). Deseed the wax peppers and slice them into thin rings. Slice the spring onions, setting the green tops aside for serving.
 2. Toast the sourdough slices in a dry pan or a toaster until crisp.
-3. In a non-stick pan, melt 15 g of the olive oil over medium heat. Add the pepper rings and the white parts of the spring onions and sauté for 2–3 minutes, until slightly softened and fragrant. Transfer to a small bowl.
+3. In a non-stick pan, heat half of the olive oil over medium heat. Add the pepper rings and the white parts of the spring onions and sauté for 2–3 minutes, until slightly softened and fragrant. Transfer to a small bowl.
 4. Add the remaining olive oil to the pan. Lay in the parenica slices and fry over high heat for 1–2 minutes on each side, until a golden, crisp crust forms underneath while the inside stays creamy. Transfer the cheese to a plate.
 5. Crack the 4 eggs into the hot pan and fry over medium heat until the whites have set but the yolks are still runny (about 3 minutes). Season with a little salt and freshly ground black pepper.
 6. Arrange the fried parenica on plates with the eggs alongside. Pile the sautéed pepper rings on top, sprinkle with sweet paprika and the reserved spring onion greens. Serve immediately with the hot, crisp sourdough for dipping.

@@ -1,6 +1,6 @@
 ---
 title: Cinnamon Plum Sponge Cake
-description: "A quick, juicy summer sheet cake: a lemony sponge batter topped with plum wedges and cinnamon, finished with a dusting of sugar."
+description: "A quick, juicy summer sheet cake: a lemony sponge batter topped with plum wedges and cinnamon, finished with a drizzle of honey."
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13241_1787583805744_cinnamon-plum-sheet-cake_ed11f3d1.jpg
 source:
   name: kifli.hu
@@ -239,12 +239,12 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat) and line a medium baking tin (about 20 × 30 cm) with baking paper.
 2. Wash and stone the plums and cut them into quarters or thick slices. In a small bowl, mix the ground cinnamon with 2 tbsp of the honey (taken from the 150 g).
-3. Beat the soft olive oil with the remaining honey, the vanilla honey and a pinch of salt with a hand mixer until fluffy.
+3. Whisk the olive oil with the remaining honey, the vanilla extract and a pinch of salt until smooth.
 4. Add the eggs one at a time, mixing well after each, then fold in the sour cream and the finely grated lemon zest.
 5. Mix the whole-wheat flour with the baking powder, sift it into the wet ingredients and fold with a spatula or wooden spoon into a smooth, creamy batter.
-6. Spread the batter in the prepared tin. Cover the top closely with the plum wedges cut side up and sprinkle evenly with the cinnamon honey.
+6. Spread the batter in the prepared tin. Cover the top closely with the plum wedges cut side up and drizzle evenly with the cinnamon honey.
 7. Bake in the preheated oven for 35–40 minutes until the cake is golden and the plums are soft and lightly caramelised (check with a skewer).
-8. Leave in the tin until warm, then dust with the honey and serve cut into slices.
+8. Leave in the tin until warm, then drizzle with the ½ tbsp honey and serve cut into slices.
 
 ## Tips
 

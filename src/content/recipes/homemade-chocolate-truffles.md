@@ -1,6 +1,6 @@
 ---
 title: Homemade Chocolate Truffles
-description: Twelve soft chocolate balls of almond butter, coconut milk, coconut oil, honey and cocoa, rolled in more cocoa.
+description: Twelve soft chocolate balls of almond butter, coconut milk, olive oil, honey and cocoa, rolled in more cocoa.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11861_1777031200177_homemade-chocolate-balls_dc61d578.jpg
 source:
   name: kifli.hu

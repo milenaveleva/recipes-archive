@@ -1,6 +1,6 @@
 ---
 title: Cinnamon Battered Pear Rings
-description: "Pear rings dipped in a thick vanilla batter, fried until golden and crisp, then dusted with cinnamon sugar: a nostalgic Hungarian autumn dessert."
+description: "Pear rings dipped in a thick vanilla batter, fried until golden and crisp, then drizzled with honey and dusted with cinnamon: a nostalgic Hungarian autumn dessert."
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13666_1788930264567_cinnamon-battered-pears_5c034e95.jpg
 source:
   name: kifli.hu

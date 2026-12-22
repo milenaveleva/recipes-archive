@@ -269,8 +269,8 @@ createdAt: "2026-12-22"
 
 1. Wash the potatoes well and cook them in their skins in lightly salted water for about 15–20 minutes until half-cooked, taking care they don't fall apart. Drain, let them cool, then peel and slice into rounds about 5 mm thick.
 2. Peel the red onion and dice it finely. Finely chop the chives. Grate the Trappist cheese on the coarse side of a grater.
-3. In a large mixing bowl, mash the quark and the sheep curd cheese with a fork. Stir in the sour cream, the 25 g soft olive oil, the chopped red onion, the sweet paprika, the caraway, the salt and the black pepper until you have a smooth, even körözött spread.
-4. Preheat the oven to 190 °C. Grease a baking tin or ovenproof dish with the remaining 15 g olive oil.
+3. In a large mixing bowl, mash the quark and the sheep curd cheese with a fork. Stir in the sour cream, the 1½ tbsp olive oil, the chopped red onion, the sweet paprika, the caraway, the salt and the black pepper until you have a smooth, even körözött spread.
+4. Preheat the oven to 190 °C. Grease a baking tin or ovenproof dish with the 1 tbsp olive oil.
 5. Spread half of the potato slices over the bottom of the dish and cover them evenly with half of the körözött. Layer the rest of the potatoes on top, cover with the remaining körözött and finally sprinkle generously with the grated Trappist cheese.
 6. Bake in the preheated oven at 190 °C for 30–35 minutes, until the potatoes are completely tender, the layers have melded together and the cheese on top is golden and crisp.
 7. Let it rest for 5–10 minutes after baking so it cuts into neat portions. Sprinkle generously with the chopped chives before serving, with a crisp green salad or pickles on the side.

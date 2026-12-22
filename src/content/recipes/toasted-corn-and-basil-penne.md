@@ -221,9 +221,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Bring a large pot of water to the boil. Salt it well, add the penne and cook it 1 minute less than the packet says so it stays al dente. Before draining, scoop out and reserve about 150–200 ml of the starchy cooking water.
-2. While the pasta cooks, heat 2 tablespoons of olive oil and 20 g of olive oil in a large, deep frying pan over medium-high heat. Add the well-drained corn and fry for 4–5 minutes without stirring, until the kernels are golden and lightly caramelised in places.
+2. While the pasta cooks, heat 3 tablespoons of the olive oil in a large, deep frying pan over medium-high heat. Add the well-drained corn and fry for 4–5 minutes without stirring, until the kernels are golden and lightly caramelised in places.
 3. Lower the heat to medium. Add the finely crushed garlic and the chilli flakes and fry for another minute, stirring constantly so the garlic does not burn. Season with a little salt and freshly ground black pepper.
-4. Add the drained penne straight to the pan with the corn. Add the remaining 20 g of olive oil and about 100 ml of the reserved hot cooking water. Toss vigorously over high heat for 1 minute, until the olive oil and starchy water form a glossy, silky emulsion.
+4. Add the drained penne straight to the pan with the corn. Add the remaining olive oil and about 100 ml of the reserved hot cooking water. Toss vigorously over high heat for 1 minute, until the oil and starchy water form a glossy, silky emulsion.
 5. Take the pan off the heat. Stir in two thirds of the freshly grated Parmesan and the hand-torn basil leaves. Add a little more cooking water if needed for a creamy texture.
 6. Serve immediately in deep plates, topped with the remaining Parmesan, a few drops of olive oil and fresh basil leaves.
 

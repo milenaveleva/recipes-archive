@@ -288,7 +288,7 @@ createdAt: "2026-12-22"
 1. Measure out 300 ml lukewarm water, stir in the honey, crumble in the fresh yeast and leave it to activate for 5–10 minutes, until a foamy layer forms on top.
 2. Sift the whole-wheat flour into a large mixing bowl, stir in the salt, then pour in the activated yeast and the sunflower oil.
 3. Knead the dough thoroughly by hand for 8–10 minutes (or 5 minutes in a mixer) until it is glossy, elastic and bubbly. Shape it into a ball, cover with a clean tea towel and leave in a warm place to double in size, 45–50 minutes.
-4. While the dough rises, make the körözött: in a bowl, mash the sheep's curd cheese and the quark with a fork together with the soft olive oil and the sour cream. Mix in the sweet paprika, the ground caraway and a pinch of salt until creamy and smooth.
+4. While the dough rises, make the körözött: in a bowl, mash the sheep's curd cheese and the quark with a fork together with the olive oil and the sour cream. Mix in the sweet paprika, the ground caraway and a pinch of salt until creamy and smooth.
 5. Peel the red onions and cut them into thin half-rings, coarsely grate the trappista cheese and finely chop the chives.
 6. Turn the risen dough onto a lightly floured board, then roll it out or press it by hand into a large tray lined with baking paper (about 30 × 40 cm).
 7. Spread the körözött evenly over the dough, scatter over the onion slices, then cover everything with the grated trappista cheese.

@@ -234,8 +234,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Pull off the outer leaves of the Brussels sprouts, trim the stems and cut them into thin slices or quarters. Peel the garlic and slice it thinly. Wash the lemon well, finely grate the zest and squeeze the juice.
-2. In a large, heavy frying pan, heat 1 tbsp olive oil and 20 g olive oil over medium-high heat. Add the gnocchi straight from the pack (not boiled) in a single layer. Fry, shaking the pan, for about 6–8 minutes until golden and crisp on all sides and soft inside. Lift the gnocchi onto a plate.
-3. Add the remaining 1 tbsp olive oil and 20 g olive oil to the same pan. Add the sliced sprouts and season with salt and freshly ground black pepper. Fry over high heat for 4–5 minutes until the leaves caramelise in places but stay pleasantly crunchy.
+2. In a large, heavy frying pan, heat 2 tbsp of the olive oil over medium-high heat. Add the gnocchi straight from the pack (not boiled) in a single layer. Fry, shaking the pan, for about 6–8 minutes until golden and crisp on all sides and soft inside. Lift the gnocchi onto a plate.
+3. Add the remaining olive oil to the same pan. Add the sliced sprouts and season with salt and freshly ground black pepper. Fry over high heat for 4–5 minutes until the leaves caramelise in places but stay pleasantly crunchy.
 4. Add the sliced garlic and the chilli flakes and fry together for 1 more minute, taking care the garlic does not burn.
 5. Return the crisp gnocchi to the pan with the sprouts. Pour over the lemon juice, scatter with the lemon zest and toss well so the fragrant lemony pan juices coat everything.
 6. Take the pan off the heat, sprinkle with half of the freshly grated Parmesan and serve straight away in deep plates, topped with the remaining Parmesan and a little more freshly ground pepper if you like.

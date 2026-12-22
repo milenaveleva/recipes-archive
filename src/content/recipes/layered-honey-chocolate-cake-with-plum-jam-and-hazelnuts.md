@@ -264,7 +264,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the layers, warm the 105 g olive oil with both lots of honey over a pan of simmering water for about 2 minutes, until smooth. Make sure the bottom of the bowl does not touch the water.
+1. For the layers, warm the 7¾ tbsp olive oil with both lots of honey over a pan of simmering water for about 2 minutes, until smooth. Make sure the bottom of the bowl does not touch the water.
 2. When everything has come together, add the eggs while stirring constantly.
 3. Take off the heat and gradually mix in the flour combined with 20 g cocoa powder and the baking soda. Start with a hand whisk, then, when the dough gets too thick, knead it smooth by hand on the work surface.
 4. Heat the oven to 180 °C (top and bottom heat). Have baking paper and trays ready.

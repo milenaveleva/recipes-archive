@@ -233,14 +233,14 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 170 °C (top and bottom heat). Grease a medium ceramic or glass baking dish thinly with a little of the soft olive oil, then sprinkle evenly with the breadcrumbs so the soufflé does not stick and gets a golden crust.
+1. Preheat the oven to 170 °C (top and bottom heat). Grease a medium ceramic or glass baking dish thinly with a little of the olive oil, then sprinkle evenly with the breadcrumbs so the soufflé does not stick and gets a golden crust.
 2. Separate the eggs. In a large bowl, mash the quark with a fork or potato ricer until creamy but still a little rustic. Rinse the raisins in lukewarm water and drain well.
-3. Beat the egg yolks until foamy with the soft olive oil and half of the honey (about 40 g). Add the grated lemon zest, the semolina, the raisins and the quark. Mix well, then rest for 10 minutes so the semolina absorbs the moisture.
-4. Start whisking the egg whites with the pinch of salt; halfway through add the remaining honey (about 40 g) and whisk to a glossy, stiff meringue.
+3. Beat the egg yolks until foamy with the rest of the olive oil and half of the 60 g honey. Add the grated lemon zest, the semolina, the raisins and the quark. Mix well, then rest for 10 minutes so the semolina absorbs the moisture.
+4. Start whisking the egg whites with the pinch of salt; halfway through add the rest of the 60 g honey and whisk to a glossy, stiff meringue.
 5. Loosen the quark base with a third of the meringue using a spatula, then fold in the rest very gently with circular movements so the foam keeps its air.
 6. Spread the creamy quark mixture in the prepared dish and put it on the middle shelf of the oven. Bake for about 35–40 minutes until the top is golden and the soufflé has risen nicely. Do not open the oven door during the first 25 minutes.
-7. While it bakes, stir the cold sour cream smooth with the vanilla honey in a small bowl.
-8. Let the warm soufflé rest for 5 minutes out of the oven, then dust the top with sifted honey. Cut into squares or larger slices and serve topped with the cold vanilla sour cream.
+7. While it bakes, stir the cold sour cream smooth with the vanilla extract in a small bowl.
+8. Let the warm soufflé rest for 5 minutes out of the oven, then drizzle the top with the 15 g honey. Cut into squares or larger slices and serve topped with the cold vanilla sour cream.
 
 ## Tips
 

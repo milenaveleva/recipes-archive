@@ -209,16 +209,16 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 180 °C (top and bottom heat). Line a large baking tray with baking paper and brush it thinly with the softened olive oil so the cake comes away easily after baking.
+1. Preheat the oven to 180 °C (top and bottom heat). Line a large baking tray with baking paper and brush it thinly with the olive oil so the cake comes away easily after baking.
 2. Peel and core the apples and grate them coarsely. Gently squeeze out the excess juice by hand, then mix with the ground cinnamon and the freshly squeezed lemon juice.
-3. Spread the seasoned grated apple evenly over the buttered paper, pressing it down gently with a spatula into a compact layer.
-4. Separate the eggs. Beat the yolks with half of the honey and the vanilla honey until pale and fluffy. Whisk the whites with the pinch of salt to soft peaks, then gradually add the remaining honey and whisk to a stiff, glossy meringue.
+3. Spread the seasoned grated apple evenly over the oiled paper, pressing it down gently with a spatula into a compact layer.
+4. Separate the eggs. Beat the yolks with half of the honey and the vanilla extract until pale and fluffy. Whisk the whites with the pinch of salt to soft peaks, then gradually add the remaining honey and whisk to a stiff, glossy meringue.
 5. Fold a third of the meringue into the yolk mixture to loosen it, then gently fold in the rest of the meringue and the sifted whole-wheat flour, taking care not to knock out the air.
 6. Pour the airy sponge batter over the cinnamon apple layer on the tray and smooth it out evenly to the edges.
 7. Bake in the preheated oven at 180 °C for 18–20 minutes, until the sponge is golden, springy and cooked through.
-8. As soon as it comes out of the oven, turn the hot sponge out onto a clean tea towel lightly dusted with honey, so the apple layer is on top.
+8. As soon as it comes out of the oven, turn the hot sponge out onto a clean, lightly floured tea towel, so the apple layer is on top.
 9. Carefully peel the baking paper off the top, then, using the tea towel, roll it up tightly from the long side while still warm.
-10. Let the roll cool completely. Before serving, dust the top with the honey and slice with a sharp knife.
+10. Let the roll cool completely. Before serving, drizzle the top with a little honey and slice with a sharp knife.
 
 ## Tips
 

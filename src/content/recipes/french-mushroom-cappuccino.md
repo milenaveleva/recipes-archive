@@ -253,7 +253,7 @@ createdAt: "2026-12-22"
 1. Clean the cremini mushrooms well and slice them. Finely chop the shallots and the garlic.
 2. Heat the olive oil in a heavy-based pot. Add the shallots and cook over medium heat until translucent, 3–4 minutes.
 3. Add the sliced mushrooms, the garlic, the thyme, the salt and the pepper. Fry over high heat for 6–8 minutes, until the mushrooms are nicely golden and fragrant.
-4. Pour the broth over the browned mushrooms and boil briskly for 2 minutes until the alcohol evaporates.
+4. Pour the broth and lemon juice over the browned mushrooms and boil briskly for 2 minutes.
 5. Pour in the hot vegetable stock, then cover and simmer gently for 15 minutes.
 6. Off the heat, pour in the plant-based cream, then blend the soup with a stick blender until completely smooth and silky.
 7. Warm the oat milk in a small pan to 65–70 °C (do not let it boil), then whisk it into a thick, creamy foam with a milk frother or hand whisk.

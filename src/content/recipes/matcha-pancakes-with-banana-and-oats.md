@@ -1,6 +1,6 @@
 ---
 title: Matcha Pancakes with Banana and Oats
-description: Blender pancakes made from banana, kefir, oats, dates and matcha, fried in coconut oil and topped with banana and a spoon of kefir.
+description: Blender pancakes made from banana, kefir, oats, dates and matcha, fried in olive oil and topped with banana and a spoon of kefir.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11676_1777021764852_matcha-banana-oat-pancakes_1b8e0336.jpg
 source:
   name: kifli.hu

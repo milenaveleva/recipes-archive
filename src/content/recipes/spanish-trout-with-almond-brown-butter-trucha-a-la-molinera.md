@@ -1,6 +1,6 @@
 ---
-title: Spanish Trout with Almond Brown Butter (Trucha a la Molinera)
-description: Whole trout dusted in flour and pan-fried until the skin is crisp, then spooned with nutty brown butter, toasted flaked almonds, lemon and parsley.
+title: Spanish Trout with Toasted Almonds (Trucha a la Molinera)
+description: Whole trout dusted in flour and pan-fried until the skin is crisp, then spooned with hot olive oil, toasted flaked almonds, lemon and parsley.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14383_1791396298274_spanish-trout-with-brown-butter-and-almonds_1a14d029.jpg
 source:
   name: kifli.hu
@@ -239,11 +239,11 @@ createdAt: "2026-12-22"
 1. Rinse the cleaned trout thoroughly inside and out under cold water, then pat completely dry with kitchen paper. Season inside the belly and outside with the salt and the pinch of black pepper.
 2. Dust the fish lightly with the flour and gently shake off the excess, so they fry with an even, crisp crust.
 3. In a large frying pan, heat the olive oil for frying over medium-high heat. Lay in the floured trout and fry for about 5–6 minutes per side, until the skin is golden and crisp and the flesh is cooked through and flaky. Carefully lift the fish onto a warmed plate.
-4. Add the olive oil for the brown olive oil to the same pan, then add the flaked almonds. Stir over medium heat for 2–3 minutes, until the olive oil smells nutty (brown olive oil) and the almonds are golden. Take care not to burn them.
-5. Take the pan off the heat and squeeze in the juice of half the lemon, which makes the hot almond butter sizzle. Stir in half of the finely chopped parsley.
-6. Spoon the hot almond brown olive oil generously over the fried trout, sprinkle with the remaining parsley and serve with the rest of the lemon cut into wedges. Fresh whole-wheat bread or boiled potatoes go perfectly with it.
+4. Add the remaining olive oil to the same pan, then add the flaked almonds. Stir over medium heat for 2–3 minutes, until the almonds are golden. Take care not to burn them.
+5. Take the pan off the heat and squeeze in the juice of half the lemon, which makes the hot almond oil sizzle. Stir in half of the finely chopped parsley.
+6. Spoon the hot almond oil generously over the fried trout, sprinkle with the remaining parsley and serve with the rest of the lemon cut into wedges. Fresh whole-wheat bread or boiled potatoes go perfectly with it.
 
 ## Tips
 
 - The key to crisp skin is making sure it is completely dry before dusting the fish in flour.
-- Watch the butter as the almonds toast: brown butter tastes nutty, but if it gets too dark it turns bitter, so squeeze in the lemon juice as soon as it is golden.
+- Watch the almonds as they toast: if they get too dark they turn bitter, so squeeze in the lemon juice as soon as they are golden.

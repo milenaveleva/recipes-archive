@@ -261,8 +261,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Cut the tops off the garlic heads so the cloves are slightly exposed. Drizzle the garlic and the halved shallots with 1 tablespoon of the olive oil, sprinkle with a little salt, wrap in foil and roast for 40–45 minutes, until soft and golden.
-2. In a heavy-based saucepan, heat the olive oil with the remaining olive oil. Squeeze the roasted garlic cloves out of their skins into the pan and add the roasted shallots.
-3. Pour in the broth and boil over medium heat for 2–3 minutes. Add the vegetable broth and the thyme sprigs.
+2. In a heavy-based saucepan, heat the remaining olive oil. Squeeze the roasted garlic cloves out of their skins into the pan and add the roasted shallots.
+3. Pour in the 100 ml broth and the lemon juice and boil over medium heat for 2–3 minutes. Add the vegetable broth and the thyme sprigs.
 4. Bring to the boil, then simmer gently for 10–15 minutes so the flavours come together. Remove the thyme sprigs, add the whipping cream, then blend the soup with a stick blender until completely silky and smooth. Season with salt and freshly ground black pepper.
 5. Cut the baguette into diagonal slices, sprinkle with the grated parmesan and bake at 200 °C for 5–7 minutes until golden and crisp.
 6. Ladle the hot, silky garlic soup into bowls, add a few drops of olive oil, sprinkle with fresh thyme leaves and serve with the crisp parmesan baguette.

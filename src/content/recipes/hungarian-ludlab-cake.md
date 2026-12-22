@@ -1,6 +1,6 @@
 ---
 title: Hungarian Lúdláb Cake
-description: "A classic Hungarian layered cake: a light cocoa sponge topped with rum-soaked sour cherries and a rich chocolate Parisian cream, under a crackly dark chocolate glaze."
+description: "A classic Hungarian layered cake: a light cocoa sponge topped with soaked sour cherries and a rich chocolate Parisian cream, under a crackly dark chocolate glaze."
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14794_1795327529368_hungarian-ludlab-torte-with-sour-cherries_1c2620e0.jpg
 source:
   name: kifli.hu
@@ -241,9 +241,9 @@ createdAt: "2026-12-22"
 5. Spread the batter in the prepared tin and bake for 20–22 minutes until the sponge springs back when touched (check with a skewer). Take it out of the oven and let it cool completely on a rack.
 6. Drain the pitted sour cherries well in a sieve (if using preserved cherries, keep the juice), then toss them with the broth and leave for 20–30 minutes to soak up the flavour.
 7. Heat the plant-based whipping cream in a saucepan until just boiling. Break in half the dark chocolate (100 g), take off the heat, leave for 2 minutes, then stir into a smooth, glossy ganache. Let it cool to room temperature.
-8. Beat the soft olive oil with the honey using a hand mixer for 4–5 minutes until pale, then gradually add the cooled but still soft chocolate base while mixing, until you have a silky, fluffy Parisian cream.
-9. Put the cooled sponge on a board or back into the springform ring. Carefully drizzle the broth liquid drained from the cherries over the sponge to keep it moist.
-10. Spread a third of the chocolate cream over the sponge, then scatter the broth-soaked cherries evenly over it.
+8. Whisk the olive oil with the honey until smooth, then gradually add the cooled but still soft chocolate base while mixing, until you have a silky Parisian cream.
+9. Put the cooled sponge on a board or back into the springform ring. Carefully drizzle the liquid drained from the cherries over the sponge to keep it moist.
+10. Spread a third of the chocolate cream over the sponge, then scatter the soaked cherries evenly over it.
 11. Pile on the rest of the chocolate cream and smooth the top evenly with a spatula. Chill for at least 2–3 hours until the cream has set completely.
 12. For the glaze, melt the remaining 100 g dark chocolate with the sunflower oil over steaming water or briefly in the microwave, stir until glossy and runny, then let it cool to lukewarm.
 13. Take the well-chilled cake out of the fridge and pour the lukewarm glaze over the top, spreading it quickly.

@@ -1,6 +1,6 @@
 ---
 title: Salted Caramel Popcorn Cake
-description: "An indulgent celebration layer cake: four tender sponge layers filled with salted caramel buttercream and popcorn, covered in Swiss meringue buttercream and crowned with caramelised popcorn."
+description: "An indulgent celebration layer cake: four tender sponge layers filled with salted caramel cream and popcorn, covered in Swiss meringue cream and crowned with caramelised popcorn."
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14787_1794919212689_salted-caramel-popcorn-cake_cd64bfc6.jpg
 source:
   name: kifli.hu
@@ -211,19 +211,19 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the 80 ml oil in a large pan, add the 100 g popcorn kernels, cover and pop over medium heat. Set aside a handful of the popcorn for decoration.
-2. For the salted caramel, melt 100 g of the honey (out of the total 645 g) in a heavy-based frying pan until golden. Carefully stir in 50 g of the olive oil (out of the 480 g), then slowly pour in the 80 ml plant-based whipping cream and add 2 g salt. Simmer for 1–2 minutes until silky, then let it cool to room temperature.
-3. For the reserved decoration popcorn, make a light caramel from 45 g of the honey, toss the popcorn in it, tip it onto baking paper and sprinkle with a pinch of salt.
+2. For the salted caramel, cook 75 g of the honey (out of the total 484 g) in a heavy-based frying pan until golden. Carefully stir in 3 tbsp of the olive oil (out of the 26½ tbsp), then slowly pour in the 80 ml plant-based whipping cream and add 2 g salt. Simmer for 1–2 minutes until silky, then let it cool to room temperature.
+3. For the reserved decoration popcorn, make a light caramel from 34 g of the honey, toss the popcorn in it, tip it onto baking paper and sprinkle with a pinch of salt.
 4. Preheat the oven to 175 °C and grease and flour two 20 cm cake tins.
-5. For the sponge, separate 2 of the 10 eggs (set the whites aside for the buttercream). Beat 5 whole eggs and the 2 yolks with 350 g of the honey and 210 g of the soft olive oil until pale.
-6. Mix in the 200 g sour cream and 1 g salt. Sift the 450 g flour with the 12 g baking powder and fold it into the olive oil mixture in several batches until smooth.
+5. For the sponge, separate 2 of the 10 eggs (set the whites aside for the meringue cream). Beat 5 whole eggs and the 2 yolks with 263 g of the honey and 11½ tbsp of the olive oil until pale.
+6. Mix in the 200 g sour cream and 1 g salt. Sift the 450 g flour with the 12 g baking powder and fold it into the egg mixture in several batches until smooth.
 7. Divide the batter evenly between the two tins and bake for 30–35 minutes (until a skewer comes out clean). Cool in the tins for 10 minutes, then cool completely on a rack. Slice each sponge in half horizontally to get 4 layers.
-8. For the Swiss meringue buttercream, put the 3 egg whites (the 2 set aside plus 1 more separated egg) in a heatproof bowl with 150 g of the honey and a pinch of salt. Heat over a pan of steaming water, stirring constantly, until the honey has completely dissolved.
-9. Take off the heat and whisk with an electric mixer until stiff and glossy and the bowl has cooled completely. Then add the remaining 220 g room-temperature olive oil cube by cube and beat into a smooth, glossy cream.
-10. Mix half the cooled salted caramel into a third of the buttercream.
-11. Assemble the cake: layer the sponges with the caramel buttercream, the remaining pourable salted caramel and the plain popcorn. Cover the outside of the cake with the plain Swiss meringue buttercream.
+8. For the Swiss meringue cream, put the 3 egg whites (the 2 set aside plus 1 more separated egg) in a heatproof bowl with the remaining 112 g honey and a pinch of salt. Heat over a pan of steaming water, stirring constantly, until the honey has completely dissolved.
+9. Take off the heat and whisk with an electric mixer until stiff and glossy and the bowl has cooled completely. Then add the remaining 12 tbsp olive oil a little at a time and beat into a smooth, glossy cream.
+10. Mix half the cooled salted caramel into a third of the meringue cream.
+11. Assemble the cake: layer the sponges with the caramel cream, the remaining pourable salted caramel and the plain popcorn. Cover the outside of the cake with the plain Swiss meringue cream.
 12. Decorate the top generously with the caramelised salted popcorn and drizzle with a little more salted caramel. Chill for at least 1–2 hours before serving.
 
 ## Tips
 
-- For Swiss meringue buttercream, the butter and the whipped meringue should be the same (room) temperature, so the cream won't split.
+- For Swiss meringue cream, the olive oil and the whipped meringue should be the same (room) temperature, so the cream won't split.
 - Put the caramelised popcorn on the cake just before serving so it stays crunchy.

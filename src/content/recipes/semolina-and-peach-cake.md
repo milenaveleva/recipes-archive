@@ -245,13 +245,13 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat) and line a medium baking tin (about 20 × 30 cm) with baking paper.
 2. Wash and stone the peaches and cut them into thin wedges or slices.
-3. In a bowl, beat the eggs with the honey and the vanilla honey until pale and fluffy.
+3. In a bowl, beat the eggs with the honey and the vanilla extract until pale and fluffy.
 4. Add the sour cream, the olive oil, a pinch of salt and the finely grated zest of the washed lemon, and mix well.
 5. In another bowl, mix the semolina, the whole-wheat flour and the baking powder, then fold them gradually into the wet mixture. Leave for 5–10 minutes so the semolina absorbs some of the liquid.
 6. Spread the semolina batter in the prepared tin and cover the top closely and neatly with the peach slices.
 7. Sprinkle evenly with the flaked almonds, which toast to a fragrant crunch while baking.
 8. Bake in the preheated oven for 30–35 minutes, until the cake is golden and a skewer comes out dry.
-9. Leave in the tin until warm, then dust the top with a little honey, slice and serve.
+9. Leave in the tin until warm, then drizzle the top with the 15 g honey, slice and serve.
 
 ## Tips
 

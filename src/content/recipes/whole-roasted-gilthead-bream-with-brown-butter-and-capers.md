@@ -1,5 +1,5 @@
 ---
-title: Whole Roasted Gilthead Bream with Brown Butter and Capers
+title: Whole Roasted Gilthead Bream with Capers and Garlic
 description: Brined whole gilthead bream, seared crisp and finished in the oven, served with a caper, garlic, lemon and herb sauce.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10254_1775301348779_whole-roasted-sea-bream-with-brown-butter-and-capers_5c22bc1d.png
 source:

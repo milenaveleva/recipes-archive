@@ -234,8 +234,8 @@ createdAt: "2026-12-22"
 1. Scrub the Jerusalem artichokes well with a brush under running water (there is no need to peel them fully: the thin skin gives a pleasant nutty flavour), then slice them into thin 2–3 mm rounds. Slice the garlic thinly and chop the walnuts coarsely.
 2. Toast the chopped walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant, then tip them into a small bowl and set aside.
 3. Bring a large pot of generously salted water to the boil. When it is boiling hard, add the tagliatelle and cook until al dente, 1 minute less than the packet says. Before draining, set aside about 150 ml of the starchy cooking water.
-4. In a large frying pan, heat the olive oil and half of the olive oil (20 g). Add the sliced Jerusalem artichokes and fry over medium-high heat for 6–8 minutes, until tender with a golden, caramelised crust. Season with salt and pepper to taste.
-5. Lower the heat slightly, add the sliced garlic, the thyme leaves stripped from the sprigs and the remaining olive oil (20 g). Fry for 1–2 more minutes until the garlic is fragrant, taking care that it does not burn.
+4. In a large frying pan, heat most of the olive oil. Add the sliced Jerusalem artichokes and fry over medium-high heat for 6–8 minutes, until tender with a golden, caramelised crust. Season with salt and pepper to taste.
+5. Lower the heat slightly, add the sliced garlic, the thyme leaves stripped from the sprigs and the remaining olive oil. Fry for 1–2 more minutes until the garlic is fragrant, taking care that it does not burn.
 6. Lift the cooked tagliatelle straight into the pan. Add a little of the reserved cooking water (about 80–100 ml), squeeze over a few drops of fresh lemon juice and finely grate over a little lemon zest. Toss and stir constantly for 1 minute, until the pasta is coated in a silky, glossy sauce.
 7. Take off the heat, sprinkle in half of the grated Parmesan and toss once more. Serve at once on warm plates, topped with the toasted walnuts and the remaining Parmesan.
 

@@ -285,7 +285,7 @@ createdAt: "2026-12-22"
 6. Press the nokedli through a nokedli maker into the boiling water. Once the dumplings float to the top, cook them for another 1–2 minutes, then drain and toss them with the olive oil.
 7. Whisk the sour cream until smooth with the reserved 50 g of flour and 1–2 ladles of the hot mushroom juices to temper it.
 8. Pour the thickened sour cream into the tender mushrooms, stirring constantly. Simmer gently for 2–3 minutes until you have a thick, creamy sauce.
-9. Serve the saucy mushroom paprikash with the fresh buttered nokedli, sprinkled with finely chopped fresh parsley.
+9. Serve the saucy mushroom paprikash with the fresh nokedli, sprinkled with finely chopped fresh parsley.
 
 ## Tips
 

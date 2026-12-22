@@ -262,9 +262,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the mushrooms with a damp cloth, then cut into thick slices. Peel and finely chop the shallots. Peel the garlic cloves: leave half of them whole for a gentle aroma and thinly slice the rest.
-2. In a heavy-based saucepan, heat the olive oil and half of the olive oil (20 g). Add the sliced mushrooms and fry over high heat for 6–8 minutes until they take on a deep golden colour and a seared crust. Set a third of the mushrooms aside in a small bowl for serving.
-3. Add the remaining olive oil (20 g), the chopped shallots and the whole and sliced garlic to the mushrooms in the pan. Cook over medium heat for 3–4 minutes until the shallots are translucent and fragrant.
-4. Pour in the broth and scrape up the caramelised bits from the bottom of the pan with a wooden spoon. Boil briskly for 2–3 minutes until the alcohol evaporates and the broth reduces by half.
+2. In a heavy-based saucepan, heat half of the olive oil. Add the sliced mushrooms and fry over high heat for 6–8 minutes until they take on a deep golden colour and a seared crust. Set a third of the mushrooms aside in a small bowl for serving.
+3. Add the remaining olive oil, the chopped shallots and the whole and sliced garlic to the mushrooms in the pan. Cook over medium heat for 3–4 minutes until the shallots are translucent and fragrant.
+4. Pour in the 150 ml broth and the lemon juice and scrape up the caramelised bits from the bottom of the pan with a wooden spoon. Boil briskly for 2–3 minutes until the liquid reduces by half.
 5. Pour in the vegetable broth and add the thyme sprigs and the bay leaves. Season with salt and pepper, bring to the boil, then simmer half covered over low heat for 15–20 minutes so the flavours meld in the Provençal style.
 6. At the end of cooking, remove the thyme sprigs and bay leaves. Stir in the finely chopped parsley and the reserved seared mushrooms.
 7. Preheat the oven to 200 °C. Cut the baguette diagonally into finger-thick slices and toast for 5–6 minutes until golden and crisp.

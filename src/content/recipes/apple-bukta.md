@@ -1,6 +1,6 @@
 ---
 title: Apple Bukta
-description: Old-fashioned Hungarian yeasted buns baked snugly in a tin, filled with juicy cinnamon-stewed apple and dusted with powdered sugar.
+description: Old-fashioned Hungarian yeasted buns baked snugly in a tin, filled with juicy cinnamon-stewed apple and drizzled with honey.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14769_1793945395392_hungarian-apple-bukta_52ac77b2.jpg
 source:
   name: kifli.hu
@@ -255,14 +255,14 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir 1 teaspoon of the honey into the lukewarm oat milk, crumble in the fresh yeast and leave it in a warm place for 10–15 minutes to foam.
-2. Sift the flour into a large bowl and add half the honey (about 50 g), the pinch of salt, the grated lemon zest, 1 whole egg, the foamy yeast mixture and 60 g olive oil. Knead into a soft, elastic, glossy dough.
+2. Sift the flour into a large bowl and add 40 g of the honey, the pinch of salt, the grated lemon zest, 1 whole egg, the foamy yeast mixture and 4 tbsp of the olive oil. Knead into a soft, elastic, glossy dough.
 3. Cover the dough with a clean tea towel and leave it to rise in a warm place for about 45–50 minutes, until doubled.
-4. Meanwhile make the filling: peel and core the apples and grate them coarsely (or cut into small dice). Melt 20 g olive oil in a frying pan, add the apple, the remaining 40 g honey, the cinnamon and a little lemon juice. Cook over medium heat for 6–8 minutes until the liquid has evaporated, then stir in the breadcrumbs. Leave to cool completely.
+4. Meanwhile make the filling: peel and core the apples and grate them coarsely (or cut into small dice). Heat 1 tbsp of the olive oil in a frying pan, add the apple, the remaining 30 g honey, the cinnamon and a little lemon juice. Cook over medium heat for 6–8 minutes until the liquid has evaporated, then stir in the breadcrumbs. Leave to cool completely.
 5. Turn the risen dough out onto a lightly floured surface and roll it into a rectangle about 1–1.5 cm thick. Cut into 12 equal squares.
 6. Spoon a generous tablespoon of the cooled apple filling into the middle of each square. Fold up the corners and edges and pinch the seams firmly so the filling stays inside while baking.
 7. Brush a deep baking tin thinly with olive oil. Place the buns seam side down, snugly side by side, and brush their sides with the remaining olive oil so they pull apart easily later. Cover and leave to rise for another 20–25 minutes.
 8. Brush the tops of the risen buns with the beaten egg. Bake in an oven preheated to 180 °C (top and bottom heat) for 25–30 minutes until golden brown and fluffy.
-9. Let them cool to lukewarm in the tin, then carefully pull the buns apart and dust generously with sifted honey to serve.
+9. Let them cool to lukewarm in the tin, then carefully pull the buns apart and drizzle with the 15 g honey to serve.
 
 ## Tips
 

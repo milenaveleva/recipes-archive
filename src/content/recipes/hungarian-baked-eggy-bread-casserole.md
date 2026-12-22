@@ -246,7 +246,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 180 °C (top and bottom heat) and grease a medium ovenproof dish with the 20 g of olive oil.
+1. Preheat the oven to 180 °C (top and bottom heat) and grease a medium ovenproof dish with the olive oil.
 2. Cut the 300 g of day-old sourdough bread into slices about 1.5–2 cm thick or into bite-sized cubes. Slice the 2 spring onions, green parts included. Grate the 150 g of trappista cheese.
 3. In a large bowl, whisk 4 eggs with 200 ml milk, 150 g sour cream, 2 crushed garlic cloves, 1 tsp sweet paprika, 1 tsp salt and a pinch of ground black pepper until you have an even, creamy custard.
 4. Turn the bread pieces thoroughly in the egg and sour cream custard so they soak up the liquid well, then layer half of them in the greased dish.

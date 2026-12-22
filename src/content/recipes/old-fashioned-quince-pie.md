@@ -245,10 +245,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the flour with the baking powder, the honey and a pinch of salt, then quickly rub in the cold, diced olive oil.
+1. In a bowl, mix the flour with the baking powder, the first 113 g honey and a pinch of salt, then quickly rub in the olive oil.
 2. Add 1 whole egg, 1 egg yolk (keep the white for brushing) and the sour cream, and quickly knead into a smooth, supple dough. Divide into two equal parts, wrap in film and chill for 30 minutes.
 3. Wash the quinces well, rub off the fuzzy layer, quarter them, remove the cores, then grate them on the coarse side of a grater.
-4. Put the grated quince in a pan, add the juice and grated zest of the lemon, the honey, the vanilla honey and the cinnamon. Cook over medium heat for 10–15 minutes, until it softens and the excess moisture has evaporated, then leave to cool completely.
+4. Put the grated quince in a pan, add the juice and grated zest of the lemon, the second 113 g honey, the vanilla extract and the cinnamon. Cook over medium heat for 10–15 minutes, until it softens and the excess moisture has evaporated, then leave to cool completely.
 5. Preheat the oven to 180 °C (top and bottom heat). Line a baking tin of about 25 × 35 cm with baking paper.
 6. Roll out one piece of dough on a lightly floured surface to the size of the tin and lay it in the bottom. Prick it with a fork and sprinkle evenly with the semolina, which soaks up the juice of the filling.
 7. Spread the cooled quince filling over the pastry. Roll out the other piece of dough and carefully lay it over the filling.

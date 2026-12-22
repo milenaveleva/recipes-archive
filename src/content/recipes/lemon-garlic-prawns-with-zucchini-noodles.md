@@ -228,7 +228,7 @@ createdAt: "2026-12-22"
 
 1. Wash the zucchini and cut them into thin, noodle-like strips with a spiraliser or mandoline (zoodles). Gently pat off the excess moisture with a clean kitchen towel.
 2. Finely chop the garlic, halve the cherry tomatoes, finely chop the parsley and wash the lemon.
-3. In a large pan, heat the olive oil and half of the olive oil. Add the garlic and the pinch of chilli flakes and fry over low heat for about 1 minute until fragrant.
+3. In a large pan, heat most of the olive oil. Add the garlic and the pinch of chilli flakes and fry over low heat for about 1 minute until fragrant.
 4. Turn up the heat and add the cleaned prawns and the halved cherry tomatoes. Season with salt and pepper and cook for 2 minutes on each side until the prawns are pink and juicy.
 5. Add the zucchini noodles, the remaining olive oil, the grated lemon zest and the freshly squeezed lemon juice. Toss over high heat for 1–2 minutes so the zucchini stays pleasantly crisp (al dente).
 6. Take off the heat, scatter generously with chopped parsley and serve hot straight away with a little extra lemon juice.

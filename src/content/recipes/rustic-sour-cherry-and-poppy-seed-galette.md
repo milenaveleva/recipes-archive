@@ -229,9 +229,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the cold olive oil into small cubes. In a large bowl, mix the flour, honey and a pinch of salt, then quickly rub in the cold olive oil until the mixture looks like sand.
+1. In a large bowl, mix the flour, the 23 g honey and a pinch of salt, then quickly rub in the olive oil until the mixture looks like sand.
 2. Add the ice-cold water a tablespoon at a time and quickly knead into a smooth ball of dough. Wrap it in cling film and rest it in the fridge for at least 30 minutes.
-3. In a bowl, mix the pitted sour cherries with the honey and cornstarch, so the juice released during baking thickens nicely.
+3. In a bowl, mix the pitted sour cherries with the 38 g honey and cornstarch, so the juice released during baking thickens nicely.
 4. Preheat the oven to 180 °C (fan). Roll out the rested dough on baking paper into a circle about 30 cm across and 3–4 mm thick.
 5. Sprinkle the ground poppy seeds evenly over the centre of the dough, leaving a 4–5 cm border free all round. Pile the cherry filling on top of the poppy seeds.
 6. Fold the free edges of the dough loosely over the fruit filling, overlapping them rustically all the way round so the centre stays open.
@@ -242,4 +242,4 @@ createdAt: "2026-12-22"
 ## Tips
 
 - If you use frozen sour cherries, thaw them and drain off the excess juice well before using.
-- The secret of galette pastry is cold fat and cold water: work quickly so it does not melt from the warmth of your hands, and the pastry will be truly short.
+- The secret of galette pastry is ice-cold water and quick handling, so the pastry stays short.

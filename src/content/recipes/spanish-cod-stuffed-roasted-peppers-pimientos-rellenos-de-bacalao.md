@@ -240,7 +240,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Wash and dry the peppers and place them on a tray lined with baking paper. Drizzle with 1 tbsp olive oil and roast for about 15–20 minutes, until the skins are lightly charred and blistered. Take them out, cover with a bowl or foil for 10 minutes to steam, then carefully peel off the skins, cut off the tops and remove the seeds so the peppers stay whole.
-2. Finely chop the onion and garlic. In a frying pan, heat the olive oil and 2 tbsp olive oil over medium heat. Cook the onion until translucent (about 5 minutes), then add the garlic and fry for another minute until fragrant.
+2. Finely chop the onion and garlic. In a frying pan, heat 3 tbsp of the olive oil over medium heat. Cook the onion until translucent (about 5 minutes), then add the garlic and fry for another minute until fragrant.
 3. Cut the cod into small dice or mince it finely. Add it to the onion and cook for 3–4 minutes, until the fish turns white and falls apart into fine flakes.
 4. Sprinkle over the flour and stir for 1–2 minutes in the fat, then gradually pour in the milk in a thin stream, whisking or stirring constantly so no lumps form. Cook over low heat for 3–4 minutes into a thick, creamy béchamel ragout. Season with salt, freshly ground black pepper and a pinch of nutmeg. Leave the filling to cool until lukewarm.
 5. With a teaspoon or a piping bag, fill the peeled peppers with the cod ragout, so they are nicely full without splitting.

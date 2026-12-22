@@ -211,13 +211,12 @@ createdAt: "2026-12-22"
 
 1. Wash and stone the plums and cut them into small wedges or cubes. Grate the lemon zest and squeeze the juice.
 2. In a bowl, mix the ground poppy seeds with the honey, ground cinnamon and grated lemon zest.
-3. Gently heat the olive oil in a small pan or the microwave.
-4. Preheat the oven to 180 °C (top and bottom heat) and line a baking tray with baking paper.
-5. Spread out a clean tea towel, lay a sheet of filo on it and brush it thinly with olive oil. Lay two more sheets on top, brushing each one with olive oil.
-6. Sprinkle the breadcrumbs evenly over the bottom third of the pastry (they soak up the lovely fruit juices), then spread the sweet spiced poppy seed mixture and the plums over them, and drizzle with the lemon juice.
-7. Using the tea towel, roll the strudel up tightly and fold in the two ends so the filling does not run out. Lift it onto the tray.
-8. Brush the top of the strudel with the remaining olive oil, then bake in the preheated oven for about 25–30 minutes until golden brown and crisp.
-9. Leave it to cool for 10–15 minutes, then slice and dust the top with honey.
+3. Preheat the oven to 180 °C (top and bottom heat) and line a baking tray with baking paper.
+4. Spread out a clean tea towel, lay a sheet of filo on it and brush it thinly with olive oil. Lay two more sheets on top, brushing each one with olive oil.
+5. Sprinkle the breadcrumbs evenly over the bottom third of the pastry (they soak up the lovely fruit juices), then spread the sweet spiced poppy seed mixture and the plums over them, and drizzle with the lemon juice.
+6. Using the tea towel, roll the strudel up tightly and fold in the two ends so the filling does not run out. Lift it onto the tray.
+7. Brush the top of the strudel with the remaining olive oil, then bake in the preheated oven for about 25–30 minutes until golden brown and crisp.
+8. Leave it to cool for 10–15 minutes, then slice and drizzle the top with the 15 g honey.
 
 ## Tips
 

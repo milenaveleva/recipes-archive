@@ -1,6 +1,6 @@
 ---
 title: Cinnamon Grape Sheet Cake
-description: A soft, cinnamon-spiced sponge batter baked with a scattering of fresh grapes that sink gently into the cake, finished with a dusting of sugar.
+description: A soft, cinnamon-spiced sponge batter baked with a scattering of fresh grapes that sink gently into the cake, finished with a drizzle of honey.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13456_1788257031335_hungarian-grape-sheet-cake_a4e3ac49.jpg
 source:
   name: kifli.hu
@@ -234,10 +234,10 @@ createdAt: "2026-12-22"
 
 1. Wash the grapes thoroughly, pick them off the stalks and drain. If the grapes are large or have seeds, halve them and remove the seeds.
 2. Preheat the oven to 180 °C (top and bottom heat) and line a baking tin of about 20 × 30 cm with baking paper.
-3. Beat the soft, room-temperature olive oil with the honey, the vanilla honey and a pinch of salt until fluffy, then add the eggs one at a time, mixing well after each.
+3. Whisk the olive oil with the honey, the vanilla extract and a pinch of salt until smooth, then add the eggs one at a time, mixing well after each.
 4. Mix the flour with the baking powder and ground cinnamon, then add it to the olive oil and egg mixture alternately with the milk, and stir into a smooth, creamy batter.
 5. Spread the batter in the prepared tin, then scatter the grapes evenly over the top (they sink gently into the batter as it bakes).
-6. Bake in the preheated oven for 30–35 minutes, until the top is golden brown and a skewer comes out clean. Leave to cool to lukewarm in the tin, then dust with the honey and serve in slices.
+6. Bake in the preheated oven for 30–35 minutes, until the top is golden brown and a skewer comes out clean. Leave to cool to lukewarm in the tin, then drizzle with the ½ tbsp honey and serve in slices.
 
 ## Tips
 

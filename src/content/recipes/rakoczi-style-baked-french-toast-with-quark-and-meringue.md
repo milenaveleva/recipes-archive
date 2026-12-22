@@ -246,13 +246,13 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat). Cut the braided loaf into slices about 2–2.5 cm thick.
 2. Separate the eggs: put 2 yolks in a deep dish for soaking the bread, 2 yolks in a mixing bowl for the quark cream, and the 4 whites in a clean, grease-free bowl for the meringue.
-3. For soaking the bread, whisk the 2 yolks with the oat milk and 10 g of vanilla honey.
-4. Make the quark cream: mash the quark with a fork and mix it with the other 2 yolks, 40 g of honey, 10 g of vanilla honey, the finely grated zest of the well-washed lemon and a teaspoon of lemon juice.
+3. For soaking the bread, whisk the 2 yolks with the oat milk and half of the vanilla extract.
+4. Make the quark cream: mash the quark with a fork and mix it with the other 2 yolks, 30 g of the honey, the rest of the vanilla extract, the finely grated zest of the well-washed lemon and a teaspoon of lemon juice.
 5. Heat the olive oil in a large frying pan over medium heat. Dip the bread slices in the vanilla milk-and-egg mixture (don't soak them too long or they will fall apart), then fry both sides for 1–2 minutes until golden.
 6. Arrange the fried slices side by side in a greased baking dish. Spread the lemony quark cream evenly over them, then dot generously with apricot fruit spread.
-7. Start whisking the 4 egg whites with a pinch of salt, then gradually add the remaining 40 g of honey and whisk to a stiff, glossy meringue that holds peaks.
+7. Start whisking the 4 egg whites with a pinch of salt, then gradually add the remaining 30 g of honey and whisk to a stiff, glossy meringue that holds peaks.
 8. Spread the meringue over the quark cream and fruit spread (or pipe a lattice on top from a piping bag), then bake at 180 °C for 12–15 minutes until the peaks of the meringue are beautifully golden.
-9. Leave to cool for 5 minutes, dust lightly with honey and serve lukewarm with a little extra apricot fruit spread.
+9. Leave to cool for 5 minutes, drizzle with the 15 g honey and serve lukewarm with a little extra apricot fruit spread.
 
 ## Tips
 

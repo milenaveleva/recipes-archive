@@ -237,15 +237,15 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the quinces well, rubbing off the fuzzy coating, quarter them and remove the cores. Cut into small dice or grate coarsely.
-2. Melt 20 g olive oil in a frying pan, add the quince, 30 g of the honey, the cinnamon and the finely grated zest and freshly squeezed juice of the lemon. Cook over medium heat for 8–10 minutes until tender and the excess liquid has evaporated, then set aside to cool.
-3. Bring a pan of water to the boil with a pinch of salt. Cook the vermicelli for just 2–3 minutes so it stays al dente. Drain and stir in 10 g olive oil so the strands don't stick together.
-4. Separate the eggs. Beat the yolks with the remaining 90 g honey and the vanilla honey until pale.
-5. Add the pressed quark and the sour cream and mix until creamy. Fold in the cooled buttered vermicelli.
+2. Heat 1 tbsp of the olive oil in a frying pan, add the quince, 22 g of the honey, the cinnamon and the finely grated zest and freshly squeezed juice of the lemon. Cook over medium heat for 8–10 minutes until tender and the excess liquid has evaporated, then set aside to cool.
+3. Bring a pan of water to the boil with a pinch of salt. Cook the vermicelli for just 2–3 minutes so it stays al dente. Drain and stir in ½ tbsp of the olive oil so the strands don't stick together.
+4. Separate the eggs. Beat the yolks with the remaining 68 g honey and the vanilla extract until pale.
+5. Add the pressed quark and the sour cream and mix until creamy. Fold in the cooled vermicelli.
 6. Whisk the egg whites to stiff peaks and fold them gently into the quark and vermicelli mixture so the foam does not collapse.
-7. Preheat the oven to 180 °C (top and bottom heat). Melt the remaining 40 g olive oil. Brush a medium baking tin (about 20 × 30 cm) with olive oil and lay in 3 sheets of filo, brushing each thinly with olive oil, letting the pastry come up the sides.
+7. Preheat the oven to 180 °C (top and bottom heat). Brush a medium baking tin (about 20 × 30 cm) with the remaining olive oil and lay in 3 sheets of filo, brushing each thinly with olive oil, letting the pastry come up the sides.
 8. Spread half the quark and vermicelli filling in the tin, scatter the spiced stewed quince evenly over it, then cover with the rest of the quark cream.
 9. Fold the pastry edges back over, then cover with the remaining 3 filo sheets, brushing each thinly with olive oil. Brush the top sheet generously.
-10. Bake in the preheated oven for 35–40 minutes until golden and crisp. Let it cool until lukewarm, dust with honey and serve cut into squares.
+10. Bake in the preheated oven for 35–40 minutes until golden and crisp. Let it cool until lukewarm, drizzle with the 15 g honey and serve cut into squares.
 
 ## Tips
 

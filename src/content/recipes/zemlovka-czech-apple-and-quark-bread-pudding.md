@@ -223,8 +223,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the quark with 20 g of the olive oil and one egg yolk. Add the vanilla and the drained raisins.
+1. In a bowl, mix the quark with 1½ tbsp of the olive oil and one egg yolk. Add the vanilla and the drained raisins.
 2. Preheat the oven to 160 °C. Brush a baking tin of about 30 × 24 cm with olive oil. Cut the sweet bread into slices about 1 cm thick. Separate the remaining 3 eggs.
-3. In a bowl, whisk the oat milk with the 3 egg yolks, 60 g of the honey and 60 g of the olive oil until well combined. Dip the bread slices one by one into the sweetened oat milk so they soak it up well.
+3. In a bowl, whisk the oat milk with the 3 egg yolks, 60 g of the honey and 4½ tbsp of the olive oil until well combined. Dip the bread slices one by one into the sweetened oat milk so they soak it up well.
 4. Line the bottom of the tin with a layer of soaked bread. Spread the grated apple on top, sprinkle with the cinnamon and drizzle with 60 g of honey, then cover with another layer of soaked bread. Spread the quark filling over it and finish with a last layer of soaked bread. Bake in the preheated oven for 30 minutes.
 5. Whisk the egg whites with the remaining honey into a stiff meringue. Take the žemlovka out of the oven and spread the meringue over the top. Raise the temperature to 190 °C, return the tin to the oven and bake for another 10 minutes, until the meringue is golden brown.

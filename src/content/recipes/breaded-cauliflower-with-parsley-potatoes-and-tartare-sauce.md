@@ -1,6 +1,6 @@
 ---
 title: Breaded Cauliflower with Parsley Potatoes and Tartare Sauce
-description: "A Hungarian classic: crisp breaded cauliflower florets with buttery parsley potatoes and a cool homemade tartare-style sauce."
+description: "A Hungarian classic: crisp breaded cauliflower florets with parsley potatoes and a cool homemade tartare-style sauce."
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14155_1790622374466_breaded-cauliflower-with-parsley-potatoes_eabddbdd.jpg
 source:
   name: kifli.hu
@@ -257,7 +257,7 @@ createdAt: "2026-12-22"
 1. Clean the cauliflower, cut off the leaves and break it into medium florets. Par-boil in plenty of boiling salted water for 4–5 minutes until slightly softened but still firm. Drain well and leave to steam off and cool.
 2. Peel the potatoes, cut them into even medium cubes and boil in lightly salted water for about 15–18 minutes until tender, then drain. Wash, dry and finely chop the parsley.
 3. For the tartare sauce, mix the Greek yogurt and the sour cream in a bowl and season with a pinch of salt and freshly ground black pepper. Stir until silky and chill until serving.
-4. Heat the olive oil in a frying pan, add half of the chopped parsley, then toss in the warm drained potatoes. Fry gently for 2–3 minutes so the parsley olive oil coats the potatoes.
+4. Heat the olive oil in a frying pan, add half of the chopped parsley, then toss in the warm drained potatoes. Fry gently for 2–3 minutes so the parsley oil coats the potatoes.
 5. Set up a classic breading station: flour in one deep plate, the eggs beaten with a pinch of salt and pepper in a second, and the breadcrumbs in a third.
 6. Coat the cooled, dry cauliflower florets thoroughly in the flour, dip them in the beaten egg, then roll them in the breadcrumbs so they are evenly covered.
 7. Heat the sunflower oil in a deep frying pan to about 170 °C. Fry the breaded cauliflower for 3–4 minutes on each side until evenly golden and crisp. Drain on kitchen paper.

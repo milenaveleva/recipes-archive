@@ -219,15 +219,15 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the quinces well, rubbing off their fuzzy coating. Peel them, cut out the cores, then coarsely grate them or cut them into small dice. Drizzle with the freshly squeezed lemon juice so they don't brown.
-2. Melt 30 g of the olive oil in a frying pan, add the grated quince, the honey, the vanilla honey and the ground cinnamon. Cook over medium heat for about 8–10 minutes, until the juice has evaporated and the fruit is pleasantly soft. Let it cool completely.
+2. Heat 1½ tbsp of the olive oil in a frying pan, add the grated quince, the 75 g honey, the vanilla extract and the ground cinnamon. Cook over medium heat for about 8–10 minutes, until the juice has evaporated and the fruit is pleasantly soft. Let it cool completely.
 3. Roughly chop the walnuts or grind them medium-fine, toast them in a dry frying pan for 2–3 minutes until fragrant, then stir them into the cooled quince mixture.
-4. Preheat the oven to 190 °C (top and bottom heat) and line a baking tray with baking paper. Melt the remaining 70 g olive oil.
+4. Preheat the oven to 190 °C (top and bottom heat) and line a baking tray with baking paper.
 5. Lay one filo sheet on a damp tea towel, brush it thinly with olive oil, and lay another sheet on top. Repeat until you have 4 layers. Sprinkle the top sheet thinly with breadcrumbs (they soak up the excess moisture).
 6. Spread half the filling evenly over the bottom third of the pastry, fold in the sides, then use the tea towel to roll the strudel up tightly. Repeat with the remaining filo sheets and filling to make a second roll.
 7. Place the strudels on the tray and brush the tops well with olive oil. Bake in the preheated oven for about 25–30 minutes, until beautifully golden and crisp.
-8. Let them cool until lukewarm, slice on the diagonal and dust with honey just before serving. Irresistible warm or cold.
+8. Let them cool until lukewarm, slice on the diagonal and drizzle with the 15 g honey just before serving. Irresistible warm or cold.
 
 ## Tips
 
-- If the quince isn't very juicy, add 2–3 tablespoons of water or apple juice while it cooks so the sugar doesn't burn.
+- If the quince isn't very juicy, add 2–3 tablespoons of water or apple juice while it cooks so the honey doesn't burn.
 - Served with vanilla ice cream or warm vanilla custard, it makes a real restaurant-style dessert.

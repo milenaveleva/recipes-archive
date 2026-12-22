@@ -252,9 +252,9 @@ createdAt: "2026-12-22"
 4. Heat the olive oil in a frying pan, add the plum wedges, the honey and the ground cinnamon, then stir in the lemon zest and juice.
 5. Cook the plums over medium heat for 8–10 minutes, until they release their juice and turn into a silky, spiced compote while the pieces still hold their shape. Take off the heat and keep warm.
 6. Heat a crêpe pan, brush it thinly with sunflower oil and cook thin, golden crêpes from the rested batter on both sides.
-7. Fill each crêpe with the warm cinnamon plums and roll it up or fold it into a triangle. Dust lightly with honey before serving.
+7. Fill each crêpe with the warm cinnamon plums and roll it up or fold it into a triangle. Drizzle with the ½ tbsp honey before serving.
 
 ## Tips
 
-- Soda water keeps the crêpes especially light and soft. With very sweet plums, use less sugar.
+- Soda water keeps the crêpes especially light and soft. With very sweet plums, use less honey.
 - For a festive touch, add a few toasted walnuts when serving.

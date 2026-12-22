@@ -264,7 +264,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash and peel the potatoes and cut them into even cubes. Boil in lightly salted water for about 20 minutes until completely tender, then drain well. Let the steam evaporate so as little excess moisture as possible stays in them.
-2. While still warm, press them through a potato ricer into a large mixing bowl. Stir in the 50 g olive oil so it melts completely in the warm potatoes. Season with half of the salt, freshly ground black pepper and the ground nutmeg.
+2. While still warm, press them through a potato ricer into a large mixing bowl. Stir in the 3 tbsp olive oil. Season with half of the salt, freshly ground black pepper and the ground nutmeg.
 3. Let the mash cool to lukewarm. Then mix in 2 egg yolks (set the whites aside for the breading), the 60 g flour and the finely grated smoked parenyica. Knead into a smooth mixture you can shape.
 4. With lightly floured hands, shape the potato mixture into even cylinders or batons about 5–6 cm long and 2–3 cm thick.
 5. Beat the remaining whole egg and the 2 reserved egg whites in a deep plate with a pinch of salt. Put the breadcrumbs on another plate. Roll the croquettes in the beaten egg, then coat them thoroughly in the breadcrumbs.

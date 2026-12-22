@@ -242,7 +242,7 @@ createdAt: "2026-12-22"
 1. Wash the fresh spinach and basil and dry them thoroughly. Bring water to the boil in a pot for steaming, or get your bamboo steamer ready.
 2. Pat the cod fillet dry with kitchen paper. Finely chop one third of it, or blitz it in a food processor, for the custard base, and cut the other two thirds into bite-sized 1.5 cm cubes.
 3. Cook the jasmine rice in a separate pan: simmer it covered in twice its volume of lightly salted water until tender, then leave to rest, covered.
-4. Put the finely chopped fish in a deep bowl. Add the red curry paste, the two eggs, the fish sauce, the cane honey and the salt.
+4. Put the finely chopped fish in a deep bowl. Add the red curry paste, the two eggs, the fish sauce, the honey and the salt.
 5. Gradually pour in three quarters of the coconut milk (keep the remaining quarter for the topping). Whisk or beat vigorously with a wooden spoon for at least 5 minutes, until the mixture is thick, silky and glossy.
 6. Gently fold the bite-sized cod pieces into the spiced mixture so every piece is coated in the curry cream.
 7. Line the bottom of four small heatproof ceramic bowls or ramekins with a layer of fresh spinach and a few fresh basil leaves.

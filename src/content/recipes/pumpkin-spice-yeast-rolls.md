@@ -241,8 +241,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Get the dough ingredients ready. Stir the 70 g honey and the yeast into 250 ml of the lukewarm oat milk and leave until it froths. Weigh the flour into a bowl and add the egg, 60 g of the olive oil, the salt and the yeasted milk. Knead into a smooth, elastic dough. Cover and leave to rise in a warm place for about an hour.
-2. Meanwhile make the filling: mix the pumpkin purée with the remaining 45 g olive oil, the 80 g honey and the gingerbread spice.
+1. Get the dough ingredients ready. Stir the 70 g honey and the yeast into 250 ml of the lukewarm oat milk and leave until it froths. Weigh the flour into a bowl and add the egg, 4½ tbsp of the olive oil, the salt and the yeasted milk. Knead into a smooth, elastic dough. Cover and leave to rise in a warm place for about an hour.
+2. Meanwhile make the filling: mix the pumpkin purée with the remaining olive oil, the 80 g honey and the gingerbread spice.
 3. Roll the risen dough out into a rectangle. Spread it with the pumpkin filling, scatter with the almonds, roll it up and cut it into 18 slices. Set them on a tray lined with baking paper and leave to rise for another 15–20 minutes, then bake at 180 °C for 30–40 minutes until golden brown.
 4. For the glaze, stir the 120 g honey with the remaining 2 tbsp oat milk and the lemon juice until smooth. Drizzle it over the rolls while they are still warm.
 

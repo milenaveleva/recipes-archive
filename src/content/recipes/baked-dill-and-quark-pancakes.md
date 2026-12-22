@@ -257,8 +257,8 @@ createdAt: "2026-12-22"
 1. In a mixing bowl, whisk the flour with 2 eggs and ½ tsp salt until smooth. Gradually pour in the milk, then the soda water, to make a light, lump-free batter. Leave to stand for 10 minutes.
 2. Heat a frying pan, brush it thinly with sunflower oil and fry thin, golden pancakes one ladleful at a time (about 8). Set aside to cool.
 3. For the filling, mash the quark in a bowl with a fork together with 150 g sour cream, 1 egg, the finely chopped dill, the remaining salt and a pinch of black pepper until creamy.
-4. Spread the dill and quark cream evenly over the pancakes, roll them up tightly, then halve them or lay them side by side in a baking dish greased with 10 g olive oil.
-5. Spread the remaining 100 g sour cream over the pancakes in the dish, sprinkle with the grated cheese and dot with the remaining olive oil (about 15 g) in small pieces.
+4. Spread the dill and quark cream evenly over the pancakes, roll them up tightly, then halve them or lay them side by side in a baking dish greased with a little of the olive oil.
+5. Spread the remaining 100 g sour cream over the pancakes in the dish, sprinkle with the grated cheese and drizzle with the remaining olive oil.
 6. Bake in the oven preheated to 190 °C for 15–20 minutes, until the cheese on top is golden and crisp and the sour cream sauce bubbles silkily. Serve hot, sprinkled with fresh dill.
 
 ## Tips

@@ -257,10 +257,10 @@ createdAt: "2026-12-22"
 2. Rinse the cod fillets and pat them completely dry with kitchen paper, then cut into 2–3 large pieces. Dust them thinly with the cornstarch and gently shake off the excess; this makes the fish crisp outside and juicy inside. Peel and thinly slice the shallots and garlic, and slice the chilli into rings.
 3. Heat the sunflower oil in a pan over medium heat. Add the thinly sliced shallots and fry until golden and crisp (about 3–4 minutes). Lift them out with a slotted spoon onto kitchen paper to drain. Fry the garlic the same way for 1 minute, then set aside.
 4. Carefully lay the coated cod pieces into the same hot pan. Fry for 3–4 minutes on each side until golden brown, crisp outside and cooked through and flaky inside. Lift the fish out carefully onto a warm plate.
-5. Pour the excess oil out of the pan, leaving just a little. Add the tamarind paste, the cane honey, the fish sauce and 2 tablespoons of water. Bring to the boil over medium heat and simmer for 2–3 minutes, stirring constantly, until the honey has fully dissolved and the sauce is thick, glossy and sweet-sour.
+5. Pour the excess oil out of the pan, leaving just a little. Add the tamarind paste, the honey, the fish sauce and 2 tablespoons of water. Bring to the boil over medium heat and simmer for 2–3 minutes, stirring constantly, until the honey has fully dissolved and the sauce is thick, glossy and sweet-sour.
 6. Arrange the crisp cod on serving plates and spoon the hot tamarind sauce generously over it. Pile the crisp fried shallots, toasted garlic, fresh chilli rings and coriander leaves on top. Serve at once with the steaming jasmine rice.
 
 ## Tips
 
 - The secret of the crisp crust is a completely dry fillet before coating, and oil that is properly hot before frying.
-- Adjust the sauce to taste: a little more sugar for sweeter, or a squeeze of lime juice for sharper.
+- Adjust the sauce to taste: a little more honey for sweeter, or a squeeze of lime juice for sharper.

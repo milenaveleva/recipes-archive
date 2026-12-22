@@ -248,8 +248,8 @@ createdAt: "2026-12-22"
 
 1. Toast the walnuts in a dry pan over medium heat for 2–3 minutes until fragrant, then chop roughly and set aside. Peel and core the pears and cut them into small, even cubes. Finely chop the shallots.
 2. Bring the vegetable broth to the boil in a small pan, then keep it hot over the lowest heat.
-3. In a heavy-based pan, heat the olive oil with half of the olive oil. Add the shallots and soften for 2–3 minutes until translucent without letting them brown.
-4. Add the rice and toast for 1–2 minutes, stirring, until the edges of the grains turn translucent. Pour in the broth and let it evaporate completely.
+3. In a heavy-based pan, heat most of the olive oil. Add the shallots and soften for 2–3 minutes until translucent without letting them brown.
+4. Add the rice and toast for 1–2 minutes, stirring, until the edges of the grains turn translucent. Pour in the 100 ml broth and the lemon juice and let it evaporate completely.
 5. Add the hot broth one ladleful at a time, stirring constantly, adding the next ladle only when the rice has absorbed the previous one. Brown rice needs about 35–40 minutes to become creamy and al dente; add a little hot water if the broth runs out.
 6. For the last 5 minutes of cooking, stir in the diced pear so it softens slightly but stays fresh.
 7. Take the pan off the heat. Add the cubed gorgonzola, the grated parmesan and the remaining olive oil. Season with salt and freshly ground black pepper and beat vigorously (mantecatura) until silky and creamy. Cover and rest for 2 minutes.

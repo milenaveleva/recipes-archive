@@ -261,9 +261,9 @@ createdAt: "2026-12-22"
 
 1. Rinse the pearl barley in a fine sieve under cold running water, then drain well.
 2. Clean the mushrooms and cut them into even wedges or thick slices. Peel the carrots and dice them small; finely chop the shallots and garlic.
-3. Heat the olive oil and half of the olive oil (15 g) in a heavy-based pot or cast-iron casserole. Add the shallots and carrots and cook over medium heat for 4–5 minutes until slightly softened.
-4. Add the sliced mushrooms and the remaining olive oil (15 g). Fry over higher heat for 5–6 minutes until the mushrooms are nicely golden. Stir in the crushed garlic and the thyme and fry for another minute.
-5. Pour in the broth and scrape up the tasty browned bits from the bottom of the pot with a wooden spoon. Let it bubble for 2 minutes.
+3. Heat most of the olive oil in a heavy-based pot or cast-iron casserole. Add the shallots and carrots and cook over medium heat for 4–5 minutes until slightly softened.
+4. Add the sliced mushrooms and the remaining olive oil. Fry over higher heat for 5–6 minutes until the mushrooms are nicely golden. Stir in the crushed garlic and the thyme and fry for another minute.
+5. Pour in the 100 ml broth and the lemon juice and scrape up the tasty browned bits from the bottom of the pot with a wooden spoon. Let it bubble for 2 minutes.
 6. Add the rinsed pearl barley and pour in the hot vegetable stock. Season with salt and pepper. Bring to the boil, then turn the heat down, cover and simmer gently for 35–40 minutes, until the barley is tender but still pleasantly chewy.
 7. Turn off the heat, taste and adjust the seasoning with salt and freshly ground black pepper. Ladle into deep bowls and sprinkle generously with finely chopped fresh parsley. Serve with a crusty whole-wheat baguette.
 

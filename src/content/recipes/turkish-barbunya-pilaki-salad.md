@@ -248,7 +248,7 @@ createdAt: "2026-12-22"
 2. Rinse the borlotti beans well in a sieve under cold water and drain them thoroughly.
 3. Peel the carrots and cut them into rounds about half a centimetre thick. Finely dice the onion; peel the garlic cloves and slice them thinly.
 4. Heat half of the olive oil (about 2 tbsp) in a deep pan. Add the chopped onion and the sliced carrots and cook over medium heat for 5–6 minutes, until the onion is translucent and the carrot slightly softened.
-5. Add the sliced garlic and the tomato paste and fry for another 1–2 minutes, until the paste loses its raw acidity and smells fragrant. Sprinkle in the honey, which balances the acidity and brings out the sweetness of the carrots.
+5. Add the sliced garlic and the tomato paste and fry for another 1–2 minutes, until the paste loses its raw acidity and smells fragrant. Add the honey, which balances the acidity and brings out the sweetness of the carrots.
 6. Fold in the drained beans and season with the salt and freshly ground black pepper. Pour in about 150–200 ml water, cover, and simmer gently over low heat for 15 minutes, until the vegetables are completely tender and the sauce coats the beans in a thick, glossy layer.
 7. Take off the heat and let the dish cool completely to room temperature (traditional Turkish pilaki is best cold or lukewarm). Before serving, squeeze over the lemon juice, drizzle with the remaining olive oil and scatter generously with finely chopped parsley. Serve with fresh flatbread or pita.
 

@@ -266,7 +266,7 @@ createdAt: "2026-12-22"
 3. Finely chop the onion and fry it in half of the olive oil until translucent. Take it off the heat and stir in the sweet paprika and the crushed garlic.
 4. In a bowl, mix the sour cream with the egg, half of the finely chopped fresh dill and a pinch of salt and ground black pepper.
 5. Grease an ovenproof dish and sprinkle it with breadcrumbs, then layer the ingredients: half of the beans at the bottom, then the cooked rice mixed with the onion, then half of the dill sour cream. Cover with the remaining beans.
-6. Pour the rest of the dill sour cream over the top, sprinkle with the grated trappista cheese and the remaining breadcrumbs and dot with the remaining olive oil.
+6. Pour the rest of the dill sour cream over the top, sprinkle with the grated trappista cheese and the remaining breadcrumbs and drizzle with the remaining olive oil.
 7. Bake in an oven preheated to 180 °C for 25–30 minutes, until the cheese is golden and crisp on top. Serve sprinkled with fresh dill.
 
 ## Tips

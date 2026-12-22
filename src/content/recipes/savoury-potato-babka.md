@@ -247,7 +247,7 @@ createdAt: "2026-12-22"
 
 1. Boil the potatoes in their skins in lightly salted water until tender, then peel them while still warm and mash them completely smooth with a potato masher. Let cool until lukewarm.
 2. Stir the honey into the lukewarm milk, crumble in the fresh yeast and leave to activate for 10 minutes.
-3. Sift the flour into a large bowl and add the mashed potato, most of the olive oil, melted (keep a little back for the onions), 1 whole egg, the activated yeast and 1 teaspoon of salt. Knead into an elastic dough with a glossy surface. Cover and leave in a warm place to double in size, about 50 minutes.
+3. Sift the flour into a large bowl and add the mashed potato, most of the olive oil (keep a little back for the onions), 1 whole egg, the activated yeast and 1 teaspoon of salt. Knead into an elastic dough with a glossy surface. Cover and leave in a warm place to double in size, about 50 minutes.
 4. Finely chop the red onions and cook them in the reserved olive oil in a frying pan until translucent and soft, then let them cool.
 5. Mash the quark with a fork in a bowl, add the softened red onion, the sweet paprika, the ground caraway, a pinch of salt and freshly ground black pepper, and mix well.
 6. Roll out the risen dough on a lightly floured surface into a rectangle of about 30 × 40 cm. Spread the spiced quark filling evenly over it, then roll it up tightly from the long side.

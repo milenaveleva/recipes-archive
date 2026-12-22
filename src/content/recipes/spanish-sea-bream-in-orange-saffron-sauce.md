@@ -250,14 +250,14 @@ createdAt: "2026-12-22"
 
 1. Pat the sea bream fillets dry with kitchen paper, then score the skin side lightly in 2–3 places so they do not curl while frying. Season both sides with salt and pepper to taste.
 2. Finely grate the orange zest and squeeze the juice. Soak the saffron threads in 2 tablespoons of lukewarm orange juice for a few minutes so they release their golden colour and aroma. Finely chop the shallots and garlic.
-3. Heat the olive oil in a frying pan over medium-high heat. Lay the fillets in the pan skin side down and hold them flat with a spatula for the first 30 seconds. Fry for 3–4 minutes until the skin is crisp and golden.
+3. Heat the first 2 tbsp of olive oil in a frying pan over medium-high heat. Lay the fillets in the pan skin side down and hold them flat with a spatula for the first 30 seconds. Fry for 3–4 minutes until the skin is crisp and golden.
 4. Carefully turn the fish and cook the other side for another 1–2 minutes, until the flesh is just cooked through and still juicy. Lift the fillets onto a warm plate and keep warm.
-5. Add the finely chopped shallots and garlic to the same pan and sweat until translucent, 1–2 minutes. Pour in the broth, bring to the boil and reduce by half.
+5. Add the finely chopped shallots and garlic to the same pan and sweat until translucent, 1–2 minutes. Pour in the broth and lemon juice, bring to the boil and reduce by half.
 6. Add the remaining orange juice, the grated orange zest and the saffron soaking liquid with its threads. Simmer over low heat for another 2 minutes.
-7. Take the pan off the heat and quickly whisk in the cold diced olive oil until the sauce forms a silky, glossy emulsion. Adjust the salt if needed.
+7. Take the pan off the heat and quickly whisk in the second 2 tbsp of olive oil until the sauce forms a glossy emulsion. Adjust the salt if needed.
 8. Spoon the silky orange saffron sauce onto the plates, then lay the crisp fillets on top, skin side up. Sprinkle with finely chopped fresh parsley, garnish with orange slices and serve.
 
 ## Tips
 
-- The sauce gets its gloss and creamy texture from whisking very cold, small cubes of butter vigorously into it off the heat (mounting the sauce).
+- The sauce gets its gloss and creamy texture from whisking the olive oil vigorously into it off the heat.
 - Steamed jasmine rice, saffron potatoes or a crusty baguette make an excellent side.

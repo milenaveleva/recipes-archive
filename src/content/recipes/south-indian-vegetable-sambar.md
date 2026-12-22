@@ -1,6 +1,6 @@
 ---
 title: South Indian Vegetable Sambar
-description: A tangy, spiced red lentil stew with aubergine, carrot and tomatoes, cooked in coconut oil with curry powder and cumin and served with basmati rice and coriander.
+description: A tangy, spiced red lentil stew with aubergine, carrot and tomatoes, cooked in olive oil with curry powder and cumin and served with basmati rice and coriander.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13321_1787792685280_south-indian-vegetable-sambar_1e9c4a30.jpg
 source:
   name: kifli.hu

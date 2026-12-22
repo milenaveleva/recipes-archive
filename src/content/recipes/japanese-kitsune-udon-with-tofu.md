@@ -223,7 +223,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Drain the tofu well, pat off the excess moisture with kitchen paper, then cut into rectangular slices about 1 cm thick.
-2. Heat the sesame oil in a small frying pan and fry the tofu slices on both sides for 2–3 minutes until golden. Then add 1 tablespoon soy sauce, 1 tablespoon mirin, the cane honey and about 50 ml water. Simmer over low heat for 4–5 minutes, until the tofu soaks up the sweet, fragrant glaze.
+2. Heat the sesame oil in a small frying pan and fry the tofu slices on both sides for 2–3 minutes until golden. Then add 1 tablespoon soy sauce, 1 tablespoon mirin, the honey and about 50 ml water. Simmer over low heat for 4–5 minutes, until the tofu soaks up the sweet, fragrant glaze.
 3. In a saucepan, bring the vegetable stock to the boil with the remaining 2 tablespoons soy sauce and 1 tablespoon mirin. Simmer over low heat for 2 minutes so the flavours come together.
 4. In another pot, cook the udon noodles according to the packet (usually 2–3 minutes in boiling water), then drain and divide between two deep soup bowls.
 5. Ladle the hot seasoned broth over the noodles. Lay the caramelised, juicy tofu slices on top and sprinkle with finely sliced spring onion and, to taste, strips of nori.

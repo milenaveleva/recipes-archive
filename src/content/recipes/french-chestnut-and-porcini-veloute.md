@@ -243,9 +243,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the porcini and cut into smaller pieces (if using dried porcini, soak them in lukewarm water for 15 minutes, then drain). Roughly crush the cooked chestnuts. Peel and finely chop the shallots and garlic.
-2. Have the warm vegetable broth, the broth, the cream and the olive oil ready.
+2. Have the warm vegetable broth, the 100 ml broth, the lemon juice, the cream and the olive oil ready.
 3. Heat the olive oil in a saucepan over medium heat. Add the shallots and cook for 3–4 minutes until translucent. Add the garlic, thyme and porcini and fry for 4–5 minutes until the mushrooms are golden.
-4. Add the crushed chestnuts, then pour in the broth. Boil for 2 minutes until the alcohol evaporates and the flavourful browned bits dissolve.
+4. Add the crushed chestnuts, then pour in the 100 ml broth and the lemon juice. Boil for 2 minutes until the flavourful browned bits dissolve.
 5. Pour in the warm vegetable broth and season with salt and pepper. Cover and simmer over low heat for 15 minutes until the chestnuts are completely soft.
 6. Add the cream, then blend the soup with a stick blender until completely smooth and silky. Bring it just back to the boil.
 7. Taste the velouté and adjust with a little more salt and freshly ground black pepper if needed.

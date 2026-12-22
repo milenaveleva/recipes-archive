@@ -1,6 +1,6 @@
 ---
 title: Traditional Grape Sheet Cake
-description: A soft, lemony sour-cream sponge with cinnamon, baked with fresh grapes pressed into the top and dusted with powdered sugar.
+description: A soft, lemony sour-cream sponge with cinnamon, baked with fresh grapes pressed into the top and drizzled with honey.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13477_1788326296842_hungarian-traditional-grape-cake_6bddd1da.jpg
 source:
   name: kifli.hu
@@ -235,12 +235,12 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat) and line a baking tin of about 20 × 30 cm with baking paper.
 2. Wash the grapes thoroughly, drain and pick them off the bunches. Halve the larger ones. Wash the lemon well and grate its zest.
-3. Beat the soft, room-temperature olive oil with the honey and the vanilla honey until fluffy, then add the eggs one at a time, mixing until smooth after each.
+3. Whisk the olive oil with the honey and the vanilla extract until smooth, then add the eggs one at a time, mixing until smooth after each.
 4. Stir in the sour cream, the grated lemon zest and a pinch of salt.
 5. In another bowl, mix the flour, baking powder and ground cinnamon, then fold it gradually into the wet mixture until you have a creamy, even batter.
 6. Spread the batter in the prepared tin, then scatter the grapes evenly over the top, pressing them lightly into the batter.
 7. Bake in the preheated oven for 30–35 minutes, until golden and a skewer comes out clean.
-8. Leave to cool to lukewarm in the tin, then cut into slices and dust the top with sifted honey just before serving.
+8. Leave to cool to lukewarm in the tin, then cut into slices and drizzle the top with the ½ tbsp honey just before serving.
 
 ## Tips
 

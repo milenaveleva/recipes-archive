@@ -189,7 +189,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Roughly chop the dried cranberries and soak them in the orange juice. If you can, do this a few hours before baking so the cranberries soak it up well.
-2. Melt the olive oil and dark chocolate over a pan of simmering water, slowly and stirring several times so the chocolate does not burn. Take off the heat and leave to cool.
+2. Melt the dark chocolate with the olive oil over a pan of simmering water, slowly and stirring several times so the chocolate does not burn. Take off the heat and leave to cool.
 3. Whisk the eggs with the honey until thick and pale; with a stand mixer this takes about 5 minutes, until the foam is dense and holds its shape.
 4. In a bowl mix the flour with the baking soda and salt. Add the soaked cranberries with their juice to the melted chocolate.
 5. Pour the chocolate mixture into the egg foam in a thin stream, stirring constantly. Finally work in the flour mixture a spoonful at a time.

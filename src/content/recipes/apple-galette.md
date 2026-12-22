@@ -1,6 +1,6 @@
 ---
 title: Apple Galette
-description: A rustic free-form tart of buttery lemon pastry filled with thin cinnamon apple slices.
+description: A rustic free-form tart of olive oil lemon pastry filled with thin cinnamon apple slices.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10633_1775305030461_rustic-apple-galette_66b5d769.png
 source:
   name: kifli.hu
@@ -215,6 +215,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the olive oil, flour, honey and salt into a food processor (or rub together by hand) until you have fine crumbs. Add the ice-cold water, the egg yolk and the lemon zest and quickly knead together. The dough should be smooth and slightly sticky, with no pieces of olive oil left. Wrap in cling film and rest in the fridge for at least 45 minutes.
-2. Meanwhile prepare the apples: peel, core and cut them into thin wedges. Sprinkle with half of the honey and the cinnamon and toss. Preheat the oven to 180°C and line a large baking tray with baking paper. Roll the dough out on floured baking paper to about half a centimetre thick (it does not matter if the shape is not perfect) and transfer it to the tray.
-3. Arrange the apple slices on it, leaving 3–4 cm of pastry free at the edges. Fold the edges over and press down lightly. Sprinkle with the remaining honey and bake for about 35 minutes, until the apples are soft and the pastry golden. If the edge browns too quickly, cover it with foil. Leave it on the tray for a few minutes, then serve warm; a scoop of vanilla ice cream makes it perfect.
+1. Put the olive oil, flour, honey and salt into a food processor (or rub together by hand) until you have fine crumbs. Add the ice-cold water, the egg yolk and the lemon zest and quickly knead together. The dough should be smooth and slightly sticky. Wrap in cling film and rest in the fridge for at least 45 minutes.
+2. Meanwhile prepare the apples: peel, core and cut them into thin wedges. Drizzle with half of the 38 g honey and the cinnamon and toss. Preheat the oven to 180°C and line a large baking tray with baking paper. Roll the dough out on floured baking paper to about half a centimetre thick (it does not matter if the shape is not perfect) and transfer it to the tray.
+3. Arrange the apple slices on it, leaving 3–4 cm of pastry free at the edges. Fold the edges over and press down lightly. Drizzle with the remaining honey and bake for about 35 minutes, until the apples are soft and the pastry golden. If the edge browns too quickly, cover it with foil. Leave it on the tray for a few minutes, then serve warm; a scoop of vanilla ice cream makes it perfect.

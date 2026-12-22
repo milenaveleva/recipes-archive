@@ -248,7 +248,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour with a pinch of salt in a bowl, then rub in the cold, diced olive oil until the mixture looks like crumbs.
+1. Mix the flour with a pinch of salt in a bowl, then rub in the olive oil until the mixture looks like crumbs.
 2. Add 2–3 tablespoons of ice-cold water and quickly bring it together into a smooth ball of dough. Wrap it and chill it for at least 30 minutes.
 3. Wash and deseed the pointed peppers and cut them into thin rings or long strips. Heat 1 tablespoon of the olive oil in a frying pan, add the crushed garlic and the peppers, and fry over medium heat for 4–5 minutes until slightly softened. Season with salt and pepper and sprinkle with the oregano.
 4. In a small bowl, mix the ricotta with half of the crumbled feta, a pinch of salt and pepper, and the remaining tablespoon of olive oil.
@@ -259,5 +259,5 @@ createdAt: "2026-12-22"
 
 ## Tips
 
-- The secret of a short, flaky pastry is cold butter and quick handling, so the butter does not melt from the warmth of your hands.
+- The secret of a short pastry is ice-cold water and quick handling.
 - Before serving, drizzle with a few drops of good balsamic glaze or extra virgin olive oil.

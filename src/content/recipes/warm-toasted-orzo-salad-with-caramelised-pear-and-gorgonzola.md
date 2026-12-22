@@ -237,10 +237,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat 1 tablespoon of the olive oil and a little of the olive oil in a deep frying pan. Add the dry orzo and toast over medium heat for 2–3 minutes until golden and nutty.
+1. Heat 1 tablespoon of the olive oil in a deep frying pan. Add the dry orzo and toast over medium heat for 2–3 minutes until golden and nutty.
 2. Pour in the hot vegetable stock, add a pinch of salt, bring to the boil, then turn the heat down. Cover and simmer for about 9–10 minutes until the pasta is tender but still al dente and has absorbed the stock. Turn off the heat and leave to rest, keeping warm.
 3. Toast the roughly chopped walnuts in a dry frying pan for 2–3 minutes until fragrant, then tip onto a small plate to cool.
-4. Wash and core the pears and cut into thin wedges or dice. Melt the remaining olive oil in the same pan, drizzle in the honey, then add the pear slices. Fry over higher heat for 3–4 minutes until the edges caramelise but the pears keep their shape.
+4. Wash and core the pears and cut into thin wedges or dice. Heat 1 tablespoon of the olive oil in the same pan, drizzle in the honey, then add the pear slices. Fry over higher heat for 3–4 minutes until the edges caramelise but the pears keep their shape.
 5. Toss the warm orzo with the fresh rocket in a large bowl so the leaves just wilt slightly in the heat. Season with a little freshly ground black pepper and the remaining olive oil.
 6. Divide the warm pasta salad between plates, top with the caramelised pear, crumble over the tangy, creamy gorgonzola and scatter with the toasted walnuts. Finish with a few drops of thick balsamic vinegar and serve warm or lukewarm.
 

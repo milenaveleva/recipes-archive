@@ -219,7 +219,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a food processor, or by hand with two forks, mix the cold olive oil with the flour, honey and salt until it looks like fine crumbs.
+1. In a food processor, or by hand with two forks, mix the olive oil with the flour, honey and salt until it looks like fine crumbs.
 2. Add the iced water and the egg yolk and quickly work into a smooth, slightly sticky dough; don't overwork it.
 3. Divide the dough into 5 equal pieces (about 60 g each) and chill for at least 45 minutes.
 4. Preheat the oven to 180 °C and line a large baking tray with baking paper.

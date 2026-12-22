@@ -205,7 +205,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour and honey with the salt. Add the cold olive oil, 1 egg yolk and 1–2 tbsp ice-cold water and quickly knead into a firm dough.
+1. Mix the flour and honey with the salt. Add the olive oil, 1 egg yolk and 1–2 tbsp ice-cold water and quickly knead into a firm dough.
 2. Press the dough into a 24 cm tart tin (ideally loose-based), covering the sides too. Freeze for 30 minutes. Before baking, line the pastry with baking paper and fill with baking beans or ceramic weights. Bake in a 170 °C fan oven for 15 minutes, then remove the weights with the paper and bake for 5 more minutes. Leave the base to cool a little.
 3. Whisk the ricotta smooth with the remaining egg white, the 2 remaining eggs, the honey and the oat milk. Pour onto the part-baked base and bake in a 160 °C fan oven for 15 minutes.
 4. Meanwhile chop the pistachios finely and toast them briefly in a dry frying pan.

@@ -1,6 +1,6 @@
 ---
-title: French Mushroom Velouté with Cognac
-description: A silky French cream of mushroom soup with shallots, thyme and a cognac reduction, topped with crisp mushroom slices and served with toasted baguette.
+title: French Mushroom Velouté
+description: A silky French cream of mushroom soup with shallots and thyme, topped with crisp mushroom slices and served with toasted baguette.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13501_1788401086897_french-cognac-mushroom-veloute_959ad96a.jpg
 source:
   name: kifli.hu
@@ -260,12 +260,12 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean and slice the mushrooms. Finely chop the shallots and garlic. Set aside a handful of nice mushroom slices for serving.
-2. Heat the olive oil and half the olive oil (25 g) in a deep saucepan. Add the chopped shallots and garlic and cook for 2–3 minutes until translucent.
+2. Heat half of the olive oil in a deep saucepan. Add the chopped shallots and garlic and cook for 2–3 minutes until translucent.
 3. Add the sliced mushrooms and the picked thyme leaves. Fry over higher heat for 6–8 minutes until the mushrooms release their liquid and then turn golden brown.
-4. Pour in the broth and boil for 1 minute so that only its rich aroma remains. Then add the broth and boil for another 2 minutes.
+4. Pour in both portions of broth and the lemon juice and boil for 2 minutes.
 5. Add the hot vegetable stock and season with salt and pepper. Bring to the boil, then cover and simmer gently over low heat for 15 minutes.
 6. Take the soup off the heat, pour in the cream and blend with a stick blender until completely smooth and silky.
-7. Melt the remaining olive oil (25 g) in a frying pan and fry the reserved mushroom slices for 2–3 minutes until crisp. Slice the baguette and toast it in a pan or the oven.
+7. Heat the remaining olive oil in a frying pan and fry the reserved mushroom slices for 2–3 minutes until crisp. Slice the baguette and toast it in a pan or the oven.
 8. Ladle the hot velouté into bowls and top with the crisp mushroom slices, a few drops of olive oil and fresh thyme. Serve with the toasted baguette.
 
 ## Tips

@@ -220,7 +220,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat 1 tablespoon of extra virgin olive oil and half of the olive oil in a large frying pan over medium-high heat.
+1. Heat 2 tablespoons of the olive oil in a large frying pan over medium-high heat.
 2. Add the gnocchi straight to the hot pan (no need to boil them first) and fry, stirring, for 6–8 minutes, until golden and crisp outside and soft inside. Tip into a bowl and keep warm.
 3. Add the remaining olive oil to the same pan, then the drained sweetcorn and the halved cherry tomatoes.
 4. Fry over high heat for 3–4 minutes, until the tomatoes start to soften and caramelise slightly. Add the finely chopped garlic and fry for another half minute until fragrant. Season with salt and freshly ground black pepper.

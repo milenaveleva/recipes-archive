@@ -211,9 +211,9 @@ createdAt: "2026-12-22"
 
 1. Separate the eggs; put the whites in the fridge.
 2. Whisk the yolks with a hand or stand mixer until creamy.
-3. Gradually add the first 110 g of honey and whisk on high speed into a thick, pale cream.
+3. Gradually add half of the honey and whisk on high speed into a thick, pale cream.
 4. Cover and chill for at least 2 hours.
 5. Whisk the cold egg whites to soft peaks.
-6. Add the second 110 g of honey and whisk to stiff peaks.
+6. Add the rest of the honey and whisk to stiff peaks.
 7. Gently fold the chilled milk mixture into the meringue with a spatula.
 8. Pour into martini glasses, top with a spoonful of whipped cream and grate fresh nutmeg over.

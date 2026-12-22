@@ -236,4 +236,4 @@ createdAt: "2026-12-22"
 
 ## Tips
 
-- Squeezing the sauerkraut is the key step: if it stays too wet it steams instead of browning. Drier strands caramelise beautifully in the caraway butter.
+- Squeezing the sauerkraut is the key step: if it stays too wet it steams instead of browning. Drier strands caramelise beautifully in the caraway oil.

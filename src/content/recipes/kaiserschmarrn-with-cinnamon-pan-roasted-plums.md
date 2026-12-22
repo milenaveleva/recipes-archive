@@ -236,12 +236,12 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a bowl, mix the semolina, the flour and a pinch of salt, then pour in the milk. Stir well and leave at room temperature for 20–30 minutes so the semolina swells and softens.
-2. Separate the eggs. Beat the yolks with half of the honey (about 30 g) and the finely grated zest of the washed lemon, then fold into the swollen semolina mixture. Whisk the egg whites to stiff peaks and gently fold them in with a wooden spoon or spatula to lighten the batter.
-3. Wash, halve and stone the plums. In a wide pan, melt 20 g of the olive oil, then sprinkle over the remaining 20 g honey and the ground cinnamon.
-4. Add the plum halves to the spiced olive oil and cook over medium heat, shaking the pan, for 4–5 minutes until lightly caramelised and juicy but still holding their shape. Take off the heat and keep warm.
-5. In a large heavy-based pan, melt the remaining 40 g olive oil. Pour in the fluffy batter and cook over medium heat for 3–4 minutes until the underside is nicely golden brown.
+2. Separate the eggs. Beat the yolks with 23 g of the 38 g honey and the finely grated zest of the washed lemon, then fold into the swollen semolina mixture. Whisk the egg whites to stiff peaks and gently fold them in with a wooden spoon or spatula to lighten the batter.
+3. Wash, halve and stone the plums. In a wide pan, heat 1 tbsp of the olive oil, then drizzle over the rest of the 38 g honey and the ground cinnamon.
+4. Add the plum halves to the spiced oil and cook over medium heat, shaking the pan, for 4–5 minutes until lightly caramelised and juicy but still holding their shape. Take off the heat and keep warm.
+5. In a large heavy-based pan, heat the remaining olive oil. Pour in the fluffy batter and cook over medium heat for 3–4 minutes until the underside is nicely golden brown.
 6. Once the bottom layer has set, cut it into quarters with a spatula, turn them over, then start breaking it into small bite-sized pieces. Keep turning and cook for another 5–6 minutes until every piece is golden and crisp outside and soft inside.
-7. Pile the hot Kaiserschmarrn onto plates, spoon the warm cinnamon plums and their sweet juices on top, and finish with a generous dusting of honey.
+7. Pile the hot Kaiserschmarrn onto plates, spoon the warm cinnamon plums and their sweet juices on top, and finish with a drizzle of the 15 g honey.
 
 ## Tips
 

@@ -1,6 +1,6 @@
 ---
 title: Cinnamon Pear Crêpes with Toasted Walnuts
-description: Thin crêpes filled with warm cinnamon-glazed pear and toasted walnuts, finished with a dusting of powdered sugar.
+description: Thin crêpes filled with warm cinnamon-glazed pear and toasted walnuts, finished with a drizzle of honey.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13621_1788793530184_cinnamon-pear-pancakes-with-walnuts_9951410b.jpg
 source:
   name: kifli.hu
@@ -254,7 +254,7 @@ createdAt: "2026-12-22"
 3. Peel and core the pears, cut them into small cubes and drizzle with the freshly squeezed lemon juice so they keep their colour and fresh flavour.
 4. Heat the olive oil in a frying pan, add the diced pear and the ground cinnamon, and cook over medium heat for 6–8 minutes until the pear is tender and lightly caramelised but still holds its shape. Roughly chop the walnuts, toast them in a dry frying pan for 2 minutes until fragrant, then stir them into the pear.
 5. Spoon a generous amount of the warm cinnamon, walnut and pear filling into the middle of each crêpe, then roll them up or fold them into triangles.
-6. Arrange the filled crêpes on serving plates, dust the tops with honey and serve warm straight away.
+6. Arrange the filled crêpes on serving plates, drizzle the tops with the remaining honey and serve warm straight away.
 
 ## Tips
 

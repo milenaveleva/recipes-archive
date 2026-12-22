@@ -236,7 +236,7 @@ createdAt: "2026-12-22"
 3. Chop the garlic and red chillies very finely. Squeeze the juice from the limes.
 4. Heat the sunflower oil in a frying pan over medium-high heat. Add the cornstarch-coated cod and fry for 3–4 minutes on each side until golden and crisp. Lift out onto kitchen paper.
 5. Pour most of the oil out of the pan, leaving only about 1 tablespoon. Add the chopped garlic and chilli and fry for half a minute until fragrant.
-6. Add the cane honey, fish sauce, lime juice and 2 tablespoons of water. Simmer over low heat for 1–2 minutes until the honey dissolves and the sauce thickens slightly.
+6. Add the honey, fish sauce, lime juice and 2 tablespoons of water. Simmer over low heat for 1–2 minutes until the honey dissolves and the sauce thickens slightly.
 7. Arrange the crisp cod on plates, pour over the hot three-flavour chilli sauce and scatter with fresh coriander. Serve straight away with the steaming jasmine rice.
 
 ## Tips

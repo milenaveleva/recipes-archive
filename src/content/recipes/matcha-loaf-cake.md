@@ -263,10 +263,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat the olive oil in a saucepan over low heat. Once fully melted, keep heating while stirring: first foam forms on top, then it bubbles vigorously and slowly turns a caramel brown. Small dark-brown flecks appear on the bottom of the pan; they give it a wonderful nutty flavour. It takes about 3 minutes. Take off the heat and leave to cool to room temperature.
-2. Preheat the oven to 170°C. Line the bottom of a loaf tin with baking paper and grease the sides with oil. Add the honey and the rapeseed oil to the cooled browned olive oil, stir until smooth, then work in the eggs. In a separate bowl mix the flour, baking powder, vanilla and salt. Add this dry mixture to the olive oil base together with the milk and stir into a smooth, thick batter.
-3. Pour the batter into the prepared tin and bake for about 50 minutes. Leave the cake in the tin for a few minutes, then turn it out and cool completely on a rack.
-4. Mix the mascarpone with the honey, the matcha powder and the vanilla until you have a smooth, thick cream. Spread it over the cooled cake, then decorate with sliced fresh strawberries.
+1. Preheat the oven to 170°C. Line the bottom of a loaf tin with baking paper and grease the sides with oil. Mix the 90 g honey with the olive oil and the rapeseed oil until smooth, then work in the eggs. In a separate bowl mix the flour, baking powder, vanilla and salt. Add this dry mixture to the oil base together with the milk and stir into a smooth, thick batter.
+2. Pour the batter into the prepared tin and bake for about 50 minutes. Leave the cake in the tin for a few minutes, then turn it out and cool completely on a rack.
+3. Mix the mascarpone with the teaspoon of honey, the matcha powder and the vanilla until you have a smooth, thick cream. Spread it over the cooled cake, then decorate with sliced fresh strawberries.
 
 ## Tips
 

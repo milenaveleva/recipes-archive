@@ -1,6 +1,6 @@
 ---
 title: Crunchy Oat Cookies
-description: Crisp oat cookies with hazelnuts, dried cranberries and apricots, bound with coconut oil and honey.
+description: Crisp oat cookies with hazelnuts, dried cranberries and apricots, bound with olive oil and honey.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11744_1777024024043_crispy-oat-cookies-with-cranberries-and-hazelnuts_7548410c.jpg
 source:
   name: kifli.hu

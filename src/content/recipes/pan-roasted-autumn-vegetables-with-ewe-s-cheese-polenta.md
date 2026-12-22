@@ -312,4 +312,4 @@ createdAt: "2026-12-22"
 ## Tips
 
 - Ewe's cheese is naturally salty and full-flavoured, so salt the polenta cooking water sparingly.
-- For an even creamier polenta, replace half of the cooking water with milk.
+- For an even creamier polenta, replace half of the cooking water with unsweetened oat milk.

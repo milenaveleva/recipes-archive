@@ -1,6 +1,6 @@
 ---
 title: Chocolate Lava Cakes
-description: Little egg-free chocolate muffins with a molten chocolate centre, made with whole-wheat flour, cocoa, coconut oil and honey and served with fresh berries.
+description: Little egg-free chocolate muffins with a molten chocolate centre, made with whole-wheat flour, cocoa, olive oil and honey and served with fresh berries.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12921_1777236302169_vegan-chocolate-lava-cake_a1377ca6.jpg
 source:
   name: kifli.hu

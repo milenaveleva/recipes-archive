@@ -255,7 +255,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Grate the cabbage on the coarse side of a grater, sprinkle with 1 teaspoon salt and leave for 15 minutes to release its juices. Then squeeze out the excess liquid thoroughly.
-2. Heat 2 tablespoons sunflower oil in a frying pan, add the squeezed cabbage and sprinkle with 1 teaspoon honey and freshly ground black pepper. Fry over medium heat for about 15 minutes until golden and caramelised, then take off the heat and leave to cool completely.
+2. Heat 2 tablespoons sunflower oil in a frying pan, add the squeezed cabbage and drizzle with 1 teaspoon honey and add freshly ground black pepper. Fry over medium heat for about 15 minutes until golden and caramelised, then take off the heat and leave to cool completely.
 3. Warm 250 ml water until lukewarm, crumble in the fresh yeast with a pinch of honey and leave for 10 minutes to activate.
 4. Sift the flour and 1 teaspoon salt into a large bowl. Pour in the activated yeast, then add the cooled fried cabbage as well. Knead into a soft, elastic dough, cover with a tea towel and leave to rise in a warm place for 45–50 minutes, until doubled in size.
 5. Turn the risen dough out onto an oiled surface, divide into 4 equal parts, shape into balls and leave to rest for another 10 minutes.

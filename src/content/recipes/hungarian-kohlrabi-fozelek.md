@@ -226,7 +226,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash and peel the kohlrabi thoroughly, then cut it into even cubes of about 1 cm or thin batons. Rinse the parsley and chop it finely.
-2. In a large saucepan, heat the olive oil with the sunflower oil, then add the diced kohlrabi. Sprinkle with the honey, a pinch of salt and pepper, and fry over medium heat for 3–4 minutes so the flavours caramelise slightly.
+2. In a large saucepan, heat the olive oil with the sunflower oil, then add the diced kohlrabi. Add the honey, a pinch of salt and pepper, and fry over medium heat for 3–4 minutes so the flavours caramelise slightly.
 3. Pour in enough water (about 300–400 ml) to come halfway up the kohlrabi. Cover and simmer over moderate heat for about 15–18 minutes, until the kohlrabi is tender but not falling apart.
 4. In a small bowl, stir the sour cream with the whole-wheat flour and a few tablespoons of the warm cooking liquid until smooth, to temper it.
 5. Pour the lump-free sour-cream roux into the tender kohlrabi, stirring constantly. Bring to a gentle boil for 2–3 minutes, until the főzelék thickens silkily.

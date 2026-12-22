@@ -1,6 +1,6 @@
 ---
 title: Winter Banana and Pear Smoothie
-description: A warming pear and banana smoothie with almond butter, coconut oil, cinnamon and nutmeg, blended with coconut and almond milk.
+description: A warming pear and banana smoothie with almond butter, olive oil, cinnamon and nutmeg, blended with coconut and almond milk.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10262_1775306078411_winter-banana-pear-smoothie_4c26d16d.png
 source:
   name: kifli.hu

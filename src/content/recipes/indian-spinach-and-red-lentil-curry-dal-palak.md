@@ -300,5 +300,5 @@ createdAt: "2026-12-22"
 
 ## Tips
 
-- For a vegan version, use coconut oil instead of the ghee and thick coconut yogurt or coconut cream instead of the plain yogurt.
+- For a vegan version, use thick coconut yogurt or coconut cream instead of the plain yogurt.
 - Dal palak tastes even better reheated the next day, so it is great for meal prep. It keeps for 3–4 days in an airtight container in the fridge.

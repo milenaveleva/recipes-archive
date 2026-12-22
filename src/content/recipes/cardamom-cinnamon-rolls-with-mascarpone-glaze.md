@@ -232,16 +232,16 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the dried yeast in a small bowl with 1 tablespoon of the honey and 1 tablespoon of the flour. Add a little of the milk, warmed until lukewarm (about 50 ml of the 280 ml), stir, and leave in a warm place to activate for 10 minutes.
-2. When the yeast is active, mix the rest of the honey, the flour, the cardamom and the salt in a large bowl. Add the soft, room-temperature olive oil (100 g of the 200 g), the activated yeast and most of the lukewarm milk (about 200 ml, keeping 2 tablespoons back for the glaze).
+1. Put the dried yeast in a small bowl with 1 teaspoon of the 38 g honey and 1 tablespoon of the flour. Add a little of the milk, warmed until lukewarm (about 50 ml of the 280 ml), stir, and leave in a warm place to activate for 10 minutes.
+2. When the yeast is active, mix the rest of the 38 g honey, the flour, the cardamom and the salt in a large bowl. Add half of the olive oil, the activated yeast and most of the lukewarm milk (about 200 ml, keeping 2 tablespoons back for the glaze).
 3. Knead the dough by hand or in a stand mixer for at least 10 minutes. Well-worked dough is elastic, glossy, smooth and only slightly sticky.
 4. Cover the bowl with a clean tea towel and leave in a warm place for about 1 hour, until doubled in size. Give it another 20 minutes if needed.
-5. Meanwhile, make the cinnamon filling: beat the remaining 100 g of soft olive oil with the honey and the ground cinnamon into a thick paste.
+5. Meanwhile, make the cinnamon filling: mix the remaining olive oil with the 60 g honey and the ground cinnamon into a thick paste.
 6. Turn the risen dough onto a lightly floured surface, knead it a few times, then roll it out into a thin rectangle of about 45 × 25 cm. Spread the cinnamon filling evenly over the whole sheet.
 7. Roll the dough up tightly from the long side into a log about 25 cm long. Lightly grease a 25 × 15 cm tin with a little of the filling.
 8. Using a clean piece of thread, cut the log into 6 equal rolls and set them side by side in the tin. Leave to rise for another 30 minutes while the oven preheats to 190 °C.
 9. Bake the rolls in the hot oven for 25 minutes, until golden. Take them out and let them cool completely.
-10. For the glaze, mix the mascarpone with the reserved 2 tablespoons of milk and the honey into a smooth, creamy glaze.
+10. For the glaze, mix the mascarpone with the reserved 2 tablespoons of milk and the teaspoon of honey into a smooth, creamy glaze.
 11. Spread the glaze over the cooled rolls and serve.
 
 ## Tips

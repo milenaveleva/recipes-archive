@@ -198,7 +198,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Melt the olive oil with the dark chocolate, broken into pieces, over a pan of steaming water, then stir in the honey.
+1. Melt the dark chocolate, broken into pieces, with the olive oil over a pan of steaming water, then stir in the honey.
 2. Put the oat biscuits, chopped to any size you like, the almonds, pistachios, grated orange zest, cocoa powder and espresso in a bowl, pour the melted chocolate over them and mix thoroughly.
 3. Spread out a sheet of cling film, pile the chocolate mixture onto it, roll it up, shape it into a log and chill for at least an hour; it does no harm to leave it overnight.
 4. Slice and serve.

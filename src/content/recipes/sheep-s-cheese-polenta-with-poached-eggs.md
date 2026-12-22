@@ -1,6 +1,6 @@
 ---
 title: Sheep's Cheese Polenta with Poached Eggs
-description: Creamy Hungarian-style polenta stirred with butter and sheep's curd cheese, topped with soft poached eggs, sour cream and spring onion.
+description: Creamy Hungarian-style polenta stirred with olive oil and sheep's curd cheese, topped with soft poached eggs, sour cream and spring onion.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13660_1788908670330_creamy-polenta-with-sheep-cheese-and-poached-egg_8bb46c36.jpg
 source:
   name: kifli.hu
@@ -230,7 +230,7 @@ createdAt: "2026-12-22"
 
 1. Bring the water to the boil in a medium pan with a teaspoon of salt. When it simmers, slowly sprinkle in the cornmeal while whisking constantly so it doesn't form lumps.
 2. Turn the heat down low and cook the polenta for 10–12 minutes, stirring often, until thick and creamy and it comes away from the sides of the pan.
-3. Take it off the heat, stir in the cold olive oil, then fold in three quarters of the crumbled sheep's cheese. Taste and season with freshly ground black pepper.
+3. Take it off the heat, stir in the olive oil, then fold in three quarters of the crumbled sheep's cheese. Taste and season with freshly ground black pepper.
 4. In a smaller pan, bring water to the boil with the vinegar. When it is simmering, stir a gentle whirlpool in the middle with a wooden spoon, then slide in the fresh eggs one at a time from a small bowl. Poach at a gentle simmer for exactly 3–3½ minutes, until the whites are set but the yolks are still runny. Lift them out with a slotted spoon and drain on kitchen paper.
 5. Spoon the hot, creamy polenta into breakfast bowls. Set the soft poached eggs on top, add a spoonful of cool sour cream alongside, and scatter with the rest of the crumbled sheep's cheese and freshly sliced spring onion. Serve hot straight away.
 

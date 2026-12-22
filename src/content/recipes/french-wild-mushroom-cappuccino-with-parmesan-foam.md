@@ -238,7 +238,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the cremini and wild mushrooms and slice them thinly. Peel and finely chop the shallots.
-2. Melt half of the olive oil in a deep saucepan, add the shallots and cook over medium heat until translucent, 3–4 minutes.
+2. Heat half of the olive oil in a deep saucepan, add the shallots and cook over medium heat until translucent, 3–4 minutes.
 3. Add all the sliced mushrooms and the thyme. Fry over medium heat for 8–10 minutes, until the mushrooms release their liquid, it evaporates and they turn a deep golden brown.
 4. Pour in the vegetable broth, add the salt and pepper and bring to the boil. Lower the heat and simmer gently for 15 minutes so the flavours come together.
 5. Take the soup off the heat, pour in the cream, then blend with a stick blender or in a blender on high until completely smooth and velvety. Taste and adjust the salt and pepper.

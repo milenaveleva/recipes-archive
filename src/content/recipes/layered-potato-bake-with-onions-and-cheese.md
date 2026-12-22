@@ -252,7 +252,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190 °C (top and bottom heat). Wash and peel the potatoes, then cut them into even slices about half a centimetre thick. Peel the onions and red onions and cut them into thin rings or half-rings.
-2. Melt most of the olive oil in a wide frying pan over medium heat, keeping a little back for the dish. Add the sliced onions and red onions with a pinch of salt, and cook for 8–10 minutes until translucent, lightly golden and sweet. Take the pan off the heat.
+2. Heat most of the olive oil in a wide frying pan over medium heat, keeping a little back for the dish. Add the sliced onions and red onions with a pinch of salt, and cook for 8–10 minutes until translucent, lightly golden and sweet. Take the pan off the heat.
 3. In a bowl, stir the sour cream smooth with the crushed garlic, the salt, the ground black pepper, the sweet paprika and the ground caraway.
 4. Thinly grease a medium tray or ovenproof dish with the reserved olive oil. Arrange half the potato slices over the bottom, salt them lightly, then spread half of the golden onion mixture on top.
 5. Spoon over half of the seasoned sour cream, then cover with the remaining potato slices and the rest of the onions. Finally, smooth the remaining sour cream over the top and sprinkle evenly with the grated trappista cheese.

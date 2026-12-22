@@ -224,14 +224,14 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir a teaspoon of the honey into the lukewarm milk, crumble in the fresh yeast and leave in a warm place for 10–15 minutes until foamy.
-2. Sift the whole-wheat flour into a large bowl and add the salt and 50 g of the honey. Make a well in the middle and pour in the yeast mixture, the egg and the melted, lukewarm olive oil.
+2. Sift the whole-wheat flour into a large bowl and add the salt and 38 g of the honey. Make a well in the middle and pour in the yeast mixture, the egg and the olive oil.
 3. Knead the dough thoroughly until glossy and elastic and it comes away from the sides of the bowl. Cover and leave in a warm place for about 45–50 minutes until doubled in size.
-4. Wash the plums, pat them dry, halve them and remove the stones. Mix the remaining 50 g honey with the ground cinnamon.
+4. Wash the plums, pat them dry, halve them and remove the stones. Mix the remaining 37 g honey with the ground cinnamon.
 5. Line a baking tray with baking paper. Roll out the risen dough on a lightly floured surface to the size of the tray and lay it in the tray.
-6. Arrange the plum halves cut side up, closely overlapping like roof tiles, on top of the dough. Sprinkle evenly with the cinnamon honey.
+6. Arrange the plum halves cut side up, closely overlapping like roof tiles, on top of the dough. Drizzle evenly with the cinnamon honey.
 7. Leave the dough in the tray to rest for another 15 minutes while you preheat the oven to 180 °C (top and bottom heat).
 8. Bake in the preheated oven for 30–35 minutes until golden and soft and the plums release their juice and caramelise with the honey.
-9. Let it cool until warm, dust with the honey just before serving and cut into squares.
+9. Let it cool until warm, drizzle with the 15 g honey just before serving and cut into squares.
 
 ## Tips
 

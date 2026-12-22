@@ -248,7 +248,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Pat the cod fillet thoroughly dry with kitchen paper, then cut into even 4–5 cm pieces. Remove the tough outer layers of the lemongrass and chop the tender inner part very finely. Crush the garlic; deseed and finely chop the chilli.
-2. In a bowl, mix the chopped lemongrass, garlic, chilli, turmeric, fish sauce and cane honey. Toss the fish pieces in this spiced marinade until evenly coated, then leave for 15 minutes at room temperature.
+2. In a bowl, mix the chopped lemongrass, garlic, chilli, turmeric, fish sauce and honey. Toss the fish pieces in this spiced marinade until evenly coated, then leave for 15 minutes at room temperature.
 3. Meanwhile, cook the rice in salted water according to the packet until tender, and slice the cucumber into thin rounds.
 4. Heat the sunflower oil in a large frying pan over medium-high heat. Add the marinated fish together with the lemongrass clinging to it and fry for 3–4 minutes on each side until the crust is golden and crisp while the inside stays juicy.
 5. Serve the crisp lemongrass fish with the steaming jasmine rice, cucumber slices, fresh coriander and lime wedges on top.

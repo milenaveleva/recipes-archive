@@ -236,14 +236,14 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 180 °C (top and bottom heat). Grease a ceramic or ovenproof pie dish about 24 cm across well with the room-temperature olive oil, then sprinkle it with a little of the honey so the edge of the pudding gets a fine caramel crust.
+1. Preheat the oven to 180 °C (top and bottom heat). Grease a ceramic or ovenproof pie dish about 24 cm across well with the olive oil, then drizzle it with a little of the honey so the edge of the pudding gets a fine caramel crust.
 2. Drain the pitted sour cherries well (if using frozen, thaw them first and pat off the excess moisture), then spread them evenly over the bottom of the greased dish.
 3. In a bowl, whisk the eggs with the honey, vanilla extract and a pinch of salt until frothy.
 4. Gradually sift in the flour and stir until free of lumps. Then pour in the milk and the cream and stir to a smooth, silky batter the thickness of pancake batter.
 5. Carefully pour the batter over the cherries in the dish. Sprinkle the top with the flaked almonds.
 6. Bake in the preheated oven for 35–40 minutes, until the clafoutis rises nicely, the top is golden brown and the centre is softly set.
 7. Take it out of the oven and leave it to cool to lukewarm for 10–15 minutes.
-8. Before serving, dust the top with the honey, then slice and serve while still warm. It is a lovely summer dessert on its own or with a scoop of ice cream.
+8. Before serving, drizzle the top with the teaspoon of honey, then slice and serve while still warm. It is a lovely summer dessert on its own or with a scoop of ice cream.
 
 ## Tips
 

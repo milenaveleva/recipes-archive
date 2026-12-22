@@ -205,10 +205,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Slice the stale rolls into rounds about 1–1.5 cm thick and put them in a large mixing bowl.
-2. In a pan, warm the oat milk with half of the olive oil (25 g), the honey and the vanilla honey until the honey has fully dissolved and the milk is hot (but not boiling).
+2. In a pan, warm the oat milk with half of the olive oil, the 60 g honey and the vanilla extract until the honey has fully dissolved and the milk is hot (but not boiling).
 3. Mix the ground walnuts with the finely grated lemon zest and the honey.
 4. Pour the hot vanilla milk evenly over the sliced rolls. Turn them carefully with a wooden spoon so every slice soaks up the sweet milk without breaking up.
-5. Grease a baking tin or ovenproof dish with the remaining 25 g olive oil. Layer in half of the soaked rolls, sprinkle evenly with half of the lemony walnuts, then cover with the remaining rolls and scatter the rest of the walnuts on top.
+5. Grease a baking tin or ovenproof dish with the remaining olive oil. Layer in half of the soaked rolls, sprinkle evenly with half of the lemony walnuts, then cover with the remaining rolls and scatter the rest of the walnuts on top.
 6. Bake in the oven preheated to 180 °C (top and bottom heat) for 20–25 minutes, until the walnuts on top are lightly toasted and the roll tips are crisp. Serve warm, drizzled with a little extra honey if you like.
 
 ## Tips

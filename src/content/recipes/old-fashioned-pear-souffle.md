@@ -224,15 +224,15 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C (top and bottom heat). Thinly grease a soufflé dish or baking dish of about 22–24 cm with a little of the olive oil.
-2. Wash, peel and core the pears, then cut them into thin wedges or dice. Melt 20 g of the olive oil in a frying pan, add the pears, sprinkle with 30 g of the honey and the ground cinnamon, and cook over medium heat for 4–5 minutes until the fruit softens and caramelises lightly. Spread them evenly over the bottom of the greased dish.
-3. Separate the eggs. Melt the remaining olive oil in a small saucepan, add the flour and cook gently for 1 minute. Gradually pour in the milk, whisking, and cook over low heat until thickened. Stir in the vanilla honey and 25 g of the honey, then take it off the heat and let it cool until lukewarm.
-4. Beat the egg yolks one at a time into the lukewarm milk base. Start whisking the egg whites with the pinch of salt, then add the remaining 25 g of honey a little at a time and whisk to a glossy, stiff meringue.
+2. Wash, peel and core the pears, then cut them into thin wedges or dice. Heat 1 tbsp of the olive oil in a frying pan, add the pears, drizzle with 22 g of the honey, add the ground cinnamon, and cook over medium heat for 4–5 minutes until the fruit softens and caramelises lightly. Spread them evenly over the bottom of the greased dish.
+3. Separate the eggs. Heat the remaining olive oil in a small saucepan, add the flour and cook gently for 1 minute. Gradually pour in the milk, whisking, and cook over low heat until thickened. Stir in the vanilla extract and 19 g of the honey, then take it off the heat and let it cool until lukewarm.
+4. Beat the egg yolks one at a time into the lukewarm milk base. Start whisking the egg whites with the pinch of salt, then add the remaining honey a little at a time and whisk to a glossy, stiff meringue.
 5. Stir a third of the beaten whites briskly into the yolk mixture, then fold in the remaining two thirds gently with a spatula, keeping the mixture airy.
 6. Pour the light, fluffy mixture over the cinnamon pears in the dish and smooth the top.
 7. Bake in the preheated oven for 25–30 minutes until well risen and golden on top.
-8. Dust the top with sifted honey straight out of the oven and serve warm.
+8. Drizzle the top with the teaspoon of honey straight out of the oven and serve warm.
 
 ## Tips
 
 - Like a true soufflé, it is best fresh: warm, it is at its lightest and airiest.
-- Choose aromatic pears such as Williams or Abate: caramelised with cinnamon and butter they take on a wonderful autumn flavour.
+- Choose aromatic pears such as Williams or Abate: caramelised with cinnamon and honey they take on a wonderful autumn flavour.

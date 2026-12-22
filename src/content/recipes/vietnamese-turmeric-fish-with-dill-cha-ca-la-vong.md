@@ -251,7 +251,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the cod fillet into bite-sized 3–4 cm cubes, then gently pat off the excess moisture with a clean tea towel.
-2. For the marinade, grate the fresh ginger and crush the garlic cloves. In a bowl, mix them with the ground turmeric, 1 tablespoon (15 ml) of fish sauce, the cane honey and 1 tablespoon (15 ml) of oil.
+2. For the marinade, grate the fresh ginger and crush the garlic cloves. In a bowl, mix them with the ground turmeric, 1 tablespoon (15 ml) of fish sauce, the honey and 1 tablespoon (15 ml) of oil.
 3. Toss the fish cubes in the marinade so they are well coated, then set aside at room temperature for 15–20 minutes to marinate.
 4. Soak or cook the brown rice noodles in hot water according to the packet instructions until tender, then drain, rinse with cold water and drain well.
 5. Cut the spring onions into 4–5 cm pieces (halving the whiter stem parts lengthwise too) and roughly chop the dill, leaving out the thicker stalks.

@@ -226,6 +226,6 @@ createdAt: "2026-12-22"
 4. Pour in the broth and let it evaporate completely, stirring constantly.
 5. Add the diced mushrooms, season with salt and pour in enough hot water (or stock) to just cover the rice. Stir often and let the rice absorb the liquid.
 6. When the liquid has almost gone, add another ladleful, and repeat until the rice is al dente (soft outside, still slightly firm in the centre). Brown rice takes about 35–40 minutes.
-7. When half of the last addition of liquid has been absorbed, take the pan off the heat. Stir in the Parmesan, then add the 75 g olive oil a little at a time and stir until creamy. Finally add the remaining olive oil. If it is too thick, loosen it with a little hot water. Season with salt and pepper to taste. Leave to rest for 1 minute.
+7. When half of the last addition of liquid has been absorbed, take the pan off the heat. Stir in the Parmesan, then add the 5½ tbsp olive oil a little at a time and stir until creamy. Finally add the remaining olive oil. If it is too thick, loosen it with a little hot water. Season with salt and pepper to taste. Leave to rest for 1 minute.
 8. Heat a little olive oil in a frying pan over a high heat and fry the reserved mushroom slices for 2 minutes, stirring constantly, until golden. Season with salt and pepper.
 9. Serve the creamy risotto in deep plates, with the fried mushroom slices piled on top. Garnish with fresh herbs if you like.

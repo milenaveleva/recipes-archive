@@ -221,12 +221,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the rolls into slices about 1 cm thick. Wash and stone the plums and cut them into wedges or thin slices. Toss them with the ground cinnamon and half of the vanilla honey (10 g). Chop or grind the walnuts finely.
-2. Separate the eggs. Beat the yolks with the other half of the vanilla honey (10 g), 40 g of the honey and 30 g of the soft olive oil until foamy, then gradually pour in the lukewarm milk and whisk until smooth.
-3. Grease a medium baking tin or ovenproof dish with the remaining 20 g of olive oil. Turn the roll slices in the milk and yolk mixture so they soak it up well without falling apart.
+1. Cut the rolls into slices about 1 cm thick. Wash and stone the plums and cut them into wedges or thin slices. Toss them with the ground cinnamon and half of the vanilla extract. Chop or grind the walnuts finely.
+2. Separate the eggs. Beat the yolks with the rest of the vanilla extract, 30 g of the honey and 2 tbsp of the olive oil until foamy, then gradually pour in the lukewarm milk and whisk until smooth.
+3. Grease a medium baking tin or ovenproof dish with the remaining olive oil. Turn the roll slices in the milk and yolk mixture so they soak it up well without falling apart.
 4. Spread half of the soaked rolls evenly in the tin. Spread half of the apricot jam over them, then the cinnamon plums, and sprinkle with the ground walnuts. Cover with the remaining roll slices and dot the rest of the apricot jam on top.
 5. Bake in an oven preheated to 180 °C for about 25 minutes, until the top is lightly browned and cooked through.
-6. Towards the end of the baking, whisk the egg whites with the remaining 60 g of honey into a stiff, glossy meringue that holds peaks.
+6. Towards the end of the baking, whisk the egg whites with the remaining 45 g of honey into a stiff, glossy meringue that holds peaks.
 7. Take the pudding out of the oven, pile or spread the meringue on top and make rustic waves with the back of a spoon. Return to the oven at 150 °C for another 10–12 minutes, until the meringue has a golden, crisp crust. Leave to cool until warm before serving.
 
 ## Tips

@@ -198,7 +198,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C and line a small baking tin with baking paper.
-2. Melt the olive oil and the finely broken dark chocolate over a pan of steaming water, then leave to cool a little.
+2. Melt the finely broken dark chocolate with the olive oil over a pan of steaming water, then leave to cool a little.
 3. In a bowl, mix the dry ingredients: the flour, the cocoa powder and the salt.
 4. Add the egg replacer (mixed with water as the packet directs), the honey and the melted chocolate mixture to the dry ingredients and work everything together well.
 5. Finally, fold in the roughly chopped pecans and the drained sour cherries.

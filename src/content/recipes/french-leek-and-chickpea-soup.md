@@ -254,12 +254,12 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Wash the leeks thoroughly between the layers, then slice the white and light green parts into rings. Peel the potatoes and cut into cubes of about 1.5–2 cm. Crush and finely chop the garlic cloves. Drain the chickpeas and rinse with cold water.
 3. Heat 2 tablespoons extra virgin olive oil in a medium pan over medium heat. Add the sliced leeks and sweat gently for 5–7 minutes until soft but not browned. Stir in the finely chopped garlic and the thyme and fry for another minute until fragrant.
-4. Pour in the broth and loosen the tasty browned bits from the bottom of the pan with a wooden spoon. Boil for 2–3 minutes until the alcohol evaporates and the liquid reduces by half.
+4. Pour in the broth and lemon juice and loosen the tasty browned bits from the bottom of the pan with a wooden spoon. Boil for 2–3 minutes until the liquid reduces by half.
 5. Add the diced potatoes and the rinsed chickpeas to the pan, then pour in the hot vegetable stock. Season with salt and pepper to taste. Bring to the boil, then lower the heat, cover and simmer gently for 15–20 minutes until the potatoes are completely tender.
 6. Take the soup off the heat. Put a ladleful of soup (with potatoes and chickpeas) into a separate bowl and blend until creamy with a stick blender, then stir it back into the soup. This gives the soup a pleasantly thick, rustic texture without heavy cream.
 7. Ladle the hot leek and chickpea soup into deep bowls. Sprinkle with the fresh, finely chopped parsley, drizzle a few drops of good extra virgin olive oil on top and serve with a fresh, crusty baguette.
 
 ## Tips
 
-- For an even silkier texture, blend half of the soup with a stick blender, or drizzle a little coconut cream or cooking cream over it when serving.
+- For an even silkier texture, blend half of the soup with a stick blender, or drizzle a little coconut cream or plant-based cooking cream over it when serving.
 - Serve the soup with garlicky toasted baguette slices or spiced roasted chickpeas as a crunchy topping.

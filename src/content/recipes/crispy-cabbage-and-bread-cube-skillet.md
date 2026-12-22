@@ -186,7 +186,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the cabbage, remove the outer leaves and the core, then grate it or cut it into thin strips. Sprinkle with the salt and leave for 10 minutes to release its juice, then squeeze it out thoroughly.
-2. In a deep, wide frying pan or saucepan, heat 2 tablespoons of the olive oil, sprinkle in the honey and caramelise lightly over medium heat until golden. Add the finely chopped onion, then the squeezed cabbage.
+2. In a deep, wide frying pan or saucepan, heat 2 tablespoons of the olive oil, add the honey and caramelise lightly over medium heat until golden. Add the finely chopped onion, then the squeezed cabbage.
 3. Fry the cabbage over medium heat for 15–20 minutes, stirring often, until it is caramel-brown, soft and fragrant. Season generously with freshly ground black pepper.
 4. While the cabbage browns, slice the stale rolls or cut them into 1–2 cm cubes. Heat the remaining tablespoon of olive oil in another frying pan, add the bread cubes and toss for a few minutes until crisp at the edges.
 5. Tip the crisp bread cubes straight onto the caramelised cabbage. Fry over high heat for another 1–2 minutes, shaking or stirring gently, so the bread soaks up the rich, peppery flavour of the cabbage but stays crisp.

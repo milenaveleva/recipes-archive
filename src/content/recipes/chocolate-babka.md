@@ -284,12 +284,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Start with the yeast starter: in a small bowl mix 1 tablespoon of the flour, 1 teaspoon of the cane honey and the crumbled fresh yeast. Warm the oat milk, measure out about 50 ml and pour it over the yeast. Stir to a smooth paste and leave in a warm place for 10–15 minutes to foam.
-2. In a large bowl or stand mixer bowl, combine the rest of the flour, the rest of the cane honey, the ground vanilla and the salt. Make a well in the middle, crack in 2 eggs, and add the remaining lukewarm oat milk and the foamy yeast.
-3. Start kneading on low speed or by hand, gradually working in the 115 g soft olive oil for the dough in small pieces.
+1. Start with the yeast starter: in a small bowl mix 1 tablespoon of the flour, 1 teaspoon of the 68 g honey and the crumbled fresh yeast. Warm the oat milk, measure out about 50 ml and pour it over the yeast. Stir to a smooth paste and leave in a warm place for 10–15 minutes to foam.
+2. In a large bowl or stand mixer bowl, combine the rest of the flour, the rest of that honey, the ground vanilla and the salt. Make a well in the middle, crack in 2 eggs, and add the remaining lukewarm oat milk and the foamy yeast.
+3. Start kneading on low speed or by hand, gradually working in the olive oil for the dough a little at a time.
 4. Once all the olive oil is worked in, knead for another 15 minutes until the dough is completely smooth, glossy and very elastic (it stays soft and slightly sticky, which is normal). Put it in a clean bowl, cover with a clean tea towel and leave to rise in a warm place for 60 minutes, until doubled.
-5. While the dough rises, make the filling: melt the dark chocolate with the 120 g chopped olive oil over a pan of steaming water into a smooth chocolate sauce.
-6. Take it off the heat and stir in the honey, cocoa powder and cinnamon until glossy and even. Chill for at least 15 minutes so it sets slightly and becomes easily spreadable.
+5. While the dough rises, make the filling: melt the dark chocolate with the second 6½ tbsp olive oil over a pan of steaming water into a smooth chocolate sauce.
+6. Take it off the heat and stir in the 53 g honey, cocoa powder and cinnamon until glossy and even. Chill for at least 15 minutes so it sets slightly and becomes easily spreadable.
 7. Knock back the risen dough gently, then roll it out on a lightly floured surface into a rectangle of about 40 × 45 cm.
 8. Spread the set but still spreadable chocolate filling evenly over the dough, leaving a 1 cm border. Brush the free edges lightly with water.
 9. Starting from a long side, roll the dough up tightly into a log about 40 cm long. Pinch the ends and the seam firmly, then put the log in the freezer for 15 minutes so it is easier to cut.
@@ -297,10 +297,10 @@ createdAt: "2026-12-22"
 11. Carefully lift the babka into a loaf tin lined with baking paper and leave to rise in a warm place for another 45 minutes.
 12. Preheat the oven to 170 °C (fan). Gently brush the top of the risen loaf with the beaten egg.
 13. Bake for about 55 minutes until deep brown and baked through (if the top browns too quickly towards the end, cover it loosely with foil).
-14. Meanwhile make the honey: bring the honey and water to the boil in a small saucepan and boil for 2 minutes until clear.
+14. Meanwhile make the honey: bring the 38 g honey and the water to the boil in a small saucepan and boil for 2 minutes until clear.
 15. Brush the hot honey over the babka as soon as it comes out of the oven, then let it cool in the tin before slicing.
 
 ## Tips
 
-- Freezing the log for 15 minutes after rolling is essential: the chocolate and butter set slightly, so the log halves and braids beautifully without smearing.
+- Freezing the log for 15 minutes after rolling is essential: the chocolate filling sets slightly, so the log halves and braids beautifully without smearing.
 - Brushing the hot loaf with hot syrup gives it a lovely shine and seals the crumb, so the babka stays moist and tender for days.

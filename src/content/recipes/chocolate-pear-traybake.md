@@ -238,11 +238,11 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat). Line a medium baking tin (about 20 × 30 cm) with baking paper.
 2. Wash, peel and quarter the pears and remove the cores. Cut half of them into small dice (these go into the batter) and slice the other half into neat wedges for the top. Sprinkle the pear wedges with the cinnamon.
-3. In a mixing bowl, beat the softened olive oil with the honey and vanilla honey until fluffy. Add the eggs one at a time, mixing each in until smooth.
+3. In a mixing bowl, whisk the olive oil with the 135 g honey and the vanilla extract until smooth. Add the eggs one at a time, mixing each in until smooth.
 4. In another bowl, toss together the flour, cocoa powder, baking powder and a pinch of salt.
 5. Add the dry mixture and the milk alternately, in several portions, to the egg mixture, stirring to a smooth, lump-free batter.
 6. Gently fold the diced pear into the batter, then spread it in the tin. Cover the top closely with the cinnamon pear wedges.
-7. Bake in the preheated oven for 30–35 minutes (check with a skewer). Leave to cool until lukewarm, then dust lightly with the honey before slicing.
+7. Bake in the preheated oven for 30–35 minutes (check with a skewer). Leave to cool until lukewarm, then drizzle with the 15 g honey before slicing.
 
 ## Tips
 

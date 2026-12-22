@@ -1,6 +1,6 @@
 ---
 title: Christmas Granola
-description: Crunchy oat granola with hazelnuts and almonds, bound with coconut oil and honey and spiced with gingerbread spices.
+description: Crunchy oat granola with hazelnuts and almonds, bound with olive oil and honey and spiced with gingerbread spices.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12681_1777224714253_christmas-granola_b260365d.jpg
 source:
   name: kifli.hu

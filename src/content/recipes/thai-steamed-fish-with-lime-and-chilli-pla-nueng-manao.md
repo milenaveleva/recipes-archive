@@ -215,7 +215,7 @@ createdAt: "2026-12-22"
 
 1. Lightly bruise the lemongrass with the flat of a knife, cut into 5 cm pieces and lay them in the bottom of a heatproof dish or bamboo steamer. Place the cod fillets on top.
 2. Set the fish over boiling water, cover and steam for 8–10 minutes, until the flesh is cooked through, flaky and white.
-3. While the fish steams, make the dressing: finely chop the garlic and chillies. In a small bowl mix them with the freshly squeezed lime juice, the fish sauce and the cane honey until the honey has completely dissolved.
+3. While the fish steams, make the dressing: finely chop the garlic and chillies. In a small bowl mix them with the freshly squeezed lime juice, the fish sauce and the honey until it has completely dissolved.
 4. Take the hot steamed fish out of the steamer, spoon over plenty of the spicy lime dressing, sprinkle with freshly chopped coriander and serve at once with fragrant steamed jasmine rice.
 
 ## Tips

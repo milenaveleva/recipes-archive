@@ -222,7 +222,7 @@ createdAt: "2026-12-22"
 4. Add a pinch of salt and the cinnamon and work everything together thoroughly.
 5. If it is too firm, add a little water; if too soft, add more oats.
 6. Chill the base while you make the cream. Soak the dates for the cream in hot water the same way (this time the water is not used).
-7. Melt the chocolate over steam or in the microwave and stir in the olive oil so it melts too.
+7. Melt the chocolate over steam or in the microwave and stir in the olive oil.
 8. Put the coconut cream, the drained dates, the chocolate and the olive oil in the food processor and blend into a smooth cream.
 9. Take the base out of the fridge and press it into muffin moulds in a thin layer.
 10. Once the cases are ready, spoon in the chocolate cream.

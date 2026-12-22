@@ -196,7 +196,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In the bowl of a food processor, mix the flour and salt.
-2. Beat the soft olive oil with the honey. Crumble the yeast into the lukewarm milk and stir.
+2. Mix the olive oil with the honey. Crumble the yeast into the lukewarm milk and stir.
 3. Make a well in the centre of the flour, pour in the yeasted milk and add the 3 eggs. Knead on a medium speed for 5 minutes.
 4. Gradually add the honeyed olive oil to the dough in small portions, adding the next only when the dough has fully absorbed the previous one. Knead for another 4 minutes into a smooth, glossy dough. Cover with a clean tea towel and leave to rise in a warm place for 2 hours until doubled in size.
 5. Turn the risen dough out onto a floured surface and shape it into a ball by hand.

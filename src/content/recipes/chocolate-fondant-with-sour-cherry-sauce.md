@@ -230,7 +230,7 @@ createdAt: "2026-12-22"
 
 1. **The fondant:** Preheat the oven to 195 °C.
 2. Brush five ramekins (about 8 cm wide and 4.5 cm high) with olive oil.
-3. Melt the olive oil with the dark chocolate over a water bath. Stir until smooth, then leave to cool slightly.
+3. Melt the dark chocolate with the olive oil over a water bath. Stir until smooth, then leave to cool slightly.
 4. In a bowl, mix the eggs, 150 g honey and the flour. On a low speed, gradually add the chocolate mixture. Do not mix for too long, so the batter does not turn pale.
 5. Pour the batter into the prepared moulds and bake in the preheated oven for 10 minutes. The centres of the cakes should stay runny. Carefully run a knife around the edges and turn the fondants out onto plates.
 6. Serve with the sour cherry sauce and decorate with fresh mint. Serve immediately.

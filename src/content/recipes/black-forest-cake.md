@@ -1,6 +1,6 @@
 ---
 title: Black Forest Cake
-description: A layered chocolate sponge filled with cherries in syrup and vanilla whipped cream, covered in cream and decorated with fresh cherries and chocolate shavings.
+description: A layered chocolate sponge filled with honey-stewed cherries and vanilla whipped cream, covered in cream and decorated with fresh cherries and chocolate shavings.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12269_1777206612869_black-forest-cake_537c8ca4.jpg
 source:
   name: kifli.hu

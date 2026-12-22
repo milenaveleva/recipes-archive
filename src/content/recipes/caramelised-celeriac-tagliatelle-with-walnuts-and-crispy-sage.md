@@ -224,10 +224,10 @@ createdAt: "2026-12-22"
 
 1. Chop the walnuts roughly and toast them in a dry frying pan over medium heat for 2–3 minutes until fragrant and lightly browned. Remove from the pan and set aside.
 2. Peel the celeriac thoroughly and cut it into thin matchsticks or small strips 3–4 mm thick. Peel the garlic and crush or slice it finely.
-3. Heat the olive oil and half of the olive oil in a deep, wide frying pan over medium heat. Add the celeriac strips and fry patiently for 10–12 minutes, stirring now and then, until golden and caramelised with a sweet flavour.
+3. Heat most of the olive oil in a deep, wide frying pan over medium heat. Add the celeriac strips and fry patiently for 10–12 minutes, stirring now and then, until golden and caramelised with a sweet flavour.
 4. Meanwhile, bring a large pot of water to the boil, salt it generously and cook the tagliatelle al dente according to the packet. Before draining, scoop out a generous mug (about 200 ml) of the starchy cooking water.
 5. Add the remaining olive oil, the fresh sage leaves and the garlic to the caramelised celeriac. Fry for another 2 minutes, until the sage is fragrant and crisp and the garlic releases its aroma. Season with freshly ground black pepper.
-6. Pour about 100–150 ml of the hot starchy pasta water into the pan and add the drained hot tagliatelle. Toss and shake the pan vigorously for 1 minute so the olive oil and pasta water form a silky, glossy emulsion on the pasta.
+6. Pour about 100–150 ml of the hot starchy pasta water into the pan and add the drained hot tagliatelle. Toss and shake the pan vigorously for 1 minute so the oil and pasta water form a silky, glossy emulsion on the pasta.
 7. Turn off the heat, stir in two thirds of the freshly grated Parmesan and let it melt into the sauce. Serve in deep plates topped with the toasted walnuts, the crispy sage leaves and the remaining Parmesan.
 
 ## Tips

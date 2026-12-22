@@ -241,7 +241,7 @@ createdAt: "2026-12-22"
 2. Dust the fillets thinly with the whole-wheat flour, gently shaking off the excess.
 3. Heat the olive oil in a deep, wide pan over medium heat. Lay in the floured fillets and fry for 2 minutes on each side until lightly crusted, then carefully lift them out onto a plate.
 4. In the same pan, cook the chopped onion until translucent, 3–4 minutes. Add the crushed garlic and the smoked paprika and stir quickly for about 30 seconds, taking care that the paprika does not burn.
-5. Pour in the broth and boil for 2 minutes so the alcohol evaporates. Then add the vegetable stock, bring to the boil and simmer gently for 4–5 minutes, until the sauce thickens slightly.
+5. Pour in the broth and lemon juice and boil for 2 minutes. Then add the vegetable stock, bring to the boil and simmer gently for 4–5 minutes, until the sauce thickens slightly.
 6. Return the seared fillets to the sauce. Cover and braise over low to medium heat for another 4–5 minutes, until the fish is heated through and flakes easily. Turn off the heat, scatter generously with fresh parsley and serve with fresh sourdough bread or boiled potatoes.
 
 ## Tips

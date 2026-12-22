@@ -248,11 +248,11 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat). Grease a 20 × 30 cm baking dish or ceramic pie dish well with the tablespoon of olive oil.
 2. Wash, peel and core the apples and cut them into thin wedges. Drizzle with the juice of half the lemon, grate over the zest, then toss with the ground cinnamon and a tablespoon of the measured honey.
-3. In a mixing bowl, whisk the 4 whole eggs with the rest of the honey, the vanilla honey and a pinch of salt until frothy.
-4. Heat the olive oil, let it cool slightly, then drizzle it into the egg mixture. Add the flour and the oat milk alternately, a little at a time, until you have a smooth, lump-free, runny pancake-like batter.
+3. In a mixing bowl, whisk the 4 whole eggs with the rest of the honey, the vanilla extract and a pinch of salt until frothy.
+4. Drizzle the other tablespoon of olive oil into the egg mixture. Add the flour and the oat milk alternately, a little at a time, until you have a smooth, lump-free, runny pancake-like batter.
 5. Arrange the cinnamon-lemon apple wedges evenly in the greased dish, then carefully and evenly pour the runny batter over them.
 6. Bake in the preheated oven at 180 °C for 40–45 minutes, until the centre has set and the top is an appetising golden brown.
-7. Take it out of the oven and let it cool in the dish for 15–20 minutes so the custard sets enough to slice. Dust with honey before serving and slice while still warm.
+7. Take it out of the oven and let it cool in the dish for 15–20 minutes so the custard sets enough to slice. Drizzle with the 6 g honey before serving and slice while still warm.
 
 ## Tips
 

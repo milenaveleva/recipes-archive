@@ -294,4 +294,3 @@ createdAt: "2026-12-22"
 ## Tips
 
 - Don't throw away the tender inner kohlrabi leaves: chop them finely and stir them into the sauce for the last 3 minutes of cooking.
-- For a fully vegan dish this already works as it is; coconut oil also suits it well.

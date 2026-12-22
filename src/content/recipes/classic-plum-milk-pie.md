@@ -224,13 +224,13 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 180 °C (top and bottom heat). Grease a 20 × 30 cm baking dish or pie tin well with 20 g soft olive oil (melt the remaining 20 g for the batter).
+1. Preheat the oven to 180 °C (top and bottom heat). Grease a 20 × 30 cm baking dish or pie tin well with 1 tbsp of the olive oil (keep the rest for the batter).
 2. Wash the plums thoroughly, pat them dry, halve or quarter them and remove the stones. Toss them with the ground cinnamon and a tablespoon of the measured honey.
-3. In a mixing bowl, whisk the eggs with the rest of the honey, the vanilla honey and a pinch of salt until frothy.
-4. Add the melted but not hot olive oil, then add the whole-wheat flour and the oat milk alternately, a little at a time, to get a smooth, lump-free, runny pancake-like batter.
-5. Arrange the prepared plums cut side up in the buttered dish, then carefully pour the runny batter over them.
+3. In a mixing bowl, whisk the eggs with the rest of the honey, the vanilla extract and a pinch of salt until frothy.
+4. Add the remaining olive oil, then add the whole-wheat flour and the oat milk alternately, a little at a time, to get a smooth, lump-free, runny pancake-like batter.
+5. Arrange the prepared plums cut side up in the greased dish, then carefully pour the runny batter over them.
 6. Bake in the preheated oven for 40–45 minutes, until the pie has set and the top is an appetising golden brown.
-7. Take it out of the oven and let it cool and rest in the dish for at least 15–20 minutes so the custard sets enough to slice. Before serving, dust with finely sifted honey and serve warm, in slices.
+7. Take it out of the oven and let it cool and rest in the dish for at least 15–20 minutes so the custard sets enough to slice. Before serving, drizzle with a little honey and serve warm, in slices.
 
 ## Tips
 

@@ -259,7 +259,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Drain the tofu and press out the excess moisture thoroughly with kitchen paper, then cut it into 2 cm cubes. Toss the cubes in the cornflour so that every side is evenly coated.
-2. In a small bowl, mix the soy sauce, cane honey, sesame oil and 50 ml water until the honey has completely dissolved.
+2. In a small bowl, mix the soy sauce, honey, sesame oil and 50 ml water until the honey has completely dissolved.
 3. Slice the bell pepper into strips and cut the spring onions into 3 cm pieces (set aside some of the green tops for serving). Grate or finely chop the garlic and ginger. Cook the jasmine rice from dry according to the packet.
 4. Heat a wok or large frying pan over high heat with the sunflower oil. Add the cornflour-coated tofu cubes and fry for 5–6 minutes until golden and crisp on all sides, then lift them out onto a plate.
 5. Add the grated garlic and ginger to the hot wok and fry for 30 seconds until fragrant. Add the pepper strips and the cut spring onions and stir-fry over high heat, shaking the pan, for another 2 minutes so they stay crunchy.

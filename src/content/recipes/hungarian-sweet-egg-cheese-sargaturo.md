@@ -191,7 +191,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Crack the 10 eggs into a large bowl and add the honey, the vanilla honey and a pinch of salt. Whisk loosely with a hand whisk, without beating them frothy, so the cheese turns out smooth and silky.
+1. Crack the 10 eggs into a large bowl and add the honey, the vanilla extract and a pinch of salt. Whisk loosely with a hand whisk, without beating them frothy, so the cheese turns out smooth and silky.
 2. Pour the milk into a heavy-based saucepan, add the raisins and heat over medium heat until it just starts to simmer.
 3. Turn the heat to low, then slowly pour the beaten egg mixture into the hot milk in a thin stream while stirring constantly and gently with a wooden spoon.
 4. Cook over low heat for 10–15 minutes, stirring carefully. As the egg and milk proteins set, the mixture turns lumpy and the yellow curds separate from the translucent whey. When the whey is clear, take the pan off the heat.

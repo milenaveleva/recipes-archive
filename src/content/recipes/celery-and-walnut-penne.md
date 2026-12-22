@@ -247,10 +247,10 @@ createdAt: "2026-12-22"
 4. When the water is at a rolling boil, add the penne and cook it al dente, 1 minute less than the packet says (about 9–10 minutes). Before draining, scoop out 150–200 ml of the starchy cooking water.
 5. Meanwhile, heat the olive oil in the pan. Add the sliced garlic and the pinch of chilli flakes and fry for half a minute until fragrant, taking care not to burn them.
 6. Add the sliced celery, season with a pinch of salt and freshly ground black pepper, and fry over higher heat for 4–5 minutes, until nicely browned but still crunchy.
-7. Add the drained hot penne straight to the pan with the celery. Pour in 100 ml of the pasta water, grate in the zest of the organic lemon and squeeze in a little lemon juice. Toss over medium heat for 1–2 minutes, shaking the pan, so the starchy water, olive oil form a silky emulsion on the pasta.
+7. Add the drained hot penne straight to the pan with the celery. Pour in 100 ml of the pasta water, grate in the zest of the organic lemon and squeeze in a little lemon juice. Toss over medium heat for 1–2 minutes, shaking the pan, so the starchy water and olive oil form a silky emulsion on the pasta.
 8. Take the pan off the heat and sprinkle with the freshly grated pecorino, the toasted walnuts, the finely chopped parsley and the reserved celery leaves. Toss well and serve straight away, piping hot, with extra pecorino on top.
 
 ## Tips
 
 - Don't throw away the celery leaves: they are tender and give the pasta a wonderfully fresh, herby finish.
-- For an even creamier texture, work a tablespoon of cold butter into the pasta off the heat at the very end (mantecatura).
+- For an even creamier texture, work a tablespoon of extra virgin olive oil into the pasta off the heat at the very end (mantecatura).

@@ -255,10 +255,10 @@ createdAt: "2026-12-22"
 1. Peel and deseed the pumpkin and cut into 1.5–2 cm cubes. Heat the vegetable stock in a small pan and keep it warm over low heat. Finely chop the onion and garlic; clean and slice the wild mushrooms.
 2. Toast the pumpkin seeds in a dry wide frying pan for 2–3 minutes until fragrant and lightly popping, then set aside for serving.
 3. Heat 1 tablespoon of olive oil in the same pan, add the sliced mushrooms and fry for 4–5 minutes until golden, seasoning with salt, pepper and half the thyme, then set aside.
-4. Heat the remaining 1 tablespoon of olive oil and 20 g of the olive oil in a heavy-based pan. Cook the chopped onion for 3–4 minutes until translucent, then add the garlic and pumpkin cubes and stir well for 2 minutes.
+4. Heat half of the remaining olive oil in a heavy-based pan. Cook the chopped onion for 3–4 minutes until translucent, then add the garlic and pumpkin cubes and stir well for 2 minutes.
 5. Add the rinsed, drained barley and the remaining thyme. Toast the grains for 1–2 minutes until glossy.
 6. Add the hot stock a ladleful at a time, as for a classic risotto. Cook over medium heat, stirring often, for 35–40 minutes until the barley is tender but still pleasantly chewy and the pumpkin has turned creamy.
-7. Take off the heat and stir in the remaining 20 g of cold olive oil and the freshly grated parmesan until silky and creamy. Stir in the fried mushrooms, keeping a little back for the top.
+7. Take off the heat and stir in the remaining olive oil and the freshly grated parmesan until silky and creamy. Stir in the fried mushrooms, keeping a little back for the top.
 8. Spoon the warm risotto into deep plates, top with the reserved mushrooms, scatter with the toasted pumpkin seeds and add a little more parmesan to taste.
 
 ## Tips

@@ -289,7 +289,7 @@ createdAt: "2026-12-22"
 
 1. Press the tofu well with kitchen paper to remove excess moisture, then cut into 2–3 cm cubes. In a bowl, toss with half the cornstarch so it gets an extra crisp crust when fried.
 2. Prepare the vegetables: cut the pepper and carrot into thin strips, slice the shiitake and leave the sugar snap peas whole or halve them. Finely chop the garlic and ginger and slice the spring onions (set the green tops aside for serving).
-3. In a small bowl, whisk the teriyaki sauce until smooth: combine the soy sauce, cane honey, honey, sesame oil, 50 ml cold water and the remaining cornstarch.
+3. In a small bowl, whisk the teriyaki sauce until smooth: combine the soy sauce, both tablespoons of honey, sesame oil, 50 ml cold water and the remaining cornstarch.
 4. Heat 1 tablespoon of the sunflower oil in a hot wok or deep frying pan. Add the tofu cubes and fry over high heat for 4–5 minutes, turning now and then, until golden and crisp on all sides. Lift out onto a plate.
 5. Pour the remaining 1 tablespoon of oil into the wok. Add the chopped garlic and ginger and fry for 30 seconds until fragrant. Add the carrot, pepper, shiitake and the white parts of the spring onions and stir-fry over high heat for 2–3 minutes, tossing constantly, so the vegetables stay crunchy. Finally add the sugar snap peas and stir for another half minute.
 6. Pour the teriyaki sauce over the vegetables, then return the crisp tofu. Simmer for 1–2 minutes until the sauce thickens and coats everything in a glossy glaze. Serve straight away, sprinkled with toasted sesame seeds and the spring onion greens.

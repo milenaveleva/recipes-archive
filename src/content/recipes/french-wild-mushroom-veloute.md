@@ -249,12 +249,12 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Finely chop the shallots and garlic. Clean the wild and cremini mushrooms and cut them into even slices. Set aside a handful of nice mushroom slices for serving.
-2. In a heavy-based pan, heat half of the olive oil and half of the olive oil. Add the chopped shallots and cook over medium heat until translucent, 3–4 minutes, then stir in the crushed garlic for another minute.
+2. In a heavy-based pan, heat most of the olive oil. Add the chopped shallots and cook over medium heat until translucent, 3–4 minutes, then stir in the crushed garlic for another minute.
 3. Add the sliced mushrooms and the fresh thyme sprigs. Fry over a higher heat for 6–8 minutes, until the mushrooms collapse and turn a lovely golden brown, releasing their deep, earthy aroma.
-4. Pour the broth over the fried mushrooms and boil for 2–3 minutes, dissolving the tasty browned bits stuck to the bottom of the pan.
+4. Pour the broth and lemon juice over the fried mushrooms and boil for 2–3 minutes, dissolving the tasty browned bits stuck to the bottom of the pan.
 5. Pour in the hot vegetable stock, season with salt and pepper to taste, then simmer gently over low heat for 15 minutes so the flavours blend.
 6. Take the thyme sprigs out of the soup. Blend the soup with a stick blender until completely silky and velvety. Pour in the cream, bring briefly to the boil once more and adjust the seasoning if needed.
-7. In a small frying pan, melt the remaining olive oil, then fry the reserved mushroom slices for 2–3 minutes until crisp and golden.
+7. In a small frying pan, heat the remaining olive oil, then fry the reserved mushroom slices for 2–3 minutes until crisp and golden.
 8. Ladle the hot, silky velouté into deep plates, garnish with the fried mushroom slices, a few drops of olive oil and fresh thyme leaves. Serve warm with a crusty baguette.
 
 ## Tips

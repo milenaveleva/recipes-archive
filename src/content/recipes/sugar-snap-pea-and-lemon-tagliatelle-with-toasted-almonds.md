@@ -221,7 +221,7 @@ createdAt: "2026-12-22"
 
 1. Bring plenty of water to the boil in a large pot, add 1 teaspoon of salt and cook the tagliatelle al dente according to the packet. Set aside 1–1½ ladlefuls (about 150 ml) of the cooking water before draining.
 2. Toast the flaked almonds in a dry frying pan over low heat for 2–3 minutes until golden, taking care not to burn them, then set aside in a small bowl.
-3. In the same pan, heat the olive oil with half of the olive oil. Add the finely chopped or crushed garlic and sweat it over low heat for 1 minute until fragrant.
+3. In the same pan, heat most of the olive oil. Add the finely chopped or crushed garlic and sweat it over low heat for 1 minute until fragrant.
 4. Add the trimmed sugar snap peas, halved on the diagonal. Season with salt and freshly ground black pepper and sauté over medium heat for 3–4 minutes so they stay bright green and pleasantly crunchy.
 5. Add the remaining olive oil, the finely grated lemon zest and 2 tablespoons of freshly squeezed lemon juice. Pour in some of the reserved starchy pasta water and stir vigorously until a silky, glossy emulsion forms.
 6. Toss the drained tagliatelle and half of the grated Parmesan into the pan. Shake and stir for 1 minute so the sauce coats every strand.

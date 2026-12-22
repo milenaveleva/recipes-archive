@@ -260,9 +260,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the portobello caps and cut them into thick slices; chop the stalks. Set aside two or three nice slices for serving. Finely chop the shallots and garlic.
-2. In a heavy-based saucepan, heat half of the olive oil and 15 g of the olive oil. Add the chopped mushrooms and fry over high heat for 5–7 minutes until a golden-brown crust forms.
+2. In a heavy-based saucepan, heat half of the olive oil. Add the chopped mushrooms and fry over high heat for 5–7 minutes until a golden-brown crust forms.
 3. Lower the heat to medium, add the shallots and garlic and cook for another 2–3 minutes until the shallots are translucent and fragrant.
-4. Pour in the broth and scrape up the caramelised bits from the bottom of the pan with a wooden spoon. Boil for 2 minutes until the alcohol evaporates and the liquid reduces by half.
+4. Pour in the 100 ml broth and the lemon juice and scrape up the caramelised bits from the bottom of the pan with a wooden spoon. Boil for 2 minutes until the liquid reduces by half.
 5. Pour in the vegetable broth, add the thyme sprigs and season with salt and pepper. Bring to the boil, then cover and simmer gently for 15 minutes so the flavours meld.
 6. Fish out the woody thyme stalks. Pour the cream into the soup, then blend with a stick blender until completely velvety and creamy. Taste and season with a little more salt and freshly ground black pepper if needed.
 7. Slice the baguette. Heat the remaining olive oil in a frying pan and toast the baguette slices golden on both sides, sprinkling them with the grated Parmesan at the end so it melts on.

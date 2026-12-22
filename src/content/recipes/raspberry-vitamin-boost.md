@@ -1,6 +1,6 @@
 ---
 title: Raspberry Vitamin Boost
-description: Raspberries, spinach, banana and cucumber blended with coconut milk, coconut oil and a little cinnamon.
+description: Raspberries, spinach, banana and cucumber blended with coconut milk, olive oil and a little cinnamon.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10261_1775301424984_raspberry-vitamin-bomb-smoothie_a0e938b3.png
 source:
   name: kifli.hu

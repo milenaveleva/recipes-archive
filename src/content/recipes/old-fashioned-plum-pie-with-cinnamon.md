@@ -233,8 +233,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the whole-wheat flour with the baking powder, the honey and a pinch of salt, then quickly rub in the cold, diced olive oil until it looks like fine crumbs.
-2. Add 1 whole egg, 1 egg yolk (keep the white for brushing the top) and the 2 tablespoons of sour cream. Quickly knead to a smooth, even dough without letting the olive oil get too warm. Divide the dough into two equal balls, wrap in film and chill for 30 minutes.
+1. In a large bowl, mix the whole-wheat flour with the baking powder, the honey and a pinch of salt, then quickly rub in the olive oil until it looks like fine crumbs.
+2. Add 1 whole egg, 1 egg yolk (keep the white for brushing the top) and the 2 tablespoons of sour cream. Quickly knead to a smooth, even dough without overworking it. Divide the dough into two equal balls, wrap in film and chill for 30 minutes.
 3. Wash the plums thoroughly, pat dry, halve and stone them. Toss the plum halves in a bowl with the honey and the ground cinnamon.
 4. Preheat the oven to 180 °C (top and bottom heat). Line a tin of about 25 × 35 cm with baking paper.
 5. Roll out one ball of dough on a lightly floured surface to the size of the tin, roll it onto the rolling pin and lay it carefully in the base. Prick it with a fork and sprinkle evenly with the 3 tablespoons of semolina, which stops the plum juices from soaking the bottom layer.
@@ -245,5 +245,5 @@ createdAt: "2026-12-22"
 
 ## Tips
 
-- The secret of plum pie is cold butter, quick kneading and the semolina on the bottom layer: it invisibly soaks up the plum juices so the base stays crisp and baked through.
+- The secret of plum pie is quick kneading and the semolina on the bottom layer: it invisibly soaks up the plum juices so the base stays crisp and baked through.
 - For extra crunch, scatter 2–3 tablespoons of ground walnuts on the bottom layer alongside or instead of the semolina; it goes beautifully with the cinnamon plums.

@@ -1,6 +1,6 @@
 ---
 title: Spanish Stuffed Hake Fillets
-description: Hake fillets layered with a leek, garlic, prawn and parsley stuffing and baked with white wine until flaky and juicy.
+description: Hake fillets layered with a leek, garlic, prawn and parsley stuffing and baked with broth and lemon juice until flaky and juicy.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14520_1791875261197_spanish-stuffed-hake-fillet_f257b6ce.jpg
 source:
   name: kifli.hu

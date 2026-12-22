@@ -251,13 +251,13 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Gently wipe the shiitake with a damp paper towel, trim off the hard stem ends and slice the caps medium-thick. Set aside a small handful of the nicest slices for serving. Peel and finely chop the shallots and garlic.
-2. In a heavy-based pan, heat the olive oil and half of the olive oil (20 g). When the foaming subsides, add the sliced shiitake. Fry over medium-high heat for 6–8 minutes, until the slices are golden brown and smell deep and nutty.
-3. Add the shallots, the crushed garlic and the picked thyme leaves and fry together for another 2 minutes until the shallots are soft and translucent. Pour in the broth and boil briskly for 2–3 minutes until the liquid has almost completely evaporated.
+2. In a heavy-based pan, heat most of the olive oil. Add the sliced shiitake. Fry over medium-high heat for 6–8 minutes, until the slices are golden brown and smell deep and nutty.
+3. Add the shallots, the crushed garlic and the picked thyme leaves and fry together for another 2 minutes until the shallots are soft and translucent. Pour in the 100 ml broth and the lemon juice and boil briskly for 2–3 minutes until the liquid has almost completely evaporated.
 4. Pour in the vegetable broth and season with salt and freshly ground black pepper. Bring to the boil, then turn the heat down and simmer, covered, for 12–15 minutes so the rich umami flavours blend.
-5. Take the pan off the heat and blend the soup with a stick blender until completely silky. Stir in the whipping cream and the remaining cold olive oil (20 g), which gives the velouté its classic French gloss and soft texture. Reheat gently to a simmer (do not boil), then taste and adjust the salt.
+5. Take the pan off the heat and blend the soup with a stick blender until completely silky. Stir in the whipping cream and the remaining olive oil, which gives the velouté its gloss. Reheat gently to a simmer (do not boil), then taste and adjust the salt.
 6. In a frying pan, brown the reserved shiitake slices in a few drops of the fat until golden. Slice the baguette diagonally into finger-thick rounds and toast until crisp. Ladle the hot soup into deep bowls, top with the browned shiitake and a few fresh thyme leaves, and serve at once with the toasted baguette.
 
 ## Tips
 
 - Never soak shiitake in water to clean them: they soak it up like a sponge and steam instead of browning. A damp cloth or paper towel is enough.
-- The secret of a French velouté is the cold butter added at the end (monter au beurre), which forms a glossy, velvety emulsion with the cream.
+- The olive oil stirred in at the end forms a glossy, velvety emulsion with the cream.

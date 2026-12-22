@@ -1,5 +1,5 @@
 ---
-title: Creamy Kohlrabi and Carrot Főzelék with Buttered Crumbs
+title: Creamy Kohlrabi and Carrot Főzelék with Toasted Crumbs
 description: A Hungarian kohlrabi and carrot stew thickened with a sour-cream roux and topped with golden toasted breadcrumbs and parsley.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14043_1790222735331_hungarian-kohlrabi-pottage-with-toasted-breadcrumbs_ac61f6a5.jpg
 source:
@@ -257,10 +257,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the kohlrabi and carrots and cut them into even cubes of about 1.5 cm. Finely chop the onion and garlic. Wash the parsley and chop it finely.
-2. Heat the sunflower oil and 25 g (half) of the olive oil in a saucepan. Add the chopped onion and cook until translucent, 3–4 minutes. Add the crushed garlic, then after 1 minute stir in the diced kohlrabi and carrots.
+2. Heat the sunflower oil and half of the olive oil in a saucepan. Add the chopped onion and cook until translucent, 3–4 minutes. Add the crushed garlic, then after 1 minute stir in the diced kohlrabi and carrots.
 3. Fry the vegetables over medium heat for 4–5 minutes so their edges caramelise slightly, then season with salt and pepper. Pour in the warm vegetable broth to just cover the vegetables. Cover and simmer gently for about 15–20 minutes, until the vegetables are tender but still have a slight bite.
 4. Meanwhile, stir the sour cream with the whole-wheat flour and a few tablespoons of the warm cooking liquid in a small bowl until lump-free. Pour the roux into the pan in a thin stream, stirring constantly. Simmer gently over low heat for another 2–3 minutes, until the stew thickens silkily. Stir in half of the chopped parsley and take off the heat.
-5. Melt the remaining 25 g of olive oil in a frying pan. Add the breadcrumbs and toast, stirring constantly, for 2–3 minutes until golden and crisp. Stir in the rest of the parsley at the end.
+5. Heat the remaining olive oil in a frying pan. Add the breadcrumbs and toast, stirring constantly, for 2–3 minutes until golden and crisp. Stir in the rest of the parsley at the end.
 6. Ladle the hot, creamy főzelék into deep plates and sprinkle generously with the warm, fragrant toasted crumbs. Serve with whole-wheat bread or on its own.
 
 ## Tips

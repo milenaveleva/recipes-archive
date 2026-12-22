@@ -227,12 +227,11 @@ createdAt: "2026-12-22"
 1. Peel the celeriac thoroughly, then cut it into thin slices or small cubes. Peel and finely crush the garlic. Strip the thyme leaves from their stalks.
 2. Toast the hazelnuts in a dry frying pan over medium heat for a few minutes until golden and fragrant. Tip onto a board, leave to cool, then chop roughly.
 3. Bring a large pot of salted water to the boil and cook the tagliatelle al dente according to the packet. Before draining, scoop out a mugful of the pasta water for the sauce.
-4. In a wide frying pan, heat the olive oil and half of the olive oil. Add the celeriac and a pinch of salt and fry over medium heat for ten minutes until soft, browned and caramelised. Add the crushed garlic, the fresh thyme and the remaining olive oil and stir for another two minutes.
+4. In a wide frying pan, heat most of the olive oil. Add the celeriac and a pinch of salt and fry over medium heat for ten minutes until soft, browned and caramelised. Add the crushed garlic, the fresh thyme and the remaining olive oil and stir for another two minutes.
 5. Toss the drained hot tagliatelle straight into the celeriac pan. Add about 100 ml of the pasta water and toss vigorously so the olive oil and starchy water form a silky, glossy emulsion on the pasta.
 6. Take the pan off the heat and stir in two thirds of the grated Parmesan. Season to taste with salt and freshly ground black pepper.
 7. Serve the warm pasta in deep plates, topped with the chopped toasted hazelnuts, the remaining Parmesan and a few fresh thyme leaves.
 
 ## Tips
 
-- The pasta water is key in Italian pasta dishes: its starch turns the melted butter and olive oil into a smooth, creamy sauce without any cream.
-- For an even nuttier aroma, let the butter foam and brown slightly before adding the garlic and celeriac.
+- The pasta water is key in Italian pasta dishes: its starch turns the olive oil into a smooth, creamy sauce without any cream.

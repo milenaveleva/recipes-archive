@@ -298,7 +298,7 @@ createdAt: "2026-12-22"
 1. Warm the oat milk, add the honey and crumble in the fresh yeast, then leave it to activate for 5–10 minutes.
 2. Weigh the flour and salt into a large bowl. Pour in the yeasted milk and, as needed, about 100–150 ml lukewarm water, and knead into a soft, elastic, bubbly lángos dough.
 3. Brush the top of the dough thinly with a little oil, cover with a clean tea towel and leave in a warm place for about 45–50 minutes until doubled in size.
-4. In a mixing bowl, mash the sheep's curd cheese and the quark with a fork together with the softened olive oil and the sour cream until creamy and smooth.
+4. In a mixing bowl, mash the sheep's curd cheese and the quark with a fork together with the olive oil and the sour cream until creamy and smooth.
 5. Stir in the paprika, the ground caraway, the very finely chopped red onion and the grated Trappista cheese. Mix well, then chill until filling so the flavours come together.
 6. Turn the risen dough onto an oiled surface and divide it into 4–6 equal balls. Leave them to rest for another 10 minutes.
 7. With oiled hands, stretch the balls into rounds, taking care not to tear the middle. Pile a generous amount of the körözött filling onto one half of each round, then fold the other half over into a half-moon. Press the edges firmly together so the filling cannot leak during frying.

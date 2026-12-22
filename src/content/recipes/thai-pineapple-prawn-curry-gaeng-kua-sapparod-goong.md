@@ -239,7 +239,7 @@ createdAt: "2026-12-22"
 2. Peel the pineapple, remove the woody core and cut into bite-sized chunks. Rinse the prawns and pat them dry with kitchen paper. Slice the chilli thinly.
 3. Heat the sunflower oil in a deep frying pan or wok over medium heat. Add the red curry paste and fry for 1–2 minutes until intensely fragrant.
 4. Pour in a little of the coconut milk (about 100 ml) and stir well until the paste dissolves and the spiced oil separates as a red layer on top.
-5. Pour in the rest of the coconut milk, bring to the boil, then add the pineapple. Season with the fish sauce and the cane honey. Simmer gently for about 5 minutes so the pineapple flavours the sauce.
+5. Pour in the rest of the coconut milk, bring to the boil, then add the pineapple. Season with the fish sauce and the honey. Simmer gently for about 5 minutes so the pineapple flavours the sauce.
 6. Add the prawns and the sliced chilli. Cook for another 3–4 minutes until the prawns turn pink and tender. Don't overcook them, so they stay juicy.
 7. Turn off the heat and squeeze in the fresh lime juice for the perfect sweet-sour balance.
 8. Ladle the hot, creamy pineapple prawn curry into deep plates and scatter generously with roughly chopped fresh coriander. Serve with the steaming jasmine rice.

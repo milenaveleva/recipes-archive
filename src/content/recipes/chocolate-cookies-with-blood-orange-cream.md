@@ -277,7 +277,7 @@ createdAt: "2026-12-22"
 3. Finally fold in the remaining 80 g chocolate, finely chopped. Chill the dough for 30–60 minutes.
 4. Preheat the oven to 180 °C (top and bottom heat). Spoon small mounds of dough onto a tray lined with baking paper, leaving about 5 cm between them.
 5. Bake for 9 minutes. If you want perfectly round cookies, neaten the edges with a round cutter, then bake for another 2–3 minutes. Leave to cool on the tray.
-6. For the cream, mix everything except the olive oil and the whipping cream in a pan, bring to the boil and cook for 2 minutes, stirring constantly, until it has the consistency of custard. Take off the heat and stir in the cream olive oil.
+6. For the cream, mix everything except the olive oil and the whipping cream in a pan, bring to the boil and cook for 2 minutes, stirring constantly, until it has the consistency of custard. Take off the heat and stir in the second 4 tbsp olive oil.
 7. Cover with cling film pressed onto the surface of the cream and leave to cool completely in the fridge.
 8. Whip the plant-based whipping cream to stiff peaks and gently fold it into the cooled custard.
 9. Decorate the cookies with a dusting of cocoa powder (using a heart-shaped stencil, for example). Serve with the refreshing orange cream.

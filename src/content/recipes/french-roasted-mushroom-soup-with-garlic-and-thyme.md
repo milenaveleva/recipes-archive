@@ -272,9 +272,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Clean the mushrooms and quarter them (set aside a handful of nice slices for serving). Cut the top off the garlic head crossways to expose the cloves. Put the mushrooms and garlic on a tray lined with baking paper, drizzle with 2 tablespoons of the olive oil, and sprinkle with salt, freshly ground pepper and the thyme sprigs. Roast for 25 minutes until the mushrooms are deep brown and caramelised and the garlic cloves are olive oil-soft.
-2. While the mushrooms roast, melt half of the olive oil (20 g) with 1 tablespoon of olive oil in a deep pan. Add the finely chopped shallots and cook over medium heat for 5–6 minutes until translucent and sweet. Pour in the broth and boil for 2–3 minutes until reduced by half.
+2. While the mushrooms roast, heat 2 tablespoons of the olive oil in a deep pan. Add the finely chopped shallots and cook over medium heat for 5–6 minutes until translucent and sweet. Pour in the 120 ml broth and the lemon juice and boil for 2–3 minutes until reduced by half.
 3. Take the tray out of the oven. Squeeze the soft roasted garlic cloves out of their skins straight into the pan. Add the roasted mushrooms (remove the woody thyme stalks) and all the juices from the tray. Pour in the vegetable broth, bring to the boil, then simmer gently for 10 minutes so the flavours come together.
-4. Take the soup off the heat. Add the cream and the remaining cold olive oil (20 g), then blend completely smooth and silky with a stick blender. Taste and season with a little more salt and pepper if needed.
+4. Take the soup off the heat. Add the cream and the remaining olive oil, then blend completely smooth and silky with a stick blender. Taste and season with a little more salt and pepper if needed.
 5. Cut the baguette into thin slices or cubes and toast them in a hot frying pan with the reserved mushroom slices until golden and crisp. Ladle the hot soup into bowls, add a few drops of good olive oil, sprinkle with finely chopped parsley and thyme leaves, and serve with the crisp baguette croutons.
 
 ## Tips

@@ -229,7 +229,7 @@ createdAt: "2026-12-22"
 5. Fold up the corners of the squares, pinch the seams together carefully, then shape into neat round dumplings with lightly floured hands.
 6. Bring a large pot of lightly salted water to the boil. Lower the dumplings in carefully and, once they rise to the surface, simmer for another 3–4 minutes. Lift out with a slotted spoon and drain well.
 7. Meanwhile, heat the olive oil in a frying pan, add the breadcrumbs and toast, stirring constantly, until golden and fragrant.
-8. Roll the drained dumplings thoroughly in the hot toasted breadcrumbs. Dust generously with honey and serve warm.
+8. Roll the drained dumplings thoroughly in the hot toasted breadcrumbs. Drizzle with the 30 g honey and serve warm.
 
 ## Tips
 

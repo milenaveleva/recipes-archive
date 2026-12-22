@@ -229,10 +229,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a bowl, mix the sheep's curd cheese and the sour cream until smooth with a pinch of salt and some freshly ground black pepper. Stir in half of the finely chopped spring onion greens.
-2. Melt 15 g of the olive oil in a frying pan and toast the 4 slices of milk bread on both sides until golden and crisp.
+2. Heat half of the olive oil in a frying pan and toast the 4 slices of milk bread on both sides until golden and crisp.
 3. Bring a small pan of water to the boil, add the vinegar, then turn the heat down to a gentle simmer. Stir the water with a spoon to make a gentle whirlpool and slide in the 4 cracked eggs one at a time. Cook for exactly 3–3½ minutes until the whites have set but the yolks are still perfectly runny, then lift out carefully with a slotted spoon.
-4. Melt the remaining 15 g of olive oil, stir in the paprika and take off the heat.
-5. Spread the toasted bread generously with the creamy sheep's curd, top each slice with a poached egg, scatter with the remaining spring onion and drizzle with the spiced paprika olive oil. Serve immediately.
+4. Warm the remaining olive oil, stir in the paprika and take off the heat.
+5. Spread the toasted bread generously with the creamy sheep's curd, top each slice with a poached egg, scatter with the remaining spring onion and drizzle with the spiced paprika oil. Serve immediately.
 
 ## Tips
 

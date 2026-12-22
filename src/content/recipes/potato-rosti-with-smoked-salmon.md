@@ -206,8 +206,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Coarsely grate the potatoes, put them in a clean tea towel and squeeze out as much liquid as you can.
-2. Put the squeezed potato in a bowl, pour over half of the olive oil (30 g), melted, season with salt and freshly ground black pepper and mix well.
-3. Heat the remaining olive oil (30 g) with the olive oil in a large frying pan. Add the grated potato and spread it into one large, even cake. Press it down gently with a spatula so it holds together, tidy the edges, then fry over medium heat for 8–10 minutes until the underside is golden and crisp.
+2. Put the squeezed potato in a bowl, pour over 1½ tbsp of the olive oil, season with salt and freshly ground black pepper and mix well.
+3. Heat the remaining olive oil in a large frying pan. Add the grated potato and spread it into one large, even cake. Press it down gently with a spatula so it holds together, tidy the edges, then fry over medium heat for 8–10 minutes until the underside is golden and crisp.
 4. Carefully turn the rösti over (add a little more oil if needed) and fry the other side for another 8–10 minutes, so the potato cooks through and the cake stays in one piece.
 5. Slide the crisp rösti onto a plate, spread it generously with the cold sour cream and lay the smoked salmon slices on top. Garnish with thin half-rings of red onion and fresh dill, then serve warm, drizzled with fresh lemon juice.
 

@@ -238,10 +238,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the mushrooms with a soft brush or kitchen paper and cut into even, fairly large slices. Peel the shallots and garlic and chop finely.
-2. Get the vegetable stock ready and measure out the broth, olive oil, olive oil and seasonings.
+2. Get the vegetable stock ready and measure out the broth, lemon juice, olive oil and seasonings.
 3. Heat the olive oil in a heavy-based saucepan over medium heat. Add the chopped shallots and cook for 3–4 minutes until translucent and lightly caramelised. Add the garlic and thyme and fry for another minute.
 4. Add the sliced mushrooms and season with salt and pepper to taste. Fry over higher heat for 6–8 minutes, until nicely golden and deeply aromatic.
-5. Pour the broth over the browned mushrooms and let it bubble for 2 minutes to cook off the alcohol and lift the browned bits from the pan. Then pour in the warm vegetable stock.
+5. Pour the broth and lemon juice over the browned mushrooms and let it bubble for 2 minutes to lift the browned bits from the pan. Then pour in the warm vegetable stock.
 6. Turn the heat down low, cover and simmer gently for 15–20 minutes, so the flavours of the mushrooms and herbs fully come together.
 7. Taste the soup and adjust the seasoning with a little salt and freshly ground black pepper if needed.
 8. Ladle the steaming soup with its mushrooms into deep plates. Sprinkle with freshly chopped parsley and serve with toasted sourdough bread or baguette.

@@ -253,7 +253,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour with a pinch of salt and the grated parmesan. Add the cold olive oil and rub it quickly into the flour until crumbly.
+1. Mix the flour with a pinch of salt and the grated parmesan. Add the olive oil and rub it quickly into the flour until crumbly.
 2. Add 3–4 tablespoons of ice-cold water and knead into a smooth dough. Wrap in cling film and chill for 30 minutes.
 3. Slice the zucchini into thin rounds. Mix the ricotta with the crushed garlic, the finely chopped basil, a little olive oil, salt and pepper.
 4. Roll the chilled dough out on baking paper into a circle about 30 cm across. Spread the ricotta cream over it, leaving a 3–4 cm border free.

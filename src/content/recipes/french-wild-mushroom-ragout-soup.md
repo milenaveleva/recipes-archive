@@ -281,9 +281,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the dried mushrooms in about 150 ml lukewarm water for 10–15 minutes, then strain (keep the soaking liquid!). Clean the cremini mushrooms and cut them into thick slices. Finely chop the shallots and garlic.
-2. In a large pan, heat the olive oil and melt half of the olive oil (20 g) in it. Add the sliced fresh mushrooms and the squeezed-out wild mushrooms and fry over a high heat for 6–8 minutes until nicely golden brown.
-3. Add the rest of the olive oil (20 g), the chopped shallots and garlic to the mushrooms. Cook over medium heat for 2–3 minutes until the shallots soften and smell fragrant. Sprinkle with the flour and cook for another minute, stirring.
-4. Pour in the broth and let it bubble for 2 minutes. Then pour in the warm vegetable stock and the strained mushroom soaking liquid. Add the fresh thyme sprigs and season with salt and freshly ground black pepper.
+2. In a large pan, heat most of the olive oil. Add the sliced fresh mushrooms and the squeezed-out wild mushrooms and fry over a high heat for 6–8 minutes until nicely golden brown.
+3. Add the rest of the olive oil, the chopped shallots and garlic to the mushrooms. Cook over medium heat for 2–3 minutes until the shallots soften and smell fragrant. Sprinkle with the flour and cook for another minute, stirring.
+4. Pour in the 150 ml broth and the lemon juice and let it bubble for 2 minutes. Then pour in the warm vegetable stock and the strained mushroom soaking liquid. Add the fresh thyme sprigs and season with salt and freshly ground black pepper.
 5. Bring the soup to the boil, then simmer, covered, over low heat for 15 minutes so the flavours blend.
 6. Take the thyme sprigs out of the soup. Pour in the cooking cream and boil for another 2 minutes, until silky and creamy. Taste and add salt and pepper if needed.
 7. Ladle the hot mushroom ragout soup into bowls, sprinkle generously with fresh chopped parsley and serve with a crusty French baguette.

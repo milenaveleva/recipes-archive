@@ -268,12 +268,12 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat) and lightly grease a medium baking tin or ovenproof dish with a little of the olive oil.
 2. Slice the crescent rolls into rounds about 1 cm thick. Separate the eggs: put the yolks in a large mixing bowl and set the whites aside in a clean bowl for the meringue.
-3. Beat the yolks with 50 g of the honey and the vanilla honey until pale. Pour in the lukewarm oat milk and the 30 g olive oil and stir until smooth. Fold in the sliced rolls and leave them for a few minutes to soak up the fragrant milk.
+3. Beat the yolks with 38 g of the honey and the vanilla extract until pale. Pour in the lukewarm oat milk and the 1½ tbsp olive oil and stir until smooth. Fold in the sliced rolls and leave them for a few minutes to soak up the fragrant milk.
 4. Peel and core the pears and cut them into thin wedges or cubes. Sprinkle with the juice of half a lemon and grate over its zest so they keep their colour and fresh flavour.
-5. Melt the 20 g olive oil in a frying pan, add the pears and sprinkle with 20 g of the honey and the cinnamon. Cook over medium heat for 4–5 minutes until soft and the juices have thickened slightly.
+5. Heat the 1 tbsp olive oil for the pears in a frying pan, add the pears, drizzle with 15 g of the honey and add the cinnamon. Cook over medium heat for 4–5 minutes until soft and the juices have thickened slightly.
 6. Spread half of the soaked rolls evenly over the bottom of the greased dish. Spread with half of the apricot jam, scatter over the walnuts, then add the spiced stewed pears.
 7. Cover with the remaining soaked rolls and spread the rest of the jam on top. Bake in the oven at 180 °C for 20–25 minutes until set.
-8. While it bakes, whisk the egg whites with the pinch of salt to soft peaks, then gradually add the remaining 80 g honey and whisk to a glossy, stiff meringue.
+8. While it bakes, whisk the egg whites with the pinch of salt to soft peaks, then gradually add the remaining 60 g honey and whisk to a glossy, stiff meringue.
 9. Take the pudding out of the oven and turn the temperature down to 150 °C. Spread the meringue over the top and use a spoon to make decorative swirls and peaks.
 10. Return it to the oven for another 12–15 minutes, until the top of the meringue is pale golden and crisp. Let it cool until lukewarm, then serve in slices.
 

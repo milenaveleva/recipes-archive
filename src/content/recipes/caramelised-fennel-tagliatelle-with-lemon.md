@@ -232,14 +232,14 @@ createdAt: "2026-12-22"
 
 1. Put a large pot of water on to boil for the pasta and salt it well with the teaspoon of salt.
 2. Wash the fennel, cut off the feathery fronds (set them aside for garnish), then halve the bulb and slice it into very thin wedges or strips. Peel the garlic and slice it thinly. Finely grate the lemon zest and squeeze the juice.
-3. In a large, deep frying pan, heat the olive oil and half of the olive oil (20 g). Add the sliced fennel with a pinch of salt and pepper and fry over medium heat for 7–8 minutes, until the fennel collapses, softens and caramelises golden at the edges.
+3. In a large, deep frying pan, heat most of the olive oil. Add the sliced fennel with a pinch of salt and pepper and fry over medium heat for 7–8 minutes, until the fennel collapses, softens and caramelises golden at the edges.
 4. Meanwhile, drop the tagliatelle into the boiling water and cook until al dente (1–2 minutes less than the packet says). Before draining, scoop out 150–200 ml of the starchy cooking water.
 5. Add the garlic and the pinch of chilli flakes to the golden fennel and fry for another minute, taking care the garlic doesn't burn.
-6. Pour about 100 ml of the pasta water into the pan and add the remaining olive oil (20 g), the lemon zest and lemon juice to taste. Swirl and stir vigorously until a glossy, creamy emulsion forms.
+6. Pour about 100 ml of the pasta water into the pan and add the remaining olive oil, the lemon zest and lemon juice to taste. Swirl and stir vigorously until a glossy, creamy emulsion forms.
 7. Toss the drained hot tagliatelle into the pan with two thirds of the grated Parmesan. Add a little more pasta water if needed so a silky sauce coats the strands.
 8. Serve straight away in deep plates, sprinkled with the remaining Parmesan, freshly ground black pepper and the reserved fennel fronds.
 
 ## Tips
 
 - Don't throw away the feathery green fennel fronds: they add a fresh, herby aroma and a lovely green colour to the pasta.
-- Tossing starchy pasta water with cold fat is the secret of a silky Italian sauce without any cream.
+- Tossing starchy pasta water with olive oil is the secret of a silky Italian sauce without any cream.

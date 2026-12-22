@@ -225,11 +225,11 @@ createdAt: "2026-12-22"
 
 1. Toast the roughly chopped walnuts in a dry pan over medium heat for 2–3 minutes until fragrant, then set aside to cool. Wash the chicory heads and cut them lengthwise into quarters or thick slices, and finely chop the garlic.
 2. Bring plenty of salted water to the boil in a large pot and cook the tagliatelle al dente according to the packet. Before draining, scoop out a small cup (about 100 ml) of the cooking water.
-3. Heat 2 tbsp olive oil with 15 g olive oil in a deep pan. Lay in the chicory cut side down and fry for 3–4 minutes on each side, until nicely caramelised with a golden crust. Season with salt and pepper, add the chopped garlic and fry for another half minute, taking care the garlic does not burn.
-4. Tip the cooked tagliatelle straight onto the caramelised chicory. Add the remaining 15 g olive oil, the freshly squeezed lemon juice and a few tablespoons of hot pasta water. Toss and shake over medium heat for 1 minute, so a silky, glossy emulsion coats the pasta.
+3. Heat 2½ tbsp of the olive oil in a deep pan. Lay in the chicory cut side down and fry for 3–4 minutes on each side, until nicely caramelised with a golden crust. Season with salt and pepper, add the chopped garlic and fry for another half minute, taking care the garlic does not burn.
+4. Tip the cooked tagliatelle straight onto the caramelised chicory. Add the remaining olive oil, the freshly squeezed lemon juice and a few tablespoons of hot pasta water. Toss and shake over medium heat for 1 minute, so a silky, glossy emulsion coats the pasta.
 5. Take off the heat and fold in half of the grated Parmesan and most of the toasted walnuts. Serve in deep plates, topped with the remaining crunchy walnuts, extra Parmesan and a little freshly grated lemon zest to taste.
 
 ## Tips
 
-- Butter and browning soften the chicory's gentle bitterness; for an even milder flavour, cut the inner core out of the heads in a wedge.
-- Always keep back some pasta water: the starchy water with cold butter makes a glossy, restaurant-style sauce.
+- Browning softens the chicory's gentle bitterness; for an even milder flavour, cut the inner core out of the heads in a wedge.
+- Always keep back some pasta water: the starchy water with olive oil makes a glossy, restaurant-style sauce.
