@@ -1,0 +1,260 @@
+---
+title: Sweet Potato & Greens Salad
+description: Warm steamed sweet potato cubes over romaine, arugula and spinach with crunchy vegetables and a honey-lemon paprika dressing.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/brain-armor-salad.jpg
+imageAlt: Sweet Potato & Greens Salad
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/sweet-potato-and-greens-salad
+servings: 2
+prepTime: PT15M
+cookTime: PT8M
+totalTime: PT23M
+cuisine: American
+course: Side Dish
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 400 g sweet potatoes, diced
+    quantity: 400
+    unit: g
+    item: sweet potatoes
+    note: diced
+    grams: 400
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 47 g romaine lettuce, chopped
+    quantity: 47
+    unit: g
+    item: romaine lettuce
+    note: chopped
+    grams: 47
+    fdcId: 168429
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g arugula
+    quantity: 20
+    unit: g
+    item: arugula
+    grams: 20
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g baby spinach
+    quantity: 30
+    unit: g
+    item: baby spinach
+    grams: 30
+    fdcId: 168462
+    matchConfidence: medium
+    cooking: raw
+  - raw: 130 g cucumber, diced
+    group: Toppings
+    quantity: 130
+    unit: g
+    item: cucumber
+    note: diced
+    grams: 130
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g red onion, thinly sliced
+    group: Toppings
+    quantity: 50
+    unit: g
+    item: red onion
+    note: thinly sliced
+    grams: 50
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 stalks celery, finely diced
+    group: Toppings
+    quantity: 2
+    unit: stalks
+    item: celery
+    note: finely diced
+    grams: 80
+    fdcId: 169988
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml fresh lemon juice
+    group: Dressing
+    quantity: 60
+    unit: ml
+    item: fresh lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    group: Dressing
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp dried thyme
+    group: Dressing
+    quantity: 0.25
+    unit: tsp
+    item: dried thyme
+    grams: 0.2
+    milliliters: 1.23223
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp paprika
+    group: Dressing
+    quantity: 0.5
+    unit: tsp
+    item: paprika
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp mustard powder
+    group: Dressing
+    quantity: 0.25
+    unit: tsp
+    item: mustard powder
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 84005972
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste (optional)
+    group: Dressing
+    item: black pepper, to taste
+    note: optional
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 280
+    energyKj: 1170
+    protein_g: 5.3
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 68.4
+    fiber_g: 6.5
+    sugar_g: 30.2
+    sodium_mg: 117
+    availableCarb_g: 61.5
+  glycemic:
+    gi: 48
+    gl: 29
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 8
+    band: high
+    nrf: 74.2
+    nr: 89.1
+    lim: 15
+    penalties:
+      satFat: 0.3
+      freeSugar: 12.9
+      sodium: 1.8
+    coverage: 1
+    energySources:
+      - name: "sweet potatoes"
+        pct: 62
+      - name: "raw honey"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 113
+    vitA: 87
+    vitC: 58
+    copper: 44
+    manganese: 39
+    pantothenicAcid: 37
+    vitB6: 33
+    folate: 26
+    potassium: 23
+    riboflavin: 18
+    thiamin: 17
+    magnesium: 17
+    iron: 13
+    phosphorus: 12
+    niacin: 10
+    calcium: 10
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.823
+    ratios:
+      oligos: 6.406
+      fructose: 8.285
+      polyols: 2.336
+      lactose: 0
+    perServing:
+      fructan_g: 1.2
+      gos_g: 0.081
+      excessFructose_g: 1.243
+      lactose_g: 0
+      sorbitol_g: 0.002
+      mannitol_g: 0.465
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the diced sweet potato in a covered steamer over boiling water for about 8 minutes, until tender but still holding its shape. Let it cool for 2–3 minutes.
+2. Spread the romaine, arugula and spinach over a large platter or in a wide bowl and scatter the sweet potato, cucumber, red onion and celery on top.
+3. Whisk the lemon juice, honey, thyme, paprika and mustard powder together, with black pepper if you like.
+4. Pour the dressing over, toss gently and serve straight away.

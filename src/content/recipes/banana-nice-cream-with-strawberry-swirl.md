@@ -1,0 +1,160 @@
+---
+title: Banana Nice Cream with Strawberry Swirl
+description: Creamy frozen-banana soft-serve rippled with a blended strawberry and date sauce.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/strawberry-nice-cream-recipe.jpg
+imageAlt: Banana Nice Cream with Strawberry Swirl
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/strawberry-nice-cream
+servings: 2
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 4 frozen bananas
+    quantity: 4
+    item: frozen bananas
+    grams: 472
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 250 g strawberries, sliced
+    quantity: 250
+    unit: g
+    item: strawberries
+    note: sliced
+    grams: 250
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 75 g Medjool dates, pitted
+    quantity: 75
+    unit: g
+    item: Medjool dates
+    note: pitted
+    grams: 75
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 ml water (optional)
+    quantity: 60
+    unit: ml
+    item: water
+    note: optional
+    grams: 60.1
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 354
+    energyKj: 1481
+    protein_g: 4.1
+    fat_g: 1.2
+    satFat_g: 0.3
+    carbs_g: 91.6
+    fiber_g: 11.1
+    sugar_g: 59.9
+    sodium_mg: 4
+    availableCarb_g: 80.5
+  glycemic:
+    gi: 50
+    gl: 40
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 54.6
+    nr: 62.6
+    lim: 8
+    penalties:
+      satFat: 0.4
+      freeSugar: 7.6
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "frozen bananas"
+        pct: 59
+      - name: "Medjool dates"
+        pct: 29
+      - name: "strawberries"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 104
+    vitB6: 61
+    manganese: 54
+    copper: 43
+    potassium: 28
+    pantothenicAcid: 25
+    magnesium: 24
+    folate: 21
+    niacin: 17
+    riboflavin: 16
+    thiamin: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.618
+    ratios:
+      oligos: 4.329
+      fructose: 3.75
+      polyols: 0.704
+      lactose: 0
+    perServing:
+      fructan_g: 0.847
+      gos_g: 0.019
+      excessFructose_g: 0.563
+      lactose_g: 0
+      sorbitol_g: 0.141
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend about two-thirds of the strawberries with the dates into a smooth sauce.
+2. Cut the frozen bananas into chunks and pulse them in a food processor, then run it continuously, adding water a spoonful at a time only if needed, until thick and creamy.
+3. Spread the banana cream in a freezer-proof container, drizzle the sauce over it in circles and drag a knife through a few times to marble it without fully mixing.
+4. Freeze for at least 15 minutes to firm up, then scoop into bowls and top with the remaining strawberries and any leftover sauce.

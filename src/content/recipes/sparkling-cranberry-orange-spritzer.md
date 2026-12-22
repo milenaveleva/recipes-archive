@@ -1,0 +1,176 @@
+---
+title: Sparkling Cranberry Orange Spritzer
+description: Cranberry juice and fresh orange juice topped up with sparkling water and finished with cranberries, orange and a sprig of rosemary.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/cranberry-orange-mimosa.jpg
+imageAlt: Sparkling Cranberry Orange Spritzer
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/cranberry-orange-mimosa
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 480 ml cranberry juice
+    quantity: 480
+    unit: ml
+    item: cranberry juice
+    grams: 499
+    milliliters: 480
+    fdcId: 2003594
+    matchConfidence: medium
+    cooking: raw
+  - raw: 480 ml fresh orange juice
+    quantity: 480
+    unit: ml
+    item: fresh orange juice
+    grams: 503.2
+    milliliters: 480
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp raw honey (optional)
+    quantity: 3
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 63.6
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 360 ml sparkling water
+    quantity: 360
+    unit: ml
+    item: sparkling water
+    grams: 360
+    milliliters: 360
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g fresh cranberries, to serve (optional)
+    quantity: 20
+    unit: g
+    item: fresh cranberries, to serve
+    note: optional
+    grams: 20
+    fdcId: 171722
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 orange wedges, to serve (optional)
+    quantity: 4
+    item: orange wedges, to serve
+    note: optional
+    grams: 736
+    fdcId: 169097
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 4 small sprigs rosemary, to serve (optional)
+    quantity: 4
+    unit: small
+    item: sprigs rosemary, to serve
+    note: optional
+    fdcId: 173473
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 146
+    energyKj: 612
+    protein_g: 1
+    fat_g: 0.7
+    satFat_g: 0
+    carbs_g: 35.8
+    fiber_g: 0.5
+    sugar_g: 28.1
+    sodium_mg: 12
+    availableCarb_g: 35.4
+  glycemic:
+    gi: 45
+    gl: 16
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: C
+    points: 5
+    category: beverage
+    version: "2023"
+    coverage: 0.65
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 25.9
+    nr: 64.5
+    lim: 38.6
+    penalties:
+      satFat: 0.2
+      freeSugar: 38.1
+      sodium: 0.3
+    coverage: 0.65
+    energySources:
+      - name: "fresh orange juice"
+        pct: 39
+      - name: "raw honey"
+        pct: 33
+      - name: "cranberry juice"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 71
+    manganese: 13
+    thiamin: 12
+    folate: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.024
+    ratios:
+      oligos: 0.336
+      fructose: 8.856
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.067
+      gos_g: 0
+      excessFructose_g: 1.328
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Stir the cranberry juice, orange juice and honey together in a jug.
+2. Half-fill each glass with the juice and top up with sparkling water.
+3. Garnish with cranberries, an orange wedge and a sprig of rosemary and serve straight away.

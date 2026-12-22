@@ -1,0 +1,293 @@
+---
+title: Smoky Roasted Carrots in Buns
+description: Whole carrots marinated in coconut aminos, garlic, onion and smoked paprika, roasted until tender and served in buns with ketchup, onion, tomato and jalapeño.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/carrot-hot-dogs-recipe.jpg
+imageAlt: Smoky Roasted Carrots in Buns
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/carrot-hot-dogs
+servings: 6
+prepTime: PT40M
+cookTime: PT50M
+totalTime: PT1H30M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 8 medium carrots, peeled and trimmed
+    group: Carrots
+    quantity: 8
+    unit: medium
+    item: carrots
+    note: peeled and trimmed
+    grams: 490
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp coconut aminos
+    group: Carrots
+    quantity: 2
+    unit: tbsp
+    item: coconut aminos
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp raw honey
+    group: Carrots
+    quantity: 1
+    unit: tsp
+    item: raw honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp garlic powder
+    group: Carrots
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp onion powder
+    group: Carrots
+    quantity: 1
+    unit: tsp
+    item: onion powder
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp smoked paprika
+    group: Carrots
+    quantity: 0.25
+    unit: tsp
+    item: smoked paprika
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp ground mustard seed
+    group: Carrots
+    quantity: 0.25
+    unit: tsp
+    item: ground mustard seed
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 170929
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 ml lemon juice
+    group: Carrots
+    quantity: 10
+    unit: ml
+    item: lemon juice
+    grams: 10.3
+    milliliters: 10
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ tsp sea salt (optional)
+    group: Carrots
+    quantity: 0.25
+    unit: tsp
+    item: sea salt
+    note: optional
+    grams: 1.5
+    milliliters: 1.23223
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 120 ml water
+    group: Carrots
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 8 gluten-free hot-dog buns
+    group: Carrots
+    quantity: 8
+    item: gluten-free hot-dog buns
+    grams: 400
+    fdcId: 9000174
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 tbsp ketchup
+    group: Toppings
+    quantity: 4
+    unit: tbsp
+    item: ketchup
+    grams: 60
+    milliliters: 59.1472
+    fdcId: 168556
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g red onion, diced
+    group: Toppings
+    quantity: 40
+    unit: g
+    item: red onion
+    note: diced
+    grams: 40
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 90 g tomato, diced
+    group: Toppings
+    quantity: 90
+    unit: g
+    item: tomato
+    note: diced
+    grams: 90
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g jalapeño, sliced
+    group: Toppings
+    quantity: 15
+    unit: g
+    item: jalapeño
+    note: sliced
+    grams: 15
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 g chives, chopped
+    group: Toppings
+    quantity: 5
+    unit: g
+    item: chives
+    note: chopped
+    grams: 5
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 249
+    energyKj: 1040
+    protein_g: 4.2
+    fat_g: 6.7
+    satFat_g: 0.5
+    carbs_g: 48.1
+    fiber_g: 4.6
+    sugar_g: 13.3
+    sodium_mg: 666
+    availableCarb_g: 43.4
+  glycemic:
+    gi: 58
+    gl: 25
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 15
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.12
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39.3
+    nr: 56.4
+    lim: 17.2
+    penalties:
+      satFat: 1
+      freeSugar: 4.5
+      sodium: 11.6
+    coverage: 0.63
+    energySources:
+      - name: "gluten-free hot-dog buns"
+        pct: 73
+      - name: "carrots"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 74
+    vitC: 12
+    vitK: 12
+    vitB6: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 19
+    ultraProcessedPct: 77.1
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.34
+    ratios:
+      oligos: 5.497
+      fructose: 0.813
+      polyols: 0.873
+      lactose: 0
+    perServing:
+      fructan_g: 1.038
+      gos_g: 0.17
+      excessFructose_g: 0.122
+      lactose_g: 0
+      sorbitol_g: 0.011
+      mannitol_g: 0.163
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
+---
+
+## Method
+
+1. Lay the carrots in a small baking dish.
+2. Whisk the coconut aminos, honey, garlic powder, onion powder, smoked paprika, mustard, lemon juice, salt and water together and pour over the carrots. Cover and leave to marinate for at least 30 minutes.
+3. Heat the oven to 215°C (420°F). Roast the covered dish for 30 minutes, then uncover and roast for 20 minutes more until the carrots are just tender.
+4. Tuck each carrot into a bun, add the toppings and serve straight away.
+
+## Tips
+
+- Vegetable broth can replace the water in the marinade.
+- Cilantro works in place of chives.

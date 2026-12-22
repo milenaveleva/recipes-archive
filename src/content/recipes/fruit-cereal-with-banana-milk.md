@@ -1,0 +1,165 @@
+---
+title: Fruit Cereal with Banana Milk
+description: A bowl of mixed berries and mango with a creamy blended banana "milk" poured over, finished with a few dried mulberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/fruit-cereal.jpg
+imageAlt: Fruit Cereal with Banana Milk
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/fruit-cereal
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 150 g mixed berries
+    quantity: 150
+    unit: g
+    item: mixed berries
+    grams: 150
+    fdcId: 9000167
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 mango, diced
+    quantity: 1
+    item: mango
+    note: diced
+    grams: 200
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 banana
+    quantity: 1
+    item: banana
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 frozen banana
+    quantity: 1
+    item: frozen banana
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp dried mulberries (optional)
+    quantity: 1
+    unit: tbsp
+    item: dried mulberries
+    note: optional
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 9000150
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 431
+    energyKj: 1802
+    protein_g: 6.1
+    fat_g: 2.1
+    satFat_g: 0.4
+    carbs_g: 108.1
+    fiber_g: 15.8
+    sugar_g: 71.7
+    sodium_mg: 10
+    availableCarb_g: 92.3
+  glycemic:
+    gi: 52
+    gl: 48
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 81
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 78.4
+    nr: 79.1
+    lim: 0.6
+    penalties:
+      satFat: 0.5
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 0.99
+    energySources:
+      - name: "mango"
+        pct: 28
+      - name: "banana"
+        pct: 24
+      - name: "frozen banana"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 157
+    manganese: 85
+    vitB6: 68
+    copper: 54
+    folate: 44
+    pantothenicAcid: 31
+    potassium: 30
+    vitE: 25
+    magnesium: 25
+    niacin: 21
+    riboflavin: 20
+    iron: 16
+    vitA: 13
+    thiamin: 13
+    vitK: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 40.921
+    ratios:
+      oligos: 4.164
+      fructose: 38.839
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.833
+      gos_g: 0
+      excessFructose_g: 5.826
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the berries and mango in a bowl.
+2. Blend the fresh and frozen bananas with 1 cup of water until smooth and creamy.
+3. Pour the banana milk over the fruit, scatter with mulberries and eat straight away.

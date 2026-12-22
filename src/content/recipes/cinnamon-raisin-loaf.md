@@ -1,0 +1,232 @@
+---
+title: Cinnamon Raisin Loaf
+description: A soft, sliceable gluten-free loaf of oat and millet flour with tapioca, flax, applesauce, cinnamon and plump raisins.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/cinnamon-raisin-bread.jpg
+imageAlt: Cinnamon Raisin Loaf
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/cinnamon-raisin-bread
+servings: 10
+prepTime: PT25M
+cookTime: PT1H
+totalTime: PT1H25M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 tbsp ground flaxseeds
+    quantity: 3
+    unit: tbsp
+    item: ground flaxseeds
+    grams: 21
+    milliliters: 44.3604
+    fdcId: 169414
+    matchConfidence: medium
+    cooking: baked
+  - raw: 120 ml water
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: ½ cup applesauce, unsweetened
+    quantity: 0.5
+    unit: cup
+    item: applesauce
+    note: unsweetened
+    grams: 122
+    milliliters: 118.294
+    fdcId: 171695
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ cup raw honey
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 84.8
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 420 ml water
+    quantity: 420
+    unit: ml
+    item: water
+    grams: 420.7
+    milliliters: 420
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 3 cups oat flour
+    quantity: 3
+    unit: cups
+    item: oat flour
+    grams: 276
+    milliliters: 709.764
+    fdcId: 89030190
+    matchConfidence: high
+    cooking: baked
+  - raw: ¾ cup millet flour
+    quantity: 0.75
+    unit: cup
+    item: millet flour
+    grams: 90
+    milliliters: 177.441
+    fdcId: 172023
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ cups tapioca starch
+    quantity: 1.5
+    unit: cups
+    item: tapioca starch
+    grams: 180
+    milliliters: 354.882
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1½ tbsp baking powder
+    quantity: 1.5
+    unit: tbsp
+    item: baking powder
+    grams: 20.7
+    milliliters: 22.1802
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp ground cinnamon
+    quantity: 1
+    unit: tbsp
+    item: ground cinnamon
+    grams: 7.8
+    milliliters: 14.7868
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 70 g raisins
+    quantity: 70
+    unit: g
+    item: raisins
+    grams: 70
+    fdcId: 168165
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 269
+    energyKj: 1126
+    protein_g: 5.1
+    fat_g: 3.3
+    satFat_g: 0.5
+    carbs_g: 58.6
+    fiber_g: 4.3
+    sugar_g: 13.1
+    sodium_mg: 6
+    availableCarb_g: 54.3
+  glycemic:
+    gi: 61
+    gl: 33
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 34
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 22
+    nr: 28.4
+    lim: 6.4
+    penalties:
+      satFat: 0.9
+      freeSugar: 5.4
+      sodium: 0.1
+    coverage: 0.79
+    energySources:
+      - name: "oat flour"
+        pct: 40
+      - name: "tapioca starch"
+        pct: 22
+      - name: "millet flour"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 53
+    selenium: 26
+    copper: 25
+    phosphorus: 23
+    magnesium: 16
+    thiamin: 13
+    iron: 13
+    zinc: 11
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.284
+    ratios:
+      oligos: 0.986
+      fructose: 7.791
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.183
+      gos_g: 0.105
+      excessFructose_g: 1.169
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a loaf tin with baking paper.
+2. Stir the flaxseed into the 120 ml water and leave for 5 minutes to thicken.
+3. Whisk the flax mixture with the applesauce, honey and remaining water in a bowl.
+4. Add the oat flour, millet flour, tapioca starch, baking powder and cinnamon and stir until evenly mixed, then fold in the raisins. Leave the batter to rest for 15 minutes.
+5. Pour it gently into the tin, keeping as many air bubbles as possible, and bake for 50–60 minutes until a skewer comes out clean.
+6. Turn the loaf out straight away, peel off the paper and cool completely on a rack before slicing.

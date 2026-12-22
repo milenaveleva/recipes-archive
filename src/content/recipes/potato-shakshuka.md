@@ -1,0 +1,268 @@
+---
+title: Potato Shakshuka
+description: Baby potatoes simmered in a spiced pepper and tomato sauce with cumin, coriander and paprika, finished with fresh parsley and cilantro.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/shakshuka-tunisian-middle-eastern-recipe.jpg
+imageAlt: Potato Shakshuka
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/shakshuka
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Middle Eastern
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 8 baby potatoes, peeled
+    quantity: 8
+    item: baby potatoes
+    note: peeled
+    grams: 480
+    fdcId: 170027
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 cup onion, diced
+    quantity: 1
+    unit: cup
+    item: onion
+    note: diced
+    grams: 160
+    milliliters: 236.588
+    fdcId: 170000
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 cup red bell pepper, diced
+    quantity: 1
+    unit: cup
+    item: red bell pepper
+    note: diced
+    grams: 150
+    milliliters: 236.588
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 cloves garlic, minced
+    quantity: 2
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1½ tsp ground cumin
+    quantity: 1.5
+    unit: tsp
+    item: ground cumin
+    grams: 3.2
+    milliliters: 7.39338
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp ground coriander
+    quantity: 0.5
+    unit: tsp
+    item: ground coriander
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1½ tsp paprika
+    quantity: 1.5
+    unit: tsp
+    item: paprika
+    grams: 3.4
+    milliliters: 7.39338
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ tsp red pepper flakes
+    quantity: 0.25
+    unit: tsp
+    item: red pepper flakes
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: high
+    cooking: boiled
+  - raw: 540 g tomatoes, diced
+    quantity: 540
+    unit: g
+    item: tomatoes
+    note: diced
+    grams: 540
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ cup water
+    quantity: 0.25
+    unit: cup
+    item: water
+    grams: 59.3
+    milliliters: 59.147
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp tomato paste
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 g parsley, fresh, to serve
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh, to serve
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 g cilantro, fresh, to serve
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, to serve
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 162
+    energyKj: 678
+    protein_g: 5.4
+    fat_g: 0.9
+    satFat_g: 0.2
+    carbs_g: 36.3
+    fiber_g: 5.3
+    sugar_g: 8.7
+    sodium_mg: 23
+    availableCarb_g: 30.6
+  glycemic:
+    gi: 57
+    gl: 17
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 66
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.25
+  balance:
+    score: 9
+    band: excellent
+    nrf: 122.2
+    nr: 123.6
+    lim: 1.4
+    penalties:
+      satFat: 0.5
+      freeSugar: 0.3
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "baby potatoes"
+        pct: 58
+      - name: "tomatoes"
+        pct: 15
+      - name: "onion"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 83
+    vitK: 67
+    vitB6: 42
+    copper: 31
+    potassium: 22
+    manganese: 22
+    vitA: 17
+    niacin: 17
+    iron: 16
+    thiamin: 15
+    vitE: 14
+    magnesium: 14
+    folate: 13
+    riboflavin: 12
+    phosphorus: 11
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.874
+    ratios:
+      oligos: 8.124
+      fructose: 1.414
+      polyols: 0.086
+      lactose: 0
+    perServing:
+      fructan_g: 1.538
+      gos_g: 0.087
+      excessFructose_g: 0.212
+      lactose_g: 0
+      sorbitol_g: 0.017
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the potatoes over boiling water, covered, for 10–15 minutes until nearly tender.
+2. Meanwhile, cook the onion and bell pepper in a non-stick ceramic skillet over medium-high heat for 3–5 minutes, until the onion turns translucent.
+3. Stir in the garlic, cumin, coriander, paprika and chili flakes and cook for 1–2 minutes more.
+4. Add the tomatoes, water and tomato paste, bring to a simmer and cook for 5 minutes.
+5. Nestle the potatoes into the sauce, cover and cook for 5–10 minutes until they are completely tender.
+6. Scatter with parsley and cilantro and serve hot from the pan.
+
+## Tips
+
+- Orange or yellow peppers work as well as red.
+- Vegetable broth can replace the water for a deeper sauce.

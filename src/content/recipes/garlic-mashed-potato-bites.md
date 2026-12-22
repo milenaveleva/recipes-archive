@@ -1,0 +1,220 @@
+---
+title: Garlic Mashed Potato Bites
+description: Baked bites of smooth mashed potato blended with whole steamed garlic, cassava flour, parsley and thyme.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/garlic-potato-bites.jpg
+imageAlt: Garlic Mashed Potato Bites
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/garlic-mashed-potato-bites
+servings: 12
+cookTime: PT1H10M
+totalTime: PT1H10M
+cuisine: American
+course: Appetizer
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 900 g yellow potatoes, peeled and chopped
+    quantity: 900
+    unit: g
+    item: yellow potatoes
+    note: peeled and chopped
+    grams: 900
+    fdcId: 2346403
+    matchConfidence: medium
+    cooking: baked
+  - raw: 100 g garlic (2 whole bulbs)
+    quantity: 100
+    unit: g
+    item: garlic
+    note: 2 whole bulbs
+    grams: 100
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ cup vegetable broth
+    quantity: 0.25
+    unit: cup
+    item: vegetable broth
+    grams: 60
+    milliliters: 59.147
+    fdcId: 9000130
+    matchConfidence: high
+    cooking: baked
+    proxyOk: true
+  - raw: ¾ cup cassava flour
+    quantity: 0.75
+    unit: cup
+    item: cassava flour
+    grams: 98
+    milliliters: 177.441
+    fdcId: 87006184
+    matchConfidence: medium
+    cooking: baked
+  - raw: 8 g parsley, fresh, chopped
+    quantity: 8
+    unit: g
+    item: parsley
+    note: fresh, chopped
+    grams: 8
+    fdcId: 170416
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp onion powder
+    quantity: 2
+    unit: tsp
+    item: onion powder
+    grams: 4.6
+    milliliters: 9.85784
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp garlic powder
+    quantity: 2
+    unit: tsp
+    item: garlic powder
+    grams: 6.5
+    milliliters: 9.85784
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp thyme leaves, fresh
+    quantity: 2
+    unit: tsp
+    item: thyme leaves
+    note: fresh
+    grams: 2
+    milliliters: 9.85784
+    fdcId: 173470
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp sea salt (optional)
+    quantity: 0.5
+    unit: tsp
+    item: sea salt
+    note: optional
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 95
+    energyKj: 396
+    protein_g: 2.1
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 21.8
+    fiber_g: 11.3
+    sugar_g: 0.7
+    sodium_mg: 102
+    availableCarb_g: 10.5
+  glycemic:
+    gi: 62
+    gl: 6
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 0.25
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.22
+  balance:
+    score: 8
+    band: high
+    nrf: 80.5
+    nr: 85.6
+    lim: 5.1
+    penalties:
+      satFat: 0.4
+      freeSugar: 0
+      sodium: 4.7
+    coverage: 0.25
+    energySources:
+      - name: "yellow potatoes"
+        pct: 57
+      - name: "cassava flour"
+        pct: 28
+      - name: "garlic"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 17
+    copper: 15
+    vitB6: 13
+    manganese: 13
+    vitK: 10
+  processing:
+    minimallyProcessedPct: 99.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.215
+    ratios:
+      oligos: 9.888
+      fructose: 0.653
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.93
+      gos_g: 0.048
+      excessFructose_g: 0.098
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Scrub the garlic bulbs, then steam them with the potatoes for 30 minutes. Mash the potatoes straight away, while hot, until very smooth.
+2. Halve the garlic bulbs across, squeeze the soft cloves out of their skins and mash them into the potato.
+3. Heat the oven to 200°C (400°F) and line a baking sheet with baking paper.
+4. Mix the warm mash with the broth, cassava flour, parsley, onion powder, garlic powder, thyme and salt until smooth.
+5. Scoop into 12 mounds on the sheet and shape them gently into balls.
+6. Bake for 30–35 minutes until set and golden underneath. Cool for 5 minutes before serving.
+
+## Tips
+
+- Cassava flours vary by brand; if the bites spread, try another brand.
+- Water works in place of the broth.
+- Keep leftovers in the fridge for up to 3 days and reheat covered in the oven.

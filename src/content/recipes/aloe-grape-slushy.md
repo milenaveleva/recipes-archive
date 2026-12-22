@@ -1,0 +1,140 @@
+---
+title: Aloe Grape Slushy
+description: Frozen dark grapes blended with fresh aloe gel into a thick, icy slush.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/aloe-grape-slushy.jpg
+imageAlt: Aloe Grape Slushy
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/aloe-grape-slushy
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 30 g fresh aloe gel (from a 5 cm piece of leaf)
+    quantity: 30
+    unit: g
+    item: fresh aloe gel
+    note: from a 5 cm piece of leaf
+    grams: 30
+    fdcId: 9000178
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 300 g frozen seedless black grapes
+    quantity: 300
+    unit: g
+    item: frozen seedless black grapes
+    grams: 300
+    fdcId: 83140323
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 30 ml water
+    quantity: 30
+    unit: ml
+    item: water
+    grams: 30
+    milliliters: 30
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 111
+    energyKj: 466
+    protein_g: 0.9
+    fat_g: 0.2
+    satFat_g: 0.1
+    carbs_g: 27.6
+    fiber_g: 2
+    sugar_g: 25.5
+    sodium_mg: 3
+    availableCarb_g: 25.2
+  glycemic:
+    gi: 59
+    gl: 15
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: D
+    points: 9
+    category: beverage
+    version: "2023"
+    coverage: 0.92
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 14.9
+    nr: 26.8
+    lim: 11.9
+    penalties:
+      satFat: 0.3
+      freeSugar: 11.5
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "frozen seedless black grapes"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 17
+    thiamin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.112
+    ratios:
+      oligos: 0.224
+      fructose: 16
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.045
+      gos_g: 0
+      excessFructose_g: 2.4
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Fillet the aloe leaf and scoop out the clear gel.
+2. Blend the gel and frozen grapes until smooth and slushy, adding the water only if the blender needs it.
+3. Serve at once.
+
+## Tips
+
+- Use up to a 10 cm piece of aloe leaf for a stronger aloe flavour.

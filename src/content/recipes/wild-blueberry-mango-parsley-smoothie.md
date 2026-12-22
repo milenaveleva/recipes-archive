@@ -1,0 +1,200 @@
+---
+title: Wild Blueberry, Mango & Parsley Smoothie
+description: A thick purple smoothie of wild blueberries, mango and apple with a big handful of parsley, a radish and a hint of mustard.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/extractor-smoothie-recipe-photo.jpg
+imageAlt: Wild Blueberry, Mango & Parsley Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/extractor-smoothie
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 red apple, chopped
+    quantity: 1
+    item: red apple
+    note: chopped
+    grams: 182
+    fdcId: 171688
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 155 g wild blueberries, frozen or fresh
+    quantity: 155
+    unit: g
+    item: wild blueberries
+    note: frozen or fresh
+    grams: 155
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 165 g mango, fresh or frozen
+    quantity: 165
+    unit: g
+    item: mango
+    note: fresh or frozen
+    grams: 165
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 g parsley, fresh
+    quantity: 60
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 60
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 radish
+    quantity: 1
+    item: radish
+    grams: 15
+    fdcId: 169276
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tsp ground mustard seed
+    quantity: 1
+    unit: tsp
+    item: ground mustard seed
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 170929
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 cup water
+    quantity: 1
+    unit: cup
+    item: water
+    grams: 240
+    milliliters: 236.588
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 316
+    energyKj: 1323
+    protein_g: 4.2
+    fat_g: 2.4
+    satFat_g: 0.4
+    carbs_g: 76.2
+    fiber_g: 16.3
+    sugar_g: 56.2
+    sodium_mg: 53
+    availableCarb_g: 58.5
+  glycemic:
+    gi: 47
+    gl: 27
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 72
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.8
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 109
+    nr: 119.2
+    lim: 10.2
+    penalties:
+      satFat: 0.6
+      freeSugar: 8.9
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "mango"
+        pct: 31
+      - name: "red apple"
+        pct: 30
+      - name: "wild blueberries"
+        pct: 28
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 829
+    manganese: 208
+    vitC: 170
+    folate: 44
+    copper: 41
+    vitA: 39
+    iron: 30
+    vitB6: 22
+    niacin: 20
+    potassium: 20
+    magnesium: 19
+    zinc: 19
+    vitE: 18
+    thiamin: 17
+    riboflavin: 16
+    pantothenicAcid: 14
+    calcium: 13
+    selenium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 78.342
+    ratios:
+      oligos: 0.064
+      fructose: 75.399
+      polyols: 2.911
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0.013
+      excessFructose_g: 11.31
+      lactose_g: 0
+      sorbitol_g: 0.567
+      mannitol_g: 0.015
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
+---
+
+## Method
+
+1. Put everything except the water in a blender and blend until smooth.
+2. Add water a little at a time if you want it thinner, then drink straight away.
+
+## Tips
+
+- A banana can replace the mango, and ripe pears the apple.
+- Start with half the mustard or parsley if the flavour is strong for you.
+- Coconut water or apple juice can stand in for the water.

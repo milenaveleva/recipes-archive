@@ -1,0 +1,353 @@
+---
+title: Zucchini Lasagna Soup
+description: A rich tomato and herb soup with silky zucchini ribbons, topped with a smooth potato "cheese" and a savoury browned mushroom mince.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/zucchini-lasagna-soup.jpg
+imageAlt: Zucchini Lasagna Soup
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/zucchini-lasagna-soup
+servings: 2
+prepTime: PT25M
+cookTime: PT40M
+totalTime: PT1H5M
+cuisine: Italian
+course: Soup
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 160 g onion, diced
+    group: Soup
+    quantity: 160
+    unit: g
+    item: onion
+    note: diced
+    grams: 160
+    fdcId: 170000
+    matchConfidence: high
+    cooking: boiled
+  - raw: 6 cloves garlic, finely chopped
+    group: Soup
+    quantity: 6
+    unit: cloves
+    item: garlic
+    note: finely chopped
+    grams: 18
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp tomato paste
+    group: Soup
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1.2 l vegetable broth
+    group: Soup
+    quantity: 1.2
+    unit: l
+    item: vegetable broth
+    grams: 1200
+    milliliters: 1200
+    fdcId: 9000130
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: 3 cups crushed tomatoes
+    group: Soup
+    quantity: 3
+    unit: cups
+    item: crushed tomatoes
+    grams: 726
+    milliliters: 709.764
+    fdcId: 170501
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 27 g dry-packed sun-dried tomatoes
+    group: Soup
+    quantity: 27
+    unit: g
+    item: dry-packed sun-dried tomatoes
+    grams: 27
+    fdcId: 168567
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp dried oregano
+    group: Soup
+    quantity: 1
+    unit: tbsp
+    item: dried oregano
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp dried basil
+    group: Soup
+    quantity: 2
+    unit: tsp
+    item: dried basil
+    grams: 1.4
+    milliliters: 9.85784
+    fdcId: 171317
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp red pepper flakes
+    group: Soup
+    quantity: 0.5
+    unit: tsp
+    item: red pepper flakes
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 medium zucchini, cut into ribbons
+    group: Soup
+    quantity: 1
+    unit: medium
+    item: zucchini
+    note: cut into ribbons
+    grams: 200
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 12 g basil leaves, fresh, to serve
+    group: Soup
+    quantity: 12
+    unit: g
+    item: basil leaves
+    note: fresh, to serve
+    grams: 12
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 300 g potatoes, finely diced
+    group: Potato cheese
+    quantity: 300
+    unit: g
+    item: potatoes
+    note: finely diced
+    grams: 300
+    fdcId: 170026
+    matchConfidence: high
+    cooking: steamed
+  - raw: 2 tbsp onion powder
+    group: Potato cheese
+    quantity: 2
+    unit: tbsp
+    item: onion powder
+    grams: 13.8
+    milliliters: 29.5736
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp garlic powder
+    group: Potato cheese
+    quantity: 2
+    unit: tsp
+    item: garlic powder
+    grams: 6.5
+    milliliters: 9.85784
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: 280 g mushrooms, finely diced
+    group: Mushroom mince
+    quantity: 280
+    unit: g
+    item: mushrooms
+    note: finely diced
+    grams: 280
+    fdcId: 169251
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ tsp garlic powder
+    group: Mushroom mince
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp onion powder
+    group: Mushroom mince
+    quantity: 0.5
+    unit: tsp
+    item: onion powder
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp paprika
+    group: Mushroom mince
+    quantity: 0.5
+    unit: tsp
+    item: paprika
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp tomato paste
+    group: Mushroom mince
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: fried
+  - raw: 15 ml lemon juice, freshly squeezed
+    group: Mushroom mince
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    note: freshly squeezed
+    grams: 15
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 460
+    energyKj: 1923
+    protein_g: 20.7
+    fat_g: 2.8
+    satFat_g: 0.6
+    carbs_g: 100.1
+    fiber_g: 19.9
+    sugar_g: 38.6
+    sodium_mg: 1068
+    availableCarb_g: 80.2
+  glycemic:
+    gi: 45
+    gl: 36
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 29
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.41
+  balance:
+    score: 9
+    band: excellent
+    nrf: 93.7
+    nr: 106
+    lim: 12.3
+    penalties:
+      satFat: 0.6
+      freeSugar: 1.6
+      sodium: 10.1
+    coverage: 1
+    energySources:
+      - name: "crushed tomatoes"
+        pct: 25
+      - name: "potatoes"
+        pct: 25
+      - name: "dry-packed sun-dried tomatoes"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 199
+    vitC: 104
+    vitB6: 102
+    manganese: 88
+    niacin: 84
+    riboflavin: 79
+    pantothenicAcid: 78
+    potassium: 77
+    vitK: 69
+    iron: 61
+    thiamin: 60
+    magnesium: 52
+    vitE: 45
+    phosphorus: 41
+    selenium: 40
+    folate: 35
+    zinc: 34
+    choline: 25
+    calcium: 22
+    vitA: 13
+  processing:
+    minimallyProcessedPct: 63.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 57.697
+    ratios:
+      oligos: 45.523
+      fructose: 18.575
+      polyols: 5.774
+      lactose: 0
+    perServing:
+      fructan_g: 8.538
+      gos_g: 0.566
+      excessFructose_g: 2.786
+      lactose_g: 0
+      sorbitol_g: 0.124
+      mannitol_g: 2.186
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Set a large non-stick soup pot over medium-high heat, add a splash of water and cook the onion for 3–5 minutes until soft.
+2. Stir in the garlic and 2 tbsp tomato paste and cook for 2–3 minutes more, until the paste darkens.
+3. Pour in the broth, then add the crushed and sun-dried tomatoes, oregano, dried basil and chilli flakes. Bring to a simmer and cook uncovered for 20–30 minutes.
+4. Meanwhile, steam the potatoes over a few centimetres of boiling water for 15–20 minutes until soft. Blend them with the 2 tbsp onion powder and 2 tsp garlic powder into a smooth, thick cream.
+5. For the mushroom mince, cook the mushrooms in a dry non-stick frying pan over medium-high heat for 5–8 minutes until soft. Add the remaining garlic and onion powder, paprika, 2 tbsp tomato paste and lemon juice and cook for 1–2 minutes more, until the pan is dry and the mushrooms are browned.
+6. Drop the zucchini ribbons into the soup and simmer for 3–5 minutes until tender.
+7. Ladle into two bowls and top each with spoonfuls of the potato cheese, the mushroom mince and fresh basil.
+
+## Tips
+
+- Water works in place of the broth, with a lighter flavour.
+- 4 cups diced fresh tomatoes can replace the crushed tomatoes.

@@ -1,0 +1,147 @@
+---
+title: Cilantro, Lettuce & Apple Juice Shot
+description: A small green shot pressed from cilantro and leaf lettuce, with a radish for bite and half an apple for sweetness.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Exposure-to-Toxic-Fragrances.jpg
+imageAlt: Cilantro, Lettuce & Apple Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/toxic-fragrances-exposure
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 radish
+    quantity: 1
+    item: radish
+    grams: 9
+    fdcId: 169276
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 50 g green leaf lettuce, roughly chopped
+    quantity: 50
+    unit: g
+    item: green leaf lettuce
+    note: roughly chopped
+    grams: 50
+    fdcId: 169249
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 30 g cilantro, fresh
+    quantity: 30
+    unit: g
+    item: cilantro
+    note: fresh
+    grams: 30
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: ½ apple
+    quantity: 0.5
+    item: apple
+    grams: 90
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 37
+    energyKj: 156
+    protein_g: 1.1
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 8
+    fiber_g: 0.3
+    sugar_g: 6.8
+    sodium_mg: 21
+    availableCarb_g: 7.2
+  glycemic:
+    gi: 34
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: B
+    points: 0
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 113.2
+    nr: 152.5
+    lim: 39.3
+    penalties:
+      satFat: 0.4
+      freeSugar: 36.4
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "apple"
+        pct: 77
+      - name: "green leaf lettuce"
+        pct: 11
+      - name: "cilantro"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 87
+    vitA: 21
+    vitC: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.126
+    ratios:
+      oligos: 0.094
+      fructose: 14.103
+      polyols: 0.976
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0.019
+      excessFructose_g: 2.116
+      lactose_g: 0
+      sorbitol_g: 0.189
+      mannitol_g: 0.006
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Feed the ingredients through a juicer one at a time, in the order listed.
+2. Pour into a small glass and drink straight away.

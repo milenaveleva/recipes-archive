@@ -1,0 +1,161 @@
+---
+title: Apricot Bars
+description: Chewy no-bake bars of dried apricots, dates, almonds and coconut, pressed into a tray and chilled before slicing.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/apricot-bars-recipe.jpg
+imageAlt: Apricot Bars
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/apricot-bars
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Snack
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 130 g dried apricots
+    quantity: 130
+    unit: g
+    item: dried apricots
+    grams: 130
+    fdcId: 173941
+    matchConfidence: high
+    cooking: raw
+  - raw: 75 g Medjool dates, pitted
+    quantity: 75
+    unit: g
+    item: Medjool dates
+    note: pitted
+    grams: 75
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 70 g almonds
+    quantity: 70
+    unit: g
+    item: almonds
+    grams: 70
+    fdcId: 170567
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g shredded coconut, unsweetened
+    quantity: 20
+    unit: g
+    item: shredded coconut
+    note: unsweetened
+    grams: 20
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 529
+    energyKj: 2214
+    protein_g: 11
+    fat_g: 24.3
+    satFat_g: 7.1
+    carbs_g: 78.7
+    fiber_g: 13.3
+    sugar_g: 61.9
+    sodium_mg: 11
+    availableCarb_g: 57.1
+  glycemic:
+    gi: 45
+    gl: 26
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.9
+    nr: 48.7
+    lim: 6.8
+    penalties:
+      satFat: 6.7
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "almonds"
+        pct: 38
+      - name: "dried apricots"
+        pct: 30
+      - name: "Medjool dates"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 89
+    vitE: 79
+    manganese: 57
+    riboflavin: 37
+    magnesium: 34
+    potassium: 28
+    niacin: 23
+    iron: 21
+    phosphorus: 21
+    pantothenicAcid: 18
+    vitB6: 16
+    zinc: 16
+    vitA: 13
+    calcium: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.117
+    ratios:
+      oligos: 5.674
+      fructose: 0
+      polyols: 9.28
+      lactose: 0
+    perServing:
+      fructan_g: 1.04
+      gos_g: 0.203
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 1.856
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Process everything in a food processor until it clumps together.
+2. Line a tray with parchment and press the mixture into an even rectangle about 1 cm thick.
+3. Freeze for at least 30 minutes, then cut into bars.
+
+## Tips
+
+- Keep the bars in the fridge for up to a week, or frozen in an airtight box for up to a month.

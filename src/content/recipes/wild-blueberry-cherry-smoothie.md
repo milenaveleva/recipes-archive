@@ -1,0 +1,166 @@
+---
+title: Wild Blueberry & Cherry Smoothie
+description: Banana and sweet cherries blended with orange juice and a spoonful of wild blueberry powder.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/blueberry-cherry-smoothie.jpg
+imageAlt: Wild Blueberry & Cherry Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/wild-blueberry-cherry-smoothie
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 bananas, fresh or frozen
+    quantity: 2
+    item: bananas
+    note: fresh or frozen
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 155 g pitted cherries, fresh or frozen
+    quantity: 155
+    unit: g
+    item: pitted cherries
+    note: fresh or frozen
+    grams: 155
+    fdcId: 171719
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tbsp wild blueberry powder
+    quantity: 1
+    unit: tbsp
+    item: wild blueberry powder
+    grams: 7
+    milliliters: 14.7868
+    fdcId: 9000153
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+    prep: blended
+  - raw: 120 ml freshly squeezed orange juice
+    quantity: 120
+    unit: ml
+    item: freshly squeezed orange juice
+    grams: 120
+    milliliters: 120
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 120 ml water
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 194
+    energyKj: 812
+    protein_g: 2.7
+    fat_g: 0.7
+    satFat_g: 0.2
+    carbs_g: 48.6
+    fiber_g: 6
+    sugar_g: 31
+    sodium_mg: 3
+    availableCarb_g: 42.6
+  glycemic:
+    gi: 49
+    gl: 21
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: D
+    points: 7
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 49.1
+    nr: 61.5
+    lim: 12.4
+    penalties:
+      satFat: 0.5
+      freeSugar: 11.9
+      sodium: 0.1
+    coverage: 0.99
+    energySources:
+      - name: "bananas"
+        pct: 54
+      - name: "pitted cherries"
+        pct: 25
+      - name: "freshly squeezed orange juice"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 55
+    vitB6: 29
+    copper: 19
+    potassium: 16
+    manganese: 16
+    pantothenicAcid: 13
+    folate: 11
+    magnesium: 11
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.037
+    ratios:
+      oligos: 3.267
+      fructose: 2.073
+      polyols: 6.33
+      lactose: 0
+    perServing:
+      fructan_g: 0.653
+      gos_g: 0
+      excessFructose_g: 0.311
+      lactose_g: 0
+      sorbitol_g: 1.266
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put everything in a blender and blend on high until completely smooth, adding the water gradually until it moves freely.
+2. Pour into two glasses and serve.

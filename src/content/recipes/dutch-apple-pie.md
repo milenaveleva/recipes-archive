@@ -1,0 +1,301 @@
+---
+title: Dutch Apple Pie
+description: An oat-flour crust packed with cinnamon apple slices under a crumbly oat topping, sweetened with honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/dutch-apple-pie.jpg
+imageAlt: Dutch Apple Pie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/dutch-apple-pie
+servings: 6
+prepTime: PT45M
+cookTime: PT1H
+totalTime: PT1H45M
+cuisine: Dutch
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 tbsp ground flaxseed
+    group: Crust
+    quantity: 3
+    unit: tbsp
+    item: ground flaxseed
+    grams: 21
+    milliliters: 44.3604
+    fdcId: 2262075
+    matchConfidence: high
+    cooking: baked
+  - raw: ⅓ cup applesauce
+    group: Crust
+    quantity: 0.333
+    unit: cup
+    item: applesauce
+    grams: 81
+    milliliters: 78.783804
+    fdcId: 85000628
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ cup raw honey
+    group: Crust
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 170
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 5½ tbsp extra virgin olive oil
+    group: Crust
+    quantity: 5.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 74.3
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ cups gluten-free oat flour
+    group: Crust
+    quantity: 1.5
+    unit: cups
+    item: gluten-free oat flour
+    grams: 156
+    milliliters: 354.882
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ cup brown rice flour
+    group: Crust
+    quantity: 0.5
+    unit: cup
+    item: brown rice flour
+    grams: 79
+    milliliters: 118.294
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp tapioca flour
+    group: Crust
+    quantity: 3
+    unit: tbsp
+    item: tapioca flour
+    grams: 24
+    milliliters: 44.3604
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ cup gluten-free oat flour
+    group: Crumble topping
+    quantity: 0.75
+    unit: cup
+    item: gluten-free oat flour
+    grams: 78
+    milliliters: 177.441
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: ⅓ cup brown rice flour
+    group: Crumble topping
+    quantity: 0.333
+    unit: cup
+    item: brown rice flour
+    grams: 53
+    milliliters: 78.783804
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp raw honey
+    group: Crumble topping
+    quantity: 3
+    unit: tbsp
+    item: raw honey
+    grams: 63
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Crumble topping
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 880 g apples, peeled, cored and sliced
+    group: Filling
+    quantity: 880
+    unit: g
+    item: apples
+    note: peeled, cored and sliced
+    grams: 880
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ cup raw honey
+    group: Filling
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 170
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp potato starch
+    group: Filling
+    quantity: 2
+    unit: tbsp
+    item: potato starch
+    grams: 20
+    milliliters: 29.5736
+    fdcId: 92005020
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp ground cinnamon
+    group: Filling
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 15 ml lemon juice
+    group: Filling
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 719
+    energyKj: 3009
+    protein_g: 8.6
+    fat_g: 22.7
+    satFat_g: 3.3
+    carbs_g: 128.6
+    fiber_g: 8.3
+    sugar_g: 72.4
+    sodium_mg: 15
+    availableCarb_g: 119.2
+  glycemic:
+    gi: 58
+    gl: 69
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 0.2
+    nr: 18
+    lim: 17.8
+    penalties:
+      satFat: 2.3
+      freeSugar: 15.5
+      sodium: 0.1
+    coverage: 0.99
+    energySources:
+      - name: "raw honey"
+        pct: 28
+      - name: "gluten-free oat flour"
+        pct: 22
+      - name: "extra virgin olive oil"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 117
+    copper: 38
+    selenium: 34
+    thiamin: 28
+    magnesium: 25
+    phosphorus: 23
+    vitE: 22
+    zinc: 20
+    vitB6: 16
+    iron: 15
+    niacin: 13
+    vitK: 12
+    riboflavin: 10
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 99
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 63.136
+    ratios:
+      oligos: 1.05
+      fructose: 60.411
+      polyols: 2.2
+      lactose: 0
+    perServing:
+      fructan_g: 0.164
+      gos_g: 0.149
+      excessFructose_g: 9.062
+      lactose_g: 0
+      sorbitol_g: 0.44
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. For the crust, whisk the flaxseed, applesauce, honey and olive oil together. In another bowl whisk the oat flour, rice flour and tapioca flour.
+2. Stir the wet mixture into the dry to form a soft dough and chill it for 30 minutes.
+3. Heat the oven to 180°C (350°F).
+4. Roll the dough out between two sheets of baking paper and lift it into a 23 cm pie dish. Press it evenly over the base and up the sides, prick the base with a fork and chill until needed.
+5. For the topping, mix the oat flour and rice flour, then rub in the honey and olive oil with your fingertips until crumbly.
+6. For the filling, toss the apple slices with the honey, potato starch, cinnamon and lemon juice in a very large bowl.
+7. Pack the apples tightly into the crust and scatter the crumble over. Bake for 30 minutes until the crust is golden, then cover loosely and bake for 20–30 minutes more until the apples are tender.
+8. Let the pie cool for at least an hour before slicing.
+
+## Tips
+
+- A spoonful of whipped coconut cream is a good finish.

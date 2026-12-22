@@ -1,0 +1,125 @@
+---
+title: Watermelon Smoothie
+description: Ripe watermelon blended on its own into a cold, smooth drink; any single melon variety works the same way.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/melon-smoothie-recipe-delicious.jpg
+imageAlt: Watermelon Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/melon-smoothie
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 450 g watermelon, cubed
+    quantity: 450
+    unit: g
+    item: watermelon
+    note: cubed
+    grams: 450
+    fdcId: 167765
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 135
+    energyKj: 565
+    protein_g: 2.7
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 34
+    fiber_g: 1.8
+    sugar_g: 27.9
+    sodium_mg: 5
+    availableCarb_g: 31.1
+  glycemic:
+    gi: 50
+    gl: 16
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: B
+    points: 1
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 61.7
+    nr: 72.4
+    lim: 10.7
+    penalties:
+      satFat: 0.3
+      freeSugar: 10.3
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "watermelon"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 41
+    pantothenicAcid: 20
+    copper: 20
+    vitA: 14
+    vitB6: 13
+    thiamin: 11
+    magnesium: 11
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 62.22
+    ratios:
+      oligos: 6.84
+      fructose: 53.4
+      polyols: 5.4
+      lactose: 0
+    perServing:
+      fructan_g: 1.368
+      gos_g: 0
+      excessFructose_g: 8.01
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 1.08
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the cubed melon in a blender and run it for a minute or two until completely smooth.
+2. Pour into a glass and drink right away.
+
+## Tips
+
+- Cantaloupe, honeydew, galia or any other ripe melon can replace the watermelon; stick to one kind per smoothie.

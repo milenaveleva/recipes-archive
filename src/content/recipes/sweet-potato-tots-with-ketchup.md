@@ -1,0 +1,242 @@
+---
+title: Sweet Potato Tots with Ketchup
+description: Grated steamed sweet potato and dried herbs shaped into little cylinders and baked until browned, with a quick tomato ketchup on the side.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/sweet-potato-tots-recipe.jpg
+imageAlt: Sweet Potato Tots with Ketchup
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/sweet-potato-tots
+servings: 2
+prepTime: PT25M
+cookTime: PT1H10M
+totalTime: PT1H35M
+cuisine: American
+course: Side Dish
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 medium sweet potatoes
+    group: Tots
+    quantity: 2
+    unit: medium
+    item: sweet potatoes
+    grams: 260
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    group: Tots
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 170 g tomato paste
+    group: Ketchup (optional)
+    quantity: 170
+    unit: g
+    item: tomato paste
+    grams: 170
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 ml apple juice
+    group: Ketchup (optional)
+    quantity: 80
+    unit: ml
+    item: apple juice
+    grams: 83.9
+    milliliters: 80
+    fdcId: 173933
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 ml fresh lemon juice
+    group: Ketchup (optional)
+    quantity: 30
+    unit: ml
+    item: fresh lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp raw honey
+    group: Ketchup (optional)
+    quantity: 2
+    unit: tsp
+    item: raw honey
+    grams: 14
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp onion powder
+    group: Ketchup (optional)
+    quantity: 0.25
+    unit: tsp
+    item: onion powder
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp garlic powder
+    group: Ketchup (optional)
+    quantity: 0.25
+    unit: tsp
+    item: garlic powder
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp dried oregano
+    group: Ketchup (optional)
+    quantity: 0.25
+    unit: tsp
+    item: dried oregano
+    grams: 0.2
+    milliliters: 1.23223
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp cayenne pepper (optional)
+    group: Ketchup (optional)
+    quantity: 0.25
+    unit: tsp
+    item: cayenne pepper
+    note: optional
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 230
+    energyKj: 963
+    protein_g: 5.8
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 55.7
+    fiber_g: 6.5
+    sugar_g: 26.5
+    sodium_mg: 98
+    availableCarb_g: 49.2
+  glycemic:
+    gi: 54
+    gl: 26
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 62
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.12
+  balance:
+    score: 9
+    band: excellent
+    nrf: 90.1
+    nr: 103.4
+    lim: 13.3
+    penalties:
+      satFat: 0.3
+      freeSugar: 11.1
+      sodium: 1.8
+    coverage: 1
+    energySources:
+      - name: "sweet potatoes"
+        pct: 49
+      - name: "tomato paste"
+        pct: 30
+      - name: "raw honey"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 59
+    vitA: 56
+    vitC: 50
+    potassium: 29
+    manganese: 29
+    vitE: 28
+    vitB6: 28
+    pantothenicAcid: 22
+    niacin: 21
+    iron: 19
+    riboflavin: 17
+    magnesium: 15
+    vitK: 13
+    thiamin: 13
+    phosphorus: 11
+    selenium: 10
+  processing:
+    minimallyProcessedPct: 61.3
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.482
+    ratios:
+      oligos: 2.265
+      fructose: 11.798
+      polyols: 0.551
+      lactose: 0
+    perServing:
+      fructan_g: 0.444
+      gos_g: 0.009
+      excessFructose_g: 1.77
+      lactose_g: 0
+      sorbitol_g: 0.11
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 190°C (375°F).
+2. Steam the whole sweet potatoes in a covered basket over boiling water for 20–25 minutes, until soft outside but still firm in the centre, then let them cool completely.
+3. Peel them, grate on the coarse side of a box grater into a bowl and mix in the herbs.
+4. Scoop up tablespoons of the mixture and shape each into a small cylinder. Set them on a parchment-lined sheet and bake for 40–45 minutes, turning halfway, until browned; for extra crunch, raise the heat to 200°C (400°F) for the last 10 minutes. Let them cool for 5–10 minutes.
+5. Whisk all the ketchup ingredients together until smooth and serve with the tots.
+
+## Tips
+
+- Dried thyme or rosemary work in place of the oregano.

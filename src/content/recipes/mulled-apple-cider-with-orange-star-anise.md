@@ -1,0 +1,172 @@
+---
+title: Mulled Apple Cider with Orange & Star Anise
+description: Apple cider gently simmered with orange slices, cloves, cinnamon, star anise, nutmeg and fresh ginger, then strained and served hot or chilled.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/spiced-hot-cider.jpg
+imageAlt: Mulled Apple Cider with Orange & Star Anise
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/spiced-apple-cider
+servings: 8
+prepTime: PT5M
+cookTime: PT30M
+totalTime: PT35M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1.9 l apple cider
+    quantity: 1.9
+    unit: l
+    item: apple cider
+    grams: 1984
+    milliliters: 1900
+    fdcId: 173933
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 whole cloves
+    quantity: 4
+    item: whole cloves
+    fdcId: 171321
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 cinnamon sticks
+    quantity: 2
+    item: cinnamon sticks
+    fdcId: 171320
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: ⅓ tsp ground nutmeg
+    quantity: 0.333
+    unit: tsp
+    item: ground nutmeg
+    grams: 0.8
+    milliliters: 1.64133036
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 star anise
+    quantity: 1
+    item: star anise
+    grams: 13
+    fdcId: 88713412
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 6 g fresh ginger, sliced
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: sliced
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 orange, sliced
+    quantity: 1
+    item: orange
+    note: sliced
+    grams: 184
+    fdcId: 169097
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 25 g cranberries
+    quantity: 25
+    unit: g
+    item: cranberries
+    grams: 25
+    fdcId: 171722
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 116
+    energyKj: 486
+    protein_g: 0.3
+    fat_g: 0.4
+    satFat_g: 0.1
+    carbs_g: 28.4
+    fiber_g: 0.6
+    sugar_g: 24
+    sodium_mg: 10
+    availableCarb_g: 27.8
+  glycemic:
+    gi: 63
+    gl: 18
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 1
+  nutriScore:
+    grade: C
+    points: 5
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -26.4
+    nr: 15.4
+    lim: 41.8
+    penalties:
+      satFat: 0.3
+      freeSugar: 41.1
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "apple cider"
+        pct: 98
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 1.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 54.487
+    ratios:
+      oligos: 0
+      fructose: 51.253
+      polyols: 3.234
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 7.688
+      lactose_g: 0
+      sorbitol_g: 0.647
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the cider, cloves, cinnamon sticks, nutmeg, star anise, ginger and orange slices in a large pot and keep at a bare simmer for 20–30 minutes, stirring now and then.
+2. Strain into mugs and float a few cranberries, plus fresh orange and apple slices if you like, on top.
+3. Any left over keeps in the fridge for up to a week and is good served cold.

@@ -1,0 +1,209 @@
+---
+title: Plum and Almond Salad
+description: Sliced ripe plums with baby spinach and basil, dressed with lemon and orange and topped with flaked almonds.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/plum-salad-recipe.jpg
+imageAlt: Plum and Almond Salad
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/plum-almond-salad
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Side Dish
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 5 ripe plums, thinly sliced
+    quantity: 5
+    item: ripe plums
+    note: thinly sliced
+    grams: 330
+    fdcId: 169949
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g baby spinach
+    quantity: 120
+    unit: g
+    item: baby spinach
+    grams: 120
+    fdcId: 168462
+    matchConfidence: medium
+    cooking: raw
+  - raw: 12 g basil leaves, fresh
+    quantity: 12
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 12
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 37 ml lemon juice
+    quantity: 37
+    unit: ml
+    item: lemon juice
+    grams: 38.2
+    milliliters: 37
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp lemon zest
+    quantity: 0.5
+    unit: tsp
+    item: lemon zest
+    grams: 1
+    milliliters: 2.46446
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+  - raw: 37 ml orange juice
+    quantity: 37
+    unit: ml
+    item: orange juice
+    grams: 38.8
+    milliliters: 37
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp orange zest
+    quantity: 0.5
+    unit: tsp
+    item: orange zest
+    grams: 1
+    milliliters: 2.46446
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: sea salt and black pepper, to taste
+    item: sea salt and black pepper
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ cup flaked almonds
+    quantity: 0.25
+    unit: cup
+    item: flaked almonds
+    grams: 23
+    milliliters: 59.147
+    fdcId: 170567
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 172
+    energyKj: 718
+    protein_g: 5.7
+    fat_g: 6.6
+    satFat_g: 0.5
+    carbs_g: 27.2
+    fiber_g: 5.4
+    sugar_g: 19.4
+    sodium_mg: 239
+    availableCarb_g: 19.7
+  glycemic:
+    gi: 55
+    gl: 11
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 10
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 117.4
+    nr: 127.4
+    lim: 10
+    penalties:
+      satFat: 1.5
+      freeSugar: 2.5
+      sodium: 6.1
+    coverage: 1
+    energySources:
+      - name: "ripe plums"
+        pct: 44
+      - name: "flaked almonds"
+        pct: 39
+      - name: "baby spinach"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 271
+    vitC: 58
+    manganese: 41
+    copper: 37
+    vitA: 36
+    folate: 36
+    vitE: 31
+    riboflavin: 24
+    magnesium: 23
+    potassium: 16
+    iron: 14
+    vitB6: 13
+    thiamin: 12
+    niacin: 11
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.868
+    ratios:
+      oligos: 0.602
+      fructose: 0.842
+      polyols: 10.725
+      lactose: 0
+    perServing:
+      fructan_g: 0.134
+      gos_g: 0.014
+      excessFructose_g: 0.126
+      lactose_g: 0
+      sorbitol_g: 2.145
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the plums, spinach and basil in a bowl.
+2. Add the lemon juice and zest, orange juice and zest, salt and pepper and toss gently.
+3. Divide between plates and scatter with the flaked almonds just before serving.
+
+## Tips
+
+- Pears, apricots, strawberries or peaches can replace the plums.

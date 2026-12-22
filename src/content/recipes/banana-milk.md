@@ -1,0 +1,134 @@
+---
+title: Banana Milk
+description: Frozen and ripe banana blended with water into a creamy, dairy-free drink that also works poured over cereal or fruit.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/banana-millk.jpg
+imageAlt: Banana Milk
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/banana-milk
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 frozen banana
+    quantity: 1
+    item: frozen banana
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 ripe spotty banana
+    quantity: 1
+    item: ripe spotty banana
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 360 ml water
+    quantity: 360
+    unit: ml
+    item: water
+    grams: 360
+    milliliters: 360
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 105
+    energyKj: 439
+    protein_g: 1.3
+    fat_g: 0.4
+    satFat_g: 0.1
+    carbs_g: 27
+    fiber_g: 3.1
+    sugar_g: 14.4
+    sodium_mg: 5
+    availableCarb_g: 23.9
+  glycemic:
+    gi: 51
+    gl: 12
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: C
+    points: 5
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37.1
+    nr: 44.8
+    lim: 7.7
+    penalties:
+      satFat: 0.6
+      freeSugar: 6.9
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "frozen banana"
+        pct: 50
+      - name: "ripe spotty banana"
+        pct: 50
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 26
+    manganese: 14
+    copper: 12
+    vitC: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2
+    ratios:
+      oligos: 2
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.4
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the bananas and water until completely smooth, adding a splash more water for a thinner drink.
+2. Drink it by the glass, or pour it over cereal or chopped fruit.

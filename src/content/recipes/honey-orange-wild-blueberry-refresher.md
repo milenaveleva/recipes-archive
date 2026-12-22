@@ -1,0 +1,151 @@
+---
+title: Honey, Orange & Wild Blueberry Refresher
+description: Wild blueberry juice and fresh orange juice stirred with raw honey and served over ice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/blueberry-juice-with-prange-juice.jpg
+imageAlt: Honey, Orange & Wild Blueberry Refresher
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/honey-orange-and-wild-blueberry-refresher
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 240 ml wild blueberry juice
+    quantity: 240
+    unit: ml
+    item: wild blueberry juice
+    grams: 245
+    milliliters: 240
+    fdcId: 9000152
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 240 ml orange juice, freshly squeezed
+    quantity: 240
+    unit: ml
+    item: orange juice
+    note: freshly squeezed
+    grams: 251.6
+    milliliters: 240
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 g ice (optional)
+    quantity: 45
+    unit: g
+    item: ice
+    note: optional
+    grams: 45
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 355
+    energyKj: 1485
+    protein_g: 2.6
+    fat_g: 0.5
+    satFat_g: 0.1
+    carbs_g: 87.6
+    fiber_g: 0.6
+    sugar_g: 76.4
+    sodium_mg: 15
+    availableCarb_g: 87
+  glycemic:
+    gi: 57
+    gl: 50
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 70
+  nutriScore:
+    grade: D
+    points: 9
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 11.5
+    nr: 54.8
+    lim: 43.3
+    penalties:
+      satFat: 0.1
+      freeSugar: 43
+      sodium: 0.2
+    coverage: 0.58
+    energySources:
+      - name: "raw honey"
+        pct: 36
+      - name: "wild blueberry juice"
+        pct: 32
+      - name: "orange juice"
+        pct: 32
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 151
+    thiamin: 19
+    folate: 19
+    potassium: 15
+    copper: 14
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 27.666
+    ratios:
+      oligos: 0.672
+      fructose: 27.33
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.134
+      gos_g: 0
+      excessFructose_g: 4.099
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Stir the blueberry juice, orange juice and honey together in a tall glass until the honey dissolves.
+2. Add the ice, if using, and drink straight away.

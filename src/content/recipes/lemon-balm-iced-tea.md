@@ -1,0 +1,152 @@
+---
+title: Lemon Balm Iced Tea
+description: A gentle lemony herbal tea from fresh lemon balm leaves, sweetened with honey and served over ice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/lemon-balm-iced-tea.jpg
+imageAlt: Lemon Balm Iced Tea
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/lemon-balm-iced-tea
+servings: 3
+prepTime: PT1H10M
+totalTime: PT1H10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 960 ml lemon balm tea, brewed from 15 g fresh leaves
+    quantity: 960
+    unit: ml
+    item: lemon balm tea
+    note: brewed from 15 g fresh leaves
+    grams: 960
+    milliliters: 960
+    fdcId: 173232
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 ml lemon juice
+    quantity: 80
+    unit: ml
+    item: lemon juice
+    grams: 82.5
+    milliliters: 80
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 lemon slices
+    quantity: 2
+    item: lemon slices
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 140 g ice
+    quantity: 140
+    unit: g
+    item: ice
+    grams: 140
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 52
+    energyKj: 218
+    protein_g: 0.1
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 14.2
+    fiber_g: 0.1
+    sugar_g: 12.3
+    sodium_mg: 5
+    availableCarb_g: 14.1
+  glycemic:
+    gi: 53
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -12.1
+    nr: 35.6
+    lim: 47.7
+    penalties:
+      satFat: 0.2
+      freeSugar: 47.1
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 82
+      - name: "lemon juice"
+        pct: 12
+      - name: "lemon balm tea"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.948
+    ratios:
+      oligos: 0.077
+      fructose: 1.909
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.014
+      gos_g: 0.001
+      excessFructose_g: 0.764
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Pour the hot water over the lemon balm in a teapot and steep for at least 1 hour.
+2. Lift out the leaves and stir in the lemon juice and honey.
+3. Put lemon slices and ice in each glass and fill with the tea.

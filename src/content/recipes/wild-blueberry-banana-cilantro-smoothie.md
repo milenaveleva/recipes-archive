@@ -1,0 +1,213 @@
+---
+title: Wild Blueberry, Banana & Cilantro Smoothie
+description: A deep purple smoothie of bananas, wild blueberries and fresh orange juice, packed with cilantro and rounded out with spirulina, barley grass juice powder and dulse.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/Advanced-Heavy-Metal-Detox-Smoothie.jpg
+imageAlt: Wild Blueberry, Banana & Cilantro Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/advanced-heavy-metal-detox-smoothie
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 bananas
+    quantity: 2
+    item: bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 310 g wild blueberries, fresh or frozen
+    quantity: 310
+    unit: g
+    item: wild blueberries
+    note: fresh or frozen
+    grams: 310
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 g cilantro, fresh
+    quantity: 60
+    unit: g
+    item: cilantro
+    note: fresh
+    grams: 60
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 2 tsp barley grass juice powder
+    quantity: 2
+    unit: tsp
+    item: barley grass juice powder
+    grams: 4.7
+    milliliters: 9.85784
+    fdcId: 9000148
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 2 tsp spirulina powder
+    quantity: 2
+    unit: tsp
+    item: spirulina powder
+    grams: 5
+    milliliters: 9.85784
+    fdcId: 170495
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 1 tbsp dulse flakes
+    quantity: 1
+    unit: tbsp
+    item: dulse flakes
+    grams: 5
+    milliliters: 14.7868
+    fdcId: 82020988
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 170 ml fresh orange juice (from 2 oranges)
+    quantity: 170
+    unit: ml
+    item: fresh orange juice
+    note: from 2 oranges
+    grams: 178.2
+    milliliters: 170
+    fdcId: 169098
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 120 ml water (optional)
+    quantity: 120
+    unit: ml
+    item: water
+    note: optional
+    grams: 120
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 522
+    energyKj: 2184
+    protein_g: 10.4
+    fat_g: 2.4
+    satFat_g: 0.6
+    carbs_g: 123.1
+    fiber_g: 24.2
+    sugar_g: 73.2
+    sodium_mg: 221
+    availableCarb_g: 98.9
+  glycemic:
+    gi: 54
+    gl: 54
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 67
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 74.1
+    nr: 88
+    lim: 14
+    penalties:
+      satFat: 0.5
+      freeSugar: 11.6
+      sodium: 1.8
+    coverage: 0.99
+    energySources:
+      - name: "bananas"
+        pct: 40
+      - name: "wild blueberries"
+        pct: 34
+      - name: "fresh orange juice"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 457
+    vitK: 175
+    vitC: 149
+    copper: 86
+    vitB6: 66
+    potassium: 49
+    iron: 47
+    riboflavin: 43
+    thiamin: 42
+    magnesium: 40
+    folate: 37
+    niacin: 36
+    pantothenicAcid: 33
+    vitA: 32
+    zinc: 28
+    vitE: 20
+    vitB12: 20
+    calcium: 15
+    phosphorus: 14
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.998
+    ratios:
+      oligos: 4.753
+      fructose: 12.621
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.97
+      gos_g: 0.007
+      excessFructose_g: 1.893
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the bananas, wild blueberries, cilantro, barley grass juice powder, spirulina, dulse and orange juice in a high-speed blender and blend until smooth.
+2. Blend in the water if you want a thinner smoothie, then serve.
+
+## Tips
+
+- Blend the 2 oranges whole, peeled and seeded, instead of juicing them.
+- Another banana or a little raw honey softens the taste of the greens.
+- Mango or papaya can replace the bananas.

@@ -1,0 +1,213 @@
+---
+title: Leafy Green Nori Rolls
+description: Crisp nori sheets rolled around fresh greens, tomato, cucumber, asparagus, scallions and sprouts, sealed with a brush of citrus juice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/leafy-green-nori-rolls-new-3.jpg
+imageAlt: Leafy Green Nori Rolls
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/leafy-green-nori-rolls
+servings: 2
+prepTime: PT15M
+totalTime: PT15M
+cuisine: Japanese
+course: Appetizer
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 4 sheets nori
+    quantity: 4
+    item: sheets nori
+    grams: 10
+    fdcId: 82020987
+    matchConfidence: medium
+    cooking: raw
+  - raw: 180 g romaine lettuce
+    quantity: 180
+    unit: g
+    item: romaine lettuce
+    grams: 180
+    fdcId: 169247
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium tomato, cut into strips
+    quantity: 1
+    unit: medium
+    item: tomato
+    note: cut into strips
+    grams: 120
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ medium cucumber, cut into strips
+    quantity: 0.5
+    unit: medium
+    item: cucumber
+    note: cut into strips
+    grams: 150
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 8 asparagus spears, trimmed
+    quantity: 8
+    item: asparagus spears
+    note: trimmed
+    grams: 130
+    fdcId: 168389
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 scallions, cut into strips (optional)
+    quantity: 2
+    item: scallions, cut into strips
+    note: optional
+    grams: 30
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 8 g alfalfa sprouts
+    quantity: 8
+    unit: g
+    item: alfalfa sprouts
+    grams: 8
+    fdcId: 168384
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp dulse flakes (optional)
+    quantity: 2
+    unit: tsp
+    item: dulse flakes
+    note: optional
+    grams: 3
+    milliliters: 9.85784
+    fdcId: 82020988
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml orange juice, freshly squeezed
+    quantity: 60
+    unit: ml
+    item: orange juice
+    note: freshly squeezed
+    grams: 62.9
+    milliliters: 60
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 86
+    energyKj: 361
+    protein_g: 6
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 18.2
+    fiber_g: 7.2
+    sugar_g: 8.1
+    sodium_mg: 139
+    availableCarb_g: 10.9
+  glycemic:
+    gi: 28
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 29
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 249
+    nr: 263
+    lim: 14
+    penalties:
+      satFat: 0.9
+      freeSugar: 6.1
+      sodium: 7
+    coverage: 1
+    energySources:
+      - name: "romaine lettuce"
+        pct: 18
+      - name: "orange juice"
+        pct: 16
+      - name: "sheets nori"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 145
+    vitB12: 87
+    vitA: 61
+    folate: 48
+    vitC: 45
+    copper: 37
+    manganese: 34
+    iron: 29
+    riboflavin: 24
+    thiamin: 23
+    potassium: 19
+    magnesium: 18
+    vitB6: 15
+    pantothenicAcid: 13
+    niacin: 12
+    phosphorus: 11
+    zinc: 11
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.465
+    ratios:
+      oligos: 10.198
+      fructose: 5.866
+      polyols: 0.668
+      lactose: 0
+    perServing:
+      fructan_g: 1.969
+      gos_g: 0.07
+      excessFructose_g: 0.88
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.134
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Lay a nori sheet shiny side down on a board with a long edge towards you.
+2. Arrange a quarter of the greens, vegetables, sprouts and dulse, if using, along the near edge.
+3. Brush the far edge with a little orange juice, then roll up tightly so the juice seals the roll.
+4. Repeat with the remaining sheets, cut each roll in half and serve straight away.
+
+## Tips
+
+- Lemon juice works instead of orange juice, and a little thinly sliced sweet onion can replace the scallions.

@@ -1,0 +1,227 @@
+---
+title: Sesame Cucumber Noodles
+description: Spiralized cucumber and carrot tossed in a bright honey, citrus, ginger and garlic dressing with sesame seeds and cilantro.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/Sesame-Cucumber-Noodles.jpg
+imageAlt: Sesame Cucumber Noodles
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/sesame-cucumber-noodles
+servings: 2
+prepTime: PT15M
+totalTime: PT15M
+cuisine: Asian
+course: Side Dish
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 medium cucumbers, spiralized
+    quantity: 3
+    unit: medium
+    item: cucumbers
+    note: spiralized
+    grams: 900
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 medium carrots, julienned
+    quantity: 2
+    unit: medium
+    item: carrots
+    note: julienned
+    grams: 122
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 g cilantro leaves, fresh, finely chopped
+    quantity: 4
+    unit: g
+    item: cilantro leaves
+    note: fresh, finely chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp sesame seeds
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: sesame seeds
+    grams: 9
+    milliliters: 14.7868
+    fdcId: 169412
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml fresh lemon juice
+    group: Dressing
+    quantity: 45
+    unit: ml
+    item: fresh lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    group: Dressing
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 g fresh ginger, finely grated
+    group: Dressing
+    quantity: 2
+    unit: g
+    item: fresh ginger
+    note: finely grated
+    grams: 2
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic, finely grated
+    group: Dressing
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: finely grated
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp cayenne pepper (optional)
+    group: Dressing
+    quantity: 0.25
+    unit: tsp
+    item: cayenne pepper
+    note: optional
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 194
+    energyKj: 810
+    protein_g: 4.7
+    fat_g: 3.5
+    satFat_g: 0.6
+    carbs_g: 42.4
+    fiber_g: 4.8
+    sugar_g: 28.3
+    sodium_mg: 55
+    availableCarb_g: 37.4
+  glycemic:
+    gi: 40
+    gl: 15
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 58
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.15
+  balance:
+    score: 8
+    band: high
+    nrf: 71.4
+    nr: 92.6
+    lim: 21.2
+    penalties:
+      satFat: 1.6
+      freeSugar: 18.4
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "cucumbers"
+        pct: 35
+      - name: "raw honey"
+        pct: 33
+      - name: "sesame seeds"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 74
+    vitA: 60
+    copper: 33
+    vitC: 29
+    pantothenicAcid: 28
+    manganese: 25
+    magnesium: 20
+    potassium: 20
+    vitB6: 19
+    thiamin: 18
+    riboflavin: 15
+    folate: 14
+    phosphorus: 13
+    zinc: 13
+    iron: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.825
+    ratios:
+      oligos: 2.385
+      fructose: 10.769
+      polyols: 2.864
+      lactose: 0
+    perServing:
+      fructan_g: 0.448
+      gos_g: 0.055
+      excessFructose_g: 1.615
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0.572
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Whisk the sesame seeds, lemon juice, honey, ginger, garlic and cayenne together in a large bowl.
+2. Add the cucumber noodles, carrot and cilantro and toss until evenly dressed.
+3. Divide between two bowls and eat straight away, before the cucumber releases its water.
+
+## Tips
+
+- Lime juice works in place of lemon.

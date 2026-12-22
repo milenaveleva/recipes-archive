@@ -1,0 +1,155 @@
+---
+title: Banana Oat Breakfast Cookies
+description: Soft three-ingredient cookies of mashed banana, oats and cinnamon, with optional raisins, baked until golden at the edges.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/banana-oat-breakfast-cookies-recipe.jpg
+imageAlt: Banana Oat Breakfast Cookies
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/banana-oat-breakfast-cookies
+servings: 8
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Snack
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 large ripe banana
+    quantity: 1
+    unit: large
+    item: ripe banana
+    grams: 136
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 cup gluten-free rolled oats
+    quantity: 1
+    unit: cup
+    item: gluten-free rolled oats
+    grams: 80
+    milliliters: 236.588
+    fdcId: 2346396
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 40 g raisins (optional)
+    quantity: 40
+    unit: g
+    item: raisins
+    note: optional
+    grams: 40
+    fdcId: 168165
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 69
+    energyKj: 288
+    protein_g: 1.7
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 15
+    fiber_g: 1.9
+    sugar_g: 5.4
+    sodium_mg: 2
+    availableCarb_g: 13.1
+  glycemic:
+    gi: 55
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.1
+    nr: 34.2
+    lim: 1.2
+    penalties:
+      satFat: 1.1
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "gluten-free rolled oats"
+        pct: 55
+      - name: "ripe banana"
+        pct: 22
+      - name: "raisins"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 19
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.663
+    ratios:
+      oligos: 0.549
+      fructose: 1.388
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.098
+      gos_g: 0.033
+      excessFructose_g: 0.208
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a baking tray with parchment.
+2. Mash the banana with a fork in a bowl, then stir in the oats, cinnamon and raisins until evenly mixed.
+3. Drop heaped tablespoons of the mixture onto the tray, about 8 in all, and press each into a disc.
+4. Bake for 15–20 minutes until browned at the edges, and let them cool fully before eating.
+
+## Tips
+
+- Dried cranberries work in place of raisins.

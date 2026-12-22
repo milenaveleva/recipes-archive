@@ -1,0 +1,300 @@
+---
+title: Vegetable Chow Mein
+description: Brown rice spaghetti stir-fried with shallots, garlic, ginger, carrot, pepper, cabbage and snap peas in a glossy tomato, lime and coconut aminos sauce.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/chow-mein.jpg
+imageAlt: Vegetable Chow Mein
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/chow-mein
+servings: 4
+prepTime: PT20M
+cookTime: PT20M
+totalTime: PT40M
+cuisine: Chinese
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 320 g brown rice spaghetti, dry
+    quantity: 320
+    unit: g
+    item: brown rice spaghetti
+    note: dry
+    grams: 320
+    fdcId: 9000172
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 80 g shallots, sliced
+    quantity: 80
+    unit: g
+    item: shallots
+    note: sliced
+    grams: 80
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic, finely chopped
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: finely chopped
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 g fresh ginger, finely chopped
+    quantity: 4
+    unit: g
+    item: fresh ginger
+    note: finely chopped
+    grams: 4
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 120 g carrot, thinly sliced
+    quantity: 120
+    unit: g
+    item: carrot
+    note: thinly sliced
+    grams: 120
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 90 g red bell pepper, thinly sliced
+    quantity: 90
+    unit: g
+    item: red bell pepper
+    note: thinly sliced
+    grams: 90
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: fried
+  - raw: 210 g white cabbage, shredded
+    quantity: 210
+    unit: g
+    item: white cabbage
+    note: shredded
+    grams: 210
+    fdcId: 83130510
+    matchConfidence: medium
+    cooking: fried
+  - raw: 100 g sugar snap peas
+    quantity: 100
+    unit: g
+    item: sugar snap peas
+    grams: 100
+    fdcId: 170010
+    matchConfidence: medium
+    cooking: fried
+  - raw: 50 g green onions, chopped
+    quantity: 50
+    unit: g
+    item: green onions
+    note: chopped
+    grams: 50
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp sesame seeds (optional)
+    quantity: 2
+    unit: tbsp
+    item: sesame seeds
+    note: optional
+    grams: 18
+    milliliters: 29.5736
+    fdcId: 169412
+    matchConfidence: high
+    cooking: raw
+  - raw: sea salt, to taste (optional)
+    item: sea salt, to taste
+    note: optional
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tbsp potato starch
+    group: Sauce
+    quantity: 0.5
+    unit: tbsp
+    item: potato starch
+    grams: 5
+    milliliters: 7.3934
+    fdcId: 92005020
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp tomato paste
+    group: Sauce
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: fried
+  - raw: 15 ml fresh lime juice
+    group: Sauce
+    quantity: 15
+    unit: ml
+    item: fresh lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp raw honey
+    group: Sauce
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp coconut aminos (optional)
+    group: Sauce
+    quantity: 2
+    unit: tbsp
+    item: coconut aminos
+    note: optional
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: fried
+  - raw: 80 ml cold vegetable broth
+    group: Sauce
+    quantity: 80
+    unit: ml
+    item: cold vegetable broth
+    grams: 81.2
+    milliliters: 80
+    fdcId: 9000130
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 436
+    energyKj: 1823
+    protein_g: 10.3
+    fat_g: 5.9
+    satFat_g: 0.5
+    carbs_g: 89.8
+    fiber_g: 7.3
+    sugar_g: 15.5
+    sodium_mg: 380
+    availableCarb_g: 82.2
+  glycemic:
+    gi: 50
+    gl: 41
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 8
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.28
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.3
+    nr: 48.4
+    lim: 7.1
+    penalties:
+      satFat: 0.6
+      freeSugar: 2.8
+      sodium: 3.8
+    coverage: 0.53
+    energySources:
+      - name: "brown rice spaghetti"
+        pct: 68
+      - name: "sesame seeds"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 138
+    vitC: 76
+    vitA: 32
+    thiamin: 23
+    copper: 22
+    vitB6: 20
+    manganese: 19
+    iron: 16
+    folate: 14
+    potassium: 14
+    pantothenicAcid: 12
+    magnesium: 12
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 95
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.244
+    ratios:
+      oligos: 15.896
+      fructose: 2.381
+      polyols: 0.314
+      lactose: 0
+    perServing:
+      fructan_g: 3.044
+      gos_g: 0.184
+      excessFructose_g: 0.357
+      lactose_g: 0
+      sorbitol_g: 0.066
+      mannitol_g: 0.06
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cook the spaghetti in boiling water until just tender, drain, rinse under cold water and set aside.
+2. Whisk all the sauce ingredients together.
+3. Cook the shallots, garlic, ginger and carrot in a large non-stick frying pan over medium-high heat for 3–5 minutes until the shallots soften, adding a splash of water if they stick.
+4. Add the pepper, cabbage and snap peas and stir-fry for 4–6 minutes until soft. Pour in the sauce and stir until it thickens.
+5. Add the spaghetti and spring onions and toss until coated. Season with salt.
+6. Serve scattered with sesame seeds.
+
+## Tips
+
+- Angel hair pasta works in place of spaghetti.

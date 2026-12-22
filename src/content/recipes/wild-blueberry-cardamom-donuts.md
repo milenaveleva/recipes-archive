@@ -1,0 +1,193 @@
+---
+title: Wild Blueberry Cardamom Donuts
+description: Baked banana-sweetened donuts scented with cardamom and studded with wild blueberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/wild-blueberry-cardamom-donuts.jpg
+imageAlt: Wild Blueberry Cardamom Donuts
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/wild-blueberry-cardamom-donuts
+servings: 6
+prepTime: PT15M
+cookTime: PT16M
+totalTime: PT31M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 medium ripe bananas
+    quantity: 2
+    unit: medium
+    item: ripe bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ cup raw honey
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 170
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 100 g gluten-free oat flour
+    quantity: 100
+    unit: g
+    item: gluten-free oat flour
+    grams: 100
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: 79 g brown rice flour
+    quantity: 79
+    unit: g
+    item: brown rice flour
+    grams: 79
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 g tapioca starch
+    quantity: 60
+    unit: g
+    item: tapioca starch
+    grams: 60
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking powder
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp ground cardamom
+    quantity: 0.25
+    unit: tsp
+    item: ground cardamom
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: baked
+  - raw: 78 g frozen wild blueberries
+    quantity: 78
+    unit: g
+    item: frozen wild blueberries
+    grams: 78
+    fdcId: 173949
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 278
+    energyKj: 1165
+    protein_g: 3.9
+    fat_g: 2.1
+    satFat_g: 0.4
+    carbs_g: 64.7
+    fiber_g: 3.3
+    sugar_g: 29.4
+    sodium_mg: 6
+    availableCarb_g: 61.4
+  glycemic:
+    gi: 60
+    gl: 37
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 67
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.8
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 2.2
+    nr: 19.7
+    lim: 17.5
+    penalties:
+      satFat: 0.7
+      freeSugar: 16.7
+      sodium: 0.1
+    coverage: 0.91
+    energySources:
+      - name: "raw honey"
+        pct: 31
+      - name: "gluten-free oat flour"
+        pct: 24
+      - name: "brown rice flour"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 75
+    copper: 16
+    vitB6: 15
+    phosphorus: 14
+    thiamin: 13
+    magnesium: 12
+    selenium: 11
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.669
+    ratios:
+      oligos: 1.073
+      fructose: 10.133
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.194
+      gos_g: 0.062
+      excessFructose_g: 1.52
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F).
+2. Mash the bananas in a large bowl until smooth, then beat in the honey.
+3. In another bowl, whisk the oat flour, brown rice flour, tapioca starch, baking powder and cardamom.
+4. Add the dry mix to the banana a little at a time, stirring until you have a thick batter that still drops from the spoon.
+5. Fold in the frozen blueberries.
+6. Spoon the batter into a non-stick or silicone donut mould, filling each ring about two thirds full.
+7. Bake for 14–16 minutes, until golden and a toothpick comes out clean. Cool in the mould for a few minutes, then turn out onto a rack.
+8. Eat them fresh, or keep in an airtight container at room temperature for a day or two.

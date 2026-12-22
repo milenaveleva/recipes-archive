@@ -1,0 +1,313 @@
+---
+title: Tomato & Olive Potato Pockets
+description: Mashed potato dough shaped into small parcels around a herby tomato sauce and a zucchini, tomato and olive filling, then browned in a dry pan until crisp.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/tomato-and-olive-pockets-recipe.jpg
+imageAlt: Tomato & Olive Potato Pockets
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/tomato-olive-pockets
+servings: 4
+prepTime: PT30M
+cookTime: PT1H15M
+totalTime: PT1H45M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 680 g potatoes (4 medium)
+    group: Potato dough
+    quantity: 680
+    unit: g
+    item: potatoes
+    note: 4 medium
+    grams: 680
+    fdcId: 170026
+    matchConfidence: high
+    cooking: steamed
+  - raw: 1 tbsp potato starch
+    group: Potato dough
+    quantity: 1
+    unit: tbsp
+    item: potato starch
+    grams: 10
+    milliliters: 14.7868
+    fdcId: 92005020
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp tapioca starch, plus more if needed
+    group: Potato dough
+    quantity: 3
+    unit: tbsp
+    item: tapioca starch
+    note: plus more if needed
+    grams: 24
+    milliliters: 44.3604
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: fried
+  - raw: salt and black pepper, to taste
+    group: Potato dough
+    item: salt and black pepper
+    note: to taste
+    fdcId: 81017063
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 1 tsp dried oregano (optional)
+    group: Potato dough
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    note: optional
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp warm water, if needed
+    group: Potato dough
+    quantity: 0.5
+    unit: tsp
+    item: warm water
+    note: if needed
+    grams: 2
+    milliliters: 2.46446
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: ½ cup tomato paste
+    group: Tomato sauce
+    quantity: 0.5
+    unit: cup
+    item: tomato paste
+    grams: 130
+    milliliters: 118.294
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp dried oregano
+    group: Tomato sauce
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp dried thyme
+    group: Tomato sauce
+    quantity: 0.5
+    unit: tsp
+    item: dried thyme
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp raw honey
+    group: Tomato sauce
+    quantity: 1
+    unit: tsp
+    item: raw honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 45 ml water
+    group: Tomato sauce
+    quantity: 45
+    unit: ml
+    item: water
+    grams: 45
+    milliliters: 45
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: sea salt and black pepper, to taste
+    group: Tomato sauce
+    item: sea salt and black pepper
+    note: to taste
+    fdcId: 81017063
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 1 small tomato, finely diced
+    group: Olive filling
+    quantity: 1
+    unit: small
+    item: tomato
+    note: finely diced
+    grams: 90
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: fried
+  - raw: 45 g zucchini, finely diced
+    group: Olive filling
+    quantity: 45
+    unit: g
+    item: zucchini
+    note: finely diced
+    grams: 45
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 5 olives, finely diced
+    group: Olive filling
+    quantity: 5
+    item: olives
+    note: finely diced
+    grams: 20
+    fdcId: 169094
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 basil leaves, finely chopped
+    group: Olive filling
+    quantity: 2
+    item: basil leaves
+    note: finely chopped
+    grams: 1
+    fdcId: 172232
+    matchConfidence: high
+    cooking: fried
+  - raw: sea salt, to taste
+    group: Olive filling
+    item: sea salt
+    note: to taste
+    fdcId: 92012026
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: black pepper, to taste
+    group: Olive filling
+    item: black pepper
+    note: to taste
+    fdcId: 81017063
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 205
+    energyKj: 856
+    protein_g: 5.3
+    fat_g: 0.9
+    satFat_g: 0.2
+    carbs_g: 46.6
+    fiber_g: 5.6
+    sugar_g: 7.7
+    sodium_mg: 69
+    availableCarb_g: 41
+  glycemic:
+    gi: 71
+    gl: 29
+    giBand: high
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 68
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.05
+  balance:
+    score: 7
+    band: high
+    nrf: 66.4
+    nr: 70.7
+    lim: 4.3
+    penalties:
+      satFat: 0.4
+      freeSugar: 2.4
+      sodium: 1.5
+    coverage: 0.98
+    energySources:
+      - name: "potatoes"
+        pct: 64
+      - name: "tomato paste"
+        pct: 13
+      - name: "tapioca starch"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 41
+    copper: 38
+    vitB6: 35
+    potassium: 23
+    manganese: 19
+    niacin: 18
+    iron: 17
+    magnesium: 14
+    vitK: 13
+    vitE: 12
+    thiamin: 12
+    pantothenicAcid: 10
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 84.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.309
+    ratios:
+      oligos: 0.132
+      fructose: 1.243
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.026
+      gos_g: 0
+      excessFructose_g: 0.186
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the potatoes over a few centimetres of water for 45–60 minutes until very soft, then leave for 10–15 minutes until cool enough to handle.
+2. Mash the potatoes in a wide bowl, then work in the salt, pepper, potato starch, tapioca starch and oregano. Add a few drops of warm water if the dough is dry, or a little more tapioca if it is sticky; it should hold together without clinging to your fingers.
+3. For the sauce, stir the tomato paste, oregano, thyme, honey, water, salt and pepper together until smooth.
+4. For the filling, mix the tomato, zucchini, olives, basil, salt and pepper.
+5. Roll a small handful of dough into a ball and press a hollow into the centre. Spoon in a couple of teaspoons each of sauce and filling, pinch the dough closed and smooth the seams. Repeat with the rest.
+6. Cook the pockets in a non-stick pan over medium-low heat for 5–10 minutes per side until browned and crisp. For an extra-crisp finish, bake them at 180°C (350°F) for another 20 minutes.
+
+## Tips
+
+- Serve any leftover tomato sauce on the side for dipping.

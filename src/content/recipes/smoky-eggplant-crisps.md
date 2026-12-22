@@ -1,0 +1,196 @@
+---
+title: Smoky Eggplant Crisps
+description: Paper-thin eggplant strips brushed with a smoky-sweet tomato, honey and chipotle glaze and baked low until crisp.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Eggplant-Bacon.jpg
+imageAlt: Smoky Eggplant Crisps
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/eggplant-bacon
+servings: 2
+cookTime: PT1H
+totalTime: PT1H
+cuisine: American
+course: Snack
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 tbsp raw honey
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    grams: 21
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 15 ml freshly squeezed lemon juice
+    quantity: 15
+    unit: ml
+    item: freshly squeezed lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp tomato paste
+    quantity: 1
+    unit: tsp
+    item: tomato paste
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp garlic powder
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp paprika
+    quantity: 0.5
+    unit: tsp
+    item: paprika
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp onion powder
+    quantity: 0.5
+    unit: tsp
+    item: onion powder
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: baked
+  - raw: ⅛ tsp chipotle powder
+    quantity: 0.125
+    unit: tsp
+    item: chipotle powder
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 medium eggplant
+    quantity: 1
+    unit: medium
+    item: eggplant
+    grams: 450
+    fdcId: 169228
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 98
+    energyKj: 412
+    protein_g: 2.7
+    fat_g: 0.5
+    satFat_g: 0.1
+    carbs_g: 24.3
+    fiber_g: 7.3
+    sugar_g: 17.2
+    sodium_mg: 8
+    availableCarb_g: 16.8
+  glycemic:
+    gi: 42
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 52
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 7
+    band: high
+    nrf: 58.5
+    nr: 77.4
+    lim: 18.9
+    penalties:
+      satFat: 0.5
+      freeSugar: 18.1
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "eggplant"
+        pct: 57
+      - name: "raw honey"
+        pct: 32
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 24
+    copper: 23
+    pantothenicAcid: 12
+    vitB6: 12
+    potassium: 12
+    folate: 11
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 97.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.507
+    ratios:
+      oligos: 2.71
+      fructose: 3.903
+      polyols: 1.248
+      lactose: 0
+    perServing:
+      fructan_g: 0.525
+      gos_g: 0.017
+      excessFructose_g: 0.586
+      lactose_g: 0
+      sorbitol_g: 0.25
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 120°C (250°F) and line a large baking sheet with baking paper.
+2. Whisk the honey, lemon juice, tomato paste, garlic powder, paprika, onion powder and chipotle together.
+3. Trim the eggplant and cut it lengthways into quarters. Lay each quarter flat and slice it as thinly as you can, or use a mandoline.
+4. Spread the slices on the sheet and brush both sides with the glaze.
+5. Bake for 40–60 minutes, turning halfway, until crisp; watch closely towards the end so they do not burn.
+6. Cool completely on a wire rack. Store airtight at room temperature for 3–4 days.
+
+## Tips
+
+- A dehydrator at 140°C (285°F) for 4–6 hours also works.
+- Crumble the strips over salads and pasta.

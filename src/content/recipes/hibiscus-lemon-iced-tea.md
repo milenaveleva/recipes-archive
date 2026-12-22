@@ -1,0 +1,159 @@
+---
+title: Hibiscus Lemon Iced Tea
+description: Chilled hibiscus tea sweetened with honey and sharpened with lemon, poured over ice and lemon slices.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/hibiscus-lemon-ice-tea.jpg
+imageAlt: Hibiscus Lemon Iced Tea
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/hibiscus-lemon-iced-tea
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 720 ml hibiscus tea, brewed from 4 tea bags
+    quantity: 720
+    unit: ml
+    item: hibiscus tea
+    note: brewed from 4 tea bags
+    grams: 720
+    milliliters: 720
+    fdcId: 171946
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml lemon juice, freshly squeezed
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    note: freshly squeezed
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp raw honey
+    quantity: 3
+    unit: tbsp
+    item: raw honey
+    grams: 63.6
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 140 g ice, to serve
+    quantity: 140
+    unit: g
+    item: ice
+    note: to serve
+    grams: 140
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 lemon slices, to serve
+    quantity: 4
+    item: lemon slices
+    note: to serve
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 102
+    energyKj: 426
+    protein_g: 0.2
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 27.8
+    fiber_g: 0.1
+    sugar_g: 26.7
+    sodium_mg: 17
+    availableCarb_g: 27.7
+  glycemic:
+    gi: 58
+    gl: 16
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: C
+    points: 5
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 1
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -31.2
+    nr: 22.1
+    lim: 53.3
+    penalties:
+      satFat: 0
+      freeSugar: 52.5
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 95
+      - name: "lemon juice"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 76
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.232
+    ratios:
+      oligos: 0.084
+      fructose: 4.19
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.015
+      gos_g: 0.002
+      excessFructose_g: 1.676
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the tea bags in a jug, pour the hot water over and leave until it has cooled to room temperature.
+2. Lift out the tea bags and stir in the honey and lemon juice until dissolved.
+3. Share the ice and lemon slices between two glasses and pour the tea over.
+
+## Tips
+
+- Choose a hibiscus tea without added citric acid or flavourings.
+- 2 tbsp loose hibiscus can replace the tea bags; strain before serving.

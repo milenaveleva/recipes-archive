@@ -1,0 +1,165 @@
+---
+title: Cherry Banana Nice Cream
+description: Frozen cherries and bananas whizzed with orange juice and vanilla into a soft, bright-pink dairy-free ice cream.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/cherry-ice-cream.jpg
+imageAlt: Cherry Banana Nice Cream
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/cherry-ice-cream
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 310 g frozen pitted sweet cherries
+    quantity: 310
+    unit: g
+    item: frozen pitted sweet cherries
+    grams: 310
+    fdcId: 171719
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 frozen bananas, sliced
+    quantity: 2
+    item: frozen bananas
+    note: sliced
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 ml fresh orange juice
+    quantity: 60
+    unit: ml
+    item: fresh orange juice
+    grams: 62.9
+    milliliters: 60
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 2 tbsp raw honey (optional)
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp vanilla bean powder (optional)
+    quantity: 0.5
+    unit: tsp
+    item: vanilla bean powder
+    note: optional
+    grams: 1
+    milliliters: 2.46446
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 283
+    energyKj: 1183
+    protein_g: 3.2
+    fat_g: 0.8
+    satFat_g: 0.2
+    carbs_g: 72.6
+    fiber_g: 6.4
+    sugar_g: 54.4
+    sodium_mg: 2
+    availableCarb_g: 66.1
+  glycemic:
+    gi: 50
+    gl: 33
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 22.4
+    nr: 39.5
+    lim: 17.1
+    penalties:
+      satFat: 0.4
+      freeSugar: 16.7
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "frozen bananas"
+        pct: 37
+      - name: "frozen pitted sweet cherries"
+        pct: 35
+      - name: "raw honey"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 41
+    vitB6: 31
+    copper: 23
+    manganese: 19
+    potassium: 18
+    pantothenicAcid: 15
+    magnesium: 13
+    riboflavin: 11
+    folate: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 22.982
+    ratios:
+      oligos: 4.297
+      fructose: 8.174
+      polyols: 12.66
+      lactose: 0
+    perServing:
+      fructan_g: 0.859
+      gos_g: 0
+      excessFructose_g: 1.226
+      lactose_g: 0
+      sorbitol_g: 2.532
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Process the cherries, bananas, orange juice, vanilla and honey in a food processor on high, scraping down the sides, until smooth and creamy.
+2. Serve straight away, or freeze in a sealed container for a firmer scoop.

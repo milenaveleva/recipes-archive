@@ -1,0 +1,217 @@
+---
+title: Apple Porridge with Cinnamon & Raisins
+description: A no-cook breakfast bowl of apples pulsed with dates, lemon and cinnamon, then folded with raisins and topped with walnuts and coconut.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/apple-porridge-recipe.jpg
+imageAlt: Apple Porridge with Cinnamon & Raisins
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/apple-porridge
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 apples, sliced
+    quantity: 3
+    item: apples
+    note: sliced
+    grams: 540
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp ground cinnamon
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 Medjool dates, pitted
+    quantity: 2
+    item: Medjool dates
+    note: pitted
+    grams: 48
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice (from ½ lemon)
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    note: from ½ lemon
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 g raisins
+    quantity: 80
+    unit: g
+    item: raisins
+    grams: 80
+    fdcId: 168165
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp raw honey (optional)
+    quantity: 1
+    unit: tsp
+    item: raw honey
+    note: optional
+    grams: 7
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: pinch of vanilla bean powder (optional)
+    quantity: 1
+    unit: pinch
+    item: vanilla bean powder
+    note: optional
+    grams: 0.3
+    milliliters: 0.3080575
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 30 g walnuts (optional)
+    quantity: 30
+    unit: g
+    item: walnuts
+    note: optional
+    grams: 30
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g shredded coconut, unsweetened, optional
+    quantity: 20
+    unit: g
+    item: shredded coconut
+    note: unsweetened, optional
+    grams: 20
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 512
+    energyKj: 2141
+    protein_g: 5.4
+    fat_g: 17.2
+    satFat_g: 6.8
+    carbs_g: 95.1
+    fiber_g: 12.7
+    sugar_g: 74.3
+    sodium_mg: 18
+    availableCarb_g: 80.3
+  glycemic:
+    gi: 47
+    gl: 38
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 18.3
+    nr: 26.2
+    lim: 8
+    penalties:
+      satFat: 6.6
+      freeSugar: 1.2
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "apples"
+        pct: 27
+      - name: "raisins"
+        pct: 23
+      - name: "walnuts"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 66
+    manganese: 50
+    vitB6: 21
+    potassium: 19
+    vitC: 18
+    magnesium: 17
+    thiamin: 14
+    riboflavin: 14
+    phosphorus: 13
+    pantothenicAcid: 12
+    iron: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 80.209
+    ratios:
+      oligos: 1.096
+      fructose: 74.823
+      polyols: 4.838
+      lactose: 0
+    perServing:
+      fructan_g: 0.202
+      gos_g: 0.067
+      excessFructose_g: 11.223
+      lactose_g: 0
+      sorbitol_g: 0.968
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the apples, cinnamon, vanilla, dates, honey and lemon juice in a food processor and pulse just until combined but still a little chunky.
+2. Spoon into bowls and stir through the raisins.
+3. Scatter with walnuts and coconut and serve.
+
+## Tips
+
+- Rotate the toppings from day to day: chopped fresh fruit, berries or seeds all work.

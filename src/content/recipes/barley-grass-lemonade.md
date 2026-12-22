@@ -1,0 +1,159 @@
+---
+title: Barley Grass Lemonade
+description: A sharp, honey-sweetened lemonade tinted green with barley grass juice powder and poured over plenty of ice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/barley-grass-lemonade.jpg
+imageAlt: Barley Grass Lemonade
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/barley-grass-juice-lemonade
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 tsp barley grass juice powder
+    quantity: 2
+    unit: tsp
+    item: barley grass juice powder
+    grams: 5
+    milliliters: 9.85784
+    fdcId: 9000148
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml fresh lemon juice
+    quantity: 120
+    unit: ml
+    item: fresh lemon juice
+    grams: 123.8
+    milliliters: 120
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ cup raw honey
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 170
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 cups cold water
+    quantity: 4
+    unit: cups
+    item: cold water
+    grams: 950
+    milliliters: 946.352
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 cups ice, to serve
+    quantity: 3
+    unit: cups
+    item: ice
+    note: to serve
+    grams: 390
+    milliliters: 709.764
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 280
+    energyKj: 1173
+    protein_g: 1.3
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 75.3
+    fiber_g: 0.8
+    sugar_g: 71.9
+    sodium_mg: 34
+    availableCarb_g: 74.5
+  glycemic:
+    gi: 59
+    gl: 44
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: D
+    points: 9
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.9
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -30.9
+    nr: 21
+    lim: 51.8
+    penalties:
+      satFat: 0
+      freeSugar: 51.3
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 92
+      - name: "fresh lemon juice"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 27
+    copper: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 29.996
+    ratios:
+      oligos: 0.246
+      fructose: 29.872
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.061
+      gos_g: 0.002
+      excessFructose_g: 4.481
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the barley grass powder, lemon juice and honey in a large jug and whisk until the honey has dissolved and no clumps of powder remain.
+2. Stir in the cold water.
+3. Add the ice and pour into glasses.
+
+## Tips
+
+- Use up to 3 tsp of barley grass powder for a stronger, greener flavour.

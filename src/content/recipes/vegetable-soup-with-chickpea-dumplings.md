@@ -1,0 +1,292 @@
+---
+title: Vegetable Soup with Chickpea Dumplings
+description: A light broth of onion, carrot and celery seasoned with turmeric and oregano, with soft paprika-and-parsley chickpea flour dumplings poached in it.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/chickpea-dumpling-soup.jpg
+imageAlt: Vegetable Soup with Chickpea Dumplings
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/chickpea-dumpling-soup
+servings: 2
+prepTime: PT15M
+cookTime: PT35M
+totalTime: PT50M
+cuisine: American
+course: Soup
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 160 g onion, diced
+    group: Soup
+    quantity: 160
+    unit: g
+    item: onion
+    note: diced
+    grams: 160
+    fdcId: 170000
+    matchConfidence: high
+    cooking: boiled
+  - raw: 130 g carrot, diced
+    group: Soup
+    quantity: 130
+    unit: g
+    item: carrot
+    note: diced
+    grams: 130
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g celery, diced
+    group: Soup
+    quantity: 100
+    unit: g
+    item: celery
+    note: diced
+    grams: 100
+    fdcId: 169988
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1.9 l vegetable broth
+    group: Soup
+    quantity: 1.9
+    unit: l
+    item: vegetable broth
+    grams: 1900
+    milliliters: 1900
+    fdcId: 9000130
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: ½ tbsp onion powder
+    group: Soup
+    quantity: 0.5
+    unit: tbsp
+    item: onion powder
+    grams: 3.5
+    milliliters: 7.3934
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp garlic powder
+    group: Soup
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp ground turmeric
+    group: Soup
+    quantity: 0.5
+    unit: tsp
+    item: ground turmeric
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried oregano
+    group: Soup
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ tsp sea salt (optional)
+    group: Soup
+    quantity: 0.25
+    unit: tsp
+    item: sea salt
+    note: optional
+    grams: 1.5
+    milliliters: 1.23223
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 g parsley, fresh, chopped, to serve
+    group: Soup
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh, chopped, to serve
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 cup chickpea flour
+    group: Dumplings
+    quantity: 1
+    unit: cup
+    item: chickpea flour
+    grams: 92
+    milliliters: 236.588
+    fdcId: 174288
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ tsp baking powder
+    group: Dumplings
+    quantity: 0.25
+    unit: tsp
+    item: baking powder
+    grams: 1.2
+    milliliters: 1.23223
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp paprika
+    group: Dumplings
+    quantity: 0.5
+    unit: tsp
+    item: paprika
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 8 g parsley, fresh, finely chopped
+    group: Dumplings
+    quantity: 8
+    unit: g
+    item: parsley
+    note: fresh, finely chopped
+    grams: 8
+    fdcId: 170416
+    matchConfidence: high
+    cooking: boiled
+  - raw: 80 ml water
+    group: Dumplings
+    quantity: 80
+    unit: ml
+    item: water
+    grams: 80.1
+    milliliters: 80
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 303
+    energyKj: 1267
+    protein_g: 13.1
+    fat_g: 3.6
+    satFat_g: 0.5
+    carbs_g: 54.4
+    fiber_g: 10.3
+    sugar_g: 20.4
+    sodium_mg: 922
+    availableCarb_g: 43.5
+  glycemic:
+    gi: 34
+    gl: 15
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 10
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 7
+    band: high
+    nrf: 64.4
+    nr: 81
+    lim: 16.6
+    penalties:
+      satFat: 0.7
+      freeSugar: 2.6
+      sodium: 13.2
+    coverage: 1
+    energySources:
+      - name: "chickpea flour"
+        pct: 59
+      - name: "vegetable broth"
+        pct: 13
+      - name: "onion"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 178
+    folate: 63
+    vitA: 62
+    copper: 61
+    manganese: 52
+    vitB6: 30
+    thiamin: 28
+    magnesium: 28
+    vitC: 25
+    iron: 24
+    potassium: 23
+    phosphorus: 21
+    zinc: 18
+    riboflavin: 13
+    niacin: 12
+    pantothenicAcid: 12
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 30.083
+    ratios:
+      oligos: 28.358
+      fructose: 0.288
+      polyols: 3.161
+      lactose: 0
+    perServing:
+      fructan_g: 4.98
+      gos_g: 1.055
+      excessFructose_g: 0.043
+      lactose_g: 0
+      sorbitol_g: 0.002
+      mannitol_g: 0.63
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cook the onion, carrot and celery in a large non-stick pot over medium-high heat for 5–7 minutes until the onion is soft, adding a splash of water if they stick.
+2. Add the broth, onion powder, garlic powder, turmeric, oregano and salt and simmer for 13–18 minutes.
+3. Meanwhile whisk the chickpea flour, baking powder, paprika and parsley, then add the water a little at a time to make a thick dough. Roll into small balls; they will swell as they cook.
+4. Drop the dumplings gently into the simmering soup and cook for 8–12 minutes, until a toothpick pushed into the centre of one comes out clean.
+5. Ladle into bowls, scatter with parsley and serve. The soup is best eaten the day it is made.
+
+## Tips
+
+- Water can replace the broth for a lighter soup.

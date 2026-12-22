@@ -1,0 +1,241 @@
+---
+title: Fat-Free Apple Pie
+description: Cinnamon apples piled into an oil-free oat-flour crust and finished with an oat and brown rice crumble.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/fat-free-apple-pie-recipe.jpg
+imageAlt: Fat-Free Apple Pie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/fat-free-apple-pie
+servings: 6
+cookTime: PT1H
+totalTime: PT1H
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 cups gluten-free oat flour
+    group: Crust
+    quantity: 2
+    unit: cups
+    item: gluten-free oat flour
+    grams: 208
+    milliliters: 473.176
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ cup tapioca flour
+    group: Crust
+    quantity: 0.5
+    unit: cup
+    item: tapioca flour
+    grams: 60
+    milliliters: 118.294
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ cup applesauce
+    group: Crust
+    quantity: 0.5
+    unit: cup
+    item: applesauce
+    grams: 122
+    milliliters: 118.294
+    fdcId: 85000628
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp raw honey
+    group: Crust
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 770 g apples, peeled, cored and sliced
+    group: Filling
+    quantity: 770
+    unit: g
+    item: apples
+    note: peeled, cored and sliced
+    grams: 770
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ cup raw honey
+    group: Filling
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 170
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp potato starch
+    group: Filling
+    quantity: 2
+    unit: tbsp
+    item: potato starch
+    grams: 20
+    milliliters: 29.5736
+    fdcId: 92005020
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    group: Filling
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ cup gluten-free oat flour
+    group: Crumble topping
+    quantity: 0.75
+    unit: cup
+    item: gluten-free oat flour
+    grams: 78
+    milliliters: 177.441
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ cup brown rice flour
+    group: Crumble topping
+    quantity: 0.75
+    unit: cup
+    item: brown rice flour
+    grams: 119
+    milliliters: 177.441
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ cup raw honey
+    group: Crumble topping
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 539
+    energyKj: 2257
+    protein_g: 9
+    fat_g: 5.2
+    satFat_g: 0.9
+    carbs_g: 120.4
+    fiber_g: 7.7
+    sugar_g: 56.8
+    sodium_mg: 14
+    availableCarb_g: 111.7
+  glycemic:
+    gi: 58
+    gl: 65
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 62
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 3.9
+    nr: 20.2
+    lim: 16.3
+    penalties:
+      satFat: 0.9
+      freeSugar: 15.3
+      sodium: 0.1
+    coverage: 0.96
+    energySources:
+      - name: "gluten-free oat flour"
+        pct: 36
+      - name: "raw honey"
+        pct: 28
+      - name: "brown rice flour"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 125
+    copper: 35
+    selenium: 30
+    thiamin: 29
+    magnesium: 24
+    phosphorus: 24
+    zinc: 20
+    vitB6: 15
+    iron: 15
+    niacin: 12
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 97.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 54.147
+    ratios:
+      oligos: 1.104
+      fructose: 51.67
+      polyols: 1.925
+      lactose: 0
+    perServing:
+      fructan_g: 0.17
+      gos_g: 0.159
+      excessFructose_g: 7.75
+      lactose_g: 0
+      sorbitol_g: 0.385
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F). Mix the oat flour and tapioca flour, add the applesauce and honey and knead into a soft dough that does not stick, adding a little more flour or applesauce to get there.
+2. Roll the dough between two sheets of baking paper and lift it into a 23 cm pie dish. Press it over the base and up the sides, prick the base with a fork and chill.
+3. For the crumble, mix the oat and rice flours, then rub in the honey until crumbly.
+4. Toss the apples with the honey, potato starch and cinnamon in a very large bowl.
+5. Pack the apples tightly into the crust and cover with the crumble. Bake for 30 minutes until the crust browns, then cover loosely and bake for 30 minutes more until the apples are tender.
+6. Cool for at least an hour before slicing.

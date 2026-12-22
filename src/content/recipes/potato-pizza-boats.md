@@ -1,0 +1,249 @@
+---
+title: Potato Pizza Boats
+description: Baked russet potato halves hollowed into boats, filled with an oregano tomato sauce and vegetables and roasted again.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/potato-pizza-boats.jpg
+imageAlt: Potato Pizza Boats
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/potato-pizza-boats
+servings: 2
+prepTime: PT15M
+cookTime: PT1H15M
+totalTime: PT1H30M
+cuisine: Italian
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 4 large russet potatoes
+    quantity: 4
+    unit: large
+    item: russet potatoes
+    grams: 1200
+    fdcId: 170027
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ cup tomato paste
+    group: Sauce
+    quantity: 0.5
+    unit: cup
+    item: tomato paste
+    grams: 130
+    milliliters: 118.294
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    group: Sauce
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp dried thyme
+    group: Sauce
+    quantity: 0.5
+    unit: tsp
+    item: dried thyme
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp raw honey
+    group: Sauce
+    quantity: 1
+    unit: tsp
+    item: raw honey
+    grams: 7
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ cup water
+    group: Sauce
+    quantity: 0.25
+    unit: cup
+    item: water
+    grams: 59.3
+    milliliters: 59.147
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 30 g zucchini, chopped
+    group: Toppings
+    quantity: 30
+    unit: g
+    item: zucchini
+    note: chopped
+    grams: 30
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: baked
+  - raw: 37 g red bell pepper, chopped
+    group: Toppings
+    quantity: 37
+    unit: g
+    item: red bell pepper
+    note: chopped
+    grams: 37
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 37 g cherry tomatoes, halved
+    group: Toppings
+    quantity: 37
+    unit: g
+    item: cherry tomatoes
+    note: halved
+    grams: 37
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: baked
+  - raw: 40 g red onion, chopped
+    group: Toppings
+    quantity: 40
+    unit: g
+    item: red onion
+    note: chopped
+    grams: 40
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 g basil, fresh, to serve
+    group: Toppings
+    quantity: 2
+    unit: g
+    item: basil
+    note: fresh, to serve
+    grams: 2
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 559
+    energyKj: 2337
+    protein_g: 16.6
+    fat_g: 0.9
+    satFat_g: 0.3
+    carbs_g: 128.3
+    fiber_g: 11.9
+    sugar_g: 17.1
+    sodium_mg: 72
+    availableCarb_g: 116.2
+  glycemic:
+    gi: 71
+    gl: 82
+    giBand: high
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.13
+  balance:
+    score: 7
+    band: high
+    nrf: 61
+    nr: 63.5
+    lim: 2.5
+    penalties:
+      satFat: 0.2
+      freeSugar: 1.7
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "russet potatoes"
+        pct: 85
+      - name: "tomato paste"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 132
+    copper: 99
+    vitC: 80
+    potassium: 71
+    manganese: 57
+    niacin: 52
+    iron: 44
+    magnesium: 42
+    thiamin: 40
+    pantothenicAcid: 37
+    phosphorus: 33
+    vitK: 26
+    folate: 25
+    riboflavin: 24
+    vitE: 22
+    zinc: 21
+    choline: 19
+    selenium: 11
+    vitA: 10
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 90.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.407
+    ratios:
+      oligos: 4.222
+      fructose: 2.336
+      polyols: 0.033
+      lactose: 0
+    perServing:
+      fructan_g: 0.798
+      gos_g: 0.046
+      excessFructose_g: 0.35
+      lactose_g: 0
+      sorbitol_g: 0.007
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 200°C (400°F) and line a baking sheet with parchment.
+2. Prick the potatoes with a fork, set them on the sheet and bake for 45–60 minutes until tender. Let them cool.
+3. Meanwhile, whisk the tomato paste, oregano, thyme, honey and water into a sauce.
+4. Once the potatoes can be handled, halve them lengthwise and scoop a hollow out of the cut side of each to make a boat. Spoon a couple of tablespoons of sauce into each and pile on the toppings.
+5. Return to the oven for 15–20 minutes until the vegetables are cooked, and serve straight away with fresh basil.
+
+## Tips
+
+- Use any mix of the toppings you like.

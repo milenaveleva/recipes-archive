@@ -1,0 +1,254 @@
+---
+title: Egg-Free Fried Rice
+description: Brown rice stir-fried with onion, ginger, carrot and peas, with turmeric-tinted potato flakes and black salt standing in for scrambled egg.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/egg-fried-rice.jpg
+imageAlt: Egg-Free Fried Rice
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/egg-fried-rice
+servings: 3
+cookTime: PT50M
+totalTime: PT50M
+cuisine: Chinese
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 160 g onion, finely chopped
+    quantity: 160
+    unit: g
+    item: onion
+    note: finely chopped
+    grams: 160
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic, minced
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 6 g fresh ginger, finely chopped
+    quantity: 6
+    unit: g
+    item: fresh ginger
+    note: finely chopped
+    grams: 6
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 95 g carrot, finely diced
+    quantity: 95
+    unit: g
+    item: carrot
+    note: finely diced
+    grams: 95
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ cup dehydrated potato flakes
+    quantity: 0.5
+    unit: cup
+    item: dehydrated potato flakes
+    grams: 30
+    milliliters: 118.294
+    fdcId: 89000209
+    matchConfidence: medium
+    cooking: fried
+  - raw: ¼ tsp ground turmeric
+    quantity: 0.25
+    unit: tsp
+    item: ground turmeric
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: ¼ tsp black salt (optional)
+    quantity: 0.25
+    unit: tsp
+    item: black salt
+    note: optional
+    grams: 1.3
+    milliliters: 1.23223
+    fdcId: 9000159
+    matchConfidence: high
+    cooking: fried
+  - raw: ¼ cup water
+    quantity: 0.25
+    unit: cup
+    item: water
+    grams: 59.3
+    milliliters: 59.147
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 240 g brown rice, dry
+    quantity: 240
+    unit: g
+    item: brown rice
+    note: dry
+    grams: 240
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 70 g green peas
+    quantity: 70
+    unit: g
+    item: green peas
+    grams: 70
+    fdcId: 170419
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp coconut aminos (optional)
+    quantity: 2
+    unit: tbsp
+    item: coconut aminos
+    note: optional
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: fried
+  - raw: 25 g spring onion, chopped
+    quantity: 25
+    unit: g
+    item: spring onion
+    note: chopped
+    grams: 25
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 409
+    energyKj: 1712
+    protein_g: 9.2
+    fat_g: 2.9
+    satFat_g: 0.6
+    carbs_g: 86.7
+    fiber_g: 7.1
+    sugar_g: 9.5
+    sodium_mg: 510
+    availableCarb_g: 79.6
+  glycemic:
+    gi: 65
+    gl: 52
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 4
+    band: low
+    nrf: 30.4
+    nr: 37.4
+    lim: 7
+    penalties:
+      satFat: 0.7
+      freeSugar: 0.8
+      sodium: 5.4
+    coverage: 1
+    energySources:
+      - name: "brown rice"
+        pct: 72
+      - name: "dehydrated potato flakes"
+        pct: 8
+      - name: "onion"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 113
+    thiamin: 38
+    niacin: 38
+    copper: 37
+    vitB6: 32
+    magnesium: 29
+    selenium: 27
+    vitA: 26
+    phosphorus: 24
+    vitK: 23
+    zinc: 20
+    vitC: 18
+    pantothenicAcid: 16
+    potassium: 14
+    riboflavin: 11
+    iron: 11
+    folate: 10
+  processing:
+    minimallyProcessedPct: 95.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.585
+    ratios:
+      oligos: 15.237
+      fructose: 0.489
+      polyols: 0.209
+      lactose: 0
+    perServing:
+      fructan_g: 2.877
+      gos_g: 0.195
+      excessFructose_g: 0.073
+      lactose_g: 0
+      sorbitol_g: 0.02
+      mannitol_g: 0.063
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the rice and simmer it in plenty of water for 30–35 minutes until tender. Drain and spread out to cool.
+2. Heat a large non-stick pan over medium-high heat and cook the onion for 3–5 minutes until soft and lightly browned, adding a splash of water if it sticks.
+3. Add the garlic, ginger and carrot and cook for 2–3 minutes. Add the potato flakes, turmeric, black salt and water and stir for 3–4 minutes until the flakes look like soft scrambled egg.
+4. Add the rice, peas and coconut aminos and fry over high heat for 3–4 minutes, stirring often, until lightly toasted.
+5. Stir through the spring onion and serve.
+
+## Tips
+
+- Cooked quinoa or raw cauliflower rice can replace the brown rice.

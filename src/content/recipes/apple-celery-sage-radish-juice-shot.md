@@ -1,0 +1,143 @@
+---
+title: Apple, Celery, Sage & Radish Juice Shot
+description: A small pressed shot of apple and celery with a peppery edge from radish and a herbal note from fresh sage.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Obsessive-Thoughts-Shifter.jpg
+imageAlt: Apple, Celery, Sage & Radish Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/obsessive-thoughts-shifter#2
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 radish
+    quantity: 1
+    item: radish
+    grams: 9
+    fdcId: 169276
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 5 g sage, fresh, about 8 leaves
+    quantity: 5
+    unit: g
+    item: sage
+    note: fresh, about 8 leaves
+    grams: 5
+    fdcId: 82011069
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ apple
+    quantity: 0.5
+    item: apple
+    grams: 90
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 1 stalk celery
+    quantity: 1
+    unit: stalk
+    item: celery
+    grams: 40
+    fdcId: 169988
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 34
+    energyKj: 144
+    protein_g: 0.6
+    fat_g: 0.3
+    satFat_g: 0.1
+    carbs_g: 8
+    fiber_g: 0.6
+    sugar_g: 6.7
+    sodium_mg: 25
+    availableCarb_g: 6.7
+  glycemic:
+    gi: 36
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: B
+    points: 1
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 18.8
+    nr: 62.4
+    lim: 43.6
+    penalties:
+      satFat: 1.2
+      freeSugar: 39.2
+      sodium: 3.1
+    coverage: 1
+    energySources:
+      - name: "apple"
+        pct: 84
+      - name: "celery"
+        pct: 9
+      - name: "sage"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.103
+    ratios:
+      oligos: 0.011
+      fructose: 13.949
+      polyols: 1.148
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0.002
+      excessFructose_g: 2.092
+      lactose_g: 0
+      sorbitol_g: 0.189
+      mannitol_g: 0.27
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Feed the radish, sage, apple and celery through a juicer one after another.
+2. Pour into a small glass and drink straight away.

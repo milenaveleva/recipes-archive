@@ -1,0 +1,187 @@
+---
+title: Wild Blueberry, Cilantro & Celery Juice Shot
+description: A deep purple shot pressed from wild blueberries, cilantro, arugula, cabbage, celery and a little orange, with spirulina stirred in.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Exposure-to-Toxic-Heavy-Metals.jpg
+imageAlt: Wild Blueberry, Cilantro & Celery Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/toxic-heavy-metals-exposure#2
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 15 g cilantro, fresh
+    quantity: 15
+    unit: g
+    item: cilantro
+    note: fresh
+    grams: 15
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: 10 g arugula
+    quantity: 10
+    unit: g
+    item: arugula
+    grams: 10
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 30 g cabbage, finely chopped
+    quantity: 30
+    unit: g
+    item: cabbage
+    note: finely chopped
+    grams: 30
+    fdcId: 169975
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 75 g wild blueberries, fresh or thawed
+    quantity: 75
+    unit: g
+    item: wild blueberries
+    note: fresh or thawed
+    grams: 75
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 1 stalk celery
+    quantity: 1
+    unit: stalk
+    item: celery
+    grams: 40
+    fdcId: 169988
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: ½ orange, peeled (optional)
+    quantity: 0.5
+    item: orange, peeled
+    note: optional
+    grams: 65
+    fdcId: 169918
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: ½ tsp spirulina
+    quantity: 0.5
+    unit: tsp
+    item: spirulina
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 170495
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 55
+    energyKj: 230
+    protein_g: 1.6
+    fat_g: 0.4
+    satFat_g: 0.1
+    carbs_g: 10.6
+    fiber_g: 0.6
+    sugar_g: 9.6
+    sodium_mg: 41
+    availableCarb_g: 9.7
+  glycemic:
+    gi: 60
+    gl: 6
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 1
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 92.8
+    nr: 131.6
+    lim: 38.8
+    penalties:
+      satFat: 0.7
+      freeSugar: 34.9
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "wild blueberries"
+        pct: 44
+      - name: "orange, peeled"
+        pct: 33
+      - name: "cabbage"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 68
+    vitK: 51
+    vitC: 36
+    copper: 12
+    folate: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.207
+    ratios:
+      oligos: 0.177
+      fructose: 1.745
+      polyols: 1.374
+      lactose: 0
+    perServing:
+      fructan_g: 0.025
+      gos_g: 0.01
+      excessFructose_g: 0.262
+      lactose_g: 0
+      sorbitol_g: 0.011
+      mannitol_g: 0.264
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Run the cilantro, arugula, cabbage, wild blueberries, celery and orange through a juicer in that order.
+2. Stir the spirulina into the juice until it dissolves.
+3. Pour into a small glass and drink straight away.
+
+## Tips
+
+- 2 tbsp pure wild blueberry juice or 1 tbsp wild blueberry powder can replace the berries; stir it in with the spirulina.
+- Blackberries can stand in for wild blueberries, and 1–2 tangerines for the orange.

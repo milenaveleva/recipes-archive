@@ -1,0 +1,233 @@
+---
+title: Apple Pie Breakfast Bowl
+description: Vanilla banana soft-serve topped with diced red apple macerated in honey, lemon and warm spices, and a sprinkle of dried mulberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/apple-pie-bowl.jpg
+imageAlt: Apple Pie Breakfast Bowl
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/apple-pie-breakfast-bowl
+servings: 2
+prepTime: PT20M
+totalTime: PT20M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 190 g red apple, finely diced
+    group: Spiced apple
+    quantity: 190
+    unit: g
+    item: red apple
+    note: finely diced
+    grams: 190
+    fdcId: 171688
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    group: Spiced apple
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp ground cinnamon
+    group: Spiced apple
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: ⅛ tsp ground nutmeg (optional)
+    group: Spiced apple
+    quantity: 0.125
+    unit: tsp
+    item: ground nutmeg
+    note: optional
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: raw
+  - raw: ⅛ tsp ground ginger (optional)
+    group: Spiced apple
+    quantity: 0.125
+    unit: tsp
+    item: ground ginger
+    note: optional
+    grams: 0.2
+    milliliters: 0.616115
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 ml fresh lemon juice
+    group: Spiced apple
+    quantity: 5
+    unit: ml
+    item: fresh lemon juice
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g dried mulberries
+    group: Spiced apple
+    quantity: 15
+    unit: g
+    item: dried mulberries
+    grams: 15
+    fdcId: 9000150
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 bananas, sliced and frozen
+    group: Banana ice cream
+    quantity: 4
+    item: bananas
+    note: sliced and frozen
+    grams: 472
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp alcohol-free vanilla extract
+    group: Banana ice cream
+    quantity: 0.25
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 1
+    milliliters: 1.23223
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp water (optional)
+    group: Banana ice cream
+    quantity: 1
+    unit: tbsp
+    item: water
+    note: optional
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 353
+    energyKj: 1476
+    protein_g: 3.7
+    fat_g: 1.1
+    satFat_g: 0.3
+    carbs_g: 91.1
+    fiber_g: 9.9
+    sugar_g: 59.8
+    sodium_mg: 9
+    availableCarb_g: 80.5
+  glycemic:
+    gi: 52
+    gl: 42
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.4
+    nr: 42.9
+    lim: 10.5
+    penalties:
+      satFat: 0.5
+      freeSugar: 9.9
+      sodium: 0.1
+    coverage: 0.98
+    energySources:
+      - name: "bananas"
+        pct: 60
+      - name: "raw honey"
+        pct: 18
+      - name: "red apple"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 54
+    vitC: 52
+    manganese: 37
+    copper: 26
+    potassium: 22
+    pantothenicAcid: 17
+    magnesium: 17
+    riboflavin: 16
+    folate: 13
+    niacin: 11
+    iron: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 32.994
+    ratios:
+      oligos: 4.014
+      fructose: 29.562
+      polyols: 1.426
+      lactose: 0
+    perServing:
+      fructan_g: 0.803
+      gos_g: 0
+      excessFructose_g: 4.434
+      lactose_g: 0
+      sorbitol_g: 0.285
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Stir the apple with the honey, cinnamon, nutmeg, ginger and lemon juice and leave for 10–15 minutes so the apple softens and turns syrupy.
+2. Process the frozen banana and vanilla in a food processor or high-speed blender until smooth and creamy, adding water a spoonful at a time only if needed.
+3. Spread the banana ice cream in two bowls, spoon the spiced apple over and finish with the mulberries. Eat straight away.
+
+## Tips
+
+- Crisp, sweet red apples such as Gala, Fuji or Honeycrisp suit this best.

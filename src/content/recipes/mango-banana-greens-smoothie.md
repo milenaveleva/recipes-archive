@@ -1,0 +1,248 @@
+---
+title: Mango, Banana & Greens Smoothie
+description: A thick mango and banana smoothie loaded with spinach, arugula, cilantro, raspberries, orange juice and a little ginger and kelp.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/thyroid-healing-smoothie.jpg
+imageAlt: Mango, Banana & Greens Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/thyroid-healing-smoothie
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 330 g mango, fresh or frozen
+    quantity: 330
+    unit: g
+    item: mango
+    note: fresh or frozen
+    grams: 330
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 banana
+    quantity: 1
+    item: banana
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g spinach
+    group: Add-ins
+    quantity: 60
+    unit: g
+    item: spinach
+    grams: 60
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 10 g arugula
+    group: Add-ins
+    quantity: 10
+    unit: g
+    item: arugula
+    grams: 10
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tsp kelp powder
+    group: Add-ins
+    quantity: 1
+    unit: tsp
+    item: kelp powder
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 9000157
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 5 g fresh ginger, peeled
+    group: Add-ins
+    quantity: 5
+    unit: g
+    item: fresh ginger
+    note: peeled
+    grams: 5
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 80 ml orange juice, from 1 orange
+    group: Add-ins
+    quantity: 80
+    unit: ml
+    item: orange juice
+    note: from 1 orange
+    grams: 83.9
+    milliliters: 80
+    fdcId: 169098
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 8 g cilantro, fresh
+    group: Add-ins
+    quantity: 8
+    unit: g
+    item: cilantro
+    note: fresh
+    grams: 8
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 120 g aloe vera gel
+    group: Add-ins
+    quantity: 120
+    unit: g
+    item: aloe vera gel
+    grams: 120
+    fdcId: 9000178
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 g raspberries
+    group: Add-ins
+    quantity: 60
+    unit: g
+    item: raspberries
+    grams: 60
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 406
+    energyKj: 1698
+    protein_g: 7.5
+    fat_g: 2.7
+    satFat_g: 0.5
+    carbs_g: 98.8
+    fiber_g: 15.7
+    sugar_g: 69.8
+    sodium_mg: 190
+    availableCarb_g: 83.1
+  glycemic:
+    gi: 48
+    gl: 39
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 0.88
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 9
+    band: excellent
+    nrf: 113.3
+    nr: 127.3
+    lim: 14
+    penalties:
+      satFat: 0.7
+      freeSugar: 11.2
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "mango"
+        pct: 49
+      - name: "banana"
+        pct: 26
+      - name: "orange juice"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 287
+    vitC: 233
+    folate: 84
+    copper: 76
+    manganese: 67
+    vitB6: 62
+    vitA: 57
+    potassium: 39
+    magnesium: 36
+    vitE: 34
+    riboflavin: 31
+    pantothenicAcid: 31
+    niacin: 27
+    thiamin: 24
+    iron: 24
+    calcium: 22
+    choline: 12
+    phosphorus: 12
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 67.392
+    ratios:
+      oligos: 2.514
+      fructose: 63.131
+      polyols: 3.004
+      lactose: 0
+    perServing:
+      fructan_g: 0.492
+      gos_g: 0.011
+      excessFructose_g: 9.47
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.601
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the mango, banana and water in a blender.
+2. Add as many of the add-ins as you like; using all of them makes the fullest version.
+3. Blend until completely smooth and drink straight away.
+
+## Tips
+
+- Any mix of the add-ins works, so try different combinations.

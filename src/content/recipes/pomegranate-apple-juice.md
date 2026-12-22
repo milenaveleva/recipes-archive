@@ -1,0 +1,133 @@
+---
+title: Pomegranate Apple Juice
+description: Pomegranate seeds and red apples pressed into a sweet, slightly tart ruby juice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/pomegranate-apple-juice.jpg
+imageAlt: Pomegranate Apple Juice
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/pomegranate-apple-juice
+servings: 2
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 medium pomegranates, seeds only
+    quantity: 2
+    unit: medium
+    item: pomegranates
+    note: seeds only
+    grams: 310
+    fdcId: 169134
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 2 red apples, cored
+    quantity: 2
+    item: red apples
+    note: cored
+    grams: 360
+    fdcId: 171688
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 135
+    energyKj: 566
+    protein_g: 2
+    fat_g: 1.4
+    satFat_g: 0.2
+    carbs_g: 29.7
+    fiber_g: 0.9
+    sugar_g: 26.5
+    sodium_mg: 4
+    availableCarb_g: 27.9
+  glycemic:
+    gi: 51
+    gl: 14
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 46
+  nutriScore:
+    grade: D
+    points: 9
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -5.2
+    nr: 34.7
+    lim: 39.9
+    penalties:
+      satFat: 0.6
+      freeSugar: 39.2
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "pomegranates"
+        pct: 57
+      - name: "red apples"
+        pct: 43
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 22
+    vitC: 18
+    vitK: 16
+    folate: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 35.935
+    ratios:
+      oligos: 0.178
+      fructose: 34.037
+      polyols: 1.809
+      lactose: 0
+    perServing:
+      fructan_g: 0.036
+      gos_g: 0
+      excessFructose_g: 5.106
+      lactose_g: 0
+      sorbitol_g: 0.362
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Halve the pomegranates and knock or pick out the seeds, keeping the bitter white pith out of the bowl.
+2. Core the apples and cut them into pieces that fit your juicer.
+3. Juice the pomegranate seeds and apple pieces together.
+4. Pour into glasses and serve straight away.

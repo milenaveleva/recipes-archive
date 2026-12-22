@@ -1,0 +1,304 @@
+---
+title: Black Bean and Potato Burritos
+description: Tortillas rolled around cilantro mashed potato, smoky spiced black beans, red onion, lettuce and salsa, with guacamole on the side.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/black-bean-burritos.jpg
+imageAlt: Black Bean and Potato Burritos
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/black-bean-burritos
+servings: 2
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 300 g potatoes, peeled and diced
+    quantity: 300
+    unit: g
+    item: potatoes
+    note: peeled and diced
+    grams: 300
+    fdcId: 2346403
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 4 g cilantro, fresh, chopped
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: sea salt, to taste (optional)
+    item: sea salt, to taste
+    note: optional
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 105 g black beans, dry, soaked and cooked
+    quantity: 105
+    unit: g
+    item: black beans
+    note: dry, soaked and cooked
+    grams: 105
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 120 ml water
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: ½ tsp smoked paprika
+    quantity: 0.5
+    unit: tsp
+    item: smoked paprika
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp ground coriander
+    quantity: 0.5
+    unit: tsp
+    item: ground coriander
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: boiled
+  - raw: ¼ tsp cayenne pepper
+    quantity: 0.25
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp garlic powder
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp dried oregano
+    quantity: 0.5
+    unit: tsp
+    item: dried oregano
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp onion powder
+    quantity: 0.5
+    unit: tsp
+    item: onion powder
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground cumin
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp paprika
+    quantity: 0.5
+    unit: tsp
+    item: paprika
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 large tortillas
+    quantity: 2
+    unit: large
+    item: tortillas
+    grams: 120
+    fdcId: 9000173
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 40 g red onion, thinly sliced
+    quantity: 40
+    unit: g
+    item: red onion
+    note: thinly sliced
+    grams: 40
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 12 g lettuce, finely shredded
+    quantity: 12
+    unit: g
+    item: lettuce
+    note: finely shredded
+    grams: 12
+    fdcId: 169249
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ cup tomato salsa
+    quantity: 0.25
+    unit: cup
+    item: tomato salsa
+    grams: 65
+    milliliters: 59.147
+    fdcId: 174524
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ cup guacamole, to serve (optional)
+    quantity: 0.25
+    unit: cup
+    item: guacamole, to serve
+    note: optional
+    grams: 60
+    milliliters: 59.147
+    fdcId: 9000176
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 516
+    energyKj: 2158
+    protein_g: 17.6
+    fat_g: 8.6
+    satFat_g: 1.9
+    carbs_g: 95.1
+    fiber_g: 35.6
+    sugar_g: 5.6
+    sodium_mg: 724
+    availableCarb_g: 59.5
+  glycemic:
+    gi: 46
+    gl: 27
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 0.66
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.24
+  balance:
+    score: 7
+    band: high
+    nrf: 53
+    nr: 62.5
+    lim: 9.5
+    penalties:
+      satFat: 2.8
+      freeSugar: 0.5
+      sodium: 6.1
+    coverage: 0.45
+    energySources:
+      - name: "black beans"
+        pct: 35
+      - name: "tortillas"
+        pct: 30
+      - name: "potatoes"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 67
+    manganese: 40
+    iron: 38
+    potassium: 36
+    vitC: 33
+    thiamin: 32
+    folate: 29
+    magnesium: 27
+    vitB6: 25
+    phosphorus: 25
+    niacin: 22
+    vitK: 18
+    zinc: 16
+    calcium: 12
+  processing:
+    minimallyProcessedPct: 59.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.378
+    ratios:
+      oligos: 12.182
+      fructose: 2.364
+      polyols: 0.026
+      lactose: 0
+    perServing:
+      fructan_g: 2.152
+      gos_g: 0.822
+      excessFructose_g: 0.355
+      lactose_g: 0
+      sorbitol_g: 0.005
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the black beans overnight, then drain, cover with fresh water and simmer for about 1 hour until tender. Drain.
+2. Steam the potatoes over 5 cm of boiling water, covered, until soft, then let them cool a little.
+3. Mash the potatoes with the cilantro and a pinch of salt, leaving a few chunks.
+4. Put the beans, water, smoked paprika, coriander, cayenne, garlic powder, oregano, onion powder, cumin, paprika and a pinch of salt in a frying pan and cook for 5–7 minutes, stirring, until the liquid has cooked off.
+5. Lay a tortilla flat and spoon some potato down the middle, then add beans, red onion, lettuce and salsa. Fold in the sides and roll it up tightly. Repeat with the remaining tortillas.
+6. Cut each burrito in half and serve with guacamole.
+
+## Tips
+
+- Cooked brown rice can stand in for the mashed potato.
+- Red lentil tortillas work as well as potato tortillas.

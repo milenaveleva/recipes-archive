@@ -1,0 +1,178 @@
+---
+title: Passion Fruit Mint Cooler
+description: Passion fruit pulp stirred with honey and lime, crushed mint and ice, topped up with still or sparkling water.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/passionfruit-mint-cooler-2.jpg
+imageAlt: Passion Fruit Mint Cooler
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/passionfruit-mint-cooler
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 small passion fruit, pulp only
+    quantity: 2
+    unit: small
+    item: passion fruit
+    note: pulp only
+    grams: 36
+    fdcId: 169108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lime juice
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml purple grape juice (optional)
+    quantity: 30
+    unit: ml
+    item: purple grape juice
+    note: optional
+    grams: 32.1
+    milliliters: 30
+    fdcId: 173042
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 mint leaves, fresh, plus more to garnish
+    quantity: 2
+    item: mint leaves
+    note: fresh, plus more to garnish
+    grams: 1
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 cup ice
+    quantity: 1
+    unit: cup
+    item: ice
+    grams: 140
+    milliliters: 236.588
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 240 ml still or sparkling water
+    quantity: 240
+    unit: ml
+    item: still or sparkling water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 187
+    energyKj: 784
+    protein_g: 1.1
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 49.5
+    fiber_g: 4
+    sugar_g: 43.7
+    sodium_mg: 22
+    availableCarb_g: 45.4
+  glycemic:
+    gi: 60
+    gl: 27
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 77
+  nutriScore:
+    grade: E
+    points: 10
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -12.6
+    nr: 30.3
+    lim: 42.9
+    penalties:
+      satFat: 0.1
+      freeSugar: 42.3
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 69
+      - name: "passion fruit"
+        pct: 19
+      - name: "purple grape juice"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 18
+    copper: 11
+  processing:
+    minimallyProcessedPct: 89.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.178
+    ratios:
+      oligos: 0.148
+      fructose: 16.104
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.03
+      gos_g: 0
+      excessFructose_g: 2.416
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Scoop the passion fruit pulp into a tall glass and stir in the honey, lime juice and grape juice until well mixed.
+2. Bruise the mint leaves between your palms and drop them in. Add the ice and water, stir, garnish with a mint leaf and serve.
+
+## Tips
+
+- Strain out the passion fruit seeds if you prefer a smooth drink.

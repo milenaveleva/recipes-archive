@@ -1,0 +1,183 @@
+---
+title: Banana Cinnamon Chaga Shake
+description: Frozen bananas blended with chaga powder, cinnamon and a little ginger into a thick, spiced shake.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/cinnamon-chaga-shake.jpg
+imageAlt: Banana Cinnamon Chaga Shake
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/chaga-cinnamon-shake
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 frozen bananas
+    quantity: 2
+    item: frozen bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1½ tsp chaga powder
+    quantity: 1.5
+    unit: tsp
+    item: chaga powder
+    grams: 4.5
+    milliliters: 7.39338
+    fdcId: 9000160
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp ground ginger (optional)
+    quantity: 0.5
+    unit: tsp
+    item: ground ginger
+    note: optional
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp raw honey (optional)
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 363
+    energyKj: 1521
+    protein_g: 4.4
+    fat_g: 0.9
+    satFat_g: 0.3
+    carbs_g: 93.1
+    fiber_g: 9.2
+    sugar_g: 63.8
+    sodium_mg: 10
+    availableCarb_g: 83.8
+  glycemic:
+    gi: 55
+    gl: 46
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: E
+    points: 14
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.17
+  balance:
+    score: 2
+    band: poor
+    nrf: 9.5
+    nr: 33.2
+    lim: 23.7
+    penalties:
+      satFat: 0.4
+      freeSugar: 23.1
+      sodium: 0.1
+    coverage: 0.99
+    energySources:
+      - name: "frozen bananas"
+        pct: 58
+      - name: "raw honey"
+        pct: 35
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 62
+    vitB6: 52
+    copper: 27
+    vitC: 23
+    potassium: 20
+    magnesium: 17
+    pantothenicAcid: 16
+    riboflavin: 14
+    folate: 12
+    niacin: 11
+    iron: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.3
+    ratios:
+      oligos: 4
+      fructose: 14.716
+      polyols: 0.584
+      lactose: 0
+    perServing:
+      fructan_g: 0.8
+      gos_g: 0
+      excessFructose_g: 2.207
+      lactose_g: 0
+      sorbitol_g: 0.016
+      mannitol_g: 0.101
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend everything in a high-speed blender until smooth, adding a splash more water if it is too thick.
+2. Pour into a glass and serve.
+
+## Tips
+
+- Coconut water or unsweetened almond milk makes a richer shake than water.

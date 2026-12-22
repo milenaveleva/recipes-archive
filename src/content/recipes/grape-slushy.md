@@ -1,0 +1,154 @@
+---
+title: Grape Slushy
+description: Frozen dark grapes blitzed with a little cold water, lemon and honey into an icy slush.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/grape-slushy.jpg
+imageAlt: Grape Slushy
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/grape-slushy-recipe
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 300 g black grapes
+    quantity: 300
+    unit: g
+    item: black grapes
+    grams: 300
+    fdcId: 83140323
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: ½ cup cold water
+    quantity: 0.5
+    unit: cup
+    item: cold water
+    grams: 120
+    milliliters: 118.294
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 ml freshly squeezed lemon juice (optional)
+    quantity: 5
+    unit: ml
+    item: freshly squeezed lemon juice
+    note: optional
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tbsp raw honey (optional)
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 21
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 143
+    energyKj: 600
+    protein_g: 0.9
+    fat_g: 0.2
+    satFat_g: 0.1
+    carbs_g: 36.3
+    fiber_g: 2
+    sugar_g: 34.2
+    sodium_mg: 3
+    availableCarb_g: 34
+  glycemic:
+    gi: 60
+    gl: 20
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: E
+    points: 11
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.8
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 0.3
+    nr: 21.7
+    lim: 21.3
+    penalties:
+      satFat: 0.2
+      freeSugar: 21
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "black grapes"
+        pct: 77
+      - name: "raw honey"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 18
+    thiamin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.766
+    ratios:
+      oligos: 0.228
+      fructose: 19.652
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.046
+      gos_g: 0
+      excessFructose_g: 2.948
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Wash and stem the grapes, spread them on a tray and freeze for at least 2–3 hours, until solid.
+2. Put the frozen grapes in a high-speed blender with the water, lemon juice and honey.
+3. Blend until smooth and slushy, adding more water a tablespoon at a time if it is too thick.
+4. Pour into chilled glasses and serve at once.
+
+## Tips
+
+- Coconut water can replace the plain water.

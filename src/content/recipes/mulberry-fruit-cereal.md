@@ -1,0 +1,197 @@
+---
+title: Mulberry Fruit Cereal
+description: A bowl of chopped peach, kiwi, blueberries, raspberries and chewy dried mulberries with a creamy blended banana milk poured over.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/mulberry-fruit-cereal.jpg
+imageAlt: Mulberry Fruit Cereal
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/mulberry-fruit-cereal
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 peach, chopped
+    quantity: 1
+    item: peach
+    note: chopped
+    grams: 150
+    fdcId: 169928
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 kiwi, peeled and chopped
+    quantity: 1
+    item: kiwi
+    note: peeled and chopped
+    grams: 70
+    fdcId: 168153
+    matchConfidence: medium
+    cooking: raw
+  - raw: 75 g blueberries
+    quantity: 75
+    unit: g
+    item: blueberries
+    grams: 75
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+  - raw: 62 g raspberries
+    quantity: 62
+    unit: g
+    item: raspberries
+    grams: 62
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 18 g dried mulberries
+    quantity: 18
+    unit: g
+    item: dried mulberries
+    grams: 18
+    fdcId: 9000150
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 banana
+    group: Banana milk
+    quantity: 1
+    item: banana
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 frozen banana
+    group: Banana milk
+    quantity: 1
+    item: frozen banana
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 240 ml water
+    group: Banana milk
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240.4
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 444
+    energyKj: 1858
+    protein_g: 8
+    fat_g: 2.3
+    satFat_g: 0.3
+    carbs_g: 110.5
+    fiber_g: 18.7
+    sugar_g: 66.3
+    sodium_mg: 18
+    availableCarb_g: 91.2
+  glycemic:
+    gi: 54
+    gl: 49
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 62
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.8
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 87
+    nr: 87.6
+    lim: 0.6
+    penalties:
+      satFat: 0.4
+      freeSugar: 0
+      sodium: 0.2
+    coverage: 0.97
+    energySources:
+      - name: "banana"
+        pct: 24
+      - name: "frozen banana"
+        pct: 24
+      - name: "peach"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 188
+    manganese: 64
+    vitB6: 61
+    copper: 54
+    vitK: 44
+    potassium: 34
+    pantothenicAcid: 28
+    magnesium: 26
+    niacin: 23
+    iron: 23
+    vitE: 22
+    riboflavin: 22
+    folate: 22
+    thiamin: 14
+    phosphorus: 11
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.71
+    ratios:
+      oligos: 6.771
+      fructose: 4.133
+      polyols: 1.744
+      lactose: 0
+    perServing:
+      fructan_g: 1.354
+      gos_g: 0
+      excessFructose_g: 0.62
+      lactose_g: 0
+      sorbitol_g: 0.45
+      mannitol_g: 0.248
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the peach, kiwi, blueberries, raspberries and mulberries in a bowl.
+2. Blend the fresh and frozen bananas with the water until thick and creamy, pour it over the fruit and eat straight away.
+
+## Tips
+
+- Coconut water in the banana milk makes it a little sweeter.
+- Fresh mulberries, when you can find them, are good in the fruit mix too.

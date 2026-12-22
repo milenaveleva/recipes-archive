@@ -1,0 +1,172 @@
+---
+title: Papaya Lime Bowl with Banana and Wild Blueberries
+description: Ripe papaya blended smooth with honey and lime, poured into a bowl and topped with banana slices and wild blueberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/papaya-bowl.jpg
+imageAlt: Papaya Lime Bowl with Banana and Wild Blueberries
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/papaya-bowl
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 560 g papaya, chopped
+    quantity: 560
+    unit: g
+    item: papaya
+    note: chopped
+    grams: 560
+    fdcId: 169926
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lime juice (optional)
+    quantity: 15
+    unit: ml
+    item: lime juice
+    note: optional
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 ripe banana, sliced
+    group: Toppings
+    quantity: 1
+    item: ripe banana
+    note: sliced
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 18 g wild blueberries, fresh or thawed
+    group: Toppings
+    quantity: 18
+    unit: g
+    item: wild blueberries
+    note: fresh or thawed
+    grams: 18
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 489
+    energyKj: 2045
+    protein_g: 4.1
+    fat_g: 1.9
+    satFat_g: 0.6
+    carbs_g: 126.3
+    fiber_g: 13.5
+    sugar_g: 94.9
+    sodium_mg: 49
+    availableCarb_g: 112.7
+  glycemic:
+    gi: 57
+    gl: 64
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 52
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 104
+    nr: 119.4
+    lim: 15.4
+    penalties:
+      satFat: 0.6
+      freeSugar: 14.4
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "papaya"
+        pct: 49
+      - name: "raw honey"
+        pct: 26
+      - name: "ripe banana"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 396
+    folate: 58
+    manganese: 48
+    copper: 44
+    vitB6: 40
+    magnesium: 36
+    potassium: 32
+    vitA: 30
+    pantothenicAcid: 30
+    riboflavin: 21
+    niacin: 19
+    vitE: 13
+    vitK: 13
+    thiamin: 13
+    iron: 11
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.417
+    ratios:
+      oligos: 2.561
+      fructose: 15.137
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.512
+      gos_g: 0
+      excessFructose_g: 2.27
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the papaya, honey and lime juice until smooth.
+2. Pour into a bowl, top with the banana and wild blueberries and eat straight away.

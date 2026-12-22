@@ -1,0 +1,156 @@
+---
+title: Chamomile, Ginger and Turmeric Tea with Orange
+description: Chamomile brought just to the boil with slices of fresh ginger and turmeric, then finished with fresh orange juice and honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/chamomile-ginger-tea.jpg
+imageAlt: Chamomile, Ginger and Turmeric Tea with Orange
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/chamomile-ginger-turmeric-tea
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 360 ml chamomile tea, brewed from 2 tea bags
+    quantity: 360
+    unit: ml
+    item: chamomile tea
+    note: brewed from 2 tea bags
+    grams: 360
+    milliliters: 360
+    fdcId: 174156
+    matchConfidence: medium
+    cooking: raw
+  - raw: 6 g slices fresh ginger
+    quantity: 6
+    unit: g
+    item: slices fresh ginger
+    grams: 6
+    fdcId: 169231
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 3 slices fresh turmeric
+    quantity: 3
+    item: slices fresh turmeric
+    grams: 6
+    fdcId: 169231
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+    proxyOk: true
+  - raw: 120 ml fresh orange juice
+    quantity: 120
+    unit: ml
+    item: fresh orange juice
+    grams: 125.8
+    milliliters: 120
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp raw honey
+    quantity: 1
+    unit: tsp
+    item: raw honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 82
+    energyKj: 342
+    protein_g: 0.9
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 19.7
+    fiber_g: 0.3
+    sugar_g: 16.4
+    sodium_mg: 5
+    availableCarb_g: 19.4
+  glycemic:
+    gi: 51
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 69.4
+    nr: 110
+    lim: 40.6
+    penalties:
+      satFat: 0.2
+      freeSugar: 40.1
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "fresh orange juice"
+        pct: 69
+      - name: "raw honey"
+        pct: 26
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 70
+    copper: 14
+    thiamin: 12
+    folate: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.995
+    ratios:
+      oligos: 0.368
+      fructose: 5.811
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.072
+      gos_g: 0.001
+      excessFructose_g: 0.872
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the tea bags, water, ginger and turmeric in a small pan over high heat and take it off the heat the moment it boils.
+2. Leave to steep for 3–5 minutes, or longer for a stronger tea.
+3. Stir in the orange juice and honey, then pour through a fine sieve into mugs.

@@ -1,0 +1,287 @@
+---
+title: Lemon Loaf Cake
+description: A moist gluten-free lemon loaf of oat and brown rice flour, sweetened with honey and finished with an optional creamy cashew-lemon frosting.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/lemon-loaf-cake.jpg
+imageAlt: Lemon Loaf Cake
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/lemon-loaf-cake
+servings: 4
+cookTime: PT40M
+totalTime: PT40M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1½ cups gluten-free oat flour
+    group: Cake
+    quantity: 1.5
+    unit: cups
+    item: gluten-free oat flour
+    grams: 150
+    milliliters: 354.882
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ cup brown rice flour
+    group: Cake
+    quantity: 0.5
+    unit: cup
+    item: brown rice flour
+    grams: 80
+    milliliters: 118.294
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ cup potato starch
+    group: Cake
+    quantity: 0.25
+    unit: cup
+    item: potato starch
+    grams: 40
+    milliliters: 59.147
+    fdcId: 92005020
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp baking powder
+    group: Cake
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 3
+    milliliters: 9.85784
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp baking soda
+    group: Cake
+    quantity: 0.5
+    unit: tsp
+    item: baking soda
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 175040
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: ¾ cup raw honey
+    group: Cake
+    quantity: 0.75
+    unit: cup
+    item: raw honey
+    grams: 255
+    milliliters: 177.441
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: zest of 2 medium lemons
+    group: Cake
+    item: zest of 2 medium lemons
+    grams: 8
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: baked
+    prep: blended
+  - raw: 120 ml lemon juice, freshly squeezed
+    group: Cake
+    quantity: 120
+    unit: ml
+    item: lemon juice
+    note: freshly squeezed
+    grams: 123.8
+    milliliters: 120
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+    prep: blended
+  - raw: 1 tbsp ground flaxseed
+    group: Cake
+    quantity: 1
+    unit: tbsp
+    item: ground flaxseed
+    grams: 7
+    milliliters: 14.7868
+    fdcId: 2262075
+    matchConfidence: high
+    cooking: baked
+  - raw: 8 tbsp extra virgin olive oil
+    group: Cake
+    quantity: 8
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 108
+    milliliters: 118.2944
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp alcohol-free vanilla extract
+    group: Cake
+    quantity: 2
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 8
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: baked
+  - raw: 90 g raw cashews, soaked
+    group: Lemon frosting (optional)
+    quantity: 90
+    unit: g
+    item: raw cashews
+    note: soaked
+    grams: 90
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ cup raw honey
+    group: Lemon frosting (optional)
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp water
+    group: Lemon frosting (optional)
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 15 ml lemon juice
+    group: Lemon frosting (optional)
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 905
+    energyKj: 3788
+    protein_g: 11.8
+    fat_g: 41.6
+    satFat_g: 6.3
+    carbs_g: 130.1
+    fiber_g: 4.9
+    sugar_g: 72.9
+    sodium_mg: 17
+    availableCarb_g: 125.2
+  glycemic:
+    gi: 58
+    gl: 73
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 73
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -0.8
+    nr: 18.4
+    lim: 19.2
+    penalties:
+      satFat: 3.5
+      freeSugar: 15.6
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 29
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "gluten-free oat flour"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 122
+    copper: 87
+    magnesium: 37
+    selenium: 37
+    phosphorus: 35
+    thiamin: 32
+    vitE: 31
+    zinc: 30
+    iron: 23
+    vitK: 21
+    vitB6: 19
+    vitC: 18
+    niacin: 13
+    pantothenicAcid: 12
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 31.502
+    ratios:
+      oligos: 3.575
+      fructose: 29.714
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.294
+      gos_g: 0.772
+      excessFructose_g: 4.457
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a 20–23 cm (8–9 inch) loaf tin with baking paper.
+2. Whisk the oat flour, rice flour, potato starch, baking powder and baking soda together in a large bowl.
+3. In a second bowl, whisk the honey, lemon zest and juice, flaxseed, olive oil and vanilla until smooth.
+4. Stir the wet mixture into the dry to an even batter, pour into the tin and bake for 30–40 minutes, until lightly golden and a skewer comes out clean.
+5. Cool in the tin for 5 minutes, then lift out onto a rack to cool completely.
+6. For the frosting, blend the soaked, drained cashews with the honey, water and lemon juice until very smooth, scraping down the sides. Spread over the cooled cake.
+7. Slice and serve. It is best on the day it is baked; keep leftovers in an airtight container.

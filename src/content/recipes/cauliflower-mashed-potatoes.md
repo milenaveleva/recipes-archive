@@ -1,0 +1,179 @@
+---
+title: Cauliflower Mashed Potatoes
+description: A light, creamy mash of steamed cauliflower, potato and garlic with a touch of olive oil.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/potatoes-and-gravy-recipe.jpg
+imageAlt: Cauliflower Mashed Potatoes
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/mashed-potatoes-and-gravy
+servings: 2
+cookTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Side Dish
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 large head cauliflower, in florets
+    quantity: 1
+    unit: large
+    item: head cauliflower
+    note: in florets
+    grams: 700
+    fdcId: 169986
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 2 potatoes, cubed
+    quantity: 2
+    item: potatoes
+    note: cubed
+    grams: 340
+    fdcId: 170026
+    matchConfidence: high
+    cooking: steamed
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: steamed
+  - raw: ½ tsp extra virgin olive oil
+    quantity: 0.5
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 2.2
+    milliliters: 2.46446
+    fdcId: 84006177
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp sea salt
+    quantity: 0.25
+    unit: tsp
+    item: sea salt
+    grams: 1.5
+    milliliters: 1.23223
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 227
+    energyKj: 949
+    protein_g: 11
+    fat_g: 2
+    satFat_g: 0.4
+    carbs_g: 47.8
+    fiber_g: 11.1
+    sugar_g: 8.6
+    sodium_mg: 319
+    availableCarb_g: 31.7
+  glycemic:
+    gi: 68
+    gl: 22
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 9
+    band: excellent
+    nrf: 140.8
+    nr: 147.7
+    lim: 7
+    penalties:
+      satFat: 0.8
+      freeSugar: 0
+      sodium: 6.1
+    coverage: 1
+    energySources:
+      - name: "potatoes"
+        pct: 58
+      - name: "head cauliflower"
+        pct: 36
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 190
+    vitB6: 64
+    pantothenicAcid: 49
+    folate: 48
+    vitK: 44
+    potassium: 36
+    copper: 36
+    manganese: 36
+    choline: 32
+    thiamin: 23
+    niacin: 21
+    magnesium: 21
+    phosphorus: 20
+    riboflavin: 19
+    iron: 15
+    zinc: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 53.599
+    ratios:
+      oligos: 4.352
+      fructose: 2.125
+      polyols: 49.298
+      lactose: 0
+    perServing:
+      fructan_g: 0.815
+      gos_g: 0.055
+      excessFructose_g: 0.319
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 9.86
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the cauliflower, potatoes and garlic for 10–15 minutes until very tender, then drain well.
+2. Process with the olive oil and salt until smooth.
+3. Serve hot, ideally with mushroom gravy.

@@ -1,0 +1,185 @@
+---
+title: Pumpkin Pie Smoothie
+description: Frozen banana and pumpkin blended with almond milk and warm pie spices into a thick, spoonable shake.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/pumpkin-pie-smoothie.jpg
+imageAlt: Pumpkin Pie Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/pumpkin-pie-smoothie
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 bananas, cut into chunks and frozen
+    quantity: 2
+    item: bananas
+    note: cut into chunks and frozen
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: ¾ cup pumpkin purée
+    quantity: 0.75
+    unit: cup
+    item: pumpkin purée
+    grams: 184
+    milliliters: 177.441
+    fdcId: 168450
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 1 Medjool date, pitted (optional)
+    quantity: 1
+    item: Medjool date, pitted
+    note: optional
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tsp pumpkin pie spice
+    quantity: 1
+    unit: tsp
+    item: pumpkin pie spice
+    grams: 1.9
+    milliliters: 4.92892
+    fdcId: 171332
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp ground cinnamon, plus more to serve (optional)
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon, plus more to serve
+    note: optional
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 cup almond milk, unsweetened
+    quantity: 1
+    unit: cup
+    item: almond milk
+    note: unsweetened
+    grams: 240
+    milliliters: 236.588
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 192
+    energyKj: 805
+    protein_g: 3.1
+    fat_g: 2
+    satFat_g: 0.4
+    carbs_g: 46.1
+    fiber_g: 7.3
+    sugar_g: 26.5
+    sodium_mg: 93
+    availableCarb_g: 38.9
+  glycemic:
+    gi: 51
+    gl: 20
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: C
+    points: 6
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 88
+    nr: 97.8
+    lim: 9.8
+    penalties:
+      satFat: 1.1
+      freeSugar: 6.6
+      sodium: 2.1
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 55
+      - name: "Medjool date, pitted"
+        pct: 17
+      - name: "pumpkin purée"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 80
+    manganese: 35
+    vitB6: 31
+    copper: 30
+    pantothenicAcid: 17
+    vitC: 16
+    magnesium: 16
+    potassium: 15
+    vitK: 13
+    iron: 13
+    vitE: 11
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 74.4
+    ultraProcessedPct: 9.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.049
+    ratios:
+      oligos: 2.899
+      fructose: 0.003
+      polyols: 2.298
+      lactose: 0
+    perServing:
+      fructan_g: 0.555
+      gos_g: 0.04
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.045
+      mannitol_g: 0.874
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put everything in a blender and blend until completely smooth.
+2. Pour into glasses, dust with a little cinnamon and drink straight away.
+
+## Tips
+
+- Coconut milk can stand in for the almond milk for a richer shake.

@@ -1,0 +1,297 @@
+---
+title: Eggplant & Zucchini Parm
+description: Baked eggplant and zucchini slabs layered with a quick marinara and a creamy cauliflower-potato sauce, finished with fresh basil.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/eggplant-and-zucchini-parm.jpg
+imageAlt: Eggplant & Zucchini Parm
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/eggplant-zucchini-parm
+servings: 2
+cookTime: PT40M
+totalTime: PT40M
+cuisine: Italian
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 small eggplant, cut into 2.5 cm slabs
+    quantity: 1
+    unit: small
+    item: eggplant
+    note: cut into 2.5 cm slabs
+    grams: 300
+    fdcId: 169228
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 medium zucchini, cut into 2.5 cm slabs
+    quantity: 1
+    unit: medium
+    item: zucchini
+    note: cut into 2.5 cm slabs
+    grams: 200
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp dried thyme
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6 g basil, fresh, to serve
+    quantity: 6
+    unit: g
+    item: basil
+    note: fresh, to serve
+    grams: 6
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 160 g cauliflower florets
+    group: Cauliflower potato sauce
+    quantity: 160
+    unit: g
+    item: cauliflower florets
+    grams: 160
+    fdcId: 169986
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 225 g potatoes, roughly chopped
+    group: Cauliflower potato sauce
+    quantity: 225
+    unit: g
+    item: potatoes
+    note: roughly chopped
+    grams: 225
+    fdcId: 170026
+    matchConfidence: high
+    cooking: steamed
+  - raw: 1 tsp garlic powder
+    group: Cauliflower potato sauce
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 1 tsp onion powder
+    group: Cauliflower potato sauce
+    quantity: 1
+    unit: tsp
+    item: onion powder
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 1 tbsp water (optional)
+    group: Cauliflower potato sauce
+    quantity: 1
+    unit: tbsp
+    item: water
+    note: optional
+    grams: 14.8
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 55 g onion, finely chopped
+    group: Marinara
+    quantity: 55
+    unit: g
+    item: onion
+    note: finely chopped
+    grams: 55
+    fdcId: 170000
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 clove garlic, finely chopped
+    group: Marinara
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: finely chopped
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 225 g cherry tomatoes, roughly chopped
+    group: Marinara
+    quantity: 225
+    unit: g
+    item: cherry tomatoes
+    note: roughly chopped
+    grams: 225
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: boiled
+  - raw: ¼ cup tomato paste
+    group: Marinara
+    quantity: 0.25
+    unit: cup
+    item: tomato paste
+    grams: 65
+    milliliters: 59.147
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tbsp raw honey
+    group: Marinara
+    quantity: 0.5
+    unit: tbsp
+    item: raw honey
+    grams: 10
+    milliliters: 7.3934
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp dried oregano
+    group: Marinara
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 254
+    energyKj: 1062
+    protein_g: 10.1
+    fat_g: 1.2
+    satFat_g: 0.3
+    carbs_g: 57.8
+    fiber_g: 14.3
+    sugar_g: 23.7
+    sodium_mg: 52
+    availableCarb_g: 42.2
+  glycemic:
+    gi: 54
+    gl: 22
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 51
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.4
+  balance:
+    score: 9
+    band: excellent
+    nrf: 120.6
+    nr: 126.1
+    lim: 5.5
+    penalties:
+      satFat: 0.6
+      freeSugar: 4
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "potatoes"
+        pct: 34
+      - name: "eggplant"
+        pct: 15
+      - name: "cherry tomatoes"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 117
+    copper: 61
+    vitB6: 56
+    manganese: 54
+    vitK: 45
+    potassium: 42
+    folate: 34
+    pantothenicAcid: 31
+    niacin: 28
+    iron: 27
+    magnesium: 27
+    thiamin: 26
+    riboflavin: 24
+    phosphorus: 20
+    vitE: 17
+    choline: 16
+    zinc: 16
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.183
+    ratios:
+      oligos: 12.552
+      fructose: 6.86
+      polyols: 6.047
+      lactose: 0
+    perServing:
+      fructan_g: 2.408
+      gos_g: 0.102
+      excessFructose_g: 1.029
+      lactose_g: 0
+      sorbitol_g: 0.165
+      mannitol_g: 2.254
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F). Lay the eggplant and zucchini on a lined baking sheet, sprinkle with the oregano and thyme and bake for 15–20 minutes until tender.
+2. Meanwhile steam the cauliflower and potatoes for 15–20 minutes until very soft. Blend them with the garlic and onion powders until smooth, adding the water if needed.
+3. For the marinara, simmer the onion, garlic, tomatoes, tomato paste, honey and oregano in a saucepan for 10–15 minutes, stirring often, until the tomatoes collapse. Blend to a sauce that keeps a little texture.
+4. Spread 1–2 tablespoons of marinara on each slab of vegetable, spoon the cauliflower sauce on top and return to the oven for 5 minutes.
+5. Serve hot, scattered with fresh basil.

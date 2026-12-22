@@ -1,0 +1,269 @@
+---
+title: Portobello Stew
+description: A hearty one-pot stew of browned portobello mushrooms, potatoes and carrots simmered with thyme, rosemary and a little tomato paste.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/portobello-stew.jpg
+imageAlt: Portobello Stew
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/portobello-stew
+servings: 4
+prepTime: PT15M
+cookTime: PT35M
+totalTime: PT50M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 onion, roughly chopped
+    quantity: 1
+    item: onion
+    note: roughly chopped
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 celery stalks, chopped
+    quantity: 2
+    item: celery stalks
+    note: chopped
+    grams: 80
+    fdcId: 169988
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 450 g portobello mushrooms, stems removed and chopped
+    quantity: 450
+    unit: g
+    item: portobello mushrooms
+    note: stems removed and chopped
+    grams: 450
+    fdcId: 169255
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 cloves garlic, minced
+    quantity: 4
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 carrots, roughly chopped
+    quantity: 2
+    item: carrots
+    note: roughly chopped
+    grams: 120
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 680 g potatoes, quartered
+    quantity: 680
+    unit: g
+    item: potatoes
+    note: quartered
+    grams: 680
+    fdcId: 170026
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp thyme leaves, fresh
+    quantity: 2
+    unit: tbsp
+    item: thyme leaves
+    note: fresh
+    grams: 5
+    milliliters: 29.5736
+    fdcId: 173470
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp rosemary, fresh, chopped
+    quantity: 1
+    unit: tbsp
+    item: rosemary
+    note: fresh, chopped
+    grams: 2
+    milliliters: 14.7868
+    fdcId: 173473
+    matchConfidence: high
+    cooking: boiled
+  - raw: 720 ml water
+    quantity: 720
+    unit: ml
+    item: water
+    grams: 721.3
+    milliliters: 720
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 tbsp tomato paste
+    quantity: 1
+    unit: tbsp
+    item: tomato paste
+    grams: 16
+    milliliters: 14.7868
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp arrowroot starch, to thicken (optional)
+    quantity: 2
+    unit: tbsp
+    item: arrowroot starch, to thicken
+    note: optional
+    grams: 16
+    milliliters: 29.5736
+    fdcId: 84003983
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp cold water
+    quantity: 3
+    unit: tbsp
+    item: cold water
+    grams: 44.4
+    milliliters: 44.3604
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 2 tbsp parsley, fresh, chopped, to garnish
+    quantity: 2
+    unit: tbsp
+    item: parsley
+    note: fresh, chopped, to garnish
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 205
+    energyKj: 856
+    protein_g: 7.1
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 45.5
+    fiber_g: 7.4
+    sugar_g: 7.6
+    sodium_mg: 59
+    availableCarb_g: 37.9
+  glycemic:
+    gi: 66
+    gl: 25
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 75
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 8
+    band: high
+    nrf: 80.4
+    nr: 82.1
+    lim: 1.7
+    penalties:
+      satFat: 0.3
+      freeSugar: 0.1
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "potatoes"
+        pct: 64
+      - name: "portobello mushrooms"
+        pct: 12
+      - name: "carrots"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 62
+    vitB6: 45
+    niacin: 43
+    vitK: 39
+    vitC: 38
+    selenium: 37
+    pantothenicAcid: 28
+    vitA: 27
+    potassium: 27
+    manganese: 21
+    riboflavin: 19
+    phosphorus: 19
+    thiamin: 17
+    folate: 15
+    magnesium: 14
+    iron: 13
+    zinc: 12
+    choline: 10
+  processing:
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.361
+    ratios:
+      oligos: 7.729
+      fructose: 0.075
+      polyols: 5.19
+      lactose: 0
+    perServing:
+      fructan_g: 1.481
+      gos_g: 0.07
+      excessFructose_g: 0.011
+      lactose_g: 0
+      sorbitol_g: 0.094
+      mannitol_g: 1.981
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat a large nonstick pot over medium-high heat and cook the onion for 3–5 minutes until it begins to soften, adding a splash of water if it sticks.
+2. Stir in the celery for 2 minutes, then the mushrooms, and cook for 5–7 minutes until they are soft and browned.
+3. Add the garlic, carrots, potatoes, thyme and rosemary and stir. Pour in the water with the tomato paste, bring to a boil and simmer uncovered for 15–20 minutes, until the potatoes and carrots are tender.
+4. To thicken, stir the arrowroot into the cold water, pour it into the stew and simmer for 2–3 minutes more.
+5. Serve hot, sprinkled with parsley.
+
+## Tips
+
+- Portobellini (baby portobello) mushrooms work just as well.
+- A vegetable broth can replace the water for a richer stew.

@@ -1,0 +1,171 @@
+---
+title: Pineapple, Mango and Ginger Smoothie
+description: Pineapple and mango blended with a knob of fresh ginger into a cold, tropical smoothie.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/pineappl-and-ginger-smoothie.jpg
+imageAlt: Pineapple, Mango and Ginger Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/pineapple-ginger-smoothie-1
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 cups chopped pineapple
+    quantity: 2
+    unit: cups
+    item: chopped pineapple
+    grams: 330
+    milliliters: 473.176
+    fdcId: 169124
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 2 cups chopped mango
+    quantity: 2
+    unit: cups
+    item: chopped mango
+    grams: 330
+    milliliters: 473.176
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 10 g piece fresh ginger, peeled
+    quantity: 10
+    unit: g
+    item: piece fresh ginger
+    note: peeled
+    grams: 10
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 6 ice cubes
+    quantity: 6
+    item: ice cubes
+    grams: 150
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 186
+    energyKj: 776
+    protein_g: 2.3
+    fat_g: 0.9
+    satFat_g: 0.2
+    carbs_g: 47.3
+    fiber_g: 5
+    sugar_g: 38.9
+    sodium_mg: 8
+    availableCarb_g: 42.2
+  glycemic:
+    gi: 53
+    gl: 22
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 9
+    band: excellent
+    nrf: 111.3
+    nr: 122.5
+    lim: 11.1
+    penalties:
+      satFat: 0.5
+      freeSugar: 10.5
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "chopped mango"
+        pct: 53
+      - name: "chopped pineapple"
+        pct: 44
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 155
+    manganese: 72
+    copper: 44
+    folate: 25
+    vitB6: 23
+    thiamin: 15
+    pantothenicAcid: 14
+    niacin: 12
+    vitA: 10
+    vitE: 10
+    magnesium: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.636
+    ratios:
+      oligos: 0.002
+      fructose: 12.635
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 5.054
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the pineapple, mango, ginger and water until smooth.
+2. Add the ice and blend again until frosty, then pour into glasses.
+
+## Tips
+
+- With frozen fruit, skip the ice and use 360 to 480 ml water instead.
+- Coconut water can replace the water.

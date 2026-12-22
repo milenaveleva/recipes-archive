@@ -1,0 +1,157 @@
+---
+title: Dill Water
+description: Cold water infused for hours with fresh dill, served with cucumber, lemon and a touch of honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/dill-tea-and-water.jpg
+imageAlt: Dill Water
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/dill-tea-and-water#2
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 9 g dill, fresh
+    quantity: 9
+    unit: g
+    item: dill
+    note: fresh
+    grams: 9
+    fdcId: 172233
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 950 ml water
+    quantity: 950
+    unit: ml
+    item: water
+    grams: 950
+    milliliters: 950
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g cucumber, thinly sliced, to serve (optional)
+    quantity: 30
+    unit: g
+    item: cucumber, thinly sliced, to serve
+    note: optional
+    grams: 30
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 tsp raw honey (optional)
+    quantity: 1
+    unit: tsp
+    item: raw honey
+    note: optional
+    grams: 7
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice (optional)
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    note: optional
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 31
+    energyKj: 132
+    protein_g: 0.2
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 9
+    fiber_g: 0.2
+    sugar_g: 6.9
+    sodium_mg: 20
+    availableCarb_g: 8.8
+  glycemic:
+    gi: 45
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 65
+  nutriScore:
+    grade: B
+    points: 1
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 66.1
+    nr: 113.1
+    lim: 47
+    penalties:
+      satFat: 0.3
+      freeSugar: 43.9
+      sodium: 2.7
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 68
+      - name: "lemon juice"
+        pct: 32
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 20
+    copper: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.077
+    ratios:
+      oligos: 0.081
+      fructose: 1.036
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.016
+      gos_g: 0
+      excessFructose_g: 0.414
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the dill in a tall jug and fill it with the water.
+2. Leave to infuse for at least 2 hours, ideally overnight in the fridge.
+3. Pour into glasses with cucumber slices, and stir in honey and lemon juice to taste.

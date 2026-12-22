@@ -1,0 +1,232 @@
+---
+title: Peach Gazpacho
+description: A chilled blended soup of ripe peaches, cucumber, tomato and yellow pepper with garlic, lime and basil.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/peach-gazpacho.jpg
+imageAlt: Peach Gazpacho
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/peach-gazpacho
+servings: 4
+prepTime: PT15M
+totalTime: PT15M
+cuisine: Spanish
+course: Soup
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 4 ripe peaches, peeled and pitted
+    quantity: 4
+    item: ripe peaches
+    note: peeled and pitted
+    grams: 600
+    fdcId: 169928
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g English cucumber, roughly chopped
+    quantity: 200
+    unit: g
+    item: English cucumber
+    note: roughly chopped
+    grams: 200
+    fdcId: 168409
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 medium tomatoes, cored and chopped
+    quantity: 3
+    unit: medium
+    item: tomatoes
+    note: cored and chopped
+    grams: 370
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ yellow bell pepper
+    quantity: 0.5
+    item: yellow bell pepper
+    grams: 90
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ small red onion, chopped
+    quantity: 0.25
+    unit: small
+    item: red onion
+    note: chopped
+    grams: 18
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lime juice (from 1 lime)
+    quantity: 30
+    unit: ml
+    item: lime juice
+    note: from 1 lime
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 6 g basil leaves, fresh
+    quantity: 6
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 6
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp raw honey
+    quantity: 1
+    unit: tsp
+    item: raw honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 180 ml water, plus more if needed
+    quantity: 180
+    unit: ml
+    item: water
+    note: plus more if needed
+    grams: 180.3
+    milliliters: 180
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: sea salt, to taste
+    item: sea salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 100
+    energyKj: 418
+    protein_g: 3
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 24.2
+    fiber_g: 4.1
+    sugar_g: 18.6
+    sodium_mg: 102
+    availableCarb_g: 19.6
+  glycemic:
+    gi: 50
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 7
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 9
+    band: excellent
+    nrf: 129
+    nr: 137
+    lim: 8
+    penalties:
+      satFat: 0.4
+      freeSugar: 3.2
+      sodium: 4.4
+    coverage: 1
+    energySources:
+      - name: "ripe peaches"
+        pct: 58
+      - name: "tomatoes"
+        pct: 17
+      - name: "English cucumber"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 65
+    copper: 23
+    vitK: 22
+    vitE: 14
+    vitB6: 14
+    potassium: 14
+    manganese: 14
+    niacin: 13
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.789
+    ratios:
+      oligos: 5.04
+      fructose: 1.765
+      polyols: 1.734
+      lactose: 0
+    perServing:
+      fructan_g: 0.992
+      gos_g: 0.016
+      excessFructose_g: 0.265
+      lactose_g: 0
+      sorbitol_g: 0.458
+      mannitol_g: 0.236
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the peaches, cucumber, tomatoes, pepper, onion, garlic, lime juice, basil, honey and water until smooth, adding more water for a thinner soup. Season with salt and pepper.
+2. Cover and chill for at least an hour so it gets properly cold and the flavours settle.
+3. Ladle into bowls and top with a little extra diced peach, cucumber and basil.

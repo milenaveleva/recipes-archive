@@ -1,0 +1,190 @@
+---
+title: Wild Blueberry Orange Ice Pops
+description: Frozen pops of wild blueberries, orange juice, mango and cilantro, with a little spirulina, barley grass and dulse blended in.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/heavy-metal-detox-popsicles.jpg
+imageAlt: Wild Blueberry Orange Ice Pops
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/heavy-metal-detox-smoothie-popsicles
+servings: 8
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 210 g frozen wild blueberries
+    quantity: 210
+    unit: g
+    item: frozen wild blueberries
+    grams: 210
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g mango, diced (optional)
+    quantity: 80
+    unit: g
+    item: mango, diced
+    note: optional
+    grams: 80
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 g cilantro, fresh
+    quantity: 16
+    unit: g
+    item: cilantro
+    note: fresh
+    grams: 16
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 360 ml orange juice, freshly squeezed
+    quantity: 360
+    unit: ml
+    item: orange juice
+    note: freshly squeezed
+    grams: 377.4
+    milliliters: 360
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp barley grass juice powder
+    quantity: 1
+    unit: tsp
+    item: barley grass juice powder
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 9000148
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp spirulina powder
+    quantity: 1
+    unit: tsp
+    item: spirulina powder
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 170495
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp dulse flakes
+    quantity: 1
+    unit: tbsp
+    item: dulse flakes
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 82020988
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp raw honey (optional)
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 62
+    energyKj: 258
+    protein_g: 0.8
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 14.9
+    fiber_g: 1.7
+    sugar_g: 12.1
+    sodium_mg: 15
+    availableCarb_g: 13.2
+  glycemic:
+    gi: 55
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 60.4
+    nr: 89
+    lim: 28.6
+    penalties:
+      satFat: 0.3
+      freeSugar: 27.3
+      sodium: 1
+    coverage: 1
+    energySources:
+      - name: "orange juice"
+        pct: 34
+      - name: "raw honey"
+        pct: 26
+      - name: "frozen wild blueberries"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 36
+    vitC: 32
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.612
+    ratios:
+      oligos: 0.148
+      fructose: 5.538
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.031
+      gos_g: 0
+      excessFructose_g: 0.831
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend everything for 1–2 minutes until smooth. Taste and add a little more honey if you want them sweeter.
+2. Pour into ice-pop moulds and freeze for at least 4 hours, until solid.
+3. Run the moulds briefly under warm water to release the pops.
+
+## Tips
+
+- Leave out the mango for a stronger orange flavour, or keep it in for creamier pops.
+- Blackberries can stand in for wild blueberries.

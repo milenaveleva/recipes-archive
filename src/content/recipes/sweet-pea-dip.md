@@ -1,0 +1,192 @@
+---
+title: Sweet Pea Dip
+description: A bright green dip of peas and avocado blended with lemon, garlic and cilantro.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/sweet-pea-dip-recipe.jpg
+imageAlt: Sweet Pea Dip
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/sweet-pea-dip
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Appetizer
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 145 g green peas, fresh or thawed
+    quantity: 145
+    unit: g
+    item: green peas
+    note: fresh or thawed
+    grams: 145
+    fdcId: 170419
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium avocado, peeled, pitted and diced
+    quantity: 1
+    unit: medium
+    item: avocado
+    note: peeled, pitted and diced
+    grams: 150
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic, roughly chopped
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: roughly chopped
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 g cilantro, fresh, plus more to garnish
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, plus more to garnish
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: sea salt, to taste
+    item: sea salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 187
+    energyKj: 782
+    protein_g: 5.5
+    fat_g: 11.8
+    satFat_g: 2.2
+    carbs_g: 17.3
+    fiber_g: 7.8
+    sugar_g: 5.2
+    sodium_mg: 198
+    availableCarb_g: 9.6
+  glycemic:
+    gi: 31
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 67
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 7
+    band: high
+    nrf: 63.5
+    nr: 74.7
+    lim: 11.1
+    penalties:
+      satFat: 5.9
+      freeSugar: 0.6
+      sodium: 4.6
+    coverage: 1
+    energySources:
+      - name: "avocado"
+        pct: 64
+      - name: "green peas"
+        pct: 31
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 51
+    vitK: 34
+    copper: 32
+    folate: 28
+    pantothenicAcid: 23
+    thiamin: 21
+    vitB6: 21
+    manganese: 20
+    niacin: 18
+    riboflavin: 16
+    potassium: 13
+    zinc: 13
+    vitE: 11
+    magnesium: 11
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.874
+    ratios:
+      oligos: 4.124
+      fructose: 1.499
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.779
+      gos_g: 0.046
+      excessFructose_g: 0.225
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the peas, avocado, lemon juice, garlic, cilantro, salt and pepper in a food processor or blender and blend until smooth.
+2. Taste, adjust the seasoning and serve with a few cilantro leaves on top.

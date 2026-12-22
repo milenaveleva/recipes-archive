@@ -1,0 +1,173 @@
+---
+title: Stewed Berries
+description: Wild blueberries, raspberries and blackberries warmed gently with honey, cinnamon and vanilla until soft and jammy.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/stewed-berries.jpg
+imageAlt: Stewed Berries
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/stewed-berries
+servings: 2
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 210 g frozen wild blueberries
+    quantity: 210
+    unit: g
+    item: frozen wild blueberries
+    grams: 210
+    fdcId: 173949
+    matchConfidence: high
+    cooking: boiled
+  - raw: 185 g raspberries, fresh or frozen
+    quantity: 185
+    unit: g
+    item: raspberries
+    note: fresh or frozen
+    grams: 185
+    fdcId: 167755
+    matchConfidence: high
+    cooking: boiled
+  - raw: 72 g blackberries, fresh or frozen
+    quantity: 72
+    unit: g
+    item: blackberries
+    note: fresh or frozen
+    grams: 72
+    fdcId: 173946
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp raw honey
+    quantity: 3
+    unit: tbsp
+    item: raw honey
+    grams: 63
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ tsp ground cinnamon
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp alcohol-free vanilla extract
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 227
+    energyKj: 948
+    protein_g: 1.7
+    fat_g: 1
+    satFat_g: 0.1
+    carbs_g: 55.8
+    fiber_g: 12.9
+    sugar_g: 41.4
+    sodium_mg: 6
+    availableCarb_g: 42.7
+  glycemic:
+    gi: 54
+    gl: 23
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 61
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 27.6
+    nr: 50.7
+    lim: 23.1
+    penalties:
+      satFat: 0.1
+      freeSugar: 22.8
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 42
+      - name: "frozen wild blueberries"
+        pct: 26
+      - name: "raspberries"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 174
+    vitC: 26
+    copper: 16
+    vitK: 12
+    zinc: 12
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 20.291
+    ratios:
+      oligos: 0
+      fructose: 16.8
+      polyols: 3.492
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 2.52
+      lactose_g: 0
+      sorbitol_g: 1.304
+      mannitol_g: 0.093
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
+---
+
+## Method
+
+1. Put all the berries in a small saucepan with the honey, cinnamon and vanilla.
+2. Warm over medium-low heat, stirring now and then, until the fruit is hot and has softened into its juices. Serve warm.

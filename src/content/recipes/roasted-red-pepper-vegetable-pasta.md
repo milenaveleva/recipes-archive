@@ -1,0 +1,313 @@
+---
+title: Roasted Red Pepper & Vegetable Pasta
+description: Penne tossed with a pile of roasted summer vegetables and a silky sauce of roasted tomatoes, red peppers, onion and garlic blended with lemon.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/roasted-red-pepper-and-vegetable-pasta.jpg
+imageAlt: Roasted Red Pepper & Vegetable Pasta
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/roasted-red-pepper-and-vegetable-pasta
+servings: 4
+prepTime: PT20M
+cookTime: PT35M
+totalTime: PT55M
+cuisine: Italian
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 300 g cherry tomatoes
+    group: Sauce
+    quantity: 300
+    unit: g
+    item: cherry tomatoes
+    grams: 300
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 medium red bell peppers, cored and roughly chopped
+    group: Sauce
+    quantity: 2
+    unit: medium
+    item: red bell peppers
+    note: cored and roughly chopped
+    grams: 240
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 medium onion, roughly chopped
+    group: Sauce
+    quantity: 1
+    unit: medium
+    item: onion
+    note: roughly chopped
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 whole cloves garlic, unpeeled
+    group: Sauce
+    quantity: 4
+    item: whole cloves garlic
+    note: unpeeled
+    grams: 12
+    fdcId: 169230
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp dried oregano
+    group: Sauce
+    quantity: 0.5
+    unit: tsp
+    item: dried oregano
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp dried basil
+    group: Sauce
+    quantity: 0.5
+    unit: tsp
+    item: dried basil
+    grams: 0.3
+    milliliters: 2.46446
+    fdcId: 171317
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp sea salt (optional)
+    group: Sauce
+    quantity: 0.5
+    unit: tsp
+    item: sea salt
+    note: optional
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 15 ml fresh lemon juice
+    group: Sauce
+    quantity: 15
+    unit: ml
+    item: fresh lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp water (optional)
+    group: Sauce
+    quantity: 2
+    unit: tbsp
+    item: water
+    note: optional
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 cup zucchini, chopped
+    group: Vegetables and pasta
+    quantity: 1
+    unit: cup
+    item: zucchini
+    note: chopped
+    grams: 125
+    milliliters: 236.588
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 cup yellow squash, chopped
+    group: Vegetables and pasta
+    quantity: 1
+    unit: cup
+    item: yellow squash
+    note: chopped
+    grams: 130
+    milliliters: 236.588
+    fdcId: 168464
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 cup broccoli florets
+    group: Vegetables and pasta
+    quantity: 1
+    unit: cup
+    item: broccoli florets
+    grams: 90
+    milliliters: 236.588
+    fdcId: 170379
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 cup asparagus, trimmed and chopped
+    group: Vegetables and pasta
+    quantity: 1
+    unit: cup
+    item: asparagus
+    note: trimmed and chopped
+    grams: 135
+    milliliters: 236.588
+    fdcId: 168389
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 cup mushrooms, chopped
+    group: Vegetables and pasta
+    quantity: 1
+    unit: cup
+    item: mushrooms
+    note: chopped
+    grams: 70
+    milliliters: 236.588
+    fdcId: 169251
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp garlic powder
+    group: Vegetables and pasta
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 320 g brown rice penne, dry
+    group: Vegetables and pasta
+    quantity: 320
+    unit: g
+    item: brown rice penne
+    note: dry
+    grams: 320
+    fdcId: 9000172
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 basil leaves, chopped, to serve, fresh, optional
+    group: Vegetables and pasta
+    quantity: 2
+    item: basil leaves
+    note: chopped, to serve, fresh, optional
+    grams: 1
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 373
+    energyKj: 1560
+    protein_g: 10.1
+    fat_g: 3.4
+    satFat_g: 0.2
+    carbs_g: 79.7
+    fiber_g: 5.9
+    sugar_g: 8.6
+    sodium_mg: 307
+    availableCarb_g: 73.1
+  glycemic:
+    gi: 46
+    gl: 34
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.8
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.32
+  balance:
+    score: 7
+    band: high
+    nrf: 61.8
+    nr: 65.7
+    lim: 3.9
+    penalties:
+      satFat: 0.2
+      freeSugar: 0.1
+      sodium: 3.6
+    coverage: 0.63
+    energySources:
+      - name: "brown rice penne"
+        pct: 79
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 127
+    vitK: 43
+    copper: 30
+    vitB6: 28
+    riboflavin: 22
+    manganese: 21
+    folate: 20
+    pantothenicAcid: 17
+    potassium: 17
+    vitA: 16
+    thiamin: 15
+    niacin: 15
+    iron: 15
+    vitE: 14
+    magnesium: 10
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.416
+    ratios:
+      oligos: 13.169
+      fructose: 3.372
+      polyols: 1.075
+      lactose: 0.047
+    perServing:
+      fructan_g: 2.496
+      gos_g: 0.155
+      excessFructose_g: 0.506
+      lactose_g: 0.047
+      sorbitol_g: 0.126
+      mannitol_g: 0.304
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 200°C (400°F) and line two large baking sheets with parchment.
+2. On the first sheet, spread out the cherry tomatoes, red peppers, onion and whole garlic cloves and sprinkle with the oregano, dried basil and a little salt.
+3. On the second sheet, spread the zucchini, yellow squash, broccoli, asparagus and mushrooms and season with the garlic powder and a pinch of salt.
+4. Roast both sheets for 25–35 minutes, swapping their shelves halfway, until everything is soft and starting to brown.
+5. Squeeze the garlic out of its skins into a blender, add the tomatoes, peppers and onion from the first sheet with the lemon juice, and blend until smooth, loosening with a little water if you like. Taste for salt and lemon.
+6. Meanwhile, cook the penne in a large pot of boiling water until al dente, following the packet timing, and drain.
+7. Toss the pasta with the roasted vegetables and the sauce until coated, and serve warm topped with fresh basil.

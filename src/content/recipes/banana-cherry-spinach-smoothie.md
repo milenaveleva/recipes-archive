@@ -1,0 +1,160 @@
+---
+title: Banana, Cherry & Spinach Smoothie
+description: Bananas and cherries blended with a big handful of spinach and a squeeze of lemon into a thick green-tinged smoothie.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/Brain-Fueler-Smoothie.jpg
+imageAlt: Banana, Cherry & Spinach Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/brain-fueler-smoothie
+servings: 1
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 bananas
+    quantity: 2
+    item: bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 155 g pitted sweet cherries, fresh or frozen
+    quantity: 155
+    unit: g
+    item: pitted sweet cherries
+    note: fresh or frozen
+    grams: 155
+    fdcId: 171719
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 g spinach
+    quantity: 60
+    unit: g
+    item: spinach
+    grams: 60
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 25 ml lemon juice
+    quantity: 25
+    unit: ml
+    item: lemon juice
+    grams: 25.8
+    milliliters: 25
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 327
+    energyKj: 1369
+    protein_g: 6
+    fat_g: 1.4
+    satFat_g: 0.4
+    carbs_g: 82.7
+    fiber_g: 10.8
+    sugar_g: 49.6
+    sodium_mg: 50
+    availableCarb_g: 71.9
+  glycemic:
+    gi: 47
+    gl: 34
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: D
+    points: 8
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 65.8
+    nr: 74.9
+    lim: 9.1
+    penalties:
+      satFat: 0.6
+      freeSugar: 7.9
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 64
+      - name: "pitted sweet cherries"
+        pct: 30
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 245
+    vitC: 65
+    vitB6: 64
+    manganese: 56
+    folate: 44
+    copper: 41
+    vitA: 33
+    potassium: 33
+    magnesium: 31
+    riboflavin: 25
+    pantothenicAcid: 23
+    iron: 16
+    thiamin: 14
+    niacin: 14
+    vitE: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.256
+    ratios:
+      oligos: 6.493
+      fructose: 0.349
+      polyols: 12.66
+      lactose: 0
+    perServing:
+      fructan_g: 1.299
+      gos_g: 0
+      excessFructose_g: 0.052
+      lactose_g: 0
+      sorbitol_g: 2.532
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put everything in a blender and blend until completely smooth.
+2. Drink straight away.
+
+## Tips
+
+- Mango or orange juice can replace the bananas, and lamb’s lettuce or parsley the spinach.
+- Add one or two more bananas for a more filling smoothie.

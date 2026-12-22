@@ -1,0 +1,201 @@
+---
+title: Wild Blueberry Muffins
+description: Classic tender muffins made with oat and brown rice flour, applesauce and a generous handful of wild blueberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/wild-blueberry-muffins-recipe.jpg
+imageAlt: Wild Blueberry Muffins
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/wild-blueberry-muffins
+servings: 12
+prepTime: PT15M
+cookTime: PT26M
+totalTime: PT41M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 100 g gluten-free oat flour
+    quantity: 100
+    unit: g
+    item: gluten-free oat flour
+    grams: 100
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: 158 g brown rice flour
+    quantity: 158
+    unit: g
+    item: brown rice flour
+    grams: 158
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: ⅔ cup raw honey
+    quantity: 0.667
+    unit: cup
+    item: raw honey
+    grams: 227
+    milliliters: 157.80419600000002
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp baking powder
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 8
+    milliliters: 9.85784
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: 240 ml almond milk, unsweetened
+    quantity: 240
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 240
+    milliliters: 240
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ cup applesauce, unsweetened
+    quantity: 0.5
+    unit: cup
+    item: applesauce
+    note: unsweetened
+    grams: 122
+    milliliters: 118.294
+    fdcId: 171695
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp alcohol-free vanilla extract
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: baked
+  - raw: 103 g frozen wild blueberries
+    quantity: 103
+    unit: g
+    item: frozen wild blueberries
+    grams: 103
+    fdcId: 173949
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 193
+    energyKj: 808
+    protein_g: 2.3
+    fat_g: 5.9
+    satFat_g: 0.9
+    carbs_g: 34.6
+    fiber_g: 1.7
+    sugar_g: 17.5
+    sodium_mg: 19
+    availableCarb_g: 32.9
+  glycemic:
+    gi: 62
+    gl: 20
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -0.5
+    nr: 18.5
+    lim: 19
+    penalties:
+      satFat: 2.2
+      freeSugar: 16.3
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 30
+      - name: "brown rice flour"
+        pct: 25
+      - name: "extra virgin olive oil"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 50
+    phosphorus: 11
+  processing:
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 1.6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.318
+    ratios:
+      oligos: 0.259
+      fructose: 9.189
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.038
+      gos_g: 0.039
+      excessFructose_g: 1.378
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line or grease a 12-hole muffin tin.
+2. Whisk the oat flour, brown rice flour and baking powder together in a medium bowl.
+3. In another bowl, whisk the almond milk, honey, applesauce, olive oil and vanilla until smooth.
+4. Pour the wet mixture into the dry and stir until there are no lumps, then fold in the blueberries so they spread through the batter.
+5. Divide among the muffin cups and bake for 22–26 minutes, until browned and a toothpick comes out clean.
+6. Cool in the tin for 5 minutes, then on a rack. They are best the day they are baked.
+
+## Tips
+
+- Light coconut milk can replace the almond milk.

@@ -1,0 +1,209 @@
+---
+title: Banana Salad
+description: A sweet-savoury salad of banana, crisp greens, cucumber, celery and dulse, tossed in an orange and honey dressing.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/banana-salad.jpg
+imageAlt: Banana Salad
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/banana-salad
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 58 g onion, thinly sliced (optional)
+    quantity: 58
+    unit: g
+    item: onion, thinly sliced
+    note: optional
+    grams: 58
+    fdcId: 170000
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 g dulse strips
+    quantity: 5
+    unit: g
+    item: dulse strips
+    grams: 5
+    fdcId: 82020988
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 bananas, chopped
+    quantity: 4
+    item: bananas
+    note: chopped
+    grams: 472
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 130 g cucumber, chopped (optional)
+    quantity: 130
+    unit: g
+    item: cucumber, chopped
+    note: optional
+    grams: 130
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 sticks celery, chopped (optional)
+    quantity: 2
+    unit: sticks
+    item: celery, chopped
+    note: optional
+    grams: 80
+    fdcId: 169988
+    matchConfidence: high
+    cooking: raw
+  - raw: 200 g butter lettuce
+    quantity: 200
+    unit: g
+    item: butter lettuce
+    grams: 200
+    fdcId: 168429
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp raw honey
+    group: Dressing
+    quantity: 2
+    unit: tsp
+    item: raw honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml orange juice
+    group: Dressing
+    quantity: 120
+    unit: ml
+    item: orange juice
+    grams: 125.8
+    milliliters: 120
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 611
+    energyKj: 2554
+    protein_g: 11.6
+    fat_g: 2.7
+    satFat_g: 0.7
+    carbs_g: 152
+    fiber_g: 19.1
+    sugar_g: 87.5
+    sodium_mg: 179
+    availableCarb_g: 132
+  glycemic:
+    gi: 49
+    gl: 64
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.15
+  balance:
+    score: 7
+    band: high
+    nrf: 65.6
+    nr: 74.7
+    lim: 9.1
+    penalties:
+      satFat: 0.6
+      freeSugar: 7.3
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 69
+      - name: "orange juice"
+        pct: 9
+      - name: "raw honey"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 227
+    vitC: 138
+    vitB6: 126
+    manganese: 110
+    folate: 83
+    copper: 71
+    potassium: 69
+    pantothenicAcid: 55
+    magnesium: 51
+    vitA: 48
+    riboflavin: 48
+    thiamin: 40
+    iron: 34
+    niacin: 32
+    phosphorus: 22
+    vitB12: 20
+    zinc: 17
+    choline: 16
+    calcium: 16
+    selenium: 14
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 26.028
+    ratios:
+      oligos: 18.577
+      fructose: 10.253
+      polyols: 4.65
+      lactose: 0
+    perServing:
+      fructan_g: 3.502
+      gos_g: 0.214
+      excessFructose_g: 1.538
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.93
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Dip the dulse strips briefly in water, squeeze them out and chop.
+2. Toss the onion, dulse, bananas, cucumber, celery and lettuce together in a bowl.
+3. Whisk the honey into the orange juice, pour over the salad, toss again and serve at once.
+
+## Tips
+
+- Romaine or red leaf lettuce work as well as butter lettuce.

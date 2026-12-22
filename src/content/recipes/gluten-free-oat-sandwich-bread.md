@@ -1,0 +1,206 @@
+---
+title: Gluten-Free Oat Sandwich Bread
+description: A soft, yeast-free sandwich loaf of oat and millet flour with tapioca, bound with flaxseed and applesauce.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/medical-medium-sandwich-bread.jpg
+imageAlt: Gluten-Free Oat Sandwich Bread
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/medical-medium-bread
+servings: 12
+cookTime: PT1H
+totalTime: PT1H
+cuisine: American
+course: Bread
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 tbsp ground flaxseed
+    quantity: 3
+    unit: tbsp
+    item: ground flaxseed
+    grams: 21
+    milliliters: 44.3604
+    fdcId: 2262075
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 ml water
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: ½ cup applesauce, unsweetened
+    quantity: 0.5
+    unit: cup
+    item: applesauce
+    note: unsweetened
+    grams: 122
+    milliliters: 118.294
+    fdcId: 171695
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp raw honey
+    quantity: 3
+    unit: tbsp
+    item: raw honey
+    grams: 63.6
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 420 ml water
+    quantity: 420
+    unit: ml
+    item: water
+    grams: 420
+    milliliters: 420
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 3 cups gluten-free oat flour
+    quantity: 3
+    unit: cups
+    item: gluten-free oat flour
+    grams: 300
+    milliliters: 709.764
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ cup millet flour
+    quantity: 0.75
+    unit: cup
+    item: millet flour
+    grams: 90
+    milliliters: 177.441
+    fdcId: 172023
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ cups tapioca starch
+    quantity: 1.5
+    unit: cups
+    item: tapioca starch
+    grams: 180
+    milliliters: 354.882
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1½ tbsp baking powder
+    quantity: 1.5
+    unit: tbsp
+    item: baking powder
+    grams: 18
+    milliliters: 22.1802
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 210
+    energyKj: 880
+    protein_g: 4.8
+    fat_g: 3.3
+    satFat_g: 0.5
+    carbs_g: 41.9
+    fiber_g: 2.4
+    sugar_g: 5.7
+    sodium_mg: 7
+    availableCarb_g: 39.4
+  glycemic:
+    gi: 62
+    gl: 24
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 25
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.8
+    nr: 25.5
+    lim: 5.7
+    penalties:
+      satFat: 1.2
+      freeSugar: 4.4
+      sodium: 0.2
+    coverage: 0.77
+    energySources:
+      - name: "gluten-free oat flour"
+        pct: 48
+      - name: "tapioca starch"
+        pct: 24
+      - name: "millet flour"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 49
+    selenium: 24
+    phosphorus: 20
+    copper: 20
+    thiamin: 14
+    magnesium: 12
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.664
+    ratios:
+      oligos: 0.808
+      fructose: 4.26
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.151
+      gos_g: 0.09
+      excessFructose_g: 0.639
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a loaf tin with baking paper.
+2. Stir the flaxseed into the 120 ml water and leave for 5 minutes to thicken.
+3. Whisk the flax mixture with the applesauce, honey and remaining water in a mixing bowl.
+4. Add the oat flour, millet flour, tapioca and baking powder and stir to an even batter. Leave for 15 minutes to rise slightly.
+5. Pour gently into the tin, keeping as many air bubbles as you can, and bake for 50–60 minutes until a skewer comes out clean.
+6. Turn out straight away, peel off the paper and cool completely on a rack before slicing.

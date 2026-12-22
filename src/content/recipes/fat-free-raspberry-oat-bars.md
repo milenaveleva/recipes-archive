@@ -1,0 +1,229 @@
+---
+title: Fat-Free Raspberry Oat Bars
+description: A jammy raspberry layer baked between an oil-free oat crumble base and topping, cut into bars.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/raspberry-oat-bars.jpg
+imageAlt: Fat-Free Raspberry Oat Bars
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/fat-free-raspberry-oat-bars
+servings: 4
+cookTime: PT30M
+totalTime: PT30M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1¾ cups gluten-free oat flour
+    group: Oat crumble
+    quantity: 1.75
+    unit: cups
+    item: gluten-free oat flour
+    grams: 182
+    milliliters: 414.029
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 cup gluten-free rolled oats
+    group: Oat crumble
+    quantity: 1
+    unit: cup
+    item: gluten-free rolled oats
+    grams: 80
+    milliliters: 236.588
+    fdcId: 2346396
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ cup brown rice flour
+    group: Oat crumble
+    quantity: 0.75
+    unit: cup
+    item: brown rice flour
+    grams: 119
+    milliliters: 177.441
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ cup raw honey
+    group: Oat crumble
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 170
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: ¾ cup applesauce
+    group: Oat crumble
+    quantity: 0.75
+    unit: cup
+    item: applesauce
+    grams: 183
+    milliliters: 177.441
+    fdcId: 85000628
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    group: Oat crumble
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 370 g raspberries
+    group: Raspberry layer
+    quantity: 370
+    unit: g
+    item: raspberries
+    grams: 370
+    fdcId: 167755
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ cup raw honey
+    group: Raspberry layer
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp potato starch
+    group: Raspberry layer
+    quantity: 3
+    unit: tbsp
+    item: potato starch
+    grams: 30
+    milliliters: 44.3604
+    fdcId: 92005020
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 663
+    energyKj: 2773
+    protein_g: 13
+    fat_g: 6.9
+    satFat_g: 1.2
+    carbs_g: 144.2
+    fiber_g: 13.7
+    sugar_g: 62.3
+    sodium_mg: 16
+    availableCarb_g: 130.5
+  glycemic:
+    gi: 60
+    gl: 78
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 66
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 10.8
+    nr: 28
+    lim: 17.2
+    penalties:
+      satFat: 0.9
+      freeSugar: 16.2
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 29
+      - name: "gluten-free oat flour"
+        pct: 28
+      - name: "brown rice flour"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 194
+    copper: 51
+    selenium: 39
+    thiamin: 37
+    magnesium: 35
+    phosphorus: 33
+    zinc: 30
+    vitC: 23
+    iron: 23
+    pantothenicAcid: 20
+    vitB6: 20
+    niacin: 19
+    vitE: 12
+    riboflavin: 12
+    potassium: 11
+    folate: 10
+  processing:
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 37.232
+    ratios:
+      oligos: 1.535
+      fructose: 36.001
+      polyols: 0.463
+      lactose: 0
+    perServing:
+      fructan_g: 0.236
+      gos_g: 0.219
+      excessFructose_g: 5.4
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.093
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a 23 cm square dish with baking paper.
+2. Mix the oat flour, oats, rice flour and cinnamon, then stir in the honey and applesauce. The mixture should look crumbly but hold together when pinched.
+3. Toss the raspberries with the honey and potato starch in another bowl.
+4. Press three-quarters of the crumble evenly over the base of the dish, spread the raspberries on top and scatter over the rest of the crumble.
+5. Bake for 25–30 minutes until the top turns golden. Cool completely in the dish before cutting into bars.
+6. They are best fresh and keep airtight for 1–2 days.
+
+## Tips
+
+- Vanilla powder can replace the cinnamon.

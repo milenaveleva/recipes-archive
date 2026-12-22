@@ -1,0 +1,140 @@
+---
+title: Potato, Celery & Parsley Juice Shot
+description: An earthy, savoury juice shot pressed from raw potato, celery and fresh parsley.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/exposure.jpg
+imageAlt: Potato, Celery & Parsley Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/emf-and-5g-exposure
+servings: 1
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 15 g parsley, fresh
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 75 g potato, peeled and cubed
+    quantity: 75
+    unit: g
+    item: potato
+    note: peeled and cubed
+    grams: 75
+    fdcId: 2346403
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: 1 stalk celery
+    quantity: 1
+    unit: stalk
+    item: celery
+    grams: 40
+    fdcId: 169988
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 29
+    energyKj: 123
+    protein_g: 1.4
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 2.7
+    fiber_g: 0.9
+    sugar_g: 0.8
+    sodium_mg: 28
+    availableCarb_g: 1.5
+  glycemic:
+    gi: 15
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: -1
+    category: beverage
+    version: "2023"
+    coverage: 0.42
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 191.7
+    nr: 202
+    lim: 10.2
+    penalties:
+      satFat: 1
+      freeSugar: 5.2
+      sodium: 4.1
+    coverage: 0.42
+    energySources:
+      - name: "potato"
+        pct: 80
+      - name: "parsley"
+        pct: 10
+      - name: "celery"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 142
+    vitC: 28
+    copper: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.646
+    ratios:
+      oligos: 0.012
+      fructose: 0.32
+      polyols: 1.32
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0.002
+      excessFructose_g: 0.048
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.264
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Scrub the potato well before peeling, and skip any that are green or sprouting.
+2. Feed the ingredients through a juicer one after another, in the order listed.
+3. Pour into a small glass and drink straight away.

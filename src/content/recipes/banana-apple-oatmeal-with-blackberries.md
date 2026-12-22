@@ -1,0 +1,177 @@
+---
+title: Banana Apple "Oatmeal" with Blackberries
+description: A grain-free bowl of apple and banana pulsed with cinnamon and cardamom, topped with fresh blackberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/banana-oat-meal-black-berries.jpg
+imageAlt: Banana Apple "Oatmeal" with Blackberries
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/banana-oatmeal-with-blackberries
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 apples, diced
+    quantity: 2
+    item: apples
+    note: diced
+    grams: 364
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large ripe banana, roughly chopped
+    quantity: 1
+    unit: large
+    item: ripe banana
+    note: roughly chopped
+    grams: 136
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp ground cinnamon
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: ⅛ tsp ground cardamom
+    quantity: 0.125
+    unit: tsp
+    item: ground cardamom
+    grams: 0.2
+    milliliters: 0.616115
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: raw
+  - raw: 72 g blackberries
+    quantity: 72
+    unit: g
+    item: blackberries
+    grams: 72
+    fdcId: 173946
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g raisins (optional)
+    quantity: 20
+    unit: g
+    item: raisins
+    note: optional
+    grams: 20
+    fdcId: 168165
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 403
+    energyKj: 1688
+    protein_g: 4.1
+    fat_g: 1.5
+    satFat_g: 0.3
+    carbs_g: 104.8
+    fiber_g: 17.4
+    sugar_g: 71
+    sodium_mg: 11
+    availableCarb_g: 84.6
+  glycemic:
+    gi: 43
+    gl: 37
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 46.9
+    nr: 47.3
+    lim: 0.5
+    penalties:
+      satFat: 0.4
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "apples"
+        pct: 47
+      - name: "ripe banana"
+        pct: 30
+      - name: "raisins"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 53
+    vitC: 49
+    copper: 44
+    vitB6: 42
+    potassium: 24
+    vitK: 20
+    riboflavin: 19
+    pantothenicAcid: 18
+    magnesium: 18
+    folate: 14
+    thiamin: 13
+    niacin: 12
+    vitE: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 109.934
+    ratios:
+      oligos: 2.493
+      fructose: 90.187
+      polyols: 18.5
+      lactose: 0
+    perServing:
+      fructan_g: 0.488
+      gos_g: 0.011
+      excessFructose_g: 13.528
+      lactose_g: 0
+      sorbitol_g: 3.7
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Pulse the apples, banana, cinnamon and cardamom in a food processor until creamy with some texture left.
+2. Spoon into a bowl, top with the blackberries and raisins, and serve.

@@ -1,0 +1,314 @@
+---
+title: Black Bean and Butternut Chili
+description: An oil-free black bean chili with butternut squash, tomatoes and warm spices, topped with cilantro, spring onion, avocado and lime.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/black-bean-chili-recipe.jpg
+imageAlt: Black Bean and Butternut Chili
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/black-bean-chili
+servings: 4
+prepTime: PT20M
+cookTime: PT2H45M
+totalTime: PT3H5M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 320 g onion, chopped
+    quantity: 320
+    unit: g
+    item: onion
+    note: chopped
+    grams: 320
+    fdcId: 170000
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 cloves garlic, minced
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 560 g butternut squash, diced
+    quantity: 560
+    unit: g
+    item: butternut squash
+    note: diced
+    grams: 560
+    fdcId: 169295
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp chili powder
+    quantity: 1
+    unit: tbsp
+    item: chili powder
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried oregano
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1½ tsp ground cumin
+    quantity: 1.5
+    unit: tsp
+    item: ground cumin
+    grams: 3.2
+    milliliters: 7.39338
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground coriander
+    quantity: 1
+    unit: tsp
+    item: ground coriander
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: boiled
+  - raw: ¼ tsp smoked paprika
+    quantity: 0.25
+    unit: tsp
+    item: smoked paprika
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp cayenne pepper (optional)
+    quantity: 0.5
+    unit: tsp
+    item: cayenne pepper
+    note: optional
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 190 g black beans, dry, soaked and cooked
+    quantity: 190
+    unit: g
+    item: black beans
+    note: dry, soaked and cooked
+    grams: 190
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1½ cups jarred diced tomatoes
+    quantity: 1.5
+    unit: cups
+    item: jarred diced tomatoes
+    grams: 360
+    milliliters: 354.882
+    fdcId: 333281
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp tomato paste
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 360 ml water, plus more as needed
+    quantity: 360
+    unit: ml
+    item: water
+    note: plus more as needed
+    grams: 360.6
+    milliliters: 360
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: sea salt, to taste (optional)
+    item: sea salt, to taste
+    note: optional
+    grams: 2
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 g cilantro, fresh, to serve
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, to serve
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 25 g spring onions, sliced, to serve
+    quantity: 25
+    unit: g
+    item: spring onions
+    note: sliced, to serve
+    grams: 25
+    fdcId: 170005
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large avocado, sliced, to serve (optional)
+    quantity: 1
+    unit: large
+    item: avocado, sliced, to serve
+    note: optional
+    grams: 200
+    fdcId: 171705
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ lime, cut into wedges, to serve
+    quantity: 0.5
+    item: lime
+    note: cut into wedges, to serve
+    grams: 30
+    fdcId: 168155
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 380
+    energyKj: 1588
+    protein_g: 15.3
+    fat_g: 9.4
+    satFat_g: 1.7
+    carbs_g: 65.4
+    fiber_g: 15.8
+    sugar_g: 12
+    sodium_mg: 375
+    availableCarb_g: 49.6
+  glycemic:
+    gi: 37
+    gl: 18
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 27
+  nutriScore:
+    grade: A
+    points: -7
+    category: general
+    version: "2023"
+    coverage: 0.82
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.33
+  balance:
+    score: 9
+    band: excellent
+    nrf: 88.6
+    nr: 95.7
+    lim: 7.1
+    penalties:
+      satFat: 2.7
+      freeSugar: 0.1
+      sodium: 4.3
+    coverage: 0.82
+    energySources:
+      - name: "black beans"
+        pct: 42
+      - name: "avocado, sliced, to serve"
+        pct: 21
+      - name: "butternut squash"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 81
+    copper: 73
+    manganese: 49
+    folate: 45
+    vitC: 42
+    thiamin: 39
+    iron: 37
+    vitB6: 36
+    magnesium: 35
+    potassium: 35
+    vitE: 30
+    vitK: 30
+    pantothenicAcid: 29
+    phosphorus: 25
+    niacin: 23
+    riboflavin: 18
+    zinc: 17
+    calcium: 16
+  processing:
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 26.262
+    ratios:
+      oligos: 21.52
+      fructose: 0.423
+      polyols: 9.06
+      lactose: 0
+    perServing:
+      fructan_g: 3.95
+      gos_g: 0.724
+      excessFructose_g: 0.063
+      lactose_g: 0
+      sorbitol_g: 0.009
+      mannitol_g: 1.803
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Drain the soaked black beans, cover with fresh water in a pot and bring to the boil. Lower the heat, cover and simmer for about 2 hours until tender, then drain.
+2. Cook the onion in a large dry pot over medium heat for 4–5 minutes until translucent, adding a splash of water if it starts to catch.
+3. Add the garlic and squash and cook, stirring, for 8–10 minutes, until the squash begins to soften.
+4. Stir in the chili powder, oregano, cumin, coriander, smoked paprika and cayenne and cook for 1–2 minutes until fragrant.
+5. Add the beans, tomatoes, tomato paste and water. Simmer, stirring now and then, for 30–35 minutes until the squash is tender, thinning with more water if needed. Season with salt.
+6. Ladle into bowls and top with cilantro, spring onion, avocado and a lime wedge.
+
+## Tips
+
+- Fresh tomatoes work too: peel about 550 g, dice them and simmer for 10 minutes before adding.
+- Serve with warm potato tortillas.

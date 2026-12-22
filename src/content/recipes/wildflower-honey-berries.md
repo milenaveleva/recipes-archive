@@ -1,0 +1,165 @@
+---
+title: Wildflower Honey Berries
+description: Four kinds of fresh berries tossed in a spoonful of raw wildflower honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/honey-berries-recipe.jpg
+imageAlt: Wildflower Honey Berries
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/honey-berries
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 150 g strawberries, hulled and halved
+    quantity: 150
+    unit: g
+    item: strawberries
+    note: hulled and halved
+    grams: 150
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 125 g raspberries
+    quantity: 125
+    unit: g
+    item: raspberries
+    grams: 125
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 140 g wild blueberries
+    quantity: 140
+    unit: g
+    item: wild blueberries
+    grams: 140
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+  - raw: 145 g blackberries
+    quantity: 145
+    unit: g
+    item: blackberries
+    grams: 145
+    fdcId: 173946
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp raw wildflower honey
+    quantity: 2
+    unit: tbsp
+    item: raw wildflower honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 192
+    energyKj: 803
+    protein_g: 2.3
+    fat_g: 1.1
+    satFat_g: 0.1
+    carbs_g: 47.4
+    fiber_g: 12.5
+    sugar_g: 33.6
+    sodium_mg: 5
+    availableCarb_g: 34.8
+  glycemic:
+    gi: 50
+    gl: 17
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 62
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 75.8
+    nr: 94.2
+    lim: 18.4
+    penalties:
+      satFat: 0.1
+      freeSugar: 18.1
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "raw wildflower honey"
+        pct: 34
+      - name: "wild blueberries"
+        pct: 21
+      - name: "raspberries"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 139
+    vitC: 86
+    copper: 25
+    vitK: 17
+    vitE: 12
+    folate: 12
+    zinc: 12
+    niacin: 10
+    pantothenicAcid: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 20.557
+    ratios:
+      oligos: 0
+      fructose: 13.835
+      polyols: 6.721
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 2.075
+      lactose_g: 0
+      sorbitol_g: 2.626
+      mannitol_g: 0.063
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put all the berries in a bowl, drizzle over the honey and fold gently until glossy.
+2. Serve straight away.
+
+## Tips
+
+- Ordinary blueberries work if wild ones are hard to find.

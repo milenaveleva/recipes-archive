@@ -1,0 +1,180 @@
+---
+title: Mango Mint-Lime Smoothie
+description: Frozen mango blended with fresh mint, lime and coconut water, with a green boost from barley grass powder.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/mango-mojito-smoothie.jpg
+imageAlt: Mango Mint-Lime Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/mango-mojito-smoothie
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 330 g frozen mango
+    quantity: 330
+    unit: g
+    item: frozen mango
+    grams: 330
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 2 tsp barley grass juice powder
+    quantity: 2
+    unit: tsp
+    item: barley grass juice powder
+    grams: 6
+    milliliters: 9.85784
+    fdcId: 9000148
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 20 g mint, fresh
+    quantity: 20
+    unit: g
+    item: mint
+    note: fresh
+    grams: 20
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml lime juice
+    quantity: 45
+    unit: ml
+    item: lime juice
+    grams: 46
+    milliliters: 45
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 480 ml coconut water
+    quantity: 480
+    unit: ml
+    item: coconut water
+    grams: 480
+    milliliters: 480
+    fdcId: 170174
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 Medjool date (optional)
+    quantity: 1
+    item: Medjool date
+    note: optional
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 198
+    energyKj: 828
+    protein_g: 4.7
+    fat_g: 1.2
+    satFat_g: 0.6
+    carbs_g: 46.6
+    fiber_g: 7.4
+    sugar_g: 37.8
+    sodium_mg: 277
+    availableCarb_g: 37.6
+  glycemic:
+    gi: 43
+    gl: 16
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 81
+  nutriScore:
+    grade: D
+    points: 8
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 87.8
+    nr: 110.4
+    lim: 22.6
+    penalties:
+      satFat: 1.5
+      freeSugar: 15
+      sodium: 6.1
+    coverage: 0.99
+    energySources:
+      - name: "frozen mango"
+        pct: 50
+      - name: "coconut water"
+        pct: 23
+      - name: "Medjool date"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 82
+    copper: 39
+    manganese: 26
+    magnesium: 25
+    potassium: 24
+    folate: 23
+    vitB6: 19
+    iron: 19
+    riboflavin: 18
+    vitA: 12
+    thiamin: 12
+    pantothenicAcid: 12
+    vitE: 11
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 33.87
+    ratios:
+      oligos: 0.623
+      fructose: 32.915
+      polyols: 0.644
+      lactose: 0
+    perServing:
+      fructan_g: 0.147
+      gos_g: 0.024
+      excessFructose_g: 4.937
+      lactose_g: 0
+      sorbitol_g: 0.129
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend everything until smooth.
+2. Pour into glasses and drink straight away.

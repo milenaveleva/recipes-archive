@@ -1,0 +1,126 @@
+---
+title: Lemon Water
+description: Half a fresh lemon squeezed into a large glass of room-temperature water.
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/lemon-water
+servings: 1
+prepTime: PT2M
+totalTime: PT2M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 25 ml lemon juice (from ½ lemon)
+    quantity: 25
+    unit: ml
+    item: lemon juice
+    note: from ½ lemon
+    grams: 25.8
+    milliliters: 25
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: raw
+  - raw: 480 ml water
+    quantity: 480
+    unit: ml
+    item: water
+    grams: 480
+    milliliters: 480
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 6
+    energyKj: 24
+    protein_g: 0.1
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 1.8
+    fiber_g: 0.1
+    sugar_g: 0.7
+    sodium_mg: 10
+    availableCarb_g: 1.7
+  glycemic:
+    gi: 15
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 0
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 207.1
+    nr: 238.5
+    lim: 31.4
+    penalties:
+      satFat: 0.9
+      freeSugar: 22.9
+      sodium: 7.6
+    coverage: 1
+    energySources:
+      - name: "lemon juice"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.094
+    ratios:
+      oligos: 0.045
+      fructose: 0.071
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.009
+      gos_g: 0
+      excessFructose_g: 0.028
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Squeeze the lemon half into the water, stir and drink.
+
+## Tips
+
+- Lime works in place of lemon, and you can use as much citrus as you like.
+- Stir in 1 tsp raw honey and a little freshly grated ginger for a warmer flavour.
+- It is best made fresh; if prepared ahead, keep it sealed in the fridge and drink within a day.

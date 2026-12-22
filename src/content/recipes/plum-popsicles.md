@@ -1,0 +1,114 @@
+---
+title: Plum Popsicles
+description: One-ingredient ice pops made from pure plum juice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/plum-popsicle.jpg
+imageAlt: Plum Popsicles
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/plum-popsicles
+servings: 8
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 500 ml pure plum juice
+    quantity: 500
+    unit: ml
+    item: pure plum juice
+    grams: 500
+    milliliters: 500
+    fdcId: 169949
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 27
+    energyKj: 114
+    protein_g: 0.4
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 6.4
+    fiber_g: 0.1
+    sugar_g: 6.2
+    sodium_mg: 0
+    availableCarb_g: 5.4
+  glycemic:
+    gi: 65
+    gl: 4
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 6.2
+    nr: 51.9
+    lim: 45.8
+    penalties:
+      satFat: 0.2
+      freeSugar: 45.6
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "pure plum juice"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.063
+    ratios:
+      oligos: 0
+      fructose: 0
+      polyols: 4.063
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.813
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. If you are making the juice yourself, press 8 to 10 plums in a juicer, or blend them smooth with a splash of water.
+2. Pour the juice into ice-pop moulds.
+3. Put on the lids or insert sticks and freeze until solid.

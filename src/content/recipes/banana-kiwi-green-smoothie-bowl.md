@@ -1,0 +1,221 @@
+---
+title: Banana-Kiwi Green Smoothie Bowl
+description: A thick spoonable smoothie of banana, kiwi, spinach and lime, topped with fresh fruit slices and shredded coconut.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/green-smoothie-bowl-recipe.jpg
+imageAlt: Banana-Kiwi Green Smoothie Bowl
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/green-smoothie-bowl
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 frozen banana
+    group: Smoothie
+    quantity: 1
+    item: frozen banana
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 bananas
+    group: Smoothie
+    quantity: 2
+    item: bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 kiwis, peeled
+    group: Smoothie
+    quantity: 4
+    item: kiwis
+    note: peeled
+    grams: 280
+    fdcId: 168153
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lime juice
+    group: Smoothie
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp barley grass juice powder
+    group: Smoothie
+    quantity: 1
+    unit: tsp
+    item: barley grass juice powder
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 9000148
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g spinach
+    group: Smoothie
+    quantity: 30
+    unit: g
+    item: spinach
+    grams: 30
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml water
+    group: Smoothie
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: ½ banana, sliced
+    group: Toppings
+    quantity: 0.5
+    item: banana
+    note: sliced
+    grams: 60
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 kiwi, sliced
+    group: Toppings
+    quantity: 1
+    item: kiwi
+    note: sliced
+    grams: 70
+    fdcId: 168153
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp shredded coconut, unsweetened
+    group: Toppings
+    quantity: 1
+    unit: tbsp
+    item: shredded coconut
+    note: unsweetened
+    grams: 5
+    milliliters: 14.7868
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 318
+    energyKj: 1330
+    protein_g: 5.4
+    fat_g: 3.3
+    satFat_g: 1.7
+    carbs_g: 75.3
+    fiber_g: 11.7
+    sugar_g: 41.7
+    sodium_mg: 30
+    availableCarb_g: 63.7
+  glycemic:
+    gi: 54
+    gl: 34
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 66
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 111.5
+    nr: 114.9
+    lim: 3.4
+    penalties:
+      satFat: 2.7
+      freeSugar: 0.3
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 33
+      - name: "kiwis"
+        pct: 27
+      - name: "frozen banana"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 208
+    vitK: 120
+    vitB6: 54
+    copper: 48
+    manganese: 41
+    potassium: 31
+    folate: 29
+    magnesium: 26
+    vitE: 21
+    pantothenicAcid: 21
+    riboflavin: 18
+    niacin: 13
+    iron: 12
+    thiamin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.195
+    ratios:
+      oligos: 3.727
+      fructose: 2.85
+      polyols: 0.084
+      lactose: 0
+    perServing:
+      fructan_g: 0.756
+      gos_g: 0.004
+      excessFructose_g: 0.428
+      lactose_g: 0
+      sorbitol_g: 0.017
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the spinach with the water until no flecks remain.
+2. Add the frozen and fresh bananas, kiwis, lime juice and barley grass powder and blend until thick and smooth, adding a splash more water only if the blender stalls.
+3. Spoon into bowls and top with banana and kiwi slices and a sprinkle of coconut.
+
+## Tips
+
+- Any fresh fruit you like works as a topping.

@@ -1,0 +1,197 @@
+---
+title: Stuffed Bell Pepper Wedges
+description: Sweet pepper wedges topped with a seasoned grated-potato crust and baked until browned and crisp.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/stuffed-bell-pepper-wedges.jpg
+imageAlt: Stuffed Bell Pepper Wedges
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/stuffed-bell-pepper-wedges-recipe
+servings: 2
+prepTime: PT20M
+cookTime: PT35M
+totalTime: PT55M
+cuisine: American
+course: Side Dish
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 40 g onion, finely chopped
+    quantity: 40
+    unit: g
+    item: onion
+    note: finely chopped
+    grams: 40
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 medium potatoes
+    quantity: 3
+    unit: medium
+    item: potatoes
+    grams: 510
+    fdcId: 170026
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp garlic powder
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp paprika
+    quantity: 1
+    unit: tsp
+    item: paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp red pepper flakes
+    quantity: 0.25
+    unit: tsp
+    item: red pepper flakes
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 g oregano leaves, fresh
+    quantity: 3
+    unit: g
+    item: oregano leaves
+    note: fresh
+    grams: 3
+    fdcId: 9000119
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 red bell peppers, cut into thin wedges
+    quantity: 2
+    item: red bell peppers
+    note: cut into thin wedges
+    grams: 240
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 246
+    energyKj: 1031
+    protein_g: 7
+    fat_g: 0.6
+    satFat_g: 0.2
+    carbs_g: 56.5
+    fiber_g: 7.8
+    sugar_g: 8.2
+    sodium_mg: 18
+    availableCarb_g: 47.5
+  glycemic:
+    gi: 68
+    gl: 32
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.28
+  balance:
+    score: 10
+    band: excellent
+    nrf: 144.7
+    nr: 145.4
+    lim: 0.7
+    penalties:
+      satFat: 0.4
+      freeSugar: 0
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "potatoes"
+        pct: 80
+      - name: "red bell peppers"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 207
+    vitB6: 68
+    copper: 40
+    potassium: 30
+    manganese: 27
+    vitA: 24
+    niacin: 24
+    thiamin: 22
+    pantothenicAcid: 22
+    folate: 22
+    riboflavin: 20
+    magnesium: 19
+    iron: 17
+    vitE: 16
+    phosphorus: 16
+    vitK: 10
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.466
+    ratios:
+      oligos: 7.137
+      fructose: 0.418
+      polyols: 0.24
+      lactose: 0
+    perServing:
+      fructan_g: 1.374
+      gos_g: 0.053
+      excessFructose_g: 0.063
+      lactose_g: 0
+      sorbitol_g: 0.048
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a baking sheet with parchment.
+2. Cook the onion in a nonstick skillet over medium-high heat for 3–5 minutes until soft, adding a splash of water if it sticks.
+3. Grate the potatoes and squeeze out as much liquid as you can. Add them to the pan with the garlic powder, paprika, chili flakes and oregano and stir for 2–3 minutes to drive off some moisture. Leave until cool enough to handle.
+4. Press the potato mixture firmly onto the pepper wedges, set them on the sheet and bake for 25–30 minutes until golden on top. Serve hot.
+
+## Tips
+
+- Cayenne can replace the chili flakes, and thyme the oregano; use 1 tsp of the dried herb in place of fresh.

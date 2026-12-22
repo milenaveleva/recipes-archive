@@ -1,0 +1,196 @@
+---
+title: Garlic Rosemary Smashed Potatoes
+description: Baby potatoes steamed until tender, pressed flat and roasted with garlic and rosemary until the edges crisp.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/smashed-potatoes-recipe.jpg
+imageAlt: Garlic Rosemary Smashed Potatoes
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/smashed-potatoes
+servings: 2
+prepTime: PT10M
+cookTime: PT1H
+totalTime: PT1H10M
+cuisine: American
+course: Side Dish
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 900 g baby potatoes
+    quantity: 900
+    unit: g
+    item: baby potatoes
+    grams: 900
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp extra virgin olive oil
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 84006177
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 cloves garlic, crushed
+    quantity: 2
+    unit: cloves
+    item: garlic
+    note: crushed
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp rosemary, fresh, finely chopped
+    quantity: 1
+    unit: tsp
+    item: rosemary
+    note: fresh, finely chopped
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 173473
+    matchConfidence: high
+    cooking: baked
+  - raw: sea salt, to taste
+    item: sea salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 5 g parsley, fresh, chopped, to serve
+    quantity: 5
+    unit: g
+    item: parsley
+    note: fresh, chopped, to serve
+    grams: 5
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 372
+    energyKj: 1557
+    protein_g: 9.5
+    fat_g: 2.7
+    satFat_g: 0.5
+    carbs_g: 79.8
+    fiber_g: 9.7
+    sugar_g: 3.8
+    sodium_mg: 219
+    availableCarb_g: 70
+  glycemic:
+    gi: 78
+    gl: 54
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 7
+    band: high
+    nrf: 59.5
+    nr: 62.8
+    lim: 3.2
+    penalties:
+      satFat: 0.6
+      freeSugar: 0
+      sodium: 2.6
+    coverage: 1
+    energySources:
+      - name: "baby potatoes"
+        pct: 93
+      - name: "extra virgin olive oil"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 83
+    vitB6: 78
+    copper: 57
+    vitK: 43
+    potassium: 41
+    manganese: 32
+    niacin: 29
+    thiamin: 26
+    pantothenicAcid: 25
+    magnesium: 25
+    iron: 21
+    phosphorus: 21
+    folate: 16
+    zinc: 13
+    riboflavin: 10
+    choline: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.712
+    ratios:
+      oligos: 2.688
+      fructose: 0.049
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.527
+      gos_g: 0.01
+      excessFructose_g: 0.007
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the whole potatoes, covered, for 15–25 minutes until a knife slides in easily, then let them cool completely.
+2. Heat the oven to 220°C (425°F) and line a baking sheet with parchment.
+3. Spread the potatoes on the sheet and press each one flat with the base of a glass or the back of a spoon. Drizzle with the olive oil and scatter over the garlic and rosemary.
+4. Roast for 20–35 minutes until golden and crisp at the edges. Season with salt, sprinkle with parsley and serve hot.
+
+## Tips
+
+- Leave out the oil for an oil-free version; the potatoes still brown.
+- Chives can replace the parsley.

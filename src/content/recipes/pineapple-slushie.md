@@ -1,0 +1,159 @@
+---
+title: Pineapple Slushie
+description: Frozen pineapple, ice, fresh pineapple juice and a spoonful of honey blended into an icy slush.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/pineapple-slushie.webp
+imageAlt: Pineapple Slushie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/pineapple-slushie
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 cups frozen pineapple chunks
+    quantity: 2
+    unit: cups
+    item: frozen pineapple chunks
+    grams: 330
+    milliliters: 473.176
+    fdcId: 169124
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 1 cup ice
+    quantity: 1
+    unit: cup
+    item: ice
+    grams: 140
+    milliliters: 236.588
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp raw honey, more to taste
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    note: more to taste
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml fresh pineapple juice
+    quantity: 120
+    unit: ml
+    item: fresh pineapple juice
+    grams: 124
+    milliliters: 120
+    fdcId: 82002073
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 180
+    energyKj: 752
+    protein_g: 1.2
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 46.8
+    fiber_g: 2.5
+    sugar_g: 41.2
+    sodium_mg: 7
+    availableCarb_g: 44.3
+  glycemic:
+    gi: 60
+    gl: 27
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: E
+    points: 10
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39.3
+    nr: 71.8
+    lim: 32.5
+    penalties:
+      satFat: 0.1
+      freeSugar: 32.2
+      sodium: 0.2
+    coverage: 0.81
+    energySources:
+      - name: "frozen pineapple chunks"
+        pct: 46
+      - name: "raw honey"
+        pct: 36
+      - name: "fresh pineapple juice"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 100
+    vitC: 97
+    copper: 25
+    vitB6: 15
+    thiamin: 14
+    folate: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.359
+    ratios:
+      oligos: 0
+      fructose: 4.359
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 1.744
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the frozen pineapple, ice, honey and pineapple juice in a high-speed blender or food processor.
+2. Start on low to break up the ice, then turn up to high and blend for 1 to 2 minutes, until slushy.
+3. Pour into glasses and serve with a straw or spoon.
+
+## Tips
+
+- Coconut water can replace the pineapple juice.

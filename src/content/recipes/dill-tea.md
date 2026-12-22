@@ -1,0 +1,145 @@
+---
+title: Dill Tea
+description: Fresh dill steeped in hot water for a gentle, herby tea, with optional honey and lemon.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/dill-tea-and-water.jpg
+imageAlt: Dill Tea
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/dill-tea-and-water
+servings: 1
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 g dill, fresh
+    quantity: 2
+    unit: g
+    item: dill
+    note: fresh
+    grams: 2
+    fdcId: 172233
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 180 ml hot water
+    quantity: 180
+    unit: ml
+    item: hot water
+    grams: 180
+    milliliters: 180
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp raw honey (optional)
+    quantity: 1
+    unit: tsp
+    item: raw honey
+    note: optional
+    grams: 7
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 ml lemon juice (optional)
+    quantity: 20
+    unit: ml
+    item: lemon juice
+    note: optional
+    grams: 20.6
+    milliliters: 20
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 26
+    energyKj: 108
+    protein_g: 0.1
+    fat_g: 0
+    satFat_g: 0
+    carbs_g: 7.2
+    fiber_g: 0.1
+    sugar_g: 6.3
+    sodium_mg: 4
+    availableCarb_g: 7.1
+  glycemic:
+    gi: 52
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 81
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 1.1
+    nr: 50.5
+    lim: 49.4
+    penalties:
+      satFat: 0.2
+      freeSugar: 48.6
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 82
+      - name: "lemon juice"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.983
+    ratios:
+      oligos: 0.036
+      fructose: 0.965
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.007
+      gos_g: 0
+      excessFructose_g: 0.386
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the dill in a mug and pour the hot water over it.
+2. Steep for 15 minutes (5–10 minutes for a milder tea), then strain.
+3. Stir in honey and lemon juice to taste and drink warm.

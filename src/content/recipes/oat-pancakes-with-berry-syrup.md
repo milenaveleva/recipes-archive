@@ -1,0 +1,247 @@
+---
+title: Oat Pancakes with Berry Syrup
+description: Egg-free oat flour pancakes made with applesauce and cinnamon, served with a warm vanilla berry syrup.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/fat-free-berry-pancakes.jpg
+imageAlt: Oat Pancakes with Berry Syrup
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/pancakes-with-berry-syrup
+servings: 1
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 95 g gluten-free oat flour
+    group: Pancakes
+    quantity: 95
+    unit: g
+    item: gluten-free oat flour
+    grams: 95
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp baking powder
+    group: Pancakes
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: fried
+  - raw: ¼ cup applesauce, unsweetened
+    group: Pancakes
+    quantity: 0.25
+    unit: cup
+    item: applesauce
+    note: unsweetened
+    grams: 61
+    milliliters: 59.147
+    fdcId: 171695
+    matchConfidence: high
+    cooking: fried
+  - raw: 120 ml water
+    group: Pancakes
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 2 tbsp raw honey
+    group: Pancakes
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ tsp ground cinnamon (optional)
+    group: Pancakes
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    note: optional
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: fried
+  - raw: 140 g mixed frozen berries
+    group: Berry syrup
+    quantity: 140
+    unit: g
+    item: mixed frozen berries
+    grams: 140
+    fdcId: 9000167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 30 ml water
+    group: Berry syrup
+    quantity: 30
+    unit: ml
+    item: water
+    grams: 30.1
+    milliliters: 30
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp raw honey
+    group: Berry syrup
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp alcohol-free vanilla extract
+    group: Berry syrup
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp arrowroot starch
+    group: Berry syrup
+    quantity: 0.5
+    unit: tsp
+    item: arrowroot starch
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 84003983
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 761
+    energyKj: 3183
+    protein_g: 15.3
+    fat_g: 9.3
+    satFat_g: 1.5
+    carbs_g: 160.6
+    fiber_g: 12.9
+    sugar_g: 87.7
+    sodium_mg: 27
+    availableCarb_g: 147.7
+  glycemic:
+    gi: 60
+    gl: 89
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 47
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 9.6
+    nr: 29.5
+    lim: 19.9
+    penalties:
+      satFat: 1
+      freeSugar: 18.7
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "gluten-free oat flour"
+        pct: 50
+      - name: "raw honey"
+        pct: 34
+      - name: "mixed frozen berries"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 230
+    copper: 61
+    selenium: 60
+    phosphorus: 59
+    thiamin: 44
+    magnesium: 39
+    zinc: 32
+    iron: 31
+    potassium: 22
+    calcium: 21
+    vitC: 20
+    vitE: 16
+    riboflavin: 14
+    niacin: 11
+    vitB6: 11
+    folate: 11
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 47.896
+    ratios:
+      oligos: 2.378
+      fructose: 46.706
+      polyols: 0.002
+      lactose: 0
+    perServing:
+      fructan_g: 0.389
+      gos_g: 0.305
+      excessFructose_g: 7.006
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. For the syrup, stir the berries, water, honey, vanilla and arrowroot together in a small pan and bring to a simmer. Cook, stirring now and then, until it thickens, then set aside.
+2. Mix the oat flour and baking powder in a bowl. Add the applesauce, water, honey and cinnamon and stir to a smooth batter.
+3. Heat a nonstick frying pan over medium-high heat and pour in about 60 ml of batter per pancake. When bubbles appear on top, flip and cook for about a minute more. Repeat with the rest, loosening the batter with a teaspoon of water if it thickens.
+4. Serve the pancakes hot with the berry syrup poured over.

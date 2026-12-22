@@ -1,0 +1,140 @@
+---
+title: Apple Cinnamon Stuffed Dates
+description: Soft Medjool dates wrapped around thin wedges of cinnamon-dusted apple.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/apple-cinnamon-dates-recipe.jpg
+imageAlt: Apple Cinnamon Stuffed Dates
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/apple-cinnamon-stuffed-dates
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Snack
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 apple
+    quantity: 1
+    item: apple
+    grams: 180
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp ground cinnamon
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 6 Medjool dates
+    quantity: 6
+    item: Medjool dates
+    grams: 144
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 248
+    energyKj: 1037
+    protein_g: 1.6
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 66.9
+    fiber_g: 7.3
+    sugar_g: 57.2
+    sodium_mg: 2
+    availableCarb_g: 58.9
+  glycemic:
+    gi: 48
+    gl: 28
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 27.5
+    nr: 27.6
+    lim: 0.1
+    penalties:
+      satFat: 0.1
+      freeSugar: 0
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "Medjool dates"
+        pct: 80
+      - name: "apple"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 32
+    manganese: 16
+    pantothenicAcid: 13
+    vitB6: 13
+    potassium: 13
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 23.84
+    ratios:
+      oligos: 0.63
+      fructose: 20.823
+      polyols: 2.702
+      lactose: 0
+    perServing:
+      fructan_g: 0.089
+      gos_g: 0.037
+      excessFructose_g: 3.123
+      lactose_g: 0
+      sorbitol_g: 0.54
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Core the apple and cut it into thin wedges. Lay them on a plate and dust with the cinnamon.
+2. Slit each date along one side and take out the stone.
+3. Tuck a cinnamon apple wedge into each date and serve.

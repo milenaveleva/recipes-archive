@@ -1,0 +1,151 @@
+---
+title: Mango Smoothie
+description: Ripe mango blended with coconut water and a pinch of vanilla into a creamy, golden smoothie.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/mango-smoothie.jpg
+imageAlt: Mango Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/mango-smoothie
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 330 g mango, peeled and chopped
+    quantity: 330
+    unit: g
+    item: mango
+    note: peeled and chopped
+    grams: 330
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 240 ml coconut water
+    quantity: 240
+    unit: ml
+    item: coconut water
+    grams: 240
+    milliliters: 240
+    fdcId: 170174
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp vanilla bean powder (optional)
+    quantity: 0.25
+    unit: tsp
+    item: vanilla bean powder
+    note: optional
+    grams: 1
+    milliliters: 1.23223
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 246
+    energyKj: 1031
+    protein_g: 4.4
+    fat_g: 1.7
+    satFat_g: 0.7
+    carbs_g: 58.5
+    fiber_g: 7.9
+    sugar_g: 51.5
+    sodium_mg: 255
+    availableCarb_g: 48.9
+  glycemic:
+    gi: 45
+    gl: 22
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: D
+    points: 9
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 92.3
+    nr: 112.6
+    lim: 20.2
+    penalties:
+      satFat: 1.5
+      freeSugar: 14.2
+      sodium: 4.5
+    coverage: 1
+    energySources:
+      - name: "mango"
+        pct: 80
+      - name: "coconut water"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 140
+    copper: 51
+    folate: 37
+    vitB6: 28
+    potassium: 25
+    manganese: 23
+    magnesium: 22
+    riboflavin: 21
+    vitA: 20
+    vitE: 20
+    niacin: 15
+    pantothenicAcid: 15
+    thiamin: 14
+    vitK: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 62.83
+    ratios:
+      oligos: 0.304
+      fructose: 62.26
+      polyols: 0.418
+      lactose: 0
+    perServing:
+      fructan_g: 0.075
+      gos_g: 0.016
+      excessFructose_g: 9.339
+      lactose_g: 0
+      sorbitol_g: 0.084
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the mango, coconut water and vanilla, if using, on high until smooth and creamy.
+2. Add a splash more coconut water for a thinner smoothie and drink straight away.

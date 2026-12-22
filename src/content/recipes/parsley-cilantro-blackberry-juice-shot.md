@@ -1,0 +1,203 @@
+---
+title: Parsley, Cilantro & Blackberry Juice Shot
+description: A small green shot pressed from parsley, cilantro, kale, radish, celery and blackberries, with a pinch of spirulina stirred through.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Exposure-to-Pesticides-Herbicides-and-Fungicides.jpg
+imageAlt: Parsley, Cilantro & Blackberry Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/pesticide-herbicide-and-fungicide-exposure#2
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 15 g parsley, fresh
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 15 g cilantro, fresh
+    quantity: 15
+    unit: g
+    item: cilantro
+    note: fresh
+    grams: 15
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: 2 large kale leaves
+    quantity: 2
+    unit: large
+    item: kale leaves
+    grams: 50
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 2 radishes
+    quantity: 2
+    item: radishes
+    grams: 18
+    fdcId: 169276
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 36 g blackberries, fresh or thawed
+    quantity: 36
+    unit: g
+    item: blackberries
+    note: fresh or thawed
+    grams: 36
+    fdcId: 173946
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 1 celery stalk
+    quantity: 1
+    item: celery stalk
+    grams: 40
+    fdcId: 169988
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: ½ orange, peeled (optional)
+    quantity: 0.5
+    item: orange, peeled
+    note: optional
+    grams: 43
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: ¼ tsp spirulina powder
+    quantity: 0.25
+    unit: tsp
+    item: spirulina powder
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 170495
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 46
+    energyKj: 192
+    protein_g: 2.7
+    fat_g: 0.6
+    satFat_g: 0.1
+    carbs_g: 7.4
+    fiber_g: 0.6
+    sugar_g: 5.9
+    sodium_mg: 54
+    availableCarb_g: 6.5
+  glycemic:
+    gi: 41
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 81
+  nutriScore:
+    grade: B
+    points: -3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.9
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 214.6
+    nr: 246.6
+    lim: 32
+    penalties:
+      satFat: 1
+      freeSugar: 25.8
+      sodium: 5.2
+    coverage: 1
+    energySources:
+      - name: "orange, peeled"
+        pct: 42
+      - name: "blackberries"
+        pct: 18
+      - name: "kale leaves"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 279
+    vitC: 76
+    manganese: 24
+    vitA: 19
+    folate: 18
+    copper: 17
+    riboflavin: 15
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.318
+    ratios:
+      oligos: 0.156
+      fructose: 1.289
+      polyols: 2.951
+      lactose: 0
+    perServing:
+      fructan_g: 0.023
+      gos_g: 0.008
+      excessFructose_g: 0.193
+      lactose_g: 0
+      sorbitol_g: 0.904
+      mannitol_g: 0.276
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the parsley, cilantro, kale, radishes, blackberries, celery and the orange, if using, through a juicer one after another.
+2. Stir the spirulina into the juice, pour into a small glass and drink straight away.
+
+## Tips
+
+- One or two peeled tangerines can replace the orange.

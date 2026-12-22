@@ -1,0 +1,139 @@
+---
+title: Lemonade & Limeade
+description: Classic homemade lemonade, or limeade, of freshly squeezed citrus, water and raw honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/lemonade-and-limeade.jpg
+imageAlt: Lemonade & Limeade
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/lemonade-and-limeade
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1.2 l water
+    quantity: 1.2
+    unit: l
+    item: water
+    grams: 1200
+    milliliters: 1200
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 240 ml lemon juice, freshly squeezed
+    quantity: 240
+    unit: ml
+    item: lemon juice
+    note: freshly squeezed
+    grams: 247.5
+    milliliters: 240
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ cup raw honey
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 170
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 143
+    energyKj: 598
+    protein_g: 0.3
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 39.3
+    fiber_g: 0.3
+    sugar_g: 36.5
+    sodium_mg: 8
+    availableCarb_g: 39
+  glycemic:
+    gi: 56
+    gl: 22
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: E
+    points: 10
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.8
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -25.1
+    nr: 26.3
+    lim: 51.4
+    penalties:
+      satFat: 0.1
+      freeSugar: 51.1
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 90
+      - name: "lemon juice"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 27
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.213
+    ratios:
+      oligos: 0.109
+      fructose: 15.159
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.022
+      gos_g: 0
+      excessFructose_g: 2.274
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Stir the water, lemon juice and honey together in a large jug until the honey dissolves; adjust the sweetness to taste.
+2. Pour over ice, if you like, and serve.
+
+## Tips
+
+- Use lime juice instead of lemon for limeade.

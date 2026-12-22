@@ -1,0 +1,172 @@
+---
+title: Wild Blueberry Cookies
+description: Rolled cut-out cookies tinted purple by a quick wild blueberry and honey syrup worked into an oat flour dough.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/wild-blueberry-cookies-3.jpg
+imageAlt: Wild Blueberry Cookies
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/wild-blueberry-cookies
+servings: 20
+prepTime: PT20M
+cookTime: PT11M
+totalTime: PT31M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 39 g frozen wild blueberries
+    quantity: 39
+    unit: g
+    item: frozen wild blueberries
+    grams: 39
+    fdcId: 173949
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ cup raw honey
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 170
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 150 g gluten-free oat flour, plus more if needed
+    quantity: 150
+    unit: g
+    item: gluten-free oat flour
+    note: plus more if needed
+    grams: 150
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 g tapioca starch
+    quantity: 60
+    unit: g
+    item: tapioca starch
+    grams: 60
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp baking powder
+    quantity: 0.5
+    unit: tsp
+    item: baking powder
+    grams: 2
+    milliliters: 2.46446
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp ground cinnamon (optional)
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    note: optional
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 67
+    energyKj: 282
+    protein_g: 1.1
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 14.9
+    fiber_g: 0.6
+    sugar_g: 7.2
+    sodium_mg: 2
+    availableCarb_g: 14.3
+  glycemic:
+    gi: 60
+    gl: 9
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 49
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.8
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -5.1
+    nr: 16.7
+    lim: 21.7
+    penalties:
+      satFat: 0.9
+      freeSugar: 20.7
+      sodium: 0.1
+    coverage: 0.86
+    energySources:
+      - name: "gluten-free oat flour"
+        pct: 45
+      - name: "raw honey"
+        pct: 38
+      - name: "tapioca starch"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 16
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.073
+    ratios:
+      oligos: 0.166
+      fructose: 2.991
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.026
+      gos_g: 0.023
+      excessFructose_g: 0.449
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a large baking tray with parchment.
+2. Warm the blueberries and honey in a small pan over medium-low heat, stirring often, until the berries collapse into an even purple syrup. Pour into a mixing bowl.
+3. Add the oat flour, tapioca starch, baking powder and cinnamon if using, and knead into a smooth dough that no longer sticks to your hands. Work in more oat flour, or a few drops of water, to get there.
+4. Roll the dough out between two sheets of parchment and stamp out shapes with a cutter. Lift them onto the tray.
+5. Bake for 8–11 minutes, just until the edges start to colour, then cool on the tray.
+6. They are best on the day of baking but keep for a day or two in an airtight tin.

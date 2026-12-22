@@ -1,0 +1,158 @@
+---
+title: Banana Apple "Oatmeal"
+description: A grain-free breakfast bowl of banana and apple pulsed with cinnamon into a chunky, porridge-like mash and topped with raisins.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/banana-apple-oatmeal.jpg
+imageAlt: Banana Apple "Oatmeal"
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/banana-apple-oatmeal
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 ripe bananas
+    quantity: 2
+    item: ripe bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 apple
+    quantity: 1
+    item: apple
+    grams: 182
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+  - raw: pinch of ground cinnamon
+    quantity: 1
+    unit: pinch
+    item: ground cinnamon
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g raisins
+    quantity: 30
+    unit: g
+    item: raisins
+    grams: 30
+    fdcId: 168165
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 395
+    energyKj: 1652
+    protein_g: 4
+    fat_g: 1.2
+    satFat_g: 0.3
+    carbs_g: 103
+    fiber_g: 12
+    sugar_g: 67.3
+    sodium_mg: 12
+    availableCarb_g: 89.6
+  glycemic:
+    gi: 49
+    gl: 44
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 36.7
+    nr: 37.2
+    lim: 0.6
+    penalties:
+      satFat: 0.4
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "ripe bananas"
+        pct: 53
+      - name: "apple"
+        pct: 24
+      - name: "raisins"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 59
+    copper: 36
+    manganese: 36
+    vitC: 33
+    potassium: 27
+    riboflavin: 20
+    magnesium: 20
+    pantothenicAcid: 19
+    folate: 14
+    thiamin: 12
+    niacin: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 55.295
+    ratios:
+      oligos: 4.283
+      fructose: 50.424
+      polyols: 2.73
+      lactose: 0
+    perServing:
+      fructan_g: 0.84
+      gos_g: 0.016
+      excessFructose_g: 7.564
+      lactose_g: 0
+      sorbitol_g: 0.546
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Pulse the bananas, apple and cinnamon in a food processor until creamy but still a little chunky.
+2. Spoon into a bowl and top with the raisins and an extra dusting of cinnamon.
+
+## Tips
+
+- Other toppings that work: chopped apple or pear, fresh berries, dried wild blueberries, cranberries or chopped nuts.

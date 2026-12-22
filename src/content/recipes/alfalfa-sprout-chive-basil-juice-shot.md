@@ -1,0 +1,191 @@
+---
+title: Alfalfa Sprout, Chive & Basil Juice Shot
+description: A green shot pressed from alfalfa sprouts, chives, basil, celery and lime, with a spoonful of wild blueberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Mood-Shifter.jpg
+imageAlt: Alfalfa Sprout, Chive & Basil Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/mood-shifter
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 9 g wild blueberries, fresh or thawed
+    quantity: 9
+    unit: g
+    item: wild blueberries
+    note: fresh or thawed
+    grams: 9
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 12 g chives, fresh
+    quantity: 12
+    unit: g
+    item: chives
+    note: fresh
+    grams: 12
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 10 g basil, fresh
+    quantity: 10
+    unit: g
+    item: basil
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 25 g alfalfa sprouts
+    quantity: 25
+    unit: g
+    item: alfalfa sprouts
+    grams: 25
+    fdcId: 168384
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: ½ lime, peeled
+    quantity: 0.5
+    item: lime
+    note: peeled
+    grams: 20
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 1 stalk celery
+    quantity: 1
+    unit: stalk
+    item: celery
+    grams: 40
+    fdcId: 169988
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 75 g grapes (optional)
+    quantity: 75
+    unit: g
+    item: grapes
+    note: optional
+    grams: 75
+    fdcId: 174683
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 52
+    energyKj: 216
+    protein_g: 1.8
+    fat_g: 0.4
+    satFat_g: 0.1
+    carbs_g: 11.7
+    fiber_g: 0.4
+    sugar_g: 9.1
+    sodium_mg: 24
+    availableCarb_g: 11
+  glycemic:
+    gi: 49
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: B
+    points: 1
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 56.1
+    nr: 93.9
+    lim: 37.7
+    penalties:
+      satFat: 0.6
+      freeSugar: 35.1
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "grapes"
+        pct: 65
+      - name: "lime"
+        pct: 10
+      - name: "wild blueberries"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 65
+    copper: 18
+    manganese: 18
+    vitC: 16
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.987
+    ratios:
+      oligos: 2.403
+      fructose: 3.465
+      polyols: 1.32
+      lactose: 0
+    perServing:
+      fructan_g: 0.478
+      gos_g: 0.002
+      excessFructose_g: 0.52
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.264
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Feed the wild blueberries, chives, basil, alfalfa sprouts, lime, celery and grapes (if using) through a juicer one after another.
+2. Pour into a small glass and drink straight away.
+
+## Tips
+
+- 1 tsp pure wild blueberry juice or powder can replace the berries; stir it into the finished juice.
+- Broccoli, clover or sunflower sprouts work in place of alfalfa; radish or mustard sprouts make it fiery.

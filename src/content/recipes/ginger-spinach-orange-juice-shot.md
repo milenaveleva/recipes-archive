@@ -1,0 +1,140 @@
+---
+title: Ginger, Spinach & Orange Juice Shot
+description: A small fresh-pressed shot of ginger, spinach and orange.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Guilt-Shame-Shifter.jpg
+imageAlt: Ginger, Spinach & Orange Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/guilt-and-shame-shifter
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 5 g fresh ginger
+    quantity: 5
+    unit: g
+    item: fresh ginger
+    grams: 5
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 20 g spinach
+    quantity: 20
+    unit: g
+    item: spinach
+    grams: 20
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: ½ orange, peeled
+    quantity: 0.5
+    item: orange
+    note: peeled
+    grams: 43
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 24
+    energyKj: 102
+    protein_g: 0.7
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 5.2
+    fiber_g: 0.1
+    sugar_g: 3.7
+    sodium_mg: 11
+    availableCarb_g: 5.1
+  glycemic:
+    gi: 50
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 89
+  nutriScore:
+    grade: B
+    points: 1
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 10
+    band: excellent
+    nrf: 160.7
+    nr: 193.8
+    lim: 33
+    penalties:
+      satFat: 0.5
+      freeSugar: 30.5
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "orange"
+        pct: 79
+      - name: "fresh ginger"
+        pct: 10
+      - name: "spinach"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 53
+    vitC: 28
+    folate: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.288
+    ratios:
+      oligos: 0.168
+      fructose: 1.204
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.033
+      gos_g: 0
+      excessFructose_g: 0.181
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Feed the ginger, then the spinach, then the orange through a juicer.
+2. Pour the juice into a small glass and drink.

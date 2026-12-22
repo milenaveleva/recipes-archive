@@ -1,0 +1,268 @@
+---
+title: Sweet Chili Broccoli
+description: Steamed broccoli florets tossed in a glossy, quick-cooked sauce of tomato, orange, lime, honey and fresh chili.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/sweet-chili-broccoli.jpg
+imageAlt: Sweet Chili Broccoli
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/sweet-chili-broccoli
+servings: 2
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: American
+course: Side Dish
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 500 g broccoli, cut into florets
+    quantity: 500
+    unit: g
+    item: broccoli
+    note: cut into florets
+    grams: 500
+    fdcId: 170379
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 2 tbsp tomato paste
+    group: Sauce
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 120 ml orange juice
+    group: Sauce
+    quantity: 120
+    unit: ml
+    item: orange juice
+    grams: 125.8
+    milliliters: 120
+    fdcId: 169098
+    matchConfidence: high
+    cooking: boiled
+  - raw: ¼ cup raw honey
+    group: Sauce
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 ml fresh lime juice
+    group: Sauce
+    quantity: 60
+    unit: ml
+    item: fresh lime juice
+    grams: 61.4
+    milliliters: 60
+    fdcId: 168156
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp ripe hot chili pepper, chopped
+    group: Sauce
+    quantity: 1
+    unit: tbsp
+    item: ripe hot chili pepper
+    note: chopped
+    grams: 9
+    milliliters: 14.7868
+    fdcId: 170106
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp onion powder
+    group: Sauce
+    quantity: 1
+    unit: tbsp
+    item: onion powder
+    grams: 6.9
+    milliliters: 14.7868
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 g fresh ginger, finely grated
+    group: Sauce
+    quantity: 4
+    unit: g
+    item: fresh ginger
+    note: finely grated
+    grams: 4
+    fdcId: 169231
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 cloves garlic, finely grated
+    group: Sauce
+    quantity: 2
+    unit: cloves
+    item: garlic
+    note: finely grated
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ tsp cayenne pepper
+    group: Sauce
+    quantity: 0.5
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp dulse flakes
+    group: Sauce
+    quantity: 0.5
+    unit: tsp
+    item: dulse flakes
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 82020988
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp arrowroot flour
+    group: Sauce
+    quantity: 2
+    unit: tsp
+    item: arrowroot flour
+    grams: 5
+    milliliters: 9.85784
+    fdcId: 84003983
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 292
+    energyKj: 1223
+    protein_g: 9.2
+    fat_g: 1.3
+    satFat_g: 0.4
+    carbs_g: 70.5
+    fiber_g: 8.5
+    sugar_g: 47.5
+    sodium_mg: 103
+    availableCarb_g: 60.9
+  glycemic:
+    gi: 51
+    gl: 31
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 68
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.41
+  balance:
+    score: 9
+    band: excellent
+    nrf: 112.7
+    nr: 143
+    lim: 30.3
+    penalties:
+      satFat: 0.6
+      freeSugar: 28.2
+      sodium: 1.5
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 44
+      - name: "broccoli"
+        pct: 29
+      - name: "orange juice"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 265
+    vitK: 195
+    folate: 39
+    vitB6: 34
+    manganese: 32
+    copper: 31
+    pantothenicAcid: 29
+    riboflavin: 28
+    potassium: 26
+    thiamin: 21
+    vitE: 19
+    magnesium: 18
+    iron: 17
+    phosphorus: 17
+    niacin: 16
+    selenium: 15
+    zinc: 14
+    vitA: 12
+    calcium: 12
+    choline: 11
+  processing:
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 30.232
+    ratios:
+      oligos: 9.973
+      fructose: 19.962
+      polyols: 5.021
+      lactose: 0.525
+    perServing:
+      fructan_g: 1.555
+      gos_g: 0.443
+      excessFructose_g: 2.994
+      lactose_g: 0.525
+      sorbitol_g: 1.004
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Set a steamer basket over a few centimetres of boiling water, add the broccoli, cover and steam for 5–8 minutes until bright green and just tender. Take it off the heat.
+2. Whisk every sauce ingredient together in a small saucepan, then cook over medium-high heat, stirring often, until it thickens.
+3. Add the broccoli to the pan, turn it through the sauce, take it off the heat and serve right away.
+
+## Tips
+
+- Use a tomato paste made from tomatoes alone, with no salt or citric acid.
+- Hot peppers vary a lot in heat, so add the chili to taste.
+- Potato starch thickens the sauce just as well as arrowroot.

@@ -1,0 +1,189 @@
+---
+title: Parsley, Kale & Wild Blueberry Juice Shot
+description: A small, sharp green shot pressed from parsley, kale, lemon, ginger and a little garlic, with a spoonful of wild blueberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Adrenal-Fight-or-Flight-Stabilizer.jpg
+imageAlt: Parsley, Kale & Wild Blueberry Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/adrenal-fight-or-flight-stabilizer#2
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 10 g fresh ginger
+    quantity: 10
+    unit: g
+    item: fresh ginger
+    grams: 10
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 1 small clove garlic
+    quantity: 1
+    unit: small
+    item: clove garlic
+    grams: 2
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 18 g wild blueberries, fresh or thawed
+    quantity: 18
+    unit: g
+    item: wild blueberries
+    note: fresh or thawed
+    grams: 18
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: ½ lemon, peeled
+    quantity: 0.5
+    item: lemon
+    note: peeled
+    grams: 23
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 60 g parsley, fresh
+    quantity: 60
+    unit: g
+    item: parsley
+    note: fresh
+    grams: 60
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 20 g kale
+    quantity: 20
+    unit: g
+    item: kale
+    grams: 20
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 33
+    energyKj: 137
+    protein_g: 1.9
+    fat_g: 0.5
+    satFat_g: 0.1
+    carbs_g: 5.7
+    fiber_g: 0.4
+    sugar_g: 2.3
+    sodium_mg: 29
+    availableCarb_g: 5.3
+  glycemic:
+    gi: 38
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: -5
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 10
+    band: excellent
+    nrf: 283.8
+    nr: 303
+    lim: 19.2
+    penalties:
+      satFat: 1.5
+      freeSugar: 13.8
+      sodium: 3.9
+    coverage: 1
+    energySources:
+      - name: "parsley"
+        pct: 37
+      - name: "wild blueberries"
+        pct: 18
+      - name: "fresh ginger"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 584
+    vitC: 79
+    manganese: 25
+    vitA: 22
+    folate: 18
+    iron: 15
+    copper: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.539
+    ratios:
+      oligos: 1.245
+      fructose: 0.535
+      polyols: 0.054
+      lactose: 0
+    perServing:
+      fructan_g: 0.24
+      gos_g: 0.009
+      excessFructose_g: 0.08
+      lactose_g: 0
+      sorbitol_g: 0.011
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Feed the ginger, garlic, wild blueberries, lemon, parsley and kale through a juicer one after another.
+2. Pour into a small glass and drink straight away.
+
+## Tips
+
+- A cup of chopped watermelon rind can go through the juicer with the rest for a milder shot.
+- 2 tsp pure wild blueberry juice or powder can replace the berries; stir it into the finished juice.

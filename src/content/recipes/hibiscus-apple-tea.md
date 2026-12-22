@@ -1,0 +1,134 @@
+---
+title: Hibiscus Apple Tea
+description: Ruby hibiscus tea mixed with warm cinnamon-infused apple juice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/hibiscus-apple-tea.jpg
+imageAlt: Hibiscus Apple Tea
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/hibiscus-apple-tea
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 240 ml hibiscus tea, brewed from 2 tea bags
+    quantity: 240
+    unit: ml
+    item: hibiscus tea
+    note: brewed from 2 tea bags
+    grams: 240
+    milliliters: 240
+    fdcId: 171946
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 ml apple juice, unsweetened
+    quantity: 120
+    unit: ml
+    item: apple juice
+    note: unsweetened
+    grams: 125.8
+    milliliters: 120
+    fdcId: 173933
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 cinnamon stick
+    quantity: 1
+    item: cinnamon stick
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 58
+    energyKj: 242
+    protein_g: 0.1
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 14.2
+    fiber_g: 0.3
+    sugar_g: 12.1
+    sodium_mg: 15
+    availableCarb_g: 14
+  glycemic:
+    gi: 63
+    gl: 9
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -19.7
+    nr: 23.5
+    lim: 43.2
+    penalties:
+      satFat: 0.2
+      freeSugar: 41.8
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "apple juice"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 54
+  processing:
+    minimallyProcessedPct: 0
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 27.653
+    ratios:
+      oligos: 0.029
+      fructose: 25.999
+      polyols: 1.64
+      lactose: 0
+    perServing:
+      fructan_g: 0.005
+      gos_g: 0.001
+      excessFructose_g: 3.9
+      lactose_g: 0
+      sorbitol_g: 0.328
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steep the hibiscus tea bags in the boiling water in a heatproof jug for 5 minutes, then lift them out.
+2. Meanwhile, warm the apple juice with the cinnamon stick in a small pan for 2–3 minutes, then remove the stick.
+3. Stir the tea into the warm apple juice and pour into a mug.
+
+## Tips
+
+- A raspberry-leaf or ginger tea bag steeped alongside the hibiscus adds another layer of flavour.

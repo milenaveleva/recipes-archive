@@ -1,0 +1,132 @@
+---
+title: Plum Orange Juice
+description: Ripe plums and oranges pressed together into a sweet-tart juice whose colour follows the plums you choose.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/plum-orange-juice.jpg
+imageAlt: Plum Orange Juice
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/plum-orange-juice
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 ripe plums, pitted
+    quantity: 3
+    item: ripe plums
+    note: pitted
+    grams: 200
+    fdcId: 169949
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 2 medium oranges, peeled
+    quantity: 2
+    unit: medium
+    item: oranges
+    note: peeled
+    grams: 172
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 135
+    energyKj: 564
+    protein_g: 2.1
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 31.3
+    fiber_g: 0.6
+    sugar_g: 27.5
+    sodium_mg: 2
+    availableCarb_g: 29.1
+  glycemic:
+    gi: 55
+    gl: 16
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 60
+  nutriScore:
+    grade: C
+    points: 5
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 67.6
+    nr: 108.7
+    lim: 41.1
+    penalties:
+      satFat: 0.2
+      freeSugar: 40.8
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "oranges"
+        pct: 57
+      - name: "ripe plums"
+        pct: 43
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 109
+    thiamin: 16
+    copper: 16
+    folate: 15
+    potassium: 12
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.396
+    ratios:
+      oligos: 0.459
+      fructose: 4.587
+      polyols: 8.58
+      lactose: 0
+    perServing:
+      fructan_g: 0.092
+      gos_g: 0
+      excessFructose_g: 0.688
+      lactose_g: 0
+      sorbitol_g: 1.716
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Stone the plums, peel the oranges and cut both into pieces that fit your juicer.
+2. Juice the plums and orange segments, alternating between them.
+3. Pour into a glass and drink straight away.

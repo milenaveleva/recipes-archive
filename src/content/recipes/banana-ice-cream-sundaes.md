@@ -1,0 +1,147 @@
+---
+title: Banana Ice Cream Sundaes
+description: Soft-serve banana ice cream spooned into glasses and drizzled with fruit jam, ready for your favourite toppings.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/ice-cream-sundaes.jpg
+imageAlt: Banana Ice Cream Sundaes
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/ice-cream-sundaes
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 frozen bananas
+    quantity: 3
+    item: frozen bananas
+    grams: 354
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 2 tbsp water
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: ¼ cup fruit jam
+    quantity: 0.25
+    unit: cup
+    item: fruit jam
+    grams: 80
+    milliliters: 59.147
+    fdcId: 9000169
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 229
+    energyKj: 959
+    protein_g: 1.9
+    fat_g: 0.6
+    satFat_g: 0.2
+    carbs_g: 58.8
+    fiber_g: 4.6
+    sugar_g: 38
+    sodium_mg: 2
+    availableCarb_g: 54.2
+  glycemic:
+    gi: 55
+    gl: 30
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 66
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 71.2
+    nr: 90.7
+    lim: 19.4
+    penalties:
+      satFat: 0.4
+      freeSugar: 19
+      sodium: 0
+    coverage: 0.82
+    energySources:
+      - name: "frozen bananas"
+        pct: 69
+      - name: "fruit jam"
+        pct: 31
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 158
+    vitB6: 39
+    manganese: 21
+    copper: 16
+    potassium: 13
+    pantothenicAcid: 12
+    magnesium: 11
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 68.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3
+    ratios:
+      oligos: 3
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.6
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Process the frozen bananas with the water in a food processor or blender until smooth, scraping down the sides and adding a little more liquid if needed.
+2. For a firmer texture, freeze for about 2 hours before scooping.
+3. Scoop into sundae glasses, drizzle with jam and serve at once.
+
+## Tips
+
+- Choose a jam without citric acid or added flavourings.
+- Top with dried mulberries, a drizzle of raw honey, coconut flakes, walnuts, pistachios or fresh berries.
+- Orange juice can replace the water for a fruitier ice cream.

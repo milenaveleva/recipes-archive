@@ -1,0 +1,183 @@
+---
+title: Orange and Grapefruit Salad with Watercress
+description: Thin slices of orange and grapefruit over peppery watercress and butter lettuce, scattered with dried cranberries and dressed with fresh orange juice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/citrus-salad-recipe.jpg
+imageAlt: Orange and Grapefruit Salad with Watercress
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/citrus-salad
+servings: 1
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 medium orange
+    quantity: 1
+    unit: medium
+    item: orange
+    grams: 130
+    fdcId: 169097
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium grapefruit
+    quantity: 1
+    unit: medium
+    item: grapefruit
+    grams: 230
+    fdcId: 173033
+    matchConfidence: medium
+    cooking: raw
+  - raw: 50 g watercress
+    quantity: 50
+    unit: g
+    item: watercress
+    grams: 50
+    fdcId: 170068
+    matchConfidence: high
+    cooking: raw
+  - raw: 165 g butter lettuce, roughly chopped
+    quantity: 165
+    unit: g
+    item: butter lettuce
+    note: roughly chopped
+    grams: 165
+    fdcId: 168429
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g dried cranberries
+    quantity: 30
+    unit: g
+    item: dried cranberries
+    grams: 30
+    fdcId: 9000120
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 ml fresh orange juice (from ½ orange), to serve
+    quantity: 40
+    unit: ml
+    item: fresh orange juice (from ½ orange)
+    note: to serve
+    grams: 41.9
+    milliliters: 40
+    fdcId: 169098
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 275
+    energyKj: 1150
+    protein_g: 6.8
+    fat_g: 1.1
+    satFat_g: 0.1
+    carbs_g: 66.1
+    fiber_g: 9.5
+    sugar_g: 48.4
+    sodium_mg: 29
+    availableCarb_g: 56.6
+  glycemic:
+    gi: 56
+    gl: 31
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 29
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 146.5
+    nr: 149.8
+    lim: 3.3
+    penalties:
+      satFat: 0.2
+      freeSugar: 2.6
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "dried cranberries"
+        pct: 34
+      - name: "grapefruit"
+        pct: 27
+      - name: "orange"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 253
+    vitC: 219
+    vitA: 53
+    folate: 50
+    manganese: 44
+    copper: 43
+    pantothenicAcid: 41
+    thiamin: 34
+    vitB6: 26
+    potassium: 26
+    riboflavin: 24
+    vitE: 19
+    magnesium: 17
+    calcium: 16
+    iron: 15
+    niacin: 12
+    phosphorus: 12
+    choline: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.608
+    ratios:
+      oligos: 3.313
+      fructose: 4.951
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.558
+      gos_g: 0.105
+      excessFructose_g: 0.743
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Cut the peel and white pith away from the orange and grapefruit, slice them thinly and halve any large slices.
+2. Spread the watercress and lettuce on a platter and arrange the citrus on top.
+3. Scatter over the cranberries, pour over the orange juice and serve straight away.
+
+## Tips
+
+- Dried cherries can replace the cranberries.

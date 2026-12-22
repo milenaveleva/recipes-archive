@@ -1,0 +1,218 @@
+---
+title: Raw Caramel Apples
+description: Whole apples on sticks coated in a blended date caramel and rolled in chopped nuts, coconut and dried mulberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/raw-caramel-apples-recipe.jpg
+imageAlt: Raw Caramel Apples
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/raw-caramel-apples
+servings: 6
+prepTime: PT20M
+totalTime: PT20M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 cup fresh dates, pitted
+    group: Date caramel
+    quantity: 1
+    unit: cup
+    item: fresh dates
+    note: pitted
+    grams: 150
+    milliliters: 236.588
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: seeds from 1 vanilla bean
+    group: Date caramel
+    item: seeds from 1 vanilla bean
+    fdcId: 173471
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 2 tbsp almond milk, unsweetened
+    group: Date caramel
+    quantity: 2
+    unit: tbsp
+    item: almond milk
+    note: unsweetened
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp extra virgin olive oil
+    group: Date caramel
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 ml lemon juice (optional)
+    group: Date caramel
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    note: optional
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 6 red apples, such as Gala or Fuji
+    group: Date caramel
+    quantity: 6
+    item: red apples
+    note: such as Gala or Fuji
+    grams: 1080
+    fdcId: 171688
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ cup almonds, very finely chopped
+    group: Toppings
+    quantity: 0.5
+    unit: cup
+    item: almonds
+    note: very finely chopped
+    grams: 70
+    milliliters: 118.294
+    fdcId: 170567
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ cup shredded coconut, unsweetened
+    group: Toppings
+    quantity: 0.5
+    unit: cup
+    item: shredded coconut
+    note: unsweetened
+    grams: 40
+    milliliters: 118.294
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ cup dried mulberries, very finely chopped
+    group: Toppings
+    quantity: 0.5
+    unit: cup
+    item: dried mulberries
+    note: very finely chopped
+    grams: 70
+    milliliters: 118.294
+    fdcId: 9000150
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 353
+    energyKj: 1475
+    protein_g: 5.1
+    fat_g: 15.1
+    satFat_g: 4.9
+    carbs_g: 56.7
+    fiber_g: 10.1
+    sugar_g: 41.8
+    sodium_mg: 16
+    availableCarb_g: 45.2
+  glycemic:
+    gi: 45
+    gl: 20
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 38.1
+    nr: 47.7
+    lim: 9.6
+    penalties:
+      satFat: 7
+      freeSugar: 2.4
+      sodium: 0.2
+    coverage: 0.95
+    energySources:
+      - name: "red apples"
+        pct: 27
+      - name: "fresh dates"
+        pct: 20
+      - name: "almonds"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 46
+    copper: 35
+    vitE: 27
+    manganese: 25
+    riboflavin: 16
+    iron: 15
+    magnesium: 14
+    potassium: 12
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 99.8
+    ultraProcessedPct: 0.2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 45.731
+    ratios:
+      oligos: 0.685
+      fructose: 41.995
+      polyols: 3.394
+      lactose: 0
+    perServing:
+      fructan_g: 0.146
+      gos_g: 0.036
+      excessFructose_g: 6.299
+      lactose_g: 0
+      sorbitol_g: 0.679
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the dates, vanilla seeds, almond milk, olive oil and lemon juice until smooth to make the caramel.
+2. Push a wooden stick into the top of each apple.
+3. Turn each apple in the caramel, or spread it on with a small spatula, to coat evenly.
+4. Roll the coated apples in the nuts, coconut and mulberries and serve straight away.
+
+## Tips
+
+- ½ tsp alcohol-free vanilla extract can replace the vanilla bean; pecans work in place of almonds.

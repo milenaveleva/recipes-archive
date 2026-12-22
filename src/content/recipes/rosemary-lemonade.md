@@ -1,0 +1,189 @@
+---
+title: Rosemary Lemonade
+description: Fresh lemonade sweetened with a honey syrup that has been steeped with rosemary and lemon zest.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/rosemary-lemonade.jpg
+imageAlt: Rosemary Lemonade
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/rosemary-lemonade
+servings: 4
+prepTime: PT10M
+cookTime: PT5M
+totalTime: PT15M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: ½ cup water
+    group: Rosemary syrup
+    quantity: 0.5
+    unit: cup
+    item: water
+    grams: 120
+    milliliters: 118.294
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ cup raw honey
+    group: Rosemary syrup
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 sprigs rosemary, fresh
+    group: Rosemary syrup
+    quantity: 4
+    unit: sprigs
+    item: rosemary
+    note: fresh
+    fdcId: 173473
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: zest of 2 lemons
+    group: Rosemary syrup
+    quantity: 2
+    item: zest of lemons
+    grams: 4
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 90 ml fresh lemon juice (from 2 lemons)
+    group: Lemonade
+    quantity: 90
+    unit: ml
+    item: fresh lemon juice
+    note: from 2 lemons
+    grams: 92.8
+    milliliters: 90
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 cups cold water
+    group: Lemonade
+    quantity: 2
+    unit: cups
+    item: cold water
+    grams: 475
+    milliliters: 473.176
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 cup ice cubes
+    group: Lemonade
+    quantity: 1
+    unit: cup
+    item: ice cubes
+    grams: 130
+    milliliters: 236.588
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 lemon slices, to serve
+    group: Lemonade
+    quantity: 4
+    item: lemon slices
+    note: to serve
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 71
+    energyKj: 296
+    protein_g: 0.2
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 19.4
+    fiber_g: 0.2
+    sugar_g: 18.2
+    sodium_mg: 5
+    availableCarb_g: 19.1
+  glycemic:
+    gi: 57
+    gl: 11
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: D
+    points: 9
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.9
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -26.8
+    nr: 24.6
+    lim: 51.4
+    penalties:
+      satFat: 0.1
+      freeSugar: 51
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 91
+      - name: "fresh lemon juice"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.854
+    ratios:
+      oligos: 0.047
+      fructose: 2.83
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.009
+      gos_g: 0
+      excessFructose_g: 1.132
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Warm the ½ cup water, honey, rosemary sprigs and lemon zest in a small saucepan over medium-high heat, stirring until the honey dissolves.
+2. Take the pan off the heat and leave the syrup to infuse for 2–3 hours, then lift out the rosemary.
+3. Stir the syrup, lemon juice and cold water together in a large jug.
+4. Divide the ice and lemon slices between four glasses and pour in the lemonade.

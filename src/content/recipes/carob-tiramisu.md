@@ -1,0 +1,314 @@
+---
+title: Carob Tiramisu
+description: Layers of soft oat and almond sponge, brushed with chaga tea and spread with a lemony cashew and coconut cream, finished with a dusting of carob.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/tiramisu.jpg
+imageAlt: Carob Tiramisu
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/tiramisu
+servings: 6
+prepTime: PT40M
+cookTime: PT30M
+totalTime: PT1H10M
+cuisine: Italian
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 cups oat flour
+    group: Sponge
+    quantity: 2
+    unit: cups
+    item: oat flour
+    grams: 208
+    milliliters: 473.176
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 cup almond flour
+    group: Sponge
+    quantity: 1
+    unit: cup
+    item: almond flour
+    grams: 96
+    milliliters: 236.588
+    fdcId: 91006087
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 cup raw honey
+    group: Sponge
+    quantity: 1
+    unit: cup
+    item: raw honey
+    grams: 339
+    milliliters: 236.588
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp baking powder
+    group: Sponge
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking soda
+    group: Sponge
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 1 tsp alcohol-free vanilla extract
+    group: Sponge
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1⅓ cups almond milk, unsweetened
+    group: Sponge
+    quantity: 1.333
+    unit: cups
+    item: almond milk
+    note: unsweetened
+    grams: 349.2
+    milliliters: 315.371804
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: baked
+  - raw: ⅓ cup applesauce, unsweetened
+    group: Sponge
+    quantity: 0.333
+    unit: cup
+    item: applesauce
+    note: unsweetened
+    grams: 81.3
+    milliliters: 78.783804
+    fdcId: 171695
+    matchConfidence: high
+    cooking: baked
+  - raw: 350 g raw cashews, soaked
+    group: Cashew cream
+    quantity: 350
+    unit: g
+    item: raw cashews
+    note: soaked
+    grams: 350
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 cup coconut cream
+    group: Cashew cream
+    quantity: 1
+    unit: cup
+    item: coconut cream
+    grams: 240
+    milliliters: 236.588
+    fdcId: 170580
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ cup raw honey
+    group: Cashew cream
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 169.5
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp alcohol-free vanilla extract
+    group: Cashew cream
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml lemon juice
+    group: Cashew cream
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp chaga powder
+    group: Soaking tea
+    quantity: 0.5
+    unit: tsp
+    item: chaga powder
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 9000160
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 ml hot water
+    group: Soaking tea
+    quantity: 120
+    unit: ml
+    item: hot water
+    grams: 120
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 2 tbsp carob powder
+    group: Topping
+    quantity: 2
+    unit: tbsp
+    item: carob powder
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 173755
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp chaga powder
+    group: Topping
+    quantity: 0.5
+    unit: tsp
+    item: chaga powder
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 9000160
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 977
+    energyKj: 4087
+    protein_g: 21.5
+    fat_g: 51.7
+    satFat_g: 18.1
+    carbs_g: 120.9
+    fiber_g: 8.1
+    sugar_g: 79
+    sodium_mg: 64
+    availableCarb_g: 112.9
+  glycemic:
+    gi: 54
+    gl: 60
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 76
+  nutriScore:
+    grade: D
+    points: 15
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 2
+    nr: 25.9
+    lim: 23.9
+    penalties:
+      satFat: 9.3
+      freeSugar: 14.4
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "raw cashews"
+        pct: 33
+      - name: "raw honey"
+        pct: 26
+      - name: "oat flour"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 201
+    manganese: 143
+    magnesium: 68
+    phosphorus: 54
+    zinc: 51
+    selenium: 44
+    iron: 42
+    thiamin: 39
+    vitE: 36
+    vitB6: 21
+    potassium: 20
+    riboflavin: 19
+    vitK: 18
+    pantothenicAcid: 15
+    niacin: 14
+    calcium: 11
+    folate: 10
+  processing:
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 0.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 37.608
+    ratios:
+      oligos: 8.575
+      fructose: 32.614
+      polyols: 0.706
+      lactose: 0
+    perServing:
+      fructan_g: 0.734
+      gos_g: 1.836
+      excessFructose_g: 4.892
+      lactose_g: 0
+      sorbitol_g: 0.13
+      mannitol_g: 0.011
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line two 23 cm (9 in) square tins with baking paper.
+2. Whisk the oat flour, almond flour, baking powder and baking soda in a bowl.
+3. In a jug, mix the almond milk, applesauce, honey and vanilla, then stir into the dry ingredients until smooth.
+4. Divide between the tins and bake for 20–30 minutes, until a skewer comes out clean. Rest in the tins for 5 minutes, then cool fully on a rack and cut into fingers about 11 cm long and 2.5 cm wide.
+5. Meanwhile, drain the soaked cashews and blend with the coconut cream, honey, vanilla and lemon juice until silky. Taste and add a little more honey if you like.
+6. Stir the chaga powder into the hot water for the soaking tea.
+7. Lay half the sponge fingers in a 20–23 cm dish, brush them lightly with the chaga tea and spread over half the cream. Repeat with the remaining fingers, tea and cream.
+8. Cover and chill for at least 4–5 hours, ideally overnight. Dust with carob and chaga powder just before serving.
+
+## Tips
+
+- The sponge can be baked in a single tin; allow 40–50 minutes.

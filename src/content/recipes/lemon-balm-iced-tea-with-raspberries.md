@@ -1,0 +1,163 @@
+---
+title: Lemon Balm Iced Tea with Raspberries
+description: Fresh lemon balm steeped into a cool tea with lemon and honey, poured over ice and raspberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/lemon-balm-ice-tea-recipe.jpg
+imageAlt: Lemon Balm Iced Tea with Raspberries
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/lemon-balm-ice-tea
+servings: 3
+prepTime: PT1H10M
+totalTime: PT1H10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 l lemon balm tea, brewed from 15 g fresh leaves
+    quantity: 1
+    unit: l
+    item: lemon balm tea
+    note: brewed from 15 g fresh leaves
+    grams: 1000
+    milliliters: 1000
+    fdcId: 173232
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 ml lemon juice
+    quantity: 80
+    unit: ml
+    item: lemon juice
+    grams: 82.5
+    milliliters: 80
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 lemon slices
+    quantity: 2
+    item: lemon slices
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 125 g raspberries
+    quantity: 125
+    unit: g
+    item: raspberries
+    grams: 125
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 140 g ice
+    quantity: 140
+    unit: g
+    item: ice
+    grams: 140
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 74
+    energyKj: 310
+    protein_g: 0.6
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 19.2
+    fiber_g: 2.8
+    sugar_g: 14.1
+    sodium_mg: 6
+    availableCarb_g: 16.3
+  glycemic:
+    gi: 48
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 71
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.8
+    nr: 67.5
+    lim: 33.7
+    penalties:
+      satFat: 0.2
+      freeSugar: 33.2
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 58
+      - name: "raspberries"
+        pct: 29
+      - name: "lemon juice"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 24
+    manganese: 19
+    copper: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.7
+    ratios:
+      oligos: 0.078
+      fructose: 6.453
+      polyols: 0.208
+      lactose: 0
+    perServing:
+      fructan_g: 0.014
+      gos_g: 0.001
+      excessFructose_g: 0.968
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.042
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the lemon balm in a teapot, pour over the hot water and leave to steep for at least 1 hour.
+2. Remove the leaves and stir in the lemon juice and honey.
+3. Put a couple of lemon slices, some raspberries and ice in each glass and pour the tea over.

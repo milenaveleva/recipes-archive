@@ -1,0 +1,220 @@
+---
+title: Potato, Bell Pepper & Mushroom Bowl
+description: Steamed potatoes with a quick skillet of browned onion, mushrooms and red pepper, finished with parsley, spring onion and chili flakes.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/potato-bell-peppers-recipe.jpg
+imageAlt: Potato, Bell Pepper & Mushroom Bowl
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/potato-bell-pepper-and-mushroom-bowl
+servings: 2
+prepTime: PT10M
+cookTime: PT55M
+totalTime: PT1H5M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 450 g potatoes
+    quantity: 450
+    unit: g
+    item: potatoes
+    grams: 450
+    fdcId: 170026
+    matchConfidence: high
+    cooking: steamed
+  - raw: 60 g onion, thinly sliced
+    quantity: 60
+    unit: g
+    item: onion
+    note: thinly sliced
+    grams: 60
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 60 ml water
+    quantity: 60
+    unit: ml
+    item: water
+    grams: 60.1
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 170 g portobello mushrooms, thinly chopped
+    quantity: 170
+    unit: g
+    item: portobello mushrooms
+    note: thinly chopped
+    grams: 170
+    fdcId: 169255
+    matchConfidence: high
+    cooking: fried
+  - raw: 45 g red bell pepper, thinly sliced
+    quantity: 45
+    unit: g
+    item: red bell pepper
+    note: thinly sliced
+    grams: 45
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: fried
+  - raw: 5 ml lemon juice
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g parsley, fresh, roughly chopped
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh, roughly chopped
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp spring onions, finely chopped
+    quantity: 2
+    unit: tbsp
+    item: spring onions
+    note: finely chopped
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 170005
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp red pepper flakes
+    quantity: 0.5
+    unit: tsp
+    item: red pepper flakes
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 217
+    energyKj: 906
+    protein_g: 7.3
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 48.3
+    fiber_g: 7.1
+    sugar_g: 6.5
+    sodium_mg: 27
+    availableCarb_g: 40.9
+  glycemic:
+    gi: 69
+    gl: 28
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 9
+    band: excellent
+    nrf: 91
+    nr: 91.9
+    lim: 0.9
+    penalties:
+      satFat: 0.3
+      freeSugar: 0.1
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "potatoes"
+        pct: 80
+      - name: "portobello mushrooms"
+        pct: 9
+      - name: "onion"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 118
+    vitC: 83
+    copper: 58
+    vitB6: 51
+    niacin: 38
+    pantothenicAcid: 32
+    selenium: 31
+    potassium: 28
+    manganese: 21
+    thiamin: 19
+    folate: 19
+    phosphorus: 19
+    riboflavin: 17
+    magnesium: 16
+    iron: 15
+    zinc: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.283
+    ratios:
+      oligos: 6.535
+      fructose: 0.041
+      polyols: 3.454
+      lactose: 0
+    perServing:
+      fructan_g: 1.243
+      gos_g: 0.064
+      excessFructose_g: 0.006
+      lactose_g: 0
+      sorbitol_g: 0.081
+      mannitol_g: 1.301
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the whole potatoes for about 45 minutes, until a fork slides in easily, then let them cool a little.
+2. Cook the onion in a nonstick skillet over medium-high heat for 8–10 minutes until soft and browned, adding a spoonful of water whenever it sticks.
+3. Add the mushrooms and red pepper and cook for 3–5 minutes until soft. Take off the heat and stir in the lemon juice.
+4. Serve with the potatoes, scattered with parsley, spring onion and chili flakes.
+
+## Tips
+
+- Steam the potatoes the night before and keep them in the fridge; crisp them up in the skillet, oven or air fryer when you are ready to eat.
+- Hot sauce, ketchup, mustard or fresh salsa go well on top.

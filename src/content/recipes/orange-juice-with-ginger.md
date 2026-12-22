@@ -1,0 +1,135 @@
+---
+title: Orange Juice with Ginger
+description: Freshly pressed orange or tangerine juice sharpened with a knob of fresh ginger.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/orange-tangerine-juice-with-ginger.jpg
+imageAlt: Orange Juice with Ginger
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/orange-tangerine-juice-with-ginger
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 6 medium oranges, peeled and roughly chopped
+    quantity: 6
+    unit: medium
+    item: oranges
+    note: peeled and roughly chopped
+    grams: 518
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 10 g fresh ginger
+    quantity: 10
+    unit: g
+    item: fresh ginger
+    grams: 10
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 238
+    energyKj: 996
+    protein_g: 3.7
+    fat_g: 1.1
+    satFat_g: 0.1
+    carbs_g: 54.9
+    fiber_g: 1.1
+    sugar_g: 43.6
+    sodium_mg: 6
+    availableCarb_g: 53.9
+  glycemic:
+    gi: 48
+    gl: 26
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 9
+    band: excellent
+    nrf: 90.6
+    nr: 127.6
+    lim: 37
+    penalties:
+      satFat: 0.3
+      freeSugar: 36.6
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "oranges"
+        pct: 98
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 288
+    thiamin: 39
+    folate: 39
+    copper: 25
+    potassium: 23
+    pantothenicAcid: 20
+    magnesium: 14
+    niacin: 13
+    vitB6: 13
+    riboflavin: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.55
+    ratios:
+      oligos: 1.386
+      fructose: 13.857
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.277
+      gos_g: 0.001
+      excessFructose_g: 2.079
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Run the oranges and ginger through a juicer and drink the juice straight away.
+2. Without a juicer, blend the oranges and ginger until smooth, then press the purée through a fine sieve.

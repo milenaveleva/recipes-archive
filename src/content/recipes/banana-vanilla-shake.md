@@ -1,0 +1,189 @@
+---
+title: Banana Vanilla Shake
+description: A thick, dairy-free shake of fresh and frozen bananas, dates and coconut water, flavoured with real vanilla seeds.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/banana-milk-shake-recipe.jpg
+imageAlt: Banana Vanilla Shake
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/banana-milkshake
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 4 cm piece of vanilla bean, split lengthwise
+    quantity: 4
+    unit: cm
+    item: piece of vanilla bean
+    note: split lengthwise
+    grams: 1
+    fdcId: 173471
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+    proxyOk: true
+  - raw: 2 frozen bananas
+    quantity: 2
+    item: frozen bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 4 ripe bananas
+    quantity: 4
+    item: ripe bananas
+    grams: 472
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 2 Medjool dates, pitted
+    quantity: 2
+    item: Medjool dates
+    note: pitted
+    grams: 48
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 cup coconut water
+    quantity: 1
+    unit: cup
+    item: coconut water
+    grams: 240
+    milliliters: 236.588
+    fdcId: 170174
+    matchConfidence: medium
+    cooking: raw
+  - raw: ⅛ tsp ground cinnamon (optional)
+    quantity: 0.125
+    unit: tsp
+    item: ground cinnamon
+    note: optional
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 809
+    energyKj: 3387
+    protein_g: 10.3
+    fat_g: 2.9
+    satFat_g: 1.2
+    carbs_g: 206.8
+    fiber_g: 24.4
+    sugar_g: 124.8
+    sodium_mg: 260
+    availableCarb_g: 180.7
+  glycemic:
+    gi: 50
+    gl: 90
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: E
+    points: 14
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.1
+    nr: 44.1
+    lim: 11
+    penalties:
+      satFat: 0.8
+      freeSugar: 8.9
+      sodium: 1.4
+    coverage: 1
+    energySources:
+      - name: "ripe bananas"
+        pct: 52
+      - name: "frozen bananas"
+        pct: 26
+      - name: "Medjool dates"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 165
+    manganese: 106
+    copper: 93
+    vitC: 75
+    potassium: 74
+    magnesium: 66
+    pantothenicAcid: 56
+    riboflavin: 51
+    folate: 39
+    niacin: 36
+    thiamin: 26
+    phosphorus: 19
+    iron: 17
+    selenium: 17
+    choline: 14
+    zinc: 14
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.145
+    ratios:
+      oligos: 12.725
+      fructose: 3.521
+      polyols: 1.319
+      lactose: 0
+    perServing:
+      fructan_g: 2.535
+      gos_g: 0.04
+      excessFructose_g: 0.528
+      lactose_g: 0
+      sorbitol_g: 0.264
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Scrape the seeds out of the vanilla bean into a blender.
+2. Add the bananas, dates, coconut water and cinnamon and blend until thick and smooth. Drink straight away.
+
+## Tips
+
+- Keep the scraped pod and blend it into a later smoothie or dessert; a high-speed blender breaks it down.

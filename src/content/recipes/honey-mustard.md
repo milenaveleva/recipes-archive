@@ -1,0 +1,160 @@
+---
+title: Honey Mustard
+description: A sweet, pourable mustard of honey, mustard powder, lemon, garlic and turmeric.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/mustard-recipes.jpg
+imageAlt: Honey Mustard
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/mustard-recipes#2
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Condiment
+lists:
+  - Medical Medium
+ingredients:
+  - raw: ⅓ cup raw honey
+    quantity: 0.333
+    unit: cup
+    item: raw honey
+    grams: 112.9
+    milliliters: 78.783804
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp mustard powder
+    quantity: 2
+    unit: tsp
+    item: mustard powder
+    grams: 4
+    milliliters: 9.85784
+    fdcId: 84005972
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml lemon juice
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ clove garlic, finely grated
+    quantity: 0.5
+    unit: clove
+    item: garlic
+    note: finely grated
+    grams: 1.5
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: ⅛ tsp ground turmeric
+    quantity: 0.125
+    unit: tsp
+    item: ground turmeric
+    grams: 0.4
+    milliliters: 0.616115
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 48
+    energyKj: 200
+    protein_g: 0.2
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 12.4
+    fiber_g: 0.1
+    sugar_g: 11.8
+    sodium_mg: 1
+    availableCarb_g: 12.3
+  glycemic:
+    gi: 59
+    gl: 7
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: D
+    points: 17
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.9
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 1
+    band: poor
+    nrf: -36.1
+    nr: 13.5
+    lim: 49.6
+    penalties:
+      satFat: 0.1
+      freeSugar: 49.4
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 90
+      - name: "mustard powder"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.034
+    ratios:
+      oligos: 0.182
+      fructose: 4.943
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.036
+      gos_g: 0.001
+      excessFructose_g: 0.741
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend all the ingredients in a small blender until smooth, or whisk them together in a bowl.
+2. Use straight away or keep it in the fridge.

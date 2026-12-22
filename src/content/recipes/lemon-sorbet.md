@@ -1,0 +1,156 @@
+---
+title: Lemon Sorbet
+description: A sharp, sweet lemon sorbet made from a honey syrup infused with a few sage leaves.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/lemon-sorbet-recipe.jpg
+imageAlt: Lemon Sorbet
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/lemon-sorbet
+servings: 3
+prepTime: PT15M
+totalTime: PT15M
+cuisine: Italian
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: ¾ cup raw honey
+    quantity: 0.75
+    unit: cup
+    item: raw honey
+    grams: 255
+    milliliters: 177.441
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 sage leaves, fresh
+    quantity: 3
+    item: sage leaves
+    note: fresh
+    fdcId: 83130853
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 360 ml water
+    quantity: 360
+    unit: ml
+    item: water
+    grams: 360
+    milliliters: 360
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 240 ml lemon juice, freshly squeezed
+    quantity: 240
+    unit: ml
+    item: lemon juice
+    note: freshly squeezed
+    grams: 247.5
+    milliliters: 240
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp lemon zest
+    quantity: 1
+    unit: tbsp
+    item: lemon zest
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 278
+    energyKj: 1165
+    protein_g: 0.6
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 76.2
+    fiber_g: 0.6
+    sugar_g: 72.2
+    sodium_mg: 4
+    availableCarb_g: 75.6
+  glycemic:
+    gi: 58
+    gl: 44
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.9
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -33.3
+    nr: 18.4
+    lim: 51.7
+    penalties:
+      satFat: 0.1
+      freeSugar: 51.6
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 93
+      - name: "lemon juice"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 39
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 30.143
+    ratios:
+      oligos: 0.157
+      fructose: 30.064
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.031
+      gos_g: 0
+      excessFructose_g: 4.51
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Warm the honey, sage and water in a small pan over medium heat, stirring, until the honey has dissolved.
+2. Stir in the lemon juice and zest and chill in the fridge.
+3. Remove the sage leaves and churn the mixture in an ice-cream machine following its instructions.
+4. Without a machine, freeze it in a shallow container and stir thoroughly every 30 minutes until it reaches a scoopable texture.

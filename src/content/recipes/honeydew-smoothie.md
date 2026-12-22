@@ -1,0 +1,159 @@
+---
+title: Honeydew Smoothie
+description: A whole honeydew melon blended with ice, a touch of lime and optional honey into a pale green, frosty smoothie.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/honeydew-smoothie-2.jpg
+imageAlt: Honeydew Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/honeydew-smoothie
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 medium honeydew melon, peeled, seeded and chopped
+    quantity: 1
+    unit: medium
+    item: honeydew melon
+    note: peeled, seeded and chopped
+    grams: 1000
+    fdcId: 169911
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 70 g ice
+    quantity: 70
+    unit: g
+    item: ice
+    grams: 70
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp raw honey (optional)
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 7 ml lime juice (optional)
+    quantity: 7
+    unit: ml
+    item: lime juice
+    note: optional
+    grams: 7.2
+    milliliters: 7
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 426
+    energyKj: 1783
+    protein_g: 5.5
+    fat_g: 1.4
+    satFat_g: 0.4
+    carbs_g: 109
+    fiber_g: 8.1
+    sugar_g: 98.7
+    sodium_mg: 182
+    availableCarb_g: 100.9
+  glycemic:
+    gi: 63
+    gl: 64
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 17
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 58.7
+    nr: 78.8
+    lim: 20.1
+    penalties:
+      satFat: 0.4
+      freeSugar: 17.8
+      sodium: 1.9
+    coverage: 1
+    energySources:
+      - name: "honeydew melon"
+        pct: 84
+      - name: "raw honey"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 203
+    vitB6: 53
+    potassium: 49
+    folate: 48
+    thiamin: 34
+    pantothenicAcid: 32
+    niacin: 26
+    vitK: 24
+    magnesium: 24
+    copper: 24
+    choline: 14
+    manganese: 14
+    selenium: 13
+    iron: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 30.932
+    ratios:
+      oligos: 9.85
+      fructose: 26.007
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.97
+      gos_g: 0
+      excessFructose_g: 3.901
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the melon, ice, honey and lime juice, if using, until smooth.
+2. Pour into a large glass and serve.

@@ -1,0 +1,150 @@
+---
+title: Burdock, Apple & Spinach Juice
+description: An earthy pressed juice of fresh burdock root and spinach, sweetened by two apples.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/burdock-apple-and-spinach-juice.jpg
+imageAlt: Burdock, Apple & Spinach Juice
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/burdock-apple-and-spinach-juice
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 100 g fresh burdock root, scrubbed and chopped
+    quantity: 100
+    unit: g
+    item: fresh burdock root
+    note: scrubbed and chopped
+    grams: 100
+    fdcId: 169974
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 medium apples
+    quantity: 2
+    unit: medium
+    item: apples
+    grams: 364
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g spinach
+    quantity: 80
+    unit: g
+    item: spinach
+    grams: 80
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 280
+    energyKj: 1170
+    protein_g: 4.8
+    fat_g: 1.1
+    satFat_g: 0.2
+    carbs_g: 70.5
+    fiber_g: 13.8
+    sugar_g: 41.1
+    sodium_mg: 72
+    availableCarb_g: 54
+  glycemic:
+    gi: 45
+    gl: 24
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 72
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 87.6
+    nr: 89
+    lim: 1.4
+    penalties:
+      satFat: 0.3
+      freeSugar: 0
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "apples"
+        pct: 68
+      - name: "fresh burdock root"
+        pct: 26
+      - name: "spinach"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 330
+    manganese: 48
+    vitC: 47
+    folate: 47
+    vitA: 43
+    copper: 33
+    vitB6: 32
+    magnesium: 28
+    potassium: 24
+    riboflavin: 22
+    iron: 19
+    vitE: 18
+    thiamin: 12
+    pantothenicAcid: 12
+    calcium: 11
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 124.745
+    ratios:
+      oligos: 70.903
+      fructose: 86.419
+      polyols: 2.875
+      lactose: 0
+    perServing:
+      fructan_g: 14.181
+      gos_g: 0
+      excessFructose_g: 12.963
+      lactose_g: 0
+      sorbitol_g: 1.092
+      mannitol_g: 0.058
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Juice the burdock, apples and spinach, then pour through a sieve.
+2. Serve in a glass straight away.

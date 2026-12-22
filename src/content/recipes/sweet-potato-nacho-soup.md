@@ -1,0 +1,252 @@
+---
+title: Sweet Potato Nacho Soup
+description: A thick, smoky blended soup of steamed sweet potato with chili, paprika, oregano and lime, finished with cilantro and green onion.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/nacho-cheese-soup.jpg
+imageAlt: Sweet Potato Nacho Soup
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/sweet-potato-nacho-soup
+servings: 2
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: Mexican
+course: Soup
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 900 g sweet potatoes, peeled and diced
+    quantity: 900
+    unit: g
+    item: sweet potatoes
+    note: peeled and diced
+    grams: 900
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 530 ml hot vegetable broth
+    quantity: 530
+    unit: ml
+    item: hot vegetable broth
+    grams: 530
+    milliliters: 530
+    fdcId: 9000130
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 1 tbsp fresh ripe hot chili pepper, chopped
+    quantity: 1
+    unit: tbsp
+    item: fresh ripe hot chili pepper
+    note: chopped
+    grams: 9
+    milliliters: 14.7868
+    fdcId: 170106
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1½ tbsp onion powder
+    quantity: 1.5
+    unit: tbsp
+    item: onion powder
+    grams: 10.4
+    milliliters: 22.1802
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp paprika
+    quantity: 1
+    unit: tsp
+    item: paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp cayenne pepper
+    quantity: 0.25
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp dried oregano
+    quantity: 0.5
+    unit: tsp
+    item: dried oregano
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 ml fresh lime juice
+    quantity: 30
+    unit: ml
+    item: fresh lime juice
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp tomato paste
+    quantity: 1
+    unit: tbsp
+    item: tomato paste
+    grams: 16
+    milliliters: 14.7868
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 g cilantro leaves, chopped, to serve
+    quantity: 4
+    unit: g
+    item: cilantro leaves
+    note: chopped, to serve
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 25 g green onion, chopped, to serve
+    quantity: 25
+    unit: g
+    item: green onion
+    note: chopped, to serve
+    grams: 25
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 440
+    energyKj: 1842
+    protein_g: 8.2
+    fat_g: 0.8
+    satFat_g: 0.2
+    carbs_g: 105.7
+    fiber_g: 11
+    sugar_g: 25
+    sodium_mg: 304
+    availableCarb_g: 94.7
+  glycemic:
+    gi: 45
+    gl: 43
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.38
+  balance:
+    score: 9
+    band: excellent
+    nrf: 88.5
+    nr: 92.4
+    lim: 3.9
+    penalties:
+      satFat: 0.2
+      freeSugar: 0.7
+      sodium: 3
+    coverage: 1
+    energySources:
+      - name: "sweet potatoes"
+        pct: 88
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 165
+    vitC: 91
+    copper: 83
+    pantothenicAcid: 64
+    vitB6: 62
+    manganese: 58
+    vitK: 37
+    potassium: 33
+    thiamin: 29
+    riboflavin: 24
+    magnesium: 21
+    niacin: 19
+    phosphorus: 19
+    folate: 16
+    iron: 16
+    zinc: 16
+    vitE: 14
+    choline: 12
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.563
+    ratios:
+      oligos: 17.161
+      fructose: 0.765
+      polyols: 0.038
+      lactose: 0
+    perServing:
+      fructan_g: 3.225
+      gos_g: 0.207
+      excessFructose_g: 0.115
+      lactose_g: 0
+      sorbitol_g: 0.008
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the sweet potato in a covered steamer basket over boiling water for 15–18 minutes until tender, then let it cool for 5 minutes.
+2. Put it in a high-speed blender with the hot broth, chili, garlic, onion powder, paprika, cayenne, oregano, lime juice and tomato paste, and blend on high for 2–3 minutes until completely smooth.
+3. Ladle into bowls, scatter over the cilantro and green onion and serve hot.
+
+## Tips
+
+- Hot water can replace the broth for a lighter soup.

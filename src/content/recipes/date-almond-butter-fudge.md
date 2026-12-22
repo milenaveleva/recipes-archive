@@ -1,0 +1,172 @@
+---
+title: Date & Almond Butter Fudge
+description: A soft, freezer-set fudge of dates, almond butter and honey with vanilla, cinnamon and cardamom.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/maple-fudge-recipe.jpg
+imageAlt: Date & Almond Butter Fudge
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/maple-fudge
+servings: 14
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 225 g dates, pitted
+    quantity: 225
+    unit: g
+    item: dates
+    note: pitted
+    grams: 225
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ cup raw honey
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ⅓ cup smooth almond butter
+    quantity: 0.333
+    unit: cup
+    item: smooth almond butter
+    grams: 85
+    milliliters: 78.783804
+    fdcId: 168588
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp alcohol-free vanilla extract
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp ground cinnamon (optional)
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    note: optional
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp ground cardamom (optional)
+    quantity: 0.25
+    unit: tsp
+    item: ground cardamom
+    note: optional
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 101
+    energyKj: 424
+    protein_g: 1.6
+    fat_g: 3.4
+    satFat_g: 0.3
+    carbs_g: 18.3
+    fiber_g: 1.8
+    sugar_g: 16
+    sodium_mg: 1
+    availableCarb_g: 16.6
+  glycemic:
+    gi: 52
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: D
+    points: 15
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 22.3
+    nr: 33.4
+    lim: 11.1
+    penalties:
+      satFat: 1.2
+      freeSugar: 9.8
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "dates"
+        pct: 44
+      - name: "smooth almond butter"
+        pct: 37
+      - name: "raw honey"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 13
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.548
+    ratios:
+      oligos: 0.29
+      fructose: 2.101
+      polyols: 0.302
+      lactose: 0
+    perServing:
+      fructan_g: 0.057
+      gos_g: 0.016
+      excessFructose_g: 0.315
+      lactose_g: 0
+      sorbitol_g: 0.06
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Process the dates, honey, almond butter, vanilla and spices, if using, for 2–3 minutes until the mixture forms a ball.
+2. Line a 15 cm (6-inch) tin with non-stick baking paper and press the mixture in evenly with a wet spatula.
+3. Cover and freeze for at least 2 hours, or overnight.
+4. Cut into squares and serve cold. Store in the freezer.

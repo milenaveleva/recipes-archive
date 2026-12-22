@@ -1,0 +1,265 @@
+---
+title: Quinoa Vegetable Salad
+description: Fluffy quinoa tossed with a rainbow of chopped peppers, tomato and cucumber, dressed with lemon, garlic, thyme and cumin.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/quinoa-salad-recipe.jpg
+imageAlt: Quinoa Vegetable Salad
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/quinoa-vegetable-salad
+servings: 4
+prepTime: PT20M
+cookTime: PT20M
+totalTime: PT40M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 320 g quinoa, dry
+    quantity: 320
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 320
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tomatoes, chopped
+    quantity: 3
+    item: tomatoes
+    note: chopped
+    grams: 370
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 yellow bell pepper, chopped
+    quantity: 1
+    item: yellow bell pepper
+    note: chopped
+    grams: 120
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 red bell pepper, chopped
+    quantity: 1
+    item: red bell pepper
+    note: chopped
+    grams: 120
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 orange bell pepper, chopped
+    quantity: 1
+    item: orange bell pepper
+    note: chopped
+    grams: 120
+    fdcId: 2258591
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium cucumber, chopped
+    quantity: 1
+    unit: medium
+    item: cucumber
+    note: chopped
+    grams: 300
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ jalapeño, finely chopped
+    quantity: 0.25
+    item: jalapeño
+    note: finely chopped
+    grams: 4
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 cloves garlic, minced
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp thyme leaves, fresh
+    quantity: 1
+    unit: tsp
+    item: thyme leaves
+    note: fresh
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 173470
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice (from 1 lemon)
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    note: from 1 lemon
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp lemon zest
+    quantity: 1
+    unit: tsp
+    item: lemon zest
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp ground cumin
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: raw
+  - raw: sea salt, to taste
+    item: sea salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 346
+    energyKj: 1448
+    protein_g: 13.5
+    fat_g: 5.4
+    satFat_g: 0.7
+    carbs_g: 66.2
+    fiber_g: 8.3
+    sugar_g: 10.5
+    sodium_mg: 104
+    availableCarb_g: 57.6
+  glycemic:
+    gi: 46
+    gl: 27
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 81
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.18
+  balance:
+    score: 9
+    band: excellent
+    nrf: 102.6
+    nr: 105.1
+    lim: 2.4
+    penalties:
+      satFat: 1
+      freeSugar: 0.2
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "quinoa"
+        pct: 82
+      - name: "tomatoes"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 170
+    manganese: 87
+    copper: 66
+    vitB6: 47
+    magnesium: 44
+    folate: 37
+    phosphorus: 33
+    thiamin: 29
+    riboflavin: 29
+    zinc: 28
+    vitE: 25
+    iron: 24
+    potassium: 22
+    vitK: 18
+    niacin: 18
+    pantothenicAcid: 18
+    vitA: 16
+    selenium: 14
+    choline: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.232
+    ratios:
+      oligos: 3.189
+      fructose: 1.559
+      polyols: 0.528
+      lactose: 0
+    perServing:
+      fructan_g: 0.515
+      gos_g: 0.234
+      excessFructose_g: 0.234
+      lactose_g: 0
+      sorbitol_g: 0.061
+      mannitol_g: 0.15
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Rinse the quinoa, then simmer it in about twice its volume of water for 15–20 minutes until tender and the water is absorbed. Spread out to cool.
+2. Chop the vegetables and toss them with the cooled quinoa, garlic, thyme, lemon juice, zest and cumin.
+3. Season with salt and pepper and adjust the lemon and jalapeño to taste.
+
+## Tips
+
+- For a warm salad, stir the vegetables and dressing through the quinoa as soon as it is cooked and eat straight away.

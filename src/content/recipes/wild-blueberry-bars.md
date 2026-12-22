@@ -1,0 +1,235 @@
+---
+title: Wild Blueberry Bars
+description: An oat crumb base and topping sandwiching a thick, jammy wild blueberry layer, baked and cut into squares.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/wild-blueberry-bars.jpg
+imageAlt: Wild Blueberry Bars
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/wild-blueberry-bars
+servings: 12
+prepTime: PT20M
+cookTime: PT35M
+totalTime: PT55M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 270 g wild blueberries
+    group: Filling
+    quantity: 270
+    unit: g
+    item: wild blueberries
+    grams: 270
+    fdcId: 173949
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ cup raw honey
+    group: Filling
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 ml lemon juice
+    group: Filling
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    grams: 5
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp arrowroot starch
+    group: Filling
+    quantity: 2
+    unit: tbsp
+    item: arrowroot starch
+    grams: 16
+    milliliters: 29.5736
+    fdcId: 84003983
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp alcohol-free vanilla extract
+    group: Filling
+    quantity: 0.5
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 2
+    milliliters: 2.46446
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: baked
+  - raw: 80 g gluten-free rolled oats
+    group: Base and topping
+    quantity: 80
+    unit: g
+    item: gluten-free rolled oats
+    grams: 80
+    fdcId: 2346396
+    matchConfidence: medium
+    cooking: baked
+  - raw: 200 g gluten-free oat flour
+    group: Base and topping
+    quantity: 200
+    unit: g
+    item: gluten-free oat flour
+    grams: 200
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ cup raw honey
+    group: Base and topping
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 170
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp ground cinnamon
+    group: Base and topping
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp raw honey
+    group: Base and topping
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 8 tbsp extra virgin olive oil
+    group: Base and topping
+    quantity: 8
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 108
+    milliliters: 118.2944
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 265
+    energyKj: 1110
+    protein_g: 3.4
+    fat_g: 11
+    satFat_g: 1.6
+    carbs_g: 40.3
+    fiber_g: 2.9
+    sugar_g: 22.6
+    sodium_mg: 5
+    availableCarb_g: 37.3
+  glycemic:
+    gi: 60
+    gl: 22
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 65
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -0.7
+    nr: 17.7
+    lim: 18.4
+    penalties:
+      satFat: 3
+      freeSugar: 15.3
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 30
+      - name: "raw honey"
+        pct: 28
+      - name: "gluten-free oat flour"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 69
+    selenium: 14
+    copper: 12
+    vitE: 10
+    thiamin: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.399
+    ratios:
+      oligos: 0.524
+      fructose: 9.137
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.085
+      gos_g: 0.072
+      excessFructose_g: 1.371
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a 20 cm (8 in) square tin with parchment.
+2. For the filling, put the blueberries, honey, lemon juice, arrowroot and vanilla in a small pan over medium-high heat and stir together. Once it bubbles, keep stirring for 2–3 minutes until it thickens, then take it off the heat and let it cool for 10 minutes.
+3. For the crumb, mix the oat flour, oats and cinnamon in a large bowl. Stir the olive oil and honey together, pour them over the dry mix and stir until it comes together in clumps.
+4. Press about two thirds of the crumb firmly over the bottom of the tin, using your fingertips or the base of a glass.
+5. Spread the cooled filling over the base, then scatter the remaining crumb on top.
+6. Bake for 30–35 minutes, until the top is golden and the filling bubbles at the edges. Cool completely in the tin before cutting into 12 bars.
+
+## Tips
+
+- Ordinary blueberries work in place of wild ones.

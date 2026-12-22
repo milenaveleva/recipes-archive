@@ -1,0 +1,138 @@
+---
+title: Fresh Mint Tea
+description: A cup of tea steeped from a small handful of fresh mint leaves, with lemon and honey to taste.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/mint-tea-and-water.jpg
+imageAlt: Fresh Mint Tea
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/mint-tea-and-water
+servings: 1
+prepTime: PT20M
+totalTime: PT20M
+cuisine: International
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 240 ml mint tea, brewed from 6 g fresh mint leaves
+    quantity: 240
+    unit: ml
+    item: mint tea
+    note: brewed from 6 g fresh mint leaves
+    grams: 240
+    milliliters: 240
+    fdcId: 173232
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lemon juice (optional)
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    note: optional
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp raw honey (optional)
+    quantity: 1
+    unit: tsp
+    item: raw honey
+    note: optional
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 27
+    energyKj: 115
+    protein_g: 0.1
+    fat_g: 0
+    satFat_g: 0
+    carbs_g: 7.4
+    fiber_g: 0.1
+    sugar_g: 6.2
+    sodium_mg: 3
+    availableCarb_g: 7.3
+  glycemic:
+    gi: 54
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 85
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -7
+    nr: 39.1
+    lim: 46.1
+    penalties:
+      satFat: 0.2
+      freeSugar: 45.4
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 79
+      - name: "lemon juice"
+        pct: 12
+      - name: "mint tea"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.988
+    ratios:
+      oligos: 0.049
+      fructose: 0.964
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.009
+      gos_g: 0.001
+      excessFructose_g: 0.386
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the mint leaves in a mug and pour the hot water over them.
+2. Let it steep for 15 minutes, then strain out the leaves.
+3. Stir in lemon juice and honey to taste and drink warm.

@@ -1,0 +1,199 @@
+---
+title: Baked Apple Compote with Banana Ice Cream
+description: Honey-glazed red apples baked until soft, finished with a layer of dried mulberries and served warm over vanilla banana soft-serve.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/apple-compote.jpg
+imageAlt: Baked Apple Compote with Banana Ice Cream
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/apple-compote
+servings: 4
+prepTime: PT15M
+cookTime: PT50M
+totalTime: PT1H5M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 625 g red apples, chopped
+    group: Compote
+    quantity: 625
+    unit: g
+    item: red apples
+    note: chopped
+    grams: 625
+    fdcId: 171688
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6 tbsp raw honey
+    group: Compote
+    quantity: 6
+    unit: tbsp
+    item: raw honey
+    grams: 127.1
+    milliliters: 88.7208
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 15 ml lemon juice
+    group: Compote
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 200 g dried mulberries
+    group: Compote
+    quantity: 200
+    unit: g
+    item: dried mulberries
+    grams: 200
+    fdcId: 9000150
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 bananas, sliced and frozen
+    group: Banana ice cream
+    quantity: 4
+    item: bananas
+    note: sliced and frozen
+    grams: 472
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tsp alcohol-free vanilla extract
+    group: Banana ice cream
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp water (optional)
+    group: Banana ice cream
+    quantity: 2
+    unit: tbsp
+    item: water
+    note: optional
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 447
+    energyKj: 1871
+    protein_g: 7.2
+    fat_g: 1
+    satFat_g: 0.2
+    carbs_g: 113.2
+    fiber_g: 13.6
+    sugar_g: 80.2
+    sodium_mg: 37
+    availableCarb_g: 98.5
+  glycemic:
+    gi: 54
+    gl: 53
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 68
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 50.9
+    nr: 64.8
+    lim: 13.9
+    penalties:
+      satFat: 0.2
+      freeSugar: 13.3
+      sodium: 0.4
+    coverage: 0.87
+    energySources:
+      - name: "dried mulberries"
+        pct: 36
+      - name: "bananas"
+        pct: 23
+      - name: "raw honey"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 144
+    iron: 39
+    vitB6: 30
+    potassium: 19
+    manganese: 18
+    copper: 17
+    calcium: 12
+    riboflavin: 11
+    pantothenicAcid: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 52.042
+    ratios:
+      oligos: 2.071
+      fructose: 48.662
+      polyols: 2.344
+      lactose: 0
+    perServing:
+      fructan_g: 0.414
+      gos_g: 0
+      excessFructose_g: 7.299
+      lactose_g: 0
+      sorbitol_g: 0.469
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Banana ice cream: process the frozen bananas and vanilla in a food processor to a smooth soft-serve, adding warm water a spoonful at a time only if the blades stall. Freeze in a lidded container for 3–5 hours to firm up.
+2. Heat the oven to 180°C (350°F).
+3. Toss the apples with the honey and lemon juice and spread them in one baking dish or several ramekins.
+4. Bake for 30–45 minutes until the apples are soft, then scatter the mulberries over and bake for 10 minutes more, until lightly browned.
+5. Let the compote stand for 10–15 minutes so the juices thicken, then serve warm with scoops of banana ice cream.
+
+## Tips
+
+- Unsweetened almond milk can loosen the banana ice cream instead of water.

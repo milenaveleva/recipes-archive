@@ -1,0 +1,167 @@
+---
+title: Banana Celery Green Smoothie
+description: Three ripe bananas blended with celery and a big handful of spinach into a sweet, mild green smoothie.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/green-smoothie.jpg
+imageAlt: Banana Celery Green Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/green-smoothie
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 medium bananas, roughly chopped
+    quantity: 3
+    unit: medium
+    item: bananas
+    note: roughly chopped
+    grams: 354
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 stalk celery, chopped
+    quantity: 1
+    unit: stalk
+    item: celery
+    note: chopped
+    grams: 40
+    fdcId: 169988
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 120 g spinach
+    quantity: 120
+    unit: g
+    item: spinach
+    grams: 120
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 348
+    energyKj: 1457
+    protein_g: 7.6
+    fat_g: 1.7
+    satFat_g: 0.5
+    carbs_g: 86.4
+    fiber_g: 12.5
+    sugar_g: 44.3
+    sodium_mg: 135
+    availableCarb_g: 73.5
+  glycemic:
+    gi: 50
+    gl: 37
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 90.3
+    nr: 99
+    lim: 8.8
+    penalties:
+      satFat: 0.7
+      freeSugar: 6.4
+      sodium: 1.7
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 90
+      - name: "spinach"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 494
+    vitB6: 93
+    manganese: 90
+    folate: 80
+    vitC: 73
+    vitA: 65
+    copper: 53
+    magnesium: 48
+    potassium: 43
+    riboflavin: 38
+    pantothenicAcid: 27
+    iron: 24
+    niacin: 21
+    vitE: 19
+    thiamin: 18
+    calcium: 14
+    phosphorus: 12
+    choline: 11
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.644
+    ratios:
+      oligos: 6.484
+      fructose: 0.32
+      polyols: 2
+      lactose: 0
+    perServing:
+      fructan_g: 1.294
+      gos_g: 0.003
+      excessFructose_g: 0.048
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.4
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the bananas, celery, spinach and water in a blender and blend until completely smooth.
+2. Drink straight away.
+
+## Tips
+
+- Diced mango (about 3 cups) can stand in for the bananas, and romaine for the spinach.

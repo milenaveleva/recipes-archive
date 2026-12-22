@@ -1,0 +1,149 @@
+---
+title: Cranberry Water
+description: Fresh cranberries blended with water, strained, then brightened with lime and a spoonful of honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/cranberry-water-2.jpg
+imageAlt: Cranberry Water
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/cranberry-water
+servings: 2
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 4 cups water
+    quantity: 4
+    unit: cups
+    item: water
+    grams: 960
+    milliliters: 946.352
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g fresh cranberries
+    quantity: 100
+    unit: g
+    item: fresh cranberries
+    grams: 100
+    fdcId: 171722
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 45 ml lime juice
+    quantity: 45
+    unit: ml
+    item: lime juice
+    grams: 46
+    milliliters: 45
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 2 tbsp raw honey
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 83
+    energyKj: 346
+    protein_g: 0.3
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 22.2
+    fiber_g: 0.3
+    sugar_g: 19
+    sodium_mg: 12
+    availableCarb_g: 21.9
+  glycemic:
+    gi: 57
+    gl: 13
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -13
+    nr: 33.7
+    lim: 46.7
+    penalties:
+      satFat: 0
+      freeSugar: 46.1
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 77
+      - name: "fresh cranberries"
+        pct: 16
+      - name: "lime juice"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.755
+    ratios:
+      oligos: 0.048
+      fructose: 2.73
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.01
+      gos_g: 0
+      excessFructose_g: 1.092
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the water and cranberries until the berries are completely broken up.
+2. Pour through a fine sieve or nut-milk bag into a bowl.
+3. Whisk in the lime juice and honey until the honey dissolves, then pour into glasses.
+
+## Tips
+
+- Frozen cranberries work too: thaw them first and use half the amount.

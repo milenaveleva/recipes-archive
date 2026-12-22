@@ -1,0 +1,163 @@
+---
+title: Cantaloupe Vanilla Smoothie
+description: A whole cantaloupe blended with ice, vanilla and a pinch of cinnamon, sweetened with a little honey if the melon needs it.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/cantaloupe-smoothie-recipe.jpg
+imageAlt: Cantaloupe Vanilla Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/cantaloupe-smoothie
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 cantaloupe, peeled, seeded and roughly chopped
+    quantity: 1
+    item: cantaloupe
+    note: peeled, seeded and roughly chopped
+    grams: 550
+    fdcId: 169092
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: ½ tsp ground cinnamon
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 cup ice
+    quantity: 1
+    unit: cup
+    item: ice
+    grams: 240
+    milliliters: 236.588
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: seeds from ½ vanilla pod
+    item: seeds from ½ vanilla pod
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 tbsp raw honey (optional)
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 127
+    energyKj: 533
+    protein_g: 2.4
+    fat_g: 0.5
+    satFat_g: 0.1
+    carbs_g: 31.7
+    fiber_g: 2.8
+    sugar_g: 30.3
+    sodium_mg: 47
+    availableCarb_g: 28.9
+  glycemic:
+    gi: 64
+    gl: 18
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 30
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 141.7
+    nr: 166
+    lim: 24.3
+    penalties:
+      satFat: 0.6
+      freeSugar: 22.2
+      sodium: 1.6
+    coverage: 1
+    energySources:
+      - name: "cantaloupe"
+        pct: 73
+      - name: "raw honey"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 112
+    vitA: 52
+    potassium: 16
+    folate: 15
+    copper: 14
+    niacin: 13
+    vitB6: 12
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.029
+    ratios:
+      oligos: 2.617
+      fructose: 9.721
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.523
+      gos_g: 0
+      excessFructose_g: 1.458
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the melon, vanilla seeds, cinnamon, honey and ice in a blender.
+2. Blend until smooth and serve straight away.
+
+## Tips
+
+- ½ tsp alcohol-free vanilla extract can replace the vanilla pod.

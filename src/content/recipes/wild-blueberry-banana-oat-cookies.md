@@ -1,0 +1,151 @@
+---
+title: Wild Blueberry Banana Oat Cookies
+description: Soft three-ingredient oat cookies held together by mashed ripe banana and dotted with dried wild blueberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/wild-blueberry-banana-oat-cookies.jpg
+imageAlt: Wild Blueberry Banana Oat Cookies
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/wild-blueberry-banana-oat-cookies
+servings: 16
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Snack
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 ripe bananas
+    quantity: 2
+    item: ripe bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp raw honey (optional)
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 160 g gluten-free rolled oats
+    quantity: 160
+    unit: g
+    item: gluten-free rolled oats
+    grams: 160
+    fdcId: 2346396
+    matchConfidence: medium
+    cooking: baked
+  - raw: 70 g dried wild blueberries
+    quantity: 70
+    unit: g
+    item: dried wild blueberries
+    grams: 70
+    fdcId: 9000154
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 72
+    energyKj: 303
+    protein_g: 1.6
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 15.6
+    fiber_g: 1.8
+    sugar_g: 6.4
+    sodium_mg: 0
+    availableCarb_g: 13.8
+  glycemic:
+    gi: 57
+    gl: 8
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 24
+    nr: 31
+    lim: 7
+    penalties:
+      satFat: 1
+      freeSugar: 6
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "gluten-free rolled oats"
+        pct: 52
+      - name: "ripe bananas"
+        pct: 18
+      - name: "dried wild blueberries"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 16
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.648
+    ratios:
+      oligos: 0.464
+      fructose: 1.417
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.084
+      gos_g: 0.03
+      excessFructose_g: 0.212
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a baking tray with parchment.
+2. Mash the bananas in a large bowl until no lumps remain, then stir in the honey if you are using it.
+3. Add the oats and dried blueberries and mix until every oat is coated.
+4. Drop heaped tablespoons of the mixture onto the tray, about 16 in all, and press each into a flat round.
+5. Bake for 15–20 minutes, until the edges are golden.
+6. Leave on the tray for a few minutes to firm up, then move to a rack to cool. Keep in an airtight tin.

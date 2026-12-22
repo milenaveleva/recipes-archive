@@ -1,0 +1,255 @@
+---
+title: Pineapple Upside-Down Cake
+description: Caramelised pineapple slices baked under a moist oat-flour, applesauce and coconut-milk sponge, then turned out to show the fruit.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/pineapple-upside-down-recipe.jpg
+imageAlt: Pineapple Upside-Down Cake
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/pineapple-upside-down-cake
+servings: 4
+prepTime: PT20M
+cookTime: PT40M
+totalTime: PT1H
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 tbsp extra virgin olive oil
+    group: Pineapple layer
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ cup raw honey
+    group: Pineapple layer
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ medium pineapple, cut into thin half-moons
+    group: Pineapple layer
+    quantity: 0.5
+    unit: medium
+    item: pineapple
+    note: cut into thin half-moons
+    grams: 450
+    fdcId: 169124
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 cups gluten-free oat flour
+    group: Cake
+    quantity: 2
+    unit: cups
+    item: gluten-free oat flour
+    grams: 180
+    milliliters: 473.176
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ cup coconut flour
+    group: Cake
+    quantity: 0.5
+    unit: cup
+    item: coconut flour
+    grams: 56
+    milliliters: 118.294
+    fdcId: 9000151
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ cup brown rice flour
+    group: Cake
+    quantity: 0.5
+    unit: cup
+    item: brown rice flour
+    grams: 80
+    milliliters: 118.294
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1¼ cups raw honey
+    group: Cake
+    quantity: 1.25
+    unit: cups
+    item: raw honey
+    grams: 425
+    milliliters: 295.735
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp baking powder
+    group: Cake
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 8
+    milliliters: 9.85784
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 cup applesauce, unsweetened
+    group: Cake
+    quantity: 1
+    unit: cup
+    item: applesauce
+    note: unsweetened
+    grams: 245
+    milliliters: 236.588
+    fdcId: 171695
+    matchConfidence: high
+    cooking: baked
+  - raw: ⅔ cup reduced-fat coconut milk
+    group: Cake
+    quantity: 0.667
+    unit: cup
+    item: reduced-fat coconut milk
+    grams: 160
+    milliliters: 157.80419600000002
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    group: Cake
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp ground flaxseeds
+    group: Cake
+    quantity: 1
+    unit: tbsp
+    item: ground flaxseeds
+    grams: 7
+    milliliters: 14.7868
+    fdcId: 2262075
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 977
+    energyKj: 4087
+    protein_g: 12.6
+    fat_g: 27.7
+    satFat_g: 8.1
+    carbs_g: 182.7
+    fiber_g: 12.3
+    sugar_g: 125.1
+    sodium_mg: 31
+    availableCarb_g: 170.4
+  glycemic:
+    gi: 60
+    gl: 103
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -1.9
+    nr: 24.1
+    lim: 26
+    penalties:
+      satFat: 4.2
+      freeSugar: 21.7
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 40
+      - name: "gluten-free oat flour"
+        pct: 19
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 204
+    copper: 86
+    vitC: 50
+    selenium: 41
+    phosphorus: 40
+    magnesium: 37
+    thiamin: 35
+    iron: 29
+    zinc: 28
+    vitE: 21
+    vitB6: 21
+    potassium: 19
+    niacin: 16
+    pantothenicAcid: 14
+    riboflavin: 13
+    vitK: 11
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 63.092
+    ratios:
+      oligos: 1.639
+      fructose: 61.658
+      polyols: 0.615
+      lactose: 0
+    perServing:
+      fructan_g: 0.298
+      gos_g: 0.188
+      excessFructose_g: 9.249
+      lactose_g: 0
+      sorbitol_g: 0.123
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F).
+2. Brush the inside of a cake tin with the tablespoon of olive oil, spread the ¼ cup of honey over the base and lay the pineapple slices on top.
+3. Whisk the oat flour, coconut flour, brown rice flour and baking powder in a large bowl.
+4. In another bowl, whisk the remaining honey with the applesauce, coconut milk, olive oil and flaxseed.
+5. Stir the wet mixture into the dry to make a thick batter that still pours, then spread it over the pineapple.
+6. Bake for 35 to 40 minutes, until golden and a toothpick comes out clean.
+7. Cool in the tin for 15 minutes, run a knife round the edge, put a plate on top and flip it over. Let it cool completely before slicing; it is best on the day it is baked.

@@ -1,0 +1,161 @@
+---
+title: Lemon Balm Wild Blueberry Iced Tea
+description: Warm, jammy wild blueberries steeped with lemon balm tea, then strained, chilled and poured over ice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/blueberry-lemon-balm-tea.jpg
+imageAlt: Lemon Balm Wild Blueberry Iced Tea
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/lemon-balm-wild-blueberry-iced-tea
+servings: 4
+cookTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 140 g frozen wild blueberries
+    quantity: 140
+    unit: g
+    item: frozen wild blueberries
+    grams: 140
+    fdcId: 173949
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ cup raw honey
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 170
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 960 ml lemon balm tea, brewed from 4 tea bags
+    quantity: 960
+    unit: ml
+    item: lemon balm tea
+    note: brewed from 4 tea bags
+    grams: 960
+    milliliters: 960
+    fdcId: 173232
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 280 g ice, to serve
+    quantity: 280
+    unit: g
+    item: ice
+    note: to serve
+    grams: 280
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: fresh lemon balm sprigs, for garnish
+    item: fresh lemon balm sprigs
+    note: for garnish
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 154
+    energyKj: 645
+    protein_g: 0.2
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 41.1
+    fiber_g: 1.7
+    sugar_g: 38.3
+    sodium_mg: 7
+    availableCarb_g: 39.5
+  glycemic:
+    gi: 60
+    gl: 24
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: E
+    points: 11
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 1
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -32.4
+    nr: 13.5
+    lim: 45.9
+    penalties:
+      satFat: 0.1
+      freeSugar: 45.7
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 84
+      - name: "frozen wild blueberries"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 49
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.9
+    ratios:
+      oligos: 0.042
+      fructose: 5.879
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.007
+      gos_g: 0.001
+      excessFructose_g: 2.352
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Warm the blueberries, honey and lemon juice in a saucepan over low heat for about 5 minutes, until the berries collapse.
+2. Pour in the water and bring to a simmer, then turn off the heat, add the tea bags and steep for 10 minutes.
+3. Strain into a jug, pressing the berries and tea bags with a spoon to extract all the juice.
+4. Chill for about an hour, then serve over ice with a sprig of lemon balm.

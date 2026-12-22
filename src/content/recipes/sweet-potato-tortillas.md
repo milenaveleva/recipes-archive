@@ -1,0 +1,193 @@
+---
+title: Sweet Potato Tortillas
+description: Soft flatbreads made from mashed sweet potato with cassava and chickpea flours, rolled thin and cooked in a dry pan.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/sweet-potato-tortillas-recipe.jpg
+imageAlt: Sweet Potato Tortillas
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/sweet-potato-tortillas
+servings: 4
+prepTime: PT30M
+cookTime: PT40M
+totalTime: PT1H10M
+cuisine: Mexican
+course: Side Dish
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 260 g sweet potatoes, peeled and diced
+    quantity: 260
+    unit: g
+    item: sweet potatoes
+    note: peeled and diced
+    grams: 260
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1½ cups cassava flour, plus more if needed
+    quantity: 1.5
+    unit: cups
+    item: cassava flour
+    note: plus more if needed
+    grams: 190
+    milliliters: 354.882
+    fdcId: 87006184
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp arrowroot flour
+    quantity: 1
+    unit: tbsp
+    item: arrowroot flour
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 84003983
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ cup chickpea flour
+    quantity: 0.5
+    unit: cup
+    item: chickpea flour
+    grams: 46
+    milliliters: 118.294
+    fdcId: 174288
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp sea salt
+    quantity: 0.5
+    unit: tsp
+    item: sea salt
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tbsp warm water, if needed
+    quantity: 0.5
+    unit: tbsp
+    item: warm water
+    note: if needed
+    grams: 7.4
+    milliliters: 7.3934
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 263
+    energyKj: 1101
+    protein_g: 4
+    fat_g: 1
+    satFat_g: 0.1
+    carbs_g: 61.3
+    fiber_g: 4.9
+    sugar_g: 4.2
+    sodium_mg: 318
+    availableCarb_g: 56.4
+  glycemic:
+    gi: 63
+    gl: 36
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 22
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 29.5
+    nr: 35
+    lim: 5.5
+    penalties:
+      satFat: 0.3
+      freeSugar: 0
+      sodium: 5.3
+    coverage: 1
+    energySources:
+      - name: "cassava flour"
+        pct: 59
+      - name: "sweet potatoes"
+        pct: 21
+      - name: "chickpea flour"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 27
+    manganese: 24
+    vitA: 22
+    folate: 14
+    vitB6: 12
+    vitC: 11
+    pantothenicAcid: 11
+    magnesium: 11
+    thiamin: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.868
+    ratios:
+      oligos: 4.868
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.896
+      gos_g: 0.201
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the diced sweet potato, covered, for 10–15 minutes until tender, then let it cool.
+2. Purée it in a food processor and measure out 1 cup; keep the rest for another meal.
+3. Put the purée in a large bowl with the cassava flour, arrowroot, chickpea flour and salt and work it with a potato masher until crumbly. Then knead by hand for 3–5 minutes into a smooth dough, adding water a spoonful at a time only if it is dry, or a little more cassava flour if it feels sticky.
+4. Divide the dough into 4. Roll one piece at a time between two sheets of parchment to about 3 mm thick, keeping the rest covered. Peel off the top sheet and cut around an 18 cm lid to make a neat round.
+5. Heat a non-stick pan over medium-high heat, turn the tortilla into it and peel the parchment off straight away. Cook for 3–4 minutes a side until golden, then repeat with the rest.
+
+## Tips
+
+- Store the tortillas at room temperature in an airtight container.

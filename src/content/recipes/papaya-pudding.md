@@ -1,0 +1,131 @@
+---
+title: Papaya Pudding
+description: "A one-ingredient pudding: fully ripe papaya blended until silky."
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/papaya-pudding-great-recipe.jpg
+imageAlt: Papaya Pudding
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/papaya-pudding
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: ½ large Maradol papaya, cubed
+    quantity: 0.5
+    unit: large
+    item: Maradol papaya
+    note: cubed
+    grams: 650
+    fdcId: 169926
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 280
+    energyKj: 1169
+    protein_g: 3.1
+    fat_g: 1.7
+    satFat_g: 0.5
+    carbs_g: 70.3
+    fiber_g: 11
+    sugar_g: 50.8
+    sodium_mg: 52
+    availableCarb_g: 59.3
+  glycemic:
+    gi: 58
+    gl: 34
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 149.7
+    nr: 160.5
+    lim: 10.8
+    penalties:
+      satFat: 0.9
+      freeSugar: 9.1
+      sodium: 0.8
+    coverage: 1
+    energySources:
+      - name: "Maradol papaya"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 440
+    folate: 60
+    copper: 36
+    vitA: 34
+    magnesium: 33
+    pantothenicAcid: 25
+    potassium: 25
+    riboflavin: 15
+    niacin: 15
+    vitB6: 15
+    vitK: 14
+    vitE: 13
+    thiamin: 11
+    manganese: 11
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.614
+    ratios:
+      oligos: 0.614
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.123
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the papaya until completely smooth and serve at once.
+
+## Tips
+
+- Use a papaya that is fully ripe: the skin shows patches of yellow or orange and gives slightly when pressed, and the flesh is soft enough to spoon.

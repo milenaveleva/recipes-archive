@@ -1,0 +1,323 @@
+---
+title: Sheet Pan Fajitas
+description: Chili-and-cumin roasted chickpeas, peppers, portobellos, red onion and zucchini wrapped in homemade potato-cassava tortillas with avocado, cilantro and lime.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/sheet-pan-fajitas.webp
+imageAlt: Sheet Pan Fajitas
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/sheet-pan-fajitas
+servings: 4
+prepTime: PT30M
+cookTime: PT40M
+totalTime: PT1H10M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 100 g chickpeas, dry
+    group: Fajita filling
+    quantity: 100
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 100
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 red bell peppers, thinly sliced
+    group: Fajita filling
+    quantity: 2
+    item: red bell peppers
+    note: thinly sliced
+    grams: 240
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 medium portobello mushrooms, thinly sliced
+    group: Fajita filling
+    quantity: 2
+    unit: medium
+    item: portobello mushrooms
+    note: thinly sliced
+    grams: 170
+    fdcId: 169255
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 red onion, thinly sliced
+    group: Fajita filling
+    quantity: 1
+    item: red onion
+    note: thinly sliced
+    grams: 150
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ medium zucchini, thinly sliced
+    group: Fajita filling
+    quantity: 0.5
+    unit: medium
+    item: zucchini
+    note: thinly sliced
+    grams: 100
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp chili powder
+    group: Spice mix
+    quantity: 1
+    unit: tbsp
+    item: chili powder
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp ground cumin
+    group: Spice mix
+    quantity: 1
+    unit: tbsp
+    item: ground cumin
+    grams: 6.3
+    milliliters: 14.7868
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp paprika
+    group: Spice mix
+    quantity: 1
+    unit: tsp
+    item: paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp garlic powder
+    group: Spice mix
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp dried oregano
+    group: Spice mix
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp sea salt (optional)
+    group: Spice mix
+    quantity: 0.5
+    unit: tsp
+    item: sea salt
+    note: optional
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 300 g potatoes, peeled and chopped
+    group: Potato-cassava tortillas
+    quantity: 300
+    unit: g
+    item: potatoes
+    note: peeled and chopped
+    grams: 300
+    fdcId: 170027
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 cup cassava flour, plus more as needed
+    group: Potato-cassava tortillas
+    quantity: 1
+    unit: cup
+    item: cassava flour
+    note: plus more as needed
+    grams: 120
+    milliliters: 236.588
+    fdcId: 87006184
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp sea salt, for the dough (optional)
+    group: Potato-cassava tortillas
+    quantity: 0.5
+    unit: tsp
+    item: sea salt, for the dough
+    note: optional
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 avocado, thinly sliced (optional)
+    group: To serve
+    quantity: 1
+    item: avocado, thinly sliced
+    note: optional
+    grams: 150
+    fdcId: 171705
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 g cilantro leaves, fresh
+    group: To serve
+    quantity: 4
+    unit: g
+    item: cilantro leaves
+    note: fresh
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lime juice, from 3 lime wedges
+    group: To serve
+    quantity: 15
+    unit: ml
+    item: lime juice
+    note: from 3 lime wedges
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 374
+    energyKj: 1566
+    protein_g: 10.8
+    fat_g: 8.5
+    satFat_g: 1.4
+    carbs_g: 68.9
+    fiber_g: 10.7
+    sugar_g: 9.2
+    sodium_mg: 645
+    availableCarb_g: 57.7
+  glycemic:
+    gi: 58
+    gl: 34
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 44
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.28
+  balance:
+    score: 7
+    band: high
+    nrf: 62.7
+    nr: 72.1
+    lim: 9.4
+    penalties:
+      satFat: 1.9
+      freeSugar: 0
+      sodium: 7.5
+    coverage: 1
+    energySources:
+      - name: "cassava flour"
+        pct: 26
+      - name: "chickpeas"
+        pct: 25
+      - name: "potatoes"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 96
+    manganese: 72
+    copper: 56
+    vitB6: 48
+    folate: 37
+    pantothenicAcid: 34
+    niacin: 30
+    potassium: 26
+    riboflavin: 24
+    iron: 24
+    thiamin: 22
+    vitE: 21
+    magnesium: 20
+    vitK: 19
+    phosphorus: 19
+    zinc: 17
+    selenium: 17
+    vitA: 16
+    choline: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.111
+    ratios:
+      oligos: 13.707
+      fructose: 1.014
+      polyols: 1.794
+      lactose: 0
+    perServing:
+      fructan_g: 2.54
+      gos_g: 0.4
+      excessFructose_g: 0.152
+      lactose_g: 0
+      sorbitol_g: 0.067
+      mannitol_g: 0.65
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the chickpeas overnight, then drain, cover with fresh water and simmer for 1–1½ hours until tender. Drain and pat dry.
+2. Heat the oven to 200°C (400°F) and line a large baking sheet with parchment.
+3. Spread the peppers, mushrooms, onion, zucchini and chickpeas over the sheet. Mix the chili powder, cumin, paprika, garlic powder, oregano and salt, sprinkle it over and toss until everything is coated.
+4. Roast for 30–40 minutes, stirring halfway, until the vegetables are soft and charred in places.
+5. Meanwhile, steam the potatoes for 15–20 minutes until tender, let them cool a little and mash until smooth. Knead in the cassava flour and salt to a soft, smooth dough, adding more flour if it is sticky or a splash of warm water if it crumbles.
+6. Roll the dough between two sheets of parchment to 3–6 mm thick and cut out rounds with an upturned bowl or plate.
+7. Cook each tortilla in a hot dry non-stick ceramic pan for 3–4 minutes per side until browned in spots.
+8. Fill the warm tortillas with the roasted filling and top with avocado, cilantro and a squeeze of lime.
+
+## Tips
+
+- Yellow peppers work as well as red.

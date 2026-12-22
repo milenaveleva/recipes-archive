@@ -1,0 +1,177 @@
+---
+title: Green Mango Smoothie
+description: Frozen mango blended with spinach, spirulina and barley grass powder and loosened with fresh orange juice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/green-mango-smoothie.jpg
+imageAlt: Green Mango Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/green-mango-smoothie
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 330 g frozen mango
+    quantity: 330
+    unit: g
+    item: frozen mango
+    grams: 330
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tsp spirulina powder
+    quantity: 1
+    unit: tsp
+    item: spirulina powder
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 170495
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 1 tsp barley grass juice powder
+    quantity: 1
+    unit: tsp
+    item: barley grass juice powder
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 9000148
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 40 g spinach
+    quantity: 40
+    unit: g
+    item: spinach
+    grams: 40
+    fdcId: 168462
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 300 ml orange juice, freshly squeezed
+    quantity: 300
+    unit: ml
+    item: orange juice
+    note: freshly squeezed
+    grams: 314.5
+    milliliters: 300
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 365
+    energyKj: 1525
+    protein_g: 8.2
+    fat_g: 2.2
+    satFat_g: 0.5
+    carbs_g: 85.3
+    fiber_g: 7.4
+    sugar_g: 72.3
+    sodium_mg: 79
+    availableCarb_g: 77.9
+  glycemic:
+    gi: 48
+    gl: 37
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: D
+    points: 7
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 121.9
+    nr: 144.5
+    lim: 22.6
+    penalties:
+      satFat: 0.6
+      freeSugar: 21
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "frozen mango"
+        pct: 54
+      - name: "orange juice"
+        pct: 39
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 321
+    vitK: 173
+    folate: 79
+    copper: 74
+    vitA: 44
+    thiamin: 38
+    vitB6: 36
+    potassium: 33
+    riboflavin: 29
+    magnesium: 28
+    vitE: 27
+    pantothenicAcid: 27
+    manganese: 27
+    niacin: 25
+    iron: 22
+    choline: 10
+    calcium: 10
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 67.824
+    ratios:
+      oligos: 1.161
+      fructose: 67.243
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.247
+      gos_g: 0.002
+      excessFructose_g: 10.087
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put everything in a blender and blend until smooth, adding the orange juice gradually until the smoothie is as thick as you like it.
+2. Drink straight away.
+
+## Tips
+
+- Coconut water, or a mix of coconut water and orange juice, also works as the liquid.

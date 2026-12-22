@@ -1,0 +1,212 @@
+---
+title: Banana Date Chaga Shake
+description: Frozen bananas, Medjool dates and chaga powder blended with almond milk and poured over swirls of date caramel.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/caramel-date-chaga-shake-lcfexp.jpg
+imageAlt: Banana Date Chaga Shake
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/caramel-date-chaga-shake
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 large frozen bananas
+    group: Shake
+    quantity: 2
+    unit: large
+    item: frozen bananas
+    grams: 270
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1½ cups almond milk, unsweetened
+    group: Shake
+    quantity: 1.5
+    unit: cups
+    item: almond milk
+    note: unsweetened
+    grams: 393
+    milliliters: 354.882
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp chaga powder
+    group: Shake
+    quantity: 1
+    unit: tsp
+    item: chaga powder
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 9000160
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 2 Medjool dates, pitted
+    group: Shake
+    quantity: 2
+    item: Medjool dates
+    note: pitted
+    grams: 48
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 9 g dried mulberries, to serve (optional)
+    group: Shake
+    quantity: 9
+    unit: g
+    item: dried mulberries, to serve
+    note: optional
+    grams: 9
+    fdcId: 9000150
+    matchConfidence: medium
+    cooking: raw
+  - raw: 85 g Medjool dates, pitted
+    group: Date sauce
+    quantity: 85
+    unit: g
+    item: Medjool dates
+    note: pitted
+    grams: 85
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 240 ml warm water
+    group: Date sauce
+    quantity: 240
+    unit: ml
+    item: warm water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp alcohol-free vanilla extract
+    group: Date sauce
+    quantity: 0.25
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 1.1
+    milliliters: 1.23223
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 710
+    energyKj: 2969
+    protein_g: 8.9
+    fat_g: 4.9
+    satFat_g: 0.6
+    carbs_g: 174.5
+    fiber_g: 18.9
+    sugar_g: 128.9
+    sodium_mg: 298
+    availableCarb_g: 155.6
+  glycemic:
+    gi: 50
+    gl: 77
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: E
+    points: 16
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 28.5
+    nr: 39.3
+    lim: 10.8
+    penalties:
+      satFat: 0.4
+      freeSugar: 8.6
+      sodium: 1.8
+    coverage: 0.99
+    energySources:
+      - name: "Medjool dates"
+        pct: 52
+      - name: "frozen bananas"
+        pct: 34
+      - name: "almond milk"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 89
+    vitB6: 78
+    manganese: 56
+    vitC: 54
+    potassium: 44
+    magnesium: 41
+    pantothenicAcid: 40
+    niacin: 26
+    iron: 25
+    riboflavin: 24
+    folate: 19
+    vitE: 15
+    phosphorus: 14
+    calcium: 13
+    thiamin: 12
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 91.7
+    ultraProcessedPct: 8.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.092
+    ratios:
+      oligos: 6.236
+      fructose: 0.269
+      polyols: 1.443
+      lactose: 0
+    perServing:
+      fructan_g: 1.169
+      gos_g: 0.127
+      excessFructose_g: 0.04
+      lactose_g: 0
+      sorbitol_g: 0.51
+      mannitol_g: 0.067
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. For the date sauce, blend the dates, warm water and vanilla until smooth, scraping down the sides as needed.
+2. Blend the bananas, almond milk, chaga powder and dates until smooth.
+3. Swirl a few spoonfuls of date sauce around the inside of a tall glass, pour in the shake and top with mulberries.
+
+## Tips
+
+- Coconut water or plain water can replace the almond milk for a lighter shake.

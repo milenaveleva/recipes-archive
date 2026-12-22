@@ -1,0 +1,223 @@
+---
+title: Apple Nachos
+description: A platter of sliced red apples drizzled with a blended date caramel and scattered with cinnamon, dried cranberries, walnuts and tahini.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/apple-nachos.jpg
+imageAlt: Apple Nachos
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/apple-nachos
+servings: 3
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Snack
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 4 red apples, sliced
+    quantity: 4
+    item: red apples
+    note: sliced
+    grams: 720
+    fdcId: 171688
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g dried cranberries, unsweetened
+    quantity: 30
+    unit: g
+    item: dried cranberries
+    note: unsweetened
+    grams: 30
+    fdcId: 9000120
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g walnuts, finely chopped (optional)
+    quantity: 30
+    unit: g
+    item: walnuts, finely chopped
+    note: optional
+    grams: 30
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp tahini (optional)
+    quantity: 2
+    unit: tbsp
+    item: tahini
+    note: optional
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 8 Medjool dates, pitted
+    group: Date caramel
+    quantity: 8
+    item: Medjool dates
+    note: pitted
+    grams: 192
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 ml almond milk, unsweetened
+    group: Date caramel
+    quantity: 60
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 60
+    milliliters: 60
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml water
+    group: Date caramel
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: ½ tsp alcohol-free vanilla extract
+    group: Date caramel
+    quantity: 0.5
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 2
+    milliliters: 2.46446
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 468
+    energyKj: 1958
+    protein_g: 5.3
+    fat_g: 12.3
+    satFat_g: 1.4
+    carbs_g: 94
+    fiber_g: 12.7
+    sugar_g: 73.1
+    sodium_mg: 25
+    availableCarb_g: 79.5
+  glycemic:
+    gi: 45
+    gl: 36
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 21.5
+    nr: 27.8
+    lim: 6.2
+    penalties:
+      satFat: 1.5
+      freeSugar: 4.5
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "Medjool dates"
+        pct: 38
+      - name: "red apples"
+        pct: 27
+      - name: "walnuts, finely chopped"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 75
+    manganese: 48
+    thiamin: 21
+    pantothenicAcid: 20
+    vitB6: 20
+    magnesium: 17
+    potassium: 17
+    riboflavin: 15
+    phosphorus: 15
+    niacin: 13
+    vitC: 12
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 99.4
+    ultraProcessedPct: 0.6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 61.003
+    ratios:
+      oligos: 1.34
+      fructose: 55.531
+      polyols: 4.802
+      lactose: 0
+    perServing:
+      fructan_g: 0.197
+      gos_g: 0.149
+      excessFructose_g: 8.33
+      lactose_g: 0
+      sorbitol_g: 0.96
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the dates, almond milk, water and vanilla into a smooth caramel, adding a splash more water if the blender struggles.
+2. Fan the apple slices out on a platter.
+3. Dust with cinnamon, spoon over the date caramel, then scatter with walnuts and cranberries and drizzle with tahini. Serve at once.
+
+## Tips
+
+- Golden raisins can replace the cranberries, pecans the walnuts, and almond butter the tahini.

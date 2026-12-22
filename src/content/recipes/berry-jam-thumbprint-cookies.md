@@ -1,0 +1,199 @@
+---
+title: Berry Jam Thumbprint Cookies
+description: Soft oat cookies sweetened with honey and applesauce, each with a well of berry jam pressed into the middle.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/berry-jam-thumbprint-cookies.jpg
+imageAlt: Berry Jam Thumbprint Cookies
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/berry-jam-thumbprint-cookies
+servings: 12
+prepTime: PT15M
+cookTime: PT13M
+totalTime: PT28M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 4 tbsp raw honey
+    quantity: 4
+    unit: tbsp
+    item: raw honey
+    grams: 84
+    milliliters: 59.1472
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ cup applesauce, unsweetened
+    quantity: 0.25
+    unit: cup
+    item: applesauce
+    note: unsweetened
+    grams: 61
+    milliliters: 59.147
+    fdcId: 171695
+    matchConfidence: high
+    cooking: baked
+  - raw: 90 g oat flour, plus more if needed
+    quantity: 90
+    unit: g
+    item: oat flour
+    note: plus more if needed
+    grams: 90
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: 22 g quick-cooking oats
+    quantity: 22
+    unit: g
+    item: quick-cooking oats
+    grams: 22
+    fdcId: 82032140
+    matchConfidence: medium
+    cooking: baked
+  - raw: 30 g tapioca starch
+    quantity: 30
+    unit: g
+    item: tapioca starch
+    grams: 30
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp baking powder
+    quantity: 0.25
+    unit: tsp
+    item: baking powder
+    grams: 1.2
+    milliliters: 1.23223
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp ground cinnamon (optional)
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    note: optional
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ cup fruit-only berry jam
+    group: Berry jam
+    quantity: 0.25
+    unit: cup
+    item: fruit-only berry jam
+    grams: 80
+    milliliters: 59.147
+    fdcId: 9000169
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 81
+    energyKj: 339
+    protein_g: 1.3
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 17.9
+    fiber_g: 0.8
+    sugar_g: 9
+    sodium_mg: 2
+    availableCarb_g: 17.1
+  glycemic:
+    gi: 61
+    gl: 10
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 40
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 23.3
+    nr: 45.5
+    lim: 22.2
+    penalties:
+      satFat: 0.9
+      freeSugar: 21.2
+      sodium: 0.1
+    coverage: 0.7
+    energySources:
+      - name: "oat flour"
+        pct: 37
+      - name: "raw honey"
+        pct: 26
+      - name: "fruit-only berry jam"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 24
+    manganese: 16
+  processing:
+    minimallyProcessedPct: 82.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.74
+    ratios:
+      oligos: 0.209
+      fructose: 3.635
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.033
+      gos_g: 0.029
+      excessFructose_g: 0.545
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a baking tray with baking paper.
+2. Whisk the honey and applesauce together in a bowl until smooth.
+3. Add the oat flour, oats, tapioca starch, baking powder and cinnamon and stir to a soft dough, adding a little more oat flour if it is too sticky to shape.
+4. Roll rounded tablespoons of dough into balls, set them on the tray and flatten them slightly. Press a hollow into the centre of each with your thumb or the back of a teaspoon.
+5. Fill each hollow with a little jam.
+6. Bake for 12–14 minutes, until the edges are just turning golden. Cool for a few minutes on the tray before eating.
+
+## Tips
+
+- To make the jam yourself, simmer 75 g mixed berries with 1 tsp tapioca or arrowroot starch and 2 tbsp honey, stirring, until thick, then let it cool.

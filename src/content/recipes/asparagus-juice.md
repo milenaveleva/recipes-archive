@@ -1,0 +1,129 @@
+---
+title: Asparagus Juice
+description: Fresh asparagus spears run through a juicer and strained into a single green glass.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/asparagus-juice.jpg
+imageAlt: Asparagus Juice
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/asparagus-juice
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 450 g asparagus spears
+    quantity: 450
+    unit: g
+    item: asparagus spears
+    grams: 450
+    fdcId: 168389
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 48
+    energyKj: 203
+    protein_g: 6.5
+    fat_g: 0.4
+    satFat_g: 0.1
+    carbs_g: 6.1
+    fiber_g: 0.8
+    sugar_g: 5.6
+    sodium_mg: 6
+    availableCarb_g: 5
+  glycemic:
+    gi: 11
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: -8
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 248.9
+    nr: 273.7
+    lim: 24.8
+    penalties:
+      satFat: 1.2
+      freeSugar: 23
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "asparagus spears"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 103
+    copper: 63
+    folate: 39
+    thiamin: 35
+    iron: 35
+    riboflavin: 32
+    vitE: 22
+    manganese: 21
+    vitC: 18
+    niacin: 18
+    pantothenicAcid: 16
+    vitB6: 16
+    zinc: 15
+    vitA: 13
+    potassium: 13
+    phosphorus: 12
+    selenium: 12
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 31.907
+    ratios:
+      oligos: 27.774
+      fructose: 6.93
+      polyols: 1.336
+      lactose: 0
+    perServing:
+      fructan_g: 5.555
+      gos_g: 0
+      excessFructose_g: 1.04
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.267
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Feed the asparagus through a juicer, strain the juice and serve.

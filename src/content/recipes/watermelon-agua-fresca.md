@@ -1,0 +1,150 @@
+---
+title: Watermelon Agua Fresca
+description: Freshly pressed watermelon juice brightened with lime and lightly sweetened with honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/watermelon-aqua-fresca-3.jpg
+imageAlt: Watermelon Agua Fresca
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/watermelon-agua-fresca
+servings: 4
+prepTime: PT15M
+totalTime: PT15M
+cuisine: Mexican
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2.7 kg seedless watermelon flesh, roughly chopped
+    quantity: 2.7
+    unit: kg
+    item: seedless watermelon flesh
+    note: roughly chopped
+    grams: 2700
+    fdcId: 167765
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: 60 ml lime juice, freshly squeezed
+    quantity: 60
+    unit: ml
+    item: lime juice
+    note: freshly squeezed
+    grams: 62
+    milliliters: 60
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 3 tbsp raw honey (optional)
+    quantity: 3
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 63.6
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 183
+    energyKj: 765
+    protein_g: 2.8
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 46.5
+    fiber_g: 0.3
+    sugar_g: 40.9
+    sodium_mg: 5
+    availableCarb_g: 45.1
+  glycemic:
+    gi: 52
+    gl: 24
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: C
+    points: 4
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 9
+    nr: 54.1
+    lim: 45.1
+    penalties:
+      satFat: 0.2
+      freeSugar: 44.8
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "seedless watermelon flesh"
+        pct: 71
+      - name: "raw honey"
+        pct: 26
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 45
+    copper: 21
+    pantothenicAcid: 20
+    vitA: 14
+    vitB6: 14
+    thiamin: 12
+    magnesium: 11
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 67.126
+    ratios:
+      oligos: 6.804
+      fructose: 58.378
+      polyols: 5.346
+      lactose: 0
+    perServing:
+      fructan_g: 1.361
+      gos_g: 0
+      excessFructose_g: 8.757
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 1.069
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Run the watermelon through a juicer and pour the juice into a jug.
+2. Stir in the lime juice and honey, taste and add a little more of either if needed.
+3. Serve straight away over ice or chill until needed.
+
+## Tips
+
+- No juicer? Blend everything until smooth, then strain through a fine sieve.

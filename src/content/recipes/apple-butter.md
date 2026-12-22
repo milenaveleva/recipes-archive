@@ -1,0 +1,182 @@
+---
+title: Apple Butter
+description: Red apples, apple juice and warm spices cooked low and slow until dark and thick, then blended into a smooth spread.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/apple-butter-recipe.jpg
+imageAlt: Apple Butter
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/apple-butter
+servings: 12
+prepTime: PT20M
+cookTime: PT10H
+totalTime: PT10H20M
+cuisine: American
+course: Condiment
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 12 medium red apples, cored and roughly chopped
+    quantity: 12
+    unit: medium
+    item: red apples
+    note: cored and roughly chopped
+    grams: 2160
+    fdcId: 171688
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 240 ml apple juice, unsweetened
+    quantity: 240
+    unit: ml
+    item: apple juice
+    note: unsweetened
+    grams: 251.6
+    milliliters: 240
+    fdcId: 173933
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 30 ml fresh lemon juice
+    quantity: 30
+    unit: ml
+    item: fresh lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1½ tsp ground cinnamon
+    quantity: 1.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 3.9
+    milliliters: 7.39338
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp ground cloves
+    quantity: 0.5
+    unit: tsp
+    item: ground cloves
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171321
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp ground nutmeg
+    quantity: 0.5
+    unit: tsp
+    item: ground nutmeg
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp alcohol-free vanilla extract
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 106
+    energyKj: 445
+    protein_g: 0.5
+    fat_g: 0.4
+    satFat_g: 0.1
+    carbs_g: 27.8
+    fiber_g: 4.6
+    sugar_g: 20.8
+    sodium_mg: 3
+    availableCarb_g: 21.9
+  glycemic:
+    gi: 39
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 31
+    nr: 35.4
+    lim: 4.4
+    penalties:
+      satFat: 0.4
+      freeSugar: 3.9
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "red apples"
+        pct: 88
+      - name: "apple juice"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 90.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 48.969
+    ratios:
+      oligos: 0.005
+      fructose: 45.994
+      polyols: 2.974
+      lactose: 0
+    perServing:
+      fructan_g: 0.001
+      gos_g: 0
+      excessFructose_g: 6.899
+      lactose_g: 0
+      sorbitol_g: 0.595
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put everything in a slow cooker on its lowest setting and cook for 10–12 hours, until the apples are dark and much reduced.
+2. Blend until smooth, in a blender or with a stick blender in the pot.
+3. For a thicker spread, simmer uncovered in a saucepan for another 15–20 minutes, stirring often.
+4. Cool, spoon into jars and keep in the fridge.
+
+## Tips
+
+- Without a slow cooker, cook it in a heavy saucepan over the lowest heat for 8–10 hours, stirring occasionally.
+- A split vanilla pod can replace the extract; remove it before blending.

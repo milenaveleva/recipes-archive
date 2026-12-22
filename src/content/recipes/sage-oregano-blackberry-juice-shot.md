@@ -1,0 +1,184 @@
+---
+title: Sage, Oregano & Blackberry Juice Shot
+description: A small, deeply herbal green shot pressed from sage, oregano, wheatgrass, yellow squash and berries, with a pinch of spirulina.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Wisdom-and-Intuition-Stabilizer.jpg
+imageAlt: Sage, Oregano & Blackberry Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/wisdom-and-intuition-stabilizer#2
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 9 g wild blueberries, fresh or thawed
+    quantity: 9
+    unit: g
+    item: wild blueberries
+    note: fresh or thawed
+    grams: 9
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 36 g blackberries, fresh or thawed
+    quantity: 36
+    unit: g
+    item: blackberries
+    note: fresh or thawed
+    grams: 36
+    fdcId: 173946
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 8 g sage, fresh
+    quantity: 8
+    unit: g
+    item: sage
+    note: fresh
+    grams: 8
+    fdcId: 82011069
+    matchConfidence: high
+    cooking: raw
+  - raw: 8 g oregano, fresh
+    quantity: 8
+    unit: g
+    item: oregano
+    note: fresh
+    grams: 8
+    fdcId: 9000119
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g fresh wheatgrass
+    quantity: 10
+    unit: g
+    item: fresh wheatgrass
+    grams: 10
+    fdcId: 9000179
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 65 g yellow squash, chopped
+    quantity: 65
+    unit: g
+    item: yellow squash
+    note: chopped
+    grams: 65
+    fdcId: 2685569
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: ¼ tsp spirulina powder
+    quantity: 0.25
+    unit: tsp
+    item: spirulina powder
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 170495
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 26
+    energyKj: 111
+    protein_g: 1.6
+    fat_g: 0.5
+    satFat_g: 0.1
+    carbs_g: 4.9
+    fiber_g: 1.5
+    sugar_g: 1.8
+    sodium_mg: 6
+    availableCarb_g: 3.4
+  glycemic:
+    gi: 23
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: -5
+    category: beverage
+    version: "2023"
+    coverage: 0.55
+  inflammation:
+    score: -1.8
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 201
+    nr: 229.8
+    lim: 28.7
+    penalties:
+      satFat: 4.4
+      freeSugar: 23.3
+      sodium: 1
+    coverage: 0.55
+    energySources:
+      - name: "blackberries"
+        pct: 30
+      - name: "yellow squash"
+        pct: 28
+      - name: "wild blueberries"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 29
+    vitC: 20
+    copper: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.766
+    ratios:
+      oligos: 0.33
+      fructose: 1.296
+      polyols: 4.304
+      lactose: 0
+    perServing:
+      fructan_g: 0.066
+      gos_g: 0
+      excessFructose_g: 0.194
+      lactose_g: 0
+      sorbitol_g: 0.861
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Feed the wild blueberries, blackberries, sage, oregano, wheatgrass and squash through a juicer in that order.
+2. Stir the spirulina into the juice, pour into a small glass and drink straight away.
+
+## Tips
+
+- 1 tsp pure wild blueberry juice or powder can replace the berries; stir it in with the spirulina.
+- 2 tsp thawed frozen wheatgrass juice can replace the fresh wheatgrass; stir it in at the end.
+- Without wild blueberries, add three or four extra blackberries.

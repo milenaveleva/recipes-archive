@@ -1,0 +1,261 @@
+---
+title: Fat-Free Gingerbread Cake
+description: A dark, oil-free gingerbread traybake spiced with cinnamon, ginger, clove, nutmeg and cardamom, glazed with honey and scattered with pomegranate.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/fat-free-gingerbread-cake.jpg
+imageAlt: Fat-Free Gingerbread Cake
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/fat-free-gingerbread-cake
+servings: 6
+cookTime: PT40M
+totalTime: PT40M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 cups gluten-free oat flour
+    quantity: 2
+    unit: cups
+    item: gluten-free oat flour
+    grams: 208
+    milliliters: 473.176
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 cup brown rice flour
+    quantity: 1
+    unit: cup
+    item: brown rice flour
+    grams: 158
+    milliliters: 236.588
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 cup raw honey
+    quantity: 1
+    unit: cup
+    item: raw honey
+    grams: 339
+    milliliters: 236.588
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp baking powder
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking soda
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 1½ tsp ground cinnamon
+    quantity: 1.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 3.9
+    milliliters: 7.39338
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1½ tsp ground ginger
+    quantity: 1.5
+    unit: tsp
+    item: ground ginger
+    grams: 2.6
+    milliliters: 7.39338
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp ground cloves
+    quantity: 0.25
+    unit: tsp
+    item: ground cloves
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 171321
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp ground nutmeg
+    quantity: 0.25
+    unit: tsp
+    item: ground nutmeg
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp ground cardamom
+    quantity: 0.25
+    unit: tsp
+    item: ground cardamom
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1¼ cups water
+    quantity: 1.25
+    unit: cups
+    item: water
+    grams: 296.3
+    milliliters: 295.735
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: ½ cup applesauce, unsweetened
+    quantity: 0.5
+    unit: cup
+    item: applesauce
+    note: unsweetened
+    grams: 122
+    milliliters: 118.294
+    fdcId: 85000628
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp raw honey, to glaze
+    quantity: 3
+    unit: tbsp
+    item: raw honey
+    note: to glaze
+    grams: 63
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 g pomegranate seeds, to serve (optional)
+    quantity: 45
+    unit: g
+    item: pomegranate seeds, to serve
+    note: optional
+    grams: 45
+    fdcId: 169134
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 463
+    energyKj: 1936
+    protein_g: 7.4
+    fat_g: 4.1
+    satFat_g: 0.8
+    carbs_g: 104.7
+    fiber_g: 4.7
+    sugar_g: 58.7
+    sodium_mg: 13
+    availableCarb_g: 100
+  glycemic:
+    gi: 62
+    gl: 62
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 75
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.08
+  balance:
+    score: 1
+    band: poor
+    nrf: -6.7
+    nr: 18.3
+    lim: 25
+    penalties:
+      satFat: 0.9
+      freeSugar: 24
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 44
+      - name: "gluten-free oat flour"
+        pct: 30
+      - name: "brown rice flour"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 124
+    copper: 29
+    thiamin: 24
+    phosphorus: 24
+    selenium: 23
+    magnesium: 20
+    zinc: 18
+    vitB6: 14
+    niacin: 13
+    iron: 13
+  processing:
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 28.937
+    ratios:
+      oligos: 0.865
+      fructose: 28.504
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 0.13
+      gos_g: 0.125
+      excessFructose_g: 4.276
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a 23 cm square pan with baking paper.
+2. Whisk the oat flour, rice flour, baking powder, baking soda and all the spices together in a large bowl.
+3. In a second bowl stir the water, applesauce and the cup of honey together.
+4. Pour the wet mixture into the dry gradually, stirring all the time, until you have a smooth batter. Spread it evenly in the pan.
+5. Bake for about 40 minutes, until a skewer comes out clean. Cool in the pan for 10 minutes, then on a rack.
+6. Brush the cold cake generously with the glazing honey, slice, and top each piece with a few pomegranate seeds.

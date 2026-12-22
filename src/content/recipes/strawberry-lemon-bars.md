@@ -1,0 +1,272 @@
+---
+title: Strawberry Lemon Bars
+description: An almond shortbread base spread with lemony strawberry chia jam and finished with a walnut-coconut crumble.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/strawberry-bars-recipe.jpg
+imageAlt: Strawberry Lemon Bars
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/strawberry-lemon-bars
+servings: 9
+prepTime: PT25M
+cookTime: PT40M
+totalTime: PT1H5M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 380 g strawberries, hulled and quartered
+    group: Jam
+    quantity: 380
+    unit: g
+    item: strawberries
+    note: hulled and quartered
+    grams: 380
+    fdcId: 167762
+    matchConfidence: high
+    cooking: boiled
+  - raw: 45 ml lemon juice
+    group: Jam
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp lemon zest
+    group: Jam
+    quantity: 1
+    unit: tsp
+    item: lemon zest
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ cup raw honey
+    group: Jam
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 30 g chia seeds
+    group: Jam
+    quantity: 30
+    unit: g
+    item: chia seeds
+    grams: 30
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cups almond flour
+    group: Base
+    quantity: 2
+    unit: cups
+    item: almond flour
+    grams: 224
+    milliliters: 473.176
+    fdcId: 91006087
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    group: Base
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ tsp salt
+    group: Base
+    quantity: 0.25
+    unit: tsp
+    item: salt
+    grams: 1.5
+    milliliters: 1.23223
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp water
+    group: Base
+    quantity: 1
+    unit: tbsp
+    item: water
+    grams: 14.8
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 100 g walnuts
+    group: Crumb
+    quantity: 100
+    unit: g
+    item: walnuts
+    grams: 100
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 40 g shredded coconut, unsweetened
+    group: Crumb
+    quantity: 40
+    unit: g
+    item: shredded coconut
+    note: unsweetened
+    grams: 40
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp raw honey
+    group: Crumb
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp extra virgin olive oil
+    group: Crumb
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ tsp salt
+    group: Crumb
+    quantity: 0.25
+    unit: tsp
+    item: salt
+    grams: 1.5
+    milliliters: 1.23223
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 363
+    energyKj: 1520
+    protein_g: 8.5
+    fat_g: 28.3
+    satFat_g: 4.9
+    carbs_g: 23.4
+    fiber_g: 6
+    sugar_g: 15.5
+    sodium_mg: 132
+    availableCarb_g: 17.3
+  glycemic:
+    gi: 48
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 81
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 29
+    nr: 43.7
+    lim: 14.7
+    penalties:
+      satFat: 6.7
+      freeSugar: 6.4
+      sodium: 1.6
+    coverage: 1
+    energySources:
+      - name: "almond flour"
+        pct: 42
+      - name: "walnuts"
+        pct: 22
+      - name: "raw honey"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 60
+    manganese: 55
+    vitE: 48
+    magnesium: 25
+    vitC: 22
+    riboflavin: 16
+    phosphorus: 14
+    zinc: 13
+    iron: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.884
+    ratios:
+      oligos: 1.084
+      fructose: 6.192
+      polyols: 0.15
+      lactose: 0
+    perServing:
+      fructan_g: 0.244
+      gos_g: 0.08
+      excessFructose_g: 0.929
+      lactose_g: 0
+      sorbitol_g: 0.03
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
+---
+
+## Method
+
+1. Simmer the strawberries, lemon juice, zest and honey in a saucepan over medium-high heat for 10–15 minutes until the fruit collapses. Crush it lightly with a wooden spoon, take it off the heat, stir in the chia seeds and let it cool and thicken.
+2. Heat the oven to 180°C (350°F). Pulse the almond flour, olive oil and salt in a food processor to fine crumbs, then add the water with the motor running until a dough forms.
+3. Press the dough firmly and evenly into a 23 cm square tin lined with parchment and bake for 10–12 minutes until golden. Let it cool.
+4. Pulse the walnuts, coconut, honey, olive oil and salt into a fine crumble.
+5. Spread the jam over the cooled base, scatter the crumble on top and bake for 12–15 minutes more until golden. Cool completely before cutting into bars.

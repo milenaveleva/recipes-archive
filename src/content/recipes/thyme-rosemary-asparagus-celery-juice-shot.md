@@ -1,0 +1,182 @@
+---
+title: Thyme, Rosemary, Asparagus & Celery Juice Shot
+description: A savoury green shot pressed from fresh thyme and rosemary, asparagus, Brussels sprouts, celery and a little garlic.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Exposure-to-Pathogens.jpg
+imageAlt: Thyme, Rosemary, Asparagus & Celery Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/pathogen-exposure#2
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 6 sprigs thyme, fresh
+    quantity: 6
+    unit: sprigs
+    item: thyme
+    note: fresh
+    grams: 3
+    fdcId: 173470
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 sprigs rosemary, fresh
+    quantity: 2
+    unit: sprigs
+    item: rosemary
+    note: fresh
+    grams: 2
+    fdcId: 173473
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 small clove garlic (optional)
+    quantity: 1
+    unit: small
+    item: clove garlic
+    note: optional
+    grams: 2
+    fdcId: 169230
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: 2 medium asparagus spears
+    quantity: 2
+    unit: medium
+    item: asparagus spears
+    grams: 30
+    fdcId: 168389
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: 2 Brussels sprouts
+    quantity: 2
+    item: Brussels sprouts
+    grams: 38
+    fdcId: 170383
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 1 stalk celery
+    quantity: 1
+    unit: stalk
+    item: celery
+    grams: 40
+    fdcId: 169988
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 23
+    energyKj: 98
+    protein_g: 2
+    fat_g: 0.3
+    satFat_g: 0.1
+    carbs_g: 3.6
+    fiber_g: 1
+    sugar_g: 1.7
+    sodium_mg: 24
+    availableCarb_g: 2.3
+  glycemic:
+    gi: 14
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: -7
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.19
+  balance:
+    score: 10
+    band: excellent
+    nrf: 229.6
+    nr: 249.8
+    lim: 20.2
+    penalties:
+      satFat: 2.2
+      freeSugar: 13.6
+      sodium: 4.5
+    coverage: 1
+    energySources:
+      - name: "Brussels sprouts"
+        pct: 42
+      - name: "thyme"
+        pct: 14
+      - name: "asparagus spears"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 50
+    vitC: 42
+    folate: 10
+    copper: 10
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.933
+    ratios:
+      oligos: 3.289
+      fructose: 0.483
+      polyols: 0.805
+      lactose: 0
+    perServing:
+      fructan_g: 0.651
+      gos_g: 0.007
+      excessFructose_g: 0.073
+      lactose_g: 0
+      sorbitol_g: 0.04
+      mannitol_g: 0.282
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Feed the thyme, rosemary, garlic, asparagus, Brussels sprouts and celery through a juicer one after another; strip the leaves from any woody herb stems first.
+2. Pour into a small glass and drink straight away.

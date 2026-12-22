@@ -1,0 +1,176 @@
+---
+title: Garlic & Herb Peas
+description: Steamed sweet peas tossed with onion and garlic powder, fresh dill and lemon.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/garlic-and-herb-peas.jpg
+imageAlt: Garlic & Herb Peas
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/garlic-and-herb-peas
+servings: 2
+cookTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Side Dish
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 400 g peas, fresh or frozen
+    quantity: 400
+    unit: g
+    item: peas
+    note: fresh or frozen
+    grams: 400
+    fdcId: 170419
+    matchConfidence: high
+    cooking: steamed
+  - raw: 2 tsp onion powder
+    quantity: 2
+    unit: tsp
+    item: onion powder
+    grams: 4.6
+    milliliters: 9.85784
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp garlic powder
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 g dill, fresh, finely chopped
+    quantity: 2
+    unit: g
+    item: dill
+    note: fresh, finely chopped
+    grams: 2
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml freshly squeezed lemon juice
+    quantity: 15
+    unit: ml
+    item: freshly squeezed lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 175
+    energyKj: 731
+    protein_g: 11.3
+    fat_g: 0.9
+    satFat_g: 0.2
+    carbs_g: 31.9
+    fiber_g: 11.9
+    sugar_g: 11.8
+    sodium_mg: 13
+    availableCarb_g: 20
+  glycemic:
+    gi: 37
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: A
+    points: -9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.19
+  balance:
+    score: 9
+    band: excellent
+    nrf: 117.1
+    nr: 118.1
+    lim: 1
+    penalties:
+      satFat: 0.4
+      freeSugar: 0.2
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "peas"
+        pct: 93
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 80
+    thiamin: 42
+    copper: 42
+    vitK: 37
+    manganese: 36
+    folate: 29
+    niacin: 25
+    zinc: 24
+    riboflavin: 20
+    vitB6: 20
+    phosphorus: 18
+    iron: 17
+    magnesium: 17
+    choline: 11
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.719
+    ratios:
+      oligos: 12.812
+      fructose: 3.814
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 2.406
+      gos_g: 0.157
+      excessFructose_g: 0.572
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the peas in a covered basket over boiling water for 3–5 minutes until bright green and tender.
+2. Tip them into a bowl with the onion powder, garlic powder, dill and lemon juice and toss well.
+3. Serve straight away.
+
+## Tips
+
+- For mushy peas, pulse them briefly in a food processor.
+- 1 tbsp dried dill can replace the fresh.

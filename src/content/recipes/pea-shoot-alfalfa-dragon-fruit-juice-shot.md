@@ -1,0 +1,169 @@
+---
+title: Pea Shoot, Alfalfa & Dragon Fruit Juice Shot
+description: A small, bright juice shot of pea shoots, alfalfa sprouts, red dragon fruit, asparagus and celery with a touch of ginger.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Burnout-Stabilizer.jpg
+imageAlt: Pea Shoot, Alfalfa & Dragon Fruit Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/burnout-stabilizer
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 5 g piece fresh ginger
+    quantity: 5
+    unit: g
+    item: piece fresh ginger
+    grams: 5
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g pea shoots
+    quantity: 20
+    unit: g
+    item: pea shoots
+    grams: 20
+    fdcId: 89034236
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g alfalfa sprouts
+    quantity: 20
+    unit: g
+    item: alfalfa sprouts
+    grams: 20
+    fdcId: 168384
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g red dragon fruit, fresh or thawed
+    quantity: 40
+    unit: g
+    item: red dragon fruit
+    note: fresh or thawed
+    grams: 40
+    fdcId: 81007111
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 medium asparagus spears
+    quantity: 2
+    unit: medium
+    item: asparagus spears
+    grams: 32
+    fdcId: 168389
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ celery stalk
+    quantity: 0.5
+    item: celery stalk
+    grams: 20
+    fdcId: 169988
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 43
+    energyKj: 180
+    protein_g: 3
+    fat_g: 0.5
+    satFat_g: 0.1
+    carbs_g: 8.3
+    fiber_g: 2.6
+    sugar_g: 4.1
+    sodium_mg: 20
+    availableCarb_g: 5.5
+  glycemic:
+    gi: 49
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: -6
+    category: beverage
+    version: "2023"
+    coverage: 0.85
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 10
+    band: excellent
+    nrf: 158.3
+    nr: 161
+    lim: 2.8
+    penalties:
+      satFat: 0.7
+      freeSugar: 0
+      sodium: 2.1
+    coverage: 1
+    energySources:
+      - name: "red dragon fruit"
+        pct: 48
+      - name: "asparagus spears"
+        pct: 15
+      - name: "alfalfa sprouts"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 21
+    copper: 14
+    folate: 12
+    iron: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.703
+    ratios:
+      oligos: 3.188
+      fructose: 1.885
+      polyols: 1.144
+      lactose: 0
+    perServing:
+      fructan_g: 0.632
+      gos_g: 0.006
+      excessFructose_g: 0.283
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.229
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Juice the ingredients one at a time in the order listed.
+2. Pour into a small glass and drink.
+
+## Tips
+
+- Grapefruit can replace the dragon fruit, and any sprouts or microgreens (broccoli, clover, sunflower) can replace the pea shoots or alfalfa; radish or mustard sprouts make it very spicy.

@@ -1,0 +1,218 @@
+---
+title: Strawberry Banana Bread
+description: An oil-free banana loaf made with oat flour and honey, with chopped strawberries folded through and sliced berries on top.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/strawberry-banana-bread-fat-free.jpg
+imageAlt: Strawberry Banana Bread
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/fat-free-strawberry-banana-bread
+servings: 4
+cookTime: PT55M
+totalTime: PT55M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 medium ripe bananas
+    quantity: 3
+    unit: medium
+    item: ripe bananas
+    grams: 354
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: ⅓ cup raw honey
+    quantity: 0.333
+    unit: cup
+    item: raw honey
+    grams: 113
+    milliliters: 78.783804
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ cup raw honey
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp alcohol-free vanilla extract
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: baked
+  - raw: ⅓ cup water
+    quantity: 0.333
+    unit: cup
+    item: water
+    grams: 78.9
+    milliliters: 78.783804
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 2½ cups gluten-free oat flour
+    quantity: 2.5
+    unit: cups
+    item: gluten-free oat flour
+    grams: 260
+    milliliters: 591.47
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking powder
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp baking soda
+    quantity: 0.5
+    unit: tsp
+    item: baking soda
+    grams: 2.5
+    milliliters: 2.46446
+    fdcId: 175040
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 125 g strawberries, roughly chopped
+    quantity: 125
+    unit: g
+    item: strawberries
+    note: roughly chopped
+    grams: 125
+    fdcId: 167762
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 strawberries, thinly sliced, to top (optional)
+    quantity: 2
+    item: strawberries, thinly sliced, to top
+    note: optional
+    grams: 24
+    fdcId: 167762
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 508
+    energyKj: 2125
+    protein_g: 10.9
+    fat_g: 6.3
+    satFat_g: 1.2
+    carbs_g: 107.2
+    fiber_g: 7.4
+    sugar_g: 53.9
+    sodium_mg: 17
+    availableCarb_g: 99.8
+  glycemic:
+    gi: 58
+    gl: 58
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 61
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 12.3
+    nr: 29.5
+    lim: 17.3
+    penalties:
+      satFat: 1.1
+      freeSugar: 16
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "gluten-free oat flour"
+        pct: 52
+      - name: "raw honey"
+        pct: 30
+      - name: "ripe bananas"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 132
+    selenium: 43
+    copper: 43
+    thiamin: 32
+    phosphorus: 32
+    magnesium: 29
+    vitC: 27
+    vitB6: 24
+    zinc: 22
+    iron: 18
+    potassium: 15
+    riboflavin: 13
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.716
+    ratios:
+      oligos: 2.942
+      fructose: 18.244
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.529
+      gos_g: 0.203
+      excessFructose_g: 2.737
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a loaf tin with baking paper.
+2. Mash the bananas in a large bowl; a few lumps are fine. Stir in the honey, vanilla and water.
+3. Add the oat flour, baking powder and baking soda and mix to a smooth batter, then gently fold in the chopped strawberries.
+4. Scrape into the tin and lay the sliced strawberries on top.
+5. Bake for 45–55 minutes, until golden and a skewer comes out clean. Cool before slicing.
+6. Best fresh; keeps airtight at room temperature for 1–2 days.

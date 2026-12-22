@@ -1,0 +1,153 @@
+---
+title: Watermelon Lime Granita
+description: Blended watermelon and lime frozen in a shallow dish and raked with a fork into crunchy, sparkling ice crystals.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/watermelon-granita-recipe.jpg
+imageAlt: Watermelon Lime Granita
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/watermelon-granita
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Italian
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 900 g watermelon, chopped
+    quantity: 900
+    unit: g
+    item: watermelon
+    note: chopped
+    grams: 900
+    fdcId: 167765
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 ml lime juice
+    quantity: 60
+    unit: ml
+    item: lime juice
+    grams: 61.4
+    milliliters: 60
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1/2 tbsp lime zest
+    quantity: 0.5
+    unit: tbsp
+    item: lime zest
+    grams: 3
+    milliliters: 7.3934
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+    prep: blended
+  - raw: 1/4 cup raw honey (optional)
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    note: optional
+    grams: 84.8
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 137
+    energyKj: 571
+    protein_g: 1.5
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 35.9
+    fiber_g: 1.1
+    sugar_g: 31.7
+    sodium_mg: 3
+    availableCarb_g: 34.3
+  glycemic:
+    gi: 54
+    gl: 19
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 11.6
+    nr: 42.9
+    lim: 31.3
+    penalties:
+      satFat: 0.1
+      freeSugar: 31
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "watermelon"
+        pct: 49
+      - name: "raw honey"
+        pct: 47
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 27
+    copper: 12
+    pantothenicAcid: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 38.492
+    ratios:
+      oligos: 3.457
+      fructose: 34.064
+      polyols: 2.7
+      lactose: 0
+    perServing:
+      fructan_g: 0.691
+      gos_g: 0
+      excessFructose_g: 5.11
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.54
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the watermelon, lime juice, zest and honey until smooth.
+2. Pour into a shallow glass or ceramic dish and freeze for 2 hours.
+3. Scrape and break up the ice with a fork every 30 minutes until the whole dish is a fluffy mass of crystals.
+4. Serve at once, or keep covered in the freezer and fork it through again before serving.

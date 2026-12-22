@@ -1,0 +1,322 @@
+---
+title: Raw "Stir-Fry"
+description: Finely cut broccoli, mushrooms, cabbage, peppers and snap peas marinated in a blended pineapple, lime, mango and ginger sauce until tender.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/Raw-Stir-Fry.jpg
+imageAlt: Raw "Stir-Fry"
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/raw-stir-fry
+servings: 2
+prepTime: PT25M
+totalTime: PT25M
+cuisine: Asian
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 60 ml pineapple juice
+    group: Sauce
+    quantity: 60
+    unit: ml
+    item: pineapple juice
+    grams: 63.5
+    milliliters: 60
+    fdcId: 169947
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml freshly squeezed lime juice
+    group: Sauce
+    quantity: 60
+    unit: ml
+    item: freshly squeezed lime juice
+    grams: 61.4
+    milliliters: 60
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    group: Sauce
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ cup mango, diced
+    group: Sauce
+    quantity: 0.25
+    unit: cup
+    item: mango
+    note: diced
+    grams: 41
+    milliliters: 59.147
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g fresh ginger
+    group: Sauce
+    quantity: 5
+    unit: g
+    item: fresh ginger
+    grams: 5
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic
+    group: Sauce
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp dulse flakes (optional)
+    group: Sauce
+    quantity: 1
+    unit: tsp
+    item: dulse flakes
+    note: optional
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 82020988
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp cayenne pepper
+    group: Sauce
+    quantity: 0.25
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 cup broccoli, finely chopped
+    group: Vegetables
+    quantity: 1
+    unit: cup
+    item: broccoli
+    note: finely chopped
+    grams: 91
+    milliliters: 236.588
+    fdcId: 170379
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 cup mushrooms, thinly sliced
+    group: Vegetables
+    quantity: 1
+    unit: cup
+    item: mushrooms
+    note: thinly sliced
+    grams: 70
+    milliliters: 236.588
+    fdcId: 169251
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 cup red cabbage, finely shaved
+    group: Vegetables
+    quantity: 1
+    unit: cup
+    item: red cabbage
+    note: finely shaved
+    grams: 70
+    milliliters: 236.588
+    fdcId: 169977
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 cup red bell pepper, very thinly sliced
+    group: Vegetables
+    quantity: 1
+    unit: cup
+    item: red bell pepper
+    note: very thinly sliced
+    grams: 92
+    milliliters: 236.588
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ cup sugar snap peas, thinly sliced
+    group: Vegetables
+    quantity: 0.5
+    unit: cup
+    item: sugar snap peas
+    note: thinly sliced
+    grams: 32
+    milliliters: 118.294
+    fdcId: 170010
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ cup carrot, very thinly sliced
+    group: Vegetables
+    quantity: 0.5
+    unit: cup
+    item: carrot
+    note: very thinly sliced
+    grams: 64
+    milliliters: 118.294
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ cup green onions, chopped
+    group: Vegetables
+    quantity: 0.25
+    unit: cup
+    item: green onions
+    note: chopped
+    grams: 25
+    milliliters: 59.147
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 g cilantro, fresh, chopped
+    group: Vegetables
+    quantity: 2
+    unit: g
+    item: cilantro
+    note: fresh, chopped
+    grams: 2
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 g mint, fresh, chopped
+    group: Vegetables
+    quantity: 3
+    unit: g
+    item: mint
+    note: fresh, chopped
+    grams: 3
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 179
+    energyKj: 748
+    protein_g: 4.9
+    fat_g: 0.7
+    satFat_g: 0.2
+    carbs_g: 43.6
+    fiber_g: 5.5
+    sugar_g: 30.4
+    sodium_mg: 73
+    availableCarb_g: 37.4
+  glycemic:
+    gi: 46
+    gl: 17
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 60
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.22
+  balance:
+    score: 10
+    band: excellent
+    nrf: 151.4
+    nr: 177
+    lim: 25.6
+    penalties:
+      satFat: 0.5
+      freeSugar: 23.4
+      sodium: 1.8
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 36
+      - name: "pineapple juice"
+        pct: 9
+      - name: "broccoli"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 179
+    vitK: 87
+    vitA: 47
+    copper: 32
+    manganese: 32
+    vitB6: 30
+    riboflavin: 28
+    pantothenicAcid: 27
+    folate: 26
+    niacin: 19
+    potassium: 18
+    thiamin: 17
+    vitE: 12
+    iron: 12
+    magnesium: 11
+    phosphorus: 10
+    selenium: 10
+  processing:
+    minimallyProcessedPct: 90.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.841
+    ratios:
+      oligos: 5.475
+      fructose: 11.898
+      polyols: 2.157
+      lactose: 0.096
+    perServing:
+      fructan_g: 0.997
+      gos_g: 0.098
+      excessFructose_g: 1.785
+      lactose_g: 0.096
+      sorbitol_g: 0.253
+      mannitol_g: 0.61
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the pineapple juice, lime juice, honey, mango, ginger, garlic, dulse and cayenne until smooth.
+2. Put all the vegetables and herbs in a large bowl, pour the sauce over and toss well.
+3. Cover and marinate in the fridge for at least 1 hour and up to 4 hours, stirring halfway, until the vegetables soften.
+4. Divide between two bowls and serve.
+
+## Tips
+
+- Cutting everything very thin and giving it the full marinating time is what makes the vegetables tender.
+- Rinse the mushrooms well in warm water before slicing.
+- Use freshly pressed pineapple juice or a bottled 100 % juice with nothing added.

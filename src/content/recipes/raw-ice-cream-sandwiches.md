@@ -1,0 +1,216 @@
+---
+title: Raw Ice Cream Sandwiches
+description: Chewy no-bake mulberry and date cookies sandwiching scoops of cinnamon banana and strawberry banana ice cream.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/raw-ice-cream-sandwiches-recipe.jpg
+imageAlt: Raw Ice Cream Sandwiches
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/raw-ice-cream-sandwiches
+servings: 4
+prepTime: PT30M
+totalTime: PT30M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 cup dried mulberries
+    group: Cookies
+    quantity: 1
+    unit: cup
+    item: dried mulberries
+    grams: 140
+    milliliters: 236.588
+    fdcId: 9000150
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 cup Medjool dates, pitted and tightly packed
+    group: Cookies
+    quantity: 1
+    unit: cup
+    item: Medjool dates
+    note: pitted and tightly packed
+    grams: 175
+    milliliters: 236.588
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: ⅓ cup shredded coconut, unsweetened, optional
+    group: Cookies
+    quantity: 0.333
+    unit: cup
+    item: shredded coconut
+    note: unsweetened, optional
+    grams: 27
+    milliliters: 78.783804
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 frozen bananas
+    group: Cinnamon banana ice cream
+    quantity: 2
+    item: frozen bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp ground cinnamon (optional)
+    group: Cinnamon banana ice cream
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    note: optional
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp warm water
+    group: Cinnamon banana ice cream
+    quantity: 2
+    unit: tbsp
+    item: warm water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 2 frozen bananas
+    group: Strawberry ice cream
+    quantity: 2
+    item: frozen bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 cup frozen strawberries
+    group: Strawberry ice cream
+    quantity: 1
+    unit: cup
+    item: frozen strawberries
+    grams: 150
+    milliliters: 236.588
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp warm water
+    group: Strawberry ice cream
+    quantity: 2
+    unit: tbsp
+    item: warm water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 397
+    energyKj: 1660
+    protein_g: 6.6
+    fat_g: 5.2
+    satFat_g: 4
+    carbs_g: 91.4
+    fiber_g: 12.9
+    sugar_g: 62.1
+    sodium_mg: 28
+    availableCarb_g: 78.6
+  glycemic:
+    gi: 53
+    gl: 42
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 71
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 67.1
+    nr: 72.5
+    lim: 5.4
+    penalties:
+      satFat: 5
+      freeSugar: 0
+      sodium: 0.3
+    coverage: 0.86
+    energySources:
+      - name: "Medjool dates"
+        pct: 31
+      - name: "dried mulberries"
+        pct: 28
+      - name: "frozen bananas"
+        pct: 26
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 145
+    manganese: 39
+    copper: 36
+    vitB6: 34
+    iron: 31
+    potassium: 22
+    pantothenicAcid: 17
+    magnesium: 16
+    niacin: 11
+    calcium: 11
+    folate: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.52
+    ratios:
+      oligos: 2.594
+      fructose: 2.174
+      polyols: 1.049
+      lactose: 0
+    perServing:
+      fructan_g: 0.504
+      gos_g: 0.031
+      excessFructose_g: 0.326
+      lactose_g: 0
+      sorbitol_g: 0.21
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Process the mulberries, dates and coconut until the mixture clumps together. Roll into balls, flatten into cookies about 6 mm thick and freeze for at least 1 hour.
+2. For each ice cream, blend its ingredients until smooth, adding the water only as needed to keep the blades turning. Pack into freezer containers and freeze for 2–3 hours, until firm.
+3. Sandwich a scoop of ice cream between two cookies and press gently. Serve straight away, or freeze for another 30 minutes for a firmer sandwich.

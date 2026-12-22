@@ -1,0 +1,160 @@
+---
+title: Festive Fruit Salad
+description: Kiwi, mandarin segments and banana tossed with jewel-like pomegranate seeds.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/festive-fruit-salad-recipe.jpg
+imageAlt: Festive Fruit Salad
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/festive-fruit-salad
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 green kiwis, peeled and sliced
+    quantity: 2
+    item: green kiwis
+    note: peeled and sliced
+    grams: 150
+    fdcId: 168153
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 mandarins, peeled and segmented
+    quantity: 3
+    item: mandarins
+    note: peeled and segmented
+    grams: 265
+    fdcId: 169105
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 medium banana, sliced
+    quantity: 1
+    unit: medium
+    item: banana
+    note: sliced
+    grams: 118
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 g pomegranate seeds
+    quantity: 45
+    unit: g
+    item: pomegranate seeds
+    grams: 45
+    fdcId: 169134
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 374
+    energyKj: 1566
+    protein_g: 5.9
+    fat_g: 2.5
+    satFat_g: 0.3
+    carbs_g: 92.7
+    fiber_g: 14.1
+    sugar_g: 62.1
+    sodium_mg: 12
+    availableCarb_g: 78.6
+  glycemic:
+    gi: 60
+    gl: 47
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 30
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.7
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 110.6
+    nr: 111.2
+    lim: 0.6
+    penalties:
+      satFat: 0.4
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "mandarins"
+        pct: 38
+      - name: "banana"
+        pct: 28
+      - name: "green kiwis"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 250
+    vitK: 57
+    copper: 52
+    vitB6: 46
+    potassium: 31
+    folate: 30
+    pantothenicAcid: 28
+    manganese: 27
+    thiamin: 23
+    magnesium: 23
+    vitE: 21
+    riboflavin: 20
+    niacin: 15
+    calcium: 12
+    phosphorus: 12
+    vitA: 11
+    choline: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.358
+    ratios:
+      oligos: 2.975
+      fructose: 9.87
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.595
+      gos_g: 0
+      excessFructose_g: 1.48
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put all the fruit in a bowl and toss gently.
+2. Serve straight away.

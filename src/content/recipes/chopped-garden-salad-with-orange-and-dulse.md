@@ -1,0 +1,227 @@
+---
+title: Chopped Garden Salad with Orange and Dulse
+description: Crisp greens, cucumber, tomato, peppers and spring onion tossed with fresh orange juice, chopped dates, avocado, herbs and a sprinkle of dulse.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/chopped-salad-recipe.jpg
+imageAlt: Chopped Garden Salad with Orange and Dulse
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/chopped-salad
+servings: 1
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 85 g mixed salad greens, chopped
+    quantity: 85
+    unit: g
+    item: mixed salad greens
+    note: chopped
+    grams: 85
+    fdcId: 84009788
+    matchConfidence: medium
+    cooking: raw
+  - raw: 260 g cucumber, chopped
+    quantity: 260
+    unit: g
+    item: cucumber
+    note: chopped
+    grams: 260
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 50 g green onions, chopped
+    quantity: 50
+    unit: g
+    item: green onions
+    note: chopped
+    grams: 50
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 360 g tomatoes, chopped
+    quantity: 360
+    unit: g
+    item: tomatoes
+    note: chopped
+    grams: 360
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp dulse flakes
+    quantity: 1
+    unit: tsp
+    item: dulse flakes
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 82020988
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml fresh orange juice
+    quantity: 45
+    unit: ml
+    item: fresh orange juice
+    grams: 47.2
+    milliliters: 45
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 Medjool dates, finely chopped (optional)
+    quantity: 2
+    item: Medjool dates, finely chopped
+    note: optional
+    grams: 48
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ avocado (optional)
+    quantity: 0.5
+    item: avocado
+    note: optional
+    grams: 70
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g yellow bell pepper, chopped (optional)
+    quantity: 150
+    unit: g
+    item: yellow bell pepper, chopped
+    note: optional
+    grams: 150
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 g dill, finely chopped, fresh, optional
+    quantity: 4
+    unit: g
+    item: dill
+    note: finely chopped, fresh, optional
+    grams: 4
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 441
+    energyKj: 1845
+    protein_g: 11.6
+    fat_g: 12.2
+    satFat_g: 2.3
+    carbs_g: 84.7
+    fiber_g: 17.1
+    sugar_g: 57.9
+    sodium_mg: 132
+    availableCarb_g: 67.5
+  glycemic:
+    gi: 34
+    gl: 23
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 56
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 148.9
+    nr: 154.6
+    lim: 5.7
+    penalties:
+      satFat: 2.6
+      freeSugar: 1.8
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "Medjool dates, finely chopped"
+        pct: 30
+      - name: "avocado"
+        pct: 25
+      - name: "tomatoes"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 344
+    vitK: 164
+    copper: 93
+    manganese: 73
+    vitB6: 72
+    folate: 66
+    potassium: 61
+    pantothenicAcid: 58
+    magnesium: 52
+    vitE: 45
+    riboflavin: 44
+    vitA: 43
+    thiamin: 39
+    niacin: 39
+    iron: 32
+    phosphorus: 26
+    zinc: 25
+    calcium: 20
+    choline: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.84
+    ratios:
+      oligos: 13.137
+      fructose: 6.175
+      polyols: 1.232
+      lactose: 0
+    perServing:
+      fructan_g: 2.55
+      gos_g: 0.078
+      excessFructose_g: 0.926
+      lactose_g: 0
+      sorbitol_g: 0.233
+      mannitol_g: 0.26
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put everything in a large bowl.
+2. Toss until well mixed and eat straight away.
+
+## Tips
+
+- Swap the dill for basil, cilantro, thyme or parsley.

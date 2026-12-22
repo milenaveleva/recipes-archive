@@ -1,0 +1,168 @@
+---
+title: Cucumber, Celery, Apple & Wild Blueberry Juice
+description: Fresh cucumber, celery and apple juice blended with wild blueberries into a deep purple drink.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/Brain-Builder-Drink.jpg
+imageAlt: Cucumber, Celery, Apple & Wild Blueberry Juice
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/brain-builder
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 medium cucumbers
+    quantity: 2
+    unit: medium
+    item: cucumbers
+    grams: 600
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 6 celery stalks
+    quantity: 6
+    item: celery stalks
+    grams: 240
+    fdcId: 169988
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: 2 medium apples
+    quantity: 2
+    unit: medium
+    item: apples
+    grams: 364
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 140 g wild blueberries, fresh or thawed frozen
+    quantity: 140
+    unit: g
+    item: wild blueberries
+    note: fresh or thawed frozen
+    grams: 140
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 236
+    energyKj: 987
+    protein_g: 4.3
+    fat_g: 1.3
+    satFat_g: 0.3
+    carbs_g: 52.9
+    fiber_g: 1.8
+    sugar_g: 42.3
+    sodium_mg: 140
+    availableCarb_g: 47.5
+  glycemic:
+    gi: 35
+    gl: 17
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 55
+  nutriScore:
+    grade: B
+    points: -1
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 18.5
+    nr: 57.6
+    lim: 39.1
+    penalties:
+      satFat: 0.7
+      freeSugar: 35.9
+      sodium: 2.6
+    coverage: 1
+    energySources:
+      - name: "apples"
+        pct: 49
+      - name: "cucumbers"
+        pct: 24
+      - name: "wild blueberries"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 140
+    vitK: 97
+    copper: 33
+    vitC: 32
+    pantothenicAcid: 31
+    potassium: 28
+    riboflavin: 23
+    vitB6: 23
+    folate: 23
+    magnesium: 21
+    thiamin: 19
+    zinc: 16
+    phosphorus: 14
+    iron: 13
+    calcium: 12
+    niacin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 68.471
+    ratios:
+      oligos: 0.059
+      fructose: 61.662
+      polyols: 6.779
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0.012
+      excessFructose_g: 9.249
+      lactose_g: 0
+      sorbitol_g: 0.732
+      mannitol_g: 1.98
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Run the cucumbers, celery and apples through a juicer.
+2. Pour the juice into a blender, add the wild blueberries and blend until smooth.
+3. Drink straight away, straining it first if you prefer it without the berry skins.
+
+## Tips
+
+- Blackberries can replace wild blueberries.
+- A tablespoon of pure wild blueberry powder or 30 ml of wild blueberry juice works in place of the whole berries.

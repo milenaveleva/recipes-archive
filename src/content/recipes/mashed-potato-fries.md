@@ -1,0 +1,278 @@
+---
+title: Mashed Potato Fries
+description: Seasoned mashed potato chilled overnight into a block, cut into chunky fries and baked until crisp, with a quick smoky barbecue sauce.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/Mashed-Potato-Fries.jpg
+imageAlt: Mashed Potato Fries
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/mashed-potato-fries
+servings: 3
+cookTime: PT1H30M
+totalTime: PT1H30M
+cuisine: American
+course: Side Dish
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1810 g potatoes, roughly chopped
+    quantity: 1810
+    unit: g
+    item: potatoes
+    note: roughly chopped
+    grams: 1810
+    fdcId: 170026
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp onion powder
+    quantity: 1
+    unit: tbsp
+    item: onion powder
+    grams: 6.9
+    milliliters: 14.7868
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp garlic powder
+    quantity: 2
+    unit: tsp
+    item: garlic powder
+    grams: 6.5
+    milliliters: 9.85784
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp paprika
+    quantity: 1
+    unit: tsp
+    item: paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp dried thyme
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: baked
+  - raw: 170 g tomato paste
+    group: Barbecue sauce (optional)
+    quantity: 170
+    unit: g
+    item: tomato paste
+    grams: 170
+    fdcId: 81017035
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 ml apple juice
+    group: Barbecue sauce (optional)
+    quantity: 80
+    unit: ml
+    item: apple juice
+    grams: 83.9
+    milliliters: 80
+    fdcId: 173933
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ cup raw honey
+    group: Barbecue sauce (optional)
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice, freshly squeezed
+    group: Barbecue sauce (optional)
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    note: freshly squeezed
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp garlic powder
+    group: Barbecue sauce (optional)
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp onion powder
+    group: Barbecue sauce (optional)
+    quantity: 1
+    unit: tsp
+    item: onion powder
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp chipotle powder
+    group: Barbecue sauce (optional)
+    quantity: 0.5
+    unit: tsp
+    item: chipotle powder
+    grams: 1.4
+    milliliters: 2.46446
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp chili powder
+    group: Barbecue sauce (optional)
+    quantity: 0.25
+    unit: tsp
+    item: chili powder
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp ground mustard seed
+    group: Barbecue sauce (optional)
+    quantity: 0.5
+    unit: tsp
+    item: ground mustard seed
+    grams: 1
+    milliliters: 2.46446
+    fdcId: 170929
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 647
+    energyKj: 2708
+    protein_g: 15.8
+    fat_g: 1
+    satFat_g: 0.2
+    carbs_g: 151.2
+    fiber_g: 16.9
+    sugar_g: 39.2
+    sodium_mg: 81
+    availableCarb_g: 134.3
+  glycemic:
+    gi: 72
+    gl: 97
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.34
+  balance:
+    score: 7
+    band: high
+    nrf: 53.3
+    nr: 63.7
+    lim: 10.5
+    penalties:
+      satFat: 0.2
+      freeSugar: 9.8
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "potatoes"
+        pct: 72
+      - name: "raw honey"
+        pct: 13
+      - name: "tomato paste"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 121
+    vitB6: 108
+    copper: 81
+    potassium: 71
+    manganese: 47
+    magnesium: 45
+    niacin: 40
+    iron: 39
+    thiamin: 38
+    pantothenicAcid: 35
+    phosphorus: 30
+    vitE: 27
+    folate: 22
+    zinc: 20
+    riboflavin: 17
+    vitK: 16
+    choline: 14
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 89.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 23.017
+    ratios:
+      oligos: 12.22
+      fructose: 16.522
+      polyols: 0.385
+      lactose: 0
+    perServing:
+      fructan_g: 2.361
+      gos_g: 0.083
+      excessFructose_g: 2.478
+      lactose_g: 0
+      sorbitol_g: 0.077
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the potatoes, covered, over about 7 cm of water for 15–18 minutes until tender. Cool for 10 minutes, then tip into a large bowl.
+2. Add the onion powder, garlic powder, paprika and thyme and mash until almost smooth; a few lumps are fine.
+3. Press the mash about 2.5 cm thick into one or two rectangular containers. Cool uncovered, then cover and refrigerate overnight.
+4. Next day, heat the oven to 220°C (430°F) and line a large baking sheet with baking paper.
+5. Turn the potato block out onto a board, cut it into thick fries and space them out on the sheet.
+6. Bake for 40 minutes, turn, and bake for another 20–30 minutes until crisp and browned all over.
+7. Whisk all the barbecue sauce ingredients until smooth and serve with the hot fries.
+
+## Tips
+
+- Homemade ketchup is a good alternative dip.

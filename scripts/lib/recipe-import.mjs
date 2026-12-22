@@ -18,6 +18,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 
+/** The schema's cooking methods, and the everyday words translations use for them. */
+const COOKING_METHODS = new Set(['raw', 'boiled', 'steamed', 'baked', 'grilled', 'fried', 'blanched', 'microwaved']);
+const COOKING_SYNONYMS = {
+  'pan-fried': 'fried', sauteed: 'fried', 'sautéed': 'fried', 'stir-fried': 'fried', 'deep-fried': 'fried',
+  roasted: 'baked', toasted: 'baked', simmered: 'boiled', stewed: 'boiled', poached: 'boiled',
+};
+
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const RECIPES = path.join(ROOT, 'src/content/recipes');
 export const IMAGES = path.join(RECIPES, 'images');
@@ -211,7 +218,9 @@ export function buildRows(en, addLib, units) {
     if (ing.grams != null && (row.grams == null || dim !== 'mass')) row.grams = ing.grams;
     if (ing.forceGrams != null) row.grams = ing.forceGrams;
     if (ing.cooking) {
-      row.cooking = ing.cooking;
+      const cooking = COOKING_SYNONYMS[ing.cooking] ?? ing.cooking;
+      if (!COOKING_METHODS.has(cooking)) throw new Error(`unknown cooking method "${ing.cooking}" on "${ing.en ?? ing.raw}"`);
+      row.cooking = cooking;
       row.userSetCooking = true;
     }
     if (ing.exclude) row.excludeFromNutrition = true;

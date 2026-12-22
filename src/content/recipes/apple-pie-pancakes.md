@@ -1,0 +1,282 @@
+---
+title: Apple Pie Pancakes
+description: Spiced oat-flour pancakes made with applesauce and almond milk, topped with warm cinnamon-and-cardamom apples and a drizzle of honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/apple-pie-pancakes-recipe.jpg
+imageAlt: Apple Pie Pancakes
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/apple-pie-pancakes
+servings: 2
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: ½ cup + 1 tbsp unsweetened almond milk
+    group: Pancakes
+    quantity: 0.5
+    unit: cup
+    item: + 1 tbsp unsweetened almond milk
+    grams: 135
+    milliliters: 118.294
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: fried
+  - raw: ⅓ cup applesauce, unsweetened
+    group: Pancakes
+    quantity: 0.333
+    unit: cup
+    item: applesauce
+    note: unsweetened
+    grams: 82
+    milliliters: 78.783804
+    fdcId: 171695
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 cup whole-grain gluten-free oat flour
+    group: Pancakes
+    quantity: 1
+    unit: cup
+    item: whole-grain gluten-free oat flour
+    grams: 100
+    milliliters: 236.588
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp raw honey
+    group: Pancakes
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ tsp ground cinnamon
+    group: Pancakes
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: fried
+  - raw: ¼ tsp ground cardamom
+    group: Pancakes
+    quantity: 0.25
+    unit: tsp
+    item: ground cardamom
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: fried
+  - raw: ⅛ tsp ground nutmeg
+    group: Pancakes
+    quantity: 0.125
+    unit: tsp
+    item: ground nutmeg
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp baking powder
+    group: Pancakes
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp raw honey, for drizzling
+    group: Pancakes
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    note: for drizzling
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 red apples, diced
+    group: Spiced apples
+    quantity: 2
+    item: red apples
+    note: diced
+    grams: 360
+    fdcId: 171688
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 ml lemon juice
+    group: Spiced apples
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ tsp ground cinnamon
+    group: Spiced apples
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ tsp ground cardamom
+    group: Spiced apples
+    quantity: 0.25
+    unit: tsp
+    item: ground cardamom
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp raw honey
+    group: Spiced apples
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp water
+    group: Spiced apples
+    quantity: 2
+    unit: tsp
+    item: water
+    grams: 9.9
+    milliliters: 9.85784
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 524
+    energyKj: 2192
+    protein_g: 8.5
+    fat_g: 5.7
+    satFat_g: 1
+    carbs_g: 118.2
+    fiber_g: 9.2
+    sugar_g: 75.5
+    sodium_mg: 66
+    availableCarb_g: 107.6
+  glycemic:
+    gi: 55
+    gl: 59
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 66
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 4.1
+    nr: 25.7
+    lim: 21.7
+    penalties:
+      satFat: 0.9
+      freeSugar: 20.2
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "whole-grain gluten-free oat flour"
+        pct: 39
+      - name: "raw honey"
+        pct: 37
+      - name: "red apples"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 111
+    copper: 37
+    phosphorus: 33
+    selenium: 32
+    thiamin: 25
+    magnesium: 22
+    zinc: 18
+    iron: 17
+    potassium: 15
+    calcium: 13
+    riboflavin: 12
+    vitC: 11
+  processing:
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 1.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 76.625
+    ratios:
+      oligos: 1.276
+      fructose: 73.286
+      polyols: 2.701
+      lactose: 0
+    perServing:
+      fructan_g: 0.207
+      gos_g: 0.171
+      excessFructose_g: 10.993
+      lactose_g: 0
+      sorbitol_g: 0.54
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Stir the almond milk and applesauce together in a jug.
+2. In a mixing bowl, whisk the oat flour, honey, cinnamon, cardamom, nutmeg and baking powder. Pour in the applesauce mixture and stir to a thick batter that still pours; loosen it with another spoonful of almond milk if needed.
+3. For the apples, put the diced apples, lemon juice, cinnamon, cardamom, honey and water in a small saucepan. Bring to a simmer and cook uncovered for 5–10 minutes until the apples are soft.
+4. Meanwhile heat a non-stick pan over medium-high heat. Spoon in a little batter per pancake and cook for 2–3 minutes a side, until browned. Repeat with the rest of the batter.
+5. Serve the pancakes hot, topped with the spiced apples and a drizzle of honey.

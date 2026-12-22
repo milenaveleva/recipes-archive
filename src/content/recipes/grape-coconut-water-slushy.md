@@ -1,0 +1,140 @@
+---
+title: Grape & Coconut Water Slushy
+description: Frozen grapes blended with coconut water into an ice-cold two-ingredient slushy.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/grape-slushy-recipe.jpg
+imageAlt: Grape & Coconut Water Slushy
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/grape-slushy
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 600 g frozen grapes
+    quantity: 600
+    unit: g
+    item: frozen grapes
+    grams: 600
+    fdcId: 174683
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 3 cups coconut water
+    quantity: 3
+    unit: cups
+    item: coconut water
+    grams: 720
+    milliliters: 709.764
+    fdcId: 170174
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 275
+    energyKj: 1152
+    protein_g: 4.8
+    fat_g: 1.2
+    satFat_g: 0.8
+    carbs_g: 67.7
+    fiber_g: 6.7
+    sugar_g: 55.8
+    sodium_mg: 384
+    availableCarb_g: 58.5
+  glycemic:
+    gi: 49
+    gl: 29
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: D
+    points: 8
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 26.9
+    nr: 49.7
+    lim: 22.8
+    penalties:
+      satFat: 1.4
+      freeSugar: 15.3
+      sodium: 6.1
+    coverage: 1
+    energySources:
+      - name: "frozen grapes"
+        pct: 75
+      - name: "coconut water"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 59
+    vitK: 37
+    riboflavin: 33
+    potassium: 31
+    manganese: 31
+    thiamin: 27
+    magnesium: 26
+    vitB6: 22
+    vitC: 20
+    iron: 12
+    phosphorus: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 24.965
+    ratios:
+      oligos: 0.917
+      fructose: 23.88
+      polyols: 0.626
+      lactose: 0
+    perServing:
+      fructan_g: 0.205
+      gos_g: 0.024
+      excessFructose_g: 3.582
+      lactose_g: 0
+      sorbitol_g: 0.125
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the frozen grapes and coconut water until smooth.
+2. Pour into glasses and serve.
+
+## Tips
+
+- With fresh rather than frozen grapes, cut the coconut water to 2 cups for a less icy drink.

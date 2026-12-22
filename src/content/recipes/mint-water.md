@@ -1,0 +1,152 @@
+---
+title: Mint Water
+description: A jug of cold water steeped for hours with plenty of fresh mint, brightened with lemon and a touch of honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/mint-tea-and-water.jpg
+imageAlt: Mint Water
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/mint-tea-and-water#2
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: International
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 50 g mint leaves, fresh
+    quantity: 50
+    unit: g
+    item: mint leaves
+    note: fresh
+    grams: 50
+    fdcId: 173475
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 950 ml water
+    quantity: 950
+    unit: ml
+    item: water
+    grams: 950
+    milliliters: 950
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 90 ml lemon juice (optional)
+    quantity: 90
+    unit: ml
+    item: lemon juice
+    note: optional
+    grams: 92.8
+    milliliters: 90
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp raw honey (optional)
+    quantity: 1
+    unit: tsp
+    item: raw honey
+    note: optional
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 42
+    energyKj: 176
+    protein_g: 0.3
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 12.3
+    fiber_g: 0.3
+    sugar_g: 8.2
+    sodium_mg: 20
+    availableCarb_g: 12
+  glycemic:
+    gi: 37
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 49
+  nutriScore:
+    grade: B
+    points: 1
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 98.9
+    nr: 140.4
+    lim: 41.4
+    penalties:
+      satFat: 0.4
+      freeSugar: 38.9
+      sodium: 2.1
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 51
+      - name: "lemon juice"
+        pct: 49
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 40
+    copper: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.219
+    ratios:
+      oligos: 0.163
+      fructose: 3.137
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.033
+      gos_g: 0
+      excessFructose_g: 0.471
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the mint leaves in a tall jug and fill it with the water.
+2. Leave it to steep for at least 2 hours, or overnight in the fridge for the strongest flavor.
+3. Stir in lemon juice and honey if you like, and pour over the leaves into glasses.
+
+## Tips
+
+- Top the jug up with up to another litre of water for a lighter mint flavor.

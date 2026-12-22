@@ -1,0 +1,180 @@
+---
+title: Watermelon, Strawberry and Ginger Lemonade
+description: Watermelon and strawberries blended with fresh ginger and lemon juice, poured over plenty of ice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/watermelon-ginger-lemonade.jpg
+imageAlt: Watermelon, Strawberry and Ginger Lemonade
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/watermelon-ginger-lemonade
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1.2 kg watermelon, cut into chunks
+    quantity: 1.2
+    unit: kg
+    item: watermelon
+    note: cut into chunks
+    grams: 1200
+    fdcId: 167765
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 150 g strawberries, hulled and halved
+    quantity: 150
+    unit: g
+    item: strawberries
+    note: hulled and halved
+    grams: 150
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 9 g fresh ginger, grated
+    quantity: 9
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 9
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 80 ml lemon juice
+    quantity: 80
+    unit: ml
+    item: lemon juice
+    grams: 82.5
+    milliliters: 80
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 tbsp raw honey (optional)
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: lemon slices, to serve
+    item: lemon slices
+    note: to serve
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 400 g ice
+    quantity: 400
+    unit: g
+    item: ice
+    grams: 400
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 124
+    energyKj: 521
+    protein_g: 2.2
+    fat_g: 0.6
+    satFat_g: 0.1
+    carbs_g: 31.7
+    fiber_g: 2.1
+    sugar_g: 25.3
+    sodium_mg: 6
+    availableCarb_g: 28.9
+  glycemic:
+    gi: 50
+    gl: 14
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: B
+    points: 2
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 8
+    band: high
+    nrf: 72
+    nr: 88.6
+    lim: 16.5
+    penalties:
+      satFat: 0.3
+      freeSugar: 16.1
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "watermelon"
+        pct: 72
+      - name: "raw honey"
+        pct: 13
+      - name: "strawberries"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 61
+    copper: 18
+    pantothenicAcid: 15
+    manganese: 12
+    vitB6: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 44.624
+    ratios:
+      oligos: 4.597
+      fructose: 38.725
+      polyols: 3.6
+      lactose: 0
+    perServing:
+      fructan_g: 0.919
+      gos_g: 0
+      excessFructose_g: 5.809
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.72
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the watermelon, strawberries, ginger, lemon juice and honey until completely smooth.
+2. Fill four glasses with ice, pour in the lemonade and add a slice of lemon to each.

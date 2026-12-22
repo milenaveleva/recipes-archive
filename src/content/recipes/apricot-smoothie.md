@@ -1,0 +1,165 @@
+---
+title: Apricot Smoothie
+description: Fresh apricots and frozen mango blended with orange juice and a date into a bright, thick smoothie.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/apricot-smoothie.jpg
+imageAlt: Apricot Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/apricot-smoothie
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 cups pitted apricots
+    quantity: 2
+    unit: cups
+    item: pitted apricots
+    grams: 310
+    milliliters: 473.176
+    fdcId: 171697
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 cup diced frozen mango
+    quantity: 1
+    unit: cup
+    item: diced frozen mango
+    grams: 165
+    milliliters: 236.588
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 Medjool date, pitted (optional)
+    quantity: 1
+    item: Medjool date, pitted
+    note: optional
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 250 ml freshly squeezed orange juice
+    quantity: 250
+    unit: ml
+    item: freshly squeezed orange juice
+    grams: 262.1
+    milliliters: 250
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 216
+    energyKj: 904
+    protein_g: 4
+    fat_g: 1.2
+    satFat_g: 0.1
+    carbs_g: 52.2
+    fiber_g: 5.5
+    sugar_g: 44.6
+    sodium_mg: 4
+    availableCarb_g: 46.7
+  glycemic:
+    gi: 47
+    gl: 22
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: D
+    points: 8
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 87.2
+    nr: 105.5
+    lim: 18.4
+    penalties:
+      satFat: 0.3
+      freeSugar: 18
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "pitted apricots"
+        pct: 34
+      - name: "freshly squeezed orange juice"
+        pct: 27
+      - name: "diced frozen mango"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 123
+    copper: 34
+    vitA: 23
+    folate: 23
+    potassium: 19
+    pantothenicAcid: 18
+    thiamin: 16
+    vitE: 15
+    vitB6: 15
+    niacin: 14
+    riboflavin: 11
+    magnesium: 11
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.636
+    ratios:
+      oligos: 2.462
+      fructose: 18.18
+      polyols: 0.225
+      lactose: 0
+    perServing:
+      fructan_g: 0.425
+      gos_g: 0.067
+      excessFructose_g: 2.727
+      lactose_g: 0
+      sorbitol_g: 0.045
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend all the ingredients until smooth and serve at once.
+
+## Tips
+
+- Frozen banana or extra apricots can replace the mango, and coconut water the orange juice.

@@ -1,0 +1,156 @@
+---
+title: Wild Blueberry Banana “Yogurt”
+description: Banana and frozen wild blueberries blended with a squeeze of lemon and chilled until thick and spoonable.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Wild-Blueberry-Yogurt.jpg
+imageAlt: Wild Blueberry Banana “Yogurt”
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/wild-blueberry-yogurt-
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 bananas
+    quantity: 2
+    item: bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 140 g frozen wild blueberries
+    quantity: 140
+    unit: g
+    item: frozen wild blueberries
+    grams: 140
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 ml lemon juice, freshly squeezed
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    note: freshly squeezed
+    grams: 5
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp vanilla extract (optional)
+    quantity: 0.5
+    unit: tsp
+    item: vanilla extract
+    note: optional
+    grams: 2.1
+    milliliters: 2.46446
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 297
+    energyKj: 1243
+    protein_g: 2.6
+    fat_g: 1
+    satFat_g: 0.3
+    carbs_g: 73.9
+    fiber_g: 12.3
+    sugar_g: 41.8
+    sodium_mg: 7
+    availableCarb_g: 61.6
+  glycemic:
+    gi: 54
+    gl: 33
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.3
+    nr: 44
+    lim: 0.7
+    penalties:
+      satFat: 0.5
+      freeSugar: 0.1
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 71
+      - name: "frozen wild blueberries"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 203
+    vitB6: 53
+    vitC: 28
+    copper: 21
+    potassium: 20
+    magnesium: 18
+    pantothenicAcid: 16
+    niacin: 15
+    riboflavin: 14
+    folate: 12
+    zinc: 12
+    thiamin: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.801
+    ratios:
+      oligos: 4.009
+      fructose: 3.583
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 0.802
+      gos_g: 0
+      excessFructose_g: 0.537
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the bananas, blueberries, lemon juice and vanilla, if using, until smooth, scraping down the jug as needed.
+2. Pour into small glasses or jars and chill for at least 3 hours, or overnight, until set.
+
+## Tips
+
+- Ground cinnamon or cardamom can take the place of the vanilla.

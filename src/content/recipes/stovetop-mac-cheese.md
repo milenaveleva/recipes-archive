@@ -1,0 +1,237 @@
+---
+title: Stovetop Mac & Cheese
+description: Elbow pasta stirred through a smooth, golden sauce of steamed potato and carrot blended with onion, garlic, paprika, oregano and turmeric.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/stovetop-mac-and-cheese.jpg
+imageAlt: Stovetop Mac & Cheese
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/stovetop-mac-and-cheese
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 medium potatoes, diced
+    quantity: 2
+    unit: medium
+    item: potatoes
+    note: diced
+    grams: 340
+    fdcId: 170026
+    matchConfidence: high
+    cooking: steamed
+  - raw: 1 medium carrot, diced
+    quantity: 1
+    unit: medium
+    item: carrot
+    note: diced
+    grams: 61
+    fdcId: 170393
+    matchConfidence: high
+    cooking: steamed
+  - raw: 1 tbsp onion powder
+    quantity: 1
+    unit: tbsp
+    item: onion powder
+    grams: 6.9
+    milliliters: 14.7868
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp garlic powder
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp paprika
+    quantity: 0.5
+    unit: tsp
+    item: paprika
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp dried oregano
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp ground turmeric
+    quantity: 0.5
+    unit: tsp
+    item: ground turmeric
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml fresh lemon juice
+    quantity: 15
+    unit: ml
+    item: fresh lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 ml vegetable broth
+    quantity: 80
+    unit: ml
+    item: vegetable broth
+    grams: 81.2
+    milliliters: 80
+    fdcId: 9000130
+    matchConfidence: high
+    cooking: raw
+    proxyOk: true
+  - raw: 320 g brown rice elbow pasta, dry
+    quantity: 320
+    unit: g
+    item: brown rice elbow pasta
+    note: dry
+    grams: 320
+    fdcId: 9000172
+    matchConfidence: high
+    cooking: boiled
+  - raw: 8 g parsley leaves, chopped, fresh, optional
+    quantity: 8
+    unit: g
+    item: parsley leaves
+    note: chopped, fresh, optional
+    grams: 8
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp red pepper flakes (optional)
+    quantity: 1
+    unit: tsp
+    item: red pepper flakes
+    note: optional
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 170932
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 381
+    energyKj: 1594
+    protein_g: 8.1
+    fat_g: 3.1
+    satFat_g: 0.1
+    carbs_g: 82.5
+    fiber_g: 4.5
+    sugar_g: 1.9
+    sodium_mg: 33
+    availableCarb_g: 78.1
+  glycemic:
+    gi: 55
+    gl: 43
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 18
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.35
+  balance:
+    score: 4
+    band: low
+    nrf: 26.4
+    nr: 27
+    lim: 0.6
+    penalties:
+      satFat: 0.1
+      freeSugar: 0.1
+      sodium: 0.4
+    coverage: 0.43
+    energySources:
+      - name: "brown rice elbow pasta"
+        pct: 77
+      - name: "potatoes"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 32
+    vitC: 20
+    vitB6: 18
+    vitA: 15
+    copper: 14
+    iron: 12
+    manganese: 12
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 99.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.052
+    ratios:
+      oligos: 4.854
+      fructose: 0.229
+      polyols: 0.167
+      lactose: 0
+    perServing:
+      fructan_g: 0.892
+      gos_g: 0.095
+      excessFructose_g: 0.034
+      lactose_g: 0
+      sorbitol_g: 0.003
+      mannitol_g: 0.031
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Set a steamer basket over about 8 cm of water, add the potatoes and carrot, cover and steam for 10–15 minutes until soft.
+2. Meanwhile, boil the pasta as the packet directs, drain and return it to the pot.
+3. Blend the steamed vegetables with the onion powder, garlic powder, paprika, oregano, turmeric, lemon juice and broth until completely smooth.
+4. Pour the sauce over the pasta and stir to coat, warming it gently over low heat if needed. Serve topped with parsley and chili flakes.
+
+## Tips
+
+- Water can replace the broth; the broth gives a fuller flavour.

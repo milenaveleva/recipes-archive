@@ -1,0 +1,216 @@
+---
+title: Fat-Free Cherry Pie
+description: A thick, glossy vanilla cherry filling set in an oil-free oat-flour crust and chilled until sliceable.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/fat-free-cherry-pie.jpg
+imageAlt: Fat-Free Cherry Pie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/fat-free-cherry-pie
+servings: 6
+cookTime: PT45M
+totalTime: PT45M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 cups gluten-free oat flour
+    group: Crust
+    quantity: 2
+    unit: cups
+    item: gluten-free oat flour
+    grams: 208
+    milliliters: 473.176
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ cup tapioca flour
+    group: Crust
+    quantity: 0.5
+    unit: cup
+    item: tapioca flour
+    grams: 60
+    milliliters: 118.294
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ cup applesauce
+    group: Crust
+    quantity: 0.5
+    unit: cup
+    item: applesauce
+    grams: 122
+    milliliters: 118.294
+    fdcId: 85000628
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp raw honey
+    group: Crust
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp raw honey
+    group: Crust
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    grams: 21
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1.1 kg cherries, pitted, fresh or frozen
+    group: Filling
+    quantity: 1.1
+    unit: kg
+    item: cherries
+    note: pitted, fresh or frozen
+    grams: 1085
+    fdcId: 171719
+    matchConfidence: high
+    cooking: baked
+  - raw: ⅓ cup plus 2 tbsp raw honey
+    group: Filling
+    quantity: 0.333
+    unit: cup
+    item: plus 2 tbsp raw honey
+    grams: 155
+    milliliters: 78.783804
+    fdcId: 169640
+    matchConfidence: medium
+    cooking: baked
+  - raw: ⅓ cup plus 1 tbsp arrowroot starch
+    group: Filling
+    quantity: 0.333
+    unit: cup
+    item: plus 1 tbsp arrowroot starch
+    grams: 51
+    milliliters: 78.783804
+    fdcId: 84003983
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp alcohol-free vanilla extract
+    group: Filling
+    quantity: 1
+    unit: tbsp
+    item: alcohol-free vanilla extract
+    grams: 12.6
+    milliliters: 14.7868
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 443
+    energyKj: 1852
+    protein_g: 7.2
+    fat_g: 3.6
+    satFat_g: 0.7
+    carbs_g: 100.4
+    fiber_g: 6.8
+    sugar_g: 55.9
+    sodium_mg: 9
+    availableCarb_g: 93.5
+  glycemic:
+    gi: 55
+    gl: 51
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 59
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 7.9
+    nr: 22.4
+    lim: 14.6
+    penalties:
+      satFat: 0.7
+      freeSugar: 13.8
+      sodium: 0.1
+    coverage: 0.96
+    energySources:
+      - name: "gluten-free oat flour"
+        pct: 32
+      - name: "cherries"
+        pct: 26
+      - name: "plus 2 tbsp raw honey"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 69
+    copper: 30
+    selenium: 22
+    thiamin: 20
+    magnesium: 17
+    phosphorus: 16
+    iron: 13
+    vitC: 12
+    zinc: 12
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 33.932
+    ratios:
+      oligos: 3.475
+      fructose: 17.424
+      polyols: 14.77
+      lactose: 0
+    perServing:
+      fructan_g: 0.67
+      gos_g: 0.112
+      excessFructose_g: 2.614
+      lactose_g: 0
+      sorbitol_g: 2.954
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F).
+2. Mix the oat flour and tapioca flour, add the applesauce and honey and knead to a soft, non-sticky dough, adding a little extra flour or applesauce if needed.
+3. Roll the dough between two sheets of baking paper, lift it into a 23 cm pie dish and press it over the base and up the sides. Prick with a fork and chill.
+4. Put the cherries, honey, arrowroot and vanilla in a large saucepan and cook over medium-high heat, stirring often, until very thick.
+5. Pour the filling into the crust and bake for 25–35 minutes until the pastry is golden.
+6. Cool to room temperature, then chill for at least 4 hours before slicing.

@@ -1,0 +1,156 @@
+---
+title: Baked Apple Roses
+description: Paper-thin apple slices tossed in honey, lemon and cinnamon, coiled into ramekins and baked until soft and lightly caramelised.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/baked-apple-roses.jpg
+imageAlt: Baked Apple Roses
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/baked-apple-roses
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 4 red apples, thinly sliced
+    quantity: 4
+    item: red apples
+    note: thinly sliced
+    grams: 720
+    fdcId: 171688
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 tbsp raw honey, divided
+    quantity: 4
+    unit: tbsp
+    item: raw honey
+    note: divided
+    grams: 84.8
+    milliliters: 59.1472
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 15 ml fresh lemon juice
+    quantity: 15
+    unit: ml
+    item: fresh lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: ¾ tsp ground cinnamon, divided
+    quantity: 0.75
+    unit: tsp
+    item: ground cinnamon
+    note: divided
+    grams: 2
+    milliliters: 3.69669
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 160
+    energyKj: 670
+    protein_g: 0.6
+    fat_g: 0.3
+    satFat_g: 0.1
+    carbs_g: 43
+    fiber_g: 4.6
+    sugar_g: 36.2
+    sodium_mg: 3
+    availableCarb_g: 37
+  glycemic:
+    gi: 48
+    gl: 18
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 2.4
+    nr: 24.5
+    lim: 22.1
+    penalties:
+      satFat: 0.2
+      freeSugar: 21.9
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "red apples"
+        pct: 58
+      - name: "raw honey"
+        pct: 40
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 51.71
+    ratios:
+      oligos: 0.007
+      fructose: 49.006
+      polyols: 2.7
+      lactose: 0
+    perServing:
+      fructan_g: 0.001
+      gos_g: 0
+      excessFructose_g: 7.351
+      lactose_g: 0
+      sorbitol_g: 0.54
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 200°C (400°F).
+2. In a large bowl, whisk 3 tbsp of the honey with the lemon juice and ½ tsp of the cinnamon.
+3. Cut the apples into very thin slices with a sharp knife or a mandoline and turn them through the honey mixture until every slice is glossy.
+4. Coil the slices into four small ramekins so they overlap like petals. Spoon the last tablespoon of honey over the tops and dust with the remaining cinnamon.
+5. Bake for 20–25 minutes, until the apples are tender and their edges have browned. Serve warm.
+
+## Tips
+
+- A scoop of frozen banana "nice cream" goes well alongside.

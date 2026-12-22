@@ -1,0 +1,211 @@
+---
+title: Cranberry Orange Muffins
+description: Fluffy oat and brown rice flour muffins with fresh orange juice and zest, studded with dried cranberries and sweetened with honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/cranberry-orange-muffins.jpg
+imageAlt: Cranberry Orange Muffins
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/cranberry-orange-muffins
+servings: 12
+prepTime: PT15M
+cookTime: PT24M
+totalTime: PT39M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 cup oat flour
+    quantity: 1
+    unit: cup
+    item: oat flour
+    grams: 92
+    milliliters: 236.588
+    fdcId: 89030190
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 cup brown rice flour
+    quantity: 1
+    unit: cup
+    item: brown rice flour
+    grams: 158
+    milliliters: 236.588
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ cup raw honey
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 169.5
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp baking powder
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: ⅔ cup almond milk, unsweetened
+    quantity: 0.667
+    unit: cup
+    item: almond milk
+    note: unsweetened
+    grams: 174.8
+    milliliters: 157.80419600000002
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: baked
+  - raw: ⅓ cup applesauce, unsweetened
+    quantity: 0.333
+    unit: cup
+    item: applesauce
+    note: unsweetened
+    grams: 81
+    milliliters: 78.783804
+    fdcId: 171695
+    matchConfidence: high
+    cooking: baked
+  - raw: 60 ml fresh orange juice
+    quantity: 60
+    unit: ml
+    item: fresh orange juice
+    grams: 62.9
+    milliliters: 60
+    fdcId: 169098
+    matchConfidence: high
+    cooking: baked
+  - raw: zest of 1 large orange
+    item: zest of 1 large orange
+    grams: 6
+    fdcId: 169103
+    matchConfidence: high
+    cooking: baked
+  - raw: 6 tbsp extra virgin olive oil
+    quantity: 6
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 81
+    milliliters: 88.7208
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g dried cranberries
+    quantity: 80
+    unit: g
+    item: dried cranberries
+    grams: 80
+    fdcId: 9000120
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 211
+    energyKj: 881
+    protein_g: 2.2
+    fat_g: 7.9
+    satFat_g: 1.1
+    carbs_g: 35
+    fiber_g: 1.8
+    sugar_g: 16.3
+    sodium_mg: 13
+    availableCarb_g: 33.2
+  glycemic:
+    gi: 61
+    gl: 20
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 67
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 6.6
+    nr: 21.1
+    lim: 14.5
+    penalties:
+      satFat: 2.7
+      freeSugar: 11.6
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 28
+      - name: "brown rice flour"
+        pct: 23
+      - name: "raw honey"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 40
+    vitE: 11
+    phosphorus: 11
+    copper: 11
+  processing:
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 1
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.777
+    ratios:
+      oligos: 0.253
+      fructose: 6.65
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.037
+      gos_g: 0.036
+      excessFructose_g: 0.998
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a 12-hole muffin tin with paper cases.
+2. Whisk the oat flour, rice flour and baking powder in a bowl.
+3. In another bowl, whisk the almond milk, applesauce, orange juice, orange zest, honey and oil.
+4. Stir the wet mix into the dry until smooth, fold in the cranberries and divide between the cases.
+5. Bake for 22–24 minutes until browned and a skewer comes out clean. Cool in the tin for 5 minutes, then on a rack. They are best on the day.

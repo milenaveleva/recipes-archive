@@ -1,0 +1,184 @@
+---
+title: Potato Waffles with Wild Blueberry Sauce
+description: Crisp waffles made from nothing but mashed potato, served with a thick, vanilla-scented wild blueberry sauce.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Potato-Waffle-with-Wild-Blueberry-Sauce.jpg
+imageAlt: Potato Waffles with Wild Blueberry Sauce
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/potato-waffle-with-wild-blueberry-sauce
+servings: 2
+prepTime: PT15M
+cookTime: PT45M
+totalTime: PT1H
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 900 g potatoes, roughly chopped
+    quantity: 900
+    unit: g
+    item: potatoes
+    note: roughly chopped
+    grams: 900
+    fdcId: 170026
+    matchConfidence: high
+    cooking: baked
+  - raw: 310 g wild blueberries, frozen or fresh
+    group: Wild blueberry sauce
+    quantity: 310
+    unit: g
+    item: wild blueberries
+    note: frozen or fresh
+    grams: 310
+    fdcId: 173949
+    matchConfidence: high
+    cooking: boiled
+  - raw: ¼ cup raw honey
+    group: Wild blueberry sauce
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp alcohol-free vanilla extract
+    group: Wild blueberry sauce
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp arrowroot starch
+    group: Wild blueberry sauce
+    quantity: 2
+    unit: tsp
+    item: arrowroot starch
+    grams: 5
+    milliliters: 9.85784
+    fdcId: 84003983
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 578
+    energyKj: 2418
+    protein_g: 9.4
+    fat_g: 0.7
+    satFat_g: 0.2
+    carbs_g: 137.5
+    fiber_g: 16.4
+    sugar_g: 52.7
+    sodium_mg: 34
+    availableCarb_g: 121.1
+  glycemic:
+    gi: 71
+    gl: 86
+    giBand: high
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.4
+    nr: 45.9
+    lim: 12.5
+    penalties:
+      satFat: 0.1
+      freeSugar: 12.1
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "potatoes"
+        pct: 60
+      - name: "raw honey"
+        pct: 22
+      - name: "wild blueberries"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 225
+    vitC: 81
+    vitB6: 78
+    copper: 57
+    potassium: 43
+    niacin: 34
+    thiamin: 29
+    magnesium: 28
+    iron: 26
+    pantothenicAcid: 25
+    zinc: 23
+    phosphorus: 22
+    folate: 15
+    riboflavin: 12
+    choline: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.004
+    ratios:
+      oligos: 0.033
+      fructose: 6.987
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.008
+      gos_g: 0.002
+      excessFructose_g: 2.795
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Set a steamer basket over about 7 cm of water in a medium pot. Steam the potatoes, covered, for 15–20 minutes until tender, then let them cool completely.
+2. Mash the potatoes in a large bowl until there are no lumps.
+3. Heat a nonstick waffle iron on high. Spread enough mash over the plate to cover it, close the lid and cook for 10–15 minutes until crisp. Repeat with the rest.
+4. Meanwhile, stir the blueberries, honey, vanilla and arrowroot together in a small saucepan and cook over medium-high heat, stirring often, until thick.
+5. Serve the waffles hot with the sauce spooned over.
+
+## Tips
+
+- ½ tsp pure vanilla powder can replace the extract.

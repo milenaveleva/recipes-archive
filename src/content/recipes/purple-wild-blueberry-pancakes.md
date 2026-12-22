@@ -1,0 +1,232 @@
+---
+title: Purple Wild Blueberry Pancakes
+description: Blender oat pancakes tinted deep purple with wild blueberry powder and sweetened with applesauce and honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/purple-wild-blueberry-pancakes.jpg
+imageAlt: Purple Wild Blueberry Pancakes
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/purple-wild-blueberry-pancakes
+servings: 1
+prepTime: PT5M
+cookTime: PT15M
+totalTime: PT20M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1¼ cups gluten-free rolled oats
+    group: Pancakes
+    quantity: 1.25
+    unit: cups
+    item: gluten-free rolled oats
+    grams: 110
+    milliliters: 295.735
+    fdcId: 2346396
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1½ tsp baking powder
+    group: Pancakes
+    quantity: 1.5
+    unit: tsp
+    item: baking powder
+    grams: 6.9
+    milliliters: 7.39338
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp wild blueberry powder
+    group: Pancakes
+    quantity: 2
+    unit: tbsp
+    item: wild blueberry powder
+    grams: 14
+    milliliters: 29.5736
+    fdcId: 9000153
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: ¼ cup applesauce, unsweetened
+    group: Pancakes
+    quantity: 0.25
+    unit: cup
+    item: applesauce
+    note: unsweetened
+    grams: 61
+    milliliters: 59.147
+    fdcId: 171695
+    matchConfidence: high
+    cooking: fried
+  - raw: 1⅓ cups almond milk, unsweetened
+    group: Pancakes
+    quantity: 1.333
+    unit: cups
+    item: almond milk
+    note: unsweetened
+    grams: 320
+    milliliters: 315.371804
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp raw honey
+    group: Pancakes
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ tsp ground cinnamon (optional)
+    group: Pancakes
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    note: optional
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: fried
+  - raw: 35 g wild blueberries, fresh or thawed (optional)
+    group: To serve
+    quantity: 35
+    unit: g
+    item: wild blueberries, fresh or thawed
+    note: optional
+    grams: 35
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp raw honey (optional)
+    group: To serve
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 828
+    energyKj: 3465
+    protein_g: 17.2
+    fat_g: 9.7
+    satFat_g: 1.6
+    carbs_g: 177
+    fiber_g: 20.1
+    sugar_g: 87.7
+    sodium_mg: 243
+    availableCarb_g: 156.9
+  glycemic:
+    gi: 59
+    gl: 92
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 85
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 14.3
+    nr: 33.6
+    lim: 19.3
+    penalties:
+      satFat: 1
+      freeSugar: 17
+      sodium: 1.3
+    coverage: 0.98
+    energySources:
+      - name: "gluten-free rolled oats"
+        pct: 50
+      - name: "raw honey"
+        pct: 31
+      - name: "wild blueberry powder"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 219
+    phosphorus: 74
+    copper: 63
+    selenium: 53
+    iron: 41
+    magnesium: 40
+    zinc: 34
+    thiamin: 32
+    calcium: 32
+    potassium: 30
+    pantothenicAcid: 25
+    riboflavin: 17
+    vitE: 16
+    vitC: 13
+    folate: 12
+    vitB6: 11
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 5.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 47.889
+    ratios:
+      oligos: 2.96
+      fructose: 46.408
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 0.482
+      gos_g: 0.4
+      excessFructose_g: 6.961
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+updatedAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the oats, baking powder, blueberry powder, applesauce, almond milk, honey and cinnamon until smooth and thick but pourable.
+2. Heat a large non-stick pan over medium-low heat. Pour in ¼ cup of batter per pancake and cook for 2–3 minutes, until bubbles appear on top, then flip and cook for another 30 seconds.
+3. Serve hot with berries and a drizzle of honey.
+
+## Tips
+
+- Water can replace the almond milk; strawberries or raspberries work as a topping too.

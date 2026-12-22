@@ -1,0 +1,233 @@
+---
+title: Shamrock Shake
+description: A pale green banana and almond-milk shake coloured with spirulina and lifted with mint, crowned with whipped coconut cream and a cherry.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/shamrock-shake-recipe.jpg
+imageAlt: Shamrock Shake
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/shamrock-shake-gluten-free-dairy-free-fat-free-option
+servings: 2
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 frozen bananas
+    group: Shake
+    quantity: 2
+    item: frozen bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 2 cups almond milk, unsweetened
+    group: Shake
+    quantity: 2
+    unit: cups
+    item: almond milk
+    note: unsweetened
+    grams: 480
+    milliliters: 473.176
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp spirulina powder
+    group: Shake
+    quantity: 1
+    unit: tsp
+    item: spirulina powder
+    grams: 2.5
+    milliliters: 4.92892
+    fdcId: 170495
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: ½ tsp pure vanilla bean powder
+    group: Shake
+    quantity: 0.5
+    unit: tsp
+    item: pure vanilla bean powder
+    grams: 1
+    milliliters: 2.46446
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 2 tbsp raw honey
+    group: Shake
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp mint, chopped, fresh, optional
+    group: Shake
+    quantity: 1
+    unit: tbsp
+    item: mint
+    note: chopped, fresh, optional
+    grams: 2
+    milliliters: 14.7868
+    fdcId: 173474
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 cherries, to garnish
+    group: Shake
+    quantity: 2
+    item: cherries
+    note: to garnish
+    grams: 16
+    fdcId: 171719
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ cup coconut cream, scooped from 1 chilled 400 ml can of full-fat coconut milk
+    group: Coconut whipped cream
+    quantity: 0.5
+    unit: cup
+    item: coconut cream
+    note: scooped from 1 chilled 400 ml can of full-fat coconut milk
+    grams: 100
+    milliliters: 118.294
+    fdcId: 170580
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp raw honey
+    group: Coconut whipped cream
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    grams: 21
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp alcohol-free vanilla extract
+    group: Coconut whipped cream
+    quantity: 0.25
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 1
+    milliliters: 1.23223
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 414
+    energyKj: 1732
+    protein_g: 5
+    fat_g: 20.2
+    satFat_g: 15.7
+    carbs_g: 61.2
+    fiber_g: 5
+    sugar_g: 45.9
+    sodium_mg: 191
+    availableCarb_g: 56.2
+  glycemic:
+    gi: 52
+    gl: 29
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: E
+    points: 21
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.9
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -10.7
+    nr: 24.6
+    lim: 35.3
+    penalties:
+      satFat: 19
+      freeSugar: 14.2
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "coconut cream"
+        pct: 40
+      - name: "frozen bananas"
+        pct: 25
+      - name: "raw honey"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 49
+    copper: 48
+    vitB6: 28
+    magnesium: 16
+    iron: 15
+    vitC: 14
+    potassium: 14
+    riboflavin: 13
+    pantothenicAcid: 13
+    vitE: 12
+    niacin: 10
+    folate: 10
+  processing:
+    minimallyProcessedPct: 51.5
+    ultraProcessedPct: 8.7
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.85
+    ratios:
+      oligos: 2.993
+      fructose: 10.899
+      polyols: 1.455
+      lactose: 0
+    perServing:
+      fructan_g: 0.62
+      gos_g: 0.067
+      excessFructose_g: 1.635
+      lactose_g: 0
+      sorbitol_g: 0.291
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Chill the can of coconut milk in the fridge overnight.
+2. Open the can and scoop the thick, set cream into a bowl, leaving the watery liquid behind. Add the honey and vanilla and whip with a hand or stand mixer until light and fluffy.
+3. Blend the bananas, almond milk, spirulina, vanilla powder, honey and mint on high until smooth and thick. Taste and add a little more honey if needed.
+4. Pour into two glasses, top each with a cloud of coconut cream and a cherry, and serve.
+
+## Tips
+
+- Coconut water makes a lighter shake than almond milk.
+- ½ tsp alcohol-free peppermint extract can replace the fresh mint.
+- Skip the coconut cream for a lower-fat shake.

@@ -1,0 +1,172 @@
+---
+title: Melon with Spirulina Honey Dip
+description: Cubes of chilled watermelon served with a quick dipping sauce of honey, lemon, coconut water and a pinch of spirulina.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/melon-with-spirulina-dipping-sauce.jpg
+imageAlt: Melon with Spirulina Honey Dip
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/melon-with-spirulina-dipping-sauce
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Snack
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 900 g watermelon, diced
+    quantity: 900
+    unit: g
+    item: watermelon
+    note: diced
+    grams: 900
+    fdcId: 167765
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp spirulina powder
+    group: Dipping sauce
+    quantity: 0.5
+    unit: tsp
+    item: spirulina powder
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 170495
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    group: Dipping sauce
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml coconut water
+    group: Dipping sauce
+    quantity: 15
+    unit: ml
+    item: coconut water
+    grams: 15.2
+    milliliters: 15
+    fdcId: 170174
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lemon juice
+    group: Dipping sauce
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 204
+    energyKj: 855
+    protein_g: 3.2
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 52.4
+    fiber_g: 2
+    sugar_g: 45.7
+    sodium_mg: 20
+    availableCarb_g: 49.3
+  glycemic:
+    gi: 54
+    gl: 26
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34.4
+    nr: 52.5
+    lim: 18.1
+    penalties:
+      satFat: 0.3
+      freeSugar: 17.4
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "watermelon"
+        pct: 66
+      - name: "raw honey"
+        pct: 32
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 44
+    copper: 26
+    pantothenicAcid: 21
+    vitA: 14
+    vitB6: 14
+    thiamin: 13
+    magnesium: 12
+    potassium: 12
+    riboflavin: 10
+    manganese: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 69.748
+    ratios:
+      oligos: 6.863
+      fructose: 60.904
+      polyols: 5.413
+      lactose: 0
+    perServing:
+      fructan_g: 1.373
+      gos_g: 0.001
+      excessFructose_g: 9.136
+      lactose_g: 0
+      sorbitol_g: 0.003
+      mannitol_g: 1.08
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Spread the diced melon out on a plate or platter.
+2. In a small bowl, whisk the spirulina, honey, coconut water and lemon juice until the sauce is an even green.
+3. Serve the melon straight away with the dip on the side.
+
+## Tips
+
+- Honeydew, or a mix of honeydew and watermelon, works just as well.

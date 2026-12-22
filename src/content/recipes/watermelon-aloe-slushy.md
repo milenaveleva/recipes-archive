@@ -1,0 +1,157 @@
+---
+title: Watermelon Aloe Slushy
+description: Frozen watermelon blended with strawberries, lime and fresh aloe gel into a thick, icy drink.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/watermelon-aloe-slushy-recipe.jpg
+imageAlt: Watermelon Aloe Slushy
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/watermelon-aloe-slushy
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 300 g seedless watermelon, frozen
+    quantity: 300
+    unit: g
+    item: seedless watermelon
+    note: frozen
+    grams: 300
+    fdcId: 167765
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 2 tbsp fresh aloe gel
+    quantity: 2
+    unit: tbsp
+    item: fresh aloe gel
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 9000178
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 75 g strawberries, fresh
+    quantity: 75
+    unit: g
+    item: strawberries
+    note: fresh
+    grams: 75
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 15 ml lime juice
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 119
+    energyKj: 497
+    protein_g: 2.4
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 29.9
+    fiber_g: 2.9
+    sugar_g: 22.5
+    sodium_mg: 6
+    availableCarb_g: 26.3
+  glycemic:
+    gi: 47
+    gl: 12
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: B
+    points: 0
+    category: beverage
+    version: "2023"
+    coverage: 0.93
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 106.5
+    nr: 116.8
+    lim: 10.3
+    penalties:
+      satFat: 0.3
+      freeSugar: 9.8
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "seedless watermelon"
+        pct: 76
+      - name: "strawberries"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 81
+    copper: 18
+    manganese: 18
+    pantothenicAcid: 16
+    vitB6: 11
+    magnesium: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 43.757
+    ratios:
+      oligos: 4.593
+      fructose: 37.86
+      polyols: 3.6
+      lactose: 0
+    perServing:
+      fructan_g: 0.918
+      gos_g: 0
+      excessFructose_g: 5.679
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.72
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put everything in a blender and blend until smooth and slushy.
+2. Pour into a glass and drink at once.
+
+## Tips
+
+- Fresh watermelon with frozen strawberries works just as well.

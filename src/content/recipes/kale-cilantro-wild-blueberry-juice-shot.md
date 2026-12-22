@@ -1,0 +1,199 @@
+---
+title: Kale, Cilantro & Wild Blueberry Juice Shot
+description: A small, deep-green juice shot of kale, cilantro, chives, Brussels sprouts, asparagus and celery with wild blueberries and a little lemon.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Chemtrail-Exposure.jpg
+imageAlt: Kale, Cilantro & Wild Blueberry Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/chem-trails-exposure
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 10 g wild blueberries, fresh or thawed
+    quantity: 10
+    unit: g
+    item: wild blueberries
+    note: fresh or thawed
+    grams: 10
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+  - raw: 17 g kale
+    quantity: 17
+    unit: g
+    item: kale
+    grams: 17
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ lemon, peeled
+    quantity: 0.25
+    item: lemon
+    note: peeled
+    grams: 12
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: raw
+  - raw: 16 g cilantro, fresh
+    quantity: 16
+    unit: g
+    item: cilantro
+    note: fresh
+    grams: 16
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 12 g chives, fresh
+    quantity: 12
+    unit: g
+    item: chives
+    note: fresh
+    grams: 12
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 Brussels sprouts
+    quantity: 2
+    item: Brussels sprouts
+    grams: 38
+    fdcId: 170383
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 medium asparagus spears
+    quantity: 2
+    unit: medium
+    item: asparagus spears
+    grams: 32
+    fdcId: 168389
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ celery stalk
+    quantity: 0.5
+    item: celery stalk
+    grams: 20
+    fdcId: 169988
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 48
+    energyKj: 201
+    protein_g: 3.7
+    fat_g: 0.5
+    satFat_g: 0.1
+    carbs_g: 9.6
+    fiber_g: 4.8
+    sugar_g: 3.9
+    sodium_mg: 34
+    availableCarb_g: 4.5
+  glycemic:
+    gi: 24
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: -7
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 269.5
+    nr: 274.8
+    lim: 5.2
+    penalties:
+      satFat: 0.9
+      freeSugar: 1.3
+      sodium: 3.1
+    coverage: 1
+    energySources:
+      - name: "Brussels sprouts"
+        pct: 37
+      - name: "asparagus spears"
+        pct: 13
+      - name: "wild blueberries"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 190
+    vitC: 82
+    manganese: 33
+    folate: 21
+    copper: 18
+    vitA: 17
+    riboflavin: 15
+    thiamin: 12
+    vitB6: 12
+    iron: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.918
+    ratios:
+      oligos: 6.852
+      fructose: 1.374
+      polyols: 0.758
+      lactose: 0
+    perServing:
+      fructan_g: 1.366
+      gos_g: 0.005
+      excessFructose_g: 0.206
+      lactose_g: 0
+      sorbitol_g: 0.074
+      mannitol_g: 0.229
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Juice the ingredients one at a time in the order listed.
+2. Pour into a small glass and drink.
+
+## Tips
+
+- A teaspoon of pure wild blueberry juice or powder can replace the berries; stir it in after juicing the rest. Blackberries work if wild blueberries are unavailable.

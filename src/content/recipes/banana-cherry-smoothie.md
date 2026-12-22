@@ -1,0 +1,171 @@
+---
+title: Banana Cherry Smoothie
+description: A thick, naturally sweet smoothie of banana, frozen cherries and a Medjool date.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/banana-cherry-smoothie.jpg
+imageAlt: Banana Cherry Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/banana-cherry-smoothie
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 bananas
+    quantity: 2
+    item: bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 Medjool date, pitted
+    quantity: 1
+    item: Medjool date
+    note: pitted
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 155 g frozen sweet cherries
+    quantity: 155
+    unit: g
+    item: frozen sweet cherries
+    grams: 155
+    fdcId: 171719
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp barley grass juice powder (optional)
+    quantity: 1
+    unit: tsp
+    item: barley grass juice powder
+    note: optional
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000148
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 382
+    energyKj: 1598
+    protein_g: 5.4
+    fat_g: 1.1
+    satFat_g: 0.3
+    carbs_g: 97.6
+    fiber_g: 11.4
+    sugar_g: 65.1
+    sodium_mg: 23
+    availableCarb_g: 86.2
+  glycemic:
+    gi: 48
+    gl: 42
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: D
+    points: 9
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34
+    nr: 43.4
+    lim: 9.4
+    penalties:
+      satFat: 0.4
+      freeSugar: 8.7
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 55
+      - name: "frozen sweet cherries"
+        pct: 26
+      - name: "Medjool date"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 59
+    copper: 44
+    manganese: 36
+    vitC: 35
+    potassium: 30
+    pantothenicAcid: 26
+    magnesium: 26
+    riboflavin: 17
+    niacin: 14
+    folate: 14
+    iron: 12
+    thiamin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.393
+    ratios:
+      oligos: 6.55
+      fructose: 0.008
+      polyols: 13.11
+      lactose: 0
+    perServing:
+      fructan_g: 1.309
+      gos_g: 0.014
+      excessFructose_g: 0.001
+      lactose_g: 0
+      sorbitol_g: 2.622
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the bananas, date, cherries, water and barley grass powder in a high-speed blender and blend until smooth.
+2. Pour into a glass and serve.
+
+## Tips
+
+- Coconut water can replace the water.
+- Double the quantities for a more filling, meal-sized smoothie.

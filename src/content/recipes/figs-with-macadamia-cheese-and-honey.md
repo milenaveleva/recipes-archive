@@ -1,0 +1,210 @@
+---
+title: Figs with Macadamia Cheese and Honey
+description: Sliced fresh figs topped with a creamy lemon-garlic macadamia spread, fresh rosemary and a drizzle of honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/figs-with-macadamia-cheese.jpg
+imageAlt: Figs with Macadamia Cheese and Honey
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/figs-with-macadamia-cheese
+servings: 2
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 900 g fresh figs
+    quantity: 900
+    unit: g
+    item: fresh figs
+    grams: 900
+    fdcId: 81007015
+    matchConfidence: high
+    cooking: raw
+  - raw: 65 g raw macadamia nuts
+    quantity: 65
+    unit: g
+    item: raw macadamia nuts
+    grams: 65
+    fdcId: 84006099
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 ml lemon juice
+    quantity: 20
+    unit: ml
+    item: lemon juice
+    grams: 20.6
+    milliliters: 20
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 1 small sliver garlic
+    quantity: 1
+    unit: small
+    item: sliver garlic
+    grams: 1
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp extra virgin olive oil
+    quantity: 0.5
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 2.2
+    milliliters: 2.46446
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp raw honey
+    quantity: 1
+    unit: tsp
+    item: raw honey
+    grams: 7
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 sprig rosemary, fresh
+    quantity: 1
+    unit: sprig
+    item: rosemary
+    note: fresh
+    grams: 1
+    fdcId: 173473
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp raw honey, to drizzle
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    note: to drizzle
+    grams: 21
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 556
+    energyKj: 2327
+    protein_g: 4.9
+    fat_g: 26.5
+    satFat_g: 4.1
+    carbs_g: 80.9
+    fiber_g: 11.3
+    sugar_g: 61.9
+    sodium_mg: 10
+    availableCarb_g: 69.6
+  glycemic:
+    gi: 57
+    gl: 40
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 2
+    band: poor
+    nrf: 17.8
+    nr: 25.8
+    lim: 8
+    penalties:
+      satFat: 3.7
+      freeSugar: 4.2
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "fresh figs"
+        pct: 46
+      - name: "raw macadamia nuts"
+        pct: 44
+      - name: "raw honey"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 84
+    copper: 50
+    vitB6: 35
+    thiamin: 31
+    pantothenicAcid: 30
+    magnesium: 24
+    riboflavin: 20
+    potassium: 19
+    vitK: 18
+    vitC: 15
+    vitE: 13
+    niacin: 13
+    calcium: 11
+    iron: 11
+    phosphorus: 10
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.949
+    ratios:
+      oligos: 2.043
+      fructose: 4.928
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.4
+      gos_g: 0.089
+      excessFructose_g: 0.739
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the macadamias with the lemon juice, olive oil, teaspoon of honey and garlic until smooth and creamy. Chill until needed.
+2. Strip the rosemary leaves and chop them finely.
+3. Slice the figs and arrange them on a plate.
+4. Spoon the macadamia cheese over the figs, scatter with rosemary and drizzle with honey.

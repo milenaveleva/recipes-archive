@@ -1,0 +1,237 @@
+---
+title: Baked Apple Chips with Spicy Mango Salsa
+description: Slow-baked apple crisps served with a fresh mango salsa sharpened with lime, red onion, herbs and a little chili.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/pineapple-apple-chips-with-spicy-mango-salsa.jpg
+imageAlt: Baked Apple Chips with Spicy Mango Salsa
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/pineapple-apple-chips-with-spicy-mango-salsa
+servings: 2
+prepTime: PT20M
+cookTime: PT2H
+totalTime: PT2H20M
+cuisine: Mexican
+course: Snack
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 4 red apples
+    group: Chips
+    quantity: 4
+    item: red apples
+    grams: 720
+    fdcId: 171688
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 cups diced mango
+    group: Salsa
+    quantity: 2
+    unit: cups
+    item: diced mango
+    grams: 330
+    milliliters: 473.176
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ cup diced red bell pepper
+    group: Salsa
+    quantity: 0.5
+    unit: cup
+    item: diced red bell pepper
+    grams: 75
+    milliliters: 118.294
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ cup diced red onion
+    group: Salsa
+    quantity: 0.25
+    unit: cup
+    item: diced red onion
+    grams: 40
+    milliliters: 59.147
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 g cilantro, fresh, finely chopped
+    group: Salsa
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, finely chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 6 g basil, fresh, finely chopped
+    group: Salsa
+    quantity: 6
+    unit: g
+    item: basil
+    note: fresh, finely chopped
+    grams: 6
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lime juice
+    group: Salsa
+    quantity: 30
+    unit: ml
+    item: lime juice
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic, minced
+    group: Salsa
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: minced
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp chili powder
+    group: Salsa
+    quantity: 0.5
+    unit: tsp
+    item: chili powder
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tbsp ripe jalapeño, minced (optional)
+    group: Salsa
+    quantity: 0.5
+    unit: tbsp
+    item: ripe jalapeño, minced
+    note: optional
+    grams: 5
+    milliliters: 7.3934
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 313
+    energyKj: 1309
+    protein_g: 3.3
+    fat_g: 1.5
+    satFat_g: 0.3
+    carbs_g: 80.8
+    fiber_g: 12.6
+    sugar_g: 62.7
+    sodium_mg: 24
+    availableCarb_g: 65
+  glycemic:
+    gi: 40
+    gl: 26
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.9
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.18
+  balance:
+    score: 9
+    band: excellent
+    nrf: 89.9
+    nr: 90.9
+    lim: 1
+    penalties:
+      satFat: 0.5
+      freeSugar: 0.2
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "red apples"
+        pct: 60
+      - name: "diced mango"
+        pct: 32
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 151
+    copper: 38
+    vitK: 31
+    vitB6: 30
+    folate: 26
+    vitE: 21
+    vitA: 20
+    riboflavin: 18
+    potassium: 17
+    manganese: 17
+    pantothenicAcid: 15
+    niacin: 13
+    thiamin: 12
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 121.18
+    ratios:
+      oligos: 5.404
+      fructose: 112.994
+      polyols: 5.484
+      lactose: 0
+    perServing:
+      fructan_g: 1.03
+      gos_g: 0.051
+      excessFructose_g: 16.949
+      lactose_g: 0
+      sorbitol_g: 1.097
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 95°C (200°F) and line two baking trays with parchment.
+2. Slice the apples into thin rounds, no thicker than 6 mm, and lay them out in a single layer. Bake for 2 hours, then take them out; they keep crisping as they cool.
+3. For the salsa, toss the mango, red pepper, red onion, cilantro, basil, lime juice, garlic and chili powder together in a bowl, then add jalapeño to taste.
+4. Serve the salsa with the apple chips for scooping.
+
+## Tips
+
+- For pineapple chips, slice a pineapple into thin rounds and dry them in a dehydrator at about 40°C (105°F) for around 16 hours.

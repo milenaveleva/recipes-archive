@@ -1,0 +1,189 @@
+---
+title: Raspberry Jam Bites
+description: No-bake raisin, date and coconut balls hiding a pocket of honey-mashed raspberries, rolled in coconut or raspberry powder.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/raspberry-jam-bites-recipe.jpg
+imageAlt: Raspberry Jam Bites
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/raspberry-jam-bites
+servings: 10
+prepTime: PT30M
+totalTime: PT30M
+cuisine: American
+course: Snack
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 cups raspberries
+    group: Bites
+    quantity: 2
+    unit: cups
+    item: raspberries
+    grams: 246
+    milliliters: 473.176
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp raw honey
+    group: Bites
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    grams: 21
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1½ cups raisins
+    group: Bites
+    quantity: 1.5
+    unit: cups
+    item: raisins
+    grams: 220
+    milliliters: 354.882
+    fdcId: 168165
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 15 Medjool dates, pitted
+    group: Bites
+    quantity: 15
+    item: Medjool dates
+    note: pitted
+    grams: 360
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: ½ cup shredded coconut, unsweetened
+    group: Bites
+    quantity: 0.5
+    unit: cup
+    item: shredded coconut
+    note: unsweetened
+    grams: 40
+    milliliters: 118.294
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+  - raw: ⅓ cup shredded coconut, unsweetened
+    group: Coating
+    quantity: 0.333
+    unit: cup
+    item: shredded coconut
+    note: unsweetened
+    grams: 27
+    milliliters: 78.783804
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+  - raw: ⅓ cup freeze-dried raspberry powder
+    group: Coating
+    quantity: 0.333
+    unit: cup
+    item: freeze-dried raspberry powder
+    grams: 30
+    milliliters: 78.783804
+    fdcId: 9000175
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 240
+    energyKj: 1004
+    protein_g: 2.4
+    fat_g: 4.6
+    satFat_g: 3.9
+    carbs_g: 53.1
+    fiber_g: 7
+    sugar_g: 42.6
+    sodium_mg: 9
+    availableCarb_g: 46.1
+  glycemic:
+    gi: 52
+    gl: 24
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 13.5
+    nr: 31.1
+    lim: 17.6
+    penalties:
+      satFat: 8
+      freeSugar: 9.4
+      sodium: 0.2
+    coverage: 0.97
+    energySources:
+      - name: "Medjool dates"
+        pct: 42
+      - name: "raisins"
+        pct: 27
+      - name: "shredded coconut"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 30
+    manganese: 23
+    vitC: 12
+    potassium: 11
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.893
+    ratios:
+      oligos: 0.687
+      fructose: 8.037
+      polyols: 0.512
+      lactose: 0
+    perServing:
+      fructan_g: 0.115
+      gos_g: 0.039
+      excessFructose_g: 1.206
+      lactose_g: 0
+      sorbitol_g: 0.18
+      mannitol_g: 0.025
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Mash the raspberries with the honey and set aside.
+2. Process the raisins, dates and coconut in a food processor until the mixture is even and clumps together.
+3. With damp hands, flatten a heaped tablespoon of the mixture in your palm, cup it, and drop about ½ tsp of the raspberry mash into the middle, leaving the juice behind. Close it up and roll it into a ball.
+4. Roll each ball in coconut or raspberry powder. Repeat with the rest and keep the bites in the fridge.

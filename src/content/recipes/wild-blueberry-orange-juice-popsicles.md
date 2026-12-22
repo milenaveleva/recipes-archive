@@ -1,0 +1,140 @@
+---
+title: Wild Blueberry & Orange Juice Popsicles
+description: Two-juice ice pops of wild blueberry and orange, lightly sweetened with honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/wild-blueberry-orange-juice-popsicles.jpg
+imageAlt: Wild Blueberry & Orange Juice Popsicles
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/wild-blueberry-orange-juice-popsicles
+servings: 6
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 240 ml wild blueberry juice
+    quantity: 240
+    unit: ml
+    item: wild blueberry juice
+    grams: 240
+    milliliters: 240
+    fdcId: 9000152
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 240 ml orange juice
+    quantity: 240
+    unit: ml
+    item: orange juice
+    grams: 240
+    milliliters: 240
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 58
+    energyKj: 241
+    protein_g: 0.4
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 14.2
+    fiber_g: 0.1
+    sugar_g: 12.4
+    sodium_mg: 2
+    availableCarb_g: 14.2
+  glycemic:
+    gi: 58
+    gl: 8
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 69
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 10.3
+    nr: 53.7
+    lim: 43.4
+    penalties:
+      satFat: 0.1
+      freeSugar: 43.1
+      sodium: 0.2
+    coverage: 0.54
+    energySources:
+      - name: "raw honey"
+        pct: 37
+      - name: "wild blueberry juice"
+        pct: 32
+      - name: "orange juice"
+        pct: 31
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 24
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.514
+    ratios:
+      oligos: 0.107
+      fructose: 4.46
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.021
+      gos_g: 0
+      excessFructose_g: 0.669
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Whisk the blueberry juice, orange juice and honey together in a jug until the honey has dissolved.
+2. Pour into popsicle moulds, add the lids or sticks and freeze until solid.
+
+## Tips
+
+- Pineapple juice makes a good swap for the orange juice.

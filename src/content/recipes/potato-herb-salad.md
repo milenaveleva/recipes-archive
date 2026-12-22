@@ -1,0 +1,274 @@
+---
+title: Potato & Herb Salad
+description: Steamed potatoes tossed while cool with lemon, a little honey, red onion, garlic and a big handful of fresh chives, parsley, cilantro and dill.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/potato-herb-salad-recipe.jpg
+imageAlt: Potato & Herb Salad
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/potato-herb-salad
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 6 red potatoes
+    quantity: 6
+    item: red potatoes
+    grams: 1100
+    fdcId: 170029
+    matchConfidence: high
+    cooking: steamed
+  - raw: 1 tsp extra virgin olive oil
+    quantity: 1
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 48 ml lemon juice (from 1 lemon)
+    quantity: 48
+    unit: ml
+    item: lemon juice
+    note: from 1 lemon
+    grams: 49.5
+    milliliters: 48
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp lemon zest
+    quantity: 1
+    unit: tsp
+    item: lemon zest
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp raw honey
+    quantity: 2
+    unit: tsp
+    item: raw honey
+    grams: 14
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g red onion, finely chopped
+    quantity: 40
+    unit: g
+    item: red onion
+    note: finely chopped
+    grams: 40
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp chives, finely chopped
+    quantity: 2
+    unit: tbsp
+    item: chives
+    note: finely chopped
+    grams: 6
+    milliliters: 29.5736
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g parsley, fresh, finely chopped
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh, finely chopped
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 g cilantro, fresh, finely chopped
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, finely chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 g dill, fresh, finely chopped
+    quantity: 3
+    unit: g
+    item: dill
+    note: fresh, finely chopped
+    grams: 3
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic, finely chopped
+    quantity: 2
+    unit: cloves
+    item: garlic
+    note: finely chopped
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: sea salt, to taste
+    item: sea salt
+    note: to taste
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: freshly cracked black pepper, to taste
+    item: freshly cracked black pepper
+    note: to taste
+    grams: 0.3
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp jalapeño, finely chopped (optional)
+    quantity: 1
+    unit: tsp
+    item: jalapeño, finely chopped
+    note: optional
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: raw
+  - raw: pinch of mustard seed powder (optional)
+    quantity: 1
+    unit: pinch
+    item: mustard seed powder
+    note: optional
+    grams: 0.3
+    milliliters: 0.3080575
+    fdcId: 170929
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 225
+    energyKj: 940
+    protein_g: 5.7
+    fat_g: 1.6
+    satFat_g: 0.3
+    carbs_g: 49.2
+    fiber_g: 5.3
+    sugar_g: 7.3
+    sodium_mg: 146
+    availableCarb_g: 43.9
+  glycemic:
+    gi: 71
+    gl: 31
+    giBand: high
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.15
+  balance:
+    score: 7
+    band: high
+    nrf: 50.5
+    nr: 56.7
+    lim: 6.3
+    penalties:
+      satFat: 0.6
+      freeSugar: 2.8
+      sodium: 2.8
+    coverage: 1
+    energySources:
+      - name: "red potatoes"
+        pct: 86
+      - name: "raw honey"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 64
+    copper: 41
+    vitC: 35
+    vitB6: 29
+    potassium: 26
+    niacin: 20
+    manganese: 19
+    thiamin: 16
+    pantothenicAcid: 15
+    magnesium: 15
+    folate: 14
+    phosphorus: 14
+    iron: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.542
+    ratios:
+      oligos: 3.816
+      fructose: 1.451
+      polyols: 0.002
+      lactose: 0
+    perServing:
+      fructan_g: 0.734
+      gos_g: 0.029
+      excessFructose_g: 0.218
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the potatoes for about 30 minutes, until a fork goes in without them falling apart. Let them cool.
+2. Meanwhile, chop the onion, herbs and garlic and zest and juice the lemon.
+3. Put the cooled potatoes in a large bowl with everything else and toss gently. Taste and add more lemon or seasoning if needed.
+
+## Tips
+
+- Red, blue or yellow potatoes all work.

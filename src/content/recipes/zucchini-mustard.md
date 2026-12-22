@@ -1,0 +1,169 @@
+---
+title: Zucchini Mustard
+description: A light, thin honey mustard blended with raw zucchini, lemon, garlic and a pinch of turmeric.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/mustard-recipes.jpg
+imageAlt: Zucchini Mustard
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/mustard-recipes#3
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Condiment
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 tbsp raw honey
+    quantity: 3
+    unit: tbsp
+    item: raw honey
+    grams: 63.6
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp mustard powder
+    quantity: 2
+    unit: tsp
+    item: mustard powder
+    grams: 4
+    milliliters: 9.85784
+    fdcId: 84005972
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ clove garlic, roughly chopped
+    quantity: 0.5
+    unit: clove
+    item: garlic
+    note: roughly chopped
+    grams: 1.5
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: ⅛ tsp ground turmeric
+    quantity: 0.125
+    unit: tsp
+    item: ground turmeric
+    grams: 0.4
+    milliliters: 0.616115
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g zucchini, peeled and chopped
+    quantity: 40
+    unit: g
+    item: zucchini
+    note: peeled and chopped
+    grams: 40
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 29
+    energyKj: 123
+    protein_g: 0.3
+    fat_g: 0.2
+    satFat_g: 0
+    carbs_g: 7.3
+    fiber_g: 0.1
+    sugar_g: 6.8
+    sodium_mg: 1
+    availableCarb_g: 7.2
+  glycemic:
+    gi: 58
+    gl: 4
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 1
+    band: poor
+    nrf: -21.5
+    nr: 24.2
+    lim: 45.8
+    penalties:
+      satFat: 0.3
+      freeSugar: 45.3
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "raw honey"
+        pct: 82
+      - name: "mustard powder"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.006
+    ratios:
+      oligos: 0.212
+      fructose: 2.9
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.042
+      gos_g: 0.001
+      excessFructose_g: 0.435
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend everything in a blender until smooth.
+2. Use straight away or keep it in the fridge.

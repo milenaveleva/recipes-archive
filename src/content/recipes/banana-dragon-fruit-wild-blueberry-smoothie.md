@@ -1,0 +1,163 @@
+---
+title: Banana, Dragon Fruit & Wild Blueberry Smoothie
+description: A vivid magenta smoothie of banana, red dragon fruit and wild blueberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/liver-rescue-smoothie.jpg
+imageAlt: Banana, Dragon Fruit & Wild Blueberry Smoothie
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/liver-rescue-smoothie
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 bananas
+    quantity: 2
+    item: bananas
+    grams: 236
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: ½ cup red dragon fruit
+    quantity: 0.5
+    unit: cup
+    item: red dragon fruit
+    grams: 100
+    milliliters: 118.294
+    fdcId: 81007111
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 280 g wild blueberries
+    quantity: 280
+    unit: g
+    item: wild blueberries
+    grams: 280
+    fdcId: 173949
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 120 ml water (optional)
+    quantity: 120
+    unit: ml
+    item: water
+    note: optional
+    grams: 120
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 422
+    energyKj: 1764
+    protein_g: 4
+    fat_g: 1.5
+    satFat_g: 0.4
+    carbs_g: 104.5
+    fiber_g: 20.4
+    sugar_g: 61.5
+    sodium_mg: 13
+    availableCarb_g: 84.1
+  glycemic:
+    gi: 55
+    gl: 46
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 57
+  nutriScore:
+    grade: C
+    points: 5
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.2
+    nr: 49.1
+    lim: 7.9
+    penalties:
+      satFat: 0.4
+      freeSugar: 7.3
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 50
+      - name: "wild blueberries"
+        pct: 38
+      - name: "red dragon fruit"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 381
+    vitB6: 58
+    vitC: 36
+    magnesium: 30
+    potassium: 29
+    pantothenicAcid: 26
+    copper: 26
+    niacin: 23
+    folate: 23
+    zinc: 23
+    thiamin: 20
+    riboflavin: 19
+    iron: 14
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.78
+    ratios:
+      oligos: 4.113
+      fructose: 9.723
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.823
+      gos_g: 0
+      excessFructose_g: 1.458
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the bananas, dragon fruit and blueberries until smooth, adding up to 120 ml water to reach the consistency you like.
+2. Drink straight away.
+
+## Tips
+
+- Half a cubed Maradol papaya can replace the bananas.
+- Another version: blend 1 banana, 1 mango, the dragon fruit, a celery stalk, ½ cup sprouts and the juice of ½ lime.

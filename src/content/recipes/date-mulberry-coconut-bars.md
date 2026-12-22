@@ -1,0 +1,158 @@
+---
+title: Date, Mulberry & Coconut Bars
+description: No-bake bars of Medjool dates, dried mulberries and coconut pressed together, with dried wild blueberries folded through.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/date-energy-bar.jpg
+imageAlt: Date, Mulberry & Coconut Bars
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/date-energy-bars
+servings: 8
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Snack
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 350 g Medjool dates, pitted
+    quantity: 350
+    unit: g
+    item: Medjool dates
+    note: pitted
+    grams: 350
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 140 g dried mulberries
+    quantity: 140
+    unit: g
+    item: dried mulberries
+    grams: 140
+    fdcId: 9000150
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g shredded coconut, unsweetened
+    quantity: 80
+    unit: g
+    item: shredded coconut
+    note: unsweetened
+    grams: 80
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g dried wild blueberries (optional)
+    quantity: 60
+    unit: g
+    item: dried wild blueberries
+    note: optional
+    grams: 60
+    fdcId: 9000154
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 266
+    energyKj: 1114
+    protein_g: 3.5
+    fat_g: 6.8
+    satFat_g: 5.7
+    carbs_g: 54
+    fiber_g: 7.5
+    sugar_g: 41.9
+    sodium_mg: 16
+    availableCarb_g: 46.4
+  glycemic:
+    gi: 54
+    gl: 25
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 64
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.8
+    nr: 50.3
+    lim: 16.5
+    penalties:
+      satFat: 10.8
+      freeSugar: 5.5
+      sodium: 0.3
+    coverage: 0.78
+    energySources:
+      - name: "Medjool dates"
+        pct: 46
+      - name: "shredded coconut"
+        pct: 25
+      - name: "dried mulberries"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 54
+    copper: 26
+    manganese: 18
+    iron: 17
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.878
+    ratios:
+      oligos: 0.651
+      fructose: 1.394
+      polyols: 1.159
+      lactose: 0
+    perServing:
+      fructan_g: 0.12
+      gos_g: 0.035
+      excessFructose_g: 0.209
+      lactose_g: 0
+      sorbitol_g: 0.232
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Pulse the dates in a food processor until they break into a soft crumble.
+2. Add the mulberries and coconut and process until evenly mixed and starting to clump, scraping down the sides as needed.
+3. Fold in the dried blueberries by hand so they stay whole.
+4. Press the mixture firmly and evenly into a 20–23 cm square dish lined with baking paper. Chill for at least 2 hours, then cut into bars.
+
+## Tips
+
+- ⅔ cup gluten-free rolled oats can replace the coconut.
+- Choose coconut and dried berries with no added ingredients.

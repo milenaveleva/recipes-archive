@@ -1,0 +1,199 @@
+---
+title: Banana Lettuce Boats
+description: Crisp lettuce leaves cradling banana halves and raisins, finished with a quick blended date caramel and a pinch of cayenne or cinnamon.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/banana-lettuce-boats.jpg
+imageAlt: Banana Lettuce Boats
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/banana-lettuce-boats
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Snack
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 6 large butter lettuce leaves
+    quantity: 6
+    unit: large
+    item: butter lettuce leaves
+    grams: 90
+    fdcId: 168429
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 bananas, halved lengthwise
+    quantity: 3
+    item: bananas
+    note: halved lengthwise
+    grams: 354
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g raisins (optional)
+    quantity: 40
+    unit: g
+    item: raisins
+    note: optional
+    grams: 40
+    fdcId: 168165
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp cayenne pepper (optional)
+    quantity: 0.5
+    unit: tsp
+    item: cayenne pepper
+    note: optional
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 6 Medjool dates, pitted
+    group: Date caramel sauce (optional)
+    quantity: 6
+    item: Medjool dates
+    note: pitted
+    grams: 144
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 75 ml water
+    group: Date caramel sauce (optional)
+    quantity: 75
+    unit: ml
+    item: water
+    grams: 75.1
+    milliliters: 75
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 10 ml lemon juice
+    group: Date caramel sauce (optional)
+    quantity: 10
+    unit: ml
+    item: lemon juice
+    grams: 10.3
+    milliliters: 10
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 850
+    energyKj: 3558
+    protein_g: 9.1
+    fat_g: 1.9
+    satFat_g: 0.5
+    carbs_g: 223.8
+    fiber_g: 21.9
+    sugar_g: 166.3
+    sodium_mg: 20
+    availableCarb_g: 201.8
+  glycemic:
+    gi: 51
+    gl: 102
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 30.5
+    nr: 36.6
+    lim: 6.1
+    penalties:
+      satFat: 0.3
+      freeSugar: 5.7
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "Medjool dates"
+        pct: 47
+      - name: "bananas"
+        pct: 37
+      - name: "raisins"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 108
+    copper: 104
+    vitK: 83
+    manganese: 73
+    potassium: 60
+    pantothenicAcid: 51
+    magnesium: 48
+    vitC: 44
+    folate: 41
+    riboflavin: 35
+    niacin: 34
+    thiamin: 23
+    iron: 23
+    vitA: 21
+    phosphorus: 19
+    zinc: 14
+    calcium: 13
+    choline: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 18.312
+    ratios:
+      oligos: 7.869
+      fructose: 11.656
+      polyols: 2.722
+      lactose: 0
+    perServing:
+      fructan_g: 1.436
+      gos_g: 0.138
+      excessFructose_g: 1.748
+      lactose_g: 0
+      sorbitol_g: 0.544
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Lay the lettuce leaves on plates or a platter. Set a banana half in each, scatter the raisins over and add a light pinch of cayenne.
+2. Blend the dates, water and lemon juice until completely smooth, scraping down the sides as needed.
+3. Spoon the caramel over the boats and eat straight away.
+
+## Tips
+
+- Cinnamon is a milder alternative to cayenne.
+- The date caramel also makes a dip for apple, pear or strawberries.

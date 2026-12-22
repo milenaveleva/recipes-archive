@@ -1,0 +1,202 @@
+---
+title: Oven-Baked Hash Browns
+description: Par-steamed grated potato seasoned with paprika, garlic and onion, pressed into patties and baked until crisp, served with ketchup.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/hash-browns-recipe.jpg
+imageAlt: Oven-Baked Hash Browns
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/hash-browns
+servings: 2
+cookTime: PT35M
+totalTime: PT35M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 450 g small potatoes
+    quantity: 450
+    unit: g
+    item: small potatoes
+    grams: 450
+    fdcId: 170026
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp paprika
+    quantity: 0.5
+    unit: tsp
+    item: paprika
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp garlic powder
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp onion powder
+    quantity: 0.5
+    unit: tsp
+    item: onion powder
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp cayenne pepper (optional)
+    quantity: 0.25
+    unit: tsp
+    item: cayenne pepper
+    note: optional
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 g chives, fresh, chopped, to serve
+    quantity: 3
+    unit: g
+    item: chives
+    note: fresh, chopped, to serve
+    grams: 3
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ cup ketchup, to serve
+    quantity: 0.25
+    unit: cup
+    item: ketchup
+    note: to serve
+    grams: 60
+    milliliters: 59.147
+    fdcId: 9000121
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 200
+    energyKj: 839
+    protein_g: 4.9
+    fat_g: 0.3
+    satFat_g: 0.1
+    carbs_g: 44.8
+    fiber_g: 5.2
+    sugar_g: 4
+    sodium_mg: 225
+    availableCarb_g: 39.6
+  glycemic:
+    gi: 75
+    gl: 30
+    giBand: high
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 7
+    band: high
+    nrf: 61
+    nr: 66.3
+    lim: 5.3
+    penalties:
+      satFat: 0.2
+      freeSugar: 0.3
+      sodium: 4.9
+    coverage: 1
+    energySources:
+      - name: "small potatoes"
+        pct: 86
+      - name: "ketchup"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 44
+    vitB6: 42
+    copper: 32
+    potassium: 24
+    niacin: 17
+    manganese: 17
+    magnesium: 15
+    thiamin: 14
+    pantothenicAcid: 14
+    phosphorus: 12
+    iron: 11
+  processing:
+    minimallyProcessedPct: 90
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.33
+    ratios:
+      oligos: 3.205
+      fructose: 0.234
+      polyols: 0.015
+      lactose: 0
+    perServing:
+      fructan_g: 0.618
+      gos_g: 0.023
+      excessFructose_g: 0.035
+      lactose_g: 0
+      sorbitol_g: 0.003
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Steam the whole potatoes over boiling water, covered, for just 5 minutes, then let them cool completely.
+2. Heat the oven to 200°C (400°F) and line a baking sheet with baking paper.
+3. Coarsely grate the potatoes into a bowl and mix in the paprika, garlic powder, onion powder and cayenne, if using.
+4. Scoop ¼-cup portions onto the sheet and press each into a patty about 1 cm thick.
+5. Bake for 10 minutes, flip carefully with a thin spatula and bake for another 15–20 minutes until tender inside and crisp outside.
+6. Scatter with chives and serve hot with ketchup.
+
+## Tips
+
+- Hot sauce is a good alternative to ketchup.

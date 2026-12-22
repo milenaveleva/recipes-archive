@@ -1,0 +1,234 @@
+---
+title: Strawberry Shortcake
+description: Crumbly almond-flour biscuits layered with honey-whipped coconut cream and fresh strawberries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/strawberry-shortcake-recipe.jpg
+imageAlt: Strawberry Shortcake
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/strawberry-shortcake
+servings: 6
+prepTime: PT30M
+cookTime: PT15M
+totalTime: PT45M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2½ cups almond flour, plus extra for dusting
+    group: Biscuits
+    quantity: 2.5
+    unit: cups
+    item: almond flour
+    note: plus extra for dusting
+    grams: 280
+    milliliters: 591.47
+    fdcId: 91006087
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 g tapioca flour
+    group: Biscuits
+    quantity: 120
+    unit: g
+    item: tapioca flour
+    grams: 120
+    fdcId: 9000149
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp baking powder
+    group: Biscuits
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    group: Biscuits
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 ml almond milk, unsweetened
+    group: Biscuits
+    quantity: 120
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 132.9
+    milliliters: 120
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp alcohol-free vanilla extract
+    group: Biscuits
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp raw honey
+    group: Biscuits
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 can (400 g) coconut cream, chilled overnight
+    group: Whipped cream and topping
+    quantity: 400
+    unit: g
+    item: coconut cream
+    note: chilled overnight
+    grams: 400
+    fdcId: 170580
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    group: Whipped cream and topping
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 450 g strawberries, halved
+    group: Whipped cream and topping
+    quantity: 450
+    unit: g
+    item: strawberries
+    note: halved
+    grams: 450
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 724
+    energyKj: 3030
+    protein_g: 13.5
+    fat_g: 57.3
+    satFat_g: 23.7
+    carbs_g: 48.2
+    fiber_g: 7.6
+    sugar_g: 20.5
+    sodium_mg: 25
+    availableCarb_g: 40.5
+  glycemic:
+    gi: 50
+    gl: 20
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 39
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 40.3
+    lim: 19.7
+    penalties:
+      satFat: 16.4
+      freeSugar: 3.2
+      sodium: 0.2
+    coverage: 0.92
+    energySources:
+      - name: "almond flour"
+        pct: 39
+      - name: "coconut cream"
+        pct: 30
+      - name: "extra virgin olive oil"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 93
+    manganese: 88
+    copper: 84
+    vitC: 51
+    magnesium: 38
+    phosphorus: 32
+    riboflavin: 27
+    iron: 21
+    zinc: 19
+    niacin: 17
+    potassium: 17
+    calcium: 16
+    folate: 12
+  processing:
+    minimallyProcessedPct: 69.2
+    ultraProcessedPct: 0.5
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.142
+    ratios:
+      oligos: 1.96
+      fructose: 7.094
+      polyols: 1.068
+      lactose: 0
+    perServing:
+      fructan_g: 0.483
+      gos_g: 0.104
+      excessFructose_g: 1.064
+      lactose_g: 0
+      sorbitol_g: 0.214
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 200°C (400°F) and line a baking sheet with parchment.
+2. Whisk the almond flour, tapioca flour and baking powder together. Add the olive oil in small pieces and rub it in with your fingertips until the mix looks like breadcrumbs.
+3. Stir the almond milk, vanilla and honey together, add to the flour and mix to a soft dough, working in a little more almond flour if it is sticky.
+4. Roll the dough out on a floured surface to about 1 cm thick, stamp out rounds with a cutter and set them on the sheet. Bake for 12–15 minutes until browned, then cool for 15–20 minutes.
+5. Chill a mixing bowl in the freezer for 10 minutes. Spoon only the thick cream from the top of the can into it, leaving the watery part behind, and whisk with an electric mixer for 2–3 minutes to soft peaks. Add the honey and whisk for 2 minutes more.
+6. Top each biscuit with a spoonful of cream and some strawberries, adding a second layer of each if you like, and serve at once.
+
+## Tips
+
+- Full-fat coconut milk chilled overnight works in place of coconut cream; use only the solid top.

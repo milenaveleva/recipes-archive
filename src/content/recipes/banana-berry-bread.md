@@ -1,0 +1,216 @@
+---
+title: Banana Berry Bread
+description: A moist banana loaf made with oat and millet flour, sweetened with honey and studded with mixed berries.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Berry-Bread.jpg
+imageAlt: Banana Berry Bread
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/berry-bread
+servings: 4
+prepTime: PT15M
+cookTime: PT55M
+totalTime: PT1H10M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 ripe bananas
+    quantity: 3
+    item: ripe bananas
+    grams: 354
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: ⅓ cup raw honey
+    quantity: 0.333
+    unit: cup
+    item: raw honey
+    grams: 113
+    milliliters: 78.783804
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp alcohol-free vanilla extract
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: baked
+  - raw: 120 ml almond milk, unsweetened
+    quantity: 120
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 120
+    milliliters: 120
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 g oat flour
+    quantity: 180
+    unit: g
+    item: oat flour
+    grams: 180
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 g millet flour
+    quantity: 60
+    unit: g
+    item: millet flour
+    grams: 60
+    fdcId: 172023
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp baking powder
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp baking soda
+    quantity: 0.25
+    unit: tsp
+    item: baking soda
+    grams: 1.2
+    milliliters: 1.23223
+    fdcId: 175040
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 145 g mixed berries (blackberries, raspberries, wild blueberries, strawberries)
+    quantity: 145
+    unit: g
+    item: mixed berries
+    note: blackberries, raspberries, wild blueberries, strawberries
+    grams: 145
+    fdcId: 9000167
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 431
+    energyKj: 1801
+    protein_g: 9.6
+    fat_g: 5.5
+    satFat_g: 0.9
+    carbs_g: 89.8
+    fiber_g: 7.2
+    sugar_g: 37.9
+    sodium_mg: 34
+    availableCarb_g: 82.6
+  glycemic:
+    gi: 60
+    gl: 50
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 63
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 18
+    nr: 30.2
+    lim: 12.2
+    penalties:
+      satFat: 1.1
+      freeSugar: 10.8
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "oat flour"
+        pct: 42
+      - name: "raw honey"
+        pct: 20
+      - name: "ripe bananas"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 110
+    copper: 42
+    selenium: 39
+    phosphorus: 29
+    thiamin: 27
+    magnesium: 27
+    vitB6: 25
+    zinc: 19
+    iron: 17
+    potassium: 14
+    vitC: 13
+    niacin: 13
+    pantothenicAcid: 12
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 99
+    ultraProcessedPct: 1
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.942
+    ratios:
+      oligos: 2.885
+      fructose: 10.499
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.563
+      gos_g: 0.149
+      excessFructose_g: 1.575
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a 23 × 13 cm loaf tin with baking paper.
+2. Mash the bananas in a bowl until smooth, then stir in the honey, vanilla and almond milk.
+3. In a second bowl, whisk the oat flour, millet flour, baking powder and baking soda together so there are no lumps. Fold in the banana mixture until just combined.
+4. Fold the berries through with a few light strokes.
+5. Scrape into the tin and bake for 50–60 minutes, until a skewer pushed into the middle comes out clean.
+6. Leave to cool completely before slicing.
+
+## Tips
+
+- Hull strawberries and cut them small before adding them.
+- Coconut milk works in place of almond milk.

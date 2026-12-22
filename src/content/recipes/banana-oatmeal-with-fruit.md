@@ -1,0 +1,215 @@
+---
+title: Banana Oatmeal with Fruit
+description: Oats simmered with mashed banana and chopped dates until creamy, then topped with fresh fruit, berries and a drizzle of honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/banana-oatmeal-with-fruit.jpg
+imageAlt: Banana Oatmeal with Fruit
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/banana-oatmeal-with-fruit
+servings: 1
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 cup gluten-free rolled oats
+    quantity: 1
+    unit: cup
+    item: gluten-free rolled oats
+    grams: 80
+    milliliters: 236.588
+    fdcId: 2346396
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 480 ml water
+    quantity: 480
+    unit: ml
+    item: water
+    grams: 480.8
+    milliliters: 480
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: ½ cup mashed banana
+    quantity: 0.5
+    unit: cup
+    item: mashed banana
+    grams: 113
+    milliliters: 118.294
+    fdcId: 173944
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 Medjool dates, pitted and roughly chopped (optional)
+    quantity: 3
+    item: Medjool dates, pitted and roughly chopped
+    note: optional
+    grams: 72
+    fdcId: 168191
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 banana slices
+    group: Toppings
+    quantity: 3
+    item: banana slices
+    grams: 25
+    fdcId: 173944
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 Medjool date, pitted and roughly chopped
+    group: Toppings
+    quantity: 1
+    item: Medjool date
+    note: pitted and roughly chopped
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 g peach, chopped
+    group: Toppings
+    quantity: 40
+    unit: g
+    item: peach
+    note: chopped
+    grams: 40
+    fdcId: 169928
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g raspberries
+    group: Toppings
+    quantity: 30
+    unit: g
+    item: raspberries
+    grams: 30
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp raw honey
+    group: Toppings
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 788
+    energyKj: 3295
+    protein_g: 14.8
+    fat_g: 5.6
+    satFat_g: 1.1
+    carbs_g: 183.3
+    fiber_g: 20.9
+    sugar_g: 103.6
+    sodium_mg: 4
+    availableCarb_g: 162.2
+  glycemic:
+    gi: 54
+    gl: 87
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 26.7
+    nr: 31.9
+    lim: 5.2
+    penalties:
+      satFat: 0.7
+      freeSugar: 4.4
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "gluten-free rolled oats"
+        pct: 38
+      - name: "Medjool dates, pitted and roughly chopped"
+        pct: 25
+      - name: "mashed banana"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 152
+    copper: 90
+    vitB6: 49
+    magnesium: 48
+    pantothenicAcid: 41
+    selenium: 40
+    phosphorus: 32
+    potassium: 31
+    thiamin: 30
+    zinc: 28
+    iron: 27
+    vitC: 22
+    niacin: 22
+    riboflavin: 21
+    folate: 16
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.526
+    ratios:
+      oligos: 5.622
+      fructose: 8.315
+      polyols: 1.4
+      lactose: 0
+    perServing:
+      fructan_g: 1.005
+      gos_g: 0.29
+      excessFructose_g: 1.247
+      lactose_g: 0
+      sorbitol_g: 0.48
+      mannitol_g: 0.079
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Combine the oats, water, banana and dates in a small pan and bring to a simmer.
+2. Cover and cook for 5–10 minutes, stirring often and adding more water if it thickens too much, until the oats are soft.
+3. Spoon into a bowl, top with the banana slices, date, peach and raspberries, drizzle with honey and serve.
+
+## Tips
+
+- Nectarine or kiwi can replace the peach, and any berries work.

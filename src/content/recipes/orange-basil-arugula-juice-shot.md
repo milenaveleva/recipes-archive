@@ -1,0 +1,190 @@
+---
+title: Orange, Basil & Arugula Juice Shot
+description: A peppery little juice shot of orange, basil, arugula and lettuce with a kick of ginger, turmeric and garlic.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Speaking-Your-Truth-Stabilizer.jpg
+imageAlt: Orange, Basil & Arugula Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/speaking-your-truth-stabilizer#2
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 6 g piece fresh ginger
+    quantity: 6
+    unit: g
+    item: piece fresh ginger
+    grams: 6
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: 5 cm piece fresh turmeric
+    quantity: 5
+    unit: cm
+    item: piece fresh turmeric
+    grams: 12
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+    prep: juiced
+  - raw: 1 small clove garlic
+    quantity: 1
+    unit: small
+    item: clove garlic
+    grams: 2
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 12 g basil, fresh
+    quantity: 12
+    unit: g
+    item: basil
+    note: fresh
+    grams: 12
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g arugula
+    quantity: 10
+    unit: g
+    item: arugula
+    grams: 10
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 55 g green leaf lettuce, roughly chopped
+    quantity: 55
+    unit: g
+    item: green leaf lettuce
+    note: roughly chopped
+    grams: 55
+    fdcId: 169249
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 1 orange, peeled
+    quantity: 1
+    item: orange
+    note: peeled
+    grams: 86
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 58
+    energyKj: 243
+    protein_g: 1.9
+    fat_g: 0.4
+    satFat_g: 0.1
+    carbs_g: 12.2
+    fiber_g: 0.5
+    sugar_g: 7.9
+    sodium_mg: 15
+    availableCarb_g: 11.8
+  glycemic:
+    gi: 50
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: B
+    points: 0
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.36
+  balance:
+    score: 10
+    band: excellent
+    nrf: 157.7
+    nr: 186.4
+    lim: 28.7
+    penalties:
+      satFat: 0.6
+      freeSugar: 27
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "orange"
+        pct: 67
+      - name: "piece fresh turmeric"
+        pct: 10
+      - name: "green leaf lettuce"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 86
+    vitC: 56
+    vitA: 20
+    folate: 14
+    copper: 14
+    manganese: 13
+    thiamin: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.337
+    ratios:
+      oligos: 1.546
+      fructose: 2.563
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.278
+      gos_g: 0.031
+      excessFructose_g: 0.384
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Feed the ginger, turmeric, garlic, basil, arugula, lettuce and orange through a juicer in that order.
+2. Pour into a small glass and drink right away.

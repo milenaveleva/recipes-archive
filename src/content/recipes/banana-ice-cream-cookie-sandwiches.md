@@ -1,0 +1,254 @@
+---
+title: Banana Ice Cream Cookie Sandwiches
+description: Chewy oat cookies sweetened with honey, sandwiched around scoops of soft banana ice cream.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/ice-cream-cookie-recipe.jpg
+imageAlt: Banana Ice Cream Cookie Sandwiches
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/ice-cream-cookie-sandwiches
+servings: 4
+cookTime: PT12M
+totalTime: PT12M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1⅓ cups gluten-free rolled oats
+    group: Cookies
+    quantity: 1.333
+    unit: cups
+    item: gluten-free rolled oats
+    grams: 107
+    milliliters: 315.371804
+    fdcId: 2346396
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 cup gluten-free oat flour
+    group: Cookies
+    quantity: 1
+    unit: cup
+    item: gluten-free oat flour
+    grams: 100
+    milliliters: 236.588
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp baking soda
+    group: Cookies
+    quantity: 0.5
+    unit: tsp
+    item: baking soda
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 175040
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: ½ tsp baking powder
+    group: Cookies
+    quantity: 0.5
+    unit: tsp
+    item: baking powder
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp sea salt (optional)
+    group: Cookies
+    quantity: 0.25
+    unit: tsp
+    item: sea salt
+    note: optional
+    grams: 1.5
+    milliliters: 1.23223
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 tbsp extra virgin olive oil
+    group: Cookies
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp raw honey
+    group: Cookies
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: ⅓ cup raw honey
+    group: Cookies
+    quantity: 0.333
+    unit: cup
+    item: raw honey
+    grams: 113
+    milliliters: 78.783804
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp alcohol-free vanilla extract
+    group: Cookies
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 frozen bananas
+    group: Ice cream
+    quantity: 3
+    item: frozen bananas
+    grams: 354
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 2 tbsp water
+    group: Ice cream
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 tsp alcohol-free vanilla extract
+    group: Ice cream
+    quantity: 1
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 4
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 525
+    energyKj: 2197
+    protein_g: 8.4
+    fat_g: 17.7
+    satFat_g: 2.7
+    carbs_g: 87.6
+    fiber_g: 6.8
+    sugar_g: 43.4
+    sodium_mg: 152
+    availableCarb_g: 80.8
+  glycemic:
+    gi: 58
+    gl: 47
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 81
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 6
+    nr: 23
+    lim: 17
+    penalties:
+      satFat: 2.6
+      freeSugar: 13.2
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 23
+      - name: "raw honey"
+        pct: 22
+      - name: "gluten-free rolled oats"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 93
+    copper: 34
+    selenium: 30
+    vitB6: 23
+    magnesium: 23
+    phosphorus: 23
+    thiamin: 21
+    vitE: 16
+    zinc: 16
+    iron: 15
+    pantothenicAcid: 13
+    potassium: 13
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.759
+    ratios:
+      oligos: 2.633
+      fructose: 13.442
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.48
+      gos_g: 0.16
+      excessFructose_g: 2.016
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Roughly chop the frozen bananas and process them in a food processor until smooth and soft-serve-like, adding warm water a spoonful at a time only if the blades stick. Freeze in a covered container for 3–5 hours to firm up.
+2. Heat the oven to 180°C (350°F) and line a baking sheet with baking paper.
+3. Whisk the oats, oat flour, baking soda, baking powder and salt, if using, in one bowl.
+4. In another bowl, whisk the olive oil, honey and vanilla until smooth, then stir in the dry mixture. The dough will be sticky.
+5. Scoop portions onto the sheet and flatten each into a round disc with a fork or the base of a glass.
+6. Bake for 8–12 minutes, depending on thickness, then cool completely on a rack.
+7. Put a generous scoop of banana ice cream on one cookie and press a second cookie on top. Serve at once or freeze to firm up.
+
+## Tips
+
+- Almond milk can replace the water when processing the bananas.

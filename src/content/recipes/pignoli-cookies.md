@@ -1,0 +1,175 @@
+---
+title: Pignoli Cookies
+description: Chewy almond cookies studded with pine nuts, bound with flaxseed and sweetened with honey.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/pignoli-cookies-recipe.jpg
+imageAlt: Pignoli Cookies
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/pignoli-cookies
+servings: 12
+prepTime: PT25M
+cookTime: PT16M
+totalTime: PT41M
+cuisine: Italian
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 tbsp ground flaxseeds
+    quantity: 1
+    unit: tbsp
+    item: ground flaxseeds
+    grams: 7
+    milliliters: 14.7868
+    fdcId: 2262075
+    matchConfidence: high
+    cooking: baked
+  - raw: 2½ tbsp water
+    quantity: 2.5
+    unit: tbsp
+    item: water
+    grams: 37
+    milliliters: 36.967
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ cup raw honey
+    quantity: 0.5
+    unit: cup
+    item: raw honey
+    grams: 170
+    milliliters: 118.294
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1¼ cups almond flour, plus more as needed
+    quantity: 1.25
+    unit: cups
+    item: almond flour
+    note: plus more as needed
+    grams: 140
+    milliliters: 295.735
+    fdcId: 91006087
+    matchConfidence: high
+    cooking: baked
+  - raw: ⅓ cup pine nuts
+    quantity: 0.333
+    unit: cup
+    item: pine nuts
+    grams: 45
+    milliliters: 78.783804
+    fdcId: 170591
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 162
+    energyKj: 679
+    protein_g: 3.3
+    fat_g: 11.2
+    satFat_g: 1
+    carbs_g: 14.4
+    fiber_g: 1.4
+    sugar_g: 12.2
+    sodium_mg: 2
+    availableCarb_g: 12.9
+  glycemic:
+    gi: 57
+    gl: 7
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: D
+    points: 18
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 16.9
+    nr: 34.4
+    lim: 17.5
+    penalties:
+      satFat: 3.1
+      freeSugar: 14.3
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "almond flour"
+        pct: 44
+      - name: "raw honey"
+        pct: 27
+      - name: "pine nuts"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 25
+    vitE: 24
+    copper: 20
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.099
+    ratios:
+      oligos: 0.395
+      fructose: 4.902
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.097
+      gos_g: 0.021
+      excessFructose_g: 0.735
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line a baking tray with parchment.
+2. Whisk the ground flaxseed with the water and leave it for 5 minutes to thicken.
+3. Stir in the olive oil and honey until even, then add the almond flour and mix to a firm dough you can scoop; add a little more almond flour if it is too loose. Chill for 15 minutes.
+4. Drop tablespoons of dough onto the tray, scatter pine nuts over each and press them in lightly.
+5. Bake for 14 to 18 minutes, until golden. Leave on the tray for 5 minutes, then move to a rack to cool completely, and store in an airtight container at room temperature.

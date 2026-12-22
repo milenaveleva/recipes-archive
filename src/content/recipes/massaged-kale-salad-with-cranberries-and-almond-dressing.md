@@ -1,0 +1,251 @@
+---
+title: Massaged Kale Salad with Cranberries and Almond Dressing
+description: Finely chopped kale massaged with a creamy almond butter, ginger and lemon dressing, then tossed with cabbage, spring onion, cranberries and sunflower seeds.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/cranberry-kale-salad.jpg
+imageAlt: Massaged Kale Salad with Cranberries and Almond Dressing
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/cranberry-kale-salad
+servings: 2
+prepTime: PT20M
+totalTime: PT20M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2 bunches kale, stems removed
+    quantity: 2
+    unit: bunches
+    item: kale
+    note: stems removed
+    grams: 300
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+  - raw: 70 g cabbage, finely shredded
+    quantity: 70
+    unit: g
+    item: cabbage
+    note: finely shredded
+    grams: 70
+    fdcId: 83130510
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 green onions, chopped
+    quantity: 4
+    item: green onions
+    note: chopped
+    grams: 60
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g cranberries, fresh
+    quantity: 100
+    unit: g
+    item: cranberries
+    note: fresh
+    grams: 100
+    fdcId: 171722
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 g cilantro, fresh
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 18 g sunflower seeds
+    quantity: 18
+    unit: g
+    item: sunflower seeds
+    grams: 18
+    fdcId: 84008215
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp almond butter
+    quantity: 2
+    unit: tbsp
+    item: almond butter
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 168588
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 Medjool date, pitted
+    quantity: 1
+    item: Medjool date
+    note: pitted
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 g slice fresh ginger
+    quantity: 3
+    unit: g
+    item: slice fresh ginger
+    grams: 3
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: raw
+  - raw: 24 ml lemon juice (from ½ lemon)
+    quantity: 24
+    unit: ml
+    item: lemon juice
+    note: from ½ lemon
+    grams: 24.8
+    milliliters: 24
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml water
+    quantity: 60
+    unit: ml
+    item: water
+    grams: 60.1
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 283
+    energyKj: 1183
+    protein_g: 12.4
+    fat_g: 14.5
+    satFat_g: 1.3
+    carbs_g: 34.5
+    fiber_g: 14.7
+    sugar_g: 15.2
+    sodium_mg: 73
+    availableCarb_g: 19.8
+  glycemic:
+    gi: 38
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 63
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.17
+  balance:
+    score: 10
+    band: excellent
+    nrf: 155.8
+    nr: 159.4
+    lim: 3.6
+    penalties:
+      satFat: 2.3
+      freeSugar: 0.2
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "almond butter"
+        pct: 35
+      - name: "sunflower seeds"
+        pct: 18
+      - name: "kale"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 617
+    vitC: 155
+    manganese: 97
+    vitE: 65
+    riboflavin: 58
+    copper: 57
+    vitA: 46
+    folate: 41
+    thiamin: 37
+    magnesium: 32
+    calcium: 31
+    vitB6: 26
+    potassium: 23
+    pantothenicAcid: 22
+    phosphorus: 21
+    niacin: 20
+    iron: 20
+    zinc: 17
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.309
+    ratios:
+      oligos: 9.744
+      fructose: 0.146
+      polyols: 0.986
+      lactose: 0
+    perServing:
+      fructan_g: 1.916
+      gos_g: 0.097
+      excessFructose_g: 0.022
+      lactose_g: 0
+      sorbitol_g: 0.197
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the almond butter, water, date, garlic, ginger, lemon juice and cilantro into a smooth dressing.
+2. Strip the kale leaves from their stems, chop them finely and put them in a large bowl.
+3. Pour over the dressing and massage it into the kale with your hands until the leaves soften and shrink.
+4. Toss in the cabbage, spring onion, cranberries and sunflower seeds. It keeps well in the fridge for up to 3 days.
+
+## Tips
+
+- Dried cranberries can replace fresh ones.

@@ -1,0 +1,351 @@
+---
+title: Thai Burrito
+description: Thin oat wraps filled with crunchy raw vegetables, steamed broccoli, gingery black beans and a blended mango-chili sauce.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/thai-burrito.webp
+imageAlt: Thai Burrito
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/thai-burrito
+servings: 2
+prepTime: PT1H
+cookTime: PT40M
+totalTime: PT1H40M
+cuisine: Thai
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 55 g carrot, shredded
+    group: Filling
+    quantity: 55
+    unit: g
+    item: carrot
+    note: shredded
+    grams: 55
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 35 g red cabbage, shredded
+    group: Filling
+    quantity: 35
+    unit: g
+    item: red cabbage
+    note: shredded
+    grams: 35
+    fdcId: 169977
+    matchConfidence: high
+    cooking: raw
+  - raw: 90 g broccoli florets
+    group: Filling
+    quantity: 90
+    unit: g
+    item: broccoli florets
+    grams: 90
+    fdcId: 170379
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 4 g cilantro leaves
+    group: Filling
+    quantity: 4
+    unit: g
+    item: cilantro leaves
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 g leafy greens
+    group: Filling
+    quantity: 15
+    unit: g
+    item: leafy greens
+    grams: 15
+    fdcId: 88857634
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 g rolled oats
+    group: Oat tortillas
+    quantity: 80
+    unit: g
+    item: rolled oats
+    grams: 80
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: fried
+  - raw: 480 ml water
+    group: Oat tortillas
+    quantity: 480
+    unit: ml
+    item: water
+    grams: 480.8
+    milliliters: 480
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 2 tbsp potato starch
+    group: Oat tortillas
+    quantity: 2
+    unit: tbsp
+    item: potato starch
+    grams: 20
+    milliliters: 29.5736
+    fdcId: 92005020
+    matchConfidence: high
+    cooking: fried
+  - raw: 25 g spring onion, finely chopped
+    group: Black beans
+    quantity: 25
+    unit: g
+    item: spring onion
+    note: finely chopped
+    grams: 25
+    fdcId: 170005
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 g fresh ginger, finely chopped
+    group: Black beans
+    quantity: 2
+    unit: g
+    item: fresh ginger
+    note: finely chopped
+    grams: 2
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp garlic, finely chopped
+    group: Black beans
+    quantity: 1
+    unit: tsp
+    item: garlic
+    note: finely chopped
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g black beans, dry
+    group: Black beans
+    quantity: 100
+    unit: g
+    item: black beans
+    note: dry
+    grams: 100
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 15 ml fresh lime juice
+    group: Black beans
+    quantity: 15
+    unit: ml
+    item: fresh lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ tsp sea salt (optional)
+    group: Black beans
+    quantity: 0.5
+    unit: tsp
+    item: sea salt
+    note: optional
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: 165 g ripe mango, diced
+    group: Mango chili sauce
+    quantity: 165
+    unit: g
+    item: ripe mango
+    note: diced
+    grams: 165
+    fdcId: 169910
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml fresh lime juice
+    group: Mango chili sauce
+    quantity: 30
+    unit: ml
+    item: fresh lime juice
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp red hot chili pepper, roughly chopped
+    group: Mango chili sauce
+    quantity: 1
+    unit: tbsp
+    item: red hot chili pepper
+    note: roughly chopped
+    grams: 9
+    milliliters: 14.7868
+    fdcId: 170106
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 g fresh ginger, finely chopped
+    group: Mango chili sauce
+    quantity: 2
+    unit: g
+    item: fresh ginger
+    note: finely chopped
+    grams: 2
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp coconut aminos (optional)
+    group: Mango chili sauce
+    quantity: 1
+    unit: tbsp
+    item: coconut aminos
+    note: optional
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp water, if needed
+    group: Mango chili sauce
+    quantity: 2
+    unit: tbsp
+    item: water
+    note: if needed
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 470
+    energyKj: 1965
+    protein_g: 19.3
+    fat_g: 4
+    satFat_g: 0.8
+    carbs_g: 95.2
+    fiber_g: 16.3
+    sugar_g: 19.3
+    sodium_mg: 854
+    availableCarb_g: 78.7
+  glycemic:
+    gi: 47
+    gl: 37
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 47
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.19
+  balance:
+    score: 7
+    band: high
+    nrf: 67.2
+    nr: 76.6
+    lim: 9.4
+    penalties:
+      satFat: 0.8
+      freeSugar: 0.7
+      sodium: 7.9
+    coverage: 1
+    energySources:
+      - name: "black beans"
+        pct: 36
+      - name: "rolled oats"
+        pct: 33
+      - name: "ripe mango"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 104
+    vitK: 75
+    copper: 56
+    folate: 46
+    magnesium: 36
+    vitA: 35
+    iron: 35
+    manganese: 35
+    thiamin: 31
+    potassium: 27
+    vitB6: 24
+    phosphorus: 21
+    riboflavin: 16
+    pantothenicAcid: 16
+    vitE: 13
+    niacin: 13
+    calcium: 13
+    zinc: 13
+  processing:
+    minimallyProcessedPct: 96.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 21.919
+    ratios:
+      oligos: 11.78
+      fructose: 15.321
+      polyols: 0.66
+      lactose: 0.095
+    perServing:
+      fructan_g: 2.059
+      gos_g: 0.779
+      excessFructose_g: 2.298
+      lactose_g: 0.095
+      sorbitol_g: 0.209
+      mannitol_g: 0.055
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the black beans overnight, drain, then simmer in fresh water for 60–90 minutes until tender, and drain.
+2. Put the oats and water in a blender jug and leave them to soak for at least 45 minutes. Add the potato starch and blend until completely smooth.
+3. Heat a large non-stick pan over medium-low heat, pour in about ¾ cup of batter and swirl it into an even, not-too-thin layer. Cook for 8–12 minutes until the edges lift and the top has set, flip carefully and cook for 2–3 minutes more. Cool on a rack and repeat with the remaining batter.
+4. While the wraps cook, fry the spring onion, ginger and garlic in a small pan over medium heat until fragrant, then add the beans, lime juice and salt, if using, and stir until hot.
+5. Blend the mango, lime juice, chili, ginger and coconut aminos until smooth, loosening with a little water if needed.
+6. Lay a wrap flat, pile carrot, cabbage, broccoli, cilantro and greens in the middle, add a spoonful of beans and some mango sauce, fold in the sides and roll up tightly. Repeat and serve at once.
+
+## Tips
+
+- Sliced bell pepper, roasted sweet potato or cucumber are good extra fillings.

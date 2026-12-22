@@ -1,0 +1,254 @@
+---
+title: Chickpea Noodle Soup
+description: A comforting pot of brown rice fusilli, chickpeas, onion, carrot and celery simmered with turmeric and herbs and finished with fresh parsley.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/chickpea-noodle-soup-recipe.jpg
+imageAlt: Chickpea Noodle Soup
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/chickpea-noodle-soup
+servings: 2
+prepTime: PT15M
+cookTime: PT1H25M
+totalTime: PT1H40M
+cuisine: American
+course: Soup
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 160 g onion, diced
+    quantity: 160
+    unit: g
+    item: onion
+    note: diced
+    grams: 160
+    fdcId: 170000
+    matchConfidence: high
+    cooking: boiled
+  - raw: 130 g carrot, diced
+    quantity: 130
+    unit: g
+    item: carrot
+    note: diced
+    grams: 130
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g celery, diced
+    quantity: 100
+    unit: g
+    item: celery
+    note: diced
+    grams: 100
+    fdcId: 169988
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g chickpeas, dry, soaked and cooked
+    quantity: 100
+    unit: g
+    item: chickpeas
+    note: dry, soaked and cooked
+    grams: 100
+    fdcId: 173756
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1.9 l water
+    quantity: 1.9
+    unit: l
+    item: water
+    grams: 1903.3
+    milliliters: 1900
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: ½ tbsp onion powder
+    quantity: 0.5
+    unit: tbsp
+    item: onion powder
+    grams: 3.5
+    milliliters: 7.3934
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp garlic powder
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp ground turmeric
+    quantity: 0.5
+    unit: tsp
+    item: ground turmeric
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried parsley
+    quantity: 1
+    unit: tsp
+    item: dried parsley
+    grams: 0.1
+    milliliters: 4.92892
+    fdcId: 170486
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp dried oregano
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 225 g brown rice fusilli, dry
+    quantity: 225
+    unit: g
+    item: brown rice fusilli
+    note: dry
+    grams: 225
+    fdcId: 9000172
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 g parsley, fresh, chopped
+    quantity: 15
+    unit: g
+    item: parsley
+    note: fresh, chopped
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: sea salt, to taste (optional)
+    item: sea salt, to taste
+    note: optional
+    grams: 1
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 686
+    energyKj: 2872
+    protein_g: 20.9
+    fat_g: 7.4
+    satFat_g: 0.4
+    carbs_g: 139
+    fiber_g: 13.2
+    sugar_g: 12.8
+    sodium_mg: 297
+    availableCarb_g: 125.3
+  glycemic:
+    gi: 46
+    gl: 58
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 24
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.4
+    nr: 35.6
+    lim: 2.2
+    penalties:
+      satFat: 0.3
+      freeSugar: 0
+      sodium: 1.9
+    coverage: 0.58
+    energySources:
+      - name: "brown rice fusilli"
+        pct: 60
+      - name: "chickpeas"
+        pct: 28
+      - name: "onion"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 128
+    manganese: 110
+    vitA: 59
+    folate: 43
+    copper: 38
+    vitB6: 26
+    iron: 26
+    vitC: 22
+    thiamin: 21
+    potassium: 18
+    zinc: 16
+    pantothenicAcid: 15
+    riboflavin: 14
+    magnesium: 14
+    phosphorus: 14
+    choline: 12
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 26.416
+    ratios:
+      oligos: 24.771
+      fructose: 0.139
+      polyols: 3.151
+      lactose: 0
+    perServing:
+      fructan_g: 4.542
+      gos_g: 0.834
+      excessFructose_g: 0.021
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.63
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Soak the chickpeas overnight, drain, then simmer in fresh water for about 1 hour until tender. Drain.
+2. Cook the onion, carrot and celery in a large non-stick pot over medium-high heat for 5–7 minutes until the onion softens, adding a splash of water if they stick.
+3. Add the water, onion powder, garlic powder, turmeric, dried parsley, oregano, chickpeas and pasta. Bring to a boil, then simmer for 13–18 minutes until the pasta and vegetables are tender.
+4. Stir in the fresh parsley, season with salt and serve hot.
+
+## Tips
+
+- Vegetable broth gives a fuller flavour than water.

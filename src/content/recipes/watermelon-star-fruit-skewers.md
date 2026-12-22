@@ -1,0 +1,188 @@
+---
+title: Watermelon Star Fruit Skewers
+description: Skewers of cantaloupe and honeydew balls and blueberries, each crowned with a watermelon star and an optional lime-honey drizzle.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/watermelon-sparklers-recipe.jpg
+imageAlt: Watermelon Star Fruit Skewers
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/watermelon-sparklers
+servings: 4
+prepTime: PT30M
+totalTime: PT30M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 800 g watermelon, cut into stars
+    quantity: 800
+    unit: g
+    item: watermelon
+    note: cut into stars
+    grams: 800
+    fdcId: 167765
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/2 small cantaloupe
+    quantity: 0.5
+    unit: small
+    item: cantaloupe
+    grams: 400
+    fdcId: 169092
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/2 small honeydew melon
+    quantity: 0.5
+    unit: small
+    item: honeydew melon
+    grams: 450
+    fdcId: 169911
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g blueberries, fresh
+    quantity: 150
+    unit: g
+    item: blueberries
+    note: fresh
+    grams: 150
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 wooden skewers
+    quantity: 10
+    item: wooden skewers
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 2 tbsp lime zest (optional)
+    quantity: 2
+    unit: tbsp
+    item: lime zest
+    note: optional
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 2 tbsp raw honey (optional)
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    note: optional
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 191
+    energyKj: 799
+    protein_g: 3
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 48.4
+    fiber_g: 3.8
+    sugar_g: 42.3
+    sodium_mg: 39
+    availableCarb_g: 44.1
+  glycemic:
+    gi: 58
+    gl: 26
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 62
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 80.9
+    nr: 91.3
+    lim: 10.4
+    penalties:
+      satFat: 0.4
+      freeSugar: 9.1
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "watermelon"
+        pct: 31
+      - name: "honeydew melon"
+        pct: 21
+      - name: "cantaloupe"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 90
+    vitA: 26
+    copper: 19
+    vitB6: 18
+    potassium: 17
+    pantothenicAcid: 16
+    thiamin: 14
+    folate: 13
+    manganese: 13
+    vitK: 11
+    niacin: 11
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 36.958
+    ratios:
+      oligos: 5.117
+      fructose: 31.999
+      polyols: 2.4
+      lactose: 0
+    perServing:
+      fructan_g: 1.023
+      gos_g: 0
+      excessFructose_g: 4.8
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.48
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Slice the watermelon about 1 cm thick and stamp out stars with a star-shaped cutter.
+2. Scoop the cantaloupe and honeydew into balls with a melon baller.
+3. Thread the melon balls onto the skewers, alternating with blueberries, and finish each with a watermelon star.
+4. If you like, stir the lime zest into the honey and drizzle it over the stars just before serving.
+
+## Tips
+
+- A canary melon can replace the cantaloupe.

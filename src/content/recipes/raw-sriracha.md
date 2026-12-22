@@ -1,0 +1,212 @@
+---
+title: Raw Sriracha
+description: A thick, fiery-sweet chili sauce blended from fresh pepper, jalapeño, tomato, dates, sun-dried tomato and garlic.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/raw-sriracha-recipe.jpg
+imageAlt: Raw Sriracha
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/raw-sriracha
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Sauce
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 1 red bell pepper, stem removed
+    quantity: 1
+    item: red bell pepper
+    note: stem removed
+    grams: 120
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 jalapeño
+    quantity: 1
+    item: jalapeño
+    grams: 14
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 small tomato
+    quantity: 1
+    unit: small
+    item: tomato
+    grams: 90
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 Medjool dates, pitted
+    quantity: 4
+    item: Medjool dates
+    note: pitted
+    grams: 96
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: ¾ cup sun-dried tomatoes
+    quantity: 0.75
+    unit: cup
+    item: sun-dried tomatoes
+    grams: 40
+    milliliters: 177.441
+    fdcId: 168567
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 cloves garlic
+    quantity: 4
+    unit: cloves
+    item: garlic
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 22 ml lemon juice (from ½ lemon)
+    quantity: 22
+    unit: ml
+    item: lemon juice
+    note: from ½ lemon
+    grams: 22.7
+    milliliters: 22
+    fdcId: 167747
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp raw honey
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    grams: 21
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp red pepper flakes
+    quantity: 0.25
+    unit: tsp
+    item: red pepper flakes
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 253
+    energyKj: 1061
+    protein_g: 5.2
+    fat_g: 0.9
+    satFat_g: 0.2
+    carbs_g: 64.5
+    fiber_g: 7.5
+    sugar_g: 52.4
+    sodium_mg: 25
+    availableCarb_g: 56.4
+  glycemic:
+    gi: 52
+    gl: 29
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 74
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 9
+    band: excellent
+    nrf: 92.6
+    nr: 100.4
+    lim: 7.8
+    penalties:
+      satFat: 0.3
+      freeSugar: 7
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "Medjool dates"
+        pct: 52
+      - name: "sun-dried tomatoes"
+        pct: 20
+      - name: "raw honey"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 125
+    copper: 60
+    manganese: 33
+    vitB6: 30
+    potassium: 28
+    niacin: 23
+    pantothenicAcid: 22
+    magnesium: 19
+    riboflavin: 18
+    thiamin: 17
+    vitA: 15
+    vitK: 15
+    folate: 15
+    iron: 15
+    phosphorus: 11
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 18.732
+    ratios:
+      oligos: 5.913
+      fructose: 14.751
+      polyols: 1.025
+      lactose: 0
+    perServing:
+      fructan_g: 1.137
+      gos_g: 0.045
+      excessFructose_g: 2.213
+      lactose_g: 0
+      sorbitol_g: 0.205
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. If the sun-dried tomatoes are very dry, soak them in cool water for 30 minutes and drain.
+2. Process everything in a food processor until well combined.
+3. Taste and add more chilli flakes for extra heat.

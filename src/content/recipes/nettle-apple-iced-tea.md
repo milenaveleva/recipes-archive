@@ -1,0 +1,150 @@
+---
+title: Nettle Apple Iced Tea
+description: Nettle tea cooled and mixed with apple juice and a little honey, poured over ice.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/nettle-apple-iced-tea.jpg
+imageAlt: Nettle Apple Iced Tea
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/nettle-apple-iced-tea
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 720 ml nettle tea, brewed from 2 tbsp loose leaves
+    quantity: 720
+    unit: ml
+    item: nettle tea
+    note: brewed from 2 tbsp loose leaves
+    grams: 720
+    milliliters: 720
+    fdcId: 173232
+    matchConfidence: medium
+    cooking: raw
+  - raw: 480 ml apple juice, unsweetened
+    quantity: 480
+    unit: ml
+    item: apple juice
+    note: unsweetened
+    grams: 503.2
+    milliliters: 480
+    fdcId: 173933
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp raw honey
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 cup ice cubes
+    quantity: 1
+    unit: cup
+    item: ice cubes
+    grams: 140
+    milliliters: 236.588
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 184
+    energyKj: 769
+    protein_g: 0.3
+    fat_g: 0.3
+    satFat_g: 0.1
+    carbs_g: 46.6
+    fiber_g: 0.5
+    sugar_g: 41.6
+    sodium_mg: 16
+    availableCarb_g: 46.1
+  glycemic:
+    gi: 61
+    gl: 28
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 38
+  nutriScore:
+    grade: C
+    points: 6
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -33.6
+    nr: 12.2
+    lim: 45.8
+    penalties:
+      satFat: 0.2
+      freeSugar: 45.3
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "apple juice"
+        pct: 63
+      - name: "raw honey"
+        pct: 35
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 15
+    copper: 13
+  processing:
+    minimallyProcessedPct: 37
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 62.63
+    ratios:
+      oligos: 0.032
+      fructose: 59.333
+      polyols: 3.281
+      lactose: 0
+    perServing:
+      fructan_g: 0.005
+      gos_g: 0.001
+      excessFructose_g: 8.9
+      lactose_g: 0
+      sorbitol_g: 0.656
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Put the nettle tea in a teapot or jug, pour the hot water over and leave it until it reaches room temperature.
+2. Strain out the leaves, then stir in the apple juice and honey.
+3. Fill glasses with ice, pour the tea over and serve.
+
+## Tips
+
+- Freshly pressed juice from 5–6 apples can replace the bottled apple juice.

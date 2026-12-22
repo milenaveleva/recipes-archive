@@ -1,0 +1,165 @@
+---
+title: Watermelon, Orange, Turmeric & Ginger Juice
+description: Watermelon and fresh orange juice pressed with ginger and turmeric root, then strained smooth.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/Watermelon-Turmeric-Ginger-Juice.jpg
+imageAlt: Watermelon, Orange, Turmeric & Ginger Juice
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/watermelon-orange-turmeric-and-ginger-juice
+servings: 1
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 360 ml orange juice, freshly squeezed
+    quantity: 360
+    unit: ml
+    item: orange juice
+    note: freshly squeezed
+    grams: 377.4
+    milliliters: 360
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 900 g watermelon, diced
+    quantity: 900
+    unit: g
+    item: watermelon
+    note: diced
+    grams: 900
+    fdcId: 167765
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 20 g fresh ginger, peeled
+    quantity: 20
+    unit: g
+    item: fresh ginger
+    note: peeled
+    grams: 20
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: 10 g fresh turmeric root, peeled
+    quantity: 10
+    unit: g
+    item: fresh turmeric root
+    note: peeled
+    grams: 10
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 359
+    energyKj: 1502
+    protein_g: 6.6
+    fat_g: 1.8
+    satFat_g: 0.2
+    carbs_g: 85.2
+    fiber_g: 1.1
+    sugar_g: 68.9
+    sodium_mg: 12
+    availableCarb_g: 82.7
+  glycemic:
+    gi: 50
+    gl: 41
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: B
+    points: 2
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 8
+    band: high
+    nrf: 68.4
+    nr: 107.2
+    lim: 38.8
+    penalties:
+      satFat: 0.3
+      freeSugar: 38.4
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "watermelon"
+        pct: 48
+      - name: "orange juice"
+        pct: 47
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 264
+    copper: 48
+    thiamin: 44
+    pantothenicAcid: 41
+    folate: 33
+    potassium: 32
+    vitB6: 28
+    magnesium: 26
+    vitA: 23
+    riboflavin: 18
+    niacin: 17
+    manganese: 14
+    iron: 13
+    phosphorus: 11
+    choline: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 92.834
+    ratios:
+      oligos: 10.044
+      fructose: 80.684
+      polyols: 7.128
+      lactose: 0
+    perServing:
+      fructan_g: 2.007
+      gos_g: 0.002
+      excessFructose_g: 12.103
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 1.426
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Run the watermelon, ginger and turmeric through a juicer, or blend them with the orange juice in a high-speed blender until smooth.
+2. Pass through a fine sieve or nut-milk bag to remove the pulp, stir in the orange juice if it was not blended in, and serve.

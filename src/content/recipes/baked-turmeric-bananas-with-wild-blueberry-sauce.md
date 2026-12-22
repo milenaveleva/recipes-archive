@@ -1,0 +1,188 @@
+---
+title: Baked Turmeric Bananas with Wild Blueberry Sauce
+description: Halved bananas dusted with turmeric and honey, baked until caramelised and spooned over with a warm, thick wild blueberry sauce.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Baked-Bananas-With-Wild-Blueberry-Sauce-resized.jpg
+imageAlt: Baked Turmeric Bananas with Wild Blueberry Sauce
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/baked-turmeric-bananas-with-wild-blueberry-sauce
+servings: 2
+prepTime: PT5M
+cookTime: PT20M
+totalTime: PT25M
+cuisine: American
+course: Dessert
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 3 bananas, halved lengthwise
+    group: Bananas
+    quantity: 3
+    item: bananas
+    note: halved lengthwise
+    grams: 354
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ tsp ground turmeric
+    group: Bananas
+    quantity: 0.25
+    unit: tsp
+    item: ground turmeric
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp raw honey
+    group: Bananas
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 210 g frozen wild blueberries
+    group: Wild blueberry sauce
+    quantity: 210
+    unit: g
+    item: frozen wild blueberries
+    grams: 210
+    fdcId: 173949
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp raw honey
+    group: Wild blueberry sauce
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp arrowroot starch
+    group: Wild blueberry sauce
+    quantity: 2
+    unit: tsp
+    item: arrowroot starch
+    grams: 5
+    milliliters: 9.85784
+    fdcId: 84003983
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 323
+    energyKj: 1353
+    protein_g: 2.1
+    fat_g: 0.8
+    satFat_g: 0.2
+    carbs_g: 83.5
+    fiber_g: 9.5
+    sugar_g: 57.2
+    sodium_mg: 6
+    availableCarb_g: 74
+  glycemic:
+    gi: 56
+    gl: 42
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.5
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.16
+  balance:
+    score: 2
+    band: poor
+    nrf: 12.7
+    nr: 29.3
+    lim: 16.6
+    penalties:
+      satFat: 0.4
+      freeSugar: 16.1
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "bananas"
+        pct: 49
+      - name: "raw honey"
+        pct: 30
+      - name: "frozen wild blueberries"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 157
+    vitB6: 38
+    copper: 16
+    vitC: 15
+    magnesium: 14
+    potassium: 14
+    pantothenicAcid: 12
+    riboflavin: 11
+    niacin: 11
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.182
+    ratios:
+      oligos: 3.034
+      fructose: 13.665
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.608
+      gos_g: 0.002
+      excessFructose_g: 2.05
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 200°C (400°F) and line a baking tray with parchment.
+2. Lay the banana halves cut side up on the tray, dust them evenly with turmeric and drizzle with the honey.
+3. Bake for 15–18 minutes until soft and golden. If the tops are still pale, slide them under the grill for 2–3 minutes, watching so they do not burn.
+4. Meanwhile, stir the blueberries, honey and arrowroot together in a small pan, then cook over medium-high heat, stirring often, until the berries soften and the sauce thickens.
+5. Divide the bananas between plates and pour the warm sauce over. Serve straight away.
+
+## Tips
+
+- Go easy on the turmeric; too much turns the bananas bitter.

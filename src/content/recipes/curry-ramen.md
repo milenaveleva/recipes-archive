@@ -1,0 +1,295 @@
+---
+title: Curry Ramen
+description: Millet ramen noodles in a coconut curry broth with shiitake, ginger and garlic, topped with tender broccolini, cilantro and lime.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/curry-ramen-recipe.jpg
+imageAlt: Curry Ramen
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/curry-ramen
+servings: 4
+cookTime: PT40M
+totalTime: PT40M
+cuisine: Japanese
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 35 g green onions (white parts), finely chopped
+    quantity: 35
+    unit: g
+    item: green onions (white parts)
+    note: finely chopped
+    grams: 35
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 cloves garlic, minced
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: boiled
+  - raw: 12 g fresh ginger, finely chopped
+    quantity: 12
+    unit: g
+    item: fresh ginger
+    note: finely chopped
+    grams: 12
+    fdcId: 169231
+    matchConfidence: high
+    cooking: boiled
+  - raw: 35 g shiitake mushrooms, sliced
+    quantity: 35
+    unit: g
+    item: shiitake mushrooms
+    note: sliced
+    grams: 35
+    fdcId: 91007034
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp red curry paste
+    quantity: 2
+    unit: tbsp
+    item: red curry paste
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 9000135
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground turmeric
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground coriander
+    quantity: 1
+    unit: tsp
+    item: ground coriander
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp ground cumin
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 cups vegetable broth
+    quantity: 4
+    unit: cups
+    item: vegetable broth
+    grams: 960
+    milliliters: 946.352
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 400 ml reduced-fat coconut milk
+    quantity: 400
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 400
+    milliliters: 400
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp raw honey
+    quantity: 1
+    unit: tbsp
+    item: raw honey
+    grams: 21
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp coconut aminos (optional)
+    quantity: 1
+    unit: tbsp
+    item: coconut aminos
+    note: optional
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 ml freshly squeezed lime juice
+    quantity: 15
+    unit: ml
+    item: freshly squeezed lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 stems broccolini
+    quantity: 4
+    item: stems broccolini
+    grams: 100
+    fdcId: 84001909
+    matchConfidence: high
+    cooking: blanched
+  - raw: 320 g whole-grain millet ramen noodles, dry
+    quantity: 320
+    unit: g
+    item: whole-grain millet ramen noodles
+    note: dry
+    grams: 320
+    fdcId: 9000161
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 5 g cilantro, fresh, chopped, to garnish
+    quantity: 5
+    unit: g
+    item: cilantro
+    note: fresh, chopped, to garnish
+    grams: 5
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp sesame seeds (optional)
+    quantity: 2
+    unit: tsp
+    item: sesame seeds
+    note: optional
+    grams: 6.3
+    milliliters: 9.85784
+    fdcId: 169412
+    matchConfidence: high
+    cooking: raw
+  - raw: lime wedges, to serve
+    item: lime wedges
+    note: to serve
+    grams: 30
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 433
+    energyKj: 1810
+    protein_g: 12.6
+    fat_g: 13.3
+    satFat_g: 7.8
+    carbs_g: 69.4
+    fiber_g: 5.6
+    sugar_g: 9.5
+    sodium_mg: 1087
+    availableCarb_g: 63.8
+  glycemic:
+    gi: 50
+    gl: 32
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 7
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 1
+    band: poor
+    nrf: 3.2
+    nr: 25.8
+    lim: 22.6
+    penalties:
+      satFat: 9
+      freeSugar: 2.6
+      sodium: 10.9
+    coverage: 0.71
+    energySources:
+      - name: "whole-grain millet ramen noodles"
+        pct: 63
+      - name: "reduced-fat coconut milk"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 29
+    iron: 24
+    copper: 23
+    vitK: 20
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 2.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.369
+    ratios:
+      oligos: 5.01
+      fructose: 1.885
+      polyols: 0.833
+      lactose: 0
+    perServing:
+      fructan_g: 0.922
+      gos_g: 0.136
+      excessFructose_g: 0.283
+      lactose_g: 0
+      sorbitol_g: 0.152
+      mannitol_g: 0.014
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat a large non-stick pot over medium-high heat. Cook the green onion, garlic and ginger for 2–3 minutes until fragrant, then add the mushrooms and cook for 3–4 minutes more.
+2. Stir in the curry paste, turmeric, coriander and cumin and cook for a minute to toast the spices.
+3. Pour in the broth and coconut milk, add the honey and bring to a simmer. Cook for 20–30 minutes.
+4. Meanwhile, put the broccolini in a heatproof bowl, cover with boiling water and leave for 3–4 minutes until just tender. Drain.
+5. Cook the noodles as the packet directs and drain.
+6. Season the broth with the coconut aminos and lime juice.
+7. Share the noodles between bowls, ladle the hot broth over, and top with broccolini, cilantro and sesame seeds. Serve with lime wedges.
+
+## Tips
+
+- Water in place of the coconut milk gives a lighter broth.

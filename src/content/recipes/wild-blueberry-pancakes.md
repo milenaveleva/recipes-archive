@@ -1,0 +1,238 @@
+---
+title: Wild Blueberry Pancakes
+description: Blender oat and banana pancakes with wild blueberries in the batter and a quick wild blueberry sauce on top.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/wild-blueberry-pancakes-recipe.jpg
+imageAlt: Wild Blueberry Pancakes
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/wild-blueberry-pancakes-1
+servings: 1
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 80 g gluten-free rolled oats
+    group: Pancakes
+    quantity: 80
+    unit: g
+    item: gluten-free rolled oats
+    grams: 80
+    fdcId: 2346396
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tsp baking powder
+    group: Pancakes
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 8
+    milliliters: 9.85784
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: fried
+  - raw: 5 ml lemon juice
+    group: Pancakes
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    grams: 5
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: fried
+  - raw: 80 ml almond milk, unsweetened
+    group: Pancakes
+    quantity: 80
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 80
+    milliliters: 80
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp raw honey
+    group: Pancakes
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: ½ medium banana
+    group: Pancakes
+    quantity: 0.5
+    unit: medium
+    item: banana
+    grams: 59
+    fdcId: 173944
+    matchConfidence: high
+    cooking: fried
+  - raw: 52 g wild blueberries
+    group: Pancakes
+    quantity: 52
+    unit: g
+    item: wild blueberries
+    grams: 52
+    fdcId: 173949
+    matchConfidence: high
+    cooking: fried
+  - raw: 52 g wild blueberries
+    group: Wild blueberry sauce
+    quantity: 52
+    unit: g
+    item: wild blueberries
+    grams: 52
+    fdcId: 173949
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp arrowroot starch
+    group: Wild blueberry sauce
+    quantity: 1
+    unit: tsp
+    item: arrowroot starch
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 84003983
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp raw honey
+    group: Wild blueberry sauce
+    quantity: 2
+    unit: tbsp
+    item: raw honey
+    grams: 42
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp water, if needed
+    group: Wild blueberry sauce
+    quantity: 1
+    unit: tbsp
+    item: water
+    note: if needed
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 701
+    energyKj: 2932
+    protein_g: 12.1
+    fat_g: 5.9
+    satFat_g: 1.1
+    carbs_g: 159.6
+    fiber_g: 15.1
+    sugar_g: 87.1
+    sodium_mg: 73
+    availableCarb_g: 144.6
+  glycemic:
+    gi: 59
+    gl: 85
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: C
+    points: 6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 9.9
+    nr: 30.9
+    lim: 21
+    penalties:
+      satFat: 0.8
+      freeSugar: 19.7
+      sodium: 0.4
+    coverage: 1
+    energySources:
+      - name: "gluten-free rolled oats"
+        pct: 43
+      - name: "raw honey"
+        pct: 36
+      - name: "wild blueberries"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 255
+    phosphorus: 71
+    copper: 47
+    selenium: 39
+    calcium: 32
+    magnesium: 32
+    potassium: 30
+    zinc: 30
+    iron: 29
+    thiamin: 25
+    pantothenicAcid: 22
+    vitB6: 20
+    riboflavin: 15
+    niacin: 11
+    folate: 10
+  processing:
+    minimallyProcessedPct: 98.3
+    ultraProcessedPct: 1.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 33.256
+    ratios:
+      oligos: 3.041
+      fructose: 31.735
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.533
+      gos_g: 0.279
+      excessFructose_g: 4.76
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Blend the oats, baking powder, lemon juice, almond milk, honey and banana until smooth. Pour into a bowl and fold in the blueberries.
+2. Heat a large non-stick or ceramic pan over medium-low heat. Pour in ¼-cup portions of batter and cook for 2–3 minutes, until bubbles appear on top, then flip and cook for about 30 seconds more.
+3. For the sauce, stir the blueberries, arrowroot and honey together in a small pan over medium-high heat and cook for 3–5 minutes, stirring, until the berries soften and the sauce thickens. Loosen with a little water if it gets too stiff.
+4. Stack the pancakes and spoon the warm sauce over them.

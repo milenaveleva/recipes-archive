@@ -1,0 +1,171 @@
+---
+title: Orange, Sage & Sunflower Sprout Juice Shot
+description: A bright shot pressed from orange, fresh sage, sunflower sprouts and wheatgrass, with a touch of garlic.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/recipes/Exposure-to-Negative-Energy.jpg
+imageAlt: Orange, Sage & Sunflower Sprout Juice Shot
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/negative-energy-exposure
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Drink
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 6 g sage, fresh, about 30 leaves
+    quantity: 6
+    unit: g
+    item: sage
+    note: fresh, about 30 leaves
+    grams: 6
+    fdcId: 82011069
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g sunflower sprouts
+    quantity: 20
+    unit: g
+    item: sunflower sprouts
+    grams: 20
+    fdcId: 9000158
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: 10 g wheatgrass
+    quantity: 10
+    unit: g
+    item: wheatgrass
+    grams: 10
+    fdcId: 9000179
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+  - raw: ½ small clove garlic (optional)
+    quantity: 0.5
+    unit: small
+    item: clove garlic
+    note: optional
+    grams: 1
+    fdcId: 169230
+    matchConfidence: medium
+    cooking: raw
+    prep: juiced
+  - raw: ½ orange, peeled
+    quantity: 0.5
+    item: orange
+    note: peeled
+    grams: 46
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: juiced
+nutrition:
+  perServing:
+    energyKcal: 27
+    energyKj: 115
+    protein_g: 1.1
+    fat_g: 0.3
+    satFat_g: 0.1
+    carbs_g: 5.8
+    fiber_g: 0.6
+    sugar_g: 4
+    sodium_mg: 1
+    availableCarb_g: 5.2
+  glycemic:
+    gi: 48
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: B
+    points: -1
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 10
+    band: excellent
+    nrf: 158.2
+    nr: 188.8
+    lim: 30.7
+    penalties:
+      satFat: 1.5
+      freeSugar: 28.9
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "orange"
+        pct: 76
+      - name: "sunflower sprouts"
+        pct: 9
+      - name: "sage"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 29
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.608
+    ratios:
+      oligos: 0.741
+      fructose: 1.237
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.147
+      gos_g: 0.003
+      excessFructose_g: 0.186
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Feed the sage, sunflower sprouts, wheatgrass, garlic (if using) and orange through a juicer one after another.
+2. Pour into a small glass and drink straight away.
+
+## Tips
+
+- 2 tsp thawed frozen wheatgrass juice can replace the fresh wheatgrass; stir it into the finished juice.
+- One or two tangerines work in place of the orange.

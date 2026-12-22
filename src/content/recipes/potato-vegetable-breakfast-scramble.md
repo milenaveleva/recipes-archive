@@ -1,0 +1,246 @@
+---
+title: Potato & Vegetable Breakfast Scramble
+description: An egg-free breakfast scramble of potato flakes coloured with turmeric and seasoned with black salt, folded together with sautéed onion, zucchini, red pepper and burst cherry tomatoes.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/veggie-and-cheese-scramble.jpg
+imageAlt: Potato & Vegetable Breakfast Scramble
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/veggie-and-egg-scramble
+servings: 2
+cookTime: PT20M
+totalTime: PT20M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 240 g potato flakes
+    quantity: 240
+    unit: g
+    item: potato flakes
+    grams: 240
+    fdcId: 89000209
+    matchConfidence: medium
+    cooking: fried
+  - raw: 480 ml water
+    quantity: 480
+    unit: ml
+    item: water
+    grams: 480
+    milliliters: 480
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: ¼ tsp ground cumin
+    quantity: 0.25
+    unit: tsp
+    item: ground cumin
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: ¾ tsp ground turmeric
+    quantity: 0.75
+    unit: tsp
+    item: ground turmeric
+    grams: 2.3
+    milliliters: 3.69669
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp garlic powder
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp sea salt
+    quantity: 0.5
+    unit: tsp
+    item: sea salt
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
+  - raw: ½ tsp kala namak black salt (optional)
+    quantity: 0.5
+    unit: tsp
+    item: kala namak black salt
+    note: optional
+    grams: 2.5
+    milliliters: 2.46446
+    fdcId: 9000159
+    matchConfidence: high
+    cooking: fried
+  - raw: 160 g sweet onion, chopped (optional)
+    quantity: 160
+    unit: g
+    item: sweet onion, chopped
+    note: optional
+    grams: 160
+    fdcId: 170000
+    matchConfidence: medium
+    cooking: fried
+  - raw: 115 g zucchini, thinly sliced (optional)
+    quantity: 115
+    unit: g
+    item: zucchini, thinly sliced
+    note: optional
+    grams: 115
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: fried
+  - raw: 150 g red bell pepper, diced (optional)
+    quantity: 150
+    unit: g
+    item: red bell pepper, diced
+    note: optional
+    grams: 150
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: fried
+  - raw: 150 g cherry tomatoes (optional)
+    quantity: 150
+    unit: g
+    item: cherry tomatoes
+    note: optional
+    grams: 150
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: fried
+  - raw: 4 g parsley, chopped, fresh, optional
+    quantity: 4
+    unit: g
+    item: parsley
+    note: chopped, fresh, optional
+    grams: 4
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 493
+    energyKj: 2063
+    protein_g: 10.9
+    fat_g: 1.3
+    satFat_g: 0.8
+    carbs_g: 114.4
+    fiber_g: 11.9
+    sugar_g: 12.8
+    sodium_mg: 1098
+    availableCarb_g: 101.7
+  glycemic:
+    gi: 65
+    gl: 66
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 7
+    band: high
+    nrf: 63.1
+    nr: 73.6
+    lim: 10.5
+    penalties:
+      satFat: 0.8
+      freeSugar: 0
+      sodium: 9.7
+    coverage: 1
+    energySources:
+      - name: "potato flakes"
+        pct: 83
+      - name: "sweet onion, chopped"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 164
+    potassium: 47
+    vitK: 38
+    magnesium: 32
+    manganese: 28
+    vitB6: 27
+    iron: 23
+    copper: 18
+    vitA: 16
+    riboflavin: 15
+    folate: 14
+    vitE: 12
+    thiamin: 11
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.926
+    ratios:
+      oligos: 15.932
+      fructose: 1.856
+      polyols: 0.134
+      lactose: 0
+    perServing:
+      fructan_g: 2.982
+      gos_g: 0.204
+      excessFructose_g: 0.278
+      lactose_g: 0
+      sorbitol_g: 0.027
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Pour the water into a large frying pan and add the potato flakes, cumin, turmeric, garlic powder, sea salt and black salt.
+2. Set the pan over medium-high heat and cook, folding gently rather than stirring and breaking up any big lumps, until the mixture is cooked through and looks like scrambled egg. Take off the heat.
+3. In a second pan, cook the onion, zucchini, red pepper and tomatoes for 8–10 minutes until soft and the tomatoes start to burst, adding a splash of water if they stick.
+4. Fold the vegetables into the scramble and serve straight away, scattered with parsley.
+
+## Tips
+
+- Other good additions: asparagus, mushrooms, spinach, broccoli, chives or spring onions, with avocado slices or arugula on the side.
+- Use potato flakes with no added oil or additives.

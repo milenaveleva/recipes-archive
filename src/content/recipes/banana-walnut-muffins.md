@@ -1,0 +1,246 @@
+---
+title: Banana Walnut Muffins
+description: Moist banana muffins made with oat and brown rice flours, bound with flaxseed and studded with walnuts.
+imageUrl: https://www.medicalmedium.com/blog-images-optimised/banana-walnut-muffins-recipe.jpg
+imageAlt: Banana Walnut Muffins
+source:
+  name: medicalmedium.com
+  url: https://www.medicalmedium.com/blog/banana-walnut-muffins
+servings: 12
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: American
+course: Main Course
+lists:
+  - Medical Medium
+ingredients:
+  - raw: 2½ tbsp ground flaxseed
+    quantity: 2.5
+    unit: tbsp
+    item: ground flaxseed
+    grams: 17
+    milliliters: 36.967
+    fdcId: 2262075
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 ml water
+    quantity: 80
+    unit: ml
+    item: water
+    grams: 80.1
+    milliliters: 80
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 1 cup mashed ripe banana
+    quantity: 1
+    unit: cup
+    item: mashed ripe banana
+    grams: 225
+    milliliters: 236.588
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 cup reduced-fat coconut milk
+    quantity: 1
+    unit: cup
+    item: reduced-fat coconut milk
+    grams: 240
+    milliliters: 236.588
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 ml lemon juice
+    quantity: 10
+    unit: ml
+    item: lemon juice
+    grams: 10.3
+    milliliters: 10
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp alcohol-free vanilla extract
+    quantity: 2
+    unit: tsp
+    item: alcohol-free vanilla extract
+    grams: 8.4
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ cup raw honey
+    quantity: 0.25
+    unit: cup
+    item: raw honey
+    grams: 85
+    milliliters: 59.147
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ cups gluten-free oat flour
+    quantity: 1.5
+    unit: cups
+    item: gluten-free oat flour
+    grams: 135
+    milliliters: 354.882
+    fdcId: 169741
+    matchConfidence: medium
+    cooking: baked
+  - raw: ⅔ cup brown rice flour
+    quantity: 0.667
+    unit: cup
+    item: brown rice flour
+    grams: 105
+    milliliters: 157.80419600000002
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 60 g walnuts, finely ground, plus a little for topping
+    quantity: 60
+    unit: g
+    item: walnuts
+    note: finely ground, plus a little for topping
+    grams: 60
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp baking soda
+    quantity: 0.5
+    unit: tsp
+    item: baking soda
+    grams: 2.5
+    milliliters: 2.46446
+    fdcId: 175040
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 2 tsp baking powder
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 9
+    milliliters: 9.85784
+    fdcId: 172805
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 177
+    energyKj: 741
+    protein_g: 3.6
+    fat_g: 6.9
+    satFat_g: 2.1
+    carbs_g: 26.4
+    fiber_g: 2.3
+    sugar_g: 8.7
+    sodium_mg: 5
+    availableCarb_g: 24.2
+  glycemic:
+    gi: 59
+    gl: 14
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 67
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 13.7
+    nr: 26.4
+    lim: 12.7
+    penalties:
+      satFat: 6
+      freeSugar: 6.6
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "gluten-free oat flour"
+        pct: 26
+      - name: "walnuts"
+        pct: 20
+      - name: "brown rice flour"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 49
+    copper: 23
+    phosphorus: 13
+    magnesium: 11
+    selenium: 11
+    thiamin: 10
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.929
+    ratios:
+      oligos: 0.792
+      fructose: 2.457
+      polyols: 0.076
+      lactose: 0
+    perServing:
+      fructan_g: 0.148
+      gos_g: 0.058
+      excessFructose_g: 0.369
+      lactose_g: 0
+      sorbitol_g: 0.015
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-22"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-22"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and line or grease a 12-hole muffin tin.
+2. Whisk the flaxseed with the water in a medium bowl and leave for 5 minutes to thicken.
+3. Whisk in the banana, coconut milk, lemon juice, vanilla and honey until even.
+4. In a second bowl, whisk the oat flour, brown rice flour, ground walnuts, baking soda and baking powder until free of lumps.
+5. Stir the wet mixture into the dry until just combined; the batter should be very thick but still pourable, so add a little flour or coconut milk to adjust.
+6. Divide between the muffin cups and sprinkle a few walnuts on each.
+7. Bake for 22–25 minutes, until browned and a skewer comes out clean. Cool for 5 minutes in the tin, then on a rack.
+
+## Tips
+
+- Unsweetened almond milk can replace the coconut milk.
+- Best on the day they are baked; keep leftovers in an airtight container.
